@@ -1,0 +1,35 @@
+# parrot.memory.unified
+
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/memory/unified/__init__.py)
+
+Unified long-term memory package.
+
+Provides the complete unified memory stack:
+- MemoryContext / MemoryConfig: data models
+- ContextAssembler: priority-based token budgeting
+- UnifiedMemoryManager: parallel retrieval coordinator
+- LongTermMemoryMixin: opt-in agent integration
+
+## Alias `ContextAssembler`
+
+Re-exported from [`parrot.memory.unified.context.ContextAssembler`](ref:parrot.memory.unified.context).
+
+## Alias `CrossDomainRouter`
+
+Re-exported from [`parrot.memory.unified.routing.CrossDomainRouter`](ref:parrot.memory.unified.routing).
+
+## Alias `LongTermMemoryMixin`
+
+Re-exported from [`parrot.memory.unified.mixin.LongTermMemoryMixin`](ref:parrot.memory.unified.mixin).
+
+## Alias `MemoryConfig`
+
+Re-exported from [`parrot.memory.unified.models.MemoryConfig`](ref:parrot.memory.unified.models).
+
+## Alias `MemoryContext`
+
+Re-exported from [`parrot.memory.unified.models.MemoryContext`](ref:parrot.memory.unified.models).
+
+## Alias `UnifiedMemoryManager`
+
+Re-exported from [`parrot.memory.unified.manager.UnifiedMemoryManager`](ref:parrot.memory.unified.manager).

@@ -1,0 +1,24 @@
+# ai_parrot_openlit_bridge
+
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-openlit-bridge/src/ai_parrot_openlit_bridge/__init__.py)
+
+ai_parrot_openlit_bridge — minimal OpenLIT OTLP endpoint helper.
+
+FEAT-462 — Unified Telemetry Bus. Replaces the `openlit` SDK (a
+monkey-patching LLM SDK instrumentor whose version-pinned `openai`
+dependency conflicted with ai-parrot's own `openai` pin) with a
+zero-heavy-dependency bridge: an async OTLP endpoint reachability probe
+plus a ``parrot-openlit-check`` CLI, for deployments that still want a
+quick sanity check against their OpenLIT/OTLP collector.
+
+OpenLIT itself is now a pure deployment-time OTLP endpoint configuration —
+see ``ai-parrot``'s ``ObservabilityConfig.otlp_targets`` (multi-endpoint
+OTLP export) and ``OpenLitUsageRecorder`` (usage-only spans).
+
+## Alias `EndpointStatus`
+
+Re-exported from [`ai_parrot_openlit_bridge.probe.EndpointStatus`](ref:ai_parrot_openlit_bridge.probe).
+
+## Alias `validate_endpoint`
+
+Re-exported from [`ai_parrot_openlit_bridge.probe.validate_endpoint`](ref:ai_parrot_openlit_bridge.probe).

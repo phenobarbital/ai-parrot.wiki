@@ -1,0 +1,45 @@
+# parrot_formdesigner.audio.normalize.phone
+
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/audio/normalize/phone.py)
+
+PHONE post-processor: spoken or written phone → '+'? digits, valid for the submit gate (FEAT-653).
+
+## Alias `NormalizeContext`
+
+Re-exported from [`parrot_formdesigner.audio.normalize.base.NormalizeContext`](ref:parrot_formdesigner.audio.normalize.base).
+
+## Alias `NormalizeResult`
+
+Re-exported from [`parrot_formdesigner.audio.normalize.base.NormalizeResult`](ref:parrot_formdesigner.audio.normalize.base).
+
+## Alias `PHONE_PATTERN`
+
+Re-exported from [`parrot_formdesigner.services.validators.PHONE_PATTERN`](ref:parrot_formdesigner.services.validators).
+
+## Alias `SpokenLexicon`
+
+Re-exported from [`parrot_formdesigner.audio.narration.lexicon.SpokenLexicon`](ref:parrot_formdesigner.audio.narration.lexicon).
+
+## Attribute `logger`
+
+## Function `normalize_phone`
+
+Leading plus word/'+' kept; digit words, digit_aliases, repeat_words, compound tens ('fifty five'→'55');
+every separator (space , . - ( )) dropped; accepted iff PHONE_PATTERN matches, else rejected (too_short).
+
+`normalize_phone(text: str, ctx: NormalizeContext) -> NormalizeResult`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `text` | `str` |  |  |
+| `ctx` | `NormalizeContext` |  |  |
+
+Returns: `NormalizeResult`
+
+## Alias `parse_numbers`
+
+Re-exported from [`parrot_formdesigner.audio.normalize.numbers.parse_numbers`](ref:parrot_formdesigner.audio.normalize.numbers).
+
+## Alias `tokenize`
+
+Re-exported from [`parrot_formdesigner.audio.normalize.numbers.tokenize`](ref:parrot_formdesigner.audio.normalize.numbers).

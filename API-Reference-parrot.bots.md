@@ -1,0 +1,27 @@
+# parrot.bots
+
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/__init__.py)
+
+Bot and Agent implementations.
+
+Only the base hierarchy is imported eagerly — ``AbstractBot``, ``BaseBot``,
+``BasicAgent`` and ``Agent`` — so ``import parrot.bots`` stays cheap and never
+drags optional satellites (ai-parrot-server, ai-parrot-tools, google-genai…)
+into the process. Every concrete bot class is still reachable as
+``from parrot.bots import X`` but is resolved lazily on first access.
+
+## Alias `AbstractBot`
+
+Re-exported from [`parrot.bots.abstract.AbstractBot`](ref:parrot.bots.abstract).
+
+## Alias `Agent`
+
+Re-exported from [`parrot.bots.agent.Agent`](ref:parrot.bots.agent).
+
+## Alias `BaseBot`
+
+Re-exported from [`parrot.bots.base.BaseBot`](ref:parrot.bots.base).
+
+## Alias `BasicAgent`
+
+Re-exported from [`parrot.bots.agent.BasicAgent`](ref:parrot.bots.agent).

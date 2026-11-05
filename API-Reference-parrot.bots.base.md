@@ -1,0 +1,242 @@
+# parrot.bots.base
+
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/base.py)
+
+BaseBot - Concrete implementation of AbstractBot.
+
+This module provides BaseBot, a concrete implementation of the AbstractBot
+abstract base class. It implements all required abstract methods.
+
+## Alias `AIMessage`
+
+Re-exported from [`parrot.models.AIMessage`](ref:parrot.models).
+
+## Alias `AbstractBot`
+
+Re-exported from [`parrot.bots.abstract.AbstractBot`](ref:parrot.bots.abstract).
+
+## Alias `AfterInvokeEvent`
+
+Re-exported from [`parrot.core.events.lifecycle.events.AfterInvokeEvent`](ref:parrot.core.events.lifecycle.events).
+
+## Alias `AgentStatus`
+
+Re-exported from [`parrot.models.status.AgentStatus`](ref:parrot.models.status).
+
+## Class `BaseBot`
+
+Base Bot implementation providing concrete implementations of
+abstract methods defined in AbstractBot.
+
+This is the recommended base class for creating custom bots. It provides
+full implementations of ask, ask_stream, invoke, and conversation methods
+with support for:
+- Vector store context retrieval
+- Knowledge base integration
+- Conversation history management
+- Tool usage (agentic mode)
+- Multiple output formats
+- Security and prompt injection detection
+
+Subclasses can override these methods to customize behavior or use them
+as-is for standard bot functionality.
+
+### Method `BaseBot.conversation`
+
+Conversation method with vector store and history integration.
+
+.. deprecated::
+    ``conversation()`` is deprecated and will be removed in a future
+    release. Use :meth:`ask` instead — it provides the same retrieval
+    pipeline plus tool support, prompt-injection sanitization, and
+    long-term memory hooks.
+
+`conversation(question: str, session_id: Optional[str] = None, user_id: Optional[str] = None, search_type: str = 'similarity', search_kwargs: dict = None, metric_type: Optional[str] = None, use_vector_context: bool = True, use_conversation_history: bool = True, return_sources: bool = True, return_context: bool = False, memory: Optional[Callable] = None, ensemble_config: dict = None, mode: str = 'adaptive', ctx: Optional[RequestContext] = None, output_mode: OutputMode = OutputMode.DEFAULT, format_kwargs: dict = None, system_prompt: Optional[str] = None, use_tools: Optional[bool] = None, trace_context=None, **kwargs) -> AIMessage`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `question` | `str` |  | The user's question |
+| `session_id` | `Optional[str]` | `None` | Session identifier for conversation history |
+| `user_id` | `Optional[str]` | `None` | User identifier |
+| `search_type` | `str` | `'similarity'` | Type of search to perform ('similarity', 'mmr', 'ensemble') |
+| `search_kwargs` | `dict` | `None` | Additional search parameters |
+| `metric_type` | `Optional[str]` | `None` | Metric type for vector search (e.g., 'EUCLIDEAN_DISTANCE', 'EUCLIDEAN') |
+| `use_vector_context` | `bool` | `True` | Whether to retrieve context from vector store |
+| `use_conversation_history` | `bool` | `True` | Whether to use conversation history |
+| `return_sources` | `bool` | `True` |  |
+| `return_context` | `bool` | `False` |  |
+| `memory` | `Optional[Callable]` | `None` |  |
+| `ensemble_config` | `dict` | `None` |  |
+| `mode` | `str` | `'adaptive'` |  |
+| `ctx` | `Optional[RequestContext]` | `None` |  |
+| `output_mode` | `OutputMode` | `OutputMode.DEFAULT` |  |
+| `format_kwargs` | `dict` | `None` |  |
+| `system_prompt` | `Optional[str]` | `None` |  |
+| `use_tools` | `Optional[bool]` | `None` | Explicit tool switch for this call. ``None`` (default) lets ``mode`` decide; ``True``/``False`` overrides it, with the same contract as :meth:`ask` (``False`` sends no function declarations and drops the tool-dependent prompt layers). |
+| `trace_context` |  | `None` |  |
+| `**kwargs` |  | `{}` | Additional arguments for LLM |
+
+Returns: `AIMessage` — The response from the LLM
+
+### Method `BaseBot.chat`
+
+Alias for conversation method for backward compatibility.
+
+`chat(*args, **kwargs) -> AIMessage`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `*args` |  | `()` |  |
+| `**kwargs` |  | `{}` |  |
+
+Returns: `AIMessage`
+
+### Method `BaseBot.invoke`
+
+Simplified conversation method with adaptive mode and conversation history.
+
+`invoke(question: str, session_id: Optional[str] = None, user_id: Optional[str] = None, use_conversation_history: bool = True, memory: Optional[Callable] = None, ctx: Optional[RequestContext] = None, response_model: Optional[Type[BaseModel]] = None, **kwargs) -> AIMessage`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `question` | `str` |  | The user's question |
+| `session_id` | `Optional[str]` | `None` | Session identifier for conversation history |
+| `user_id` | `Optional[str]` | `None` | User identifier |
+| `use_conversation_history` | `bool` | `True` | Whether to use conversation history |
+| `memory` | `Optional[Callable]` | `None` | Optional memory callable override |
+| `ctx` | `Optional[RequestContext]` | `None` |  |
+| `response_model` | `Optional[Type[BaseModel]]` | `None` |  |
+| `**kwargs` |  | `{}` | Additional arguments for LLM |
+
+Returns: `AIMessage` — The response from the LLM
+
+### Method `BaseBot.ask`
+
+Ask method with tools always enabled and output formatting support.
+
+`ask(question: str, session_id: Optional[str] = None, user_id: Optional[str] = None, search_type: str = 'similarity', search_kwargs: dict = None, metric_type: Optional[str] = None, use_vector_context: bool = True, use_conversation_history: bool = True, return_sources: bool = True, memory: Optional[Callable] = None, ensemble_config: dict = None, ctx: Optional[RequestContext] = None, permission_context: Optional[Any] = None, a2ui_surface_state: Optional[Any] = None, structured_output: Optional[Union[Type[BaseModel], StructuredOutputConfig]] = None, system_prompt: Optional[str] = None, output_mode: OutputMode = OutputMode.DEFAULT, format_kwargs: dict = None, use_tools: bool = True, trace_context=None, tenant: Optional[str] = None, **kwargs) -> AIMessage`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `question` | `str` |  | The user's question |
+| `session_id` | `Optional[str]` | `None` | Session identifier for conversation history |
+| `user_id` | `Optional[str]` | `None` | User identifier |
+| `search_type` | `str` | `'similarity'` | Type of search to perform ('similarity', 'mmr', 'ensemble') |
+| `search_kwargs` | `dict` | `None` | Additional search parameters |
+| `metric_type` | `Optional[str]` | `None` | Metric type for vector search |
+| `use_vector_context` | `bool` | `True` | Whether to retrieve context from vector store |
+| `use_conversation_history` | `bool` | `True` | Whether to use conversation history |
+| `return_sources` | `bool` | `True` | Whether to return sources in response |
+| `memory` | `Optional[Callable]` | `None` | Optional memory handler |
+| `ensemble_config` | `dict` | `None` | Configuration for ensemble search |
+| `ctx` | `Optional[RequestContext]` | `None` | Request context |
+| `permission_context` | `Optional[Any]` | `None` |  |
+| `a2ui_surface_state` | `Optional[Any]` | `None` | Optional ``SurfaceState`` for the A2UI turn that produced ``question`` (FEAT-469 spec §3 Module 8, G3) — e.g. from ``DispatchResult.surface_state`` when the turn came from ``A2UIRuntime.dispatch``. Made available to tools during this call via a reserved ``_a2ui_surface_state`` kwarg (``AbstractTool.execute`` pops it); never sent to the LLM. |
+| `structured_output` | `Optional[Union[Type[BaseModel], StructuredOutputConfig]]` | `None` | Structured output configuration or model |
+| `system_prompt` | `Optional[str]` | `None` | System prompt to append to the generated system prompt |
+| `output_mode` | `OutputMode` | `OutputMode.DEFAULT` | Output formatting mode ('default', 'terminal', 'html', 'json') |
+| `format_kwargs` | `dict` | `None` | Additional kwargs for formatter (show_metadata, show_sources, etc.) |
+| `use_tools` | `bool` | `True` |  |
+| `trace_context` |  | `None` |  |
+| `tenant` | `Optional[str]` | `None` | Per-tenant skill scope (FEAT-707); consumed here, never forwarded. Ignored by bots without SkillRegistryMixin. |
+| `**kwargs` |  | `{}` | Additional arguments for LLM |
+
+Returns: `AIMessage` — AIMessage or formatted output based on output_mode
+
+### Method `BaseBot.ask_stream`
+
+Stream responses using the same preparation logic as :meth:`ask`.
+
+``use_tools`` follows the :meth:`ask` contract: ``False`` sends no
+function declarations and drops the tool-dependent prompt layers.
+
+`ask_stream(question: str, session_id: Optional[str] = None, user_id: Optional[str] = None, search_type: str = 'similarity', search_kwargs: dict = None, metric_type: Optional[str] = None, use_vector_context: bool = True, use_conversation_history: bool = True, return_sources: bool = True, memory: Optional[Callable] = None, ensemble_config: dict = None, ctx: Optional[RequestContext] = None, permission_context: Optional[Any] = None, structured_output: Optional[Union[Type[BaseModel], StructuredOutputConfig]] = None, output_mode: OutputMode = OutputMode.DEFAULT, system_prompt: Optional[str] = None, use_tools: bool = True, trace_context=None, tenant: Optional[str] = None, **kwargs) -> AsyncIterator[Union[str, AIMessage]]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `question` | `str` |  |  |
+| `session_id` | `Optional[str]` | `None` |  |
+| `user_id` | `Optional[str]` | `None` |  |
+| `search_type` | `str` | `'similarity'` |  |
+| `search_kwargs` | `dict` | `None` |  |
+| `metric_type` | `Optional[str]` | `None` |  |
+| `use_vector_context` | `bool` | `True` |  |
+| `use_conversation_history` | `bool` | `True` |  |
+| `return_sources` | `bool` | `True` |  |
+| `memory` | `Optional[Callable]` | `None` |  |
+| `ensemble_config` | `dict` | `None` |  |
+| `ctx` | `Optional[RequestContext]` | `None` |  |
+| `permission_context` | `Optional[Any]` | `None` |  |
+| `structured_output` | `Optional[Union[Type[BaseModel], StructuredOutputConfig]]` | `None` |  |
+| `output_mode` | `OutputMode` | `OutputMode.DEFAULT` |  |
+| `system_prompt` | `Optional[str]` | `None` |  |
+| `use_tools` | `bool` | `True` |  |
+| `trace_context` |  | `None` |  |
+| `tenant` | `Optional[str]` | `None` | Per-tenant skill scope (FEAT-707); consumed here, never forwarded. Ignored by bots without SkillRegistryMixin. |
+| `**kwargs` |  | `{}` |  |
+
+Returns: `AsyncIterator[Union[str, AIMessage]]`
+
+## Alias `BeforeInvokeEvent`
+
+Re-exported from [`parrot.core.events.lifecycle.events.BeforeInvokeEvent`](ref:parrot.core.events.lifecycle.events).
+
+## Alias `BudgetExhausted`
+
+Re-exported from [`parrot.core.exceptions.BudgetExhausted`](ref:parrot.core.exceptions).
+
+## Alias `CompletionUsage`
+
+Re-exported from [`parrot.models.CompletionUsage`](ref:parrot.models).
+
+## Alias `ConversationTurn`
+
+Re-exported from [`parrot.memory.ConversationTurn`](ref:parrot.memory).
+
+## Alias `InvokeFailedEvent`
+
+Re-exported from [`parrot.core.events.lifecycle.events.InvokeFailedEvent`](ref:parrot.core.events.lifecycle.events).
+
+## Alias `OUTPUT_SYSTEM_PROMPT`
+
+Re-exported from [`parrot.bots.prompts.OUTPUT_SYSTEM_PROMPT`](ref:parrot.bots.prompts).
+
+## Alias `OutputMode`
+
+Re-exported from [`parrot.models.outputs.OutputMode`](ref:parrot.models.outputs).
+
+## Alias `RequestContext`
+
+Re-exported from [`parrot.utils.helpers.RequestContext`](ref:parrot.utils.helpers).
+
+## Alias `StructuredOutputConfig`
+
+Re-exported from [`parrot.models.StructuredOutputConfig`](ref:parrot.models).
+
+## Alias `TraceContext`
+
+Re-exported from [`parrot.core.events.lifecycle.TraceContext`](ref:parrot.core.events.lifecycle).
+
+## Alias `current_agent_name`
+
+Re-exported from [`parrot.observability.context.current_agent_name`](ref:parrot.observability.context).
+
+## Alias `current_memory_key_id`
+
+Re-exported from [`parrot.observability.context.current_memory_key_id`](ref:parrot.observability.context).
+
+## Alias `current_session_id`
+
+Re-exported from [`parrot.observability.context.current_session_id`](ref:parrot.observability.context).
+
+## Alias `current_tenant`
+
+Re-exported from [`parrot.observability.context.current_tenant`](ref:parrot.observability.context).
+
+## Alias `current_user_id`
+
+Re-exported from [`parrot.observability.context.current_user_id`](ref:parrot.observability.context).
+
+## Alias `finalize_a2ui_response`
+
+Re-exported from [`parrot.outputs.a2ui.emission.finalize_a2ui_response`](ref:parrot.outputs.a2ui.emission).

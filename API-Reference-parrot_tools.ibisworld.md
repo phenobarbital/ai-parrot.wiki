@@ -1,0 +1,15 @@
+# parrot_tools.ibisworld
+
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/ibisworld/__init__.py)
+
+IBISWorld Tool Package
+
+Tools for searching and extracting content from IBISWorld industry research.
+
+## Alias `IBISWorldSearchArgs`
+
+Re-exported from [`parrot_tools.ibisworld.tool.IBISWorldSearchArgs`](ref:parrot_tools.ibisworld.tool).
+
+## Alias `IBISWorldTool`
+
+Re-exported from [`parrot_tools.ibisworld.tool.IBISWorldTool`](ref:parrot_tools.ibisworld.tool).

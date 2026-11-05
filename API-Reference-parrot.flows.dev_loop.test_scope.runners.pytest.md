@@ -1,0 +1,168 @@
+# parrot.flows.dev_loop.test_scope.runners.pytest
+
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/runners/pytest.py)
+
+Pytest runner adapter (FEAT-709 M3). Stdlib only.
+
+## Attribute `ADAPTER`
+
+## Alias `Invocation`
+
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.Invocation`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+
+## Attribute `PYTEST_NO_TESTS_EXIT`
+
+Type: `int`
+
+## Class `PytestAdapter`
+
+Build and parse scoped pytest invocations using existing planner helpers.
+
+### Method `PytestAdapter.matches`
+
+Return whether normalized argv names pytest.
+
+`matches(argv: Sequence[str]) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `argv` | `Sequence[str]` |  |  |
+
+Returns: `bool`
+
+### Method `PytestAdapter.operands`
+
+Return pytest path operands, if argv is a pytest command.
+
+`operands(argv: Sequence[str]) -> list[str] | None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `argv` | `Sequence[str]` |  |  |
+
+Returns: `list[str] | None`
+
+### Method `PytestAdapter.is_broad`
+
+Return whether pytest would run an unbounded test suite.
+
+`is_broad(argv: Sequence[str], *, worktree: Path | None) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `argv` | `Sequence[str]` |  |  |
+| `worktree` | `Path \| None` |  |  |
+
+Returns: `bool`
+
+### Method `PytestAdapter.mirror_targets`
+
+Return pytest files mirrored from the changed paths.
+
+`mirror_targets(changed: Sequence[str], *, worktree: Path, settings: Mapping[str, str]) -> list[str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `changed` | `Sequence[str]` |  |  |
+| `worktree` | `Path` |  |  |
+| `settings` | `Mapping[str, str]` |  |  |
+
+Returns: `list[str]`
+
+### Method `PytestAdapter.distribution_of`
+
+Return the distribution owning a pytest target.
+
+`distribution_of(target: str, *, settings: Mapping[str, str]) -> str`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `target` | `str` |  |  |
+| `settings` | `Mapping[str, str]` |  |  |
+
+Returns: `str`
+
+### Method `PytestAdapter.invocation`
+
+Build a byte-identical pytest invocation with runner metadata.
+
+`invocation(targets: Sequence[TestTarget], *, distribution: str, worktree: Path, settings: Mapping[str, str], policy: ScopePolicy, report_path: str) -> Invocation`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `targets` | `Sequence[TestTarget]` |  |  |
+| `distribution` | `str` |  |  |
+| `worktree` | `Path` |  |  |
+| `settings` | `Mapping[str, str]` |  |  |
+| `policy` | `ScopePolicy` |  |  |
+| `report_path` | `str` |  |  |
+
+Returns: `Invocation`
+
+### Method `PytestAdapter.parse_report`
+
+Parse a pytest JUnit report or return a missing-report outcome.
+
+pytest exits 5 when it collects nothing (typically every target was deselected by the
+marker expression). That run carries no signal either way, so it is reported as
+``status="no_tests"`` instead of ``failed`` (issue:8c423c5612c2); a run that did execute
+tests keeps its normal status whatever the exit code.
+
+`parse_report(*, report_path: Path | None, exit_code: int, stdout: str, stderr: str, duration_s: float, timed_out: bool, suite: str) -> RunReport`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `report_path` | `Path \| None` |  |  |
+| `exit_code` | `int` |  |  |
+| `stdout` | `str` |  |  |
+| `stderr` | `str` |  |  |
+| `duration_s` | `float` |  |  |
+| `timed_out` | `bool` |  |  |
+| `suite` | `str` |  |  |
+
+Returns: `RunReport`
+
+### Method `PytestAdapter.validate_settings`
+
+Return diagnostics for settings pytest does not understand.
+
+`validate_settings(settings: Mapping[str, str], *, worktree: Path) -> list[str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `settings` | `Mapping[str, str]` |  |  |
+| `worktree` | `Path` |  |  |
+
+Returns: `list[str]`
+
+## Alias `RunReport`
+
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.RunReport`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+
+## Alias `ScopePolicy`
+
+Re-exported from [`parrot.flows.dev_loop.test_scope.policy.ScopePolicy`](ref:parrot.flows.dev_loop.test_scope.policy).
+
+## Alias `TIERS`
+
+Re-exported from [`parrot.flows.dev_loop.test_scope.policy.TIERS`](ref:parrot.flows.dev_loop.test_scope.policy).
+
+## Alias `TestTarget`
+
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.TestTarget`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+
+## Alias `distribution_of`
+
+Re-exported from [`parrot.flows.dev_loop.test_scope.mirror.distribution_of`](ref:parrot.flows.dev_loop.test_scope.mirror).
+
+## Alias `is_broad_pytest`
+
+Re-exported from [`parrot.flows.dev_loop.test_scope.contract.is_broad_pytest`](ref:parrot.flows.dev_loop.test_scope.contract).
+
+## Alias `parse_junit_report`
+
+Re-exported from [`parrot.flows.dev_loop.test_scope.report.parse_junit_report`](ref:parrot.flows.dev_loop.test_scope.report).
+
+## Alias `pytest_file_targets`
+
+Re-exported from [`parrot.flows.dev_loop.test_scope.mirror.pytest_file_targets`](ref:parrot.flows.dev_loop.test_scope.mirror).

@@ -1,0 +1,138 @@
+# parrot.flows.dev_loop.test_scope.green_cache
+
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/green_cache.py)
+
+Content-addressed green cache across merges within one feature (FEAT-699, spec §3 Module 4).
+
+Stdlib-only. Stored in the per-worktree git dir next to the FEAT-604 escalation ledger. Every unknown or
+unresolvable input is a cache MISS — the cache may only ever skip work it can prove unchanged.
+
+## Attribute `CACHE_FILENAME`
+
+Type: `str`
+
+## Attribute `CACHE_SCHEMA`
+
+Type: `int`
+
+## Alias `GreenCacheEntry`
+
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.GreenCacheEntry`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+
+## Alias `ImportIndex`
+
+Re-exported from [`parrot.flows.dev_loop.test_scope.impact.ImportIndex`](ref:parrot.flows.dev_loop.test_scope.impact).
+
+## Attribute `SELECTOR_VERSION`
+
+Type: `str`
+
+## Alias `ScopePlan`
+
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.ScopePlan`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+
+## Alias `ScopePolicy`
+
+Re-exported from [`parrot.flows.dev_loop.test_scope.policy.ScopePolicy`](ref:parrot.flows.dev_loop.test_scope.policy).
+
+## Alias `TestContract`
+
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.TestContract`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+
+## Alias `TestTarget`
+
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.TestTarget`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+
+## Alias `build_plan`
+
+Re-exported from [`parrot.flows.dev_loop.test_scope.planner.build_plan`](ref:parrot.flows.dev_loop.test_scope.planner).
+
+## Function `cache_namespace`
+
+Namespace for one feature/base/contract; any change invalidates the whole store.
+
+`cache_namespace(*, feature_id: str, base_ref: str, contract_digest: str) -> str`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `feature_id` | `str` |  |  |
+| `base_ref` | `str` |  |  |
+| `contract_digest` | `str` |  |  |
+
+Returns: `str`
+
+## Function `execution_manifest`
+
+Inputs deciding ``target``'s outcome as ``{label: blob}``; None when any input is unresolvable.
+
+`execution_manifest(worktree: Path, target: str, *, marker_expression: str, index: ImportIndex) -> dict[str, str] | None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `worktree` | `Path` |  |  |
+| `target` | `str` |  |  |
+| `marker_expression` | `str` |  |  |
+| `index` | `ImportIndex` |  |  |
+
+Returns: `dict[str, str] | None`
+
+## Function `filter_cached`
+
+Drop targets whose stored key equals their current key; rebuild the plan; report them in ``cached``.
+
+`filter_cached(worktree: Path, plan: ScopePlan, *, namespace: str, contract: TestContract | None = None, policy: ScopePolicy | None = None, index: ImportIndex | None = None) -> ScopePlan`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `worktree` | `Path` |  |  |
+| `plan` | `ScopePlan` |  |  |
+| `namespace` | `str` |  |  |
+| `contract` | `TestContract \| None` | `None` |  |
+| `policy` | `ScopePolicy \| None` | `None` |  |
+| `index` | `ImportIndex \| None` | `None` |  |
+
+Returns: `ScopePlan`
+
+## Function `invalidate`
+
+Delete the store (no-op outside git or when absent).
+
+`invalidate(worktree: Path) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `worktree` | `Path` |  |  |
+
+## Attribute `logger`
+
+## Function `record_green`
+
+Record green targets / remove re-red ones, under an exclusive file lock. Never raises.
+
+`record_green(worktree: Path, *, namespace: str, plan: ScopePlan, nodes: Sequence[tuple[str, str]], unmapped: int = 0, baseline_reds: Collection[str] = (), index: ImportIndex | None = None) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `worktree` | `Path` |  |  |
+| `namespace` | `str` |  |  |
+| `plan` | `ScopePlan` |  |  |
+| `nodes` | `Sequence[tuple[str, str]]` |  |  |
+| `unmapped` | `int` | `0` |  |
+| `baseline_reds` | `Collection[str]` | `()` |  |
+| `index` | `ImportIndex \| None` | `None` |  |
+
+## Function `target_key`
+
+sha256 of the sorted manifest.
+
+`target_key(manifest: Mapping[str, str]) -> str`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `manifest` | `Mapping[str, str]` |  |  |
+
+Returns: `str`
+
+## Alias `worktree_git_dir`
+
+Re-exported from [`parrot.flows.dev_loop.test_scope.context.worktree_git_dir`](ref:parrot.flows.dev_loop.test_scope.context).

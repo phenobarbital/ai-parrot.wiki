@@ -1,0 +1,203 @@
+# parrot.knowledge.bookstore.toolkit
+
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/bookstore/toolkit.py)
+
+BookstoreToolkit — the read-only agent surface of the library.
+
+Every public async method auto-becomes a ``bookstore_*`` tool via
+:class:`~parrot.tools.toolkit.AbstractToolkit`. The surface is
+deliberately small and funnel-shaped for research:
+
+1. ``bookstore_catalog_search`` — which book covers X? (cheap, no LLM)
+1b. ``bookstore_related_books`` / ``bookstore_communities`` — expand by
+    the book graph before opening anything (FEAT-533)
+2. ``bookstore_get_toc`` — orient inside the chosen book
+3. ``bookstore_search_book`` — targeted in-book hybrid search
+4. ``bookstore_read_section`` — read only the sections that matter
+
+Ingestion/removal is NOT exposed here — managing the library is the
+``bookstore`` CLI's job (indexing a book is a minutes-long LLM batch,
+the wrong shape for a stdio tool call, same reasoning that keeps
+``bookstore relate``/``export-wiki`` CLI-only).
+
+## Alias `AbstractToolkit`
+
+Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](ref:parrot.tools.toolkit).
+
+## Alias `Bookstore`
+
+Re-exported from [`parrot.knowledge.bookstore.library.Bookstore`](ref:parrot.knowledge.bookstore.library).
+
+## Class `BookstoreToolkit`
+
+Read-only tools over a :class:`~parrot.knowledge.bookstore.library.Bookstore`.
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `bookstore` | `Bookstore` |  | The composed library manager (catalogs + trees). |
+| `**kwargs` | `Any` | `{}` |  |
+
+### Method `BookstoreToolkit.catalog_search`
+
+Find which books cover a topic — ALWAYS start here.
+
+Lexical (FTS/BM25) search over the per-book catalog cards
+(title, authors, topics, summary, table of contents). Cheap —
+no LLM involved. Use the returned ``book_id`` values with
+``bookstore_get_toc`` / ``bookstore_search_book``.
+
+`catalog_search(query: str, top_k: int = 8) -> list[dict[str, Any]]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `query` | `str` |  | Topic or keywords to research (e.g. "index tuning"). |
+| `top_k` | `int` | `8` | Maximum books returned (clamped to 1-50). |
+
+Returns: `list[dict[str, Any]]` — Compact card dicts, best match first.
+
+### Method `BookstoreToolkit.list_books`
+
+List every book in the library (project + global scopes).
+
+`list_books() -> list[dict[str, Any]]`
+
+Returns: `list[dict[str, Any]]` — Compact card dicts, project scope winning id collisions.
+
+### Method `BookstoreToolkit.get_card`
+
+Full catalog card (ficha) for one book.
+
+Includes the rendered table-of-contents digest — useful to
+decide whether the book is worth opening.
+
+`get_card(book_id: str) -> dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `book_id` | `str` |  | Id from ``bookstore_catalog_search`` / ``bookstore_list_books``. |
+
+Returns: `dict[str, Any]`
+
+### Method `BookstoreToolkit.get_toc`
+
+Structured table of contents with node ids and page ranges.
+
+Each entry's ``node_id`` is the key for
+``bookstore_read_section``.
+
+`get_toc(book_id: str) -> dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `book_id` | `str` |  | The book to open. |
+
+Returns: `dict[str, Any]`
+
+### Method `BookstoreToolkit.search_book`
+
+Search inside ONE book's chapter tree.
+
+Hybrid BM25 + LLM tree-walk when a model is configured,
+BM25-only otherwise. Prefer this over reading sections blindly.
+
+`search_book(book_id: str, query: str, top_k: int = 8) -> list[dict[str, Any]]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `book_id` | `str` |  | The book to search. |
+| `query` | `str` |  | Natural-language question or keywords. |
+| `top_k` | `int` | `8` | Maximum sections returned (clamped to 1-50). |
+
+Returns: `list[dict[str, Any]]` — ``{node_id, title, summary, score, source}`` candidates.
+
+### Method `BookstoreToolkit.read_section`
+
+Read one section's full markdown content.
+
+Cite results as: *book title*, section title, pp. start-end.
+
+`read_section(book_id: str, node_id: str) -> dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `book_id` | `str` |  | The book. |
+| `node_id` | `str` |  | Section id from ``bookstore_get_toc`` or ``bookstore_search_book``. |
+
+Returns: `dict[str, Any]`
+
+### Method `BookstoreToolkit.related_books`
+
+Books related to ``book_id`` through the library graph.
+
+Use this right after ``bookstore_catalog_search`` on its best
+hit, before opening any book — it surfaces the author's other
+works, sibling works of the same tradition/era, or conceptually
+adjacent works an agent would otherwise only find by luck.
+SQL-only, no LLM call, no matter what.
+
+Each item carries ``rel`` (``same_author``, ``shares_topic``,
+``same_tradition``, ``same_genre``, ``same_era``,
+``same_language``, ``influenced_by``, ``responds_to``,
+``parallels``, ``contrasts_with``, ``same_community``),
+``origin`` (``deterministic`` | ``llm`` | ``community``) and,
+for LLM relations, ``confidence`` and a ``rationale``. **Cite
+the origin** when a relation drives a claim — e.g. "the library
+links these as parallels (LLM-inferred, 0.7)" vs "same author
+(deterministic)".
+
+`related_books(book_id: str, rel: Optional[str] = None, depth: int = 1, top_k: int = 10) -> list[dict[str, Any]]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `book_id` | `str` |  | Origin book id. |
+| `rel` | `Optional[str]` | `None` | Restrict to one relation kind. |
+| `depth` | `int` | `1` | Hops to walk from ``book_id`` (clamped to 1-2). |
+| `top_k` | `int` | `10` | Maximum results returned (clamped to 1-50). |
+
+Returns: `list[dict[str, Any]]`
+
+### Method `BookstoreToolkit.communities`
+
+List every detected community (thematic/author/tradition cluster).
+
+Use when a question is thematic or comparative ("what schools
+of thought does this library cover?") rather than about one
+book. Members here are compact briefs (``book_id``, ``title``)
+— use ``bookstore_get_community`` for the full row including
+inter-community relations. Run `bookstore relate --all`
+(CLI-only) first if this returns nothing.
+
+`communities() -> list[dict[str, Any]]`
+
+Returns: `list[dict[str, Any]]`
+
+### Method `BookstoreToolkit.get_community`
+
+Full detail for one community, including inter-community relations.
+
+`get_community(community_id: str) -> dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `community_id` | `str` |  | Id from ``bookstore_communities``. |
+
+Returns: `dict[str, Any]`
+
+### Method `BookstoreToolkit.search`
+
+Cross-book research search (catalog shortlist → tree search).
+
+Use for questions spanning the library ("which of my books
+discusses X and what do they say?"). Costs up to one LLM
+tree-walk per shortlisted book — keep ``max_books`` small.
+
+`search(query: str, book_ids: Optional[list[str]] = None, max_books: int = 3, expand_related: bool = False) -> dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `query` | `str` |  | Natural-language research question. |
+| `book_ids` | `Optional[list[str]]` | `None` | Restrict to these books; omit for an automatic catalog shortlist. |
+| `max_books` | `int` | `3` | Cap on books searched (clamped to 1-10). |
+| `expand_related` | `bool` | `False` | When ``True``, widen the shortlist with each shortlisted book's depth-1 related books before searching — still capped by ``max_books``, no extra LLM call. |
+
+Returns: `dict[str, Any]`

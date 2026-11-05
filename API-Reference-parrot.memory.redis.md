@@ -1,0 +1,292 @@
+# parrot.memory.redis
+
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/memory/redis.py)
+
+## Alias `ConversationHistory`
+
+Re-exported from [`parrot.memory.abstract.ConversationHistory`](ref:parrot.memory.abstract).
+
+## Alias `ConversationMemory`
+
+Re-exported from [`parrot.memory.abstract.ConversationMemory`](ref:parrot.memory.abstract).
+
+## Alias `ConversationTurn`
+
+Re-exported from [`parrot.memory.abstract.ConversationTurn`](ref:parrot.memory.abstract).
+
+## Alias `OmissionStore`
+
+Re-exported from [`parrot.memory.compaction.omission.OmissionStore`](ref:parrot.memory.compaction.omission).
+
+## Alias `REDIS_HISTORY_URL`
+
+Re-exported from [`parrot.conf.REDIS_HISTORY_URL`](ref:parrot.conf).
+
+## Class `RedisConversation`
+
+Redis-based conversation memory with proper encoding handling.
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `redis_url` | `str` | `None` | Redis connection URL; defaults to ``REDIS_HISTORY_URL``. |
+| `key_prefix` | `str` | `'conversation'` | Prefix for every history key this instance owns (e.g. ``"chat"`` for the ``ChatStorage`` cold tier). |
+| `use_hash_storage` | `bool` | `True` | Whether to use Redis hashes (recommended) or plain string keys. |
+| `token_counter` | `Optional[TokenCounter]` | `None` | Stage 0.5 counter override (see :class:`~parrot.memory.abstract.ConversationMemory`). |
+| `omission_store` | `Optional[OmissionStore]` | `None` | Omission-store override; defaults to a :class:`~parrot.memory.compaction.omission.RedisOmissionStore` sharing this instance's Redis client. |
+| `normalize` | `bool` | `True` | Disables Stage 0 for this instance when ``False``. |
+| `omission_ttl` | `Optional[int]` | `None` | Expiry (seconds) for the default omission store; ``None`` (default) means no expiry, independent of the (TTL-less) history keys. |
+| `history_ttl` | `Optional[int]` | `None` | Expiry (seconds) refreshed on every write to a history key, so an idle conversation expires. ``None`` (default) keeps history keys TTL-less. |
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `history_ttl` | `Optional[int]` |  |
+
+### Method `RedisConversation.create_history`
+
+Create a new conversation history.
+
+`create_history(user_id: str, session_id: str, metadata: Optional[Dict[str, Any]] = None, chatbot_id: Optional[str] = None) -> ConversationHistory`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `user_id` | `str` |  |  |
+| `session_id` | `str` |  |  |
+| `metadata` | `Optional[Dict[str, Any]]` | `None` |  |
+| `chatbot_id` | `Optional[str]` | `None` |  |
+
+Returns: `ConversationHistory`
+
+### Method `RedisConversation.get_history`
+
+Get a conversation history, re-keying a legacy record if needed.
+
+FEAT-524 unified the storage key to ``(chatbot, user, session)``.
+Histories written before that live under the un-segmented
+``conversation:{user}:{session}`` key, and these keys carry no TTL, so
+without a fallback every live conversation would silently restart the
+first time a bot asked for its history under the new key.
+
+When ``chatbot_id`` is given and the segmented key holds nothing, the
+legacy key is read once, copied under the segmented key and returned.
+The legacy record is deliberately **left in place** so a rollback still
+finds it. The copy is idempotent, so two concurrent first reads racing
+each other is benign — no locking (spec §7 "Re-key race").
+
+`get_history(user_id: str, session_id: str, chatbot_id: Optional[str] = None) -> Optional[ConversationHistory]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `user_id` | `str` |  | Owner of the conversation. |
+| `session_id` | `str` |  | Conversation session. |
+| `chatbot_id` | `Optional[str]` | `None` | Agent key segment. Falsy means "read the legacy key directly" — no re-key is attempted. |
+
+Returns: `Optional[ConversationHistory]` — The history, or ``None`` when neither key holds one.
+
+### Method `RedisConversation.update_history`
+
+Update a conversation history.
+
+`update_history(history: ConversationHistory) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `history` | `ConversationHistory` |  |  |
+
+### Method `RedisConversation.read_metadata`
+
+Read a conversation's whole ``metadata`` blob (FEAT-538).
+
+In hash mode this is a single targeted ``hget``, avoiding the
+FEAT-524 lazy legacy re-key that a full :meth:`get_history` may
+perform as a side effect.
+
+`read_metadata(user_id: str, session_id: str, chatbot_id: Optional[str] = None) -> Optional[Dict[str, Any]]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `user_id` | `str` |  | Owner of the conversation. |
+| `session_id` | `str` |  | Conversation session. |
+| `chatbot_id` | `Optional[str]` | `None` | Agent key segment. |
+
+Returns: `Optional[Dict[str, Any]]` — The metadata dict, or ``None`` when the conversation has none.
+
+### Method `RedisConversation.merge_metadata`
+
+Atomically compare-and-merge a conversation's ``metadata`` (FEAT-538).
+
+``metadata`` is shared by writers that know nothing about each
+other: the compaction layer owns ``metadata["compaction"]`` and
+task memory owns ``metadata["task_memory"]``. The previous
+read-modify-write lost whichever update landed second.
+
+A task-scoped lock cannot fix that, because **the other writer
+would not take it**. So this uses Redis' own
+``WATCH``/``MULTI``/``EXEC``: the transaction aborts if *anyone*
+touches the key in between, and ``mutate`` is re-run against the
+freshly read value. Correctness therefore does not depend on every
+writer cooperating — only on them going through Redis.
+
+``mutate`` must be a **pure** function of the metadata it is
+given: it may be called several times, and it must merge into the
+dict it receives rather than into one captured earlier.
+
+`merge_metadata(user_id: str, session_id: str, chatbot_id: Optional[str] = None, *, mutate: Callable[[Dict[str, Any]], Dict[str, Any]], ttl: Optional[int] = None, max_attempts: int = _MERGE_MAX_ATTEMPTS) -> Dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `user_id` | `str` |  | Owner of the conversation. |
+| `session_id` | `str` |  | Conversation session. |
+| `chatbot_id` | `Optional[str]` | `None` | Agent key segment. |
+| `mutate` | `Callable[[Dict[str, Any]], Dict[str, Any]]` |  | Pure function from current metadata to new metadata. |
+| `ttl` | `Optional[int]` | `None` | Optional expiry in seconds applied to the conversation key. Task-memory mode requires an explicit finite hot-key retention when the underlying history has no TTL. |
+| `max_attempts` | `int` | `_MERGE_MAX_ATTEMPTS` | Bound on compare-and-swap retries. |
+
+Returns: `Dict[str, Any]` — The metadata that was written.
+
+Raises:
+
+- `RuntimeError` — If the merge still conflicts after
+``max_attempts``. Callers that must not fail a user
+action should treat this as a degraded cache write, not
+as a lost record.
+
+### Method `RedisConversation.clear_history`
+
+Clear a conversation history.
+
+`clear_history(user_id: str, session_id: str, chatbot_id: Optional[str] = None) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `user_id` | `str` |  |  |
+| `session_id` | `str` |  |  |
+| `chatbot_id` | `Optional[str]` | `None` |  |
+
+### Method `RedisConversation.list_sessions`
+
+List all session IDs for a user.
+
+`list_sessions(user_id: str, chatbot_id: Optional[str] = None) -> List[str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `user_id` | `str` |  |  |
+| `chatbot_id` | `Optional[str]` | `None` |  |
+
+Returns: `List[str]`
+
+### Method `RedisConversation.delete_history`
+
+Delete a conversation history entirely.
+
+`delete_history(user_id: str, session_id: str, chatbot_id: Optional[str] = None) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `user_id` | `str` |  |  |
+| `session_id` | `str` |  |  |
+| `chatbot_id` | `Optional[str]` | `None` |  |
+
+Returns: `bool`
+
+### Method `RedisConversation.close`
+
+Close the Redis connection.
+
+`close()`
+
+### Method `RedisConversation.ping`
+
+Test Redis connection.
+
+`ping() -> bool`
+
+Returns: `bool`
+
+### Method `RedisConversation.get_raw_data`
+
+Get raw data from Redis for debugging.
+
+`get_raw_data(user_id: str, session_id: str, chatbot_id: Optional[str] = None) -> Optional[Dict]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `user_id` | `str` |  |  |
+| `session_id` | `str` |  |  |
+| `chatbot_id` | `Optional[str]` | `None` |  |
+
+Returns: `Optional[Dict]`
+
+### Method `RedisConversation.debug_conversation`
+
+Debug method to inspect conversation data.
+
+`debug_conversation(user_id: str, session_id: str, chatbot_id: Optional[str] = None) -> Dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `user_id` | `str` |  |  |
+| `session_id` | `str` |  |  |
+| `chatbot_id` | `Optional[str]` | `None` |  |
+
+Returns: `Dict[str, Any]`
+
+### Method `RedisConversation.list_sessions_by_chatbot`
+
+List all sessions for a specific chatbot.
+
+`list_sessions_by_chatbot(chatbot_id: str, user_id: Optional[str] = None) -> List[str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `chatbot_id` | `str` |  | The chatbot identifier |
+| `user_id` | `Optional[str]` | `None` | Optional user filter |
+
+Returns: `List[str]` — List of session IDs
+
+### Method `RedisConversation.get_chatbot_stats`
+
+Get statistics for a specific chatbot.
+
+`get_chatbot_stats(chatbot_id: str) -> Dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `chatbot_id` | `str` |  |  |
+
+Returns: `Dict[str, Any]` — Dictionary with conversation counts, active users, etc.
+
+### Method `RedisConversation.delete_all_chatbot_conversations`
+
+Delete all conversations for a chatbot.
+
+`delete_all_chatbot_conversations(chatbot_id: str, user_id: Optional[str] = None) -> int`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `chatbot_id` | `str` |  | The chatbot identifier |
+| `user_id` | `Optional[str]` | `None` | Optional user filter |
+
+Returns: `int` — Number of conversations deleted
+
+### Method `RedisConversation.get_chatbot_users`
+
+Get all users who have interacted with a chatbot.
+
+`get_chatbot_users(chatbot_id: str) -> List[str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `chatbot_id` | `str` |  |  |
+
+Returns: `List[str]`
+
+## Alias `RedisOmissionStore`
+
+Re-exported from [`parrot.memory.compaction.omission.RedisOmissionStore`](ref:parrot.memory.compaction.omission).
+
+## Alias `TokenCounter`
+
+Re-exported from [`parrot.memory.compaction.tokens.TokenCounter`](ref:parrot.memory.compaction.tokens).

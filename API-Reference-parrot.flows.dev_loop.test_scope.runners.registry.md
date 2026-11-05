@@ -1,0 +1,131 @@
+# parrot.flows.dev_loop.test_scope.runners.registry
+
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/runners/registry.py)
+
+Runner registry: built-ins merged with `.parrot/test_runners.toml` (FEAT-709 M1). Stdlib only.
+
+## Attribute `BUILTIN_MODULES`
+
+Type: `Mapping[str, str]`
+
+## Attribute `CONFIG_PATH`
+
+Type: `str`
+
+## Alias `DEFAULT_TIMEOUTS`
+
+Re-exported from [`parrot.flows.dev_loop.test_scope.runners.base.DEFAULT_TIMEOUTS`](ref:parrot.flows.dev_loop.test_scope.runners.base).
+
+## Alias `RunnerAdapter`
+
+Re-exported from [`parrot.flows.dev_loop.test_scope.runners.base.RunnerAdapter`](ref:parrot.flows.dev_loop.test_scope.runners.base).
+
+## Class `RunnerRegistry`
+
+Resolve adapters by kind or argv; carries per-kind settings.
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `adapters` | `Mapping[str, RunnerAdapter]` |  |  |
+| `settings` | `Mapping[str, Mapping[str, str]]` |  |  |
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `binaries` | `tuple[str, ...]` | Return sorted executable names for every currently loadable adapter. |
+
+### Method `RunnerRegistry.adapter_for_kind`
+
+Return the adapter for ``kind`` or raise KeyError listing known kinds.
+
+`adapter_for_kind(kind: str) -> RunnerAdapter`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `kind` | `str` |  |  |
+
+Returns: `RunnerAdapter`
+
+### Method `RunnerRegistry.normalize`
+
+Strip env assignments and launcher chains (``uv run``, ``python -m``, ``pnpm``/``npm``/``yarn``/``npx``).
+
+Adapters match and parse the *normalized* argv, so callers that go on to ask an adapter for
+``operands``/``is_broad`` must pass this result, not the raw declared command. Idempotent.
+
+`normalize(argv: Sequence[str]) -> list[str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `argv` | `Sequence[str]` |  |  |
+
+Returns: `list[str]`
+
+### Method `RunnerRegistry.adapter_for_argv`
+
+Normalise the launcher chain, then return its first matching adapter.
+
+`adapter_for_argv(argv: Sequence[str]) -> RunnerAdapter | None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `argv` | `Sequence[str]` |  |  |
+
+Returns: `RunnerAdapter | None`
+
+### Method `RunnerRegistry.settings_for`
+
+Return a copy of the configured settings for ``kind``.
+
+`settings_for(kind: str) -> Mapping[str, str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `kind` | `str` |  |  |
+
+Returns: `Mapping[str, str]`
+
+### Method `RunnerRegistry.tiers_for`
+
+Return configured eligible tiers, rejecting tiers outside adapter support.
+
+`tiers_for(kind: str) -> frozenset[str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `kind` | `str` |  |  |
+
+Returns: `frozenset[str]`
+
+### Method `RunnerRegistry.timeout_for`
+
+Return the configured or built-in timeout in seconds.
+
+`timeout_for(kind: str) -> int`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `kind` | `str` |  |  |
+
+Returns: `int`
+
+## Alias `TIERS`
+
+Re-exported from [`parrot.flows.dev_loop.test_scope.policy.TIERS`](ref:parrot.flows.dev_loop.test_scope.policy).
+
+## Function `load_registry`
+
+Load TOML settings and extensions, failing closed for every invalid input.
+
+`load_registry(worktree: Path) -> RunnerRegistry`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `worktree` | `Path` |  |  |
+
+Returns: `RunnerRegistry`
+
+## Alias `normalize_launcher_argv`
+
+Re-exported from [`parrot.flows.dev_loop.test_scope.runners.base.normalize_launcher_argv`](ref:parrot.flows.dev_loop.test_scope.runners.base).

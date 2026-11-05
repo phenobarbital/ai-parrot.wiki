@@ -1,0 +1,192 @@
+# parrot.flows.dev_loop.sdd_coder.telemetry
+
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/telemetry.py)
+
+Durable per-attempt token telemetry for sdd-coder (FEAT-554).
+
+Two append-only JSONL line kinds per attempt, joined on `attempt_uid`:
+an `attempt` row written when the attempt returns, and one or more `outcome`
+rows written as the attempt's fate is decided. Rows carry counters, ids and
+timings ONLY — never prompt text, tool arguments or exception messages
+(spec §10 R5).
+
+## Alias `AttemptRecord`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.AttemptRecord`](ref:parrot.flows.dev_loop.sdd_coder.models).
+
+## Class `AttemptUsageRow`
+
+The `attempt` JSONL line. See spec §2 Data Models for the field list.
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `kind` | `Literal['attempt']` | `'attempt'` |  |
+| `ts` | `str` |  |  |
+| `attempt_uid` | `str` |  |  |
+| `job_id` | `str` |  |  |
+| `feature_id` | `str` |  |  |
+| `task_id` | `str` |  |  |
+| `attempt` | `int` |  |  |
+| `seat_label` | `str` |  |  |
+| `backend` | `str` |  |  |
+| `configured_model` | `str` |  |  |
+| `resolved_model` | `str` |  |  |
+| `duration_s` | `float` | `0.0` |  |
+| `turns` | `int` | `0` |  |
+| `terminal` | `str` |  |  |
+| `error_class` | `str` |  |  |
+| `declared_files` | `Optional[int]` | `None` |  |
+| `declared_files_known` | `bool` | `False` |  |
+| `provider_input_tokens` | `Optional[int]` | `None` |  |
+| `provider_output_tokens` | `Optional[int]` | `None` |  |
+| `ledger_input_tokens` | `Optional[int]` | `None` |  |
+| `ledger_output_tokens` | `Optional[int]` | `None` |  |
+| `ledger_settled_estimate_input_tokens` | `Optional[int]` | `None` |  |
+| `ledger_released_estimate_tokens` | `Optional[int]` | `None` |  |
+| `ledger_uncertain_tokens` | `Optional[int]` | `None` |  |
+| `ledger_overrun_tokens` | `Optional[int]` | `None` |  |
+| `ledger_counting_methods` | `List[str]` |  |  |
+| `ledger_accounting_complete` | `Optional[bool]` | `None` |  |
+| `enforcement` | `str` |  |  |
+| `turns_with_unknown_usage` | `int` | `0` |  |
+| `calibration_eligible` | `bool` | `False` |  |
+| `turn_series` | `List[Tuple[int, Optional[int], Optional[int]]]` |  |  |
+| `execution_id` | `str` |  | FEAT-559: the execution this attempt ran under. Empty for historical records. |
+
+## Class `CoderTelemetrySink`
+
+One append-only JSONL file per feature under a validated root.
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `root` | `str \| Path` |  |  |
+| `enabled` | `bool` | `True` |  |
+
+### Method `CoderTelemetrySink.write_attempt`
+
+Append one `attempt` row. Never raises.
+
+`write_attempt(row: AttemptUsageRow) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `row` | `AttemptUsageRow` |  |  |
+
+### Method `CoderTelemetrySink.write_outcome`
+
+Append one `outcome` row. Never raises.
+
+`write_outcome(row: OutcomeRow) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `row` | `OutcomeRow` |  |  |
+
+## Attribute `MAX_LINE_BYTES`
+
+Upper bound for one serialized row, checked at write time.
+
+Measured worst case with every string field at `max_length` and a full
+101-turn series: ~3.6 KB (probe, 2026-09-12 —
+artifacts/logs/feat554-row-size-probe-20260912.md). NOT a PIPE_BUF
+requirement: 4096 governs pipes, not regular files, and POSIX makes an
+`O_APPEND` write to a regular file atomic against other appenders at any
+size. The budget keeps each row one bounded syscall and fails loudly if a
+row ever grows unexpectedly.
+
+Type: `int`
+
+## Class `OutcomeRow`
+
+The `outcome` JSONL line. Several per `attempt_uid` are expected.
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `kind` | `Literal['outcome']` | `'outcome'` |  |
+| `ts` | `str` |  |  |
+| `attempt_uid` | `str` |  |  |
+| `job_id` | `str` |  |  |
+| `feature_id` | `str` |  |  |
+| `task_id` | `str` |  |  |
+| `attempt` | `int` |  |  |
+| `event_seq` | `int` |  |  |
+| `outcome` | `str` |  |  |
+| `conflict_file_count` | `int` | `0` |  |
+| `unexpected_file_count` | `int` | `0` |  |
+| `execution_id` | `str` |  | FEAT-559: the execution this outcome belongs to. Empty for historical records. |
+
+## Alias `UsageRecord`
+
+Re-exported from [`parrot.observability.recorders.models.UsageRecord`](ref:parrot.observability.recorders.models).
+
+## Function `build_attempt_row`
+
+Project an AttemptRecord onto a row by EXPLICIT ALLOWLIST.
+
+`task_id` is a required parameter, not sourced from `record` — unlike
+`feature_id`/`job_id`, `AttemptRecord` has no `task_id` field, and
+`AttemptUsageRow.task_id` is a required (non-defaulted) key field used
+for per-task correlation in the analysis. The caller (the engine, which
+always has the owning `PlannedTask` in scope) must supply it explicitly.
+
+Never a `model_dump()`: `AttemptRecord.error` holds the full exception
+string (verified: engine.py:583) and a field added to that model later must
+not leak into the dataset by default (spec §10 R5, AC-7). Only
+`error_class` crosses over.
+
+Sets `calibration_eligible` = ledger accounting complete AND no turn
+reported unknown usage — the one place that rule lives.
+
+`build_attempt_row(record: AttemptRecord, *, feature_id: str, job_id: str, task_id: str, declared_files: Optional[int], spec_rows: 'Optional[List[UsageRecord]]' = None) -> AttemptUsageRow`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `record` | `AttemptRecord` |  |  |
+| `feature_id` | `str` |  |  |
+| `job_id` | `str` |  |  |
+| `task_id` | `str` |  |  |
+| `declared_files` | `Optional[int]` |  |  |
+| `spec_rows` | `'Optional[List[UsageRecord]]'` | `None` |  |
+
+Returns: `AttemptUsageRow`
+
+## Function `feature_file_name`
+
+Return `<feature_id>.jsonl`, or raise ValueError on an unsafe id.
+
+`feature_id` comes from a per-spec index header with no filename validator,
+so it is untrusted input to a path join (design research S6).
+
+`feature_file_name(feature_id: str) -> str`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `feature_id` | `str` |  |  |
+
+Returns: `str`
+
+## Attribute `logger`
+
+## Function `resolve_durable_root`
+
+Resolve and validate the telemetry root, or raise ValueError.
+
+An explicit absolute *configured* path wins. Otherwise the main checkout is
+derived from `git rev-parse --path-format=absolute --git-common-dir`, which
+points at the MAIN repository's `.git` even when called inside a linked
+worktree. A root that resolves under *worktree_base_path* is REFUSED: the
+dataset must outlive `git worktree remove`, and `conf.BASE_DIR` cannot be
+trusted to avoid it (spec §10 R7).
+
+`resolve_durable_root(configured: Optional[str], *, worktree_base_path: str) -> Path`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `configured` | `Optional[str]` |  |  |
+| `worktree_base_path` | `str` |  |  |
+
+Returns: `Path`

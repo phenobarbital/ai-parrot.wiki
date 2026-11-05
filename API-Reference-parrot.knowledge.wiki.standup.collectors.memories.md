@@ -1,0 +1,25 @@
+# parrot.knowledge.wiki.standup.collectors.memories
+
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/standup/collectors/memories.py)
+
+Collect memories items without making missing sources fatal.
+
+## Alias `BriefItem`
+
+Re-exported from [`parrot.knowledge.wiki.standup.models.BriefItem`](ref:parrot.knowledge.wiki.standup.models).
+
+## Alias `CollectContext`
+
+Re-exported from [`parrot.knowledge.wiki.standup.collectors.CollectContext`](ref:parrot.knowledge.wiki.standup.collectors).
+
+## Function `collect`
+
+Return normalized items and append source failures to ctx.diagnostics.
+
+`collect(ctx: CollectContext) -> list[BriefItem]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `ctx` | `CollectContext` |  |  |
+
+Returns: `list[BriefItem]`

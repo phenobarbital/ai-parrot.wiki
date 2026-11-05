@@ -1,0 +1,11 @@
+# parrot.integrations.core.auth.notifiers
+
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/core/auth/notifiers.py)
+
+ChannelNotifier adapters for Jira connection events (FEAT-773 M8).
+
+## Alias `ConnectionEvent`
+
+Re-exported from [`parrot.auth.oauth2.events.ConnectionEvent`](ref:parrot.auth.oauth2.events).
+
+## Attribute `logger`

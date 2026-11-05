@@ -1,0 +1,10 @@
+{
+  "skipped_modules": [],
+  "adrs": 9,
+  "authored": 285,
+  "collisions": [],
+  "commit": "3030a51793ca7ef8c7023d9e74d778509774fcd4",
+  "dangling": [],
+  "generated": 3078,
+  "release": "2.1.0"
+}

@@ -1,0 +1,276 @@
+# parrot.clients.groq.client
+
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-groq/src/parrot/clients/groq/client.py)
+
+## Alias `AIMessage`
+
+Re-exported from [`parrot.models.AIMessage`](ref:parrot.models).
+
+## Alias `AIMessageFactory`
+
+Re-exported from [`parrot.models.AIMessageFactory`](ref:parrot.models).
+
+## Alias `CompletionUsage`
+
+Re-exported from [`parrot.models.CompletionUsage`](ref:parrot.models).
+
+## Class `GroqClient`
+
+Client for interacting with Groq's API.
+
+FEAT-438 (TASK-2303): rebased onto ``OpenAIBaseClient`` — the
+OpenAI-compatible wire protocol with none of OpenAI-the-provider's
+defaults — while keeping Groq's native ``groq.AsyncGroq`` SDK behind
+``get_client()`` (the ``AsyncOpenAI`` swap was explicitly rejected at
+spec time; ``AsyncGroq`` mirrors the OpenAI SDK's
+``chat.completions.create`` surface closely enough that the shared
+``_chat_completion`` funnel seam drives it directly — this class
+overrides it only to force ``.create()`` unconditionally, since
+``AsyncGroq`` offers no ``.parse()`` guarantee).
+
+``tool_format`` MUST be declared explicitly as ``ToolFormat.GROQ``
+here: ``OpenAIBaseClient`` declares ``ToolFormat.OPENAI``, and an
+explicit ``tool_format`` attribute wins over the ``client_type`` map
+in ``AbstractClient._resolve_tool_format()`` (base.py:1392) — without
+this override, Groq would silently inherit OPENAI's tool format and
+start sending ``"strict": true``, which Groq rejects.
+
+Note: Groq has a limitation where structured output (JSON mode) cannot be
+combined with tool calling in the same request. When both are requested,
+this client handles tools first, then makes a separate request for
+structured output formatting.
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `api_key` | `str` | `None` |  |
+| `base_url` | `str` | `'https://api.groq.com/openai/v1'` |  |
+| `**kwargs` |  | `{}` |  |
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `client_type` | `str` |  |
+| `client_name` | `str` |  |
+| `provider_keys` | `tuple[str, ...]` |  |
+| `models` | `type[Enum]` |  |
+| `tool_format` | `ToolFormat` |  |
+| `model` | `str` |  |
+
+### Method `GroqClient.get_client`
+
+Initialize the Groq client.
+
+NOTE (spec §7 known quirk, preserved verbatim): ``self.base_url``
+is stored but deliberately NOT passed to ``AsyncGroq`` — the
+official SDK resolves its own endpoint. Do not "fix" this.
+
+`get_client() -> 'AsyncGroq'`
+
+Returns: `'AsyncGroq'`
+
+### Method `GroqClient.ask`
+
+Ask Groq a question with optional conversation memory.
+
+`ask(prompt: str, model: str = GroqModel.LLAMA_3_3_70B_VERSATILE, max_tokens: Optional[int] = None, temperature: float = 0.1, top_p: float = 0.9, files: Optional[List[Union[str, Path]]] = None, system_prompt: Optional[str] = None, history: Optional[Sequence[HistoryMessage]] = None, structured_output: Union[type, StructuredOutputConfig, None] = None, tools: Optional[List[dict]] = None, use_tools: Optional[bool] = None, use_code_interpreter: Optional[bool] = None) -> AIMessage`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `prompt` | `str` |  |  |
+| `model` | `str` | `GroqModel.LLAMA_3_3_70B_VERSATILE` |  |
+| `max_tokens` | `Optional[int]` | `None` |  |
+| `temperature` | `float` | `0.1` |  |
+| `top_p` | `float` | `0.9` |  |
+| `files` | `Optional[List[Union[str, Path]]]` | `None` |  |
+| `system_prompt` | `Optional[str]` | `None` |  |
+| `history` | `Optional[Sequence[HistoryMessage]]` | `None` |  |
+| `structured_output` | `Union[type, StructuredOutputConfig, None]` | `None` |  |
+| `tools` | `Optional[List[dict]]` | `None` |  |
+| `use_tools` | `Optional[bool]` | `None` |  |
+| `use_code_interpreter` | `Optional[bool]` | `None` |  |
+
+Returns: `AIMessage`
+
+### Method `GroqClient.ask_stream`
+
+Stream Groq's response with optional conversation memory.
+
+Yields successive string chunks followed by a final
+:class:`~parrot.models.responses.AIMessage` with metadata.
+
+`ask_stream(prompt: str, model: str = GroqModel.LLAMA_3_3_70B_VERSATILE, max_tokens: Optional[int] = None, temperature: float = 0.1, top_p: float = 0.9, files: Optional[List[Union[str, Path]]] = None, system_prompt: Optional[str] = None, history: Optional[Sequence[HistoryMessage]] = None, tools: Optional[List[dict]] = None, deep_research: bool = False, agent_config: Optional[dict] = None, lazy_loading: bool = False) -> AsyncIterator[Union[str, AIMessage]]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `prompt` | `str` |  |  |
+| `model` | `str` | `GroqModel.LLAMA_3_3_70B_VERSATILE` |  |
+| `max_tokens` | `Optional[int]` | `None` |  |
+| `temperature` | `float` | `0.1` |  |
+| `top_p` | `float` | `0.9` |  |
+| `files` | `Optional[List[Union[str, Path]]]` | `None` |  |
+| `system_prompt` | `Optional[str]` | `None` |  |
+| `history` | `Optional[Sequence[HistoryMessage]]` | `None` |  |
+| `tools` | `Optional[List[dict]]` | `None` |  |
+| `deep_research` | `bool` | `False` |  |
+| `agent_config` | `Optional[dict]` | `None` |  |
+| `lazy_loading` | `bool` | `False` |  |
+
+Returns: `AsyncIterator[Union[str, AIMessage]]`
+
+### Method `GroqClient.resume`
+
+Resume a suspended model execution after HandoffTool pause.
+
+`resume(session_id: str, user_input: str, state: dict) -> AIMessage`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `session_id` | `str` |  | The session ID. |
+| `user_input` | `str` |  | The user's input to inject as tool result. |
+| `state` | `dict` |  | The suspended state containing messages and tool_call_id. |
+
+Returns: `AIMessage` — The response from the LLM.
+
+### Method `GroqClient.summarize_text`
+
+Summarize the given text using Groq API.
+
+`summarize_text(text: str, model: str = GroqModel.LLAMA_3_3_70B_VERSATILE, max_tokens: Optional[int] = None, temperature: float = 0.1, system_prompt: Optional[str] = None, top_p: float = 0.9, user_id: Optional[str] = None, session_id: Optional[str] = None) -> AIMessage`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `text` | `str` |  | The text to be summarized. |
+| `model` | `str` | `GroqModel.LLAMA_3_3_70B_VERSATILE` | The Groq model to use. |
+| `max_tokens` | `Optional[int]` | `None` | Maximum tokens for the response. ``None`` (the default) resolves via ``_resolve_max_tokens()`` — the per-instance ``max_tokens``, then ``_default_max_tokens`` (4095 for Groq). |
+| `temperature` | `float` | `0.1` | Sampling temperature. |
+| `system_prompt` | `Optional[str]` | `None` |  |
+| `top_p` | `float` | `0.9` | Top-p sampling. |
+| `user_id` | `Optional[str]` | `None` |  |
+| `session_id` | `Optional[str]` | `None` |  |
+
+Returns: `AIMessage` — The summarized text.
+
+### Method `GroqClient.analyze_sentiment`
+
+Analyze the sentiment of a given text.
+
+`analyze_sentiment(text: str, model: Union[GroqModel, str] = GroqModel.KIMI_K2_INSTRUCT, temperature: Optional[float] = 0.1, max_tokens: Optional[int] = None, top_p: float = 0.9, user_id: Optional[str] = None, session_id: Optional[str] = None, use_structured: bool = False) -> AIMessage`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `text` | `str` |  | The text content to analyze. |
+| `model` | `Union[GroqModel, str]` | `GroqModel.KIMI_K2_INSTRUCT` | The model to use. |
+| `temperature` | `Optional[float]` | `0.1` | Sampling temperature for response generation. |
+| `max_tokens` | `Optional[int]` | `None` |  |
+| `top_p` | `float` | `0.9` |  |
+| `user_id` | `Optional[str]` | `None` | Optional user identifier for tracking. |
+| `session_id` | `Optional[str]` | `None` | Optional session identifier for tracking. |
+| `use_structured` | `bool` | `False` |  |
+
+Returns: `AIMessage`
+
+### Method `GroqClient.analyze_product_review`
+
+Analyze a product review and extract structured information.
+
+`analyze_product_review(review_text: str, product_id: str, product_name: str, model: Union[GroqModel, str] = GroqModel.KIMI_K2_INSTRUCT, temperature: Optional[float] = 0.1, max_tokens: Optional[int] = None, top_p: float = 0.9, user_id: Optional[str] = None, session_id: Optional[str] = None) -> AIMessage`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `review_text` | `str` |  | The product review text to analyze. |
+| `product_id` | `str` |  | Unique identifier for the product. |
+| `product_name` | `str` |  | Name of the product being reviewed. |
+| `model` | `Union[GroqModel, str]` | `GroqModel.KIMI_K2_INSTRUCT` | The model to use. |
+| `temperature` | `Optional[float]` | `0.1` | Sampling temperature for response generation. |
+| `max_tokens` | `Optional[int]` | `None` | Maximum tokens in response. ``None`` (the default) resolves via ``_resolve_max_tokens()`` — the per-instance ``max_tokens``, then ``_default_max_tokens`` (4095 for Groq). |
+| `top_p` | `float` | `0.9` | Top-p sampling parameter. |
+| `user_id` | `Optional[str]` | `None` | Optional user identifier for tracking. |
+| `session_id` | `Optional[str]` | `None` | Optional session identifier for tracking. |
+
+Returns: `AIMessage`
+
+### Method `GroqClient.invoke`
+
+Lightweight stateless invocation for GroqClient.
+
+Uses JSON mode with ``_fix_schema_for_groq()`` normalization for
+structured output.  Groq cannot combine JSON mode with tool calling,
+so a two-call strategy is used when both are requested:
+
+1. First call: tools enabled, no JSON mode — gets tool results.
+2. Second call: raw result as input, JSON mode + schema — parses into schema.
+
+`invoke(prompt: str, *, output_type: Optional[type] = None, structured_output: Optional[StructuredOutputConfig] = None, model: Optional[str] = None, system_prompt: Optional[str] = None, max_tokens: Optional[int] = None, temperature: float = 0.0, use_tools: bool = False, tools: Optional[list] = None) -> InvokeResult`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `prompt` | `str` |  | User prompt. |
+| `output_type` | `Optional[type]` | `None` | Pydantic model or dataclass to parse the response into. |
+| `structured_output` | `Optional[StructuredOutputConfig]` | `None` | Full :class:`StructuredOutputConfig`; takes precedence over ``output_type``. |
+| `model` | `Optional[str]` | `None` | Model override. Falls back to an explicitly selected ``self.model``, then ``_lightweight_model`` (``kimi-k2-instruct``). |
+| `system_prompt` | `Optional[str]` | `None` | System prompt override. |
+| `max_tokens` | `Optional[int]` | `None` | Maximum completion tokens. |
+| `temperature` | `float` | `0.0` | Sampling temperature. |
+| `use_tools` | `bool` | `False` | Whether to inject registered tools. |
+| `tools` | `Optional[list]` | `None` | Additional tool definitions. |
+
+Returns: `InvokeResult` — class:`InvokeResult` with parsed output.
+
+Raises:
+
+- `` — class:`InvokeError`: On provider errors.
+
+## Alias `GroqModel`
+
+Re-exported from [`parrot.clients.groq.models.GroqModel`](ref:parrot.clients.groq.models).
+
+## Alias `HistoryMessage`
+
+Re-exported from [`parrot.memory.render.HistoryMessage`](ref:parrot.memory.render).
+
+## Alias `InvokeError`
+
+Re-exported from [`parrot.exceptions.InvokeError`](ref:parrot.exceptions).
+
+## Alias `InvokeResult`
+
+Re-exported from [`parrot.models.responses.InvokeResult`](ref:parrot.models.responses).
+
+## Alias `OpenAIBaseClient`
+
+Re-exported from [`parrot.clients.openai_base.OpenAIBaseClient`](ref:parrot.clients.openai_base).
+
+## Alias `OutputFormat`
+
+Re-exported from [`parrot.models.OutputFormat`](ref:parrot.models).
+
+## Alias `ProductReview`
+
+Re-exported from [`parrot.models.outputs.ProductReview`](ref:parrot.models.outputs).
+
+## Attribute `STRUCTURED_OUTPUT_COMPATIBLE_MODELS`
+
+## Alias `SentimentAnalysis`
+
+Re-exported from [`parrot.models.outputs.SentimentAnalysis`](ref:parrot.models.outputs).
+
+## Alias `StructuredOutputConfig`
+
+Re-exported from [`parrot.models.StructuredOutputConfig`](ref:parrot.models).
+
+## Alias `ToolCall`
+
+Re-exported from [`parrot.models.ToolCall`](ref:parrot.models).
+
+## Alias `ToolFormat`
+
+Re-exported from [`parrot.tools.manager.ToolFormat`](ref:parrot.tools.manager).
+
+## Alias `current_session_id`
+
+Re-exported from [`parrot.observability.context.current_session_id`](ref:parrot.observability.context).
+
+## Alias `current_user_id`
+
+Re-exported from [`parrot.observability.context.current_user_id`](ref:parrot.observability.context).

@@ -1,0 +1,7 @@
+# parrot_tools.troc
+
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/troc/__init__.py)
+
+## Alias `TROCOperationsToolkit`
+
+Re-exported from [`parrot_tools.troc.tool.TROCOperationsToolkit`](ref:parrot_tools.troc.tool).

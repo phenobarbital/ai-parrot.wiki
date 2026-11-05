@@ -1,0 +1,53 @@
+# parrot.squawk.server.render
+
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-squawk/src/parrot/squawk/server/render.py)
+
+The only human-readable view of Squawk traffic (D2): ledger entries and stored bus envelopes.
+
+## Alias `BusPayloadSerializer`
+
+Re-exported from [`parrot.interagent.BusPayloadSerializer`](ref:parrot.interagent).
+
+## Alias `CallMessage`
+
+Re-exported from [`parrot.interagent.CallMessage`](ref:parrot.interagent).
+
+## Alias `CancelMessage`
+
+Re-exported from [`parrot.interagent.CancelMessage`](ref:parrot.interagent).
+
+## Alias `ProgressMessage`
+
+Re-exported from [`parrot.interagent.ProgressMessage`](ref:parrot.interagent).
+
+## Alias `ResultMessage`
+
+Re-exported from [`parrot.interagent.ResultMessage`](ref:parrot.interagent).
+
+## Alias `ServedLedgerEntry`
+
+Re-exported from [`parrot.interagent.ServedLedgerEntry`](ref:parrot.interagent).
+
+## Function `render_entry`
+
+One line per field group; never payloads.
+
+`render_entry(e: ServedLedgerEntry) -> str`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `e` | `ServedLedgerEntry` |  |  |
+
+Returns: `str`
+
+## Function `render_envelope`
+
+Decode a bus payload (BusPayloadSerializer) and pretty-print it; bytes fields become digests.
+
+`render_envelope(payload: dict[str, Any]) -> str`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `payload` | `dict[str, Any]` |  |  |
+
+Returns: `str`

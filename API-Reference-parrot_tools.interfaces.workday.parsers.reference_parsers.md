@@ -1,0 +1,31 @@
+# parrot_tools.interfaces.workday.parsers.reference_parsers
+
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/parsers/reference_parsers.py)
+
+Parsers for Workday Get_References (Integrations service) responses.
+
+## Function `parse_reference_data`
+
+Parse one ``Reference_ID`` element from a Get_References response.
+
+The Workday payload looks like::
+
+    <wd:Reference_ID wd:Descriptor="Time Calculation Tag">
+      <wd:Reference_ID_Reference>
+        <wd:ID wd:type="WID">…</wd:ID>
+        <wd:ID wd:type="Time_Calculation_Tag_ID">CAN_Statutory_Holiday</wd:ID>
+      </wd:Reference_ID_Reference>
+      <wd:Reference_ID_Data>
+        <wd:ID>CAN_Statutory_Holiday</wd:ID>
+        <wd:Reference_ID_Type>Time_Calculation_Tag_ID</wd:Reference_ID_Type>
+        <wd:Referenced_Object_Descriptor>CAN Statutory Holiday</wd:Referenced_Object_Descriptor>
+      </wd:Reference_ID_Data>
+    </wd:Reference_ID>
+
+`parse_reference_data(reference: Dict[str, Any]) -> Dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `reference` | `Dict[str, Any]` |  |  |
+
+Returns: `Dict[str, Any]`
