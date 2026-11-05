@@ -1,6 +1,6 @@
 # parrot.integrations.manager
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/manager.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/manager.py)
 
 Integration Bot Manager.
 
@@ -9,41 +9,41 @@ Loads configuration from {ENV_DIR}/integrations_bots.yaml (or telegram_bots.yaml
 
 ## Alias `A2AAgentConfig`
 
-Re-exported from [`parrot.integrations.models.A2AAgentConfig`](ref:parrot.integrations.models).
+Re-exported from [`parrot.integrations.models.A2AAgentConfig`](API-Reference-parrot.integrations.models).
 
 ## Alias `AGENTS_DIR`
 
-Re-exported from [`parrot.conf.AGENTS_DIR`](ref:parrot.conf).
+Re-exported from [`parrot.conf.AGENTS_DIR`](API-Reference-parrot.conf).
 
 ## Alias `AbstractBot`
 
-Re-exported from [`parrot.bots.abstract.AbstractBot`](ref:parrot.bots.abstract).
+Re-exported from [`parrot.bots.abstract.AbstractBot`](API-Reference-parrot.bots.abstract).
 
 ## Alias `AuditLedger`
 
-Re-exported from [`parrot.security.audit_ledger.AuditLedger`](ref:parrot.security.audit_ledger).
+Re-exported from [`parrot.security.audit_ledger.AuditLedger`](API-Reference-parrot.security.audit_ledger).
 
 ## Alias `BotManager`
 
-Re-exported from [`parrot.manager.BotManager`](ref:parrot.manager).
+Re-exported from [`parrot.manager.BotManager`](API-Reference-parrot.manager).
 
 ## Alias `ChannelNotifierRegistry`
 
-Re-exported from [`parrot.auth.oauth2.events.ChannelNotifierRegistry`](ref:parrot.auth.oauth2.events).
+Re-exported from [`parrot.auth.oauth2.events.ChannelNotifierRegistry`](API-Reference-parrot.auth.oauth2.events).
 
 ## Alias `ConnectionEventPublisher`
 
-Re-exported from [`parrot.auth.oauth2.events.ConnectionEventPublisher`](ref:parrot.auth.oauth2.events).
+Re-exported from [`parrot.auth.oauth2.events.ConnectionEventPublisher`](API-Reference-parrot.auth.oauth2.events).
 
 ## Attribute `ENV_DIR`
 
 ## Alias `HumanInteractionManager`
 
-Re-exported from [`parrot.human.HumanInteractionManager`](ref:parrot.human).
+Re-exported from [`parrot.human.HumanInteractionManager`](API-Reference-parrot.human).
 
 ## Alias `IntegrationBotConfig`
 
-Re-exported from [`parrot.integrations.models.IntegrationBotConfig`](ref:parrot.integrations.models).
+Re-exported from [`parrot.integrations.models.IntegrationBotConfig`](API-Reference-parrot.integrations.models).
 
 ## Class `IntegrationBotManager`
 
@@ -99,51 +99,51 @@ Shutdown bots.
 
 ## Alias `MSAgentIntegrationConfig`
 
-Re-exported from [`parrot.integrations.models.MSAgentIntegrationConfig`](ref:parrot.integrations.models).
+Re-exported from [`parrot.integrations.models.MSAgentIntegrationConfig`](API-Reference-parrot.integrations.models).
 
 ## Alias `MSAgentSDKConfig`
 
-Re-exported from [`parrot.integrations.models.MSAgentSDKConfig`](ref:parrot.integrations.models).
+Re-exported from [`parrot.integrations.models.MSAgentSDKConfig`](API-Reference-parrot.integrations.models).
 
 ## Alias `MSAgentSDKWrapper`
 
-Re-exported from [`parrot.integrations.msagentsdk.wrapper.MSAgentSDKWrapper`](ref:parrot.integrations.msagentsdk.wrapper).
+Re-exported from [`parrot.integrations.msagentsdk.wrapper.MSAgentSDKWrapper`](API-Reference-parrot.integrations.msagentsdk.wrapper).
 
 ## Alias `MSTeamsAgentConfig`
 
-Re-exported from [`parrot.integrations.models.MSTeamsAgentConfig`](ref:parrot.integrations.models).
+Re-exported from [`parrot.integrations.models.MSTeamsAgentConfig`](API-Reference-parrot.integrations.models).
 
 ## Alias `MSTeamsAgentWrapper`
 
-Re-exported from [`parrot.integrations.msteams.wrapper.MSTeamsAgentWrapper`](ref:parrot.integrations.msteams.wrapper).
+Re-exported from [`parrot.integrations.msteams.wrapper.MSTeamsAgentWrapper`](API-Reference-parrot.integrations.msteams.wrapper).
 
 ## Alias `REDIS_URL`
 
-Re-exported from [`parrot.conf.REDIS_URL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.REDIS_URL`](API-Reference-parrot.conf).
 
 ## Alias `SlackAgentConfig`
 
-Re-exported from [`parrot.integrations.models.SlackAgentConfig`](ref:parrot.integrations.models).
+Re-exported from [`parrot.integrations.models.SlackAgentConfig`](API-Reference-parrot.integrations.models).
 
 ## Alias `SlackAgentWrapper`
 
-Re-exported from [`parrot.integrations.slack.wrapper.SlackAgentWrapper`](ref:parrot.integrations.slack.wrapper).
+Re-exported from [`parrot.integrations.slack.wrapper.SlackAgentWrapper`](API-Reference-parrot.integrations.slack.wrapper).
 
 ## Alias `TelegramAgentConfig`
 
-Re-exported from [`parrot.integrations.models.TelegramAgentConfig`](ref:parrot.integrations.models).
+Re-exported from [`parrot.integrations.models.TelegramAgentConfig`](API-Reference-parrot.integrations.models).
 
 ## Alias `TelegramAgentWrapper`
 
-Re-exported from [`parrot.integrations.telegram.wrapper.TelegramAgentWrapper`](ref:parrot.integrations.telegram.wrapper).
+Re-exported from [`parrot.integrations.telegram.wrapper.TelegramAgentWrapper`](API-Reference-parrot.integrations.telegram.wrapper).
 
 ## Alias `WhatsAppAgentConfig`
 
-Re-exported from [`parrot.integrations.models.WhatsAppAgentConfig`](ref:parrot.integrations.models).
+Re-exported from [`parrot.integrations.models.WhatsAppAgentConfig`](API-Reference-parrot.integrations.models).
 
 ## Alias `WhatsAppAgentWrapper`
 
-Re-exported from [`parrot.integrations.whatsapp.wrapper.WhatsAppAgentWrapper`](ref:parrot.integrations.whatsapp.wrapper).
+Re-exported from [`parrot.integrations.whatsapp.wrapper.WhatsAppAgentWrapper`](API-Reference-parrot.integrations.whatsapp.wrapper).
 
 ## Function `attach_telegram_wrapper`
 
@@ -180,12 +180,12 @@ Returns: `web.Response`
 
 ## Alias `set_default_human_manager`
 
-Re-exported from [`parrot.human.set_default_human_manager`](ref:parrot.human).
+Re-exported from [`parrot.human.set_default_human_manager`](API-Reference-parrot.human).
 
 ## Alias `set_principal_resolver`
 
-Re-exported from [`parrot.auth.principal.set_principal_resolver`](ref:parrot.auth.principal).
+Re-exported from [`parrot.auth.principal.set_principal_resolver`](API-Reference-parrot.auth.principal).
 
 ## Alias `setup_connection_fanout`
 
-Re-exported from [`parrot.auth.oauth2.events.setup_connection_fanout`](ref:parrot.auth.oauth2.events).
+Re-exported from [`parrot.auth.oauth2.events.setup_connection_fanout`](API-Reference-parrot.auth.oauth2.events).

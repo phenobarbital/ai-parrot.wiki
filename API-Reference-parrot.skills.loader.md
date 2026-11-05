@@ -1,6 +1,6 @@
 # parrot.skills.loader
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/skills/loader.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/skills/loader.py)
 
 SkillsDirectoryLoader — Filesystem discovery for skills.
 
@@ -16,11 +16,11 @@ Boot-time usage::
 
 ## Alias `SkillDefinition`
 
-Re-exported from [`parrot.skills.models.SkillDefinition`](ref:parrot.skills.models).
+Re-exported from [`parrot.skills.models.SkillDefinition`](API-Reference-parrot.skills.models).
 
 ## Alias `SkillFileRegistry`
 
-Re-exported from [`parrot.skills.file_registry.SkillFileRegistry`](ref:parrot.skills.file_registry).
+Re-exported from [`parrot.skills.file_registry.SkillFileRegistry`](API-Reference-parrot.skills.file_registry).
 
 ## Class `SkillsDirectoryLoader`
 
@@ -78,4 +78,4 @@ Returns: `int` — Count of successfully loaded (registered) skills.
 
 ## Alias `discover_skills_in_dir`
 
-Re-exported from [`parrot.skills.parsers.discover_skills_in_dir`](ref:parrot.skills.parsers).
+Re-exported from [`parrot.skills.parsers.discover_skills_in_dir`](API-Reference-parrot.skills.parsers).

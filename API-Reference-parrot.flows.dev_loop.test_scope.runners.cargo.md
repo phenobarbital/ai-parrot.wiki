@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.runners.cargo
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/runners/cargo.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/runners/cargo.py)
 
 Cargo runner adapter: stable libtest text output (FEAT-709 M4). Stdlib only.
 
@@ -124,23 +124,23 @@ Returns: `list[str]`
 
 ## Alias `Invocation`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.Invocation`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.Invocation`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Alias `RunReport`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.RunReport`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.RunReport`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Alias `ScopePolicy`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.policy.ScopePolicy`](ref:parrot.flows.dev_loop.test_scope.policy).
+Re-exported from [`parrot.flows.dev_loop.test_scope.policy.ScopePolicy`](API-Reference-parrot.flows.dev_loop.test_scope.policy).
 
 ## Alias `TIERS`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.policy.TIERS`](ref:parrot.flows.dev_loop.test_scope.policy).
+Re-exported from [`parrot.flows.dev_loop.test_scope.policy.TIERS`](API-Reference-parrot.flows.dev_loop.test_scope.policy).
 
 ## Alias `TestTarget`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.TestTarget`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.TestTarget`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Function `parse_libtest`
 

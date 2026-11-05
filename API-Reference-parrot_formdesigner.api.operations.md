@@ -1,6 +1,6 @@
 # parrot_formdesigner.api.operations
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/api/operations.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/api/operations.py)
 
 ``PATCH /api/v1/forms/{form_uid}/operations`` — atomic batched-edit endpoint.
 
@@ -78,23 +78,23 @@ Attributes:
 
 ## Alias `FormField`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormField`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormField`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSection`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSection`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSection`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSubsection`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSubsection`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSubsection`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormValidator`
 
-Re-exported from [`parrot_formdesigner.services.validators.FormValidator`](ref:parrot_formdesigner.services.validators).
+Re-exported from [`parrot_formdesigner.services.validators.FormValidator`](API-Reference-parrot_formdesigner.services.validators).
 
 ## Class `MoveField`
 
@@ -214,11 +214,11 @@ Attributes:
 
 ## Alias `declared_tenant`
 
-Re-exported from [`parrot_formdesigner.api.tenant.declared_tenant`](ref:parrot_formdesigner.api.tenant).
+Re-exported from [`parrot_formdesigner.api.tenant.declared_tenant`](API-Reference-parrot_formdesigner.api.tenant).
 
 ## Alias `extract_form_uid`
 
-Re-exported from [`parrot_formdesigner.api.handlers.extract_form_uid`](ref:parrot_formdesigner.api.handlers).
+Re-exported from [`parrot_formdesigner.api.handlers.extract_form_uid`](API-Reference-parrot_formdesigner.api.handlers).
 
 ## Function `handle_operations`
 
@@ -255,8 +255,8 @@ Returns: `web.Response`
 
 ## Alias `resolve_rule_references`
 
-Re-exported from [`parrot_formdesigner.core.resolution.resolve_rule_references`](ref:parrot_formdesigner.core.resolution).
+Re-exported from [`parrot_formdesigner.core.resolution.resolve_rule_references`](API-Reference-parrot_formdesigner.core.resolution).
 
 ## Alias `walk_fields`
 
-Re-exported from [`parrot_formdesigner.core.schema.walk_fields`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.walk_fields`](API-Reference-parrot_formdesigner.core.schema).

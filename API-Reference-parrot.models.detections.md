@@ -1,6 +1,6 @@
 # parrot.models.detections
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/models/detections.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/models/detections.py)
 
 ## Class `AdvertisementEndcap`
 
@@ -196,8 +196,32 @@ Fields:
 | `advertisement_type` | `Optional[str]` |  | Ad type if promotional (backlit_graphic, endcap_poster, shelf_talker, banner, digital_display) |
 | `ocr_text` | `Optional[str]` |  | OCR text found on the product |
 | `detection_box` | `Optional[DetectionBox]` |  | Detection box information |
-| `extra` | `Dict[str, str]` |  | Any Extra descriptive tags |
+| `extra` | `SkipJsonSchema[Dict[str, str]]` |  | Any Extra descriptive tags |
 | `out_of_place` | `bool` | `False` | True if product was detected in a cell where it was not expected (grid detection only) |
+
+### Method `IdentifiedProduct.validate_visual_features`
+
+Drop null entries; LLMs sometimes answer ``null`` or ``[null]``.
+
+`validate_visual_features(v: Any) -> List[str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `v` | `Any` |  |  |
+
+Returns: `List[str]`
+
+### Method `IdentifiedProduct.validate_extra`
+
+Drop null values and stringify the rest.
+
+`validate_extra(v: Any) -> Dict[str, str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `v` | `Any` |  |  |
+
+Returns: `Dict[str, str]`
 
 ### Method `IdentifiedProduct.validate_confidence`
 

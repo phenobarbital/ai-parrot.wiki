@@ -1,6 +1,6 @@
 # parrot_formdesigner.core.voice_answer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/core/voice_answer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/core/voice_answer.py)
 
 Canonical value shape for voice-note answers (FEAT-488).
 
@@ -10,11 +10,11 @@ passes it through unchanged; the consumer is responsible for parsing.
 
 ## Alias `AudioAnswer`
 
-Re-exported from [`parrot_formdesigner.audio.models.AudioAnswer`](ref:parrot_formdesigner.audio.models).
+Re-exported from [`parrot_formdesigner.audio.models.AudioAnswer`](API-Reference-parrot_formdesigner.audio.models).
 
 ## Alias `PlausibilityVerdict`
 
-Re-exported from [`parrot_formdesigner.core.llm_validation.PlausibilityVerdict`](ref:parrot_formdesigner.core.llm_validation).
+Re-exported from [`parrot_formdesigner.core.llm_validation.PlausibilityVerdict`](API-Reference-parrot_formdesigner.core.llm_validation).
 
 ## Class `VoiceAnswerEnvelope`
 

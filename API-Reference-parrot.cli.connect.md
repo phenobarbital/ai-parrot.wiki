@@ -1,12 +1,12 @@
 # parrot.cli.connect
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/cli/connect.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/cli/connect.py)
 
 `parrot connect` / `connections` / `disconnect` (FEAT-774 M6).
 
 ## Alias `CachedConnection`
 
-Re-exported from [`parrot.auth.oauth2.local_cache.CachedConnection`](ref:parrot.auth.oauth2.local_cache).
+Re-exported from [`parrot.auth.oauth2.local_cache.CachedConnection`](API-Reference-parrot.auth.oauth2.local_cache).
 
 ## Class `ConnectFailed`
 
@@ -14,19 +14,19 @@ A connect attempt ended without a connection (one-line reason).
 
 ## Alias `ConnectionCache`
 
-Re-exported from [`parrot.auth.oauth2.local_cache.ConnectionCache`](ref:parrot.auth.oauth2.local_cache).
+Re-exported from [`parrot.auth.oauth2.local_cache.ConnectionCache`](API-Reference-parrot.auth.oauth2.local_cache).
 
 ## Alias `LoginStore`
 
-Re-exported from [`parrot.cli.login.LoginStore`](ref:parrot.cli.login).
+Re-exported from [`parrot.cli.login.LoginStore`](API-Reference-parrot.cli.login).
 
 ## Alias `NotLoggedIn`
 
-Re-exported from [`parrot.auth.oauth2.remote_client.NotLoggedIn`](ref:parrot.auth.oauth2.remote_client).
+Re-exported from [`parrot.auth.oauth2.remote_client.NotLoggedIn`](API-Reference-parrot.auth.oauth2.remote_client).
 
 ## Alias `ServerConnectionsClient`
 
-Re-exported from [`parrot.auth.oauth2.remote_client.ServerConnectionsClient`](ref:parrot.auth.oauth2.remote_client).
+Re-exported from [`parrot.auth.oauth2.remote_client.ServerConnectionsClient`](API-Reference-parrot.auth.oauth2.remote_client).
 
 ## Function `connect`
 
@@ -62,11 +62,11 @@ Disconnect PROVIDER and remove its locally cached token.
 
 ## Alias `open_connection_cache`
 
-Re-exported from [`parrot.auth.oauth2.local_cache.open_connection_cache`](ref:parrot.auth.oauth2.local_cache).
+Re-exported from [`parrot.auth.oauth2.local_cache.open_connection_cache`](API-Reference-parrot.auth.oauth2.local_cache).
 
 ## Alias `parse_pasted_redirect`
 
-Re-exported from [`parrot.auth.oauth2.paste.parse_pasted_redirect`](ref:parrot.auth.oauth2.paste).
+Re-exported from [`parrot.auth.oauth2.paste.parse_pasted_redirect`](API-Reference-parrot.auth.oauth2.paste).
 
 ## Function `run_connect`
 

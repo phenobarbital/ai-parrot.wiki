@@ -1,6 +1,6 @@
 # parrot.voice.handler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/voice/handler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/voice/handler.py)
 
 VoiceChatHandler - WebSocket Handler with Authentication
 
@@ -16,7 +16,7 @@ is encapsulated in VoiceBot/GeminiLiveClient.
 
 ## Alias `AuthenticatedUser`
 
-Re-exported from [`parrot.core.ws_auth.AuthenticatedUser`](ref:parrot.core.ws_auth).
+Re-exported from [`parrot.core.ws_auth.AuthenticatedUser`](API-Reference-parrot.core.ws_auth).
 
 ## Attribute `BROADCAST_ATTACH_TIMEOUT_S`
 
@@ -112,7 +112,7 @@ Returns: `'BotConfig'`
 
 ## Alias `TokenValidator`
 
-Re-exported from [`parrot.core.ws_auth.TokenValidator`](ref:parrot.core.ws_auth).
+Re-exported from [`parrot.core.ws_auth.TokenValidator`](API-Reference-parrot.core.ws_auth).
 
 ## Class `ToolCallDedupState`
 
@@ -154,7 +154,7 @@ Clear the per-turn bookkeeping when the turn number changes.
 
 ## Alias `VoiceBot`
 
-Re-exported from [`parrot.bots.voice.VoiceBot`](ref:parrot.bots.voice).
+Re-exported from [`parrot.bots.voice.VoiceBot`](API-Reference-parrot.bots.voice).
 
 ## Class `VoiceChatHandler`
 
@@ -319,15 +319,15 @@ Send message to all active connections.
 
 ## Alias `VoiceConfig`
 
-Re-exported from [`parrot.models.voice.VoiceConfig`](ref:parrot.models.voice).
+Re-exported from [`parrot.models.voice.VoiceConfig`](API-Reference-parrot.models.voice).
 
 ## Alias `VoiceProvider`
 
-Re-exported from [`parrot.models.voice.VoiceProvider`](ref:parrot.models.voice).
+Re-exported from [`parrot.models.voice.VoiceProvider`](API-Reference-parrot.models.voice).
 
 ## Alias `VoiceSession`
 
-Re-exported from [`parrot.voice.session.VoiceSession`](ref:parrot.voice.session).
+Re-exported from `parrot.voice.session.VoiceSession`.
 
 ## Attribute `WS_CLOSE_FORBIDDEN`
 
@@ -438,7 +438,7 @@ Returns: `list` — JSON-serializable frame dicts, in send order.
 
 ## Alias `create_voice_bot`
 
-Re-exported from [`parrot.bots.voice.create_voice_bot`](ref:parrot.bots.voice).
+Re-exported from [`parrot.bots.voice.create_voice_bot`](API-Reference-parrot.bots.voice).
 
 ## Function `create_voice_server`
 

@@ -1,6 +1,6 @@
 # parrot.tools.scope
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/scope.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/scope.py)
 
 Tool scope contract (FEAT-622 M3a): what a tool may read from ``studio_scope``.
 
@@ -64,7 +64,7 @@ Attributes:
 
 ## Alias `current_context`
 
-Re-exported from [`parrot.utils.helpers.current_context`](ref:parrot.utils.helpers).
+Re-exported from [`parrot.utils.helpers.current_context`](API-Reference-parrot.utils.helpers).
 
 ## Function `current_tool_scope`
 

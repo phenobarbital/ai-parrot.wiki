@@ -1,6 +1,6 @@
 # parrot_tools.jira_cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/jira_cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/jira_cli.py)
 
 Deprecated Jira commands backed by the generic connection flow.
 
@@ -8,19 +8,19 @@ Deprecated Jira commands backed by the generic connection flow.
 
 ## Alias `IssueTypeEntry`
 
-Re-exported from [`parrot_tools.jira_kb.IssueTypeEntry`](ref:parrot_tools.jira_kb).
+Re-exported from [`parrot_tools.jira_kb.IssueTypeEntry`](API-Reference-parrot_tools.jira_kb).
 
 ## Alias `JiraKnowledgeBase`
 
-Re-exported from [`parrot_tools.jira_kb.JiraKnowledgeBase`](ref:parrot_tools.jira_kb).
+Re-exported from [`parrot_tools.jira_kb.JiraKnowledgeBase`](API-Reference-parrot_tools.jira_kb).
 
 ## Alias `PrioritiesEntry`
 
-Re-exported from [`parrot_tools.jira_kb.PrioritiesEntry`](ref:parrot_tools.jira_kb).
+Re-exported from [`parrot_tools.jira_kb.PrioritiesEntry`](API-Reference-parrot_tools.jira_kb).
 
 ## Alias `ProjectEntry`
 
-Re-exported from [`parrot_tools.jira_kb.ProjectEntry`](ref:parrot_tools.jira_kb).
+Re-exported from [`parrot_tools.jira_kb.ProjectEntry`](API-Reference-parrot_tools.jira_kb).
 
 ## Function `auth`
 

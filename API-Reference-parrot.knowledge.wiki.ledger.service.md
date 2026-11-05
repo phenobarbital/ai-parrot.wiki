@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.ledger.service
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/service.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/service.py)
 
 LedgerService — application facade for the SDD work ledger (spec §3 Module 6).
 
@@ -14,27 +14,27 @@ through ``LedgerStore._read()`` (the same protected-but-in-package pattern
 
 ## Alias `IssueKind`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueKind`](ref:parrot.knowledge.wiki.ledger.events).
+Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueKind`](API-Reference-parrot.knowledge.wiki.ledger.events).
 
 ## Alias `IssueOpenedPayload`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueOpenedPayload`](ref:parrot.knowledge.wiki.ledger.events).
+Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueOpenedPayload`](API-Reference-parrot.knowledge.wiki.ledger.events).
 
 ## Alias `IssueSeverity`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueSeverity`](ref:parrot.knowledge.wiki.ledger.events).
+Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueSeverity`](API-Reference-parrot.knowledge.wiki.ledger.events).
 
 ## Alias `LedgerEvent`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.events.LedgerEvent`](ref:parrot.knowledge.wiki.ledger.events).
+Re-exported from [`parrot.knowledge.wiki.ledger.events.LedgerEvent`](API-Reference-parrot.knowledge.wiki.ledger.events).
 
 ## Alias `LedgerIndex`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.index.LedgerIndex`](ref:parrot.knowledge.wiki.ledger.index).
+Re-exported from [`parrot.knowledge.wiki.ledger.index.LedgerIndex`](API-Reference-parrot.knowledge.wiki.ledger.index).
 
 ## Alias `LedgerLog`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.log.LedgerLog`](ref:parrot.knowledge.wiki.ledger.log).
+Re-exported from [`parrot.knowledge.wiki.ledger.log.LedgerLog`](API-Reference-parrot.knowledge.wiki.ledger.log).
 
 ## Class `LedgerService`
 
@@ -356,47 +356,47 @@ Returns: `dict[str, Any]`
 
 ## Alias `LedgerStore`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.store.LedgerStore`](ref:parrot.knowledge.wiki.ledger.store).
+Re-exported from [`parrot.knowledge.wiki.ledger.store.LedgerStore`](API-Reference-parrot.knowledge.wiki.ledger.store).
 
 ## Alias `SEVERITY_ORDER`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.events.SEVERITY_ORDER`](ref:parrot.knowledge.wiki.ledger.events).
+Re-exported from [`parrot.knowledge.wiki.ledger.events.SEVERITY_ORDER`](API-Reference-parrot.knowledge.wiki.ledger.events).
 
 ## Alias `SQLitePragmaPolicy`
 
-Re-exported from [`parrot.knowledge.wiki.store.SQLitePragmaPolicy`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.SQLitePragmaPolicy`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `SharedLogExportReport`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.shared_log.SharedLogExportReport`](ref:parrot.knowledge.wiki.ledger.shared_log).
+Re-exported from [`parrot.knowledge.wiki.ledger.shared_log.SharedLogExportReport`](API-Reference-parrot.knowledge.wiki.ledger.shared_log).
 
 ## Alias `SharedLogImportReport`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.shared_log.SharedLogImportReport`](ref:parrot.knowledge.wiki.ledger.shared_log).
+Re-exported from [`parrot.knowledge.wiki.ledger.shared_log.SharedLogImportReport`](API-Reference-parrot.knowledge.wiki.ledger.shared_log).
 
 ## Alias `SharedLogRotateReport`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.shared_log.SharedLogRotateReport`](ref:parrot.knowledge.wiki.ledger.shared_log).
+Re-exported from [`parrot.knowledge.wiki.ledger.shared_log.SharedLogRotateReport`](API-Reference-parrot.knowledge.wiki.ledger.shared_log).
 
 ## Alias `WikiStoreBusy`
 
-Re-exported from [`parrot.knowledge.wiki.store.WikiStoreBusy`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.WikiStoreBusy`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `compute_issue_id`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.events.compute_issue_id`](ref:parrot.knowledge.wiki.ledger.events).
+Re-exported from [`parrot.knowledge.wiki.ledger.events.compute_issue_id`](API-Reference-parrot.knowledge.wiki.ledger.events).
 
 ## Alias `estimate_tokens`
 
-Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `find_shared_root`
 
-Re-exported from [`parrot.knowledge.wiki.project.find_shared_root`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.find_shared_root`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `load_effective_config`
 
-Re-exported from [`parrot.knowledge.wiki.project.load_effective_config`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.load_effective_config`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Attribute `logger`
 
@@ -414,4 +414,4 @@ Returns: `str` — The canonical ``issue:<hex>`` id.
 
 ## Alias `sqlite_policy_from_config`
 
-Re-exported from [`parrot.knowledge.wiki.project.sqlite_policy_from_config`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.sqlite_policy_from_config`](API-Reference-parrot.knowledge.wiki.project).

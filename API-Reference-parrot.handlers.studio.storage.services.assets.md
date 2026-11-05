@@ -1,20 +1,20 @@
 # parrot.handlers.studio.storage.services.assets
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/storage/services/assets.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/storage/services/assets.py)
 
 StudioAssetService (spec §2.5): text assets in Postgres with per-file caps and a per-agent quota.
 
 ## Alias `StudioAgentAssetsQuota`
 
-Re-exported from [`parrot.handlers.studio.storage.services._common.StudioAgentAssetsQuota`](ref:parrot.handlers.studio.storage.services._common).
+Re-exported from [`parrot.handlers.studio.storage.services._common.StudioAgentAssetsQuota`](API-Reference-parrot.handlers.studio.storage.services._common).
 
 ## Alias `StudioAssetInput`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioAssetInput`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioAssetInput`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioAssetRecord`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioAssetRecord`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioAssetRecord`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Class `StudioAssetService`
 
@@ -90,34 +90,34 @@ Returns: `list[StudioAssetRecord]`
 
 ## Alias `StudioLimits`
 
-Re-exported from [`parrot.handlers.studio.storage.services._common.StudioLimits`](ref:parrot.handlers.studio.storage.services._common).
+Re-exported from [`parrot.handlers.studio.storage.services._common.StudioLimits`](API-Reference-parrot.handlers.studio.storage.services._common).
 
 ## Alias `StudioPartition`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioPartition`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioPartition`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioRepositories`
 
-Re-exported from [`parrot.handlers.studio.storage.repositories.StudioRepositories`](ref:parrot.handlers.studio.storage.repositories).
+Re-exported from [`parrot.handlers.studio.storage.repositories.StudioRepositories`](API-Reference-parrot.handlers.studio.storage.repositories).
 
 ## Alias `StudioToolingGate`
 
-Re-exported from [`parrot.handlers.studio.storage.services._common.StudioToolingGate`](ref:parrot.handlers.studio.storage.services._common).
+Re-exported from [`parrot.handlers.studio.storage.services._common.StudioToolingGate`](API-Reference-parrot.handlers.studio.storage.services._common).
 
 ## Alias `StudioWriteGuard`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioWriteGuard`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioWriteGuard`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Attribute `logger`
 
 ## Alias `normalized_tooling_for`
 
-Re-exported from [`parrot.handlers.studio.storage.services._common.normalized_tooling_for`](ref:parrot.handlers.studio.storage.services._common).
+Re-exported from [`parrot.handlers.studio.storage.services._common.normalized_tooling_for`](API-Reference-parrot.handlers.studio.storage.services._common).
 
 ## Alias `studio_transaction`
 
-Re-exported from [`parrot.handlers.studio.storage.repositories.studio_transaction`](ref:parrot.handlers.studio.storage.repositories).
+Re-exported from [`parrot.handlers.studio.storage.repositories.studio_transaction`](API-Reference-parrot.handlers.studio.storage.repositories).
 
 ## Alias `validate_asset_input`
 
-Re-exported from [`parrot.handlers.studio.storage.services._common.validate_asset_input`](ref:parrot.handlers.studio.storage.services._common).
+Re-exported from [`parrot.handlers.studio.storage.services._common.validate_asset_input`](API-Reference-parrot.handlers.studio.storage.services._common).

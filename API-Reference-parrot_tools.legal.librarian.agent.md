@@ -1,6 +1,6 @@
 # parrot_tools.legal.librarian.agent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/legal/librarian/agent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/legal/librarian/agent.py)
 
 `LegalLibrarianAgent` — the single LLM node of the retrieval DAG (FEAT-449 §3 M6).
 
@@ -17,7 +17,7 @@ call is a single, independent structured-output request.
 
 ## Alias `DraftAnswer`
 
-Re-exported from [`parrot_tools.legal.librarian.models.DraftAnswer`](ref:parrot_tools.legal.librarian.models).
+Re-exported from [`parrot_tools.legal.librarian.models.DraftAnswer`](API-Reference-parrot_tools.legal.librarian.models).
 
 ## Attribute `LIBRARIAN_SYSTEM_PROMPT`
 

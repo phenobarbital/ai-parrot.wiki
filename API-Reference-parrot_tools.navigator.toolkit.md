@@ -1,6 +1,6 @@
 # parrot_tools.navigator.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/navigator/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/navigator/toolkit.py)
 
 NavigatorToolkit for AI-Parrot - Manage Navigator Programs, Modules, Dashboards & Widgets.
 
@@ -19,39 +19,39 @@ DB plumbing delegated to parent (asyncdb pool via _acquire_asyncdb_connection).
 
 ## Alias `AssignModuleClientInput`
 
-Re-exported from [`parrot_tools.navigator.schemas.AssignModuleClientInput`](ref:parrot_tools.navigator.schemas).
+Re-exported from [`parrot_tools.navigator.schemas.AssignModuleClientInput`](API-Reference-parrot_tools.navigator.schemas).
 
 ## Alias `AssignModuleGroupInput`
 
-Re-exported from [`parrot_tools.navigator.schemas.AssignModuleGroupInput`](ref:parrot_tools.navigator.schemas).
+Re-exported from [`parrot_tools.navigator.schemas.AssignModuleGroupInput`](API-Reference-parrot_tools.navigator.schemas).
 
 ## Alias `CloneDashboardInput`
 
-Re-exported from [`parrot_tools.navigator.schemas.CloneDashboardInput`](ref:parrot_tools.navigator.schemas).
+Re-exported from [`parrot_tools.navigator.schemas.CloneDashboardInput`](API-Reference-parrot_tools.navigator.schemas).
 
 ## Alias `DashboardCreateInput`
 
-Re-exported from [`parrot_tools.navigator.schemas.DashboardCreateInput`](ref:parrot_tools.navigator.schemas).
+Re-exported from [`parrot_tools.navigator.schemas.DashboardCreateInput`](API-Reference-parrot_tools.navigator.schemas).
 
 ## Alias `DashboardUpdateInput`
 
-Re-exported from [`parrot_tools.navigator.schemas.DashboardUpdateInput`](ref:parrot_tools.navigator.schemas).
+Re-exported from [`parrot_tools.navigator.schemas.DashboardUpdateInput`](API-Reference-parrot_tools.navigator.schemas).
 
 ## Alias `EntityLookupInput`
 
-Re-exported from [`parrot_tools.navigator.schemas.EntityLookupInput`](ref:parrot_tools.navigator.schemas).
+Re-exported from [`parrot_tools.navigator.schemas.EntityLookupInput`](API-Reference-parrot_tools.navigator.schemas).
 
 ## Alias `ExecuteSqlInput`
 
-Re-exported from [`parrot_tools.navigator.schemas.ExecuteSqlInput`](ref:parrot_tools.navigator.schemas).
+Re-exported from [`parrot_tools.navigator.schemas.ExecuteSqlInput`](API-Reference-parrot_tools.navigator.schemas).
 
 ## Alias `ModuleCreateInput`
 
-Re-exported from [`parrot_tools.navigator.schemas.ModuleCreateInput`](ref:parrot_tools.navigator.schemas).
+Re-exported from [`parrot_tools.navigator.schemas.ModuleCreateInput`](API-Reference-parrot_tools.navigator.schemas).
 
 ## Alias `ModuleUpdateInput`
 
-Re-exported from [`parrot_tools.navigator.schemas.ModuleUpdateInput`](ref:parrot_tools.navigator.schemas).
+Re-exported from [`parrot_tools.navigator.schemas.ModuleUpdateInput`](API-Reference-parrot_tools.navigator.schemas).
 
 ## Class `NavigatorToolkit`
 
@@ -647,24 +647,24 @@ Returns: `Dict[str, Any]`
 
 ## Alias `ProgramCreateInput`
 
-Re-exported from [`parrot_tools.navigator.schemas.ProgramCreateInput`](ref:parrot_tools.navigator.schemas).
+Re-exported from [`parrot_tools.navigator.schemas.ProgramCreateInput`](API-Reference-parrot_tools.navigator.schemas).
 
 ## Alias `ProgramUpdateInput`
 
-Re-exported from [`parrot_tools.navigator.schemas.ProgramUpdateInput`](ref:parrot_tools.navigator.schemas).
+Re-exported from [`parrot_tools.navigator.schemas.ProgramUpdateInput`](API-Reference-parrot_tools.navigator.schemas).
 
 ## Alias `PublishDashboardInput`
 
-Re-exported from [`parrot_tools.navigator.schemas.PublishDashboardInput`](ref:parrot_tools.navigator.schemas).
+Re-exported from [`parrot_tools.navigator.schemas.PublishDashboardInput`](API-Reference-parrot_tools.navigator.schemas).
 
 ## Alias `SearchInput`
 
-Re-exported from [`parrot_tools.navigator.schemas.SearchInput`](ref:parrot_tools.navigator.schemas).
+Re-exported from [`parrot_tools.navigator.schemas.SearchInput`](API-Reference-parrot_tools.navigator.schemas).
 
 ## Alias `WidgetCreateInput`
 
-Re-exported from [`parrot_tools.navigator.schemas.WidgetCreateInput`](ref:parrot_tools.navigator.schemas).
+Re-exported from [`parrot_tools.navigator.schemas.WidgetCreateInput`](API-Reference-parrot_tools.navigator.schemas).
 
 ## Alias `WidgetUpdateInput`
 
-Re-exported from [`parrot_tools.navigator.schemas.WidgetUpdateInput`](ref:parrot_tools.navigator.schemas).
+Re-exported from [`parrot_tools.navigator.schemas.WidgetUpdateInput`](API-Reference-parrot_tools.navigator.schemas).

@@ -1,6 +1,6 @@
 # parrot.scheduler.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/scheduler/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/scheduler/base.py)
 
 Target-agnostic scheduler base (FEAT-644): resolver contract and registry.
 
@@ -533,4 +533,4 @@ Returns: `dict[str, Any]`
 
 ## Alias `utcnow`
 
-Re-exported from [`parrot.scheduler.models.utcnow`](ref:parrot.scheduler.models).
+Re-exported from [`parrot.scheduler.models.utcnow`](API-Reference-parrot.scheduler.models).

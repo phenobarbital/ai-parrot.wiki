@@ -1,6 +1,6 @@
 # parrot.tools.excel_intelligence
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/excel_intelligence.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/excel_intelligence.py)
 
 ExcelIntelligenceToolkit — LLM-callable tools for Excel file analysis.
 
@@ -12,7 +12,7 @@ Wraps :class:`ExcelStructureAnalyzer` and exposes three async tools:
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](ref:parrot.tools.toolkit).
+Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.tools.toolkit).
 
 ## Class `ExcelIntelligenceToolkit`
 
@@ -94,8 +94,8 @@ Close all cached workbooks and clear caches.
 
 ## Alias `ExcelStructureAnalyzer`
 
-Re-exported from [`parrot.tools.dataset_manager.excel_analyzer.ExcelStructureAnalyzer`](ref:parrot.tools.dataset_manager.excel_analyzer).
+Re-exported from [`parrot.tools.dataset_manager.excel_analyzer.ExcelStructureAnalyzer`](API-Reference-parrot.tools.dataset_manager.excel_analyzer).
 
 ## Alias `SheetAnalysis`
 
-Re-exported from [`parrot.tools.dataset_manager.excel_analyzer.SheetAnalysis`](ref:parrot.tools.dataset_manager.excel_analyzer).
+Re-exported from [`parrot.tools.dataset_manager.excel_analyzer.SheetAnalysis`](API-Reference-parrot.tools.dataset_manager.excel_analyzer).

@@ -1,6 +1,6 @@
 # parrot.bots.database.toolkits.postgres
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/database/toolkits/postgres.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/database/toolkits/postgres.py)
 
 PostgresToolkit — PostgreSQL-specific overrides of ``SQLToolkit``.
 
@@ -266,8 +266,8 @@ The next CRUD call will trigger a lazy re-warm via
 
 ## Alias `SQLToolkit`
 
-Re-exported from [`parrot.bots.database.toolkits.sql.SQLToolkit`](ref:parrot.bots.database.toolkits.sql).
+Re-exported from [`parrot.bots.database.toolkits.sql.SQLToolkit`](API-Reference-parrot.bots.database.toolkits.sql).
 
 ## Alias `TableMetadata`
 
-Re-exported from [`parrot.bots.database.models.TableMetadata`](ref:parrot.bots.database.models).
+Re-exported from [`parrot.bots.database.models.TableMetadata`](API-Reference-parrot.bots.database.models).

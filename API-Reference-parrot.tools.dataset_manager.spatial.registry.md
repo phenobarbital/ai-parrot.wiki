@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.spatial.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/dataset_manager/spatial/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/dataset_manager/spatial/registry.py)
 
 SPATIAL_PROFILE_REGISTRY — standalone profile store for DatasetManager spatial queries.
 
@@ -14,7 +14,7 @@ the missing dataset.
 
 ## Alias `DatasetSpatialProfile`
 
-Re-exported from [`parrot.tools.dataset_manager.spatial.contracts.DatasetSpatialProfile`](ref:parrot.tools.dataset_manager.spatial.contracts).
+Re-exported from [`parrot.tools.dataset_manager.spatial.contracts.DatasetSpatialProfile`](API-Reference-parrot.tools.dataset_manager.spatial.contracts).
 
 ## Attribute `SPATIAL_PROFILE_REGISTRY`
 

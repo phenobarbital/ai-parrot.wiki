@@ -1,10 +1,10 @@
 # parrot.interfaces.images.plugins.vision
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interfaces/images/plugins/vision.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/images/plugins/vision.py)
 
 ## Alias `ImagePlugin`
 
-Re-exported from [`parrot.interfaces.images.plugins.abstract.ImagePlugin`](ref:parrot.interfaces.images.plugins.abstract).
+Re-exported from [`parrot.interfaces.images.plugins.abstract.ImagePlugin`](API-Reference-parrot.interfaces.images.plugins.abstract).
 
 ## Attribute `SUPPORTED_MODELS`
 

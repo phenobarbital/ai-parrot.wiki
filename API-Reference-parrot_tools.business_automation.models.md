@@ -1,6 +1,6 @@
 # parrot_tools.business_automation.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/business_automation/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/business_automation/models.py)
 
 Domain-neutral data models for BusinessAutomationToolkit.
 
@@ -52,4 +52,4 @@ Whether an operation has legal effect, which decides the submit gate.
 
 ## Alias `ParamSpec`
 
-Re-exported from [`parrot_tools.scraping.ParamSpec`](ref:parrot_tools.scraping).
+Re-exported from [`parrot_tools.scraping.ParamSpec`](API-Reference-parrot_tools.scraping).

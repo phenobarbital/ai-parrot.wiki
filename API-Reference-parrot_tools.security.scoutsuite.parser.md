@@ -1,24 +1,24 @@
 # parrot_tools.security.scoutsuite.parser
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/security/scoutsuite/parser.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/security/scoutsuite/parser.py)
 
 Parser for ScoutSuite security findings.
 
 ## Alias `BaseParser`
 
-Re-exported from [`parrot_tools.security.base_parser.BaseParser`](ref:parrot_tools.security.base_parser).
+Re-exported from [`parrot_tools.security.base_parser.BaseParser`](API-Reference-parrot_tools.security.base_parser).
 
 ## Alias `FindingSource`
 
-Re-exported from [`parrot_tools.security.models.FindingSource`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.FindingSource`](API-Reference-parrot_tools.security.models).
 
 ## Alias `ScanResult`
 
-Re-exported from [`parrot_tools.security.models.ScanResult`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.ScanResult`](API-Reference-parrot_tools.security.models).
 
 ## Alias `ScanSummary`
 
-Re-exported from [`parrot_tools.security.models.ScanSummary`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.ScanSummary`](API-Reference-parrot_tools.security.models).
 
 ## Class `ScoutSuiteParser`
 
@@ -62,8 +62,8 @@ Returns: `ScanResult`
 
 ## Alias `SecurityFinding`
 
-Re-exported from [`parrot_tools.security.models.SecurityFinding`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.SecurityFinding`](API-Reference-parrot_tools.security.models).
 
 ## Alias `SeverityLevel`
 
-Re-exported from [`parrot_tools.security.models.SeverityLevel`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.SeverityLevel`](API-Reference-parrot_tools.security.models).

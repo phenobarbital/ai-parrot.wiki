@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.mixin
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/mixin.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/ontology/mixin.py)
 
 OntologyRAGMixin — agent mixin for ontological graph RAG.
 
@@ -63,43 +63,43 @@ fallback) are added on top of the existing single-traversal logic.
 
 ## Alias `AuthorizationChecker`
 
-Re-exported from [`parrot.knowledge.ontology.authorization.AuthorizationChecker`](ref:parrot.knowledge.ontology.authorization).
+Re-exported from [`parrot.knowledge.ontology.authorization.AuthorizationChecker`](API-Reference-parrot.knowledge.ontology.authorization).
 
 ## Alias `AuthorizationRequired`
 
-Re-exported from [`parrot.auth.exceptions.AuthorizationRequired`](ref:parrot.auth.exceptions).
+Re-exported from [`parrot.auth.exceptions.AuthorizationRequired`](API-Reference-parrot.auth.exceptions).
 
 ## Alias `ContextEnvelope`
 
-Re-exported from [`parrot.knowledge.ontology.schema.ContextEnvelope`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.ContextEnvelope`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `DynamicQuery`
 
-Re-exported from [`parrot.knowledge.ontology.contracts.DynamicQuery`](ref:parrot.knowledge.ontology.contracts).
+Re-exported from [`parrot.knowledge.ontology.contracts.DynamicQuery`](API-Reference-parrot.knowledge.ontology.contracts).
 
 ## Alias `EnrichedContext`
 
-Re-exported from [`parrot.knowledge.ontology.schema.EnrichedContext`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.EnrichedContext`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `EntityAmbiguityError`
 
-Re-exported from [`parrot.knowledge.ontology.entity_resolver.EntityAmbiguityError`](ref:parrot.knowledge.ontology.entity_resolver).
+Re-exported from [`parrot.knowledge.ontology.entity_resolver.EntityAmbiguityError`](API-Reference-parrot.knowledge.ontology.entity_resolver).
 
 ## Alias `EntityNotFoundError`
 
-Re-exported from [`parrot.knowledge.ontology.entity_resolver.EntityNotFoundError`](ref:parrot.knowledge.ontology.entity_resolver).
+Re-exported from [`parrot.knowledge.ontology.entity_resolver.EntityNotFoundError`](API-Reference-parrot.knowledge.ontology.entity_resolver).
 
 ## Alias `EntityResolver`
 
-Re-exported from [`parrot.knowledge.ontology.entity_resolver.EntityResolver`](ref:parrot.knowledge.ontology.entity_resolver).
+Re-exported from [`parrot.knowledge.ontology.entity_resolver.EntityResolver`](API-Reference-parrot.knowledge.ontology.entity_resolver).
 
 ## Alias `OntologyCache`
 
-Re-exported from [`parrot.knowledge.ontology.cache.OntologyCache`](ref:parrot.knowledge.ontology.cache).
+Re-exported from [`parrot.knowledge.ontology.cache.OntologyCache`](API-Reference-parrot.knowledge.ontology.cache).
 
 ## Alias `OntologyIntentResolver`
 
-Re-exported from [`parrot.knowledge.ontology.intent.OntologyIntentResolver`](ref:parrot.knowledge.ontology.intent).
+Re-exported from [`parrot.knowledge.ontology.intent.OntologyIntentResolver`](API-Reference-parrot.knowledge.ontology.intent).
 
 ## Class `OntologyRAGMixin`
 
@@ -163,22 +163,22 @@ Returns: `ContextEnvelope` — ContextEnvelope describing the pipeline outcome. 
 
 ## Alias `OntologyTraversalStore`
 
-Re-exported from [`parrot.knowledge.ontology.contracts.OntologyTraversalStore`](ref:parrot.knowledge.ontology.contracts).
+Re-exported from [`parrot.knowledge.ontology.contracts.OntologyTraversalStore`](API-Reference-parrot.knowledge.ontology.contracts).
 
 ## Alias `RenderError`
 
-Re-exported from [`parrot.knowledge.ontology.tool_dispatcher.RenderError`](ref:parrot.knowledge.ontology.tool_dispatcher).
+Re-exported from [`parrot.knowledge.ontology.tool_dispatcher.RenderError`](API-Reference-parrot.knowledge.ontology.tool_dispatcher).
 
 ## Alias `ResolvedIntent`
 
-Re-exported from [`parrot.knowledge.ontology.schema.ResolvedIntent`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.ResolvedIntent`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `TenantOntologyManager`
 
-Re-exported from [`parrot.knowledge.ontology.tenant.TenantOntologyManager`](ref:parrot.knowledge.ontology.tenant).
+Re-exported from [`parrot.knowledge.ontology.tenant.TenantOntologyManager`](API-Reference-parrot.knowledge.ontology.tenant).
 
 ## Alias `ToolCallDispatcher`
 
-Re-exported from [`parrot.knowledge.ontology.tool_dispatcher.ToolCallDispatcher`](ref:parrot.knowledge.ontology.tool_dispatcher).
+Re-exported from [`parrot.knowledge.ontology.tool_dispatcher.ToolCallDispatcher`](API-Reference-parrot.knowledge.ontology.tool_dispatcher).
 
 ## Attribute `logger`

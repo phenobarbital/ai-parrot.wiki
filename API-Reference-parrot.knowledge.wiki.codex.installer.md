@@ -1,24 +1,24 @@
 # parrot.knowledge.wiki.codex.installer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/codex/installer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/codex/installer.py)
 
 Idempotent installer for Codex WikiToolkit infrastructure.
 
 ## Alias `WikiProjectConfig`
 
-Re-exported from [`parrot.knowledge.wiki.project.WikiProjectConfig`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.WikiProjectConfig`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `WikiRemoteConfig`
 
-Re-exported from [`parrot.knowledge.wiki.project.WikiRemoteConfig`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.WikiRemoteConfig`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `assets`
 
-Re-exported from [`parrot.knowledge.wiki.codex.assets`](ref:parrot.knowledge.wiki.codex).
+Re-exported from [`parrot.knowledge.wiki.codex.assets`](API-Reference-parrot.knowledge.wiki.codex).
 
 ## Alias `config_path`
 
-Re-exported from [`parrot.knowledge.wiki.project.config_path`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.config_path`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Function `install_codex_integration`
 
@@ -51,7 +51,7 @@ Returns: `dict[str, Any]`
 
 ## Alias `load_effective_config`
 
-Re-exported from [`parrot.knowledge.wiki.project.load_effective_config`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.load_effective_config`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Function `reconcile_toolkit_tables`
 
@@ -76,15 +76,15 @@ Returns: `tuple[list[str], list[str]]` — (actions, warnings) — human-readabl
 
 ## Alias `resolve_portable_mode`
 
-Re-exported from [`parrot.mcp.portability.resolve_portable_mode`](ref:parrot.mcp.portability).
+Re-exported from [`parrot.mcp.portability.resolve_portable_mode`](API-Reference-parrot.mcp.portability).
 
 ## Alias `save_project_config`
 
-Re-exported from [`parrot.knowledge.wiki.project.save_project_config`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.save_project_config`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `shared_state_root`
 
-Re-exported from [`parrot.launcher.shared_state_root`](ref:parrot.launcher).
+Re-exported from [`parrot.launcher.shared_state_root`](API-Reference-parrot.launcher).
 
 ## Function `uninstall_codex_integration`
 

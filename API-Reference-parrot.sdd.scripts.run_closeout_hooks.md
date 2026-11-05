@@ -1,16 +1,16 @@
 # parrot.sdd.scripts.run_closeout_hooks
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/sdd/scripts/run_closeout_hooks.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/scripts/run_closeout_hooks.py)
 
 Dispatch /sdd-done closeout hooks (FEAT-764). Exit: 0 ok · 1 blocking failure · 2 config/usage · 3 agents pending.
 
 ## Alias `Defaulting`
 
-Re-exported from [`parrot.sdd.scripts.closeout_hooks_config.Defaulting`](ref:parrot.sdd.scripts.closeout_hooks_config).
+Re-exported from [`parrot.sdd.scripts.closeout_hooks_config.Defaulting`](API-Reference-parrot.sdd.scripts.closeout_hooks_config).
 
 ## Alias `EVENTS`
 
-Re-exported from [`parrot.sdd.scripts.closeout_hooks_config.EVENTS`](ref:parrot.sdd.scripts.closeout_hooks_config).
+Re-exported from [`parrot.sdd.scripts.closeout_hooks_config.EVENTS`](API-Reference-parrot.sdd.scripts.closeout_hooks_config).
 
 ## Class `EventOutcome`
 
@@ -29,27 +29,27 @@ Fields:
 
 ## Alias `HookContext`
 
-Re-exported from [`parrot.sdd.scripts.closeout_hooks_config.HookContext`](ref:parrot.sdd.scripts.closeout_hooks_config).
+Re-exported from [`parrot.sdd.scripts.closeout_hooks_config.HookContext`](API-Reference-parrot.sdd.scripts.closeout_hooks_config).
 
 ## Alias `HookKind`
 
-Re-exported from [`parrot.sdd.scripts.closeout_hooks_config.HookKind`](ref:parrot.sdd.scripts.closeout_hooks_config).
+Re-exported from [`parrot.sdd.scripts.closeout_hooks_config.HookKind`](API-Reference-parrot.sdd.scripts.closeout_hooks_config).
 
 ## Alias `HookResult`
 
-Re-exported from [`parrot.sdd.scripts.closeout_hooks_config.HookResult`](ref:parrot.sdd.scripts.closeout_hooks_config).
+Re-exported from [`parrot.sdd.scripts.closeout_hooks_config.HookResult`](API-Reference-parrot.sdd.scripts.closeout_hooks_config).
 
 ## Alias `HookSpec`
 
-Re-exported from [`parrot.sdd.scripts.closeout_hooks_config.HookSpec`](ref:parrot.sdd.scripts.closeout_hooks_config).
+Re-exported from [`parrot.sdd.scripts.closeout_hooks_config.HookSpec`](API-Reference-parrot.sdd.scripts.closeout_hooks_config).
 
 ## Alias `HooksConfig`
 
-Re-exported from [`parrot.sdd.scripts.closeout_hooks_config.HooksConfig`](ref:parrot.sdd.scripts.closeout_hooks_config).
+Re-exported from [`parrot.sdd.scripts.closeout_hooks_config.HooksConfig`](API-Reference-parrot.sdd.scripts.closeout_hooks_config).
 
 ## Alias `HooksConfigError`
 
-Re-exported from [`parrot.sdd.scripts.closeout_hooks_config.HooksConfigError`](ref:parrot.sdd.scripts.closeout_hooks_config).
+Re-exported from [`parrot.sdd.scripts.closeout_hooks_config.HooksConfigError`](API-Reference-parrot.sdd.scripts.closeout_hooks_config).
 
 ## Function `artifact_root`
 
@@ -87,7 +87,7 @@ Returns: `EventOutcome`
 
 ## Alias `load_hooks`
 
-Re-exported from [`parrot.sdd.scripts.closeout_hooks_config.load_hooks`](ref:parrot.sdd.scripts.closeout_hooks_config).
+Re-exported from [`parrot.sdd.scripts.closeout_hooks_config.load_hooks`](API-Reference-parrot.sdd.scripts.closeout_hooks_config).
 
 ## Function `main`
 
@@ -132,7 +132,7 @@ Returns: `str`
 
 ## Alias `run_builtin`
 
-Re-exported from [`parrot.sdd.scripts.closeout_builtins.run_builtin`](ref:parrot.sdd.scripts.closeout_builtins).
+Re-exported from [`parrot.sdd.scripts.closeout_builtins.run_builtin`](API-Reference-parrot.sdd.scripts.closeout_builtins).
 
 ## Function `run_event`
 

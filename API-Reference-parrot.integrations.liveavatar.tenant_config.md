@@ -1,6 +1,6 @@
 # parrot.integrations.liveavatar.tenant_config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/tenant_config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/tenant_config.py)
 
 Per-tenant FULL mode configuration resolver (FEAT-248 — Module 3).
 
@@ -49,7 +49,7 @@ Environment variables
 
 ## Alias `FullModeConfig`
 
-Re-exported from [`parrot.integrations.liveavatar.models.FullModeConfig`](ref:parrot.integrations.liveavatar.models).
+Re-exported from [`parrot.integrations.liveavatar.models.FullModeConfig`](API-Reference-parrot.integrations.liveavatar.models).
 
 ## Function `resolve_fullmode_config`
 

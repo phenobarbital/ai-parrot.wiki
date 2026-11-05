@@ -1,6 +1,6 @@
 # parrot.integrations.msteams.voice.transcriber
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/voice/transcriber.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msteams/voice/transcriber.py)
 
 Voice Transcriber Service — backward compatibility re-export.
 
@@ -9,4 +9,4 @@ This module re-exports for backward compatibility.
 
 ## Alias `VoiceTranscriber`
 
-Re-exported from [`parrot.voice.transcriber.transcriber.VoiceTranscriber`](ref:parrot.voice.transcriber.transcriber).
+Re-exported from [`parrot.voice.transcriber.transcriber.VoiceTranscriber`](API-Reference-parrot.voice.transcriber.transcriber).

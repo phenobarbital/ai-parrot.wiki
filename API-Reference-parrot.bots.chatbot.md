@@ -1,20 +1,20 @@
 # parrot.bots.chatbot
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/chatbot.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/chatbot.py)
 
 Foundational base of every Chatbot and Agent in ai-parrot.
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.AbstractTool`](ref:parrot.tools).
+Re-exported from [`parrot.tools.AbstractTool`](API-Reference-parrot.tools).
 
 ## Alias `BaseBot`
 
-Re-exported from [`parrot.bots.base.BaseBot`](ref:parrot.bots.base).
+Re-exported from [`parrot.bots.base.BaseBot`](API-Reference-parrot.bots.base).
 
 ## Alias `BotModel`
 
-Re-exported from [`parrot.models.bots.BotModel`](ref:parrot.models.bots).
+Re-exported from [`parrot.models.bots.BotModel`](API-Reference-parrot.models.bots).
 
 ## Class `Chatbot`
 
@@ -134,16 +134,16 @@ Returns: `bool` — True if reload was successful, False otherwise
 
 ## Alias `DEFAULT_LLM_MODEL`
 
-Re-exported from [`parrot.conf.DEFAULT_LLM_MODEL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.DEFAULT_LLM_MODEL`](API-Reference-parrot.conf).
 
 ## Alias `KB_DEFAULT_MODEL`
 
-Re-exported from [`parrot.conf.KB_DEFAULT_MODEL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.KB_DEFAULT_MODEL`](API-Reference-parrot.conf).
 
 ## Alias `default_dsn`
 
-Re-exported from [`parrot.conf.default_dsn`](ref:parrot.conf).
+Re-exported from [`parrot.conf.default_dsn`](API-Reference-parrot.conf).
 
 ## Alias `get_model_recommendations`
 
-Re-exported from [`parrot.embeddings.get_model_recommendations`](ref:parrot.embeddings).
+Re-exported from [`parrot.embeddings.get_model_recommendations`](API-Reference-parrot.embeddings).

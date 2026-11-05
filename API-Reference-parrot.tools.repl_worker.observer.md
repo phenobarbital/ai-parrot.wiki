@@ -1,6 +1,6 @@
 # parrot.tools.repl_worker.observer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/repl_worker/observer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/repl_worker/observer.py)
 
 Host-side process observer for REPL workers (FEAT-521 Module 2).
 
@@ -26,7 +26,7 @@ thin compatibility wrapper (spec §3 Module 2).
 
 ## Alias `MemoryVerdict`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.MemoryVerdict`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.MemoryVerdict`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Class `ProcessObserver`
 
@@ -117,15 +117,15 @@ Returns: `str` — E.g. ``"verdict=stalled cpu=58.10s rss=1996488704 state=S wch
 
 ## Alias `ProcessSample`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.ProcessSample`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.ProcessSample`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `Verdict`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.Verdict`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.Verdict`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `WorkerConfig`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.WorkerConfig`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.WorkerConfig`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Attribute `logger`
 

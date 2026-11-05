@@ -1,6 +1,6 @@
 # parrot.tools.interactive_toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/interactive_toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/interactive_toolkit.py)
 
 InteractiveToolkit — free-form, self-contained interactive HTML artifacts.
 
@@ -25,35 +25,35 @@ output (consumed by the agent post-loop), exactly like ``infographic_render``.
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](ref:parrot.tools.toolkit).
+Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.tools.toolkit).
 
 ## Alias `Artifact`
 
-Re-exported from [`parrot.storage.models.Artifact`](ref:parrot.storage.models).
+Re-exported from [`parrot.storage.models.Artifact`](API-Reference-parrot.storage.models).
 
 ## Alias `ArtifactCreator`
 
-Re-exported from [`parrot.storage.models.ArtifactCreator`](ref:parrot.storage.models).
+Re-exported from [`parrot.storage.models.ArtifactCreator`](API-Reference-parrot.storage.models).
 
 ## Alias `ArtifactStore`
 
-Re-exported from [`parrot.storage.artifacts.ArtifactStore`](ref:parrot.storage.artifacts).
+Re-exported from [`parrot.storage.artifacts.ArtifactStore`](API-Reference-parrot.storage.artifacts).
 
 ## Alias `ArtifactType`
 
-Re-exported from [`parrot.storage.models.ArtifactType`](ref:parrot.storage.models).
+Re-exported from [`parrot.storage.models.ArtifactType`](API-Reference-parrot.storage.models).
 
 ## Alias `HEAD_MARKER`
 
-Re-exported from [`parrot.tools.interactive.catalog_registry.HEAD_MARKER`](ref:parrot.tools.interactive.catalog_registry).
+Re-exported from [`parrot.tools.interactive.catalog_registry.HEAD_MARKER`](API-Reference-parrot.tools.interactive.catalog_registry).
 
 ## Alias `InteractiveCatalogRegistry`
 
-Re-exported from [`parrot.tools.interactive.catalog_registry.InteractiveCatalogRegistry`](ref:parrot.tools.interactive.catalog_registry).
+Re-exported from [`parrot.tools.interactive.catalog_registry.InteractiveCatalogRegistry`](API-Reference-parrot.tools.interactive.catalog_registry).
 
 ## Alias `InteractiveRenderResult`
 
-Re-exported from [`parrot.models.interactive.InteractiveRenderResult`](ref:parrot.models.interactive).
+Re-exported from [`parrot.models.interactive.InteractiveRenderResult`](API-Reference-parrot.models.interactive).
 
 ## Class `InteractiveToolkit`
 
@@ -188,24 +188,24 @@ Valid codes::
 
 ## Alias `JSBundle`
 
-Re-exported from [`parrot.models.infographic.JSBundle`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.JSBundle`](API-Reference-parrot.models.infographic).
 
 ## Alias `LibraryEntry`
 
-Re-exported from [`parrot.models.interactive.LibraryEntry`](ref:parrot.models.interactive).
+Re-exported from [`parrot.models.interactive.LibraryEntry`](API-Reference-parrot.models.interactive).
 
 ## Alias `ScaffoldTemplate`
 
-Re-exported from [`parrot.models.interactive.ScaffoldTemplate`](ref:parrot.models.interactive).
+Re-exported from [`parrot.models.interactive.ScaffoldTemplate`](API-Reference-parrot.models.interactive).
 
 ## Alias `build_head`
 
-Re-exported from [`parrot.tools.interactive.catalog_registry.build_head`](ref:parrot.tools.interactive.catalog_registry).
+Re-exported from [`parrot.tools.interactive.catalog_registry.build_head`](API-Reference-parrot.tools.interactive.catalog_registry).
 
 ## Alias `build_public_html_url`
 
-Re-exported from [`parrot.storage.artifact_signing.build_public_html_url`](ref:parrot.storage.artifact_signing).
+Re-exported from [`parrot.storage.artifact_signing.build_public_html_url`](API-Reference-parrot.storage.artifact_signing).
 
 ## Alias `get_interactive_catalog`
 
-Re-exported from [`parrot.tools.interactive.catalog_registry.get_interactive_catalog`](ref:parrot.tools.interactive.catalog_registry).
+Re-exported from [`parrot.tools.interactive.catalog_registry.get_interactive_catalog`](API-Reference-parrot.tools.interactive.catalog_registry).

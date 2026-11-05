@@ -1,6 +1,6 @@
 # parrot.handlers.studio.storage.backend
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/storage/backend.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/storage/backend.py)
 
 Studio storage backend selection (spec §2.2, §2.7a).
 
@@ -8,11 +8,11 @@ Studio storage backend selection (spec §2.2, §2.7a).
 
 ## Alias `StudioPartition`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioPartition`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioPartition`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioRepositories`
 
-Re-exported from [`parrot.handlers.studio.storage.repositories.StudioRepositories`](ref:parrot.handlers.studio.storage.repositories).
+Re-exported from [`parrot.handlers.studio.storage.repositories.StudioRepositories`](API-Reference-parrot.handlers.studio.storage.repositories).
 
 ## Class `StudioStorage`
 
@@ -57,11 +57,11 @@ A ``*_STORE=postgres`` switch is on but the Studio backend is not ``database`` (
 
 ## Alias `StudioStorageUnavailable`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioStorageUnavailable`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioStorageUnavailable`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `build_studio_repositories`
 
-Re-exported from [`parrot.handlers.studio.storage.repositories.build_studio_repositories`](ref:parrot.handlers.studio.storage.repositories).
+Re-exported from [`parrot.handlers.studio.storage.repositories.build_studio_repositories`](API-Reference-parrot.handlers.studio.storage.repositories).
 
 ## Function `ensure_studio_storage`
 
@@ -90,7 +90,7 @@ Install :func:`release_studio_stores` once per app. Called by ``add_studio_runti
 
 ## Alias `migrate`
 
-Re-exported from [`parrot.handlers.studio.storage.migrate`](ref:parrot.handlers.studio.storage).
+Re-exported from [`parrot.handlers.studio.storage.migrate`](API-Reference-parrot.handlers.studio.storage).
 
 ## Function `release_studio_stores`
 

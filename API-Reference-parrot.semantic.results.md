@@ -1,6 +1,6 @@
 # parrot.semantic.results
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-semantic/src/parrot/semantic/results.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-semantic/src/parrot/semantic/results.py)
 
 Bounded expiring handles with immutable ownership and authorization provenance.
 
@@ -83,8 +83,8 @@ Raises:
 
 ## Alias `SemanticRequestIdentity`
 
-Re-exported from [`parrot.semantic.context.SemanticRequestIdentity`](ref:parrot.semantic.context).
+Re-exported from [`parrot.semantic.context.SemanticRequestIdentity`](API-Reference-parrot.semantic.context).
 
 ## Alias `SemanticResultError`
 
-Re-exported from [`parrot.semantic.errors.SemanticResultError`](ref:parrot.semantic.errors).
+Re-exported from [`parrot.semantic.errors.SemanticResultError`](API-Reference-parrot.semantic.errors).

@@ -1,6 +1,6 @@
 # parrot.stores.lancedb_filters
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-embeddings/src/parrot/stores/lancedb_filters.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-embeddings/src/parrot/stores/lancedb_filters.py)
 
 Typed predicate compiler for declared LanceDB metadata fields.
 
@@ -13,17 +13,17 @@ Raised for unknown fields, bad operators, mixed lists or unsafe literals.
 
 ## Alias `LanceDBConfig`
 
-Re-exported from [`parrot.stores.lancedb_models.LanceDBConfig`](ref:parrot.stores.lancedb_models).
+Re-exported from [`parrot.stores.lancedb_models.LanceDBConfig`](API-Reference-parrot.stores.lancedb_models).
 
 ## Attribute `PARENT_DOCUMENT_TYPES`
 
 ## Alias `STANDARD_BOOL_FIELDS`
 
-Re-exported from [`parrot.stores.lancedb_models.STANDARD_BOOL_FIELDS`](ref:parrot.stores.lancedb_models).
+Re-exported from [`parrot.stores.lancedb_models.STANDARD_BOOL_FIELDS`](API-Reference-parrot.stores.lancedb_models).
 
 ## Alias `STANDARD_STRING_FIELDS`
 
-Re-exported from [`parrot.stores.lancedb_models.STANDARD_STRING_FIELDS`](ref:parrot.stores.lancedb_models).
+Re-exported from [`parrot.stores.lancedb_models.STANDARD_STRING_FIELDS`](API-Reference-parrot.stores.lancedb_models).
 
 ## Function `combine`
 

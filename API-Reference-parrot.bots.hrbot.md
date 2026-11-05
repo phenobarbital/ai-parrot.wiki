@@ -1,10 +1,10 @@
 # parrot.bots.hrbot
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/hrbot.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/hrbot.py)
 
 ## Alias `Chatbot`
 
-Re-exported from [`parrot.bots.chatbot.Chatbot`](ref:parrot.bots.chatbot).
+Re-exported from [`parrot.bots.chatbot.Chatbot`](API-Reference-parrot.bots.chatbot).
 
 ## Class `HRAgent`
 

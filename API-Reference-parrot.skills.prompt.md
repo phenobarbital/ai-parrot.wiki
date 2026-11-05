@@ -1,6 +1,6 @@
 # parrot.skills.prompt
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/skills/prompt.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/skills/prompt.py)
 
 Skills Prompt Layer Factory.
 
@@ -22,11 +22,11 @@ Usage::
 
 ## Alias `PromptLayer`
 
-Re-exported from [`parrot.bots.prompts.PromptLayer`](ref:parrot.bots.prompts).
+Re-exported from [`parrot.bots.prompts.PromptLayer`](API-Reference-parrot.bots.prompts).
 
 ## Alias `RenderPhase`
 
-Re-exported from [`parrot.bots.prompts.RenderPhase`](ref:parrot.bots.prompts).
+Re-exported from [`parrot.bots.prompts.RenderPhase`](API-Reference-parrot.bots.prompts).
 
 ## Attribute `TenantResolver`
 
@@ -44,7 +44,7 @@ Returns: `PromptLayer`
 
 ## Alias `current_skill_tenant`
 
-Re-exported from [`parrot.skills.tenancy.current_skill_tenant`](ref:parrot.skills.tenancy).
+Re-exported from [`parrot.skills.tenancy.current_skill_tenant`](API-Reference-parrot.skills.tenancy).
 
 ## Function `global_layer_condition`
 

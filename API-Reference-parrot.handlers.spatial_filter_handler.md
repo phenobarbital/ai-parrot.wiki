@@ -1,6 +1,6 @@
 # parrot.handlers.spatial_filter_handler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/handlers/spatial_filter_handler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/handlers/spatial_filter_handler.py)
 
 Spatial filter HTTP handler and AgenTalk pass-through envelope (FEAT-219 Module 6).
 
@@ -37,7 +37,7 @@ at module load time.
 
 ## Alias `DatasetManager`
 
-Re-exported from [`parrot.tools.dataset_manager.tool.DatasetManager`](ref:parrot.tools.dataset_manager.tool).
+Re-exported from [`parrot.tools.dataset_manager.tool.DatasetManager`](API-Reference-parrot.tools.dataset_manager.tool).
 
 ## Class `DirectSpatialRequest`
 
@@ -99,7 +99,7 @@ Raises:
 
 ## Alias `SpatialFeatureCollection`
 
-Re-exported from [`parrot.tools.dataset_manager.spatial.contracts.SpatialFeatureCollection`](ref:parrot.tools.dataset_manager.spatial.contracts).
+Re-exported from [`parrot.tools.dataset_manager.spatial.contracts.SpatialFeatureCollection`](API-Reference-parrot.tools.dataset_manager.spatial.contracts).
 
 ## Class `SpatialFilterEnvelope`
 
@@ -177,6 +177,6 @@ Returns: `web.Response` — JSON list of spatial dataset entries (layer, geodesi
 
 ## Alias `SpatialFilterSpec`
 
-Re-exported from [`parrot.tools.dataset_manager.spatial.contracts.SpatialFilterSpec`](ref:parrot.tools.dataset_manager.spatial.contracts).
+Re-exported from [`parrot.tools.dataset_manager.spatial.contracts.SpatialFilterSpec`](API-Reference-parrot.tools.dataset_manager.spatial.contracts).
 
 ## Attribute `logger`

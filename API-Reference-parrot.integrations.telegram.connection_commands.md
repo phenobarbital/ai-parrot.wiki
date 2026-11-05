@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.connection_commands
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/connection_commands.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/telegram/connection_commands.py)
 
 Generic Telegram connection commands: /connect, /disconnect, /connections (FEAT-776 M6).
 
@@ -8,11 +8,11 @@ Generic Telegram connection commands: /connect, /disconnect, /connections (FEAT-
 
 ## Alias `ConnectOutcome`
 
-Re-exported from [`parrot.integrations.core.auth.connections.ConnectOutcome`](ref:parrot.integrations.core.auth.connections).
+Re-exported from [`parrot.integrations.core.auth.connections.ConnectOutcome`](API-Reference-parrot.integrations.core.auth.connections).
 
 ## Alias `ConnectionCommandService`
 
-Re-exported from [`parrot.integrations.core.auth.connections.ConnectionCommandService`](ref:parrot.integrations.core.auth.connections).
+Re-exported from [`parrot.integrations.core.auth.connections.ConnectionCommandService`](API-Reference-parrot.integrations.core.auth.connections).
 
 ## Attribute `ContextSource`
 
@@ -24,11 +24,11 @@ Re-exported from [`parrot.integrations.core.auth.connections.ConnectionCommandSe
 
 ## Alias `PermissionContext`
 
-Re-exported from [`parrot.auth.permission.PermissionContext`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.PermissionContext`](API-Reference-parrot.auth.permission).
 
 ## Alias `Principal`
 
-Re-exported from [`parrot.auth.principal.Principal`](ref:parrot.auth.principal).
+Re-exported from [`parrot.auth.principal.Principal`](API-Reference-parrot.auth.principal).
 
 ## Attribute `PrincipalSource`
 

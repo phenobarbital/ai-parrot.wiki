@@ -1,6 +1,6 @@
 # parrot.core.events.lifecycle
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/core/events/lifecycle/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/core/events/lifecycle/__init__.py)
 
 Lifecycle Events System — typed, frozen, observability-first events.
 
@@ -20,27 +20,27 @@ built-in subscribers, preserving the public surface consumers rely on::
 
 ## Alias `AfterClientCallEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.AfterClientCallEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.AfterClientCallEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `AfterInvokeEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.AfterInvokeEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.AfterInvokeEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `AfterToolCallEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.AfterToolCallEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.AfterToolCallEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `AgentConfiguredEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.AgentConfiguredEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.AgentConfiguredEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `AgentInitializedEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.AgentInitializedEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.AgentInitializedEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `AgentStatusChangedEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.AgentStatusChangedEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.AgentStatusChangedEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `AsyncSubscriber`
 
@@ -48,23 +48,23 @@ Re-exported from `navigator_eventbus.lifecycle.registry.AsyncSubscriber`.
 
 ## Alias `BeforeClientCallEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.BeforeClientCallEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.BeforeClientCallEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `BeforeInvokeEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.BeforeInvokeEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.BeforeInvokeEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `BeforeToolCallEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.BeforeToolCallEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.BeforeToolCallEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `ClientCallFailedEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.ClientCallFailedEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.ClientCallFailedEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `ClientStreamChunkEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.ClientStreamChunkEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.ClientStreamChunkEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `EventEmitterMixin`
 
@@ -80,15 +80,15 @@ Re-exported from `navigator_eventbus.lifecycle.registry.EventRegistry`.
 
 ## Alias `FlowCompletedEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.FlowCompletedEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.FlowCompletedEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `FlowStartedEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.FlowStartedEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.FlowStartedEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `InvokeFailedEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.InvokeFailedEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.InvokeFailedEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `LifecycleEvent`
 
@@ -100,27 +100,27 @@ Re-exported from `navigator_eventbus.lifecycle.subscribers.logging.LoggingSubscr
 
 ## Alias `MessageAddedEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.MessageAddedEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.MessageAddedEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `NodeCompletedEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.NodeCompletedEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.NodeCompletedEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `NodeFailedEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.NodeFailedEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.NodeFailedEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `NodeSkippedEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.NodeSkippedEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.NodeSkippedEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `NodeStartedEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.NodeStartedEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.NodeStartedEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `OpenTelemetrySubscriber`
 
-Re-exported from [`parrot.core.events.lifecycle.subscribers.opentelemetry.OpenTelemetrySubscriber`](ref:parrot.core.events.lifecycle.subscribers.opentelemetry).
+Re-exported from [`parrot.core.events.lifecycle.subscribers.opentelemetry.OpenTelemetrySubscriber`](API-Reference-parrot.core.events.lifecycle.subscribers.opentelemetry).
 
 ## Alias `SubscriberErrorEvent`
 
@@ -128,15 +128,15 @@ Re-exported from `navigator_eventbus.lifecycle.meta.SubscriberErrorEvent`.
 
 ## Alias `TURN_SCOPE`
 
-Re-exported from [`parrot.core.events.lifecycle.turn_scope.TURN_SCOPE`](ref:parrot.core.events.lifecycle.turn_scope).
+Re-exported from [`parrot.core.events.lifecycle.turn_scope.TURN_SCOPE`](API-Reference-parrot.core.events.lifecycle.turn_scope).
 
 ## Alias `ToolCallFailedEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.ToolCallFailedEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.ToolCallFailedEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `ToolManagerReadyEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.ToolManagerReadyEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.ToolManagerReadyEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `TraceContext`
 
@@ -152,7 +152,7 @@ Re-exported from `navigator_eventbus.lifecycle.global_registry.get_global_regist
 
 ## Alias `in_turn_scope`
 
-Re-exported from [`parrot.core.events.lifecycle.turn_scope.in_turn_scope`](ref:parrot.core.events.lifecycle.turn_scope).
+Re-exported from [`parrot.core.events.lifecycle.turn_scope.in_turn_scope`](API-Reference-parrot.core.events.lifecycle.turn_scope).
 
 ## Alias `scope`
 

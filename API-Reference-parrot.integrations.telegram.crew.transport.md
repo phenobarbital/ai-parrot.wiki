@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.crew.transport
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/crew/transport.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/telegram/crew/transport.py)
 
 TelegramCrewTransport — top-level orchestrator for multi-agent crew.
 
@@ -17,39 +17,39 @@ Usage::
 
 ## Alias `AbstractBot`
 
-Re-exported from [`parrot.bots.abstract.AbstractBot`](ref:parrot.bots.abstract).
+Re-exported from [`parrot.bots.abstract.AbstractBot`](API-Reference-parrot.bots.abstract).
 
 ## Alias `AgentCard`
 
-Re-exported from [`parrot.integrations.telegram.crew.agent_card.AgentCard`](ref:parrot.integrations.telegram.crew.agent_card).
+Re-exported from [`parrot.integrations.telegram.crew.agent_card.AgentCard`](API-Reference-parrot.integrations.telegram.crew.agent_card).
 
 ## Alias `AgentSkill`
 
-Re-exported from [`parrot.integrations.telegram.crew.agent_card.AgentSkill`](ref:parrot.integrations.telegram.crew.agent_card).
+Re-exported from [`parrot.integrations.telegram.crew.agent_card.AgentSkill`](API-Reference-parrot.integrations.telegram.crew.agent_card).
 
 ## Alias `CoordinatorBot`
 
-Re-exported from [`parrot.integrations.telegram.crew.coordinator.CoordinatorBot`](ref:parrot.integrations.telegram.crew.coordinator).
+Re-exported from [`parrot.integrations.telegram.crew.coordinator.CoordinatorBot`](API-Reference-parrot.integrations.telegram.crew.coordinator).
 
 ## Alias `CrewAgentEntry`
 
-Re-exported from [`parrot.integrations.telegram.crew.config.CrewAgentEntry`](ref:parrot.integrations.telegram.crew.config).
+Re-exported from [`parrot.integrations.telegram.crew.config.CrewAgentEntry`](API-Reference-parrot.integrations.telegram.crew.config).
 
 ## Alias `CrewAgentWrapper`
 
-Re-exported from [`parrot.integrations.telegram.crew.crew_wrapper.CrewAgentWrapper`](ref:parrot.integrations.telegram.crew.crew_wrapper).
+Re-exported from [`parrot.integrations.telegram.crew.crew_wrapper.CrewAgentWrapper`](API-Reference-parrot.integrations.telegram.crew.crew_wrapper).
 
 ## Alias `CrewRegistry`
 
-Re-exported from [`parrot.integrations.telegram.crew.registry.CrewRegistry`](ref:parrot.integrations.telegram.crew.registry).
+Re-exported from [`parrot.integrations.telegram.crew.registry.CrewRegistry`](API-Reference-parrot.integrations.telegram.crew.registry).
 
 ## Alias `DataPayload`
 
-Re-exported from [`parrot.integrations.telegram.crew.payload.DataPayload`](ref:parrot.integrations.telegram.crew.payload).
+Re-exported from [`parrot.integrations.telegram.crew.payload.DataPayload`](API-Reference-parrot.integrations.telegram.crew.payload).
 
 ## Alias `TelegramCrewConfig`
 
-Re-exported from [`parrot.integrations.telegram.crew.config.TelegramCrewConfig`](ref:parrot.integrations.telegram.crew.config).
+Re-exported from [`parrot.integrations.telegram.crew.config.TelegramCrewConfig`](API-Reference-parrot.integrations.telegram.crew.config).
 
 ## Class `TelegramCrewTransport`
 
@@ -163,6 +163,6 @@ Returns: `Optional[CrewAgentWrapper]` — The wrapper instance, or ``None`` if n
 
 ## Alias `format_reply`
 
-Re-exported from [`parrot.integrations.telegram.crew.mention.format_reply`](ref:parrot.integrations.telegram.crew.mention).
+Re-exported from [`parrot.integrations.telegram.crew.mention.format_reply`](API-Reference-parrot.integrations.telegram.crew.mention).
 
 ## Attribute `logger`

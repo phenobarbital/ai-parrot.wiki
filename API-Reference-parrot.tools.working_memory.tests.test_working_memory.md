@@ -1,52 +1,52 @@
 # parrot.tools.working_memory.tests.test_working_memory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/working_memory/tests/test_working_memory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/working_memory/tests/test_working_memory.py)
 
 Tests for WorkingMemoryToolkit.
 
 ## Alias `AggFunc`
 
-Re-exported from [`parrot.tools.working_memory.models.AggFunc`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.AggFunc`](API-Reference-parrot.tools.working_memory.models).
 
 ## Alias `ComputeAndStoreInput`
 
-Re-exported from [`parrot.tools.working_memory.models.ComputeAndStoreInput`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.ComputeAndStoreInput`](API-Reference-parrot.tools.working_memory.models).
 
 ## Alias `FilterSpec`
 
-Re-exported from [`parrot.tools.working_memory.models.FilterSpec`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.FilterSpec`](API-Reference-parrot.tools.working_memory.models).
 
 ## Alias `ImportFromToolInput`
 
-Re-exported from [`parrot.tools.working_memory.models.ImportFromToolInput`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.ImportFromToolInput`](API-Reference-parrot.tools.working_memory.models).
 
 ## Alias `JoinHow`
 
-Re-exported from [`parrot.tools.working_memory.models.JoinHow`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.JoinHow`](API-Reference-parrot.tools.working_memory.models).
 
 ## Alias `JoinOnSpec`
 
-Re-exported from [`parrot.tools.working_memory.models.JoinOnSpec`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.JoinOnSpec`](API-Reference-parrot.tools.working_memory.models).
 
 ## Alias `MergeStoredInput`
 
-Re-exported from [`parrot.tools.working_memory.models.MergeStoredInput`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.MergeStoredInput`](API-Reference-parrot.tools.working_memory.models).
 
 ## Alias `OperationSpecInput`
 
-Re-exported from [`parrot.tools.working_memory.models.OperationSpecInput`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.OperationSpecInput`](API-Reference-parrot.tools.working_memory.models).
 
 ## Alias `OperationType`
 
-Re-exported from [`parrot.tools.working_memory.models.OperationType`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.OperationType`](API-Reference-parrot.tools.working_memory.models).
 
 ## Alias `StoreInput`
 
-Re-exported from [`parrot.tools.working_memory.models.StoreInput`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.StoreInput`](API-Reference-parrot.tools.working_memory.models).
 
 ## Alias `SummarizeStoredInput`
 
-Re-exported from [`parrot.tools.working_memory.models.SummarizeStoredInput`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.SummarizeStoredInput`](API-Reference-parrot.tools.working_memory.models).
 
 ## Class `TestAsyncMethods`
 
@@ -290,4 +290,4 @@ Validates the full ComputeAndStoreInput wrapper.
 
 ## Alias `WorkingMemoryToolkit`
 
-Re-exported from [`parrot.tools.working_memory.WorkingMemoryToolkit`](ref:parrot.tools.working_memory).
+Re-exported from [`parrot.tools.working_memory.WorkingMemoryToolkit`](API-Reference-parrot.tools.working_memory).

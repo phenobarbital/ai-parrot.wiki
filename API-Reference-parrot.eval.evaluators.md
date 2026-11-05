@@ -1,6 +1,6 @@
 # parrot.eval.evaluators
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/eval/evaluators/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/eval/evaluators/__init__.py)
 
 Evaluators subpackage for the Generic Agent Evaluation Harness.
 
@@ -10,8 +10,8 @@ FEAT-217.
 
 ## Alias `AbstractEvaluator`
 
-Re-exported from [`parrot.eval.evaluators.base.AbstractEvaluator`](ref:parrot.eval.evaluators.base).
+Re-exported from [`parrot.eval.evaluators.base.AbstractEvaluator`](API-Reference-parrot.eval.evaluators.base).
 
 ## Alias `Metric`
 
-Re-exported from [`parrot.eval.evaluators.base.Metric`](ref:parrot.eval.evaluators.base).
+Re-exported from [`parrot.eval.evaluators.base.Metric`](API-Reference-parrot.eval.evaluators.base).

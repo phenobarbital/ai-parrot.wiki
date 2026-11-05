@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.crew.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/crew/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/telegram/crew/registry.py)
 
 Thread-safe in-memory registry of active agents in a crew.
 
@@ -9,7 +9,7 @@ by Telegram username or agent name.
 
 ## Alias `AgentCard`
 
-Re-exported from [`parrot.integrations.telegram.crew.agent_card.AgentCard`](ref:parrot.integrations.telegram.crew.agent_card).
+Re-exported from [`parrot.integrations.telegram.crew.agent_card.AgentCard`](API-Reference-parrot.integrations.telegram.crew.agent_card).
 
 ## Class `CrewRegistry`
 

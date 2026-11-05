@@ -1,6 +1,6 @@
 # parrot.clients.vllm.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-vllm/src/parrot/clients/vllm/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-vllm/src/parrot/clients/vllm/client.py)
 
 vLLM client for AI-Parrot.
 
@@ -10,25 +10,25 @@ sampling parameters, and batch processing.
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.responses.AIMessage`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AIMessage`](API-Reference-parrot.models.responses).
 
 ## Alias `LocalLLMClient`
 
-Re-exported from [`parrot.clients.local.LocalLLMClient`](ref:parrot.clients.local).
+Re-exported from [`parrot.clients.local.LocalLLMClient`](API-Reference-parrot.clients.local).
 
 ## Alias `LocalLLMModel`
 
-Re-exported from [`parrot.clients.local.models.LocalLLMModel`](ref:parrot.clients.local.models).
+Re-exported from [`parrot.clients.local.models.LocalLLMModel`](API-Reference-parrot.clients.local.models).
 
 ## Alias `VLLMServerInfo`
 
-Re-exported from [`parrot.clients.vllm.models.VLLMServerInfo`](ref:parrot.clients.vllm.models).
+Re-exported from [`parrot.clients.vllm.models.VLLMServerInfo`](API-Reference-parrot.clients.vllm.models).
 
 ## Attribute `logger`
 
 ## Alias `pydantic_to_guided_json`
 
-Re-exported from [`parrot.clients.vllm.models.pydantic_to_guided_json`](ref:parrot.clients.vllm.models).
+Re-exported from [`parrot.clients.vllm.models.pydantic_to_guided_json`](API-Reference-parrot.clients.vllm.models).
 
 ## Class `vLLMClient`
 

@@ -1,6 +1,6 @@
 # parrot.security.groundedness.evidence
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/security/groundedness/evidence.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/security/groundedness/evidence.py)
 
 Per-turn evidence index for groundedness scoring.
 
@@ -11,11 +11,11 @@ scorer's precision-aware tolerance and contradicted-band checks.
 
 ## Alias `Atom`
 
-Re-exported from [`parrot.security.groundedness.models.Atom`](ref:parrot.security.groundedness.models).
+Re-exported from [`parrot.security.groundedness.models.Atom`](API-Reference-parrot.security.groundedness.models).
 
 ## Alias `AtomKind`
 
-Re-exported from [`parrot.security.groundedness.models.AtomKind`](ref:parrot.security.groundedness.models).
+Re-exported from [`parrot.security.groundedness.models.AtomKind`](API-Reference-parrot.security.groundedness.models).
 
 ## Class `EvidenceIndex`
 
@@ -52,14 +52,14 @@ Returns: `EvidenceIndex` — The populated :class:`EvidenceIndex`.
 
 ## Alias `GroundednessPolicy`
 
-Re-exported from [`parrot.security.groundedness.policy.GroundednessPolicy`](ref:parrot.security.groundedness.policy).
+Re-exported from [`parrot.security.groundedness.policy.GroundednessPolicy`](API-Reference-parrot.security.groundedness.policy).
 
 ## Alias `ToolCall`
 
-Re-exported from [`parrot.models.basic.ToolCall`](ref:parrot.models.basic).
+Re-exported from [`parrot.models.basic.ToolCall`](API-Reference-parrot.models.basic).
 
 ## Alias `extract_atoms`
 
-Re-exported from [`parrot.security.groundedness.extractors.extract_atoms`](ref:parrot.security.groundedness.extractors).
+Re-exported from [`parrot.security.groundedness.extractors.extract_atoms`](API-Reference-parrot.security.groundedness.extractors).
 
 ## Attribute `logger`

@@ -1,6 +1,6 @@
 # parrot.bots.stores.local
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/stores/local.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/stores/local.py)
 
 LocalKBMixin: Mixin to add local markdown KB support to agents.
 
@@ -9,7 +9,7 @@ the agent's local directory structure (AGENTS_DIR/<agent_name>/kb/).
 
 ## Alias `AGENTS_DIR`
 
-Re-exported from [`parrot.conf.AGENTS_DIR`](ref:parrot.conf).
+Re-exported from [`parrot.conf.AGENTS_DIR`](API-Reference-parrot.conf).
 
 ## Class `LocalKBMixin`
 

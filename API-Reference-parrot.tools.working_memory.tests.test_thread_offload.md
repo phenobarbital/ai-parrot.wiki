@@ -1,6 +1,6 @@
 # parrot.tools.working_memory.tests.test_thread_offload
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/working_memory/tests/test_thread_offload.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/working_memory/tests/test_thread_offload.py)
 
 Tests for the CPU-bound thread-offload optimisation in WorkingMemoryToolkit.
 
@@ -18,7 +18,7 @@ Covers:
 
 ## Alias `CatalogEntry`
 
-Re-exported from [`parrot.tools.working_memory.internals.CatalogEntry`](ref:parrot.tools.working_memory.internals).
+Re-exported from [`parrot.tools.working_memory.internals.CatalogEntry`](API-Reference-parrot.tools.working_memory.internals).
 
 ## Class `TestGating`
 
@@ -120,7 +120,7 @@ The offloaded summary must be byte-for-byte the same as the inline one.
 
 ## Alias `WorkingMemoryToolkit`
 
-Re-exported from [`parrot.tools.working_memory.WorkingMemoryToolkit`](ref:parrot.tools.working_memory).
+Re-exported from [`parrot.tools.working_memory.WorkingMemoryToolkit`](API-Reference-parrot.tools.working_memory).
 
 ## Function `spy`
 

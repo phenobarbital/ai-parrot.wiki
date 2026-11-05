@@ -1,6 +1,6 @@
 # parrot.cli.identity
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/cli/identity.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/cli/identity.py)
 
 CLI identity constants (FEAT-774 hard cut of the FEAT-266 O365_PRINCIPAL bootstrap).
 
@@ -12,4 +12,4 @@ Type: `str`
 
 ## Alias `build_cli_permission_context`
 
-Re-exported from [`parrot.cli.principal.build_cli_permission_context`](ref:parrot.cli.principal).
+Re-exported from [`parrot.cli.principal.build_cli_permission_context`](API-Reference-parrot.cli.principal).

@@ -1,16 +1,16 @@
 # parrot.knowledge.wiki.standup.delta
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/standup/delta.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/standup/delta.py)
 
 Stable new/absent item IDs against the previous same-period brief.
 
 ## Alias `BaseWikiStore`
 
-Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `PeriodWindow`
 
-Re-exported from [`parrot.knowledge.wiki.standup.models.PeriodWindow`](ref:parrot.knowledge.wiki.standup.models).
+Re-exported from [`parrot.knowledge.wiki.standup.models.PeriodWindow`](API-Reference-parrot.knowledge.wiki.standup.models).
 
 ## Function `diff`
 

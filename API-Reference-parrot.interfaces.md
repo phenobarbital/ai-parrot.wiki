@@ -1,6 +1,6 @@
 # parrot.interfaces
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interfaces/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/__init__.py)
 
 Interfaces package - Mixins for bot functionality.
 
@@ -12,8 +12,8 @@ pulling in all LLM client dependencies at import time.
 
 ## Alias `FileManagerInterface`
 
-Re-exported from [`parrot.interfaces.file.FileManagerInterface`](ref:parrot.interfaces.file).
+Re-exported from [`parrot.interfaces.file.FileManagerInterface`](API-Reference-parrot.interfaces.file).
 
 ## Alias `FileMetadata`
 
-Re-exported from [`parrot.interfaces.file.FileMetadata`](ref:parrot.interfaces.file).
+Re-exported from [`parrot.interfaces.file.FileMetadata`](API-Reference-parrot.interfaces.file).

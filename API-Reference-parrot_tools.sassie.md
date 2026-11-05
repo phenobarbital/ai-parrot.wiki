@@ -1,10 +1,10 @@
 # parrot_tools.sassie
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/sassie/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/sassie/__init__.py)
 
 ## Alias `BaseNextStop`
 
-Re-exported from [`parrot_tools.nextstop.base.BaseNextStop`](ref:parrot_tools.nextstop.base).
+Re-exported from `parrot_tools.nextstop.base.BaseNextStop`.
 
 ## Class `ClientInput`
 
@@ -204,4 +204,4 @@ Returns: `RetailerEvaluation`
 
 ## Alias `tool_schema`
 
-Re-exported from [`parrot_tools.decorators.tool_schema`](ref:parrot_tools.decorators).
+Re-exported from `parrot_tools.decorators.tool_schema`.

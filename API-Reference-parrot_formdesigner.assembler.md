@@ -1,6 +1,6 @@
 # parrot_formdesigner.assembler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/assembler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/assembler.py)
 
 FormAssembler — deterministic, LLM-free form assembly.
 
@@ -136,18 +136,18 @@ Returns: `dict[str, Any]` — A new dict with all shortcuts expanded. The input 
 
 ## Alias `FormField`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormField`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormField`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSection`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSection`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSection`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `JsonSchemaExtractor`
 
-Re-exported from [`parrot_formdesigner.extractors.JsonSchemaExtractor`](ref:parrot_formdesigner.extractors).
+Re-exported from [`parrot_formdesigner.extractors.JsonSchemaExtractor`](API-Reference-parrot_formdesigner.extractors).
 
 ## Attribute `logger`

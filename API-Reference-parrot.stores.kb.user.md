@@ -1,18 +1,18 @@
 # parrot.stores.kb.user
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/stores/kb/user.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/stores/kb/user.py)
 
 ## Alias `AbstractKnowledgeBase`
 
-Re-exported from [`parrot.stores.kb.abstract.AbstractKnowledgeBase`](ref:parrot.stores.kb.abstract).
+Re-exported from [`parrot.stores.kb.abstract.AbstractKnowledgeBase`](API-Reference-parrot.stores.kb.abstract).
 
 ## Alias `RedisKnowledgeBase`
 
-Re-exported from [`parrot.stores.kb.redis.RedisKnowledgeBase`](ref:parrot.stores.kb.redis).
+Re-exported from [`parrot.stores.kb.redis.RedisKnowledgeBase`](API-Reference-parrot.stores.kb.redis).
 
 ## Alias `RequestContext`
 
-Re-exported from [`parrot.utils.helpers.RequestContext`](ref:parrot.utils.helpers).
+Re-exported from [`parrot.utils.helpers.RequestContext`](API-Reference-parrot.utils.helpers).
 
 ## Class `SessionStateKB`
 
@@ -38,7 +38,7 @@ Returns: `List[Dict]`
 
 ## Alias `TTLCache`
 
-Re-exported from [`parrot.stores.kb.cache.TTLCache`](ref:parrot.stores.kb.cache).
+Re-exported from [`parrot.stores.kb.cache.TTLCache`](API-Reference-parrot.stores.kb.cache).
 
 ## Class `UserInfo`
 
@@ -253,4 +253,4 @@ Returns: `List[Dict]`
 
 ## Alias `lazy_import`
 
-Re-exported from [`parrot._imports.lazy_import`](ref:parrot._imports).
+Re-exported from [`parrot._imports.lazy_import`](API-Reference-parrot._imports).

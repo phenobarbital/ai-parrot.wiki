@@ -1,6 +1,6 @@
 # parrot.integrations.slack.wrapper
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/slack/wrapper.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/slack/wrapper.py)
 
 Slack Agent Wrapper.
 
@@ -9,27 +9,27 @@ signature verification, and event deduplication.
 
 ## Alias `AbstractBot`
 
-Re-exported from [`parrot.bots.abstract.AbstractBot`](ref:parrot.bots.abstract).
+Re-exported from [`parrot.bots.abstract.AbstractBot`](API-Reference-parrot.bots.abstract).
 
 ## Alias `AppLinkIssuer`
 
-Re-exported from [`parrot.integrations.slack.commands.connection_commands.AppLinkIssuer`](ref:parrot.integrations.slack.commands.connection_commands).
+Re-exported from [`parrot.integrations.slack.commands.connection_commands.AppLinkIssuer`](API-Reference-parrot.integrations.slack.commands.connection_commands).
 
 ## Alias `ConversationMemory`
 
-Re-exported from [`parrot.memory.ConversationMemory`](ref:parrot.memory).
+Re-exported from [`parrot.memory.ConversationMemory`](API-Reference-parrot.memory).
 
 ## Alias `EventDeduplicator`
 
-Re-exported from [`parrot.integrations.slack.dedup.EventDeduplicator`](ref:parrot.integrations.slack.dedup).
+Re-exported from [`parrot.integrations.slack.dedup.EventDeduplicator`](API-Reference-parrot.integrations.slack.dedup).
 
 ## Alias `InMemoryConversation`
 
-Re-exported from [`parrot.memory.InMemoryConversation`](ref:parrot.memory).
+Re-exported from [`parrot.memory.InMemoryConversation`](API-Reference-parrot.memory).
 
 ## Alias `JiraOAuthManager`
 
-Re-exported from [`parrot.auth.jira_oauth.JiraOAuthManager`](ref:parrot.auth.jira_oauth).
+Re-exported from [`parrot.auth.jira_oauth.JiraOAuthManager`](API-Reference-parrot.auth.jira_oauth).
 
 ## Attribute `MessageInterceptor`
 
@@ -37,15 +37,15 @@ Async callable given the raw Slack event dict; returns True when it consumed the
 
 ## Alias `OutputMode`
 
-Re-exported from [`parrot.models.outputs.OutputMode`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
 ## Alias `ParsedResponse`
 
-Re-exported from [`parrot.integrations.parser.ParsedResponse`](ref:parrot.integrations.parser).
+Re-exported from [`parrot.integrations.parser.ParsedResponse`](API-Reference-parrot.integrations.parser).
 
 ## Alias `SlackAgentConfig`
 
-Re-exported from [`parrot.integrations.slack.models.SlackAgentConfig`](ref:parrot.integrations.slack.models).
+Re-exported from [`parrot.integrations.slack.models.SlackAgentConfig`](API-Reference-parrot.integrations.slack.models).
 
 ## Class `SlackAgentWrapper`
 
@@ -140,19 +140,19 @@ Returns: `Optional[str]` — The DM channel id, or ``None`` on failure.
 
 ## Alias `SlackAssistantHandler`
 
-Re-exported from [`parrot.integrations.slack.assistant.SlackAssistantHandler`](ref:parrot.integrations.slack.assistant).
+Re-exported from [`parrot.integrations.slack.assistant.SlackAssistantHandler`](API-Reference-parrot.integrations.slack.assistant).
 
 ## Alias `SlackCommandRouter`
 
-Re-exported from [`parrot.integrations.slack.commands.SlackCommandRouter`](ref:parrot.integrations.slack.commands).
+Re-exported from [`parrot.integrations.slack.commands.SlackCommandRouter`](API-Reference-parrot.integrations.slack.commands).
 
 ## Alias `SlackInteractiveHandler`
 
-Re-exported from [`parrot.integrations.slack.interactive.SlackInteractiveHandler`](ref:parrot.integrations.slack.interactive).
+Re-exported from [`parrot.integrations.slack.interactive.SlackInteractiveHandler`](API-Reference-parrot.integrations.slack.interactive).
 
 ## Alias `SlackOAuthNotifier`
 
-Re-exported from [`parrot.integrations.slack.oauth_callback.SlackOAuthNotifier`](ref:parrot.integrations.slack.oauth_callback).
+Re-exported from [`parrot.integrations.slack.oauth_callback.SlackOAuthNotifier`](API-Reference-parrot.integrations.slack.oauth_callback).
 
 ## Function `convert_markdown_to_mrkdwn`
 
@@ -176,12 +176,12 @@ Returns: `str`
 
 ## Alias `parse_response`
 
-Re-exported from [`parrot.integrations.parser.parse_response`](ref:parrot.integrations.parser).
+Re-exported from [`parrot.integrations.parser.parse_response`](API-Reference-parrot.integrations.parser).
 
 ## Alias `register_connection_commands`
 
-Re-exported from [`parrot.integrations.slack.commands.connection_commands.register_connection_commands`](ref:parrot.integrations.slack.commands.connection_commands).
+Re-exported from [`parrot.integrations.slack.commands.connection_commands.register_connection_commands`](API-Reference-parrot.integrations.slack.commands.connection_commands).
 
 ## Alias `verify_slack_signature_raw`
 
-Re-exported from [`parrot.integrations.slack.security.verify_slack_signature_raw`](ref:parrot.integrations.slack.security).
+Re-exported from [`parrot.integrations.slack.security.verify_slack_signature_raw`](API-Reference-parrot.integrations.slack.security).

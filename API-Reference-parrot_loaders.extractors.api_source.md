@@ -1,6 +1,6 @@
 # parrot_loaders.extractors.api_source
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-loaders/src/parrot_loaders/extractors/api_source.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-loaders/src/parrot_loaders/extractors/api_source.py)
 
 REST API data source for structured record extraction.
 
@@ -34,8 +34,8 @@ Returns: `list[str]` — List of field names from first record.
 
 ## Alias `ExtractDataSource`
 
-Re-exported from [`parrot_loaders.extractors.base.ExtractDataSource`](ref:parrot_loaders.extractors.base).
+Re-exported from [`parrot_loaders.extractors.base.ExtractDataSource`](API-Reference-parrot_loaders.extractors.base).
 
 ## Alias `ExtractionResult`
 
-Re-exported from [`parrot_loaders.extractors.base.ExtractionResult`](ref:parrot_loaders.extractors.base).
+Re-exported from [`parrot_loaders.extractors.base.ExtractionResult`](API-Reference-parrot_loaders.extractors.base).

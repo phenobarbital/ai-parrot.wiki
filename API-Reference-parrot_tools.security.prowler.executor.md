@@ -1,6 +1,6 @@
 # parrot_tools.security.prowler.executor
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/security/prowler/executor.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/security/prowler/executor.py)
 
 Prowler executor for running cloud security scans.
 
@@ -9,11 +9,11 @@ and scan execution methods.
 
 ## Alias `BaseExecutor`
 
-Re-exported from [`parrot_tools.security.base_executor.BaseExecutor`](ref:parrot_tools.security.base_executor).
+Re-exported from [`parrot_tools.security.base_executor.BaseExecutor`](API-Reference-parrot_tools.security.base_executor).
 
 ## Alias `ProwlerConfig`
 
-Re-exported from [`parrot_tools.security.prowler.config.ProwlerConfig`](ref:parrot_tools.security.prowler.config).
+Re-exported from [`parrot_tools.security.prowler.config.ProwlerConfig`](API-Reference-parrot_tools.security.prowler.config).
 
 ## Class `ProwlerExecutor`
 

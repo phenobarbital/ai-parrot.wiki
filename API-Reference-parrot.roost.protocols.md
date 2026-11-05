@@ -1,24 +1,24 @@
 # parrot.roost.protocols
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/roost/protocols.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/roost/protocols.py)
 
 Roost interaction protocols — pure per-conversation state machines (FEAT-747 M2).
 
 ## Alias `AgentAddress`
 
-Re-exported from [`parrot.roost.messages.AgentAddress`](ref:parrot.roost.messages).
+Re-exported from [`parrot.roost.messages.AgentAddress`](API-Reference-parrot.roost.messages).
 
 ## Alias `Award`
 
-Re-exported from [`parrot.roost.scoring.Award`](ref:parrot.roost.scoring).
+Re-exported from [`parrot.roost.scoring.Award`](API-Reference-parrot.roost.scoring).
 
 ## Alias `Bid`
 
-Re-exported from [`parrot.roost.scoring.Bid`](ref:parrot.roost.scoring).
+Re-exported from [`parrot.roost.scoring.Bid`](API-Reference-parrot.roost.scoring).
 
 ## Alias `BidScorer`
 
-Re-exported from [`parrot.roost.scoring.BidScorer`](ref:parrot.roost.scoring).
+Re-exported from [`parrot.roost.scoring.BidScorer`](API-Reference-parrot.roost.scoring).
 
 ## Class `ContractNetMachine`
 
@@ -90,11 +90,11 @@ Fields:
 
 ## Alias `FailureCode`
 
-Re-exported from [`parrot.roost.performatives.FailureCode`](ref:parrot.roost.performatives).
+Re-exported from [`parrot.roost.performatives.FailureCode`](API-Reference-parrot.roost.performatives).
 
 ## Alias `FailureInfo`
 
-Re-exported from [`parrot.roost.messages.FailureInfo`](ref:parrot.roost.messages).
+Re-exported from [`parrot.roost.messages.FailureInfo`](API-Reference-parrot.roost.messages).
 
 ## Class `InformMachine`
 
@@ -128,7 +128,7 @@ Returns: `Transition`
 
 ## Alias `InteractionProtocol`
 
-Re-exported from [`parrot.roost.performatives.InteractionProtocol`](ref:parrot.roost.performatives).
+Re-exported from [`parrot.roost.performatives.InteractionProtocol`](API-Reference-parrot.roost.performatives).
 
 ## Attribute `MACHINES`
 
@@ -136,7 +136,7 @@ Type: `dict[InteractionProtocol, ProtocolMachine]`
 
 ## Alias `Performative`
 
-Re-exported from [`parrot.roost.performatives.Performative`](ref:parrot.roost.performatives).
+Re-exported from [`parrot.roost.performatives.Performative`](API-Reference-parrot.roost.performatives).
 
 ## Class `ProtocolEngine`
 
@@ -353,7 +353,7 @@ Returns: `Transition`
 
 ## Alias `RoostMessage`
 
-Re-exported from [`parrot.roost.messages.RoostMessage`](ref:parrot.roost.messages).
+Re-exported from [`parrot.roost.messages.RoostMessage`](API-Reference-parrot.roost.messages).
 
 ## Class `SubscribeMachine`
 
@@ -406,4 +406,4 @@ Fields:
 
 ## Alias `rank_bids`
 
-Re-exported from [`parrot.roost.scoring.rank_bids`](ref:parrot.roost.scoring).
+Re-exported from [`parrot.roost.scoring.rank_bids`](API-Reference-parrot.roost.scoring).

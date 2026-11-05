@@ -1,6 +1,6 @@
 # parrot_formdesigner.audio.normalize
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/audio/normalize/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/audio/normalize/__init__.py)
 
 Typed post-processors for spoken form answers (FEAT-653).
 
@@ -9,15 +9,15 @@ pure and sync (the audio engine never awaits) and never raises.
 
 ## Alias `NormalizeContext`
 
-Re-exported from [`parrot_formdesigner.audio.normalize.base.NormalizeContext`](ref:parrot_formdesigner.audio.normalize.base).
+Re-exported from [`parrot_formdesigner.audio.normalize.base.NormalizeContext`](API-Reference-parrot_formdesigner.audio.normalize.base).
 
 ## Alias `NormalizeResult`
 
-Re-exported from [`parrot_formdesigner.audio.normalize.base.NormalizeResult`](ref:parrot_formdesigner.audio.normalize.base).
+Re-exported from [`parrot_formdesigner.audio.normalize.base.NormalizeResult`](API-Reference-parrot_formdesigner.audio.normalize.base).
 
 ## Alias `REFINABLE_TYPES`
 
-Re-exported from [`parrot_formdesigner.audio.normalize.base.REFINABLE_TYPES`](ref:parrot_formdesigner.audio.normalize.base).
+Re-exported from [`parrot_formdesigner.audio.normalize.base.REFINABLE_TYPES`](API-Reference-parrot_formdesigner.audio.normalize.base).
 
 ## Function `normalize_spoken`
 

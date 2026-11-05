@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.linked.executor
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/outputs/a2ui/linked/executor.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/linked/executor.py)
 
 Python reference executor for linked A2UI surfaces (FEAT-598 spec §3 M5).
 
@@ -10,7 +10,7 @@ for data errors: a failing source yields ``SourceOutcome(error=<stable code>)``.
 
 ## Alias `DerivedDataSource`
 
-Re-exported from [`parrot.outputs.a2ui.linked.models.DerivedDataSource`](ref:parrot.outputs.a2ui.linked.models).
+Re-exported from [`parrot.outputs.a2ui.linked.models.DerivedDataSource`](API-Reference-parrot.outputs.a2ui.linked.models).
 
 ## Attribute `ERROR_STATUS`
 
@@ -37,25 +37,25 @@ Returns: `dict[str, Any]`
 
 ## Alias `Join`
 
-Re-exported from [`parrot.outputs.a2ui.linked.models.Join`](ref:parrot.outputs.a2ui.linked.models).
+Re-exported from [`parrot.outputs.a2ui.linked.models.Join`](API-Reference-parrot.outputs.a2ui.linked.models).
 
 ## Alias `LinkedDataSource`
 
-Re-exported from [`parrot.outputs.a2ui.linked.models.LinkedDataSource`](ref:parrot.outputs.a2ui.linked.models).
+Re-exported from [`parrot.outputs.a2ui.linked.models.LinkedDataSource`](API-Reference-parrot.outputs.a2ui.linked.models).
 
 ## Alias `LinkedSource`
 
-Re-exported from [`parrot.outputs.a2ui.linked.models.LinkedSource`](ref:parrot.outputs.a2ui.linked.models).
+Re-exported from [`parrot.outputs.a2ui.linked.models.LinkedSource`](API-Reference-parrot.outputs.a2ui.linked.models).
 
 ## Attribute `PROBE_FETCH_ROWS`
 
 ## Alias `PermissionContext`
 
-Re-exported from [`parrot.auth.permission.PermissionContext`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.PermissionContext`](API-Reference-parrot.auth.permission).
 
 ## Alias `Pivot`
 
-Re-exported from [`parrot.outputs.a2ui.linked.models.Pivot`](ref:parrot.outputs.a2ui.linked.models).
+Re-exported from [`parrot.outputs.a2ui.linked.models.Pivot`](API-Reference-parrot.outputs.a2ui.linked.models).
 
 ## Class `SourceOutcome`
 
@@ -74,7 +74,7 @@ Fields:
 
 ## Alias `Union_`
 
-Re-exported from [`parrot.outputs.a2ui.linked.models.Union_`](ref:parrot.outputs.a2ui.linked.models).
+Re-exported from [`parrot.outputs.a2ui.linked.models.Union_`](API-Reference-parrot.outputs.a2ui.linked.models).
 
 ## Function `dependencies_of`
 
@@ -90,7 +90,7 @@ Returns: `list[str]`
 
 ## Alias `derive_conditions`
 
-Re-exported from [`parrot.outputs.a2ui.linked.conditions.derive_conditions`](ref:parrot.outputs.a2ui.linked.conditions).
+Re-exported from [`parrot.outputs.a2ui.linked.conditions.derive_conditions`](API-Reference-parrot.outputs.a2ui.linked.conditions).
 
 ## Function `execute_sources`
 

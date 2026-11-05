@@ -1,6 +1,6 @@
 # parrot.bots.flows.agents.orchestrator
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/flows/agents/orchestrator.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/flows/agents/orchestrator.py)
 
 Orchestrator agent for coordinating multiple specialized agents.
 
@@ -13,39 +13,39 @@ All class signatures are preserved; no API changes.
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.responses.AIMessage`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AIMessage`](API-Reference-parrot.models.responses).
 
 ## Alias `AbstractBot`
 
-Re-exported from [`parrot.bots.abstract.AbstractBot`](ref:parrot.bots.abstract).
+Re-exported from [`parrot.bots.abstract.AbstractBot`](API-Reference-parrot.bots.abstract).
 
 ## Alias `AgentContext`
 
-Re-exported from [`parrot.tools.agent.AgentContext`](ref:parrot.tools.agent).
+Re-exported from [`parrot.tools.agent.AgentContext`](API-Reference-parrot.tools.agent).
 
 ## Alias `AgentTool`
 
-Re-exported from [`parrot.tools.agent.AgentTool`](ref:parrot.tools.agent).
+Re-exported from [`parrot.tools.agent.AgentTool`](API-Reference-parrot.tools.agent).
 
 ## Alias `BasicAgent`
 
-Re-exported from [`parrot.bots.agent.BasicAgent`](ref:parrot.bots.agent).
+Re-exported from [`parrot.bots.agent.BasicAgent`](API-Reference-parrot.bots.agent).
 
 ## Alias `CompletionUsage`
 
-Re-exported from [`parrot.models.basic.CompletionUsage`](ref:parrot.models.basic).
+Re-exported from [`parrot.models.basic.CompletionUsage`](API-Reference-parrot.models.basic).
 
 ## Alias `ConferenceResult`
 
-Re-exported from [`parrot.models.conference.ConferenceResult`](ref:parrot.models.conference).
+Re-exported from [`parrot.models.conference.ConferenceResult`](API-Reference-parrot.models.conference).
 
 ## Alias `ConferenceRound`
 
-Re-exported from [`parrot.models.conference.ConferenceRound`](ref:parrot.models.conference).
+Re-exported from [`parrot.models.conference.ConferenceRound`](API-Reference-parrot.models.conference).
 
 ## Alias `NodeResult`
 
-Re-exported from [`parrot.bots.flows.core.result.NodeResult`](ref:parrot.bots.flows.core.result).
+Re-exported from [`parrot.bots.flows.core.result.NodeResult`](API-Reference-parrot.bots.flows.core.result).
 
 ## Class `OrchestratorAgent`
 
@@ -187,8 +187,8 @@ to answer.
 
 ## Alias `PeerVote`
 
-Re-exported from [`parrot.models.conference.PeerVote`](ref:parrot.models.conference).
+Re-exported from [`parrot.models.conference.PeerVote`](API-Reference-parrot.models.conference).
 
 ## Alias `agent_registry`
 
-Re-exported from [`parrot.registry.agent_registry`](ref:parrot.registry).
+Re-exported from [`parrot.registry.agent_registry`](API-Reference-parrot.registry).

@@ -1,6 +1,6 @@
 # parrot.clients.amazon.nova.audio
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/nova/audio.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/nova/audio.py)
 
 NovaAudio — bidirectional voice streaming mixin for NovaClient (FEAT-315).
 
@@ -49,15 +49,15 @@ design.
 
 ## Alias `LiveCompletionUsage`
 
-Re-exported from [`parrot.models.voice.LiveCompletionUsage`](ref:parrot.models.voice).
+Re-exported from [`parrot.models.voice.LiveCompletionUsage`](API-Reference-parrot.models.voice).
 
 ## Alias `LiveToolCall`
 
-Re-exported from [`parrot.models.voice.LiveToolCall`](ref:parrot.models.voice).
+Re-exported from [`parrot.models.voice.LiveToolCall`](API-Reference-parrot.models.voice).
 
 ## Alias `LiveVoiceResponse`
 
-Re-exported from [`parrot.models.voice.LiveVoiceResponse`](ref:parrot.models.voice).
+Re-exported from [`parrot.models.voice.LiveVoiceResponse`](API-Reference-parrot.models.voice).
 
 ## Attribute `NOVA_VOICE_CATALOG`
 
@@ -119,20 +119,20 @@ Returns: `AsyncIterator[LiveVoiceResponse]`
 
 ## Alias `PermissionContext`
 
-Re-exported from [`parrot.auth.permission.PermissionContext`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.PermissionContext`](API-Reference-parrot.auth.permission).
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot.tools.abstract.ToolResult`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.ToolResult`](API-Reference-parrot.tools.abstract).
 
 ## Alias `VoiceStreamOptions`
 
-Re-exported from [`parrot.models.voice.VoiceStreamOptions`](ref:parrot.models.voice).
+Re-exported from [`parrot.models.voice.VoiceStreamOptions`](API-Reference-parrot.models.voice).
 
 ## Alias `VoiceTurnMetadata`
 
-Re-exported from [`parrot.models.voice.VoiceTurnMetadata`](ref:parrot.models.voice).
+Re-exported from [`parrot.models.voice.VoiceTurnMetadata`](API-Reference-parrot.models.voice).
 
 ## Alias `translate_bedrock_model`
 
-Re-exported from [`parrot.clients.amazon.models.translate`](ref:parrot.clients.amazon.models).
+Re-exported from [`parrot.clients.amazon.models.translate`](API-Reference-parrot.clients.amazon.models).

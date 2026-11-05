@@ -1,6 +1,6 @@
 # parrot_tools.querysource.dialect
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/querysource/dialect.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/querysource/dialect.py)
 
 QuerySource conditions dialect: static reference, validators and payload builder (spec §3 M3).
 
@@ -20,15 +20,15 @@ Type: `tuple[str, ...]`
 
 ## Alias `DialectReference`
 
-Re-exported from [`parrot_tools.querysource.models.DialectReference`](ref:parrot_tools.querysource.models).
+Re-exported from [`parrot_tools.querysource.models.DialectReference`](API-Reference-parrot_tools.querysource.models).
 
 ## Alias `FilterValue`
 
-Re-exported from [`parrot_tools.querysource.models.FilterValue`](ref:parrot_tools.querysource.models).
+Re-exported from [`parrot_tools.querysource.models.FilterValue`](API-Reference-parrot_tools.querysource.models).
 
 ## Alias `InvalidConditionsError`
 
-Re-exported from [`parrot_tools.querysource.errors.InvalidConditionsError`](ref:parrot_tools.querysource.errors).
+Re-exported from [`parrot_tools.querysource.errors.InvalidConditionsError`](API-Reference-parrot_tools.querysource.errors).
 
 ## Attribute `JSONB_OPERATORS`
 

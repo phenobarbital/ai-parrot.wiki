@@ -1,6 +1,6 @@
 # parrot.tools.compression.codecs.json_compact
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/compression/codecs/json_compact.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/compression/codecs/json_compact.py)
 
 ``json_compact`` codec — MINIMAL-level, strictly lossless compression.
 
@@ -16,11 +16,11 @@ TASK-1954).
 
 ## Alias `CompressionOutcome`
 
-Re-exported from [`parrot.tools.compression.protocol.CompressionOutcome`](ref:parrot.tools.compression.protocol).
+Re-exported from [`parrot.tools.compression.protocol.CompressionOutcome`](API-Reference-parrot.tools.compression.protocol).
 
 ## Alias `FilterLevel`
 
-Re-exported from [`parrot.tools.compression.levels.FilterLevel`](ref:parrot.tools.compression.levels).
+Re-exported from [`parrot.tools.compression.levels.FilterLevel`](API-Reference-parrot.tools.compression.levels).
 
 ## Class `JsonCompactCodec`
 
@@ -63,4 +63,4 @@ Returns: `CompressionOutcome` — class:`CompressionOutcome` with ``lossy`` alwa
 
 ## Alias `register_codec`
 
-Re-exported from [`parrot.tools.compression.protocol.register_codec`](ref:parrot.tools.compression.protocol).
+Re-exported from [`parrot.tools.compression.protocol.register_codec`](API-Reference-parrot.tools.compression.protocol).

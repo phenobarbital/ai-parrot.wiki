@@ -1,12 +1,12 @@
 # parrot_tools.hooba.importer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/hooba/importer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/hooba/importer.py)
 
 BBVA statement → purchase-invoice drafts (FEAT-602 M10). Transport-agnostic.
 
 ## Alias `BankExpenseRow`
 
-Re-exported from [`parrot_tools.hooba.models.BankExpenseRow`](ref:parrot_tools.hooba.models).
+Re-exported from [`parrot_tools.hooba.models.BankExpenseRow`](API-Reference-parrot_tools.hooba.models).
 
 ## Class `BbvaImporter`
 
@@ -47,7 +47,7 @@ Returns: `list[DraftReceipt]`
 
 ## Alias `BbvaStatement`
 
-Re-exported from [`parrot_tools.hooba.models.BbvaStatement`](ref:parrot_tools.hooba.models).
+Re-exported from [`parrot_tools.hooba.models.BbvaStatement`](API-Reference-parrot_tools.hooba.models).
 
 ## Attribute `CONTACT_THRESHOLD`
 
@@ -55,21 +55,21 @@ Re-exported from [`parrot_tools.hooba.models.BbvaStatement`](ref:parrot_tools.ho
 
 ## Alias `ContactMatch`
 
-Re-exported from [`parrot_tools.hooba.models.ContactMatch`](ref:parrot_tools.hooba.models).
+Re-exported from [`parrot_tools.hooba.models.ContactMatch`](API-Reference-parrot_tools.hooba.models).
 
 ## Alias `DeductibilityVerdict`
 
-Re-exported from [`parrot_tools.hooba.models.DeductibilityVerdict`](ref:parrot_tools.hooba.models).
+Re-exported from [`parrot_tools.hooba.models.DeductibilityVerdict`](API-Reference-parrot_tools.hooba.models).
 
 ## Attribute `DraftCreator`
 
 ## Alias `DraftReceipt`
 
-Re-exported from [`parrot_tools.hooba.models.DraftReceipt`](ref:parrot_tools.hooba.models).
+Re-exported from [`parrot_tools.hooba.models.DraftReceipt`](API-Reference-parrot_tools.hooba.models).
 
 ## Alias `ImportManifest`
 
-Re-exported from [`parrot_tools.hooba.bank.ImportManifest`](ref:parrot_tools.hooba.bank).
+Re-exported from [`parrot_tools.hooba.bank.ImportManifest`](API-Reference-parrot_tools.hooba.bank).
 
 ## Class `PlannedDraft`
 
@@ -86,22 +86,22 @@ Fields:
 
 ## Alias `PurchaseInvoiceDraft`
 
-Re-exported from [`parrot_tools.hooba.models.PurchaseInvoiceDraft`](ref:parrot_tools.hooba.models).
+Re-exported from [`parrot_tools.hooba.models.PurchaseInvoiceDraft`](API-Reference-parrot_tools.hooba.models).
 
 ## Alias `PurchaseInvoiceLineDraft`
 
-Re-exported from [`parrot_tools.hooba.models.PurchaseInvoiceLineDraft`](ref:parrot_tools.hooba.models).
+Re-exported from [`parrot_tools.hooba.models.PurchaseInvoiceLineDraft`](API-Reference-parrot_tools.hooba.models).
 
 ## Alias `RuleEngine`
 
-Re-exported from [`parrot_tools.hooba.rules.RuleEngine`](ref:parrot_tools.hooba.rules).
+Re-exported from [`parrot_tools.hooba.rules.RuleEngine`](API-Reference-parrot_tools.hooba.rules).
 
 ## Alias `load_manifest`
 
-Re-exported from [`parrot_tools.hooba.bank.load_manifest`](ref:parrot_tools.hooba.bank).
+Re-exported from [`parrot_tools.hooba.bank.load_manifest`](API-Reference-parrot_tools.hooba.bank).
 
 ## Attribute `logger`
 
 ## Alias `write_manifest`
 
-Re-exported from [`parrot_tools.hooba.bank.write_manifest`](ref:parrot_tools.hooba.bank).
+Re-exported from [`parrot_tools.hooba.bank.write_manifest`](API-Reference-parrot_tools.hooba.bank).

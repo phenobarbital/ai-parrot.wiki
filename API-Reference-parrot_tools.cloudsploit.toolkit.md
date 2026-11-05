@@ -1,6 +1,6 @@
 # parrot_tools.cloudsploit.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/cloudsploit/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/cloudsploit/toolkit.py)
 
 CloudSploit Security Scanning Toolkit for AI-Parrot.
 
@@ -10,19 +10,19 @@ async method is automatically exposed as an agent tool.
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot_tools.toolkit.AbstractToolkit`](ref:parrot_tools.toolkit).
+Re-exported from `parrot_tools.toolkit.AbstractToolkit`.
 
 ## Alias `CloudProvider`
 
-Re-exported from [`parrot_tools.cloudsploit.models.CloudProvider`](ref:parrot_tools.cloudsploit.models).
+Re-exported from [`parrot_tools.cloudsploit.models.CloudProvider`](API-Reference-parrot_tools.cloudsploit.models).
 
 ## Alias `CloudSploitConfig`
 
-Re-exported from [`parrot_tools.cloudsploit.models.CloudSploitConfig`](ref:parrot_tools.cloudsploit.models).
+Re-exported from [`parrot_tools.cloudsploit.models.CloudSploitConfig`](API-Reference-parrot_tools.cloudsploit.models).
 
 ## Alias `CloudSploitExecutor`
 
-Re-exported from [`parrot_tools.cloudsploit.executor.CloudSploitExecutor`](ref:parrot_tools.cloudsploit.executor).
+Re-exported from [`parrot_tools.cloudsploit.executor.CloudSploitExecutor`](API-Reference-parrot_tools.cloudsploit.executor).
 
 ## Class `CloudSploitToolkit`
 
@@ -250,60 +250,60 @@ is available.
 
 ## Alias `ComparisonReport`
 
-Re-exported from [`parrot_tools.cloudsploit.models.ComparisonReport`](ref:parrot_tools.cloudsploit.models).
+Re-exported from [`parrot_tools.cloudsploit.models.ComparisonReport`](API-Reference-parrot_tools.cloudsploit.models).
 
 ## Alias `ComplianceFramework`
 
-Re-exported from [`parrot_tools.cloudsploit.models.ComplianceFramework`](ref:parrot_tools.cloudsploit.models).
+Re-exported from [`parrot_tools.cloudsploit.models.ComplianceFramework`](API-Reference-parrot_tools.cloudsploit.models).
 
 ## Alias `EcrCollectionPlan`
 
-Re-exported from [`parrot_tools.cloudsploit.models.EcrCollectionPlan`](ref:parrot_tools.cloudsploit.models).
+Re-exported from [`parrot_tools.cloudsploit.models.EcrCollectionPlan`](API-Reference-parrot_tools.cloudsploit.models).
 
 ## Alias `EcrCollectionResult`
 
-Re-exported from [`parrot_tools.cloudsploit.models.EcrCollectionResult`](ref:parrot_tools.cloudsploit.models).
+Re-exported from [`parrot_tools.cloudsploit.models.EcrCollectionResult`](API-Reference-parrot_tools.cloudsploit.models).
 
 ## Alias `EcrRepoPlan`
 
-Re-exported from [`parrot_tools.cloudsploit.models.EcrRepoPlan`](ref:parrot_tools.cloudsploit.models).
+Re-exported from [`parrot_tools.cloudsploit.models.EcrRepoPlan`](API-Reference-parrot_tools.cloudsploit.models).
 
 ## Alias `EcrScanCollector`
 
-Re-exported from [`parrot_tools.cloudsploit.ecr_collector.EcrScanCollector`](ref:parrot_tools.cloudsploit.ecr_collector).
+Re-exported from [`parrot_tools.cloudsploit.ecr_collector.EcrScanCollector`](API-Reference-parrot_tools.cloudsploit.ecr_collector).
 
 ## Alias `EcrSeverity`
 
-Re-exported from [`parrot_tools.cloudsploit.models.EcrSeverity`](ref:parrot_tools.cloudsploit.models).
+Re-exported from [`parrot_tools.cloudsploit.models.EcrSeverity`](API-Reference-parrot_tools.cloudsploit.models).
 
 ## Alias `ReportGenerator`
 
-Re-exported from [`parrot_tools.cloudsploit.reports.ReportGenerator`](ref:parrot_tools.cloudsploit.reports).
+Re-exported from [`parrot_tools.cloudsploit.reports.ReportGenerator`](API-Reference-parrot_tools.cloudsploit.reports).
 
 ## Alias `ReportPersistenceMixin`
 
-Re-exported from [`parrot_tools.security.persistence.ReportPersistenceMixin`](ref:parrot_tools.security.persistence).
+Re-exported from [`parrot_tools.security.persistence.ReportPersistenceMixin`](API-Reference-parrot_tools.security.persistence).
 
 ## Alias `ScanComparator`
 
-Re-exported from [`parrot_tools.cloudsploit.comparator.ScanComparator`](ref:parrot_tools.cloudsploit.comparator).
+Re-exported from [`parrot_tools.cloudsploit.comparator.ScanComparator`](API-Reference-parrot_tools.cloudsploit.comparator).
 
 ## Alias `ScanResult`
 
-Re-exported from [`parrot_tools.cloudsploit.models.ScanResult`](ref:parrot_tools.cloudsploit.models).
+Re-exported from [`parrot_tools.cloudsploit.models.ScanResult`](API-Reference-parrot_tools.cloudsploit.models).
 
 ## Alias `ScanResultParser`
 
-Re-exported from [`parrot_tools.cloudsploit.parser.ScanResultParser`](ref:parrot_tools.cloudsploit.parser).
+Re-exported from [`parrot_tools.cloudsploit.parser.ScanResultParser`](API-Reference-parrot_tools.cloudsploit.parser).
 
 ## Alias `SeverityLevel`
 
-Re-exported from [`parrot_tools.cloudsploit.models.SeverityLevel`](ref:parrot_tools.cloudsploit.models).
+Re-exported from [`parrot_tools.cloudsploit.models.SeverityLevel`](API-Reference-parrot_tools.cloudsploit.models).
 
 ## Alias `pop_persistence_kwargs`
 
-Re-exported from [`parrot_tools.security.persistence.pop_persistence_kwargs`](ref:parrot_tools.security.persistence).
+Re-exported from [`parrot_tools.security.persistence.pop_persistence_kwargs`](API-Reference-parrot_tools.security.persistence).
 
 ## Alias `tool_schema`
 
-Re-exported from [`parrot_tools.decorators.tool_schema`](ref:parrot_tools.decorators).
+Re-exported from `parrot_tools.decorators.tool_schema`.

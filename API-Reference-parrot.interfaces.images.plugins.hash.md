@@ -1,6 +1,6 @@
 # parrot.interfaces.images.plugins.hash
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interfaces/images/plugins/hash.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/images/plugins/hash.py)
 
 ## Class `ImageHashPlugin`
 
@@ -36,4 +36,4 @@ Returns: `str`
 
 ## Alias `ImagePlugin`
 
-Re-exported from [`parrot.interfaces.images.plugins.abstract.ImagePlugin`](ref:parrot.interfaces.images.plugins.abstract).
+Re-exported from [`parrot.interfaces.images.plugins.abstract.ImagePlugin`](API-Reference-parrot.interfaces.images.plugins.abstract).

@@ -1,6 +1,6 @@
 # parrot.memory.compaction.normalize
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/memory/compaction/normalize.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/memory/compaction/normalize.py)
 
 Stage 0 normalization for conversation turns (FEAT-525).
 
@@ -14,7 +14,7 @@ property (idempotence).
 
 ## Alias `ConversationTurn`
 
-Re-exported from [`parrot.memory.abstract.ConversationTurn`](ref:parrot.memory.abstract).
+Re-exported from [`parrot.memory.abstract.ConversationTurn`](API-Reference-parrot.memory.abstract).
 
 ## Attribute `NORM_VERSION`
 
@@ -22,7 +22,7 @@ Type: `str`
 
 ## Alias `ToolInvocation`
 
-Re-exported from [`parrot.memory.compaction.models.ToolInvocation`](ref:parrot.memory.compaction.models).
+Re-exported from [`parrot.memory.compaction.models.ToolInvocation`](API-Reference-parrot.memory.compaction.models).
 
 ## Function `canonical_json_text`
 

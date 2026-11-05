@@ -1,6 +1,6 @@
 # parrot.stores.utils.contextual
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/stores/utils/contextual.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/stores/utils/contextual.py)
 
 Contextual embedding header helper.
 
@@ -32,7 +32,7 @@ Type: `str`
 
 ## Alias `Document`
 
-Re-exported from [`parrot.stores.models.Document`](ref:parrot.stores.models).
+Re-exported from [`parrot.stores.models.Document`](API-Reference-parrot.stores.models).
 
 ## Attribute `KNOWN_PLACEHOLDERS`
 

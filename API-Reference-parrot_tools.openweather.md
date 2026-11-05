@@ -1,12 +1,12 @@
 # parrot_tools.openweather
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/openweather.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/openweather.py)
 
 OpenWeather Tool migrated to use AbstractTool framework with aiohttp.
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot_tools.abstract.AbstractTool`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.AbstractTool`.
 
 ## Class `OpenWeatherArgs`
 
@@ -99,4 +99,4 @@ Returns: `Dict[str, Any]` — File information dictionary
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot_tools.abstract.ToolResult`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.ToolResult`.

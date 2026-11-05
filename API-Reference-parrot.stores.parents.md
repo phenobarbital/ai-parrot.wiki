@@ -1,6 +1,6 @@
 # parrot.stores.parents
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/stores/parents/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/stores/parents/__init__.py)
 
 Parent document searcher package for FEAT-128 — Parent-Child Retrieval.
 
@@ -18,8 +18,8 @@ Usage::
 
 ## Alias `AbstractParentSearcher`
 
-Re-exported from [`parrot.stores.parents.abstract.AbstractParentSearcher`](ref:parrot.stores.parents.abstract).
+Re-exported from [`parrot.stores.parents.abstract.AbstractParentSearcher`](API-Reference-parrot.stores.parents.abstract).
 
 ## Alias `InTableParentSearcher`
 
-Re-exported from [`parrot.stores.parents.in_table.InTableParentSearcher`](ref:parrot.stores.parents.in_table).
+Re-exported from [`parrot.stores.parents.in_table.InTableParentSearcher`](API-Reference-parrot.stores.parents.in_table).

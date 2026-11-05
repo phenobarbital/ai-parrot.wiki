@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.contract
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/contract.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/contract.py)
 
 `## Validation Commands` parsing and over-broad pytest detection (FEAT-563 M1/M9).
 
@@ -10,11 +10,11 @@ Type: `frozenset[str]`
 
 ## Alias `RunnerContract`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.RunnerContract`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.RunnerContract`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Alias `RunnerRegistry`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.runners.registry.RunnerRegistry`](ref:parrot.flows.dev_loop.test_scope.runners.registry).
+Re-exported from [`parrot.flows.dev_loop.test_scope.runners.registry.RunnerRegistry`](API-Reference-parrot.flows.dev_loop.test_scope.runners.registry).
 
 ## Attribute `SPEC_CONTRACT_HEADING`
 
@@ -26,11 +26,11 @@ Type: `int`
 
 ## Alias `TIERS`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.policy.TIERS`](ref:parrot.flows.dev_loop.test_scope.policy).
+Re-exported from [`parrot.flows.dev_loop.test_scope.policy.TIERS`](API-Reference-parrot.flows.dev_loop.test_scope.policy).
 
 ## Alias `TestContract`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.TestContract`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.TestContract`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Attribute `VALIDATION_HEADING`
 

@@ -1,6 +1,6 @@
 # parrot_formdesigner.tools.snippet_authoring
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/tools/snippet_authoring.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/tools/snippet_authoring.py)
 
 LLM authoring surface for snippet bundles (FEAT-459 / M16).
 
@@ -25,15 +25,15 @@ auto-converts every public **async** method into a tool (see
 
 ## Alias `CapabilityManifest`
 
-Re-exported from [`parrot_formdesigner.core.snippets.CapabilityManifest`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.CapabilityManifest`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Alias `CapabilityTier`
 
-Re-exported from [`parrot_formdesigner.core.snippets.CapabilityTier`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.CapabilityTier`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Alias `EquivalenceFixture`
 
-Re-exported from [`parrot_formdesigner.services.snippets.conformance.EquivalenceFixture`](ref:parrot_formdesigner.services.snippets.conformance).
+Re-exported from [`parrot_formdesigner.services.snippets.conformance.EquivalenceFixture`](API-Reference-parrot_formdesigner.services.snippets.conformance).
 
 ## Class `GeneratedBundle`
 
@@ -53,7 +53,7 @@ Fields:
 
 ## Alias `SnippetApprovalService`
 
-Re-exported from [`parrot_formdesigner.services.snippets.approval.SnippetApprovalService`](ref:parrot_formdesigner.services.snippets.approval).
+Re-exported from [`parrot_formdesigner.services.snippets.approval.SnippetApprovalService`](API-Reference-parrot_formdesigner.services.snippets.approval).
 
 ## Class `SnippetAuthoringToolkit`
 
@@ -108,10 +108,10 @@ Returns: `dict` — Same shape as draft_from_description()'s return, plus a `dra
 
 ## Alias `SnippetSource`
 
-Re-exported from [`parrot_formdesigner.core.snippets.SnippetSource`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.SnippetSource`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Attribute `logger`
 
 ## Alias `run_gate`
 
-Re-exported from [`parrot_formdesigner.services.snippets.conformance.run_gate`](ref:parrot_formdesigner.services.snippets.conformance).
+Re-exported from [`parrot_formdesigner.services.snippets.conformance.run_gate`](API-Reference-parrot_formdesigner.services.snippets.conformance).

@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.ledger.sdd_meta
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/sdd_meta.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/sdd_meta.py)
 
 SDD flow-type frontmatter parser shared across SDD commands and agents.
 
@@ -58,7 +58,7 @@ Type: `dict[str, str]`
 
 ## Alias `SddConfig`
 
-Re-exported from [`parrot.sdd.config.SddConfig`](ref:parrot.sdd.config).
+Re-exported from [`parrot.sdd.config.SddConfig`](API-Reference-parrot.sdd.config).
 
 ## Attribute `WORKTREE_ROOT`
 
@@ -98,11 +98,11 @@ Returns: `str` — A string of the form ``"---\n<yaml>\n---\n"``.
 
 ## Alias `find_repo_root`
 
-Re-exported from [`parrot.sdd.config.find_repo_root`](ref:parrot.sdd.config).
+Re-exported from [`parrot.sdd.config.find_repo_root`](API-Reference-parrot.sdd.config).
 
 ## Alias `load_sdd_config`
 
-Re-exported from [`parrot.sdd.config.load_sdd_config`](ref:parrot.sdd.config).
+Re-exported from [`parrot.sdd.config.load_sdd_config`](API-Reference-parrot.sdd.config).
 
 ## Attribute `logger`
 

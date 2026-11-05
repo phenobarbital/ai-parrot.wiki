@@ -1,6 +1,6 @@
 # parrot.bots.flows.crew.crew
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/flows/crew/crew.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/flows/crew/crew.py)
 
 AgentCrew — Parallel, Sequential, Flow, and Loop-Based Execution.
 
@@ -620,16 +620,16 @@ Raises:
 
 ## Alias `AgentRef`
 
-Re-exported from [`parrot.bots.flows.core.types.AgentRef`](ref:parrot.bots.flows.core.types).
+Re-exported from [`parrot.bots.flows.core.types.AgentRef`](API-Reference-parrot.bots.flows.core.types).
 
 ## Alias `DependencyResults`
 
-Re-exported from [`parrot.bots.flows.core.types.DependencyResults`](ref:parrot.bots.flows.core.types).
+Re-exported from [`parrot.bots.flows.core.types.DependencyResults`](API-Reference-parrot.bots.flows.core.types).
 
 ## Alias `FlowContext`
 
-Re-exported from [`parrot.bots.flows.core.context.FlowContext`](ref:parrot.bots.flows.core.context).
+Re-exported from [`parrot.bots.flows.core.context.FlowContext`](API-Reference-parrot.bots.flows.core.context).
 
 ## Alias `PromptBuilder`
 
-Re-exported from [`parrot.bots.flows.core.types.PromptBuilder`](ref:parrot.bots.flows.core.types).
+Re-exported from [`parrot.bots.flows.core.types.PromptBuilder`](API-Reference-parrot.bots.flows.core.types).

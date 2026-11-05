@@ -1,16 +1,16 @@
 # parrot.interfaces.file.sharepoint
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interfaces/file/sharepoint.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/file/sharepoint.py)
 
 SharePoint document-library FileManager (FEAT-603).
 
 ## Alias `GraphDriveFileManager`
 
-Re-exported from [`parrot.interfaces.file.graph.GraphDriveFileManager`](ref:parrot.interfaces.file.graph).
+Re-exported from [`parrot.interfaces.file.graph.GraphDriveFileManager`](API-Reference-parrot.interfaces.file.graph).
 
 ## Alias `GraphFileManagerError`
 
-Re-exported from [`parrot.interfaces.file.graph.GraphFileManagerError`](ref:parrot.interfaces.file.graph).
+Re-exported from [`parrot.interfaces.file.graph.GraphFileManagerError`](API-Reference-parrot.interfaces.file.graph).
 
 ## Class `SharePointFileManager`
 
@@ -38,4 +38,4 @@ Attributes:
 
 ## Alias `SharepointClient`
 
-Re-exported from [`parrot.interfaces.sharepoint.SharepointClient`](ref:parrot.interfaces.sharepoint).
+Re-exported from [`parrot.interfaces.sharepoint.SharepointClient`](API-Reference-parrot.interfaces.sharepoint).

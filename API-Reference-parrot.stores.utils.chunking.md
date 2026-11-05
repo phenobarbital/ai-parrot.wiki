@@ -1,6 +1,6 @@
 # parrot.stores.utils.chunking
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/stores/utils/chunking.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/stores/utils/chunking.py)
 
 ## Class `ChunkInfo`
 
@@ -32,7 +32,7 @@ Fields:
 
 ## Alias `Document`
 
-Re-exported from [`parrot.stores.models.Document`](ref:parrot.stores.models).
+Re-exported from [`parrot.stores.models.Document`](API-Reference-parrot.stores.models).
 
 ## Class `LateChunkingProcessor`
 

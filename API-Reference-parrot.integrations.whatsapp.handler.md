@@ -1,6 +1,6 @@
 # parrot.integrations.whatsapp.handler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/whatsapp/handler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/whatsapp/handler.py)
 
 WhatsApp user session tracking.
 
@@ -8,7 +8,7 @@ Manages per-user conversation state and 24-hour messaging window tracking.
 
 ## Alias `ConversationMemory`
 
-Re-exported from [`parrot.memory.ConversationMemory`](ref:parrot.memory).
+Re-exported from [`parrot.memory.ConversationMemory`](API-Reference-parrot.memory).
 
 ## Class `WhatsAppUserSession`
 

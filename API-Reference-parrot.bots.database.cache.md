@@ -1,6 +1,6 @@
 # parrot.bots.database.cache
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/database/cache.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/database/cache.py)
 
 Multi-database cache with partitioned namespaces.
 
@@ -11,7 +11,7 @@ vector store for similarity search.
 
 ## Alias `AbstractStore`
 
-Re-exported from [`parrot.stores.abstract.AbstractStore`](ref:parrot.stores.abstract).
+Re-exported from [`parrot.stores.abstract.AbstractStore`](API-Reference-parrot.stores.abstract).
 
 ## Class `CacheManager`
 
@@ -245,11 +245,11 @@ Fields:
 
 ## Alias `Completeness`
 
-Re-exported from [`parrot.bots.database.models.Completeness`](ref:parrot.bots.database.models).
+Re-exported from [`parrot.bots.database.models.Completeness`](API-Reference-parrot.bots.database.models).
 
 ## Alias `SchemaMetadata`
 
-Re-exported from [`parrot.bots.database.models.SchemaMetadata`](ref:parrot.bots.database.models).
+Re-exported from [`parrot.bots.database.models.SchemaMetadata`](API-Reference-parrot.bots.database.models).
 
 ## Class `SchemaMetadataCache`
 
@@ -270,8 +270,8 @@ cleanup task (TASK-579) removes it.
 
 ## Alias `SchemaPlaneReader`
 
-Re-exported from [`parrot.knowledge.wiki.schema.service.SchemaPlaneReader`](ref:parrot.knowledge.wiki.schema.service).
+Re-exported from [`parrot.knowledge.wiki.schema.service.SchemaPlaneReader`](API-Reference-parrot.knowledge.wiki.schema.service).
 
 ## Alias `TableMetadata`
 
-Re-exported from [`parrot.bots.database.models.TableMetadata`](ref:parrot.bots.database.models).
+Re-exported from [`parrot.bots.database.models.TableMetadata`](API-Reference-parrot.bots.database.models).

@@ -1,6 +1,6 @@
 # parrot.integrations.matrix.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/matrix/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/matrix/client.py)
 
 Async Matrix client wrapper for AI-Parrot.
 

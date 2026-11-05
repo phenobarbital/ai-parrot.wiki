@@ -1,28 +1,28 @@
 # parrot.manager.studio_builder
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/manager/studio_builder.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/manager/studio_builder.py)
 
 Build a Studio agent instance from one storage snapshot (spec §2.7). Never registers anything.
 
 ## Alias `AbstractBot`
 
-Re-exported from [`parrot.bots.abstract.AbstractBot`](ref:parrot.bots.abstract).
+Re-exported from [`parrot.bots.abstract.AbstractBot`](API-Reference-parrot.bots.abstract).
 
 ## Alias `AgentMCPServerSpec`
 
-Re-exported from [`parrot.tools.spec.AgentMCPServerSpec`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.AgentMCPServerSpec`](API-Reference-parrot.tools.spec).
 
 ## Alias `AgentRegistry`
 
-Re-exported from [`parrot.registry.registry.AgentRegistry`](ref:parrot.registry.registry).
+Re-exported from [`parrot.registry.registry.AgentRegistry`](API-Reference-parrot.registry.registry).
 
 ## Alias `BotConfig`
 
-Re-exported from [`parrot.registry.registry.BotConfig`](ref:parrot.registry.registry).
+Re-exported from [`parrot.registry.registry.BotConfig`](API-Reference-parrot.registry.registry).
 
 ## Alias `IDENTITY_FILES`
 
-Re-exported from [`parrot.bots.prompts.identity.IDENTITY_FILES`](ref:parrot.bots.prompts.identity).
+Re-exported from [`parrot.bots.prompts.identity.IDENTITY_FILES`](API-Reference-parrot.bots.prompts.identity).
 
 ## Class `StudioAgentBuilder`
 
@@ -61,38 +61,38 @@ Raises:
 
 ## Alias `StudioAgentSnapshot`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioAgentSnapshot`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioAgentSnapshot`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioClassAllowlist`
 
-Re-exported from [`parrot.handlers.studio.storage.services._common.StudioClassAllowlist`](ref:parrot.handlers.studio.storage.services._common).
+Re-exported from [`parrot.handlers.studio.storage.services._common.StudioClassAllowlist`](API-Reference-parrot.handlers.studio.storage.services._common).
 
 ## Alias `StudioPartition`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioPartition`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioPartition`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioToolingGate`
 
-Re-exported from [`parrot.handlers.studio.storage.services._common.StudioToolingGate`](ref:parrot.handlers.studio.storage.services._common).
+Re-exported from [`parrot.handlers.studio.storage.services._common.StudioToolingGate`](API-Reference-parrot.handlers.studio.storage.services._common).
 
 ## Alias `StudioToolingRefused`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioToolingRefused`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioToolingRefused`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `ToolConfig`
 
-Re-exported from [`parrot.models.basic.ToolConfig`](ref:parrot.models.basic).
+Re-exported from [`parrot.models.basic.ToolConfig`](API-Reference-parrot.models.basic).
 
 ## Alias `ToolkitSpec`
 
-Re-exported from [`parrot.tools.spec.ToolkitSpec`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.ToolkitSpec`](API-Reference-parrot.tools.spec).
 
 ## Attribute `logger`
 
 ## Alias `normalized_tooling_for`
 
-Re-exported from [`parrot.handlers.studio.storage.services._common.normalized_tooling_for`](ref:parrot.handlers.studio.storage.services._common).
+Re-exported from [`parrot.handlers.studio.storage.services._common.normalized_tooling_for`](API-Reference-parrot.handlers.studio.storage.services._common).
 
 ## Alias `studio_conversation_kwargs`
 
-Re-exported from [`parrot.handlers.studio.conversation.studio_conversation_kwargs`](ref:parrot.handlers.studio.conversation).
+Re-exported from [`parrot.handlers.studio.conversation.studio_conversation_kwargs`](API-Reference-parrot.handlers.studio.conversation).

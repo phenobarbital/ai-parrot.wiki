@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.intent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/intent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/ontology/intent.py)
 
 Dual-path intent resolution for ontology graph RAG.
 
@@ -27,7 +27,7 @@ Fields:
 
 ## Alias `MergedOntology`
 
-Re-exported from [`parrot.knowledge.ontology.schema.MergedOntology`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.MergedOntology`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Class `OntologyIntentResolver`
 
@@ -74,14 +74,14 @@ Returns: `ResolvedIntent` — ResolvedIntent indicating graph_query or vector_on
 
 ## Alias `QueryValidationError`
 
-Re-exported from [`parrot.knowledge.ontology.exceptions.QueryValidationError`](ref:parrot.knowledge.ontology.exceptions).
+Re-exported from [`parrot.knowledge.ontology.exceptions.QueryValidationError`](API-Reference-parrot.knowledge.ontology.exceptions).
 
 ## Alias `ResolvedIntent`
 
-Re-exported from [`parrot.knowledge.ontology.schema.ResolvedIntent`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.ResolvedIntent`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Attribute `logger`
 
 ## Alias `validate_query`
 
-Re-exported from [`parrot.knowledge.ontology.validators.validate_query`](ref:parrot.knowledge.ontology.validators).
+Re-exported from [`parrot.knowledge.ontology.validators.validate_query`](API-Reference-parrot.knowledge.ontology.validators).

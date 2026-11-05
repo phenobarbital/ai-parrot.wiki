@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.cache
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/cache.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/ontology/cache.py)
 
 Redis cache helpers for ontology pipeline results.
 
@@ -13,7 +13,7 @@ and triggers both in-memory manager invalidation and Redis key deletion on recei
 
 ## Alias `EnrichedContext`
 
-Re-exported from [`parrot.knowledge.ontology.schema.EnrichedContext`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.EnrichedContext`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Class `OntologyCache`
 
@@ -114,6 +114,6 @@ attempts to resubscribe after a short delay.
 
 ## Alias `TenantOntologyManager`
 
-Re-exported from [`parrot.knowledge.ontology.tenant.TenantOntologyManager`](ref:parrot.knowledge.ontology.tenant).
+Re-exported from [`parrot.knowledge.ontology.tenant.TenantOntologyManager`](API-Reference-parrot.knowledge.ontology.tenant).
 
 ## Attribute `logger`

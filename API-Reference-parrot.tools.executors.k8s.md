@@ -1,6 +1,6 @@
 # parrot.tools.executors.k8s
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/executors/k8s.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/executors/k8s.py)
 
 Kubernetes-backed remote tool executor.
 
@@ -17,7 +17,7 @@ never use the K8s executor are not forced to install the client.
 
 ## Alias `AbstractToolExecutor`
 
-Re-exported from [`parrot.tools.executors.abstract.AbstractToolExecutor`](ref:parrot.tools.executors.abstract).
+Re-exported from [`parrot.tools.executors.abstract.AbstractToolExecutor`](API-Reference-parrot.tools.executors.abstract).
 
 ## Class `K8sToolExecutor`
 
@@ -52,10 +52,10 @@ Returns: `'ToolResult'`
 
 ## Alias `ToolExecutionEnvelope`
 
-Re-exported from [`parrot.tools.executors.abstract.ToolExecutionEnvelope`](ref:parrot.tools.executors.abstract).
+Re-exported from [`parrot.tools.executors.abstract.ToolExecutionEnvelope`](API-Reference-parrot.tools.executors.abstract).
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot.tools.abstract.ToolResult`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.ToolResult`](API-Reference-parrot.tools.abstract).
 
 ## Attribute `logger`

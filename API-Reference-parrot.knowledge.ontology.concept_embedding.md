@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.concept_embedding
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/concept_embedding.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/ontology/concept_embedding.py)
 
 Concept embedding pipeline for the ontology knowledge layer (FEAT-159).
 
@@ -81,6 +81,6 @@ Fields:
 
 ## Alias `Document`
 
-Re-exported from [`parrot.stores.models.Document`](ref:parrot.stores.models).
+Re-exported from [`parrot.stores.models.Document`](API-Reference-parrot.stores.models).
 
 ## Attribute `logger`

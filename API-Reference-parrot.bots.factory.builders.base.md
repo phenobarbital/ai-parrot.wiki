@@ -1,6 +1,6 @@
 # parrot.bots.factory.builders.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/factory/builders/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/factory/builders/base.py)
 
 Shared base class for specialist builders.
 
@@ -16,7 +16,7 @@ The orchestrator never speaks to ``BasicAgent`` directly — it only calls
 
 ## Alias `AgentDefinition`
 
-Re-exported from [`parrot.bots.factory.contracts.AgentDefinition`](ref:parrot.bots.factory.contracts).
+Re-exported from [`parrot.bots.factory.contracts.AgentDefinition`](API-Reference-parrot.bots.factory.contracts).
 
 ## Class `BaseFactoryBuilder`
 
@@ -48,22 +48,22 @@ Returns: `BuilderOutput`
 
 ## Alias `BasicAgent`
 
-Re-exported from [`parrot.bots.agent.BasicAgent`](ref:parrot.bots.agent).
+Re-exported from [`parrot.bots.agent.BasicAgent`](API-Reference-parrot.bots.agent).
 
 ## Alias `BuilderOutput`
 
-Re-exported from [`parrot.bots.factory.contracts.BuilderOutput`](ref:parrot.bots.factory.contracts).
+Re-exported from [`parrot.bots.factory.contracts.BuilderOutput`](API-Reference-parrot.bots.factory.contracts).
 
 ## Alias `BuilderType`
 
-Re-exported from [`parrot.bots.factory.contracts.BuilderType`](ref:parrot.bots.factory.contracts).
+Re-exported from [`parrot.bots.factory.contracts.BuilderType`](API-Reference-parrot.bots.factory.contracts).
 
 ## Attribute `COMMON_SCHEMA_NOTES`
 
 ## Alias `FactoryRequest`
 
-Re-exported from [`parrot.bots.factory.contracts.FactoryRequest`](ref:parrot.bots.factory.contracts).
+Re-exported from [`parrot.bots.factory.contracts.FactoryRequest`](API-Reference-parrot.bots.factory.contracts).
 
 ## Alias `RouterDecision`
 
-Re-exported from [`parrot.bots.factory.contracts.RouterDecision`](ref:parrot.bots.factory.contracts).
+Re-exported from [`parrot.bots.factory.contracts.RouterDecision`](API-Reference-parrot.bots.factory.contracts).

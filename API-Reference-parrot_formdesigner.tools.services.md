@@ -1,6 +1,6 @@
 # parrot_formdesigner.tools.services
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/tools/services/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/tools/services/__init__.py)
 
 Form-source services for DatabaseFormTool.
 
@@ -18,20 +18,20 @@ before any DatabaseFormTool invocation that targets that service name.
 
 ## Alias `AbstractFormService`
 
-Re-exported from [`parrot_formdesigner.tools.services.abstract.AbstractFormService`](ref:parrot_formdesigner.tools.services.abstract).
+Re-exported from [`parrot_formdesigner.tools.services.abstract.AbstractFormService`](API-Reference-parrot_formdesigner.tools.services.abstract).
 
 ## Alias `NetworkninjaFormService`
 
-Re-exported from [`parrot_formdesigner.tools.services.networkninja.NetworkninjaFormService`](ref:parrot_formdesigner.tools.services.networkninja).
+Re-exported from [`parrot_formdesigner.tools.services.networkninja.NetworkninjaFormService`](API-Reference-parrot_formdesigner.tools.services.networkninja).
 
 ## Alias `get_form_service`
 
-Re-exported from [`parrot_formdesigner.tools.services.registry.get_form_service`](ref:parrot_formdesigner.tools.services.registry).
+Re-exported from [`parrot_formdesigner.tools.services.registry.get_form_service`](API-Reference-parrot_formdesigner.tools.services.registry).
 
 ## Alias `list_form_services`
 
-Re-exported from [`parrot_formdesigner.tools.services.registry.list_form_services`](ref:parrot_formdesigner.tools.services.registry).
+Re-exported from [`parrot_formdesigner.tools.services.registry.list_form_services`](API-Reference-parrot_formdesigner.tools.services.registry).
 
 ## Alias `register_form_service`
 
-Re-exported from [`parrot_formdesigner.tools.services.registry.register_form_service`](ref:parrot_formdesigner.tools.services.registry).
+Re-exported from [`parrot_formdesigner.tools.services.registry.register_form_service`](API-Reference-parrot_formdesigner.tools.services.registry).

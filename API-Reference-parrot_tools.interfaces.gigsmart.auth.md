@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.gigsmart.auth
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/gigsmart/auth.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/interfaces/gigsmart/auth.py)
 
 GigSmart OAuth 2.1 authentication — token lifecycle management.
 
@@ -141,12 +141,12 @@ Close the persistent token-fetch session.
 
 ## Alias `GigSmartAuthError`
 
-Re-exported from [`parrot_tools.interfaces.gigsmart.exceptions.GigSmartAuthError`](ref:parrot_tools.interfaces.gigsmart.exceptions).
+Re-exported from [`parrot_tools.interfaces.gigsmart.exceptions.GigSmartAuthError`](API-Reference-parrot_tools.interfaces.gigsmart.exceptions).
 
 ## Alias `GigSmartConfig`
 
-Re-exported from [`parrot_tools.interfaces.gigsmart.config.GigSmartConfig`](ref:parrot_tools.interfaces.gigsmart.config).
+Re-exported from [`parrot_tools.interfaces.gigsmart.config.GigSmartConfig`](API-Reference-parrot_tools.interfaces.gigsmart.config).
 
 ## Alias `GigSmartError`
 
-Re-exported from [`parrot_tools.interfaces.gigsmart.exceptions.GigSmartError`](ref:parrot_tools.interfaces.gigsmart.exceptions).
+Re-exported from [`parrot_tools.interfaces.gigsmart.exceptions.GigSmartError`](API-Reference-parrot_tools.interfaces.gigsmart.exceptions).

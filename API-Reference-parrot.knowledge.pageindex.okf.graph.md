@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.okf.graph
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/pageindex/okf/graph.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/okf/graph.py)
 
 In-memory knowledge graph for OKF concept-level traversal.
 
@@ -97,7 +97,7 @@ Returns: `set[str]` — Set of concept_id strings.
 
 ## Alias `RelationType`
 
-Re-exported from [`parrot.knowledge.pageindex.okf.ontology.RelationType`](ref:parrot.knowledge.pageindex.okf.ontology).
+Re-exported from [`parrot.knowledge.pageindex.okf.ontology.RelationType`](API-Reference-parrot.knowledge.pageindex.okf.ontology).
 
 ## Function `build_graph`
 
@@ -117,7 +117,7 @@ Returns: `KnowledgeGraph` — Fully built ``KnowledgeGraph``.
 
 ## Alias `flatten_concept_id_for_filename`
 
-Re-exported from [`parrot.knowledge.pageindex.okf.projection.flatten_concept_id_for_filename`](ref:parrot.knowledge.pageindex.okf.projection).
+Re-exported from [`parrot.knowledge.pageindex.okf.projection.flatten_concept_id_for_filename`](API-Reference-parrot.knowledge.pageindex.okf.projection).
 
 ## Function `parse_markdown_links`
 
@@ -136,4 +136,4 @@ Returns: `list[str]` — List of link target strings (concept_id candidates), de
 
 ## Alias `structure_to_list`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.structure_to_list`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.structure_to_list`](API-Reference-parrot.knowledge.pageindex.utils).

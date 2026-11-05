@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.workday.handlers.payroll
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/payroll.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/payroll.py)
 
 Workday Payroll read handlers (FEAT-232).
 
@@ -70,4 +70,4 @@ Returns: `List[Dict[str, Any]]`
 
 ## Alias `WorkdayTypeBase`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.base.WorkdayTypeBase`](ref:parrot_tools.interfaces.workday.handlers.base).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.base.WorkdayTypeBase`](API-Reference-parrot_tools.interfaces.workday.handlers.base).

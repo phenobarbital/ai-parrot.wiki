@@ -1,6 +1,6 @@
 # parrot.bots.guardrails.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/guardrails/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/guardrails/registry.py)
 
 Named registry for guardrail factories.
 
@@ -23,7 +23,7 @@ Type: `dict[str, tuple[str, ...]]`
 
 ## Alias `Guardrail`
 
-Re-exported from [`parrot.bots.guardrails.base.Guardrail`](ref:parrot.bots.guardrails.base).
+Re-exported from [`parrot.bots.guardrails.base.Guardrail`](API-Reference-parrot.bots.guardrails.base).
 
 ## Function `build_guardrails`
 

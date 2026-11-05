@@ -1,48 +1,48 @@
 # parrot.experts.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/experts/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/experts/registry.py)
 
 ExpertRegistry: discover, seed, build and register domain experts (FEAT-778 M2).
 
 ## Alias `ADRSource`
 
-Re-exported from [`parrot.experts.knowledge.sources.adr.ADRSource`](ref:parrot.experts.knowledge.sources.adr).
+Re-exported from [`parrot.experts.knowledge.sources.adr.ADRSource`](API-Reference-parrot.experts.knowledge.sources.adr).
 
 ## Alias `AGENTS_DIR`
 
-Re-exported from [`parrot.conf.AGENTS_DIR`](ref:parrot.conf).
+Re-exported from [`parrot.conf.AGENTS_DIR`](API-Reference-parrot.conf).
 
 ## Alias `BUNDLED_EXPERTS_DIR`
 
-Re-exported from [`parrot.experts.loader.BUNDLED_EXPERTS_DIR`](ref:parrot.experts.loader).
+Re-exported from [`parrot.experts.loader.BUNDLED_EXPERTS_DIR`](API-Reference-parrot.experts.loader).
 
 ## Alias `BookstoreSource`
 
-Re-exported from [`parrot.experts.knowledge.sources.bookstore.BookstoreSource`](ref:parrot.experts.knowledge.sources.bookstore).
+Re-exported from [`parrot.experts.knowledge.sources.bookstore.BookstoreSource`](API-Reference-parrot.experts.knowledge.sources.bookstore).
 
 ## Alias `BundledSource`
 
-Re-exported from [`parrot.experts.knowledge.sources.bundled.BundledSource`](ref:parrot.experts.knowledge.sources.bundled).
+Re-exported from [`parrot.experts.knowledge.sources.bundled.BundledSource`](API-Reference-parrot.experts.knowledge.sources.bundled).
 
 ## Alias `DuplicateExpertError`
 
-Re-exported from [`parrot.experts.models.DuplicateExpertError`](ref:parrot.experts.models).
+Re-exported from [`parrot.experts.models.DuplicateExpertError`](API-Reference-parrot.experts.models).
 
 ## Alias `EXPERTS_DIRNAME`
 
-Re-exported from [`parrot.experts.loader.EXPERTS_DIRNAME`](ref:parrot.experts.loader).
+Re-exported from [`parrot.experts.loader.EXPERTS_DIRNAME`](API-Reference-parrot.experts.loader).
 
 ## Alias `ExpertAgent`
 
-Re-exported from [`parrot.experts.agent.ExpertAgent`](ref:parrot.experts.agent).
+Re-exported from [`parrot.experts.agent.ExpertAgent`](API-Reference-parrot.experts.agent).
 
 ## Alias `ExpertBundle`
 
-Re-exported from [`parrot.experts.models.ExpertBundle`](ref:parrot.experts.models).
+Re-exported from [`parrot.experts.models.ExpertBundle`](API-Reference-parrot.experts.models).
 
 ## Alias `ExpertKnowledgeError`
 
-Re-exported from [`parrot.experts.models.ExpertKnowledgeError`](ref:parrot.experts.models).
+Re-exported from [`parrot.experts.models.ExpertKnowledgeError`](API-Reference-parrot.experts.models).
 
 ## Class `ExpertRegistry`
 
@@ -121,44 +121,44 @@ Raises:
 
 ## Alias `ExpertView`
 
-Re-exported from [`parrot.experts.view.ExpertView`](ref:parrot.experts.view).
+Re-exported from [`parrot.experts.view.ExpertView`](API-Reference-parrot.experts.view).
 
 ## Alias `GraphIndexSource`
 
-Re-exported from [`parrot.experts.knowledge.sources.graphindex.GraphIndexSource`](ref:parrot.experts.knowledge.sources.graphindex).
+Re-exported from [`parrot.experts.knowledge.sources.graphindex.GraphIndexSource`](API-Reference-parrot.experts.knowledge.sources.graphindex).
 
 ## Alias `KnowledgeResolver`
 
-Re-exported from [`parrot.experts.knowledge.resolver.KnowledgeResolver`](ref:parrot.experts.knowledge.resolver).
+Re-exported from [`parrot.experts.knowledge.resolver.KnowledgeResolver`](API-Reference-parrot.experts.knowledge.resolver).
 
 ## Alias `ModelConfig`
 
-Re-exported from [`parrot.models.basic.ModelConfig`](ref:parrot.models.basic).
+Re-exported from [`parrot.models.basic.ModelConfig`](API-Reference-parrot.models.basic).
 
 ## Alias `WikiSource`
 
-Re-exported from [`parrot.experts.knowledge.sources.wiki.WikiSource`](ref:parrot.experts.knowledge.sources.wiki).
+Re-exported from [`parrot.experts.knowledge.sources.wiki.WikiSource`](API-Reference-parrot.experts.knowledge.sources.wiki).
 
 ## Alias `WorkspaceSource`
 
-Re-exported from [`parrot.experts.knowledge.sources.workspace.WorkspaceSource`](ref:parrot.experts.knowledge.sources.workspace).
+Re-exported from [`parrot.experts.knowledge.sources.workspace.WorkspaceSource`](API-Reference-parrot.experts.knowledge.sources.workspace).
 
 ## Alias `discover_expert_bundles`
 
-Re-exported from [`parrot.experts.loader.discover_expert_bundles`](ref:parrot.experts.loader).
+Re-exported from [`parrot.experts.loader.discover_expert_bundles`](API-Reference-parrot.experts.loader).
 
 ## Alias `effective_allowlist`
 
-Re-exported from [`parrot.experts.policy.effective_allowlist`](ref:parrot.experts.policy).
+Re-exported from [`parrot.experts.policy.effective_allowlist`](API-Reference-parrot.experts.policy).
 
 ## Alias `effective_toolkits`
 
-Re-exported from [`parrot.experts.policy.effective_toolkits`](ref:parrot.experts.policy).
+Re-exported from [`parrot.experts.policy.effective_toolkits`](API-Reference-parrot.experts.policy).
 
 ## Alias `expert_policy_rules`
 
-Re-exported from [`parrot.experts.policy.expert_policy_rules`](ref:parrot.experts.policy).
+Re-exported from [`parrot.experts.policy.expert_policy_rules`](API-Reference-parrot.experts.policy).
 
 ## Alias `model_config_for`
 
-Re-exported from [`parrot.experts.policy.model_config_for`](ref:parrot.experts.policy).
+Re-exported from [`parrot.experts.policy.model_config_for`](API-Reference-parrot.experts.policy).

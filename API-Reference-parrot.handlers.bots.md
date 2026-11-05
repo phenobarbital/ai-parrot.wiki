@@ -1,26 +1,26 @@
 # parrot.handlers.bots
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/bots.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/bots.py)
 
 ## Alias `BIGQUERY_CREDENTIALS`
 
-Re-exported from [`parrot.conf.BIGQUERY_CREDENTIALS`](ref:parrot.conf).
+Re-exported from [`parrot.conf.BIGQUERY_CREDENTIALS`](API-Reference-parrot.conf).
 
 ## Alias `BIGQUERY_PROJECT_ID`
 
-Re-exported from [`parrot.conf.BIGQUERY_PROJECT_ID`](ref:parrot.conf).
+Re-exported from [`parrot.conf.BIGQUERY_PROJECT_ID`](API-Reference-parrot.conf).
 
 ## Alias `BotConfig`
 
-Re-exported from [`parrot.registry.registry.BotConfig`](ref:parrot.registry.registry).
+Re-exported from [`parrot.registry.registry.BotConfig`](API-Reference-parrot.registry.registry).
 
 ## Alias `BotModel`
 
-Re-exported from [`parrot.handlers.models.BotModel`](ref:parrot.handlers.models).
+Re-exported from [`parrot.handlers.models.BotModel`](API-Reference-parrot.handlers.models).
 
 ## Alias `ChatbotFeedback`
 
-Re-exported from [`parrot.handlers.models.ChatbotFeedback`](ref:parrot.handlers.models).
+Re-exported from [`parrot.handlers.models.ChatbotFeedback`](API-Reference-parrot.handlers.models).
 
 ## Class `ChatbotFeedbackHandler`
 
@@ -113,7 +113,7 @@ description: ChatbotSharingQuestion for Parrot Application.
 
 ## Alias `ChatbotUsage`
 
-Re-exported from [`parrot.handlers.models.ChatbotUsage`](ref:parrot.handlers.models).
+Re-exported from [`parrot.handlers.models.ChatbotUsage`](API-Reference-parrot.handlers.models).
 
 ## Class `ChatbotUsageHandler`
 
@@ -139,11 +139,11 @@ Attributes:
 
 ## Alias `ConfigError`
 
-Re-exported from [`parrot.exceptions.ConfigError`](ref:parrot.exceptions).
+Re-exported from [`parrot.exceptions.ConfigError`](API-Reference-parrot.exceptions).
 
 ## Alias `FeedbackType`
 
-Re-exported from [`parrot.handlers.models.FeedbackType`](ref:parrot.handlers.models).
+Re-exported from [`parrot.handlers.models.FeedbackType`](API-Reference-parrot.handlers.models).
 
 ## Class `FeedbackTypeHandler`
 
@@ -156,7 +156,7 @@ description: FeedbackTypeHandler for Parrot Application.
 
 ## Alias `PromptLibrary`
 
-Re-exported from [`parrot.handlers.models.PromptLibrary`](ref:parrot.handlers.models).
+Re-exported from [`parrot.handlers.models.PromptLibrary`](API-Reference-parrot.handlers.models).
 
 ## Class `PromptLibraryManagement`
 
@@ -205,7 +205,7 @@ List all tools, filtered by PBAC ``tool:list`` action when PDP configured.
 
 ## Alias `UserPrompts`
 
-Re-exported from [`parrot.handlers.models.UserPrompts`](ref:parrot.handlers.models).
+Re-exported from [`parrot.handlers.models.UserPrompts`](API-Reference-parrot.handlers.models).
 
 ## Class `UserPromptsManagement`
 
@@ -237,20 +237,20 @@ by ModelView's generic machinery (user_id, chatbot_id).
 
 ## Alias `create_parent_searcher`
 
-Re-exported from [`parrot.stores.parents.factory.create_parent_searcher`](ref:parrot.stores.parents.factory).
+Re-exported from [`parrot.stores.parents.factory.create_parent_searcher`](API-Reference-parrot.stores.parents.factory).
 
 ## Alias `create_reranker`
 
-Re-exported from [`parrot.rerankers.factory.create_reranker`](ref:parrot.rerankers.factory).
+Re-exported from [`parrot.rerankers.factory.create_reranker`](API-Reference-parrot.rerankers.factory).
 
 ## Alias `deduplicate_name`
 
-Re-exported from [`parrot.utils.naming.deduplicate_name`](ref:parrot.utils.naming).
+Re-exported from [`parrot.utils.naming.deduplicate_name`](API-Reference-parrot.utils.naming).
 
 ## Alias `get_toolkit_resolver`
 
-Re-exported from [`parrot.tools.resolver.get_toolkit_resolver`](ref:parrot.tools.resolver).
+Re-exported from [`parrot.tools.resolver.get_toolkit_resolver`](API-Reference-parrot.tools.resolver).
 
 ## Alias `slugify_name`
 
-Re-exported from [`parrot.utils.naming.slugify_name`](ref:parrot.utils.naming).
+Re-exported from [`parrot.utils.naming.slugify_name`](API-Reference-parrot.utils.naming).

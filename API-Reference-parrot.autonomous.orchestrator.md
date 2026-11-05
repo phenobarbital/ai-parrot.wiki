@@ -1,6 +1,6 @@
 # parrot.autonomous.orchestrator
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/autonomous/orchestrator.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/autonomous/orchestrator.py)
 
 Autonomy Orchestrator for AI-Parrot.
 
@@ -17,15 +17,15 @@ Supports multiple trigger modes:
 
 ## Alias `AbstractBot`
 
-Re-exported from [`parrot.bots.abstract.AbstractBot`](ref:parrot.bots.abstract).
+Re-exported from [`parrot.bots.abstract.AbstractBot`](API-Reference-parrot.bots.abstract).
 
 ## Alias `AgentCrew`
 
-Re-exported from [`parrot.bots.orchestration.AgentCrew`](ref:parrot.bots.orchestration).
+Re-exported from `parrot.bots.orchestration.AgentCrew`.
 
 ## Alias `AgentRegistry`
 
-Re-exported from [`parrot.registry.AgentRegistry`](ref:parrot.registry).
+Re-exported from [`parrot.registry.AgentRegistry`](API-Reference-parrot.registry).
 
 ## Class `AutonomousOrchestrator`
 
@@ -361,19 +361,19 @@ Returns: `int` — The number of jobs successfully re-enqueued.
 
 ## Alias `BaseHook`
 
-Re-exported from [`parrot.core.hooks.BaseHook`](ref:parrot.core.hooks).
+Re-exported from [`parrot.core.hooks.BaseHook`](API-Reference-parrot.core.hooks).
 
 ## Alias `BotManager`
 
-Re-exported from [`parrot.manager.BotManager`](ref:parrot.manager).
+Re-exported from [`parrot.manager.BotManager`](API-Reference-parrot.manager).
 
 ## Alias `CrewDefinition`
 
-Re-exported from [`parrot.models.crew_definition.CrewDefinition`](ref:parrot.models.crew_definition).
+Re-exported from [`parrot.models.crew_definition.CrewDefinition`](API-Reference-parrot.models.crew_definition).
 
 ## Alias `EventLedger`
 
-Re-exported from [`parrot.autonomous.ledger.EventLedger`](ref:parrot.autonomous.ledger).
+Re-exported from [`parrot.autonomous.ledger.EventLedger`](API-Reference-parrot.autonomous.ledger).
 
 ## Class `ExecutionRequest`
 
@@ -463,20 +463,20 @@ Type of execution target.
 
 ## Alias `HookEvent`
 
-Re-exported from [`parrot.core.hooks.HookEvent`](ref:parrot.core.hooks).
+Re-exported from [`parrot.core.hooks.HookEvent`](API-Reference-parrot.core.hooks).
 
 ## Alias `HookManager`
 
-Re-exported from [`parrot.core.hooks.HookManager`](ref:parrot.core.hooks).
+Re-exported from [`parrot.core.hooks.HookManager`](API-Reference-parrot.core.hooks).
 
 ## Alias `RedisJobInjector`
 
-Re-exported from [`parrot.autonomous.redis_jobs.RedisJobInjector`](ref:parrot.autonomous.redis_jobs).
+Re-exported from [`parrot.autonomous.redis_jobs.RedisJobInjector`](API-Reference-parrot.autonomous.redis_jobs).
 
 ## Alias `SchedulerManager`
 
-Re-exported from [`parrot.scheduler.SchedulerManager`](ref:parrot.scheduler).
+Re-exported from [`parrot.scheduler.SchedulerManager`](API-Reference-parrot.scheduler).
 
 ## Alias `WebhookListener`
 
-Re-exported from [`parrot.autonomous.webhooks.WebhookListener`](ref:parrot.autonomous.webhooks).
+Re-exported from [`parrot.autonomous.webhooks.WebhookListener`](API-Reference-parrot.autonomous.webhooks).

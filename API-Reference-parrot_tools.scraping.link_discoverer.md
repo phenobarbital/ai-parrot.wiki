@@ -1,6 +1,6 @@
 # parrot_tools.scraping.link_discoverer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/scraping/link_discoverer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/scraping/link_discoverer.py)
 
 Link discovery for the CrawlEngine.
 
@@ -44,4 +44,4 @@ Returns: `List[str]` — A deduplicated list of normalized URLs that pass all fi
 
 ## Alias `normalize_url`
 
-Re-exported from [`parrot_tools.scraping.url_utils.normalize_url`](ref:parrot_tools.scraping.url_utils).
+Re-exported from [`parrot_tools.scraping.url_utils.normalize_url`](API-Reference-parrot_tools.scraping.url_utils).

@@ -1,6 +1,6 @@
 # parrot.outputs.formats.structured_chart
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-visualizations/src/parrot/outputs/formats/structured_chart.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-visualizations/src/parrot/outputs/formats/structured_chart.py)
 
 FEAT-215 (FEAT-223 Module 2 / FEAT-224 Module 2): Structured Chart Output Mode renderer.
 
@@ -23,17 +23,17 @@ the raw JSON string in the response body.
 
 ## Alias `BaseChart`
 
-Re-exported from [`parrot.outputs.formats.chart.BaseChart`](ref:parrot.outputs.formats.chart).
+Re-exported from [`parrot.outputs.formats.chart.BaseChart`](API-Reference-parrot.outputs.formats.chart).
 
 ## Alias `OutputMode`
 
-Re-exported from [`parrot.models.outputs.OutputMode`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
 ## Attribute `STRUCTURED_CHART_SYSTEM_PROMPT`
 
 ## Alias `StructuredChartConfig`
 
-Re-exported from [`parrot.models.outputs.StructuredChartConfig`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.StructuredChartConfig`](API-Reference-parrot.models.outputs).
 
 ## Class `StructuredChartRenderer`
 
@@ -87,14 +87,14 @@ Returns: `Tuple[Any, Optional[Any]]` — Tuple[Any, Optional[Any]]:
 
 ## Alias `StructuredOutputBase`
 
-Re-exported from [`parrot.outputs.formats.structured_base.StructuredOutputBase`](ref:parrot.outputs.formats.structured_base).
+Re-exported from [`parrot.outputs.formats.structured_base.StructuredOutputBase`](API-Reference-parrot.outputs.formats.structured_base).
 
 ## Alias `canonical_records`
 
-Re-exported from [`parrot.outputs.formats.table_types.canonical_records`](ref:parrot.outputs.formats.table_types).
+Re-exported from [`parrot.outputs.formats.table_types.canonical_records`](API-Reference-parrot.outputs.formats.table_types).
 
 ## Attribute `logger`
 
 ## Alias `register_renderer`
 
-Re-exported from [`parrot.outputs.formats.register_renderer`](ref:parrot.outputs.formats).
+Re-exported from [`parrot.outputs.formats.register_renderer`](API-Reference-parrot.outputs.formats).

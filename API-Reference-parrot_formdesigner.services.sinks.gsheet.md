@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.sinks.gsheet
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/sinks/gsheet.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/sinks/gsheet.py)
 
 `GoogleSheetSink` — a Google Sheets worksheet owned by a single form.
 
@@ -19,15 +19,15 @@ the sink raises an actionable error.
 
 ## Alias `AbstractSubmissionSink`
 
-Re-exported from [`parrot_formdesigner.services.sinks.base.AbstractSubmissionSink`](ref:parrot_formdesigner.services.sinks.base).
+Re-exported from [`parrot_formdesigner.services.sinks.base.AbstractSubmissionSink`](API-Reference-parrot_formdesigner.services.sinks.base).
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSubmission`
 
-Re-exported from [`parrot_formdesigner.services.submissions.FormSubmission`](ref:parrot_formdesigner.services.submissions).
+Re-exported from [`parrot_formdesigner.services.submissions.FormSubmission`](API-Reference-parrot_formdesigner.services.submissions).
 
 ## Class `GoogleSheetSink`
 
@@ -87,20 +87,20 @@ transport failure.
 
 ## Alias `GoogleSheetTarget`
 
-Re-exported from [`parrot_formdesigner.core.persistence.GoogleSheetTarget`](ref:parrot_formdesigner.core.persistence).
+Re-exported from [`parrot_formdesigner.core.persistence.GoogleSheetTarget`](API-Reference-parrot_formdesigner.core.persistence).
 
 ## Alias `SinkAliasRegistry`
 
-Re-exported from [`parrot_formdesigner.services.sink_aliases.SinkAliasRegistry`](ref:parrot_formdesigner.services.sink_aliases).
+Re-exported from [`parrot_formdesigner.services.sink_aliases.SinkAliasRegistry`](API-Reference-parrot_formdesigner.services.sink_aliases).
 
 ## Alias `SinkCapability`
 
-Re-exported from [`parrot_formdesigner.core.persistence.SinkCapability`](ref:parrot_formdesigner.core.persistence).
+Re-exported from [`parrot_formdesigner.core.persistence.SinkCapability`](API-Reference-parrot_formdesigner.core.persistence).
 
 ## Alias `SinkUnavailableError`
 
-Re-exported from [`parrot_formdesigner.services.sinks.base.SinkUnavailableError`](ref:parrot_formdesigner.services.sinks.base).
+Re-exported from [`parrot_formdesigner.services.sinks.base.SinkUnavailableError`](API-Reference-parrot_formdesigner.services.sinks.base).
 
 ## Alias `column_names_for`
 
-Re-exported from [`parrot_formdesigner.services.sinks.mapper.column_names_for`](ref:parrot_formdesigner.services.sinks.mapper).
+Re-exported from [`parrot_formdesigner.services.sinks.mapper.column_names_for`](API-Reference-parrot_formdesigner.services.sinks.mapper).

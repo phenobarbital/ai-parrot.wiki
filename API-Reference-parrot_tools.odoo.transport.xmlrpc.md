@@ -1,6 +1,6 @@
 # parrot_tools.odoo.transport.xmlrpc
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/odoo/transport/xmlrpc.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/odoo/transport/xmlrpc.py)
 
 XML-RPC transport for Odoo (v14-18 and any version with /xmlrpc/2/ enabled).
 
@@ -11,7 +11,7 @@ for older Odoo releases.
 
 ## Alias `AbstractOdooTransport`
 
-Re-exported from [`parrot_tools.odoo.transport.base.AbstractOdooTransport`](ref:parrot_tools.odoo.transport.base).
+Re-exported from [`parrot_tools.odoo.transport.base.AbstractOdooTransport`](API-Reference-parrot_tools.odoo.transport.base).
 
 ## Class `TimeoutSafeTransport`
 

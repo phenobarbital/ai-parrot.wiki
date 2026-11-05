@@ -1,10 +1,10 @@
 # parrot.stores.kb.hierarchy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/stores/kb/hierarchy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/stores/kb/hierarchy.py)
 
 ## Alias `AbstractKnowledgeBase`
 
-Re-exported from [`parrot.stores.kb.abstract.AbstractKnowledgeBase`](ref:parrot.stores.kb.abstract).
+Re-exported from [`parrot.stores.kb.abstract.AbstractKnowledgeBase`](API-Reference-parrot.stores.kb.abstract).
 
 ## Class `EmployeeHierarchyKB`
 
@@ -90,8 +90,8 @@ Returns: `str`
 
 ## Alias `EmployeeHierarchyManager`
 
-Re-exported from [`parrot.interfaces.hierarchy.EmployeeHierarchyManager`](ref:parrot.interfaces.hierarchy).
+Re-exported from [`parrot.interfaces.hierarchy.EmployeeHierarchyManager`](API-Reference-parrot.interfaces.hierarchy).
 
 ## Alias `RequestContext`
 
-Re-exported from [`parrot.utils.helpers.RequestContext`](ref:parrot.utils.helpers).
+Re-exported from [`parrot.utils.helpers.RequestContext`](API-Reference-parrot.utils.helpers).

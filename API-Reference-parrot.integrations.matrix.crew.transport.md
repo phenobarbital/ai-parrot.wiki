@@ -1,6 +1,6 @@
 # parrot.integrations.matrix.crew.transport
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/transport.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/transport.py)
 
 Matrix crew transport orchestrator.
 
@@ -10,35 +10,35 @@ Supports the async context-manager protocol for clean lifecycle management.
 
 ## Alias `AgentSwarmToolkit`
 
-Re-exported from [`parrot.integrations.matrix.crew.swarm_toolkit.AgentSwarmToolkit`](ref:parrot.integrations.matrix.crew.swarm_toolkit).
+Re-exported from [`parrot.integrations.matrix.crew.swarm_toolkit.AgentSwarmToolkit`](API-Reference-parrot.integrations.matrix.crew.swarm_toolkit).
 
 ## Alias `ChannelManager`
 
-Re-exported from [`parrot.integrations.matrix.crew.channels.ChannelManager`](ref:parrot.integrations.matrix.crew.channels).
+Re-exported from [`parrot.integrations.matrix.crew.channels.ChannelManager`](API-Reference-parrot.integrations.matrix.crew.channels).
 
 ## Alias `MatrixAgentCard`
 
-Re-exported from [`parrot.integrations.matrix.crew.registry.MatrixAgentCard`](ref:parrot.integrations.matrix.crew.registry).
+Re-exported from [`parrot.integrations.matrix.crew.registry.MatrixAgentCard`](API-Reference-parrot.integrations.matrix.crew.registry).
 
 ## Alias `MatrixCollaborativeSession`
 
-Re-exported from [`parrot.integrations.matrix.crew.session.MatrixCollaborativeSession`](ref:parrot.integrations.matrix.crew.session).
+Re-exported from [`parrot.integrations.matrix.crew.session.MatrixCollaborativeSession`](API-Reference-parrot.integrations.matrix.crew.session).
 
 ## Alias `MatrixCoordinator`
 
-Re-exported from [`parrot.integrations.matrix.crew.coordinator.MatrixCoordinator`](ref:parrot.integrations.matrix.crew.coordinator).
+Re-exported from [`parrot.integrations.matrix.crew.coordinator.MatrixCoordinator`](API-Reference-parrot.integrations.matrix.crew.coordinator).
 
 ## Alias `MatrixCrewAgentWrapper`
 
-Re-exported from [`parrot.integrations.matrix.crew.crew_wrapper.MatrixCrewAgentWrapper`](ref:parrot.integrations.matrix.crew.crew_wrapper).
+Re-exported from [`parrot.integrations.matrix.crew.crew_wrapper.MatrixCrewAgentWrapper`](API-Reference-parrot.integrations.matrix.crew.crew_wrapper).
 
 ## Alias `MatrixCrewConfig`
 
-Re-exported from [`parrot.integrations.matrix.crew.config.MatrixCrewConfig`](ref:parrot.integrations.matrix.crew.config).
+Re-exported from [`parrot.integrations.matrix.crew.config.MatrixCrewConfig`](API-Reference-parrot.integrations.matrix.crew.config).
 
 ## Alias `MatrixCrewRegistry`
 
-Re-exported from [`parrot.integrations.matrix.crew.registry.MatrixCrewRegistry`](ref:parrot.integrations.matrix.crew.registry).
+Re-exported from [`parrot.integrations.matrix.crew.registry.MatrixCrewRegistry`](API-Reference-parrot.integrations.matrix.crew.registry).
 
 ## Class `MatrixCrewTransport`
 
@@ -123,16 +123,16 @@ Routing priority:
 
 ## Alias `SwarmSessionManager`
 
-Re-exported from [`parrot.integrations.matrix.crew.swarm.SwarmSessionManager`](ref:parrot.integrations.matrix.crew.swarm).
+Re-exported from [`parrot.integrations.matrix.crew.swarm.SwarmSessionManager`](API-Reference-parrot.integrations.matrix.crew.swarm).
 
 ## Alias `TunnelRegistry`
 
-Re-exported from [`parrot.integrations.matrix.crew.tunnel.TunnelRegistry`](ref:parrot.integrations.matrix.crew.tunnel).
+Re-exported from [`parrot.integrations.matrix.crew.tunnel.TunnelRegistry`](API-Reference-parrot.integrations.matrix.crew.tunnel).
 
 ## Alias `ctx`
 
-Re-exported from [`parrot.integrations.matrix.crew.context`](ref:parrot.integrations.matrix.crew).
+Re-exported from [`parrot.integrations.matrix.crew.context`](API-Reference-parrot.integrations.matrix.crew).
 
 ## Alias `parse_mention`
 
-Re-exported from [`parrot.integrations.matrix.crew.mention.parse_mention`](ref:parrot.integrations.matrix.crew.mention).
+Re-exported from [`parrot.integrations.matrix.crew.mention.parse_mention`](API-Reference-parrot.integrations.matrix.crew.mention).

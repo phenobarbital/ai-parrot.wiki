@@ -1,6 +1,6 @@
 # parrot.tools.databasequery.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/databasequery/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/databasequery/toolkit.py)
 
 DatabaseQueryToolkit — Multi-database tools as an AbstractToolkit.
 
@@ -22,11 +22,11 @@ Part of FEAT-136 — database-toolkit-parity.
 
 ## Alias `AbstractDatabaseSource`
 
-Re-exported from [`parrot.tools.databasequery.base.AbstractDatabaseSource`](ref:parrot.tools.databasequery.base).
+Re-exported from [`parrot.tools.databasequery.base.AbstractDatabaseSource`](API-Reference-parrot.tools.databasequery.base).
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](ref:parrot.tools.toolkit).
+Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.tools.toolkit).
 
 ## Class `DatabaseQueryToolkit`
 
@@ -229,36 +229,36 @@ Returns: `dict[str, Any]` — ``{"file_path": ..., "file_url": ..., "row_count":
 
 ## Alias `MetadataResult`
 
-Re-exported from [`parrot.tools.databasequery.base.MetadataResult`](ref:parrot.tools.databasequery.base).
+Re-exported from [`parrot.tools.databasequery.base.MetadataResult`](API-Reference-parrot.tools.databasequery.base).
 
 ## Alias `QueryLanguage`
 
-Re-exported from [`parrot.security.QueryLanguage`](ref:parrot.security).
+Re-exported from [`parrot.security.QueryLanguage`](API-Reference-parrot.security).
 
 ## Alias `QueryResult`
 
-Re-exported from [`parrot.tools.databasequery.base.QueryResult`](ref:parrot.tools.databasequery.base).
+Re-exported from [`parrot.tools.databasequery.base.QueryResult`](API-Reference-parrot.tools.databasequery.base).
 
 ## Alias `QueryValidator`
 
-Re-exported from [`parrot.security.QueryValidator`](ref:parrot.security).
+Re-exported from [`parrot.security.QueryValidator`](API-Reference-parrot.security).
 
 ## Alias `RowResult`
 
-Re-exported from [`parrot.tools.databasequery.base.RowResult`](ref:parrot.tools.databasequery.base).
+Re-exported from [`parrot.tools.databasequery.base.RowResult`](API-Reference-parrot.tools.databasequery.base).
 
 ## Alias `ValidationResult`
 
-Re-exported from [`parrot.tools.databasequery.base.ValidationResult`](ref:parrot.tools.databasequery.base).
+Re-exported from [`parrot.tools.databasequery.base.ValidationResult`](API-Reference-parrot.tools.databasequery.base).
 
 ## Alias `add_row_limit`
 
-Re-exported from [`parrot.tools.databasequery.base.add_row_limit`](ref:parrot.tools.databasequery.base).
+Re-exported from [`parrot.tools.databasequery.base.add_row_limit`](API-Reference-parrot.tools.databasequery.base).
 
 ## Alias `get_source_class`
 
-Re-exported from [`parrot.tools.databasequery.sources.get_source_class`](ref:parrot.tools.databasequery.sources).
+Re-exported from [`parrot.tools.databasequery.sources.get_source_class`](API-Reference-parrot.tools.databasequery.sources).
 
 ## Alias `normalize_driver`
 
-Re-exported from [`parrot.tools.databasequery.sources.normalize_driver`](ref:parrot.tools.databasequery.sources).
+Re-exported from [`parrot.tools.databasequery.sources.normalize_driver`](API-Reference-parrot.tools.databasequery.sources).

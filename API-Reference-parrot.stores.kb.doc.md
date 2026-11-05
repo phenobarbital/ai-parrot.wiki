@@ -1,6 +1,6 @@
 # parrot.stores.kb.doc
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/stores/kb/doc.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/stores/kb/doc.py)
 
 ## Class `ChatbotSettings`
 
@@ -148,7 +148,7 @@ Returns: `List[Dict[str, Any]]` — List of matching documents
 
 ## Alias `RedisKnowledgeBase`
 
-Re-exported from [`parrot.stores.kb.redis.RedisKnowledgeBase`](ref:parrot.stores.kb.redis).
+Re-exported from [`parrot.stores.kb.redis.RedisKnowledgeBase`](API-Reference-parrot.stores.kb.redis).
 
 ## Class `UserContext`
 

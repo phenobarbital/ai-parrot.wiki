@@ -1,6 +1,6 @@
 # parrot_formdesigner.tools.services.networkninja
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/tools/services/networkninja.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/tools/services/networkninja.py)
 
 NetworkninjaFormService — NetworkNinja PostgreSQL form-source service.
 
@@ -9,51 +9,51 @@ Owns the SQL query, field-type map, and all mapping helpers.
 
 ## Alias `AbstractFormService`
 
-Re-exported from [`parrot_formdesigner.tools.services.abstract.AbstractFormService`](ref:parrot_formdesigner.tools.services.abstract).
+Re-exported from [`parrot_formdesigner.tools.services.abstract.AbstractFormService`](API-Reference-parrot_formdesigner.tools.services.abstract).
 
 ## Alias `ConditionOperator`
 
-Re-exported from [`parrot_formdesigner.core.constraints.ConditionOperator`](ref:parrot_formdesigner.core.constraints).
+Re-exported from [`parrot_formdesigner.core.constraints.ConditionOperator`](API-Reference-parrot_formdesigner.core.constraints).
 
 ## Alias `DependencyRule`
 
-Re-exported from [`parrot_formdesigner.core.constraints.DependencyRule`](ref:parrot_formdesigner.core.constraints).
+Re-exported from [`parrot_formdesigner.core.constraints.DependencyRule`](API-Reference-parrot_formdesigner.core.constraints).
 
 ## Alias `FieldCondition`
 
-Re-exported from [`parrot_formdesigner.core.constraints.FieldCondition`](ref:parrot_formdesigner.core.constraints).
+Re-exported from [`parrot_formdesigner.core.constraints.FieldCondition`](API-Reference-parrot_formdesigner.core.constraints).
 
 ## Alias `FieldConstraints`
 
-Re-exported from [`parrot_formdesigner.core.constraints.FieldConstraints`](ref:parrot_formdesigner.core.constraints).
+Re-exported from [`parrot_formdesigner.core.constraints.FieldConstraints`](API-Reference-parrot_formdesigner.core.constraints).
 
 ## Alias `FieldOption`
 
-Re-exported from [`parrot_formdesigner.core.options.FieldOption`](ref:parrot_formdesigner.core.options).
+Re-exported from [`parrot_formdesigner.core.options.FieldOption`](API-Reference-parrot_formdesigner.core.options).
 
 ## Alias `FieldType`
 
-Re-exported from [`parrot_formdesigner.core.types.FieldType`](ref:parrot_formdesigner.core.types).
+Re-exported from [`parrot_formdesigner.core.types.FieldType`](API-Reference-parrot_formdesigner.core.types).
 
 ## Alias `FormField`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormField`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormField`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSection`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSection`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSection`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSubsection`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSubsection`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSubsection`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormType`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormType`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormType`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Class `ImportDiffEntry`
 
@@ -85,7 +85,7 @@ Fields:
 
 ## Alias `LogicGroup`
 
-Re-exported from [`parrot_formdesigner.core.constraints.LogicGroup`](ref:parrot_formdesigner.core.constraints).
+Re-exported from [`parrot_formdesigner.core.constraints.LogicGroup`](API-Reference-parrot_formdesigner.core.constraints).
 
 ## Class `NetworkninjaFormService`
 
@@ -148,7 +148,7 @@ Returns: `tuple[FormSchema, ImportDiffReport]` — Tuple of ``(FormSchema, Impor
 
 ## Alias `resolve_rule_references`
 
-Re-exported from [`parrot_formdesigner.core.resolution.resolve_rule_references`](ref:parrot_formdesigner.core.resolution).
+Re-exported from [`parrot_formdesigner.core.resolution.resolve_rule_references`](API-Reference-parrot_formdesigner.core.resolution).
 
 ## Function `stable_form_uid`
 

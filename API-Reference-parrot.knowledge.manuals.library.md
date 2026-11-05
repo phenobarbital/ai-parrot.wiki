@@ -1,28 +1,28 @@
 # parrot.knowledge.manuals.library
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/manuals/library.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/manuals/library.py)
 
 ManualLibrary: staged ingest of assembly manuals into cards (FEAT-601 M8).
 
 ## Alias `AlignmentReport`
 
-Re-exported from [`parrot.knowledge.manuals.video.AlignmentReport`](ref:parrot.knowledge.manuals.video).
+Re-exported from [`parrot.knowledge.manuals.video.AlignmentReport`](API-Reference-parrot.knowledge.manuals.video).
 
 ## Alias `CaptioningUnavailable`
 
-Re-exported from [`parrot.knowledge.manuals.figures.CaptioningUnavailable`](ref:parrot.knowledge.manuals.figures).
+Re-exported from [`parrot.knowledge.manuals.figures.CaptioningUnavailable`](API-Reference-parrot.knowledge.manuals.figures).
 
 ## Alias `CatalogError`
 
-Re-exported from [`parrot.knowledge.manuals.catalog.CatalogError`](ref:parrot.knowledge.manuals.catalog).
+Re-exported from [`parrot.knowledge.manuals.catalog.CatalogError`](API-Reference-parrot.knowledge.manuals.catalog).
 
 ## Alias `FieldProvenance`
 
-Re-exported from [`parrot.knowledge.common.provenance.FieldProvenance`](ref:parrot.knowledge.common.provenance).
+Re-exported from [`parrot.knowledge.common.provenance.FieldProvenance`](API-Reference-parrot.knowledge.common.provenance).
 
 ## Alias `FigureCandidate`
 
-Re-exported from [`parrot.knowledge.manuals.figures.FigureCandidate`](ref:parrot.knowledge.manuals.figures).
+Re-exported from [`parrot.knowledge.manuals.figures.FigureCandidate`](API-Reference-parrot.knowledge.manuals.figures).
 
 ## Class `ImageOnlyManual`
 
@@ -50,19 +50,19 @@ Fields:
 
 ## Alias `JudgementLog`
 
-Re-exported from [`parrot.knowledge.manuals.video.JudgementLog`](ref:parrot.knowledge.manuals.video).
+Re-exported from [`parrot.knowledge.manuals.video.JudgementLog`](API-Reference-parrot.knowledge.manuals.video).
 
 ## Alias `ManualCard`
 
-Re-exported from [`parrot.knowledge.manuals.models.ManualCard`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.ManualCard`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Alias `ManualCatalogStore`
 
-Re-exported from [`parrot.knowledge.manuals.catalog.ManualCatalogStore`](ref:parrot.knowledge.manuals.catalog).
+Re-exported from [`parrot.knowledge.manuals.catalog.ManualCatalogStore`](API-Reference-parrot.knowledge.manuals.catalog).
 
 ## Alias `ManualGraphLoader`
 
-Re-exported from [`parrot.knowledge.manuals.graph_loader.ManualGraphLoader`](ref:parrot.knowledge.manuals.graph_loader).
+Re-exported from [`parrot.knowledge.manuals.graph_loader.ManualGraphLoader`](API-Reference-parrot.knowledge.manuals.graph_loader).
 
 ## Class `ManualLibrary`
 
@@ -172,23 +172,23 @@ Returns: `Optional[str]`
 
 ## Alias `ManualVersion`
 
-Re-exported from [`parrot.knowledge.manuals.models.ManualVersion`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.ManualVersion`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Alias `MediaRef`
 
-Re-exported from [`parrot.knowledge.manuals.models.MediaRef`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.MediaRef`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Alias `NodeContentStore`
 
-Re-exported from [`parrot.knowledge.pageindex.content_store.NodeContentStore`](ref:parrot.knowledge.pageindex.content_store).
+Re-exported from [`parrot.knowledge.pageindex.content_store.NodeContentStore`](API-Reference-parrot.knowledge.pageindex.content_store).
 
 ## Alias `SourceFormat`
 
-Re-exported from [`parrot.knowledge.manuals.models.SourceFormat`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.SourceFormat`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Alias `SourceInfo`
 
-Re-exported from [`parrot.knowledge.manuals.carding.SourceInfo`](ref:parrot.knowledge.manuals.carding).
+Re-exported from [`parrot.knowledge.manuals.carding.SourceInfo`](API-Reference-parrot.knowledge.manuals.carding).
 
 ## Class `TreeIndexer`
 
@@ -240,74 +240,74 @@ Returns: `dict[str, Any]`
 
 ## Alias `UnknownManualError`
 
-Re-exported from [`parrot.knowledge.manuals.catalog.UnknownManualError`](ref:parrot.knowledge.manuals.catalog).
+Re-exported from [`parrot.knowledge.manuals.catalog.UnknownManualError`](API-Reference-parrot.knowledge.manuals.catalog).
 
 ## Alias `align_video`
 
-Re-exported from [`parrot.knowledge.manuals.video.align_video`](ref:parrot.knowledge.manuals.video).
+Re-exported from [`parrot.knowledge.manuals.video.align_video`](API-Reference-parrot.knowledge.manuals.video).
 
 ## Alias `assemble_card`
 
-Re-exported from [`parrot.knowledge.manuals.carding.assemble_card`](ref:parrot.knowledge.manuals.carding).
+Re-exported from [`parrot.knowledge.manuals.carding.assemble_card`](API-Reference-parrot.knowledge.manuals.carding).
 
 ## Alias `caption_figures`
 
-Re-exported from [`parrot.knowledge.manuals.figures.caption_figures`](ref:parrot.knowledge.manuals.figures).
+Re-exported from [`parrot.knowledge.manuals.figures.caption_figures`](API-Reference-parrot.knowledge.manuals.figures).
 
 ## Alias `derive_toc`
 
-Re-exported from [`parrot.knowledge.bookstore.carding.derive_toc`](ref:parrot.knowledge.bookstore.carding).
+Re-exported from [`parrot.knowledge.bookstore.carding.derive_toc`](API-Reference-parrot.knowledge.bookstore.carding).
 
 ## Alias `draft_manual`
 
-Re-exported from [`parrot.knowledge.manuals.carding.draft_manual`](ref:parrot.knowledge.manuals.carding).
+Re-exported from [`parrot.knowledge.manuals.carding.draft_manual`](API-Reference-parrot.knowledge.manuals.carding).
 
 ## Alias `extract_figures`
 
-Re-exported from [`parrot.knowledge.manuals.figures.extract_figures`](ref:parrot.knowledge.manuals.figures).
+Re-exported from [`parrot.knowledge.manuals.figures.extract_figures`](API-Reference-parrot.knowledge.manuals.figures).
 
 ## Alias `extract_markdown_per_page`
 
-Re-exported from [`parrot.knowledge.pageindex.pdf_to_markdown.extract_markdown_per_page`](ref:parrot.knowledge.pageindex.pdf_to_markdown).
+Re-exported from [`parrot.knowledge.pageindex.pdf_to_markdown.extract_markdown_per_page`](API-Reference-parrot.knowledge.pageindex.pdf_to_markdown).
 
 ## Alias `load_bodies`
 
-Re-exported from [`parrot.knowledge.common.validation.load_bodies`](ref:parrot.knowledge.common.validation).
+Re-exported from [`parrot.knowledge.common.validation.load_bodies`](API-Reference-parrot.knowledge.common.validation).
 
 ## Attribute `logger`
 
 ## Alias `manual_snapshot_payload`
 
-Re-exported from [`parrot.knowledge.manuals.models.manual_snapshot_payload`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.manual_snapshot_payload`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Alias `map_callouts`
 
-Re-exported from [`parrot.knowledge.manuals.figures.map_callouts`](ref:parrot.knowledge.manuals.figures).
+Re-exported from [`parrot.knowledge.manuals.figures.map_callouts`](API-Reference-parrot.knowledge.manuals.figures).
 
 ## Alias `queue_entries_for`
 
-Re-exported from [`parrot.knowledge.manuals.catalog.queue_entries_for`](ref:parrot.knowledge.manuals.catalog).
+Re-exported from [`parrot.knowledge.manuals.catalog.queue_entries_for`](API-Reference-parrot.knowledge.manuals.catalog).
 
 ## Alias `resolve_callout_mapper`
 
-Re-exported from [`parrot.knowledge.manuals.figures.resolve_callout_mapper`](ref:parrot.knowledge.manuals.figures).
+Re-exported from [`parrot.knowledge.manuals.figures.resolve_callout_mapper`](API-Reference-parrot.knowledge.manuals.figures).
 
 ## Alias `resolve_captioner`
 
-Re-exported from [`parrot.knowledge.manuals.figures.resolve_captioner`](ref:parrot.knowledge.manuals.figures).
+Re-exported from [`parrot.knowledge.manuals.figures.resolve_captioner`](API-Reference-parrot.knowledge.manuals.figures).
 
 ## Alias `slugify`
 
-Re-exported from [`parrot.knowledge.bookstore.carding.slugify`](ref:parrot.knowledge.bookstore.carding).
+Re-exported from [`parrot.knowledge.bookstore.carding.slugify`](API-Reference-parrot.knowledge.bookstore.carding).
 
 ## Alias `unique_slug`
 
-Re-exported from [`parrot.knowledge.bookstore.carding.unique_slug`](ref:parrot.knowledge.bookstore.carding).
+Re-exported from [`parrot.knowledge.bookstore.carding.unique_slug`](API-Reference-parrot.knowledge.bookstore.carding).
 
 ## Alias `unpaired_references`
 
-Re-exported from [`parrot.knowledge.manuals.figures.unpaired_references`](ref:parrot.knowledge.manuals.figures).
+Re-exported from [`parrot.knowledge.manuals.figures.unpaired_references`](API-Reference-parrot.knowledge.manuals.figures).
 
 ## Alias `upload_figures`
 
-Re-exported from [`parrot.knowledge.manuals.figures.upload_figures`](ref:parrot.knowledge.manuals.figures).
+Re-exported from [`parrot.knowledge.manuals.figures.upload_figures`](API-Reference-parrot.knowledge.manuals.figures).

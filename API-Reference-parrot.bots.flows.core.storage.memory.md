@@ -1,6 +1,6 @@
 # parrot.bots.flows.core.storage.memory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/flows/core/storage/memory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/flows/core/storage/memory.py)
 
 Flow Primitives — ExecutionMemory.
 
@@ -95,8 +95,8 @@ Returns: `Dict[str, Any]` — Dictionary with all memory state information.
 
 ## Alias `NodeResult`
 
-Re-exported from [`parrot.bots.flows.core.result.NodeResult`](ref:parrot.bots.flows.core.result).
+Re-exported from [`parrot.bots.flows.core.result.NodeResult`](API-Reference-parrot.bots.flows.core.result).
 
 ## Alias `VectorStoreMixin`
 
-Re-exported from [`parrot.bots.flows.core.storage.mixin.VectorStoreMixin`](ref:parrot.bots.flows.core.storage.mixin).
+Re-exported from [`parrot.bots.flows.core.storage.mixin.VectorStoreMixin`](API-Reference-parrot.bots.flows.core.storage.mixin).

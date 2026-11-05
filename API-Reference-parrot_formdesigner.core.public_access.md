@@ -1,6 +1,6 @@
 # parrot_formdesigner.core.public_access
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/core/public_access.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/core/public_access.py)
 
 Per-form public response controls (FEAT-730).
 
@@ -34,7 +34,7 @@ Fields:
 
 ## Alias `LocalizedString`
 
-Re-exported from [`parrot_formdesigner.core.types.LocalizedString`](ref:parrot_formdesigner.core.types).
+Re-exported from [`parrot_formdesigner.core.types.LocalizedString`](API-Reference-parrot_formdesigner.core.types).
 
 ## Class `PublicAccessConfig`
 

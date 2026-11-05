@@ -1,28 +1,28 @@
 # parrot.squawk.telemetry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-squawk/src/parrot/squawk/telemetry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-squawk/src/parrot/squawk/telemetry.py)
 
 Served-side telemetry: one CapabilityCallEvent + one recorder call per capability call (FEAT-746 M12, D13).
 
 ## Alias `AbstractLogger`
 
-Re-exported from [`parrot.observability.recorders.AbstractLogger`](ref:parrot.observability.recorders).
+Re-exported from [`parrot.observability.recorders.AbstractLogger`](API-Reference-parrot.observability.recorders).
 
 ## Alias `CallCost`
 
-Re-exported from [`parrot.interagent.CallCost`](ref:parrot.interagent).
+Re-exported from [`parrot.interagent.CallCost`](API-Reference-parrot.interagent).
 
 ## Alias `CapabilityCallEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.CapabilityCallEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.CapabilityCallEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `CapabilityCallRecord`
 
-Re-exported from [`parrot.observability.recorders.CapabilityCallRecord`](ref:parrot.observability.recorders).
+Re-exported from [`parrot.observability.recorders.CapabilityCallRecord`](API-Reference-parrot.observability.recorders).
 
 ## Alias `EventRegistry`
 
-Re-exported from [`parrot.core.events.lifecycle.EventRegistry`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.EventRegistry`](API-Reference-parrot.core.events.lifecycle).
 
 ## Class `ServedTelemetry`
 
@@ -45,15 +45,15 @@ Publish the event and record it; failures are logged, never raised into the call
 
 ## Alias `SquawkCapability`
 
-Re-exported from [`parrot.interagent.SquawkCapability`](ref:parrot.interagent).
+Re-exported from [`parrot.interagent.SquawkCapability`](API-Reference-parrot.interagent).
 
 ## Alias `TraceContext`
 
-Re-exported from [`parrot.core.events.lifecycle.TraceContext`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.TraceContext`](API-Reference-parrot.core.events.lifecycle).
 
 ## Alias `get_global_registry`
 
-Re-exported from [`parrot.core.events.lifecycle.get_global_registry`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.get_global_registry`](API-Reference-parrot.core.events.lifecycle).
 
 ## Function `record_from_call`
 

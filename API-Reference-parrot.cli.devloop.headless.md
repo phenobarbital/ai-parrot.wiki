@@ -1,6 +1,6 @@
 # parrot.cli.devloop.headless
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/cli/devloop/headless.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/cli/devloop/headless.py)
 
 Headless child mode for ``parrot devloop run`` (FEAT-555 Module 1).
 
@@ -35,7 +35,7 @@ Fields:
 
 ## Alias `cancel_run_handler`
 
-Re-exported from [`parrot.flows.dev_loop.commands.cancel_run_handler`](ref:parrot.flows.dev_loop.commands).
+Re-exported from [`parrot.flows.dev_loop.commands.cancel_run_handler`](API-Reference-parrot.flows.dev_loop.commands).
 
 ## Attribute `logger`
 
@@ -64,7 +64,7 @@ Returns: `tuple[web.AppRunner, str]` — A ``(app_runner, command_endpoint)`` tu
 
 ## Alias `resolve_gate_handler`
 
-Re-exported from [`parrot.flows.dev_loop.commands.resolve_gate_handler`](ref:parrot.flows.dev_loop.commands).
+Re-exported from [`parrot.flows.dev_loop.commands.resolve_gate_handler`](API-Reference-parrot.flows.dev_loop.commands).
 
 ## Function `run_headless`
 

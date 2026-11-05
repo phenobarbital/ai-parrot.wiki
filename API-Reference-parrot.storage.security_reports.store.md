@@ -1,6 +1,6 @@
 # parrot.storage.security_reports.store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/storage/security_reports/store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/storage/security_reports/store.py)
 
 SecurityReportStore Protocol + PostgresS3SecurityReportStore implementation.
 
@@ -18,11 +18,11 @@ Key design invariants:
 
 ## Alias `EmbeddedFinding`
 
-Re-exported from [`parrot.storage.security_reports.models.EmbeddedFinding`](ref:parrot.storage.security_reports.models).
+Re-exported from [`parrot.storage.security_reports.models.EmbeddedFinding`](API-Reference-parrot.storage.security_reports.models).
 
 ## Alias `FileManagerInterface`
 
-Re-exported from [`parrot.interfaces.file.FileManagerInterface`](ref:parrot.interfaces.file).
+Re-exported from [`parrot.interfaces.file.FileManagerInterface`](API-Reference-parrot.interfaces.file).
 
 ## Class `PostgresS3SecurityReportStore`
 
@@ -130,15 +130,15 @@ to this package regardless of CWD.
 
 ## Alias `ReportFilter`
 
-Re-exported from [`parrot.storage.security_reports.models.ReportFilter`](ref:parrot.storage.security_reports.models).
+Re-exported from [`parrot.storage.security_reports.models.ReportFilter`](API-Reference-parrot.storage.security_reports.models).
 
 ## Alias `ReportKind`
 
-Re-exported from [`parrot.storage.security_reports.models.ReportKind`](ref:parrot.storage.security_reports.models).
+Re-exported from [`parrot.storage.security_reports.models.ReportKind`](API-Reference-parrot.storage.security_reports.models).
 
 ## Alias `ReportRef`
 
-Re-exported from [`parrot.storage.security_reports.models.ReportRef`](ref:parrot.storage.security_reports.models).
+Re-exported from [`parrot.storage.security_reports.models.ReportRef`](API-Reference-parrot.storage.security_reports.models).
 
 ## Class `SecurityReportStore`
 
@@ -233,4 +233,4 @@ Idempotently apply schema.sql to the Postgres database.
 
 ## Alias `SeverityBreakdown`
 
-Re-exported from [`parrot.storage.security_reports.models.SeverityBreakdown`](ref:parrot.storage.security_reports.models).
+Re-exported from [`parrot.storage.security_reports.models.SeverityBreakdown`](API-Reference-parrot.storage.security_reports.models).

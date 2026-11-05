@@ -1,6 +1,6 @@
 # parrot.tools.executors.policy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/executors/policy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/executors/policy.py)
 
 Agent-level execution policy: declarative tool → executor routing.
 
@@ -43,7 +43,7 @@ The policy never overrides a tool that already carries an explicit
 
 ## Alias `AbstractToolExecutor`
 
-Re-exported from [`parrot.tools.executors.abstract.AbstractToolExecutor`](ref:parrot.tools.executors.abstract).
+Re-exported from [`parrot.tools.executors.abstract.AbstractToolExecutor`](API-Reference-parrot.tools.executors.abstract).
 
 ## Attribute `EXECUTOR_REGISTRY`
 

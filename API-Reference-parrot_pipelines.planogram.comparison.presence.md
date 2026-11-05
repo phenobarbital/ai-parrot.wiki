@@ -1,32 +1,32 @@
 # parrot_pipelines.planogram.comparison.presence
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/comparison/presence.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/comparison/presence.py)
 
 Pure reporting of expected model presence; scoring is intentionally unchanged.
 
 ## Alias `FacingDefinition`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.definition.FacingDefinition`](ref:parrot_pipelines.planogram.comparison.definition).
+Re-exported from [`parrot_pipelines.planogram.comparison.definition.FacingDefinition`](API-Reference-parrot_pipelines.planogram.comparison.definition).
 
 ## Alias `FacingStatus`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.FacingStatus`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.FacingStatus`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `PositionResult`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.PositionResult`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.PositionResult`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `ReportingPolicy`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.definition.ReportingPolicy`](ref:parrot_pipelines.planogram.comparison.definition).
+Re-exported from [`parrot_pipelines.planogram.comparison.definition.ReportingPolicy`](API-Reference-parrot_pipelines.planogram.comparison.definition).
 
 ## Alias `SlotPresence`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.SlotPresence`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.SlotPresence`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `SlotsDefinition`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.definition.SlotsDefinition`](ref:parrot_pipelines.planogram.comparison.definition).
+Re-exported from [`parrot_pipelines.planogram.comparison.definition.SlotsDefinition`](API-Reference-parrot_pipelines.planogram.comparison.definition).
 
 ## Function `build_slot_presence`
 

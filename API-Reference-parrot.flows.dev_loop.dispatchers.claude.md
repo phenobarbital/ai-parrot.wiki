@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.dispatchers.claude
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/claude.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/claude.py)
 
 ClaudeCodeDispatcher — orchestration glue between AgentsFlow and Claude Code.
 
@@ -31,15 +31,15 @@ Responsibilities (per spec §3 Module 2):
 
 ## Alias `AfterClientCallEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.client.AfterClientCallEvent`](ref:parrot.core.events.lifecycle.events.client).
+Re-exported from [`parrot.core.events.lifecycle.events.client.AfterClientCallEvent`](API-Reference-parrot.core.events.lifecycle.events.client).
 
 ## Alias `ClaudeAgentRunOptions`
 
-Re-exported from [`parrot.clients.anthropic.claude_agent.ClaudeAgentRunOptions`](ref:parrot.clients.anthropic.claude_agent).
+Re-exported from [`parrot.clients.anthropic.claude_agent.ClaudeAgentRunOptions`](API-Reference-parrot.clients.anthropic.claude_agent).
 
 ## Alias `ClaudeCodeDispatchProfile`
 
-Re-exported from [`parrot.flows.dev_loop.models.ClaudeCodeDispatchProfile`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.ClaudeCodeDispatchProfile`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Class `ClaudeCodeDispatcher`
 
@@ -99,78 +99,78 @@ Raises:
 
 ## Alias `ClientCallFailedEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.client.ClientCallFailedEvent`](ref:parrot.core.events.lifecycle.events.client).
+Re-exported from [`parrot.core.events.lifecycle.events.client.ClientCallFailedEvent`](API-Reference-parrot.core.events.lifecycle.events.client).
 
 ## Alias `DispatchEvent`
 
-Re-exported from [`parrot.flows.dev_loop.models.DispatchEvent`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.DispatchEvent`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Alias `DispatchExecutionError`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.DispatchExecutionError`](ref:parrot.flows.dev_loop.dispatchers._shared).
+Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.DispatchExecutionError`](API-Reference-parrot.flows.dev_loop.dispatchers._shared).
 
 ## Alias `DispatchLabels`
 
-Re-exported from [`parrot.flows.dev_loop.models.DispatchLabels`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.DispatchLabels`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Alias `DispatchOutputValidationError`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.DispatchOutputValidationError`](ref:parrot.flows.dev_loop.dispatchers._shared).
+Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.DispatchOutputValidationError`](API-Reference-parrot.flows.dev_loop.dispatchers._shared).
 
 ## Alias `EventRegistry`
 
-Re-exported from [`parrot.core.events.lifecycle.EventRegistry`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.EventRegistry`](API-Reference-parrot.core.events.lifecycle).
 
 ## Alias `LLMFactory`
 
-Re-exported from [`parrot.clients.factory.LLMFactory`](ref:parrot.clients.factory).
+Re-exported from [`parrot.clients.factory.LLMFactory`](API-Reference-parrot.clients.factory).
 
 ## Alias `SessionHost`
 
-Re-exported from [`parrot.flows.dev_loop.session_state.SessionHost`](ref:parrot.flows.dev_loop.session_state).
+Re-exported from [`parrot.flows.dev_loop.session_state.SessionHost`](API-Reference-parrot.flows.dev_loop.session_state).
 
 ## Alias `T`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.T`](ref:parrot.flows.dev_loop.dispatchers._shared).
+Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.T`](API-Reference-parrot.flows.dev_loop.dispatchers._shared).
 
 ## Alias `TEXT_MAX_CHARS`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.TEXT_MAX_CHARS`](ref:parrot.flows.dev_loop.dispatchers._shared).
+Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.TEXT_MAX_CHARS`](API-Reference-parrot.flows.dev_loop.dispatchers._shared).
 
 ## Attribute `THINKING_THROTTLE_SECONDS`
 
 ## Alias `TraceContext`
 
-Re-exported from [`parrot.core.events.lifecycle.TraceContext`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.TraceContext`](API-Reference-parrot.core.events.lifecycle).
 
 ## Alias `bind_labels`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.bind_labels`](ref:parrot.flows.dev_loop.dispatchers._shared).
+Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.bind_labels`](API-Reference-parrot.flows.dev_loop.dispatchers._shared).
 
 ## Alias `conf`
 
-Re-exported from [`parrot.conf`](ref:parrot).
+Re-exported from [`parrot.conf`](API-Reference-parrot).
 
 ## Alias `load_subagent_definition`
 
-Re-exported from [`parrot.flows.dev_loop._subagent_defs.load_subagent_definition`](ref:parrot.flows.dev_loop._subagent_defs).
+Re-exported from [`parrot.flows.dev_loop._subagent_defs.load_subagent_definition`](API-Reference-parrot.flows.dev_loop._subagent_defs).
 
 ## Alias `native_claude_sandbox`
 
-Re-exported from [`parrot.flows.dev_loop.native_claude_sandbox`](ref:parrot.flows.dev_loop).
+Re-exported from [`parrot.flows.dev_loop.native_claude_sandbox`](API-Reference-parrot.flows.dev_loop).
 
 ## Alias `normalize_payload`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.normalize_payload`](ref:parrot.flows.dev_loop.dispatchers._shared).
+Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.normalize_payload`](API-Reference-parrot.flows.dev_loop.dispatchers._shared).
 
 ## Alias `summarize_tool_input`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.summarize_tool_input`](ref:parrot.flows.dev_loop.dispatchers._shared).
+Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.summarize_tool_input`](API-Reference-parrot.flows.dev_loop.dispatchers._shared).
 
 ## Alias `usage_attribution`
 
-Re-exported from [`parrot.observability.context.usage_attribution`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.usage_attribution`](API-Reference-parrot.observability.context).
 
 ## Alias `worktree_environment`
 
-Re-exported from [`parrot.flows.dev_loop.worktree_environment`](ref:parrot.flows.dev_loop).
+Re-exported from [`parrot.flows.dev_loop.worktree_environment`](API-Reference-parrot.flows.dev_loop).

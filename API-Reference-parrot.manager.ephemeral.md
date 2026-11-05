@@ -1,6 +1,6 @@
 # parrot.manager.ephemeral
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/manager/ephemeral.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/manager/ephemeral.py)
 
 Ephemeral user agent lifecycle models and registry.
 
@@ -16,7 +16,7 @@ All types are consumed by ``BotManager`` (Module 2 / TASK-1035).
 
 ## Alias `AbstractBot`
 
-Re-exported from [`parrot.bots.abstract.AbstractBot`](ref:parrot.bots.abstract).
+Re-exported from [`parrot.bots.abstract.AbstractBot`](API-Reference-parrot.bots.abstract).
 
 ## Class `EphemeralAgentStatus`
 

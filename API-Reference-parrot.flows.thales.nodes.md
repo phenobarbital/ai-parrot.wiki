@@ -1,6 +1,6 @@
 # parrot.flows.thales.nodes
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/thales/nodes/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/thales/nodes/__init__.py)
 
 Flow node classes for the "Thales" research flow (FEAT-425 Module 3).
 
@@ -17,36 +17,36 @@ share this package.
 
 ## Alias `BibliographyNode`
 
-Re-exported from [`parrot.flows.thales.nodes.bibliography.BibliographyNode`](ref:parrot.flows.thales.nodes.bibliography).
+Re-exported from [`parrot.flows.thales.nodes.bibliography.BibliographyNode`](API-Reference-parrot.flows.thales.nodes.bibliography).
 
 ## Alias `DeckBuilderNode`
 
-Re-exported from [`parrot.flows.thales.nodes.deck_builder.DeckBuilderNode`](ref:parrot.flows.thales.nodes.deck_builder).
+Re-exported from [`parrot.flows.thales.nodes.deck_builder.DeckBuilderNode`](API-Reference-parrot.flows.thales.nodes.deck_builder).
 
 ## Alias `ExecSummaryNode`
 
-Re-exported from [`parrot.flows.thales.nodes.summary.ExecSummaryNode`](ref:parrot.flows.thales.nodes.summary).
+Re-exported from [`parrot.flows.thales.nodes.summary.ExecSummaryNode`](API-Reference-parrot.flows.thales.nodes.summary).
 
 ## Alias `FinalDocumentNode`
 
-Re-exported from [`parrot.flows.thales.nodes.document.FinalDocumentNode`](ref:parrot.flows.thales.nodes.document).
+Re-exported from [`parrot.flows.thales.nodes.document.FinalDocumentNode`](API-Reference-parrot.flows.thales.nodes.document).
 
 ## Alias `InfographicNode`
 
-Re-exported from [`parrot.flows.thales.nodes.infographic.InfographicNode`](ref:parrot.flows.thales.nodes.infographic).
+Re-exported from [`parrot.flows.thales.nodes.infographic.InfographicNode`](API-Reference-parrot.flows.thales.nodes.infographic).
 
 ## Alias `PlannerNode`
 
-Re-exported from [`parrot.flows.thales.nodes.planner.PlannerNode`](ref:parrot.flows.thales.nodes.planner).
+Re-exported from [`parrot.flows.thales.nodes.planner.PlannerNode`](API-Reference-parrot.flows.thales.nodes.planner).
 
 ## Alias `SlideSpecNode`
 
-Re-exported from [`parrot.flows.thales.nodes.slide_spec.SlideSpecNode`](ref:parrot.flows.thales.nodes.slide_spec).
+Re-exported from [`parrot.flows.thales.nodes.slide_spec.SlideSpecNode`](API-Reference-parrot.flows.thales.nodes.slide_spec).
 
 ## Alias `format_apa`
 
-Re-exported from [`parrot.flows.thales.nodes.bibliography.format_apa`](ref:parrot.flows.thales.nodes.bibliography).
+Re-exported from [`parrot.flows.thales.nodes.bibliography.format_apa`](API-Reference-parrot.flows.thales.nodes.bibliography).
 
 ## Alias `register_thales_node`
 
-Re-exported from [`parrot.flows.thales.nodes.registry.register_thales_node`](ref:parrot.flows.thales.nodes.registry).
+Re-exported from [`parrot.flows.thales.nodes.registry.register_thales_node`](API-Reference-parrot.flows.thales.nodes.registry).

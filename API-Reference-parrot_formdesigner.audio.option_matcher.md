@@ -1,16 +1,16 @@
 # parrot_formdesigner.audio.option_matcher
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/audio/option_matcher.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/audio/option_matcher.py)
 
 Deterministic transcript → option matching (FEAT-649, Module 4).
 
 ## Alias `FieldType`
 
-Re-exported from [`parrot_formdesigner.core.types.FieldType`](ref:parrot_formdesigner.core.types).
+Re-exported from [`parrot_formdesigner.core.types.FieldType`](API-Reference-parrot_formdesigner.core.types).
 
 ## Alias `Lexicon`
 
-Re-exported from [`parrot_formdesigner.audio.narration.lexicon.Lexicon`](ref:parrot_formdesigner.audio.narration.lexicon).
+Re-exported from [`parrot_formdesigner.audio.narration.lexicon.Lexicon`](API-Reference-parrot_formdesigner.audio.narration.lexicon).
 
 ## Class `MatchOutcome`
 
@@ -27,11 +27,11 @@ Fields:
 
 ## Alias `OptionMatch`
 
-Re-exported from [`parrot_formdesigner.audio.models.OptionMatch`](ref:parrot_formdesigner.audio.models).
+Re-exported from [`parrot_formdesigner.audio.models.OptionMatch`](API-Reference-parrot_formdesigner.audio.models).
 
 ## Alias `ReviewItemData`
 
-Re-exported from [`parrot_formdesigner.audio.models.ReviewItemData`](ref:parrot_formdesigner.audio.models).
+Re-exported from [`parrot_formdesigner.audio.models.ReviewItemData`](API-Reference-parrot_formdesigner.audio.models).
 
 ## Function `match_option`
 
@@ -68,4 +68,4 @@ Returns: `int | None`
 
 ## Alias `normalize`
 
-Re-exported from [`parrot_formdesigner.audio.narration.lexicon.normalize`](ref:parrot_formdesigner.audio.narration.lexicon).
+Re-exported from [`parrot_formdesigner.audio.narration.lexicon.normalize`](API-Reference-parrot_formdesigner.audio.narration.lexicon).

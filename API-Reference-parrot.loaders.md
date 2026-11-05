@@ -1,6 +1,6 @@
 # parrot.loaders
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/loaders/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/loaders/__init__.py)
 
 Document Loaders — load data from different sources for RAG.
 
@@ -13,8 +13,8 @@ Resolution chain for loader imports:
 
 ## Alias `AbstractLoader`
 
-Re-exported from [`parrot.loaders.abstract.AbstractLoader`](ref:parrot.loaders.abstract).
+Re-exported from [`parrot.loaders.abstract.AbstractLoader`](API-Reference-parrot.loaders.abstract).
 
 ## Alias `Document`
 
-Re-exported from [`parrot.stores.models.Document`](ref:parrot.stores.models).
+Re-exported from [`parrot.stores.models.Document`](API-Reference-parrot.stores.models).

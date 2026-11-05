@@ -1,6 +1,6 @@
 # parrot.handlers.studio.catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/catalog.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/catalog.py)
 
 Studio reference catalogs (FEAT-467 TASK-2519).
 
@@ -22,15 +22,15 @@ and never build the registry twice.
 
 ## Alias `LLMFactory`
 
-Re-exported from [`parrot.clients.factory.LLMFactory`](ref:parrot.clients.factory).
+Re-exported from [`parrot.clients.factory.LLMFactory`](API-Reference-parrot.clients.factory).
 
 ## Alias `STUDIO_CATALOG_USABLE_ONLY`
 
-Re-exported from [`parrot.handlers.studio.key_source.STUDIO_CATALOG_USABLE_ONLY`](ref:parrot.handlers.studio.key_source).
+Re-exported from [`parrot.handlers.studio.key_source.STUDIO_CATALOG_USABLE_ONLY`](API-Reference-parrot.handlers.studio.key_source).
 
 ## Alias `StudioBaseView`
 
-Re-exported from [`parrot.handlers.studio._base.StudioBaseView`](ref:parrot.handlers.studio._base).
+Re-exported from [`parrot.handlers.studio._base.StudioBaseView`](API-Reference-parrot.handlers.studio._base).
 
 ## Class `StudioCatalogHandler`
 
@@ -42,42 +42,42 @@ Re-exported from [`parrot.handlers.studio._base.StudioBaseView`](ref:parrot.hand
 
 ## Alias `StudioError`
 
-Re-exported from [`parrot.handlers.studio.models.StudioError`](ref:parrot.handlers.studio.models).
+Re-exported from [`parrot.handlers.studio.models.StudioError`](API-Reference-parrot.handlers.studio.models).
 
 ## Alias `StudioModelParams`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioModelParams`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioModelParams`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioPartition`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioPartition`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioPartition`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `bots_module`
 
-Re-exported from [`parrot.bots`](ref:parrot).
+Re-exported from [`parrot.bots`](API-Reference-parrot).
 
 ## Alias `credentials_for`
 
-Re-exported from [`parrot.handlers.studio.key_source.credentials_for`](ref:parrot.handlers.studio.key_source).
+Re-exported from [`parrot.handlers.studio.key_source.credentials_for`](API-Reference-parrot.handlers.studio.key_source).
 
 ## Alias `decorate_rows`
 
-Re-exported from [`parrot.handlers.catalog_decorator.decorate_rows`](ref:parrot.handlers.catalog_decorator).
+Re-exported from [`parrot.handlers.catalog_decorator.decorate_rows`](API-Reference-parrot.handlers.catalog_decorator).
 
 ## Alias `filter_catalog_for`
 
-Re-exported from [`parrot.handlers.tools_catalog.filter_catalog_for`](ref:parrot.handlers.tools_catalog).
+Re-exported from [`parrot.handlers.tools_catalog.filter_catalog_for`](API-Reference-parrot.handlers.tools_catalog).
 
 ## Attribute `logger`
 
 ## Alias `supported_stores`
 
-Re-exported from [`parrot.stores.supported_stores`](ref:parrot.stores).
+Re-exported from [`parrot.stores.supported_stores`](API-Reference-parrot.stores).
 
 ## Alias `tools_catalog_module`
 
-Re-exported from [`parrot.handlers.tools_catalog`](ref:parrot.handlers).
+Re-exported from [`parrot.handlers.tools_catalog`](API-Reference-parrot.handlers).
 
 ## Alias `user_byok_providers`
 
-Re-exported from [`parrot.handlers.studio.key_source.user_byok_providers`](ref:parrot.handlers.studio.key_source).
+Re-exported from [`parrot.handlers.studio.key_source.user_byok_providers`](API-Reference-parrot.handlers.studio.key_source).

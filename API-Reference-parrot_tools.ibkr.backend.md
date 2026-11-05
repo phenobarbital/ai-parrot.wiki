@@ -1,6 +1,6 @@
 # parrot_tools.ibkr.backend
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/ibkr/backend.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/ibkr/backend.py)
 
 Abstract backend interface for IBKR connections.
 
@@ -9,15 +9,15 @@ The IBKRToolkit delegates all operations to whichever backend is configured.
 
 ## Alias `AccountSummary`
 
-Re-exported from [`parrot_tools.ibkr.models.AccountSummary`](ref:parrot_tools.ibkr.models).
+Re-exported from [`parrot_tools.ibkr.models.AccountSummary`](API-Reference-parrot_tools.ibkr.models).
 
 ## Alias `BarData`
 
-Re-exported from [`parrot_tools.ibkr.models.BarData`](ref:parrot_tools.ibkr.models).
+Re-exported from [`parrot_tools.ibkr.models.BarData`](API-Reference-parrot_tools.ibkr.models).
 
 ## Alias `ContractSpec`
 
-Re-exported from [`parrot_tools.ibkr.models.ContractSpec`](ref:parrot_tools.ibkr.models).
+Re-exported from [`parrot_tools.ibkr.models.ContractSpec`](API-Reference-parrot_tools.ibkr.models).
 
 ## Class `IBKRBackend`
 
@@ -223,20 +223,20 @@ Returns: `dict`
 
 ## Alias `IBKRConfig`
 
-Re-exported from [`parrot_tools.ibkr.models.IBKRConfig`](ref:parrot_tools.ibkr.models).
+Re-exported from [`parrot_tools.ibkr.models.IBKRConfig`](API-Reference-parrot_tools.ibkr.models).
 
 ## Alias `OrderRequest`
 
-Re-exported from [`parrot_tools.ibkr.models.OrderRequest`](ref:parrot_tools.ibkr.models).
+Re-exported from [`parrot_tools.ibkr.models.OrderRequest`](API-Reference-parrot_tools.ibkr.models).
 
 ## Alias `OrderStatus`
 
-Re-exported from [`parrot_tools.ibkr.models.OrderStatus`](ref:parrot_tools.ibkr.models).
+Re-exported from [`parrot_tools.ibkr.models.OrderStatus`](API-Reference-parrot_tools.ibkr.models).
 
 ## Alias `Position`
 
-Re-exported from [`parrot_tools.ibkr.models.Position`](ref:parrot_tools.ibkr.models).
+Re-exported from [`parrot_tools.ibkr.models.Position`](API-Reference-parrot_tools.ibkr.models).
 
 ## Alias `Quote`
 
-Re-exported from [`parrot_tools.ibkr.models.Quote`](ref:parrot_tools.ibkr.models).
+Re-exported from [`parrot_tools.ibkr.models.Quote`](API-Reference-parrot_tools.ibkr.models).

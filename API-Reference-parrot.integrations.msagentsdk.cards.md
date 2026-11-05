@@ -1,6 +1,6 @@
 # parrot.integrations.msagentsdk.cards
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msagentsdk/cards.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msagentsdk/cards.py)
 
 Deterministic Adaptive Card renderer for the Semantic UI Model (FEAT-303).
 
@@ -18,75 +18,75 @@ bridge's job (``agent.py``, TASK-1753).
 
 ## Alias `ActionOpenUrl`
 
-Re-exported from [`parrot.outputs.cards.ActionOpenUrl`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.ActionOpenUrl`](API-Reference-parrot.outputs.cards).
 
 ## Alias `ActionSubmit`
 
-Re-exported from [`parrot.outputs.cards.ActionSubmit`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.ActionSubmit`](API-Reference-parrot.outputs.cards).
 
 ## Alias `CardRenderError`
 
-Re-exported from [`parrot.outputs.cards.CardRenderError`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.CardRenderError`](API-Reference-parrot.outputs.cards).
 
 ## Alias `CardSpec`
 
-Re-exported from [`parrot.outputs.cards.CardSpec`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.CardSpec`](API-Reference-parrot.outputs.cards).
 
 ## Alias `DetailField`
 
-Re-exported from [`parrot.outputs.cards.DetailField`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.DetailField`](API-Reference-parrot.outputs.cards).
 
 ## Alias `DetailPayload`
 
-Re-exported from [`parrot.integrations.msagentsdk.semantic.DetailPayload`](ref:parrot.integrations.msagentsdk.semantic).
+Re-exported from [`parrot.integrations.msagentsdk.semantic.DetailPayload`](API-Reference-parrot.integrations.msagentsdk.semantic).
 
 ## Alias `DetailSection`
 
-Re-exported from [`parrot.outputs.cards.DetailSection`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.DetailSection`](API-Reference-parrot.outputs.cards).
 
 ## Alias `MetricEntry`
 
-Re-exported from [`parrot.outputs.cards.MetricEntry`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.MetricEntry`](API-Reference-parrot.outputs.cards).
 
 ## Alias `MetricsPayload`
 
-Re-exported from [`parrot.integrations.msagentsdk.semantic.MetricsPayload`](ref:parrot.integrations.msagentsdk.semantic).
+Re-exported from [`parrot.integrations.msagentsdk.semantic.MetricsPayload`](API-Reference-parrot.integrations.msagentsdk.semantic).
 
 ## Alias `MetricsSection`
 
-Re-exported from [`parrot.outputs.cards.MetricsSection`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.MetricsSection`](API-Reference-parrot.outputs.cards).
 
 ## Alias `SemanticUIResult`
 
-Re-exported from [`parrot.integrations.msagentsdk.semantic.SemanticUIResult`](ref:parrot.integrations.msagentsdk.semantic).
+Re-exported from [`parrot.integrations.msagentsdk.semantic.SemanticUIResult`](API-Reference-parrot.integrations.msagentsdk.semantic).
 
 ## Alias `StatusPayload`
 
-Re-exported from [`parrot.integrations.msagentsdk.semantic.StatusPayload`](ref:parrot.integrations.msagentsdk.semantic).
+Re-exported from [`parrot.integrations.msagentsdk.semantic.StatusPayload`](API-Reference-parrot.integrations.msagentsdk.semantic).
 
 ## Alias `StatusSection`
 
-Re-exported from [`parrot.outputs.cards.StatusSection`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.StatusSection`](API-Reference-parrot.outputs.cards).
 
 ## Alias `TablePayload`
 
-Re-exported from [`parrot.integrations.msagentsdk.semantic.TablePayload`](ref:parrot.integrations.msagentsdk.semantic).
+Re-exported from [`parrot.integrations.msagentsdk.semantic.TablePayload`](API-Reference-parrot.integrations.msagentsdk.semantic).
 
 ## Alias `TableSection`
 
-Re-exported from [`parrot.outputs.cards.TableSection`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.TableSection`](API-Reference-parrot.outputs.cards).
 
 ## Alias `TextSection`
 
-Re-exported from [`parrot.outputs.cards.TextSection`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.TextSection`](API-Reference-parrot.outputs.cards).
 
 ## Alias `UIAction`
 
-Re-exported from [`parrot.integrations.msagentsdk.semantic.UIAction`](ref:parrot.integrations.msagentsdk.semantic).
+Re-exported from [`parrot.integrations.msagentsdk.semantic.UIAction`](API-Reference-parrot.integrations.msagentsdk.semantic).
 
 ## Alias `build_attachment`
 
-Re-exported from [`parrot.outputs.cards.build_attachment`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.build_attachment`](API-Reference-parrot.outputs.cards).
 
 ## Function `build_card_attachment`
 

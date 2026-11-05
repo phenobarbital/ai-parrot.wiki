@@ -1,10 +1,10 @@
 # parrot_tools.interfaces.workday.handlers.organizations
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/organizations.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/organizations.py)
 
 ## Alias `Organization`
 
-Re-exported from [`parrot_tools.interfaces.workday.models.organizations.Organization`](ref:parrot_tools.interfaces.workday.models.organizations).
+Re-exported from [`parrot_tools.interfaces.workday.models.organizations.Organization`](API-Reference-parrot_tools.interfaces.workday.models.organizations).
 
 ## Class `OrganizationType`
 
@@ -151,12 +151,12 @@ Returns: `pd.DataFrame`
 
 ## Alias `WorkdayTypeBase`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.base.WorkdayTypeBase`](ref:parrot_tools.interfaces.workday.handlers.base).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.base.WorkdayTypeBase`](API-Reference-parrot_tools.interfaces.workday.handlers.base).
 
 ## Alias `parse_organization_data`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.organization_parsers.parse_organization_data`](ref:parrot_tools.interfaces.workday.parsers.organization_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.organization_parsers.parse_organization_data`](API-Reference-parrot_tools.interfaces.workday.parsers.organization_parsers).
 
 ## Alias `safe_serialize`
 
-Re-exported from [`parrot_tools.interfaces.workday.utils.safe_serialize`](ref:parrot_tools.interfaces.workday.utils).
+Re-exported from [`parrot_tools.interfaces.workday.utils.safe_serialize`](API-Reference-parrot_tools.interfaces.workday.utils).

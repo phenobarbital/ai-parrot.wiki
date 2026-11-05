@@ -1,6 +1,6 @@
 # parrot.interfaces.obsidian.rest
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interfaces/obsidian/rest.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/obsidian/rest.py)
 
 Obsidian *Local REST API* community-plugin backend (aiohttp).
 
@@ -19,15 +19,15 @@ size/mtime, so :meth:`stat` degrades to existence + name (``mtime=None``).
 
 ## Alias `CANVAS_SUFFIX`
 
-Re-exported from [`parrot.interfaces.obsidian.models.CANVAS_SUFFIX`](ref:parrot.interfaces.obsidian.models).
+Re-exported from [`parrot.interfaces.obsidian.models.CANVAS_SUFFIX`](API-Reference-parrot.interfaces.obsidian.models).
 
 ## Alias `NOTE_SUFFIX`
 
-Re-exported from [`parrot.interfaces.obsidian.models.NOTE_SUFFIX`](ref:parrot.interfaces.obsidian.models).
+Re-exported from [`parrot.interfaces.obsidian.models.NOTE_SUFFIX`](API-Reference-parrot.interfaces.obsidian.models).
 
 ## Alias `ObsidianVaultInterface`
 
-Re-exported from [`parrot.interfaces.obsidian.abstract.ObsidianVaultInterface`](ref:parrot.interfaces.obsidian.abstract).
+Re-exported from [`parrot.interfaces.obsidian.abstract.ObsidianVaultInterface`](API-Reference-parrot.interfaces.obsidian.abstract).
 
 ## Class `RestVaultBackend`
 
@@ -130,12 +130,12 @@ Returns: `list[VaultSearchHit]`
 
 ## Alias `VaultAccessError`
 
-Re-exported from [`parrot.interfaces.obsidian.abstract.VaultAccessError`](ref:parrot.interfaces.obsidian.abstract).
+Re-exported from [`parrot.interfaces.obsidian.abstract.VaultAccessError`](API-Reference-parrot.interfaces.obsidian.abstract).
 
 ## Alias `VaultFileInfo`
 
-Re-exported from [`parrot.interfaces.obsidian.models.VaultFileInfo`](ref:parrot.interfaces.obsidian.models).
+Re-exported from [`parrot.interfaces.obsidian.models.VaultFileInfo`](API-Reference-parrot.interfaces.obsidian.models).
 
 ## Alias `VaultSearchHit`
 
-Re-exported from [`parrot.interfaces.obsidian.models.VaultSearchHit`](ref:parrot.interfaces.obsidian.models).
+Re-exported from [`parrot.interfaces.obsidian.models.VaultSearchHit`](API-Reference-parrot.interfaces.obsidian.models).

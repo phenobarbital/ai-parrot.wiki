@@ -1,6 +1,6 @@
 # parrot.memory.episodic.mixin
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/memory/episodic/mixin.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/memory/episodic/mixin.py)
 
 EpisodicMemoryMixin for AbstractBot integration.
 
@@ -12,11 +12,11 @@ as an opt-in mixin for bot classes. Hooks into the ask() flow to:
 
 ## Alias `EpisodeCategory`
 
-Re-exported from [`parrot.memory.episodic.models.EpisodeCategory`](ref:parrot.memory.episodic.models).
+Re-exported from [`parrot.memory.episodic.models.EpisodeCategory`](API-Reference-parrot.memory.episodic.models).
 
 ## Alias `EpisodeOutcome`
 
-Re-exported from [`parrot.memory.episodic.models.EpisodeOutcome`](ref:parrot.memory.episodic.models).
+Re-exported from [`parrot.memory.episodic.models.EpisodeOutcome`](API-Reference-parrot.memory.episodic.models).
 
 ## Class `EpisodicMemoryMixin`
 
@@ -70,10 +70,10 @@ must truncate the episodes table instead.
 
 ## Alias `EpisodicMemoryStore`
 
-Re-exported from [`parrot.memory.episodic.store.EpisodicMemoryStore`](ref:parrot.memory.episodic.store).
+Re-exported from [`parrot.memory.episodic.store.EpisodicMemoryStore`](API-Reference-parrot.memory.episodic.store).
 
 ## Alias `MemoryNamespace`
 
-Re-exported from [`parrot.memory.episodic.models.MemoryNamespace`](ref:parrot.memory.episodic.models).
+Re-exported from [`parrot.memory.episodic.models.MemoryNamespace`](API-Reference-parrot.memory.episodic.models).
 
 ## Attribute `logger`

@@ -1,12 +1,12 @@
 # parrot.squawk.server.ledger
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-squawk/src/parrot/squawk/server/ledger.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-squawk/src/parrot/squawk/server/ledger.py)
 
 Signed served ledger with fail-closed durable persistence.
 
 ## Alias `AbstractKMSSigner`
 
-Re-exported from [`parrot.security.audit_ledger.AbstractKMSSigner`](ref:parrot.security.audit_ledger).
+Re-exported from [`parrot.security.audit_ledger.AbstractKMSSigner`](API-Reference-parrot.security.audit_ledger).
 
 ## Class `LedgerUnavailable`
 
@@ -71,7 +71,7 @@ Returns: `list[ServedLedgerEntry]`
 
 ## Alias `ServedLedgerEntry`
 
-Re-exported from [`parrot.interagent.ServedLedgerEntry`](ref:parrot.interagent).
+Re-exported from [`parrot.interagent.ServedLedgerEntry`](API-Reference-parrot.interagent).
 
 ## Attribute `Sink`
 

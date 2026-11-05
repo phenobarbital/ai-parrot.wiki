@@ -1,6 +1,6 @@
 # parrot_tools.networkninja
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/networkninja.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/networkninja.py)
 
 NetworkNinja API Tool - Real World Implementation
 Complete implementation for NetworkNinja batch processing API
@@ -42,8 +42,8 @@ Natural Language Examples:
 
 ## Alias `RESTTool`
 
-Re-exported from [`parrot_tools.resttool.RESTTool`](ref:parrot_tools.resttool).
+Re-exported from [`parrot_tools.resttool.RESTTool`](API-Reference-parrot_tools.resttool).
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot_tools.abstract.ToolResult`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.ToolResult`.

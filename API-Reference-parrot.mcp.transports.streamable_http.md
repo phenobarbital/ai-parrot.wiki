@@ -1,6 +1,6 @@
 # parrot.mcp.transports.streamable_http
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/mcp/transports/streamable_http.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/mcp/transports/streamable_http.py)
 
 MCP Streamable HTTP transport (spec revision 2025-03-26).
 
@@ -45,15 +45,15 @@ Type: `str`
 
 ## Alias `AuthMethod`
 
-Re-exported from [`parrot.mcp.config.AuthMethod`](ref:parrot.mcp.config).
+Re-exported from [`parrot.mcp.config.AuthMethod`](API-Reference-parrot.mcp.config).
 
 ## Alias `HttpMCPServer`
 
-Re-exported from [`parrot.mcp.transports.http.HttpMCPServer`](ref:parrot.mcp.transports.http).
+Re-exported from [`parrot.mcp.transports.http.HttpMCPServer`](API-Reference-parrot.mcp.transports.http).
 
 ## Alias `InMemorySessionStore`
 
-Re-exported from [`parrot.mcp.session_store.InMemorySessionStore`](ref:parrot.mcp.session_store).
+Re-exported from [`parrot.mcp.session_store.InMemorySessionStore`](API-Reference-parrot.mcp.session_store).
 
 ## Attribute `KEEP_ALIVE_INTERVAL`
 
@@ -65,7 +65,7 @@ Type: `frozenset[str]`
 
 ## Alias `MCPServerConfig`
 
-Re-exported from [`parrot.mcp.config.MCPServerConfig`](ref:parrot.mcp.config).
+Re-exported from [`parrot.mcp.config.MCPServerConfig`](API-Reference-parrot.mcp.config).
 
 ## Class `McpStreamSession`
 
@@ -149,15 +149,15 @@ Type: `str`
 
 ## Alias `SUPPORTED_PROTOCOL_VERSIONS`
 
-Re-exported from [`parrot.mcp.server_base.SUPPORTED_PROTOCOL_VERSIONS`](ref:parrot.mcp.server_base).
+Re-exported from [`parrot.mcp.server_base.SUPPORTED_PROTOCOL_VERSIONS`](API-Reference-parrot.mcp.server_base).
 
 ## Alias `SessionStore`
 
-Re-exported from [`parrot.mcp.session_store.SessionStore`](ref:parrot.mcp.session_store).
+Re-exported from [`parrot.mcp.session_store.SessionStore`](API-Reference-parrot.mcp.session_store).
 
 ## Alias `SessionStoreUnavailable`
 
-Re-exported from [`parrot.mcp.session_store.SessionStoreUnavailable`](ref:parrot.mcp.session_store).
+Re-exported from [`parrot.mcp.session_store.SessionStoreUnavailable`](API-Reference-parrot.mcp.session_store).
 
 ## Class `StreamBuffer`
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.review
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/review.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/review.py)
 
 JSONL review manifest layer for supervised wiki ingestion (FEAT-402).
 
@@ -34,7 +34,7 @@ Design notes:
 
 ## Alias `CalibrationPolicy`
 
-Re-exported from [`parrot.knowledge.wiki.charter.CalibrationPolicy`](ref:parrot.knowledge.wiki.charter).
+Re-exported from [`parrot.knowledge.wiki.charter.CalibrationPolicy`](API-Reference-parrot.knowledge.wiki.charter).
 
 ## Class `Claim`
 
@@ -166,7 +166,7 @@ Returns: `Path` — The path the manifest was written to.
 
 ## Alias `Thresholds`
 
-Re-exported from [`parrot.knowledge.wiki.charter.Thresholds`](ref:parrot.knowledge.wiki.charter).
+Re-exported from [`parrot.knowledge.wiki.charter.Thresholds`](API-Reference-parrot.knowledge.wiki.charter).
 
 ## Class `TriageOutput`
 

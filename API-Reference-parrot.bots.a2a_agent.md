@@ -1,6 +1,6 @@
 # parrot.bots.a2a_agent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/a2a_agent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/a2a_agent.py)
 
 ## Class `A2AAgent`
 
@@ -21,8 +21,8 @@ Configure the agent and initialize A2A server.
 
 ## Alias `A2AEnabledMixin`
 
-Re-exported from [`parrot.a2a.server.A2AEnabledMixin`](ref:parrot.a2a.server).
+Re-exported from [`parrot.a2a.server.A2AEnabledMixin`](API-Reference-parrot.a2a.server).
 
 ## Alias `BasicAgent`
 
-Re-exported from [`parrot.bots.agent.BasicAgent`](ref:parrot.bots.agent).
+Re-exported from [`parrot.bots.agent.BasicAgent`](API-Reference-parrot.bots.agent).

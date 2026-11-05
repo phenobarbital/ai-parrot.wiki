@@ -1,6 +1,6 @@
 # parrot.bots.flows.core.checkpoint.checkpointer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/flows/core/checkpoint/checkpointer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/flows/core/checkpoint/checkpointer.py)
 
 FlowCheckpointer — event-driven snapshots, write-through, dump, lease
 (FEAT-399, TASK-2051).
@@ -24,23 +24,23 @@ TASK-2052) — this module owns only the `FlowCheckpoint` wrapper
 
 ## Alias `CheckpointInputMetadata`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.model.CheckpointInputMetadata`](ref:parrot.bots.flows.core.checkpoint.model).
+Re-exported from [`parrot.bots.flows.core.checkpoint.model.CheckpointInputMetadata`](API-Reference-parrot.bots.flows.core.checkpoint.model).
 
 ## Alias `CheckpointPersistenceError`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.errors.CheckpointPersistenceError`](ref:parrot.bots.flows.core.checkpoint.errors).
+Re-exported from [`parrot.bots.flows.core.checkpoint.errors.CheckpointPersistenceError`](API-Reference-parrot.bots.flows.core.checkpoint.errors).
 
 ## Alias `CheckpointStore`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.store.base.CheckpointStore`](ref:parrot.bots.flows.core.checkpoint.store.base).
+Re-exported from [`parrot.bots.flows.core.checkpoint.store.base.CheckpointStore`](API-Reference-parrot.bots.flows.core.checkpoint.store.base).
 
 ## Alias `FLOW_CHECKPOINT_LEASE_TTL`
 
-Re-exported from [`parrot.conf.FLOW_CHECKPOINT_LEASE_TTL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.FLOW_CHECKPOINT_LEASE_TTL`](API-Reference-parrot.conf).
 
 ## Alias `FlowCheckpoint`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.model.FlowCheckpoint`](ref:parrot.bots.flows.core.checkpoint.model).
+Re-exported from [`parrot.bots.flows.core.checkpoint.model.FlowCheckpoint`](API-Reference-parrot.bots.flows.core.checkpoint.model).
 
 ## Class `FlowCheckpointer`
 
@@ -193,24 +193,24 @@ FEAT-399).
 
 ## Alias `FlowContext`
 
-Re-exported from [`parrot.bots.flows.core.context.FlowContext`](ref:parrot.bots.flows.core.context).
+Re-exported from [`parrot.bots.flows.core.context.FlowContext`](API-Reference-parrot.bots.flows.core.context).
 
 ## Alias `FlowDefinition`
 
-Re-exported from [`parrot.bots.flows.flow.definition.FlowDefinition`](ref:parrot.bots.flows.flow.definition).
+Re-exported from [`parrot.bots.flows.flow.definition.FlowDefinition`](API-Reference-parrot.bots.flows.flow.definition).
 
 ## Alias `FlowLockedError`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.errors.FlowLockedError`](ref:parrot.bots.flows.core.checkpoint.errors).
+Re-exported from [`parrot.bots.flows.core.checkpoint.errors.FlowLockedError`](API-Reference-parrot.bots.flows.core.checkpoint.errors).
 
 ## Alias `FlowStateSerializer`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.serializer.FlowStateSerializer`](ref:parrot.bots.flows.core.checkpoint.serializer).
+Re-exported from [`parrot.bots.flows.core.checkpoint.serializer.FlowStateSerializer`](API-Reference-parrot.bots.flows.core.checkpoint.serializer).
 
 ## Alias `MemoryRefs`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.model.MemoryRefs`](ref:parrot.bots.flows.core.checkpoint.model).
+Re-exported from [`parrot.bots.flows.core.checkpoint.model.MemoryRefs`](API-Reference-parrot.bots.flows.core.checkpoint.model).
 
 ## Alias `NodeStateSnapshot`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.model.NodeStateSnapshot`](ref:parrot.bots.flows.core.checkpoint.model).
+Re-exported from [`parrot.bots.flows.core.checkpoint.model.NodeStateSnapshot`](API-Reference-parrot.bots.flows.core.checkpoint.model).

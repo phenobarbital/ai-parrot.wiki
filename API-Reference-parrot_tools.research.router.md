@@ -1,6 +1,6 @@
 # parrot_tools.research.router
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/research/router.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/research/router.py)
 
 ResearchRouter — cross-category dispatch tool (FEAT-426 Module 4).
 
@@ -24,11 +24,11 @@ See spec §2 "Error Contract" and §3 Module 4.
 
 ## Alias `AcademicResearchToolkit`
 
-Re-exported from [`parrot_tools.research.academic.AcademicResearchToolkit`](ref:parrot_tools.research.academic).
+Re-exported from [`parrot_tools.research.academic.AcademicResearchToolkit`](API-Reference-parrot_tools.research.academic).
 
 ## Alias `OpenDataToolkit`
 
-Re-exported from [`parrot_tools.research.open_data.OpenDataToolkit`](ref:parrot_tools.research.open_data).
+Re-exported from [`parrot_tools.research.open_data.OpenDataToolkit`](API-Reference-parrot_tools.research.open_data).
 
 ## Class `ResearchRouter`
 

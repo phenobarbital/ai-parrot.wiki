@@ -1,6 +1,6 @@
 # parrot.integrations.liveavatar.voice_session
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/voice_session.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/voice_session.py)
 
 VoiceAvatarSession — drive a LiveAvatar mouth from a realtime PCM stream (FEAT-245).
 
@@ -40,7 +40,7 @@ Design notes
 
 ## Alias `AvatarSessionHandle`
 
-Re-exported from [`parrot.integrations.liveavatar.models.AvatarSessionHandle`](ref:parrot.integrations.liveavatar.models).
+Re-exported from [`parrot.integrations.liveavatar.models.AvatarSessionHandle`](API-Reference-parrot.integrations.liveavatar.models).
 
 ## Class `AvatarStartupTimeout`
 
@@ -53,7 +53,7 @@ a slow vendor as a fatal error (spec §2: "the startup deadline selects
 
 ## Alias `AvatarWebSocket`
 
-Re-exported from [`parrot.integrations.liveavatar.avatar_ws.AvatarWebSocket`](ref:parrot.integrations.liveavatar.avatar_ws).
+Re-exported from [`parrot.integrations.liveavatar.avatar_ws.AvatarWebSocket`](API-Reference-parrot.integrations.liveavatar.avatar_ws).
 
 ## Attribute `CloseCallback`
 
@@ -61,19 +61,19 @@ Re-exported from [`parrot.integrations.liveavatar.avatar_ws.AvatarWebSocket`](re
 
 ## Alias `LiveAvatarClient`
 
-Re-exported from [`parrot.integrations.liveavatar.client.LiveAvatarClient`](ref:parrot.integrations.liveavatar.client).
+Re-exported from [`parrot.integrations.liveavatar.client.LiveAvatarClient`](API-Reference-parrot.integrations.liveavatar.client).
 
 ## Alias `LiveAvatarConfig`
 
-Re-exported from [`parrot.integrations.liveavatar.models.LiveAvatarConfig`](ref:parrot.integrations.liveavatar.models).
+Re-exported from [`parrot.integrations.liveavatar.models.LiveAvatarConfig`](API-Reference-parrot.integrations.liveavatar.models).
 
 ## Alias `LiveKitRoomManager`
 
-Re-exported from [`parrot.integrations.liveavatar.room_manager.LiveKitRoomManager`](ref:parrot.integrations.liveavatar.room_manager).
+Re-exported from [`parrot.integrations.liveavatar.room_manager.LiveKitRoomManager`](API-Reference-parrot.integrations.liveavatar.room_manager).
 
 ## Alias `LiveKitRoomTokens`
 
-Re-exported from [`parrot.integrations.liveavatar.models.LiveKitRoomTokens`](ref:parrot.integrations.liveavatar.models).
+Re-exported from [`parrot.integrations.liveavatar.models.LiveKitRoomTokens`](API-Reference-parrot.integrations.liveavatar.models).
 
 ## Class `VoiceAvatarSession`
 

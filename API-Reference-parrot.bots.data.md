@@ -1,41 +1,41 @@
 # parrot.bots.data
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/data.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/data.py)
 
 PandasAgent.
 A specialized agent for data analysis using pandas DataFrames.
 
 ## Alias `AGENTS_DIR`
 
-Re-exported from [`parrot.conf.AGENTS_DIR`](ref:parrot.conf).
+Re-exported from [`parrot.conf.AGENTS_DIR`](API-Reference-parrot.conf).
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.responses.AIMessage`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AIMessage`](API-Reference-parrot.models.responses).
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.AbstractTool`](ref:parrot.tools).
+Re-exported from [`parrot.tools.AbstractTool`](API-Reference-parrot.tools).
 
 ## Alias `AgentResponse`
 
-Re-exported from [`parrot.models.responses.AgentResponse`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AgentResponse`](API-Reference-parrot.models.responses).
 
 ## Alias `BasicAgent`
 
-Re-exported from [`parrot.bots.agent.BasicAgent`](ref:parrot.bots.agent).
+Re-exported from [`parrot.bots.agent.BasicAgent`](API-Reference-parrot.bots.agent).
 
 ## Alias `ConversationTurn`
 
-Re-exported from [`parrot.memory.abstract.ConversationTurn`](ref:parrot.memory.abstract).
+Re-exported from [`parrot.memory.abstract.ConversationTurn`](API-Reference-parrot.memory.abstract).
 
 ## Alias `DATAFRAME_CONTEXT_LAYER`
 
-Re-exported from [`parrot.bots.prompts.domain_layers.DATAFRAME_CONTEXT_LAYER`](ref:parrot.bots.prompts.domain_layers).
+Re-exported from [`parrot.bots.prompts.domain_layers.DATAFRAME_CONTEXT_LAYER`](API-Reference-parrot.bots.prompts.domain_layers).
 
 ## Alias `DATA_INSTRUCTIONS_LAYER`
 
-Re-exported from [`parrot.bots.prompts.domain_layers.DATA_INSTRUCTIONS_LAYER`](ref:parrot.bots.prompts.domain_layers).
+Re-exported from [`parrot.bots.prompts.domain_layers.DATA_INSTRUCTIONS_LAYER`](API-Reference-parrot.bots.prompts.domain_layers).
 
 ## Attribute `DEFAULT_OUTPUT_MODE_ROUTES`
 
@@ -43,7 +43,7 @@ Type: `Dict[str, List[str]]`
 
 ## Alias `DatasetManager`
 
-Re-exported from [`parrot.tools.dataset_manager.DatasetManager`](ref:parrot.tools.dataset_manager).
+Re-exported from [`parrot.tools.dataset_manager.DatasetManager`](API-Reference-parrot.tools.dataset_manager).
 
 ## Class `DatasetResult`
 
@@ -64,23 +64,23 @@ Fields:
 
 ## Alias `IntentRouterConfig`
 
-Re-exported from [`parrot.registry.capabilities.models.IntentRouterConfig`](ref:parrot.registry.capabilities.models).
+Re-exported from [`parrot.registry.capabilities.models.IntentRouterConfig`](API-Reference-parrot.registry.capabilities.models).
 
 ## Alias `IntentRouterMixin`
 
-Re-exported from [`parrot.bots.mixins.intent_router.IntentRouterMixin`](ref:parrot.bots.mixins.intent_router).
+Re-exported from [`parrot.bots.mixins.intent_router.IntentRouterMixin`](API-Reference-parrot.bots.mixins.intent_router).
 
 ## Alias `OUTPUT_SYSTEM_PROMPT`
 
-Re-exported from [`parrot.bots.prompts.OUTPUT_SYSTEM_PROMPT`](ref:parrot.bots.prompts).
+Re-exported from [`parrot.bots.prompts.OUTPUT_SYSTEM_PROMPT`](API-Reference-parrot.bots.prompts).
 
 ## Alias `OutputMode`
 
-Re-exported from [`parrot.models.outputs.OutputMode`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
 ## Alias `OutputShape`
 
-Re-exported from [`parrot.registry.routing.route_labels.OutputShape`](ref:parrot.registry.routing.route_labels).
+Re-exported from [`parrot.registry.routing.route_labels.OutputShape`](API-Reference-parrot.registry.routing.route_labels).
 
 ## Attribute `PANDAS_INSTRUCTIONS_LAYER`
 
@@ -323,35 +323,35 @@ Fields:
 
 ## Alias `PandasTable`
 
-Re-exported from [`parrot.models.tables.PandasTable`](ref:parrot.models.tables).
+Re-exported from [`parrot.models.tables.PandasTable`](API-Reference-parrot.models.tables).
 
 ## Alias `PromptBuilder`
 
-Re-exported from [`parrot.bots.prompts.builder.PromptBuilder`](ref:parrot.bots.prompts.builder).
+Re-exported from [`parrot.bots.prompts.builder.PromptBuilder`](API-Reference-parrot.bots.prompts.builder).
 
 ## Alias `PythonPandasTool`
 
-Re-exported from [`parrot.tools.pythonpandas.PythonPandasTool`](ref:parrot.tools.pythonpandas).
+Re-exported from [`parrot.tools.pythonpandas.PythonPandasTool`](API-Reference-parrot.tools.pythonpandas).
 
 ## Alias `STATIC_DIR`
 
-Re-exported from [`parrot.conf.STATIC_DIR`](ref:parrot.conf).
+Re-exported from [`parrot.conf.STATIC_DIR`](API-Reference-parrot.conf).
 
 ## Alias `STRICT_GROUNDING_LAYER`
 
-Re-exported from [`parrot.bots.prompts.domain_layers.STRICT_GROUNDING_LAYER`](ref:parrot.bots.prompts.domain_layers).
+Re-exported from [`parrot.bots.prompts.domain_layers.STRICT_GROUNDING_LAYER`](API-Reference-parrot.bots.prompts.domain_layers).
 
 ## Alias `Scalar`
 
-Re-exported from [`parrot.models.tables.Scalar`](ref:parrot.models.tables).
+Re-exported from [`parrot.models.tables.Scalar`](API-Reference-parrot.models.tables).
 
 ## Alias `StructuredChartConfig`
 
-Re-exported from [`parrot.models.outputs.StructuredChartConfig`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.StructuredChartConfig`](API-Reference-parrot.models.outputs).
 
 ## Alias `StructuredOutputConfig`
 
-Re-exported from [`parrot.models.outputs.StructuredOutputConfig`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.StructuredOutputConfig`](API-Reference-parrot.models.outputs).
 
 ## Class `SummaryStat`
 
@@ -366,62 +366,62 @@ Fields:
 
 ## Alias `TOOLLESS_DATA_GROUNDING_LAYER`
 
-Re-exported from [`parrot.bots.prompts.domain_layers.TOOLLESS_DATA_GROUNDING_LAYER`](ref:parrot.bots.prompts.domain_layers).
+Re-exported from [`parrot.bots.prompts.domain_layers.TOOLLESS_DATA_GROUNDING_LAYER`](API-Reference-parrot.bots.prompts.domain_layers).
 
 ## Alias `ToJsonTool`
 
-Re-exported from [`parrot.tools.json_tool.ToJsonTool`](ref:parrot.tools.json_tool).
+Re-exported from [`parrot.tools.json_tool.ToJsonTool`](API-Reference-parrot.tools.json_tool).
 
 ## Alias `attach_structured_artifact`
 
-Re-exported from [`parrot.outputs.a2ui.artifacts.attach_structured_artifact`](ref:parrot.outputs.a2ui.artifacts).
+Re-exported from [`parrot.outputs.a2ui.artifacts.attach_structured_artifact`](API-Reference-parrot.outputs.a2ui.artifacts).
 
 ## Alias `build_component_prompt`
 
-Re-exported from [`parrot.outputs.a2ui.inline.prompt.build_component_prompt`](ref:parrot.outputs.a2ui.inline.prompt).
+Re-exported from [`parrot.outputs.a2ui.inline.prompt.build_component_prompt`](API-Reference-parrot.outputs.a2ui.inline.prompt).
 
 ## Alias `component_model`
 
-Re-exported from [`parrot.outputs.a2ui.catalog._model.component_model`](ref:parrot.outputs.a2ui.catalog._model).
+Re-exported from [`parrot.outputs.a2ui.catalog._model.component_model`](API-Reference-parrot.outputs.a2ui.catalog._model).
 
 ## Alias `current_memory_key_id`
 
-Re-exported from [`parrot.observability.context.current_memory_key_id`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_memory_key_id`](API-Reference-parrot.observability.context).
 
 ## Alias `current_session_id`
 
-Re-exported from [`parrot.observability.context.current_session_id`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_session_id`](API-Reference-parrot.observability.context).
 
 ## Alias `current_user_id`
 
-Re-exported from [`parrot.observability.context.current_user_id`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_user_id`](API-Reference-parrot.observability.context).
 
 ## Alias `emit_inline_component`
 
-Re-exported from [`parrot.outputs.a2ui.inline.emitter.emit_inline_component`](ref:parrot.outputs.a2ui.inline.emitter).
+Re-exported from [`parrot.outputs.a2ui.inline.emitter.emit_inline_component`](API-Reference-parrot.outputs.a2ui.inline.emitter).
 
 ## Alias `finalize_a2ui_response`
 
-Re-exported from [`parrot.outputs.a2ui.emission.finalize_a2ui_response`](ref:parrot.outputs.a2ui.emission).
+Re-exported from [`parrot.outputs.a2ui.emission.finalize_a2ui_response`](API-Reference-parrot.outputs.a2ui.emission).
 
 ## Alias `get_component_hint`
 
-Re-exported from [`parrot.registry.routing.route_labels.get_component_hint`](ref:parrot.registry.routing.route_labels).
+Re-exported from [`parrot.registry.routing.route_labels.get_component_hint`](API-Reference-parrot.registry.routing.route_labels).
 
 ## Alias `is_inline_component`
 
-Re-exported from [`parrot.registry.routing.route_labels.is_inline_component`](ref:parrot.registry.routing.route_labels).
+Re-exported from [`parrot.registry.routing.route_labels.is_inline_component`](API-Reference-parrot.registry.routing.route_labels).
 
 ## Attribute `logger`
 
 ## Alias `resolve_route_banks`
 
-Re-exported from [`parrot.registry.routing.route_bank.resolve_route_banks`](ref:parrot.registry.routing.route_bank).
+Re-exported from [`parrot.registry.routing.route_bank.resolve_route_banks`](API-Reference-parrot.registry.routing.route_bank).
 
 ## Alias `secure_path`
 
-Re-exported from [`parrot.utils.paths.secure_path`](ref:parrot.utils.paths).
+Re-exported from [`parrot.utils.paths.secure_path`](API-Reference-parrot.utils.paths).
 
 ## Alias `set_output_shape`
 
-Re-exported from [`parrot.registry.routing.route_labels.set_output_shape`](ref:parrot.registry.routing.route_labels).
+Re-exported from [`parrot.registry.routing.route_labels.set_output_shape`](API-Reference-parrot.registry.routing.route_labels).

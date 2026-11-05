@@ -1,6 +1,6 @@
 # parrot.handlers.comm_center_placeholders
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/comm_center_placeholders.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/comm_center_placeholders.py)
 
 Static placeholder catalog for the CommCenter bulk notification sender.
 
@@ -20,7 +20,7 @@ can be imported and unit tested without any web or database side effects.
 
 ## Alias `DATE_RESOLVERS`
 
-Re-exported from [`parrot.outputs.a2ui.recipes.params.DATE_RESOLVERS`](ref:parrot.outputs.a2ui.recipes.params).
+Re-exported from [`parrot.outputs.a2ui.recipes.params.DATE_RESOLVERS`](API-Reference-parrot.outputs.a2ui.recipes.params).
 
 ## Function `build_catalog`
 
@@ -36,4 +36,4 @@ Returns: `dict[str, Any]` — A dict with keys ``recipient_fields``, ``computed_
 
 ## Alias `resolve_date`
 
-Re-exported from [`parrot.outputs.a2ui.recipes.params.resolve_date`](ref:parrot.outputs.a2ui.recipes.params).
+Re-exported from [`parrot.outputs.a2ui.recipes.params.resolve_date`](API-Reference-parrot.outputs.a2ui.recipes.params).

@@ -1,6 +1,6 @@
 # parrot.bots.chrome_runner
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/chrome_runner.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/chrome_runner.py)
 
 CLI runner for WebAgent QA tests.
 
@@ -9,15 +9,15 @@ from CI/CD pipelines (CircleCI, GitHub Actions, GitLab CI).
 
 ## Alias `ChromeConfig`
 
-Re-exported from [`parrot.bots.chrome.ChromeConfig`](ref:parrot.bots.chrome).
+Re-exported from [`parrot.bots.chrome.ChromeConfig`](API-Reference-parrot.bots.chrome).
 
 ## Alias `QATestCase`
 
-Re-exported from [`parrot.bots.chrome.QATestCase`](ref:parrot.bots.chrome).
+Re-exported from [`parrot.bots.chrome.QATestCase`](API-Reference-parrot.bots.chrome).
 
 ## Alias `WebAgent`
 
-Re-exported from [`parrot.bots.chrome.WebAgent`](ref:parrot.bots.chrome).
+Re-exported from [`parrot.bots.chrome.WebAgent`](API-Reference-parrot.bots.chrome).
 
 ## Function `build_parser`
 

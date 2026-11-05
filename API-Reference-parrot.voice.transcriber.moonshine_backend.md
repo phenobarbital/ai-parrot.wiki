@@ -1,6 +1,6 @@
 # parrot.voice.transcriber.moonshine_backend
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/voice/transcriber/moonshine_backend.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/voice/transcriber/moonshine_backend.py)
 
 Moonshine STT Backend.
 
@@ -22,7 +22,7 @@ Added by FEAT-231 (AgentTalk Voice Support).
 
 ## Alias `AbstractTranscriberBackend`
 
-Re-exported from [`parrot.voice.transcriber.backend.AbstractTranscriberBackend`](ref:parrot.voice.transcriber.backend).
+Re-exported from [`parrot.voice.transcriber.backend.AbstractTranscriberBackend`](API-Reference-parrot.voice.transcriber.backend).
 
 ## Class `MoonshineSTTBackend`
 
@@ -77,4 +77,4 @@ collection of any loaded model state.
 
 ## Alias `TranscriptionResult`
 
-Re-exported from [`parrot.voice.transcriber.models.TranscriptionResult`](ref:parrot.voice.transcriber.models).
+Re-exported from [`parrot.voice.transcriber.models.TranscriptionResult`](API-Reference-parrot.voice.transcriber.models).

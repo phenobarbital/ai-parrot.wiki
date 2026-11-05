@@ -1,6 +1,6 @@
 # parrot_formdesigner.core.file_envelope
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/core/file_envelope.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/core/file_envelope.py)
 
 Canonical value shape for upload field types (FEAT-460).
 
@@ -13,7 +13,7 @@ MULTI_UPLOAD).
 
 ## Alias `FieldType`
 
-Re-exported from [`parrot_formdesigner.core.types.FieldType`](ref:parrot_formdesigner.core.types).
+Re-exported from [`parrot_formdesigner.core.types.FieldType`](API-Reference-parrot_formdesigner.core.types).
 
 ## Class `FileEnvelope`
 

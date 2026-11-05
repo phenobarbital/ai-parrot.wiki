@@ -1,6 +1,6 @@
 # parrot.knowledge.bookstore.mcp_server
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/bookstore/mcp_server.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/bookstore/mcp_server.py)
 
 Bookstore MCP server entry point (``bookstore mcp``).
 
@@ -23,11 +23,11 @@ Degradation matrix:
 
 ## Alias `LibraryLocation`
 
-Re-exported from [`parrot.knowledge.bookstore.config.LibraryLocation`](ref:parrot.knowledge.bookstore.config).
+Re-exported from [`parrot.knowledge.bookstore.config.LibraryLocation`](API-Reference-parrot.knowledge.bookstore.config).
 
 ## Alias `StdioMCPServer`
 
-Re-exported from [`parrot.mcp.local_server.StdioMCPServer`](ref:parrot.mcp.local_server).
+Re-exported from [`parrot.mcp.local_server.StdioMCPServer`](API-Reference-parrot.mcp.local_server).
 
 ## Function `create_bookstore_mcp_server`
 
@@ -53,4 +53,4 @@ stdout is reserved for the JSON-RPC channel.
 
 ## Alias `resolve_locations`
 
-Re-exported from [`parrot.knowledge.bookstore.config.resolve_locations`](ref:parrot.knowledge.bookstore.config).
+Re-exported from [`parrot.knowledge.bookstore.config.resolve_locations`](API-Reference-parrot.knowledge.bookstore.config).

@@ -1,6 +1,6 @@
 # parrot_tools.wiki.structural
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/wiki/structural.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/wiki/structural.py)
 
 Structural plane tools and toolkit (moved from parrot.knowledge.wiki.structural — FEAT-540 M3).
 

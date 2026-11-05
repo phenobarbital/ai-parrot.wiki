@@ -1,12 +1,12 @@
 # parrot.integrations.devloop.process
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/devloop/process.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/devloop/process.py)
 
 Headless child supervisor (spec §3 Module 6; design research S7/S8).
 
 ## Alias `DevLoopIntegrationConfig`
 
-Re-exported from [`parrot.integrations.devloop.models.DevLoopIntegrationConfig`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.DevLoopIntegrationConfig`](API-Reference-parrot.integrations.devloop.models).
 
 ## Class `HeadlessHandshakeView`
 
@@ -109,4 +109,4 @@ Remove the socket file and brief file if still present (idempotent, parent-side)
 
 ## Alias `SpawnError`
 
-Re-exported from [`parrot.integrations.devloop.models.SpawnError`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.SpawnError`](API-Reference-parrot.integrations.devloop.models).

@@ -1,6 +1,6 @@
 # parrot.loaders.graphindex
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/loaders/graphindex.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/loaders/graphindex.py)
 
 GraphIndexLoader — framework loader over the GraphIndex builder.
 
@@ -10,27 +10,27 @@ continues to expose framework ``Document`` objects to callers.
 
 ## Alias `AbstractLoader`
 
-Re-exported from [`parrot.loaders.abstract.AbstractLoader`](ref:parrot.loaders.abstract).
+Re-exported from [`parrot.loaders.abstract.AbstractLoader`](API-Reference-parrot.loaders.abstract).
 
 ## Alias `BuildResult`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.BuildResult`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.BuildResult`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `Document`
 
-Re-exported from [`parrot.stores.models.Document`](ref:parrot.stores.models).
+Re-exported from [`parrot.stores.models.Document`](API-Reference-parrot.stores.models).
 
 ## Alias `GraphDocument`
 
-Re-exported from [`parrot.knowledge.graphindex.models.GraphDocument`](ref:parrot.knowledge.graphindex.models).
+Re-exported from [`parrot.knowledge.graphindex.models.GraphDocument`](API-Reference-parrot.knowledge.graphindex.models).
 
 ## Alias `GraphIndexBuilder`
 
-Re-exported from [`parrot.knowledge.graphindex.builder.GraphIndexBuilder`](ref:parrot.knowledge.graphindex.builder).
+Re-exported from [`parrot.knowledge.graphindex.builder.GraphIndexBuilder`](API-Reference-parrot.knowledge.graphindex.builder).
 
 ## Alias `GraphIndexEmbedder`
 
-Re-exported from [`parrot.knowledge.graphindex.embed.GraphIndexEmbedder`](ref:parrot.knowledge.graphindex.embed).
+Re-exported from `parrot.knowledge.graphindex.embed.GraphIndexEmbedder`.
 
 ## Class `GraphIndexLoader`
 
@@ -100,23 +100,23 @@ Returns: `BuildResult`
 
 ## Alias `SourceConfig`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.SourceConfig`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.SourceConfig`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `TenantContext`
 
-Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `UniversalEdge`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.UniversalEdge`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.UniversalEdge`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `UniversalNode`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `build_graphindex_ontology`
 
-Re-exported from [`parrot.knowledge.graphindex.meta_ontology.build_graphindex_ontology`](ref:parrot.knowledge.graphindex.meta_ontology).
+Re-exported from [`parrot.knowledge.graphindex.meta_ontology.build_graphindex_ontology`](API-Reference-parrot.knowledge.graphindex.meta_ontology).
 
 ## Function `capture_persistence`
 
@@ -136,11 +136,11 @@ Returns: `_CapturingPersistence`
 
 ## Alias `create_graph_persistence`
 
-Re-exported from [`parrot.knowledge.graphindex.backends.create_graph_persistence`](ref:parrot.knowledge.graphindex.backends).
+Re-exported from [`parrot.knowledge.graphindex.backends.create_graph_persistence`](API-Reference-parrot.knowledge.graphindex.backends).
 
 ## Alias `create_ontology_graph_store`
 
-Re-exported from [`parrot.knowledge.ontology.contracts.create_ontology_graph_store`](ref:parrot.knowledge.ontology.contracts).
+Re-exported from [`parrot.knowledge.ontology.contracts.create_ontology_graph_store`](API-Reference-parrot.knowledge.ontology.contracts).
 
 ## Function `from_graph_document`
 
@@ -156,7 +156,7 @@ Returns: `Document`
 
 ## Alias `resolve_setting`
 
-Re-exported from [`parrot.knowledge.wiki.project.resolve_setting`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.resolve_setting`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Function `to_graph_document`
 

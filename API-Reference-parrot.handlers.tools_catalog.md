@@ -1,6 +1,6 @@
 # parrot.handlers.tools_catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/tools_catalog.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/tools_catalog.py)
 
 Handler for the tool catalog endpoint (FEAT-149 TASK-1039).
 
@@ -22,11 +22,11 @@ Items are sorted by ``slug`` for deterministic responses.
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](ref:parrot.tools.toolkit).
+Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.tools.toolkit).
 
 ## Alias `TenantToolingRefused`
 
-Re-exported from [`parrot.tools.tooling_policy.TenantToolingRefused`](ref:parrot.tools.tooling_policy).
+Re-exported from [`parrot.tools.tooling_policy.TenantToolingRefused`](API-Reference-parrot.tools.tooling_policy).
 
 ## Class `ToolCatalogHandler`
 
@@ -56,19 +56,19 @@ Returns: `Any` — HTTP 200 with a JSON array of ``{slug, dotted_path, descripti
 
 ## Alias `ToolingSubject`
 
-Re-exported from [`parrot.tools.tooling_policy.ToolingSubject`](ref:parrot.tools.tooling_policy).
+Re-exported from [`parrot.tools.tooling_policy.ToolingSubject`](API-Reference-parrot.tools.tooling_policy).
 
 ## Alias `ToolkitEntry`
 
-Re-exported from [`parrot.tools.resolver.ToolkitEntry`](ref:parrot.tools.resolver).
+Re-exported from [`parrot.tools.resolver.ToolkitEntry`](API-Reference-parrot.tools.resolver).
 
 ## Alias `decorate_rows`
 
-Re-exported from [`parrot.handlers.catalog_decorator.decorate_rows`](ref:parrot.handlers.catalog_decorator).
+Re-exported from [`parrot.handlers.catalog_decorator.decorate_rows`](API-Reference-parrot.handlers.catalog_decorator).
 
 ## Alias `effective_access`
 
-Re-exported from [`parrot.tools.toolkit.effective_access`](ref:parrot.tools.toolkit).
+Re-exported from [`parrot.tools.toolkit.effective_access`](API-Reference-parrot.tools.toolkit).
 
 ## Function `filter_catalog_for`
 
@@ -88,16 +88,16 @@ Returns: `List[Dict[str, Any]]`
 
 ## Alias `get_scope_resolver`
 
-Re-exported from [`parrot.handlers.scope.get_scope_resolver`](ref:parrot.handlers.scope).
+Re-exported from [`parrot.handlers.scope.get_scope_resolver`](API-Reference-parrot.handlers.scope).
 
 ## Alias `get_tenant_tooling_policy`
 
-Re-exported from [`parrot.tools.tooling_policy.get_tenant_tooling_policy`](ref:parrot.tools.tooling_policy).
+Re-exported from [`parrot.tools.tooling_policy.get_tenant_tooling_policy`](API-Reference-parrot.tools.tooling_policy).
 
 ## Alias `get_toolkit_resolver`
 
-Re-exported from [`parrot.tools.resolver.get_toolkit_resolver`](ref:parrot.tools.resolver).
+Re-exported from [`parrot.tools.resolver.get_toolkit_resolver`](API-Reference-parrot.tools.resolver).
 
 ## Alias `has_installed_resolver`
 
-Re-exported from [`parrot.handlers.scope.has_installed_resolver`](ref:parrot.handlers.scope).
+Re-exported from [`parrot.handlers.scope.has_installed_resolver`](API-Reference-parrot.handlers.scope).

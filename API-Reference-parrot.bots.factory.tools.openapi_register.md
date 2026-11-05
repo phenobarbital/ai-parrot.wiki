@@ -1,6 +1,6 @@
 # parrot.bots.factory.tools.openapi_register
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/factory/tools/openapi_register.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/factory/tools/openapi_register.py)
 
 Register a third-party OpenAPI spec as a runtime-discoverable toolkit.
 
@@ -12,11 +12,11 @@ the generated ``AgentDefinition.toolkits`` list.
 
 ## Alias `OpenAPIToolkit`
 
-Re-exported from [`parrot.tools.openapitoolkit.OpenAPIToolkit`](ref:parrot.tools.openapitoolkit).
+Re-exported from [`parrot.tools.openapitoolkit.OpenAPIToolkit`](API-Reference-parrot.tools.openapitoolkit).
 
 ## Alias `ToolkitRegistry`
 
-Re-exported from [`parrot.tools.registry.ToolkitRegistry`](ref:parrot.tools.registry).
+Re-exported from [`parrot.tools.registry.ToolkitRegistry`](API-Reference-parrot.tools.registry).
 
 ## Function `register_openapi_toolkit`
 
@@ -37,4 +37,4 @@ Returns: `Dict[str, Any]` — Dict with ``toolkit_name`` (what to put in ``Agent
 
 ## Alias `tool`
 
-Re-exported from [`parrot.tools.decorators.tool`](ref:parrot.tools.decorators).
+Re-exported from [`parrot.tools.decorators.tool`](API-Reference-parrot.tools.decorators).

@@ -1,12 +1,12 @@
 # parrot_tools.whatif_toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/whatif_toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/whatif_toolkit.py)
 
 WhatIf Toolkit — Decomposed What-If Scenario Analysis.
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot_tools.toolkit.AbstractToolkit`](ref:parrot_tools.toolkit).
+Re-exported from `parrot_tools.toolkit.AbstractToolkit`.
 
 ## Class `AddActionsInput`
 
@@ -31,7 +31,7 @@ Fields:
 
 ## Alias `DerivedMetric`
 
-Re-exported from [`parrot_tools.whatif.DerivedMetric`](ref:parrot_tools.whatif).
+Re-exported from [`parrot_tools.whatif.DerivedMetric`](API-Reference-parrot_tools.whatif).
 
 ## Class `DescribeScenarioInput`
 
@@ -47,7 +47,7 @@ Fields:
 
 ## Alias `MetricsCalculator`
 
-Re-exported from [`parrot_tools.whatif.MetricsCalculator`](ref:parrot_tools.whatif).
+Re-exported from [`parrot_tools.whatif.MetricsCalculator`](API-Reference-parrot_tools.whatif).
 
 ## Class `QuickImpactInput`
 
@@ -65,11 +65,11 @@ Fields:
 
 ## Alias `ScenarioOptimizer`
 
-Re-exported from [`parrot_tools.whatif.ScenarioOptimizer`](ref:parrot_tools.whatif).
+Re-exported from [`parrot_tools.whatif.ScenarioOptimizer`](API-Reference-parrot_tools.whatif).
 
 ## Alias `ScenarioResult`
 
-Re-exported from [`parrot_tools.whatif.ScenarioResult`](ref:parrot_tools.whatif).
+Re-exported from [`parrot_tools.whatif.ScenarioResult`](API-Reference-parrot_tools.whatif).
 
 ## Class `ScenarioState`
 
@@ -140,19 +140,19 @@ Fields:
 
 ## Alias `WhatIfAction`
 
-Re-exported from [`parrot_tools.whatif.WhatIfAction`](ref:parrot_tools.whatif).
+Re-exported from [`parrot_tools.whatif.WhatIfAction`](API-Reference-parrot_tools.whatif).
 
 ## Alias `WhatIfConstraint`
 
-Re-exported from [`parrot_tools.whatif.WhatIfConstraint`](ref:parrot_tools.whatif).
+Re-exported from [`parrot_tools.whatif.WhatIfConstraint`](API-Reference-parrot_tools.whatif).
 
 ## Alias `WhatIfDSL`
 
-Re-exported from [`parrot_tools.whatif.WhatIfDSL`](ref:parrot_tools.whatif).
+Re-exported from [`parrot_tools.whatif.WhatIfDSL`](API-Reference-parrot_tools.whatif).
 
 ## Alias `WhatIfObjective`
 
-Re-exported from [`parrot_tools.whatif.WhatIfObjective`](ref:parrot_tools.whatif).
+Re-exported from [`parrot_tools.whatif.WhatIfObjective`](API-Reference-parrot_tools.whatif).
 
 ## Class `WhatIfToolkit`
 

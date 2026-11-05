@@ -1,6 +1,6 @@
 # parrot.handlers.a2ui_transforms
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/a2ui_transforms.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/a2ui_transforms.py)
 
 Publish catalogued A2UI ``transform.ref`` modules into STATIC_DIR (FEAT-598 M9).
 
@@ -9,11 +9,11 @@ Files land in ``STATIC_DIR/a2ui/transforms/`` and are served anonymously by the 
 
 ## Alias `ManifestEntry`
 
-Re-exported from [`parrot.outputs.a2ui.linked.manifest.ManifestEntry`](ref:parrot.outputs.a2ui.linked.manifest).
+Re-exported from [`parrot.outputs.a2ui.linked.manifest.ManifestEntry`](API-Reference-parrot.outputs.a2ui.linked.manifest).
 
 ## Alias `TransformManifest`
 
-Re-exported from [`parrot.outputs.a2ui.linked.manifest.TransformManifest`](ref:parrot.outputs.a2ui.linked.manifest).
+Re-exported from [`parrot.outputs.a2ui.linked.manifest.TransformManifest`](API-Reference-parrot.outputs.a2ui.linked.manifest).
 
 ## Function `compute_sri`
 
@@ -29,7 +29,7 @@ Returns: `str`
 
 ## Alias `default_manifest_path`
 
-Re-exported from [`parrot.outputs.a2ui.linked.manifest.default_manifest_path`](ref:parrot.outputs.a2ui.linked.manifest).
+Re-exported from [`parrot.outputs.a2ui.linked.manifest.default_manifest_path`](API-Reference-parrot.outputs.a2ui.linked.manifest).
 
 ## Attribute `logger`
 
@@ -55,4 +55,4 @@ Raises:
 
 ## Alias `sign_entries`
 
-Re-exported from [`parrot.outputs.a2ui.linked.manifest.sign_entries`](ref:parrot.outputs.a2ui.linked.manifest).
+Re-exported from [`parrot.outputs.a2ui.linked.manifest.sign_entries`](API-Reference-parrot.outputs.a2ui.linked.manifest).

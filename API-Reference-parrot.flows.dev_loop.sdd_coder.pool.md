@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.pool
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/pool.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/pool.py)
 
 Execution pool runtime with private state, reservations and suspensions (FEAT-559 M2).
 
@@ -10,15 +10,15 @@ not perform a model probe before the execution's ledger exclusions are known.
 
 ## Alias `ChunkAssigner`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.roster.ChunkAssigner`](ref:parrot.flows.dev_loop.sdd_coder.roster).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.roster.ChunkAssigner`](API-Reference-parrot.flows.dev_loop.sdd_coder.roster).
 
 ## Alias `CoderSuspensionStore`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.coder_suspensions.CoderSuspensionStore`](ref:parrot.knowledge.wiki.ledger.coder_suspensions).
+Re-exported from [`parrot.knowledge.wiki.ledger.coder_suspensions.CoderSuspensionStore`](API-Reference-parrot.knowledge.wiki.ledger.coder_suspensions).
 
 ## Alias `ComplexityAssessment`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.ComplexityAssessment`](ref:parrot.flows.dev_loop.sdd_coder.complexity_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.ComplexityAssessment`](API-Reference-parrot.flows.dev_loop.sdd_coder.complexity_models).
 
 ## Class `ExecutionPool`
 
@@ -257,31 +257,31 @@ Returns: `Optional[RosterSeat]` — A free, healthy `RosterSeat`, or ``None`` wh
 
 ## Alias `ExecutionPoolView`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.ExecutionPoolView`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.ExecutionPoolView`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `ExecutionSnapshot`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.ExecutionSnapshot`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.ExecutionSnapshot`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `ExecutionStatus`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.ExecutionStatus`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.ExecutionStatus`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `ModelKey`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.ModelKey`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.ModelKey`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `PoolSeatView`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.PoolSeatView`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.PoolSeatView`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `RosterConfig`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.RosterConfig`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.RosterConfig`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `RosterSeat`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.RosterSeat`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.RosterSeat`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Class `SeatBusyError`
 
@@ -299,15 +299,15 @@ transient scheduling condition the caller must surface as `seat_busy`.
 
 ## Alias `SeatKind`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.SeatKind`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.SeatKind`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `SuspensionReceipt`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.coder_suspensions.SuspensionReceipt`](ref:parrot.knowledge.wiki.ledger.coder_suspensions).
+Re-exported from [`parrot.knowledge.wiki.ledger.coder_suspensions.SuspensionReceipt`](API-Reference-parrot.knowledge.wiki.ledger.coder_suspensions).
 
 ## Alias `SuspensionRecord`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.coder_suspensions.SuspensionRecord`](ref:parrot.knowledge.wiki.ledger.coder_suspensions).
+Re-exported from [`parrot.knowledge.wiki.ledger.coder_suspensions.SuspensionRecord`](API-Reference-parrot.knowledge.wiki.ledger.coder_suspensions).
 
 ## Function `effective_key`
 
@@ -330,13 +330,13 @@ Returns: `Optional[ModelKey]`
 
 ## Alias `eligible_seats`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.roster.eligible_seats`](ref:parrot.flows.dev_loop.sdd_coder.roster).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.roster.eligible_seats`](API-Reference-parrot.flows.dev_loop.sdd_coder.roster).
 
 ## Attribute `logger`
 
 ## Alias `render_suspension_history`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.coder_suspensions.render_suspension_history`](ref:parrot.knowledge.wiki.ledger.coder_suspensions).
+Re-exported from [`parrot.knowledge.wiki.ledger.coder_suspensions.render_suspension_history`](API-Reference-parrot.knowledge.wiki.ledger.coder_suspensions).
 
 ## Function `roster_fingerprint`
 

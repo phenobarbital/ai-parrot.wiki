@@ -1,16 +1,16 @@
 # parrot.registry.storage
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/registry/storage.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/registry/storage.py)
 
 Redis-backed storage for BotConfig objects.
 
 ## Alias `AgentRegistry`
 
-Re-exported from [`parrot.registry.registry.AgentRegistry`](ref:parrot.registry.registry).
+Re-exported from [`parrot.registry.registry.AgentRegistry`](API-Reference-parrot.registry.registry).
 
 ## Alias `BotConfig`
 
-Re-exported from [`parrot.registry.registry.BotConfig`](ref:parrot.registry.registry).
+Re-exported from [`parrot.registry.registry.BotConfig`](API-Reference-parrot.registry.registry).
 
 ## Class `BotConfigStorage`
 
@@ -114,12 +114,12 @@ Close the underlying Redis connection.
 
 ## Alias `ModelConfig`
 
-Re-exported from [`parrot.models.basic.ModelConfig`](ref:parrot.models.basic).
+Re-exported from [`parrot.models.basic.ModelConfig`](API-Reference-parrot.models.basic).
 
 ## Alias `REDIS_SERVICES_URL`
 
-Re-exported from [`parrot.conf.REDIS_SERVICES_URL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.REDIS_SERVICES_URL`](API-Reference-parrot.conf).
 
 ## Alias `ToolConfig`
 
-Re-exported from [`parrot.models.basic.ToolConfig`](ref:parrot.models.basic).
+Re-exported from [`parrot.models.basic.ToolConfig`](API-Reference-parrot.models.basic).

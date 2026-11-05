@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.discovery
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/discovery.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/ontology/discovery.py)
 
 Relation discovery engine for automatic edge creation.
 
@@ -22,7 +22,7 @@ Fields:
 
 ## Alias `DiscoveryRule`
 
-Re-exported from [`parrot.knowledge.ontology.schema.DiscoveryRule`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.DiscoveryRule`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Class `DiscoveryStats`
 
@@ -39,7 +39,7 @@ Fields:
 
 ## Alias `RelationDef`
 
-Re-exported from [`parrot.knowledge.ontology.schema.RelationDef`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.RelationDef`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Class `RelationDiscovery`
 
@@ -70,6 +70,6 @@ Returns: `DiscoveryResult` — DiscoveryResult with confirmed edges and review q
 
 ## Alias `TenantContext`
 
-Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Attribute `logger`

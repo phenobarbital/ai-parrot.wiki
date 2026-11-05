@@ -1,20 +1,20 @@
 # parrot.handlers.google_generation
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/google_generation.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/google_generation.py)
 
 HTTP handler for Google multimodal generation workflows.
 
 ## Alias `ALL_VOICE_PROFILES`
 
-Re-exported from [`parrot.models.google.ALL_VOICE_PROFILES`](ref:parrot.models.google).
+Re-exported from [`parrot.models.google.ALL_VOICE_PROFILES`](API-Reference-parrot.models.google).
 
 ## Alias `ConversationalScriptConfig`
 
-Re-exported from [`parrot.models.google.ConversationalScriptConfig`](ref:parrot.models.google).
+Re-exported from [`parrot.models.google.ConversationalScriptConfig`](API-Reference-parrot.models.google).
 
 ## Alias `GoogleGenAIClient`
 
-Re-exported from [`parrot.clients.google.GoogleGenAIClient`](ref:parrot.clients.google).
+Re-exported from [`parrot.clients.google.GoogleGenAIClient`](API-Reference-parrot.clients.google).
 
 ## Class `GoogleGeneration`
 
@@ -77,28 +77,28 @@ Returns: `dict[str, dict[str, Any]]`
 
 ## Alias `ImageGenerationPrompt`
 
-Re-exported from [`parrot.models.ImageGenerationPrompt`](ref:parrot.models).
+Re-exported from [`parrot.models.ImageGenerationPrompt`](API-Reference-parrot.models).
 
 ## Alias `MusicGenerationRequest`
 
-Re-exported from [`parrot.models.MusicGenerationRequest`](ref:parrot.models).
+Re-exported from [`parrot.models.MusicGenerationRequest`](API-Reference-parrot.models).
 
 ## Alias `MusicGenre`
 
-Re-exported from [`parrot.models.google.MusicGenre`](ref:parrot.models.google).
+Re-exported from [`parrot.models.google.MusicGenre`](API-Reference-parrot.models.google).
 
 ## Alias `MusicMood`
 
-Re-exported from [`parrot.models.google.MusicMood`](ref:parrot.models.google).
+Re-exported from [`parrot.models.google.MusicMood`](API-Reference-parrot.models.google).
 
 ## Alias `SpeechGenerationPrompt`
 
-Re-exported from [`parrot.models.SpeechGenerationPrompt`](ref:parrot.models).
+Re-exported from [`parrot.models.SpeechGenerationPrompt`](API-Reference-parrot.models).
 
 ## Alias `VideoGenerationPrompt`
 
-Re-exported from [`parrot.models.VideoGenerationPrompt`](ref:parrot.models).
+Re-exported from [`parrot.models.VideoGenerationPrompt`](API-Reference-parrot.models).
 
 ## Alias `VideoReelRequest`
 
-Re-exported from [`parrot.models.VideoReelRequest`](ref:parrot.models).
+Re-exported from [`parrot.models.VideoReelRequest`](API-Reference-parrot.models).

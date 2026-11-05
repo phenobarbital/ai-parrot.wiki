@@ -1,6 +1,6 @@
 # parrot_tools.notification
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/notification.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/notification.py)
 
 NotificationTool - Send notifications via email, Telegram, Slack, or MS Teams.
 
@@ -9,7 +9,7 @@ using the async-notify library.
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot_tools.abstract.AbstractTool`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.AbstractTool`.
 
 ## Class `FileType`
 

@@ -1,24 +1,24 @@
 # parrot.knowledge.wiki.decisions.scope
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/scope.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/scope.py)
 
 Typed target resolution and scope for decision targets (FEAT-784 Module 4).
 
 ## Alias `BaseWikiStore`
 
-Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `DecisionDiagnostic`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionDiagnostic`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionDiagnostic`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionError`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionError`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionError`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionTarget`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionTarget`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionTarget`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Class `ResolvedTarget`
 
@@ -36,19 +36,19 @@ Attributes:
 
 ## Alias `SCOPE_INCOMPLETE`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.SCOPE_INCOMPLETE`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.SCOPE_INCOMPLETE`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `StructuralService`
 
-Re-exported from [`parrot.knowledge.wiki.structural.service.StructuralService`](ref:parrot.knowledge.wiki.structural.service).
+Re-exported from [`parrot.knowledge.wiki.structural.service.StructuralService`](API-Reference-parrot.knowledge.wiki.structural.service).
 
 ## Alias `TARGET_FOREIGN`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.TARGET_FOREIGN`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.TARGET_FOREIGN`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `TARGET_UNRESOLVED`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.TARGET_UNRESOLVED`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.TARGET_UNRESOLVED`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Class `TargetResolver`
 
@@ -98,12 +98,12 @@ Returns: `tuple[list[str], bool]` — Sorted descendant ``file:`` ids and whethe
 
 ## Alias `dir_concept_id`
 
-Re-exported from [`parrot.knowledge.wiki.repo_scan.dir_concept_id`](ref:parrot.knowledge.wiki.repo_scan).
+Re-exported from [`parrot.knowledge.wiki.repo_scan.dir_concept_id`](API-Reference-parrot.knowledge.wiki.repo_scan).
 
 ## Alias `discover_repo_files`
 
-Re-exported from [`parrot.knowledge.wiki.repo_scan.discover_repo_files`](ref:parrot.knowledge.wiki.repo_scan).
+Re-exported from [`parrot.knowledge.wiki.repo_scan.discover_repo_files`](API-Reference-parrot.knowledge.wiki.repo_scan).
 
 ## Alias `file_concept_id`
 
-Re-exported from [`parrot.knowledge.wiki.repo_scan.file_concept_id`](ref:parrot.knowledge.wiki.repo_scan).
+Re-exported from [`parrot.knowledge.wiki.repo_scan.file_concept_id`](API-Reference-parrot.knowledge.wiki.repo_scan).

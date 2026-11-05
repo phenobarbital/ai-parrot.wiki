@@ -1,6 +1,6 @@
 # parrot.auth.context
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/auth/context.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/context.py)
 
 Integration-agnostic per-user context.
 
@@ -19,7 +19,7 @@ modules to each other.
 
 ## Alias `PermissionContext`
 
-Re-exported from [`parrot.auth.permission.PermissionContext`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.PermissionContext`](API-Reference-parrot.auth.permission).
 
 ## Class `UserContext`
 

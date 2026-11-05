@@ -1,6 +1,6 @@
 # parrot_tools.ibkr.risk
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/ibkr/risk.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/ibkr/risk.py)
 
 Pre-trade risk management for IBKR agent-driven trading.
 
@@ -9,11 +9,11 @@ they reach the backend. All monetary comparisons use Decimal arithmetic.
 
 ## Alias `OrderRequest`
 
-Re-exported from [`parrot_tools.ibkr.models.OrderRequest`](ref:parrot_tools.ibkr.models).
+Re-exported from [`parrot_tools.ibkr.models.OrderRequest`](API-Reference-parrot_tools.ibkr.models).
 
 ## Alias `Position`
 
-Re-exported from [`parrot_tools.ibkr.models.Position`](ref:parrot_tools.ibkr.models).
+Re-exported from [`parrot_tools.ibkr.models.Position`](API-Reference-parrot_tools.ibkr.models).
 
 ## Class `RiskCheckResult`
 
@@ -29,7 +29,7 @@ Fields:
 
 ## Alias `RiskConfig`
 
-Re-exported from [`parrot_tools.ibkr.models.RiskConfig`](ref:parrot_tools.ibkr.models).
+Re-exported from [`parrot_tools.ibkr.models.RiskConfig`](API-Reference-parrot_tools.ibkr.models).
 
 ## Class `RiskManager`
 

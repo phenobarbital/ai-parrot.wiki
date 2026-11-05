@@ -1,6 +1,6 @@
 # parrot.security.groundedness.policy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/security/groundedness/policy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/security/groundedness/policy.py)
 
 Policy and report models for deterministic groundedness scoring.
 
@@ -10,11 +10,11 @@ spec §2 Data Models).
 
 ## Alias `Atom`
 
-Re-exported from [`parrot.security.groundedness.models.Atom`](ref:parrot.security.groundedness.models).
+Re-exported from [`parrot.security.groundedness.models.Atom`](API-Reference-parrot.security.groundedness.models).
 
 ## Alias `AtomKind`
 
-Re-exported from [`parrot.security.groundedness.models.AtomKind`](ref:parrot.security.groundedness.models).
+Re-exported from [`parrot.security.groundedness.models.AtomKind`](API-Reference-parrot.security.groundedness.models).
 
 ## Class `AtomVerdict`
 

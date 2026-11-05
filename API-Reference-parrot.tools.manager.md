@@ -1,70 +1,70 @@
 # parrot.tools.manager
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/manager.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/manager.py)
 
 ## Alias `AbstractPermissionResolver`
 
-Re-exported from [`parrot.auth.resolver.AbstractPermissionResolver`](ref:parrot.auth.resolver).
+Re-exported from [`parrot.auth.resolver.AbstractPermissionResolver`](API-Reference-parrot.auth.resolver).
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](ref:parrot.tools.toolkit).
+Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.tools.toolkit).
 
 ## Alias `AgentCard`
 
-Re-exported from [`parrot.a2a.models.AgentCard`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.AgentCard`](API-Reference-parrot.a2a.models).
 
 ## Alias `AuthorizationRequired`
 
-Re-exported from [`parrot.auth.exceptions.AuthorizationRequired`](ref:parrot.auth.exceptions).
+Re-exported from [`parrot.auth.exceptions.AuthorizationRequired`](API-Reference-parrot.auth.exceptions).
 
 ## Alias `BudgetError`
 
-Re-exported from [`parrot.core.exceptions.BudgetError`](ref:parrot.core.exceptions).
+Re-exported from [`parrot.core.exceptions.BudgetError`](API-Reference-parrot.core.exceptions).
 
 ## Alias `BudgetRouter`
 
-Re-exported from [`parrot.tools.compression.budget.BudgetRouter`](ref:parrot.tools.compression.budget).
+Re-exported from [`parrot.tools.compression.budget.BudgetRouter`](API-Reference-parrot.tools.compression.budget).
 
 ## Alias `CompressionStage`
 
-Re-exported from [`parrot.tools.compression.CompressionStage`](ref:parrot.tools.compression).
+Re-exported from [`parrot.tools.compression.CompressionStage`](API-Reference-parrot.tools.compression).
 
 ## Alias `CompressionTee`
 
-Re-exported from [`parrot.tools.compression.tee.CompressionTee`](ref:parrot.tools.compression.tee).
+Re-exported from [`parrot.tools.compression.tee.CompressionTee`](API-Reference-parrot.tools.compression.tee).
 
 ## Alias `CompressorRegistry`
 
-Re-exported from [`parrot.tools.compression.CompressorRegistry`](ref:parrot.tools.compression).
+Re-exported from [`parrot.tools.compression.CompressorRegistry`](API-Reference-parrot.tools.compression).
 
 ## Alias `ConfirmationGuard`
 
-Re-exported from [`parrot.auth.confirmation.ConfirmationGuard`](ref:parrot.auth.confirmation).
+Re-exported from [`parrot.auth.confirmation.ConfirmationGuard`](API-Reference-parrot.auth.confirmation).
 
 ## Alias `CredentialRequired`
 
-Re-exported from [`parrot.auth.credentials.CredentialRequired`](ref:parrot.auth.credentials).
+Re-exported from [`parrot.auth.credentials.CredentialRequired`](API-Reference-parrot.auth.credentials).
 
 ## Alias `GrantGuard`
 
-Re-exported from [`parrot.auth.grants.GrantGuard`](ref:parrot.auth.grants).
+Re-exported from [`parrot.auth.grants.GrantGuard`](API-Reference-parrot.auth.grants).
 
 ## Alias `MCPToolManagerMixin`
 
-Re-exported from [`parrot.tools.mcp_mixin.MCPToolManagerMixin`](ref:parrot.tools.mcp_mixin).
+Re-exported from [`parrot.tools.mcp_mixin.MCPToolManagerMixin`](API-Reference-parrot.tools.mcp_mixin).
 
 ## Alias `PermissionContext`
 
-Re-exported from [`parrot.auth.permission.PermissionContext`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.PermissionContext`](API-Reference-parrot.auth.permission).
 
 ## Alias `RegisteredAgent`
 
-Re-exported from [`parrot.a2a.models.RegisteredAgent`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.RegisteredAgent`](API-Reference-parrot.a2a.models).
 
 ## Class `ToolDefinition`
 
@@ -840,7 +840,7 @@ breaking untouched toolkits during the migration.
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot.tools.abstract.ToolResult`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.ToolResult`](API-Reference-parrot.tools.abstract).
 
 ## Class `ToolSchemaAdapter`
 
@@ -861,7 +861,7 @@ Returns: `Dict[str, Any]` — Cleaned schema compatible with the provider
 
 ## Alias `current_turn_tracker`
 
-Re-exported from [`parrot.auth.retry_safety.current_turn_tracker`](ref:parrot.auth.retry_safety).
+Re-exported from [`parrot.auth.retry_safety.current_turn_tracker`](API-Reference-parrot.auth.retry_safety).
 
 ## Function `get_toolkit_owner`
 
@@ -882,4 +882,4 @@ Returns: `Optional['AbstractToolkit']` — The owning ``AbstractToolkit`` instan
 
 ## Alias `record_auth_requirement`
 
-Re-exported from [`parrot.auth.pending.record_auth_requirement`](ref:parrot.auth.pending).
+Re-exported from [`parrot.auth.pending.record_auth_requirement`](API-Reference-parrot.auth.pending).

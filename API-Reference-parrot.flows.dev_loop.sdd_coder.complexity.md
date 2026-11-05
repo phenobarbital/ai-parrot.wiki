@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.complexity
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/complexity.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/complexity.py)
 
 Deterministic complexity evaluation for SDD tasks (spec §2-§4).
 
@@ -9,11 +9,11 @@ external tools or filesystem operations. Pure functions only; no I/O, no side ef
 
 ## Alias `ComplexityAssessment`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.ComplexityAssessment`](ref:parrot.flows.dev_loop.sdd_coder.complexity_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.ComplexityAssessment`](API-Reference-parrot.flows.dev_loop.sdd_coder.complexity_models).
 
 ## Alias `ComplexityContract`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.ComplexityContract`](ref:parrot.flows.dev_loop.sdd_coder.complexity_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.ComplexityContract`](API-Reference-parrot.flows.dev_loop.sdd_coder.complexity_models).
 
 ## Class `ComplexityContractError`
 
@@ -34,19 +34,19 @@ Attributes:
 
 ## Alias `ComplexityEvidence`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.ComplexityEvidence`](ref:parrot.flows.dev_loop.sdd_coder.complexity_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.ComplexityEvidence`](API-Reference-parrot.flows.dev_loop.sdd_coder.complexity_models).
 
 ## Alias `ComplexityPolicy`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.ComplexityPolicy`](ref:parrot.flows.dev_loop.sdd_coder.complexity_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.ComplexityPolicy`](API-Reference-parrot.flows.dev_loop.sdd_coder.complexity_models).
 
 ## Alias `ComplexityTarget`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.ComplexityTarget`](ref:parrot.flows.dev_loop.sdd_coder.complexity_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.ComplexityTarget`](API-Reference-parrot.flows.dev_loop.sdd_coder.complexity_models).
 
 ## Alias `MetricEvidence`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.MetricEvidence`](ref:parrot.flows.dev_loop.sdd_coder.complexity_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.MetricEvidence`](API-Reference-parrot.flows.dev_loop.sdd_coder.complexity_models).
 
 ## Function `evaluate_complexity`
 

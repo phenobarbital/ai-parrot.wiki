@@ -1,6 +1,6 @@
 # parrot_tools.business_automation.ingest
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/business_automation/ingest.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/business_automation/ingest.py)
 
 Bank-statement Excel ingestion via ExecutionPlan (FEAT-453, Module 9, G7).
 
@@ -82,7 +82,7 @@ Attributes:
 
 ## Alias `ImportRun`
 
-Re-exported from [`parrot_tools.business_automation.models.ImportRun`](ref:parrot_tools.business_automation.models).
+Re-exported from [`parrot_tools.business_automation.models.ImportRun`](API-Reference-parrot_tools.business_automation.models).
 
 ## Function `build_import_plan`
 

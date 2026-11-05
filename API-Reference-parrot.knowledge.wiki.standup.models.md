@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.standup.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/standup/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/standup/models.py)
 
 Validated data passed between brief collection, rendering and persistence.
 
@@ -87,7 +87,7 @@ Fields:
 
 ## Alias `EntityType`
 
-Re-exported from [`parrot.knowledge.wiki.entities.EntityType`](ref:parrot.knowledge.wiki.entities).
+Re-exported from [`parrot.knowledge.wiki.entities.EntityType`](API-Reference-parrot.knowledge.wiki.entities).
 
 ## Class `HygieneReport`
 
@@ -139,4 +139,4 @@ Fields:
 
 ## Alias `StandupIdentity`
 
-Re-exported from [`parrot.knowledge.wiki.standup.identity.StandupIdentity`](ref:parrot.knowledge.wiki.standup.identity).
+Re-exported from [`parrot.knowledge.wiki.standup.identity.StandupIdentity`](API-Reference-parrot.knowledge.wiki.standup.identity).

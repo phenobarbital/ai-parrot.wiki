@@ -1,6 +1,6 @@
 # parrot_formdesigner.renderers.teams
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/renderers/teams.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/renderers/teams.py)
 
 MS Teams renderer for FormSchema — Adaptive Card + ``_formdesigner`` submit envelope (FEAT-551).
 
@@ -9,7 +9,7 @@ POSTs the answers to ``submit_url``; see wiki/integrations/formdesigner-msteams-
 
 ## Alias `AdaptiveCardRenderer`
 
-Re-exported from [`parrot_formdesigner.renderers.adaptive_card.AdaptiveCardRenderer`](ref:parrot_formdesigner.renderers.adaptive_card).
+Re-exported from [`parrot_formdesigner.renderers.adaptive_card.AdaptiveCardRenderer`](API-Reference-parrot_formdesigner.renderers.adaptive_card).
 
 ## Attribute `ENVELOPE_KEY`
 
@@ -17,15 +17,15 @@ Type: `str`
 
 ## Alias `FormField`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormField`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormField`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSubsection`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSubsection`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSubsection`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Attribute `PUBLIC_URL_ENV`
 
@@ -37,15 +37,15 @@ Type: `frozenset[str]`
 
 ## Alias `RenderWarning`
 
-Re-exported from [`parrot_formdesigner.core.schema.RenderWarning`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.RenderWarning`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `RenderedForm`
 
-Re-exported from [`parrot_formdesigner.core.schema.RenderedForm`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.RenderedForm`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `StyleSchema`
 
-Re-exported from [`parrot_formdesigner.core.style.StyleSchema`](ref:parrot_formdesigner.core.style).
+Re-exported from [`parrot_formdesigner.core.style.StyleSchema`](API-Reference-parrot_formdesigner.core.style).
 
 ## Class `TeamsFormRenderer`
 
@@ -169,7 +169,7 @@ Returns: `bool`
 
 ## Alias `UPLOAD_FIELD_TYPES`
 
-Re-exported from [`parrot_formdesigner.core.file_envelope.UPLOAD_FIELD_TYPES`](ref:parrot_formdesigner.core.file_envelope).
+Re-exported from [`parrot_formdesigner.core.file_envelope.UPLOAD_FIELD_TYPES`](API-Reference-parrot_formdesigner.core.file_envelope).
 
 ## Attribute `UPLOAD_NOTICE_TEXT`
 

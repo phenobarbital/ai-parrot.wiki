@@ -1,16 +1,16 @@
 # parrot_tools.pdfprint
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/pdfprint.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/pdfprint.py)
 
 Enhanced PDF Print Tool with improved Markdown table support.
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot_tools.abstract.AbstractTool`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.AbstractTool`.
 
 ## Alias `ExportsToStoreMixin`
 
-Re-exported from [`parrot_tools._exports.ExportsToStoreMixin`](ref:parrot_tools._exports).
+Re-exported from [`parrot_tools._exports.ExportsToStoreMixin`](API-Reference-parrot_tools._exports).
 
 ## Class `PDFPrintArgs`
 
@@ -126,8 +126,8 @@ Returns: `int`
 
 ## Alias `current_tool_scope`
 
-Re-exported from [`parrot_tools._exports.current_tool_scope`](ref:parrot_tools._exports).
+Re-exported from [`parrot_tools._exports.current_tool_scope`](API-Reference-parrot_tools._exports).
 
 ## Alias `safe_template_name`
 
-Re-exported from [`parrot_tools._exports.safe_template_name`](ref:parrot_tools._exports).
+Re-exported from [`parrot_tools._exports.safe_template_name`](API-Reference-parrot_tools._exports).

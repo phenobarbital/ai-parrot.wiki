@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.jira_render
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/jira_render.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/jira_render.py)
 
 Deterministic `JiraIssue` -> markdown renderer (FEAT-454, M3).
 
@@ -24,7 +24,7 @@ page (`vault_scan.py:16-21`).
 
 ## Alias `ConceptType`
 
-Re-exported from [`parrot.knowledge.okf.ConceptType`](ref:parrot.knowledge.okf).
+Re-exported from [`parrot.knowledge.okf.ConceptType`](API-Reference-parrot.knowledge.okf).
 
 ## Attribute `EXTRACTOR_VERSION`
 
@@ -85,11 +85,11 @@ Fields:
 
 ## Alias `JiraIssue`
 
-Re-exported from [`parrot.interfaces.jira.JiraIssue`](ref:parrot.interfaces.jira).
+Re-exported from [`parrot.interfaces.jira.JiraIssue`](API-Reference-parrot.interfaces.jira).
 
 ## Alias `JiraPerson`
 
-Re-exported from [`parrot.interfaces.jira.JiraPerson`](ref:parrot.interfaces.jira).
+Re-exported from [`parrot.interfaces.jira.JiraPerson`](API-Reference-parrot.interfaces.jira).
 
 ## Attribute `SYNC_MARKER`
 

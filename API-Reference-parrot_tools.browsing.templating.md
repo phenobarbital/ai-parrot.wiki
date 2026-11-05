@@ -1,6 +1,6 @@
 # parrot_tools.browsing.templating
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/browsing/templating.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/browsing/templating.py)
 
 Parameter templating and safety bounds for catalogued action steps.
 
@@ -14,11 +14,11 @@ them) pass through untouched, so loop-internal templating keeps working.
 
 ## Alias `ActionParam`
 
-Re-exported from [`parrot_tools.browsing.models.ActionParam`](ref:parrot_tools.browsing.models).
+Re-exported from [`parrot_tools.browsing.models.ActionParam`](API-Reference-parrot_tools.browsing.models).
 
 ## Alias `RESERVED_PLACEHOLDERS`
 
-Re-exported from [`parrot_tools.browsing.models.RESERVED_PLACEHOLDERS`](ref:parrot_tools.browsing.models).
+Re-exported from [`parrot_tools.browsing.models.RESERVED_PLACEHOLDERS`](API-Reference-parrot_tools.browsing.models).
 
 ## Function `collect_placeholders`
 

@@ -1,6 +1,6 @@
 # parrot.memory.compaction.tokens
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/memory/compaction/tokens.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/memory/compaction/tokens.py)
 
 Stage 0.5 token counting for conversation turns (FEAT-525).
 
@@ -12,7 +12,7 @@ can tell the two apart.
 
 ## Alias `ConversationTurn`
 
-Re-exported from [`parrot.memory.abstract.ConversationTurn`](ref:parrot.memory.abstract).
+Re-exported from [`parrot.memory.abstract.ConversationTurn`](API-Reference-parrot.memory.abstract).
 
 ## Class `HeuristicCounter`
 
@@ -52,7 +52,7 @@ Returns: `int` — ``0`` for empty text; otherwise the number of BPE tokens.
 
 ## Alias `TokenCount`
 
-Re-exported from [`parrot.memory.compaction.models.TokenCount`](ref:parrot.memory.compaction.models).
+Re-exported from [`parrot.memory.compaction.models.TokenCount`](API-Reference-parrot.memory.compaction.models).
 
 ## Class `TokenCounter`
 

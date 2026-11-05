@@ -1,6 +1,6 @@
 # parrot_formdesigner.renderers.pdf
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/renderers/pdf.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/renderers/pdf.py)
 
 PDF AcroForm fillable renderer for ``FormSchema`` (FEAT-152 Wave 2b).
 
@@ -17,39 +17,39 @@ metadata={"unsupported_fields": [...]})``.
 
 ## Alias `AbstractFormRenderer`
 
-Re-exported from [`parrot_formdesigner.renderers.base.AbstractFormRenderer`](ref:parrot_formdesigner.renderers.base).
+Re-exported from [`parrot_formdesigner.renderers.base.AbstractFormRenderer`](API-Reference-parrot_formdesigner.renderers.base).
 
 ## Alias `FallbackRenderer`
 
-Re-exported from [`parrot_formdesigner.renderers.base.FallbackRenderer`](ref:parrot_formdesigner.renderers.base).
+Re-exported from [`parrot_formdesigner.renderers.base.FallbackRenderer`](API-Reference-parrot_formdesigner.renderers.base).
 
 ## Alias `FieldRenderer`
 
-Re-exported from [`parrot_formdesigner.renderers.base.FieldRenderer`](ref:parrot_formdesigner.renderers.base).
+Re-exported from [`parrot_formdesigner.renderers.base.FieldRenderer`](API-Reference-parrot_formdesigner.renderers.base).
 
 ## Alias `FieldType`
 
-Re-exported from [`parrot_formdesigner.core.types.FieldType`](ref:parrot_formdesigner.core.types).
+Re-exported from [`parrot_formdesigner.core.types.FieldType`](API-Reference-parrot_formdesigner.core.types).
 
 ## Alias `FormField`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormField`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormField`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSection`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSection`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSection`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSubsection`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSubsection`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSubsection`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `LocalizedString`
 
-Re-exported from [`parrot_formdesigner.core.types.LocalizedString`](ref:parrot_formdesigner.core.types).
+Re-exported from [`parrot_formdesigner.core.types.LocalizedString`](API-Reference-parrot_formdesigner.core.types).
 
 ## Class `PdfRenderer`
 
@@ -82,18 +82,18 @@ Returns: `RenderedForm` — ``RenderedForm`` carrying the PDF bytes, ``content_t
 
 ## Alias `RenderWarning`
 
-Re-exported from [`parrot_formdesigner.core.schema.RenderWarning`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.RenderWarning`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `RenderedForm`
 
-Re-exported from [`parrot_formdesigner.core.schema.RenderedForm`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.RenderedForm`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `StyleSchema`
 
-Re-exported from [`parrot_formdesigner.core.style.StyleSchema`](ref:parrot_formdesigner.core.style).
+Re-exported from [`parrot_formdesigner.core.style.StyleSchema`](API-Reference-parrot_formdesigner.core.style).
 
 ## Alias `UPLOAD_FIELD_TYPES`
 
-Re-exported from [`parrot_formdesigner.core.file_envelope.UPLOAD_FIELD_TYPES`](ref:parrot_formdesigner.core.file_envelope).
+Re-exported from [`parrot_formdesigner.core.file_envelope.UPLOAD_FIELD_TYPES`](API-Reference-parrot_formdesigner.core.file_envelope).
 
 ## Attribute `logger`

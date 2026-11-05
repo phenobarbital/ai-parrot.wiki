@@ -1,6 +1,6 @@
 # parrot_tools.hooba.reconcile
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/hooba/reconcile.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/hooba/reconcile.py)
 
 Match Hooba purchase invoices to the bank charges that paid them (pure functions, no I/O).
 
@@ -13,7 +13,7 @@ invoice may be in a foreign currency. Such drafts carry the charged amount in th
 
 ## Alias `BankExpenseRow`
 
-Re-exported from [`parrot_tools.hooba.models.BankExpenseRow`](ref:parrot_tools.hooba.models).
+Re-exported from [`parrot_tools.hooba.models.BankExpenseRow`](API-Reference-parrot_tools.hooba.models).
 
 ## Class `ChargeMatch`
 

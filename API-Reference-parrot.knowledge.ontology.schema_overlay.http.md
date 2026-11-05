@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.schema_overlay.http
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/schema_overlay/http.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/ontology/schema_overlay/http.py)
 
 Schema Overlay HTTP Routes (FEAT-159 TASK-1097).
 
@@ -15,15 +15,15 @@ Error mapping:
 
 ## Alias `DryRunFailedError`
 
-Re-exported from [`parrot.knowledge.ontology.exceptions.DryRunFailedError`](ref:parrot.knowledge.ontology.exceptions).
+Re-exported from [`parrot.knowledge.ontology.exceptions.DryRunFailedError`](API-Reference-parrot.knowledge.ontology.exceptions).
 
 ## Alias `InvalidTransitionError`
 
-Re-exported from [`parrot.knowledge.ontology.exceptions.InvalidTransitionError`](ref:parrot.knowledge.ontology.exceptions).
+Re-exported from [`parrot.knowledge.ontology.exceptions.InvalidTransitionError`](API-Reference-parrot.knowledge.ontology.exceptions).
 
 ## Alias `SchemaOverlayService`
 
-Re-exported from [`parrot.knowledge.ontology.schema_overlay.service.SchemaOverlayService`](ref:parrot.knowledge.ontology.schema_overlay.service).
+Re-exported from [`parrot.knowledge.ontology.schema_overlay.service.SchemaOverlayService`](API-Reference-parrot.knowledge.ontology.schema_overlay.service).
 
 ## Function `dry_run_overlay_endpoint`
 

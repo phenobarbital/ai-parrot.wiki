@@ -1,6 +1,6 @@
 # parrot.models.crew
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/models/crew.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/models/crew.py)
 
 Data models for Agent Crew execution results.
 
@@ -8,7 +8,7 @@ Provides standardized output format for all crew execution modes.
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.responses.AIMessage`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AIMessage`](API-Reference-parrot.models.responses).
 
 ## Class `AgentExecutionInfo`
 
@@ -52,7 +52,7 @@ Returns: `Dict[str, Any]`
 
 ## Alias `AgentResponse`
 
-Re-exported from [`parrot.models.responses.AgentResponse`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AgentResponse`](API-Reference-parrot.models.responses).
 
 ## Class `AgentResult`
 

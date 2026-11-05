@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.workday.handlers.put_time_clock_events
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/put_time_clock_events.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/put_time_clock_events.py)
 
 PutTimeClockEventsType — handler for Put_Time_Clock_Events.
 
@@ -21,11 +21,11 @@ Acknowledgment:
 
 ## Alias `ClockEvent`
 
-Re-exported from [`parrot_tools.interfaces.workday.models.clock_event.ClockEvent`](ref:parrot_tools.interfaces.workday.models.clock_event).
+Re-exported from [`parrot_tools.interfaces.workday.models.clock_event.ClockEvent`](API-Reference-parrot_tools.interfaces.workday.models.clock_event).
 
 ## Alias `ClockEventResult`
 
-Re-exported from [`parrot_tools.interfaces.workday.models.clock_event.ClockEventResult`](ref:parrot_tools.interfaces.workday.models.clock_event).
+Re-exported from [`parrot_tools.interfaces.workday.models.clock_event.ClockEventResult`](API-Reference-parrot_tools.interfaces.workday.models.clock_event).
 
 ## Class `PutTimeClockEventsType`
 
@@ -81,4 +81,4 @@ Returns: `pd.DataFrame` — DataFrame with one row per input event: submitted, e
 
 ## Alias `WorkdayWriteTypeBase`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.base.WorkdayWriteTypeBase`](ref:parrot_tools.interfaces.workday.handlers.base).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.base.WorkdayWriteTypeBase`](API-Reference-parrot_tools.interfaces.workday.handlers.base).

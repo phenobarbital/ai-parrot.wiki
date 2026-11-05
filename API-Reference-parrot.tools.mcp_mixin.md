@@ -1,6 +1,6 @@
 # parrot.tools.mcp_mixin
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/mcp_mixin.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/mcp_mixin.py)
 
 MCP Tool Manager Mixin - Adds MCP server capabilities to ToolManager.
 
@@ -12,11 +12,11 @@ This mixin provides methods to:
 
 ## Alias `MCPClient`
 
-Re-exported from [`parrot.mcp.integration.MCPClient`](ref:parrot.mcp.integration).
+Re-exported from [`parrot.mcp.integration.MCPClient`](API-Reference-parrot.mcp.integration).
 
 ## Alias `MCPServerConfig`
 
-Re-exported from [`parrot.mcp.client.MCPClientConfig`](ref:parrot.mcp.client).
+Re-exported from [`parrot.mcp.client.MCPClientConfig`](API-Reference-parrot.mcp.client).
 
 ## Class `MCPToolManagerMixin`
 
@@ -239,4 +239,4 @@ Returns: `Dict[str, Dict[str, Any]]` — Dictionary mapping server names to info
 
 ## Alias `ReadonlyContext`
 
-Re-exported from [`parrot.mcp.context.ReadonlyContext`](ref:parrot.mcp.context).
+Re-exported from [`parrot.mcp.context.ReadonlyContext`](API-Reference-parrot.mcp.context).

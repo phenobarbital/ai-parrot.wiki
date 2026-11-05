@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.factory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/graphindex/factory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/graphindex/factory.py)
 
 Factory for persistent, write-enabled graph memory toolkits.
 
@@ -26,11 +26,11 @@ no hard dependency on it.
 
 ## Alias `GraphAssembler`
 
-Re-exported from [`parrot.knowledge.graphindex.assemble.GraphAssembler`](ref:parrot.knowledge.graphindex.assemble).
+Re-exported from [`parrot.knowledge.graphindex.assemble.GraphAssembler`](API-Reference-parrot.knowledge.graphindex.assemble).
 
 ## Alias `GraphPublisher`
 
-Re-exported from [`parrot.knowledge.graphindex.publish.GraphPublisher`](ref:parrot.knowledge.graphindex.publish).
+Re-exported from [`parrot.knowledge.graphindex.publish.GraphPublisher`](API-Reference-parrot.knowledge.graphindex.publish).
 
 ## Class `HashingGraphEmbedder`
 
@@ -92,15 +92,15 @@ Returns: `list[tuple[str, float]]` — ``(node_id, distance)`` pairs, closest fi
 
 ## Alias `MergedOntology`
 
-Re-exported from [`parrot.knowledge.ontology.schema.MergedOntology`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.MergedOntology`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `TenantContext`
 
-Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `UniversalNode`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Function `build_graph_memory_toolkit`
 
@@ -134,7 +134,7 @@ sqlite backend, or ``db_dir`` combined with an explicit non-sqlite backend.
 
 ## Alias `create_graph_persistence`
 
-Re-exported from [`parrot.knowledge.graphindex.backends.create_graph_persistence`](ref:parrot.knowledge.graphindex.backends).
+Re-exported from [`parrot.knowledge.graphindex.backends.create_graph_persistence`](API-Reference-parrot.knowledge.graphindex.backends).
 
 ## Attribute `logger`
 

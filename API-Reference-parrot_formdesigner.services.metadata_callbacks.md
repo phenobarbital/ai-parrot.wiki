@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.metadata_callbacks
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/metadata_callbacks.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/metadata_callbacks.py)
 
 Pydantic I/O models for submission metadata callbacks.
 
@@ -16,7 +16,7 @@ form *answers* rather than uploaded file content.
 
 ## Alias `FormMetadataField`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormMetadataField`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormMetadataField`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Class `MetadataCallbackInput`
 

@@ -1,6 +1,6 @@
 # parrot.stores.parents.in_table
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/stores/parents/in_table.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/stores/parents/in_table.py)
 
 In-table parent searcher for pgvector stores.
 
@@ -31,15 +31,15 @@ and 3-level intermediate parent chunks (``document_type='parent_chunk'``).
 
 ## Alias `AbstractParentSearcher`
 
-Re-exported from [`parrot.stores.parents.abstract.AbstractParentSearcher`](ref:parrot.stores.parents.abstract).
+Re-exported from [`parrot.stores.parents.abstract.AbstractParentSearcher`](API-Reference-parrot.stores.parents.abstract).
 
 ## Alias `AbstractStore`
 
-Re-exported from [`parrot.stores.abstract.AbstractStore`](ref:parrot.stores.abstract).
+Re-exported from [`parrot.stores.abstract.AbstractStore`](API-Reference-parrot.stores.abstract).
 
 ## Alias `Document`
 
-Re-exported from [`parrot.stores.models.Document`](ref:parrot.stores.models).
+Re-exported from [`parrot.stores.models.Document`](API-Reference-parrot.stores.models).
 
 ## Class `InTableParentSearcher`
 

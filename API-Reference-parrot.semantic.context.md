@@ -1,16 +1,16 @@
 # parrot.semantic.context
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-semantic/src/parrot/semantic/context.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-semantic/src/parrot/semantic/context.py)
 
 Trusted semantic identity and scoped request-context binding.
 
 ## Alias `PermissionContext`
 
-Re-exported from [`parrot.auth.PermissionContext`](ref:parrot.auth).
+Re-exported from [`parrot.auth.PermissionContext`](API-Reference-parrot.auth).
 
 ## Alias `SemanticAccessError`
 
-Re-exported from [`parrot.semantic.errors.SemanticAccessError`](ref:parrot.semantic.errors).
+Re-exported from [`parrot.semantic.errors.SemanticAccessError`](API-Reference-parrot.semantic.errors).
 
 ## Class `SemanticRequestIdentity`
 
@@ -35,11 +35,11 @@ Returns: `'SemanticRequestIdentity'`
 
 ## Alias `SemanticResultError`
 
-Re-exported from [`parrot.semantic.errors.SemanticResultError`](ref:parrot.semantic.errors).
+Re-exported from [`parrot.semantic.errors.SemanticResultError`](API-Reference-parrot.semantic.errors).
 
 ## Alias `TraceContext`
 
-Re-exported from [`parrot.core.events.lifecycle.TraceContext`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.TraceContext`](API-Reference-parrot.core.events.lifecycle).
 
 ## Function `bind_semantic_context`
 

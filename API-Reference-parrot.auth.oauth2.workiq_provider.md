@@ -1,6 +1,6 @@
 # parrot.auth.oauth2.workiq_provider
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/auth/oauth2/workiq_provider.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/oauth2/workiq_provider.py)
 
 Work IQ OAuth2 provider with Entra On-Behalf-Of (OBO) token exchange.
 
@@ -43,15 +43,15 @@ Registration::
 
 ## Alias `CredentialResolver`
 
-Re-exported from [`parrot.auth.credentials.CredentialResolver`](ref:parrot.auth.credentials).
+Re-exported from [`parrot.auth.credentials.CredentialResolver`](API-Reference-parrot.auth.credentials).
 
 ## Alias `O365Client`
 
-Re-exported from [`parrot.interfaces.o365.O365Client`](ref:parrot.interfaces.o365).
+Re-exported from [`parrot.interfaces.o365.O365Client`](API-Reference-parrot.interfaces.o365).
 
 ## Alias `OAuth2Provider`
 
-Re-exported from [`parrot.auth.oauth2.registry.OAuth2Provider`](ref:parrot.auth.oauth2.registry).
+Re-exported from [`parrot.auth.oauth2.registry.OAuth2Provider`](API-Reference-parrot.auth.oauth2.registry).
 
 ## Attribute `WORKIQ_PROVIDER_ID`
 
@@ -202,4 +202,4 @@ construction time — the resolver cannot build a sign-in URL.
 
 ## Alias `resolve_principal`
 
-Re-exported from [`parrot.auth.principal.resolve_principal`](ref:parrot.auth.principal).
+Re-exported from [`parrot.auth.principal.resolve_principal`](API-Reference-parrot.auth.principal).

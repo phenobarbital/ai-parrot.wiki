@@ -1,6 +1,6 @@
 # parrot.tools.compression.tee
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/compression/tee.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/compression/tee.py)
 
 Compression tee — the working-memory escape hatch (spec Sec 3 Module 3, G3).
 
@@ -108,7 +108,7 @@ Drop every retained tee entry — call on session cleanup.
 
 ## Alias `WorkingMemoryToolkit`
 
-Re-exported from [`parrot.tools.working_memory.WorkingMemoryToolkit`](ref:parrot.tools.working_memory).
+Re-exported from [`parrot.tools.working_memory.WorkingMemoryToolkit`](API-Reference-parrot.tools.working_memory).
 
 ## Function `attach_tee_pointer`
 

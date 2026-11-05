@@ -1,16 +1,16 @@
 # parrot.integrations.slack.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/slack/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/slack/models.py)
 
 Data models for Slack bot configuration.
 
 ## Alias `DevLoopIntegrationConfig`
 
-Re-exported from [`parrot.integrations.devloop.models.DevLoopIntegrationConfig`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.DevLoopIntegrationConfig`](API-Reference-parrot.integrations.devloop.models).
 
 ## Alias `KnowledgeUploadConfig`
 
-Re-exported from [`parrot.integrations.knowledge_upload.models.KnowledgeUploadConfig`](ref:parrot.integrations.knowledge_upload.models).
+Re-exported from [`parrot.integrations.knowledge_upload.models.KnowledgeUploadConfig`](API-Reference-parrot.integrations.knowledge_upload.models).
 
 ## Class `SlackAgentConfig`
 

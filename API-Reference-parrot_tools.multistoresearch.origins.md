@@ -1,6 +1,6 @@
 # parrot_tools.multistoresearch.origins
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/multistoresearch/origins/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/multistoresearch/origins/__init__.py)
 
 Search origin adapters for ``MultiStoreSearchToolkit`` (FEAT-379).
 
@@ -10,24 +10,24 @@ subsequent tasks).
 
 ## Alias `GraphIndexOrigin`
 
-Re-exported from [`parrot_tools.multistoresearch.origins.graphindex.GraphIndexOrigin`](ref:parrot_tools.multistoresearch.origins.graphindex).
+Re-exported from [`parrot_tools.multistoresearch.origins.graphindex.GraphIndexOrigin`](API-Reference-parrot_tools.multistoresearch.origins.graphindex).
 
 ## Alias `LanceDBOrigin`
 
-Re-exported from [`parrot_tools.multistoresearch.origins.lancedb.LanceDBOrigin`](ref:parrot_tools.multistoresearch.origins.lancedb).
+Re-exported from [`parrot_tools.multistoresearch.origins.lancedb.LanceDBOrigin`](API-Reference-parrot_tools.multistoresearch.origins.lancedb).
 
 ## Alias `PageIndexOrigin`
 
-Re-exported from [`parrot_tools.multistoresearch.origins.pageindex.PageIndexOrigin`](ref:parrot_tools.multistoresearch.origins.pageindex).
+Re-exported from [`parrot_tools.multistoresearch.origins.pageindex.PageIndexOrigin`](API-Reference-parrot_tools.multistoresearch.origins.pageindex).
 
 ## Alias `ParrotWikiOrigin`
 
-Re-exported from [`parrot_tools.multistoresearch.origins.wiki.ParrotWikiOrigin`](ref:parrot_tools.multistoresearch.origins.wiki).
+Re-exported from [`parrot_tools.multistoresearch.origins.wiki.ParrotWikiOrigin`](API-Reference-parrot_tools.multistoresearch.origins.wiki).
 
 ## Alias `SearchOrigin`
 
-Re-exported from [`parrot_tools.multistoresearch.origins.base.SearchOrigin`](ref:parrot_tools.multistoresearch.origins.base).
+Re-exported from [`parrot_tools.multistoresearch.origins.base.SearchOrigin`](API-Reference-parrot_tools.multistoresearch.origins.base).
 
 ## Alias `VectorStoreOrigin`
 
-Re-exported from [`parrot_tools.multistoresearch.origins.vector.VectorStoreOrigin`](ref:parrot_tools.multistoresearch.origins.vector).
+Re-exported from [`parrot_tools.multistoresearch.origins.vector.VectorStoreOrigin`](API-Reference-parrot_tools.multistoresearch.origins.vector).

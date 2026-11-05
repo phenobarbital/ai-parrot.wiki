@@ -1,6 +1,6 @@
 # parrot_tools.security.reports.compliance_mapper
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/security/reports/compliance_mapper.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/security/reports/compliance_mapper.py)
 
 Compliance Mapper for security findings.
 
@@ -9,7 +9,7 @@ Maps normalized SecurityFinding objects to compliance framework controls
 
 ## Alias `ComplianceFramework`
 
-Re-exported from [`parrot_tools.security.models.ComplianceFramework`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.ComplianceFramework`](API-Reference-parrot_tools.security.models).
 
 ## Class `ComplianceMapper`
 
@@ -118,12 +118,12 @@ Returns: `list[SecurityFinding]` — List of findings that have no control mappi
 
 ## Alias `FindingSource`
 
-Re-exported from [`parrot_tools.security.models.FindingSource`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.FindingSource`](API-Reference-parrot_tools.security.models).
 
 ## Alias `SecurityFinding`
 
-Re-exported from [`parrot_tools.security.models.SecurityFinding`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.SecurityFinding`](API-Reference-parrot_tools.security.models).
 
 ## Alias `SeverityLevel`
 
-Re-exported from [`parrot_tools.security.models.SeverityLevel`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.SeverityLevel`](API-Reference-parrot_tools.security.models).

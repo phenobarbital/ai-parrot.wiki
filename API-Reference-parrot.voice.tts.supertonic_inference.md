@@ -1,6 +1,6 @@
 # parrot.voice.tts.supertonic_inference
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/voice/tts/supertonic_inference.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/voice/tts/supertonic_inference.py)
 
 Supertonic ONNX inference wiring (4-graph flow-matching TTS).
 
@@ -134,7 +134,7 @@ Returns: `bytes` — Raw PCM bytes (16-bit little-endian, mono).
 
 ## Alias `SupertonicTTSBackend`
 
-Re-exported from [`parrot.voice.tts.supertonic_backend.SupertonicTTSBackend`](ref:parrot.voice.tts.supertonic_backend).
+Re-exported from [`parrot.voice.tts.supertonic_backend.SupertonicTTSBackend`](API-Reference-parrot.voice.tts.supertonic_backend).
 
 ## Class `UnicodeProcessor`
 

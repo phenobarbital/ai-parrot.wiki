@@ -1,6 +1,6 @@
 # parrot.outputs.formats.structured_table
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-visualizations/src/parrot/outputs/formats/structured_table.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-visualizations/src/parrot/outputs/formats/structured_table.py)
 
 FEAT-218: Structured Table Output Mode renderer.
 
@@ -23,7 +23,7 @@ Key design decisions (Option C from the brainstorm):
 
 ## Alias `BaseChart`
 
-Re-exported from [`parrot.outputs.formats.chart.BaseChart`](ref:parrot.outputs.formats.chart).
+Re-exported from [`parrot.outputs.formats.chart.BaseChart`](API-Reference-parrot.outputs.formats.chart).
 
 ## Attribute `DEFAULT_ROW_LIMIT`
 
@@ -31,17 +31,17 @@ Type: `int`
 
 ## Alias `OutputMode`
 
-Re-exported from [`parrot.models.outputs.OutputMode`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
 ## Attribute `STRUCTURED_TABLE_SYSTEM_PROMPT`
 
 ## Alias `StructuredOutputBase`
 
-Re-exported from [`parrot.outputs.formats.structured_base.StructuredOutputBase`](ref:parrot.outputs.formats.structured_base).
+Re-exported from [`parrot.outputs.formats.structured_base.StructuredOutputBase`](API-Reference-parrot.outputs.formats.structured_base).
 
 ## Alias `StructuredTableConfig`
 
-Re-exported from [`parrot.models.outputs.StructuredTableConfig`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.StructuredTableConfig`](API-Reference-parrot.models.outputs).
 
 ## Class `StructuredTableRenderer`
 
@@ -95,22 +95,22 @@ Returns: `Tuple[Any, Optional[Any]]` — Tuple[Any, Optional[Any]]:
 
 ## Alias `TableColumn`
 
-Re-exported from [`parrot.models.outputs.TableColumn`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.TableColumn`](API-Reference-parrot.models.outputs).
 
 ## Alias `TableRenderer`
 
-Re-exported from [`parrot.outputs.formats.table.TableRenderer`](ref:parrot.outputs.formats.table).
+Re-exported from [`parrot.outputs.formats.table.TableRenderer`](API-Reference-parrot.outputs.formats.table).
 
 ## Alias `base_column_types`
 
-Re-exported from [`parrot.outputs.formats.table_types.base_column_types`](ref:parrot.outputs.formats.table_types).
+Re-exported from [`parrot.outputs.formats.table_types.base_column_types`](API-Reference-parrot.outputs.formats.table_types).
 
 ## Alias `canonical_records`
 
-Re-exported from [`parrot.outputs.formats.table_types.canonical_records`](ref:parrot.outputs.formats.table_types).
+Re-exported from [`parrot.outputs.formats.table_types.canonical_records`](API-Reference-parrot.outputs.formats.table_types).
 
 ## Attribute `logger`
 
 ## Alias `register_renderer`
 
-Re-exported from [`parrot.outputs.formats.register_renderer`](ref:parrot.outputs.formats).
+Re-exported from [`parrot.outputs.formats.register_renderer`](API-Reference-parrot.outputs.formats).

@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.event_dispatcher
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/event_dispatcher.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/event_dispatcher.py)
 
 Form lifecycle event dispatcher — FEAT-188.
 
@@ -37,31 +37,31 @@ itself acts as the ``handler_ref`` (``"visit.onArrival"`` vs
 
 ## Alias `EventResolution`
 
-Re-exported from [`parrot_formdesigner.core.events.EventResolution`](ref:parrot_formdesigner.core.events).
+Re-exported from [`parrot_formdesigner.core.events.EventResolution`](API-Reference-parrot_formdesigner.core.events).
 
 ## Alias `FormEventAbort`
 
-Re-exported from [`parrot_formdesigner.core.events.FormEventAbort`](ref:parrot_formdesigner.core.events).
+Re-exported from [`parrot_formdesigner.core.events.FormEventAbort`](API-Reference-parrot_formdesigner.core.events).
 
 ## Alias `FormEventContext`
 
-Re-exported from [`parrot_formdesigner.core.events.FormEventContext`](ref:parrot_formdesigner.core.events).
+Re-exported from [`parrot_formdesigner.core.events.FormEventContext`](API-Reference-parrot_formdesigner.core.events).
 
 ## Alias `FormEventName`
 
-Re-exported from [`parrot_formdesigner.core.events.FormEventName`](ref:parrot_formdesigner.core.events).
+Re-exported from [`parrot_formdesigner.core.events.FormEventName`](API-Reference-parrot_formdesigner.core.events).
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `VisitEventContext`
 
-Re-exported from [`parrot_formdesigner.core.events.VisitEventContext`](ref:parrot_formdesigner.core.events).
+Re-exported from [`parrot_formdesigner.core.events.VisitEventContext`](API-Reference-parrot_formdesigner.core.events).
 
 ## Alias `VisitEventName`
 
-Re-exported from [`parrot_formdesigner.core.events.VisitEventName`](ref:parrot_formdesigner.core.events).
+Re-exported from [`parrot_formdesigner.core.events.VisitEventName`](API-Reference-parrot_formdesigner.core.events).
 
 ## Function `apply_schema_overrides`
 
@@ -164,6 +164,6 @@ swallowed (fire-and-forget).
 
 ## Alias `get_form_event`
 
-Re-exported from [`parrot_formdesigner.services.event_registry.get_form_event`](ref:parrot_formdesigner.services.event_registry).
+Re-exported from [`parrot_formdesigner.services.event_registry.get_form_event`](API-Reference-parrot_formdesigner.services.event_registry).
 
 ## Attribute `logger`

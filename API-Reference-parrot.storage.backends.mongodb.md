@@ -1,6 +1,6 @@
 # parrot.storage.backends.mongodb
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/storage/backends/mongodb.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/storage/backends/mongodb.py)
 
 MongoDB conversation backend using motor (via asyncdb[mongo]).
 
@@ -16,7 +16,7 @@ FEAT-116: dynamodb-fallback-redis — Module 6 (MongoDB backend).
 
 ## Alias `ConversationBackend`
 
-Re-exported from [`parrot.storage.backends.base.ConversationBackend`](ref:parrot.storage.backends.base).
+Re-exported from [`parrot.storage.backends.base.ConversationBackend`](API-Reference-parrot.storage.backends.base).
 
 ## Class `ConversationMongoBackend`
 

@@ -1,6 +1,6 @@
 # parrot.eval.rollout
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/eval/rollout.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/eval/rollout.py)
 
 Rollout strategies and user simulators for the Generic Agent Evaluation Harness.
 
@@ -20,11 +20,11 @@ Provided implementations:
 
 ## Alias `AbstractBot`
 
-Re-exported from [`parrot.bots.abstract.AbstractBot`](ref:parrot.bots.abstract).
+Re-exported from [`parrot.bots.abstract.AbstractBot`](API-Reference-parrot.bots.abstract).
 
 ## Alias `AbstractClient`
 
-Re-exported from [`parrot.clients.base.AbstractClient`](ref:parrot.clients.base).
+Re-exported from [`parrot.clients.base.AbstractClient`](API-Reference-parrot.clients.base).
 
 ## Class `ConversationalRollout`
 
@@ -54,7 +54,7 @@ Returns: `Trajectory` — ``Trajectory`` with all turns, ``final_output`` (last 
 
 ## Alias `EvalTask`
 
-Re-exported from [`parrot.eval.models.EvalTask`](ref:parrot.eval.models).
+Re-exported from [`parrot.eval.models.EvalTask`](API-Reference-parrot.eval.models).
 
 ## Class `LLMUserSimulator`
 
@@ -108,7 +108,7 @@ Returns: `Trajectory` — Completed ``Trajectory`` with turns, latency, tokens, 
 
 ## Alias `Sandbox`
 
-Re-exported from [`parrot.eval.sandbox.base.Sandbox`](ref:parrot.eval.sandbox.base).
+Re-exported from [`parrot.eval.sandbox.base.Sandbox`](API-Reference-parrot.eval.sandbox.base).
 
 ## Class `SingleTurnRollout`
 
@@ -133,19 +133,19 @@ Returns: `Trajectory` — ``Trajectory`` with one turn, ``final_output``, and ``
 
 ## Alias `TokenUsage`
 
-Re-exported from [`parrot.eval.models.TokenUsage`](ref:parrot.eval.models).
+Re-exported from [`parrot.eval.models.TokenUsage`](API-Reference-parrot.eval.models).
 
 ## Alias `ToolCallRecord`
 
-Re-exported from [`parrot.eval.models.ToolCallRecord`](ref:parrot.eval.models).
+Re-exported from [`parrot.eval.models.ToolCallRecord`](API-Reference-parrot.eval.models).
 
 ## Alias `Trajectory`
 
-Re-exported from [`parrot.eval.models.Trajectory`](ref:parrot.eval.models).
+Re-exported from [`parrot.eval.models.Trajectory`](API-Reference-parrot.eval.models).
 
 ## Alias `TurnRecord`
 
-Re-exported from [`parrot.eval.models.TurnRecord`](ref:parrot.eval.models).
+Re-exported from [`parrot.eval.models.TurnRecord`](API-Reference-parrot.eval.models).
 
 ## Class `UserSimulator`
 

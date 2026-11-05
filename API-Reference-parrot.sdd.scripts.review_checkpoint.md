@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.review_checkpoint
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/sdd/scripts/review_checkpoint.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/scripts/review_checkpoint.py)
 
 Prepare or validate the durable review handoff from authoritative local state.
 
@@ -13,31 +13,31 @@ resolves HEAD/branch/base SHA locally via `git`.
 
 ## Alias `CheckpointBusyError`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.checkpoint.CheckpointBusyError`](ref:parrot.flows.dev_loop.sdd_coder.checkpoint).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.checkpoint.CheckpointBusyError`](API-Reference-parrot.flows.dev_loop.sdd_coder.checkpoint).
 
 ## Alias `CheckpointError`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.checkpoint.CheckpointError`](ref:parrot.flows.dev_loop.sdd_coder.checkpoint).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.checkpoint.CheckpointError`](API-Reference-parrot.flows.dev_loop.sdd_coder.checkpoint).
 
 ## Alias `CheckpointIncompleteError`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.checkpoint.CheckpointIncompleteError`](ref:parrot.flows.dev_loop.sdd_coder.checkpoint).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.checkpoint.CheckpointIncompleteError`](API-Reference-parrot.flows.dev_loop.sdd_coder.checkpoint).
 
 ## Alias `CheckpointStaleError`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.checkpoint.CheckpointStaleError`](ref:parrot.flows.dev_loop.sdd_coder.checkpoint).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.checkpoint.CheckpointStaleError`](API-Reference-parrot.flows.dev_loop.sdd_coder.checkpoint).
 
 ## Alias `ExecutionEvidenceStore`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.evidence.ExecutionEvidenceStore`](ref:parrot.flows.dev_loop.sdd_coder.evidence).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.evidence.ExecutionEvidenceStore`](API-Reference-parrot.flows.dev_loop.sdd_coder.evidence).
 
 ## Alias `ReviewCheckpoint`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.ReviewCheckpoint`](ref:parrot.flows.dev_loop.sdd_coder.optimization_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.ReviewCheckpoint`](API-Reference-parrot.flows.dev_loop.sdd_coder.optimization_models).
 
 ## Alias `load_review_checkpoint`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.checkpoint.load_review_checkpoint`](ref:parrot.flows.dev_loop.sdd_coder.checkpoint).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.checkpoint.load_review_checkpoint`](API-Reference-parrot.flows.dev_loop.sdd_coder.checkpoint).
 
 ## Function `main`
 
@@ -55,12 +55,12 @@ Returns: `int`
 
 ## Alias `prepare_review_checkpoint`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.checkpoint.prepare_review_checkpoint`](ref:parrot.flows.dev_loop.sdd_coder.checkpoint).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.checkpoint.prepare_review_checkpoint`](API-Reference-parrot.flows.dev_loop.sdd_coder.checkpoint).
 
 ## Alias `resolve_durable_root`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.telemetry.resolve_durable_root`](ref:parrot.flows.dev_loop.sdd_coder.telemetry).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.telemetry.resolve_durable_root`](API-Reference-parrot.flows.dev_loop.sdd_coder.telemetry).
 
 ## Alias `validate_review_checkpoint`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.checkpoint.validate_review_checkpoint`](ref:parrot.flows.dev_loop.sdd_coder.checkpoint).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.checkpoint.validate_review_checkpoint`](API-Reference-parrot.flows.dev_loop.sdd_coder.checkpoint).

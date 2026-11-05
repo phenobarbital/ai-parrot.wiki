@@ -1,6 +1,6 @@
 # parrot.semantic.ossie
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-semantic/src/parrot/semantic/ossie.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-semantic/src/parrot/semantic/ossie.py)
 
 Apache Ossie 0.1.1 detection and validation against the vendored JSON Schema.
 
@@ -8,7 +8,7 @@ Apache Ossie 0.1.1 detection and validation against the vendored JSON Schema.
 
 ## Alias `SemanticPolicyError`
 
-Re-exported from [`parrot.semantic.errors.SemanticPolicyError`](ref:parrot.semantic.errors).
+Re-exported from [`parrot.semantic.errors.SemanticPolicyError`](API-Reference-parrot.semantic.errors).
 
 ## Function `is_ossie_document`
 

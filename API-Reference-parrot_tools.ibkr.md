@@ -1,6 +1,6 @@
 # parrot_tools.ibkr
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/ibkr/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/ibkr/__init__.py)
 
 IBKR Trading Toolkit for AI-Parrot agents.
 
@@ -10,23 +10,23 @@ and Client Portal REST API backends with built-in risk management.
 
 ## Alias `AccountSummary`
 
-Re-exported from [`parrot_tools.ibkr.models.AccountSummary`](ref:parrot_tools.ibkr.models).
+Re-exported from [`parrot_tools.ibkr.models.AccountSummary`](API-Reference-parrot_tools.ibkr.models).
 
 ## Alias `BarData`
 
-Re-exported from [`parrot_tools.ibkr.models.BarData`](ref:parrot_tools.ibkr.models).
+Re-exported from [`parrot_tools.ibkr.models.BarData`](API-Reference-parrot_tools.ibkr.models).
 
 ## Alias `ContractSpec`
 
-Re-exported from [`parrot_tools.ibkr.models.ContractSpec`](ref:parrot_tools.ibkr.models).
+Re-exported from [`parrot_tools.ibkr.models.ContractSpec`](API-Reference-parrot_tools.ibkr.models).
 
 ## Alias `IBKRBackend`
 
-Re-exported from [`parrot_tools.ibkr.backend.IBKRBackend`](ref:parrot_tools.ibkr.backend).
+Re-exported from [`parrot_tools.ibkr.backend.IBKRBackend`](API-Reference-parrot_tools.ibkr.backend).
 
 ## Alias `IBKRConfig`
 
-Re-exported from [`parrot_tools.ibkr.models.IBKRConfig`](ref:parrot_tools.ibkr.models).
+Re-exported from [`parrot_tools.ibkr.models.IBKRConfig`](API-Reference-parrot_tools.ibkr.models).
 
 ## Class `IBKRToolkit`
 
@@ -249,36 +249,36 @@ Returns: `dict` — Fundamental data including financials.
 
 ## Alias `OrderRequest`
 
-Re-exported from [`parrot_tools.ibkr.models.OrderRequest`](ref:parrot_tools.ibkr.models).
+Re-exported from [`parrot_tools.ibkr.models.OrderRequest`](API-Reference-parrot_tools.ibkr.models).
 
 ## Alias `OrderStatus`
 
-Re-exported from [`parrot_tools.ibkr.models.OrderStatus`](ref:parrot_tools.ibkr.models).
+Re-exported from [`parrot_tools.ibkr.models.OrderStatus`](API-Reference-parrot_tools.ibkr.models).
 
 ## Alias `PortalBackend`
 
-Re-exported from [`parrot_tools.ibkr.portal_backend.PortalBackend`](ref:parrot_tools.ibkr.portal_backend).
+Re-exported from [`parrot_tools.ibkr.portal_backend.PortalBackend`](API-Reference-parrot_tools.ibkr.portal_backend).
 
 ## Alias `Position`
 
-Re-exported from [`parrot_tools.ibkr.models.Position`](ref:parrot_tools.ibkr.models).
+Re-exported from [`parrot_tools.ibkr.models.Position`](API-Reference-parrot_tools.ibkr.models).
 
 ## Alias `Quote`
 
-Re-exported from [`parrot_tools.ibkr.models.Quote`](ref:parrot_tools.ibkr.models).
+Re-exported from [`parrot_tools.ibkr.models.Quote`](API-Reference-parrot_tools.ibkr.models).
 
 ## Alias `RiskCheckResult`
 
-Re-exported from [`parrot_tools.ibkr.risk.RiskCheckResult`](ref:parrot_tools.ibkr.risk).
+Re-exported from [`parrot_tools.ibkr.risk.RiskCheckResult`](API-Reference-parrot_tools.ibkr.risk).
 
 ## Alias `RiskConfig`
 
-Re-exported from [`parrot_tools.ibkr.models.RiskConfig`](ref:parrot_tools.ibkr.models).
+Re-exported from [`parrot_tools.ibkr.models.RiskConfig`](API-Reference-parrot_tools.ibkr.models).
 
 ## Alias `RiskManager`
 
-Re-exported from [`parrot_tools.ibkr.risk.RiskManager`](ref:parrot_tools.ibkr.risk).
+Re-exported from [`parrot_tools.ibkr.risk.RiskManager`](API-Reference-parrot_tools.ibkr.risk).
 
 ## Alias `TWSBackend`
 
-Re-exported from [`parrot_tools.ibkr.tws_backend.TWSBackend`](ref:parrot_tools.ibkr.tws_backend).
+Re-exported from [`parrot_tools.ibkr.tws_backend.TWSBackend`](API-Reference-parrot_tools.ibkr.tws_backend).

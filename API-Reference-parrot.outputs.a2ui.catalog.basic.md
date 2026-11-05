@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog.basic
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/basic/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/basic/__init__.py)
 
 ``parrot.outputs.a2ui.catalog.basic`` — vendored official A2UI v1.0 spec.
 

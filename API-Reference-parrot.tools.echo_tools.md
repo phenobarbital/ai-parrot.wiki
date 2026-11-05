@@ -1,6 +1,6 @@
 # parrot.tools.echo_tools
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/echo_tools.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/echo_tools.py)
 
 Lightweight diagnostic tools for smoke-testing the agent pipeline.
 
@@ -23,4 +23,4 @@ Returns: `str` — The current UTC timestamp, e.g. ``2026-08-07T22:30:00Z``.
 
 ## Alias `tool`
 
-Re-exported from [`parrot.tools.decorators.tool`](ref:parrot.tools.decorators).
+Re-exported from [`parrot.tools.decorators.tool`](API-Reference-parrot.tools.decorators).

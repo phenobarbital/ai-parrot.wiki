@@ -1,6 +1,6 @@
 # parrot.auth.system_account
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/auth/system_account.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/system_account.py)
 
 System-account principal for scheduled/background refreshes (FEAT-326, Module 5).
 
@@ -55,7 +55,7 @@ Returns: `PermissionContext` — A real ``PermissionContext`` (never falsy).
 
 ## Alias `SystemAccountNotProvisioned`
 
-Re-exported from [`parrot.auth.exceptions.SystemAccountNotProvisioned`](ref:parrot.auth.exceptions).
+Re-exported from [`parrot.auth.exceptions.SystemAccountNotProvisioned`](API-Reference-parrot.auth.exceptions).
 
 ## Function `resolve_system_account_context`
 

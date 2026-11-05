@@ -1,6 +1,6 @@
 # parrot.a2a.router
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/a2a/router.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/a2a/router.py)
 
 A2A Proxy Router - Routes requests to remote A2A agents without LLM processing.
 
@@ -11,11 +11,11 @@ resulting in minimal latency and zero LLM costs.
 
 ## Alias `A2AClient`
 
-Re-exported from [`parrot.a2a.client.A2AClient`](ref:parrot.a2a.client).
+Re-exported from [`parrot.a2a.client.A2AClient`](API-Reference-parrot.a2a.client).
 
 ## Alias `A2AMeshDiscovery`
 
-Re-exported from [`parrot.a2a.mesh.A2AMeshDiscovery`](ref:parrot.a2a.mesh).
+Re-exported from [`parrot.a2a.mesh.A2AMeshDiscovery`](API-Reference-parrot.a2a.mesh).
 
 ## Class `A2AProxyRouter`
 
@@ -350,19 +350,19 @@ Returns: `Dict[str, Any]`
 
 ## Alias `AgentCapabilities`
 
-Re-exported from [`parrot.a2a.models.AgentCapabilities`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.AgentCapabilities`](API-Reference-parrot.a2a.models).
 
 ## Alias `AgentCard`
 
-Re-exported from [`parrot.a2a.models.AgentCard`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.AgentCard`](API-Reference-parrot.a2a.models).
 
 ## Alias `AgentInterface`
 
-Re-exported from [`parrot.a2a.models.AgentInterface`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.AgentInterface`](API-Reference-parrot.a2a.models).
 
 ## Alias `AgentSkill`
 
-Re-exported from [`parrot.a2a.models.AgentSkill`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.AgentSkill`](API-Reference-parrot.a2a.models).
 
 ## Class `LoadBalanceStrategy`
 
@@ -412,7 +412,7 @@ Returns: `Dict[str, Any]`
 
 ## Alias `RegisteredAgent`
 
-Re-exported from [`parrot.a2a.mesh.RegisteredAgent`](ref:parrot.a2a.mesh).
+Re-exported from [`parrot.a2a.mesh.RegisteredAgent`](API-Reference-parrot.a2a.mesh).
 
 ## Attribute `ResponseTransformFunc`
 
@@ -477,14 +477,14 @@ Strategy for selecting target agent.
 
 ## Alias `Task`
 
-Re-exported from [`parrot.a2a.models.Task`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.Task`](API-Reference-parrot.a2a.models).
 
 ## Alias `TaskState`
 
-Re-exported from [`parrot.a2a.models.TaskState`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.TaskState`](API-Reference-parrot.a2a.models).
 
 ## Attribute `TransformFunc`
 
 ## Alias `serialize_task_state`
 
-Re-exported from [`parrot.a2a.models.serialize_task_state`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.serialize_task_state`](API-Reference-parrot.a2a.models).

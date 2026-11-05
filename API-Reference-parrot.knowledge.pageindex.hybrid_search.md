@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.hybrid_search
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/pageindex/hybrid_search.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/hybrid_search.py)
 
 Hybrid search over a PageIndex tree.
 
@@ -98,26 +98,26 @@ Raises:
 
 ## Alias `NodeEmbeddingStore`
 
-Re-exported from [`parrot.knowledge.pageindex.embedding_store.NodeEmbeddingStore`](ref:parrot.knowledge.pageindex.embedding_store).
+Re-exported from [`parrot.knowledge.pageindex.embedding_store.NodeEmbeddingStore`](API-Reference-parrot.knowledge.pageindex.embedding_store).
 
 ## Alias `PageIndexLLMAdapter`
 
-Re-exported from [`parrot.knowledge.pageindex.llm_adapter.PageIndexLLMAdapter`](ref:parrot.knowledge.pageindex.llm_adapter).
+Re-exported from [`parrot.knowledge.pageindex.llm_adapter.PageIndexLLMAdapter`](API-Reference-parrot.knowledge.pageindex.llm_adapter).
 
 ## Alias `PageIndexRetriever`
 
-Re-exported from [`parrot.knowledge.pageindex.retriever.PageIndexRetriever`](ref:parrot.knowledge.pageindex.retriever).
+Re-exported from [`parrot.knowledge.pageindex.retriever.PageIndexRetriever`](API-Reference-parrot.knowledge.pageindex.retriever).
 
 ## Alias `find_node_by_id`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.find_node_by_id`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.find_node_by_id`](API-Reference-parrot.knowledge.pageindex.utils).
 
 ## Alias `get_nodes`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.get_nodes`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.get_nodes`](API-Reference-parrot.knowledge.pageindex.utils).
 
 ## Alias `lazy_import`
 
-Re-exported from [`parrot._imports.lazy_import`](ref:parrot._imports).
+Re-exported from [`parrot._imports.lazy_import`](API-Reference-parrot._imports).
 
 ## Attribute `logger`

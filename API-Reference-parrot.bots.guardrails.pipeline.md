@@ -1,6 +1,6 @@
 # parrot.bots.guardrails.pipeline
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/guardrails/pipeline.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/guardrails/pipeline.py)
 
 Guardrail pipeline — priority-ordered execution engine.
 
@@ -36,15 +36,15 @@ without this module depending on that subsystem.
 
 ## Alias `Guardrail`
 
-Re-exported from [`parrot.bots.guardrails.base.Guardrail`](ref:parrot.bots.guardrails.base).
+Re-exported from [`parrot.bots.guardrails.base.Guardrail`](API-Reference-parrot.bots.guardrails.base).
 
 ## Alias `GuardrailAction`
 
-Re-exported from [`parrot.bots.guardrails.base.GuardrailAction`](ref:parrot.bots.guardrails.base).
+Re-exported from [`parrot.bots.guardrails.base.GuardrailAction`](API-Reference-parrot.bots.guardrails.base).
 
 ## Alias `GuardrailContext`
 
-Re-exported from [`parrot.bots.guardrails.base.GuardrailContext`](ref:parrot.bots.guardrails.base).
+Re-exported from [`parrot.bots.guardrails.base.GuardrailContext`](API-Reference-parrot.bots.guardrails.base).
 
 ## Class `GuardrailPipeline`
 
@@ -97,7 +97,7 @@ Returns: `PipelineOutcome` — A ``PipelineOutcome`` describing the final conten
 
 ## Alias `GuardrailStage`
 
-Re-exported from [`parrot.bots.guardrails.base.GuardrailStage`](ref:parrot.bots.guardrails.base).
+Re-exported from [`parrot.bots.guardrails.base.GuardrailStage`](API-Reference-parrot.bots.guardrails.base).
 
 ## Class `GuardrailTelemetryEntry`
 

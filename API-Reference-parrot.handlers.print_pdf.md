@@ -1,6 +1,6 @@
 # parrot.handlers.print_pdf
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/print_pdf.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/print_pdf.py)
 
 PrintPDFHandler — Convert HTML to PDF via HTTP.
 

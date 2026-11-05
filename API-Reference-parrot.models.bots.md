@@ -1,6 +1,6 @@
 # parrot.models.bots
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/models/bots.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/models/bots.py)
 
 Database model for Managing Chatbots and Agents.
 
@@ -314,11 +314,11 @@ Return a list of feedback types based on the given category (Good or Bad).
 
 ## Alias `PARROT_BOTS_TABLE`
 
-Re-exported from [`parrot.conf.PARROT_BOTS_TABLE`](ref:parrot.conf).
+Re-exported from [`parrot.conf.PARROT_BOTS_TABLE`](API-Reference-parrot.conf).
 
 ## Alias `PARROT_SCHEMA`
 
-Re-exported from [`parrot.conf.PARROT_SCHEMA`](ref:parrot.conf).
+Re-exported from [`parrot.conf.PARROT_SCHEMA`](API-Reference-parrot.conf).
 
 ## Class `PromptCategory`
 

@@ -1,6 +1,6 @@
 # parrot.clients.meta.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-meta/src/parrot/clients/meta/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-meta/src/parrot/clients/meta/client.py)
 
 Meta Model API client for AI-Parrot.
 
@@ -27,15 +27,15 @@ See ``sdd/specs/meta-llm-client.spec.md`` (FEAT-526).
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.AIMessage`](ref:parrot.models).
+Re-exported from [`parrot.models.AIMessage`](API-Reference-parrot.models).
 
 ## Alias `AIMessageFactory`
 
-Re-exported from [`parrot.models.AIMessageFactory`](ref:parrot.models).
+Re-exported from [`parrot.models.AIMessageFactory`](API-Reference-parrot.models).
 
 ## Alias `CompletionUsage`
 
-Re-exported from [`parrot.models.CompletionUsage`](ref:parrot.models).
+Re-exported from [`parrot.models.CompletionUsage`](API-Reference-parrot.models).
 
 ## Class `MetaClient`
 
@@ -183,18 +183,18 @@ Raises:
 
 ## Alias `MetaModel`
 
-Re-exported from [`parrot.clients.meta.models.MetaModel`](ref:parrot.clients.meta.models).
+Re-exported from [`parrot.clients.meta.models.MetaModel`](API-Reference-parrot.clients.meta.models).
 
 ## Alias `OpenAIBaseClient`
 
-Re-exported from [`parrot.clients.openai_base.OpenAIBaseClient`](ref:parrot.clients.openai_base).
+Re-exported from [`parrot.clients.openai_base.OpenAIBaseClient`](API-Reference-parrot.clients.openai_base).
 
 ## Alias `current_session_id`
 
-Re-exported from [`parrot.observability.context.current_session_id`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_session_id`](API-Reference-parrot.observability.context).
 
 ## Alias `current_user_id`
 
-Re-exported from [`parrot.observability.context.current_user_id`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_user_id`](API-Reference-parrot.observability.context).
 
 ## Attribute `logger`

@@ -1,12 +1,12 @@
 # parrot.knowledge.wiki.repo_build
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/repo_build.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/repo_build.py)
 
 Killable repository wiki builds and completion markers.
 
 ## Alias `BuildOutcome`
 
-Re-exported from [`parrot.knowledge.wiki.repo_cache.BuildOutcome`](ref:parrot.knowledge.wiki.repo_cache).
+Re-exported from [`parrot.knowledge.wiki.repo_cache.BuildOutcome`](API-Reference-parrot.knowledge.wiki.repo_cache).
 
 ## Attribute `LAST_GOOD_FILENAME`
 

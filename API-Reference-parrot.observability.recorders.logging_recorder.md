@@ -1,6 +1,6 @@
 # parrot.observability.recorders.logging_recorder
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/observability/recorders/logging_recorder.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/observability/recorders/logging_recorder.py)
 
 LoggingUsageRecorder — zero-infra usage backend that logs one line per call.
 
@@ -11,7 +11,7 @@ estimated cost, duration, and the process-cumulative cost.
 
 ## Alias `AbstractLogger`
 
-Re-exported from [`parrot.observability.recorders.base.AbstractLogger`](ref:parrot.observability.recorders.base).
+Re-exported from [`parrot.observability.recorders.base.AbstractLogger`](API-Reference-parrot.observability.recorders.base).
 
 ## Class `LoggingUsageRecorder`
 
@@ -34,4 +34,4 @@ Emit a single line summarising *record*.
 
 ## Alias `UsageRecord`
 
-Re-exported from [`parrot.observability.recorders.models.UsageRecord`](ref:parrot.observability.recorders.models).
+Re-exported from [`parrot.observability.recorders.models.UsageRecord`](API-Reference-parrot.observability.recorders.models).

@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.languages.render
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/languages/render.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/languages/render.py)
 
 Byte-parity ``## API outline`` projection from structural symbols.
 
@@ -24,11 +24,11 @@ need parentheses add them back explicitly.
 
 ## Alias `SymbolKind`
 
-Re-exported from [`parrot.knowledge.wiki.symbols.SymbolKind`](ref:parrot.knowledge.wiki.symbols).
+Re-exported from [`parrot.knowledge.wiki.symbols.SymbolKind`](API-Reference-parrot.knowledge.wiki.symbols).
 
 ## Alias `SymbolRecord`
 
-Re-exported from [`parrot.knowledge.wiki.symbols.SymbolRecord`](ref:parrot.knowledge.wiki.symbols).
+Re-exported from [`parrot.knowledge.wiki.symbols.SymbolRecord`](API-Reference-parrot.knowledge.wiki.symbols).
 
 ## Function `render_outline`
 

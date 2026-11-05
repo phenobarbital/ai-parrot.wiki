@@ -1,6 +1,6 @@
 # parrot_formdesigner.api.audio_ws
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/api/audio_ws.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/api/audio_ws.py)
 
 AudioFormWSHandler — WebSocket adapter for interactive audio form sessions.
 
@@ -24,35 +24,35 @@ Added by FEAT-224 (FormDesigner Audio Renderer); rewritten by FEAT-649.
 
 ## Alias `AbstractBlobStorage`
 
-Re-exported from [`parrot_formdesigner.services.blob_storage.AbstractBlobStorage`](ref:parrot_formdesigner.services.blob_storage).
+Re-exported from [`parrot_formdesigner.services.blob_storage.AbstractBlobStorage`](API-Reference-parrot_formdesigner.services.blob_storage).
 
 ## Alias `AnswerAccepted`
 
-Re-exported from [`parrot_formdesigner.audio.events.AnswerAccepted`](ref:parrot_formdesigner.audio.events).
+Re-exported from [`parrot_formdesigner.audio.events.AnswerAccepted`](API-Reference-parrot_formdesigner.audio.events).
 
 ## Alias `AnswerCleared`
 
-Re-exported from [`parrot_formdesigner.audio.events.AnswerCleared`](ref:parrot_formdesigner.audio.events).
+Re-exported from [`parrot_formdesigner.audio.events.AnswerCleared`](API-Reference-parrot_formdesigner.audio.events).
 
 ## Alias `AnswerPlausibilityChecker`
 
-Re-exported from [`parrot_formdesigner.services.plausibility.AnswerPlausibilityChecker`](ref:parrot_formdesigner.services.plausibility).
+Re-exported from [`parrot_formdesigner.services.plausibility.AnswerPlausibilityChecker`](API-Reference-parrot_formdesigner.services.plausibility).
 
 ## Alias `AnswersReady`
 
-Re-exported from [`parrot_formdesigner.audio.events.AnswersReady`](ref:parrot_formdesigner.audio.events).
+Re-exported from [`parrot_formdesigner.audio.events.AnswersReady`](API-Reference-parrot_formdesigner.audio.events).
 
 ## Alias `AudioFormManifest`
 
-Re-exported from [`parrot_formdesigner.audio.models.AudioFormManifest`](ref:parrot_formdesigner.audio.models).
+Re-exported from [`parrot_formdesigner.audio.models.AudioFormManifest`](API-Reference-parrot_formdesigner.audio.models).
 
 ## Alias `AudioFormRenderer`
 
-Re-exported from [`parrot_formdesigner.renderers.audio.AudioFormRenderer`](ref:parrot_formdesigner.renderers.audio).
+Re-exported from [`parrot_formdesigner.renderers.audio.AudioFormRenderer`](API-Reference-parrot_formdesigner.renderers.audio).
 
 ## Alias `AudioFormSession`
 
-Re-exported from [`parrot_formdesigner.audio.engine.AudioFormSession`](ref:parrot_formdesigner.audio.engine).
+Re-exported from [`parrot_formdesigner.audio.engine.AudioFormSession`](API-Reference-parrot_formdesigner.audio.engine).
 
 ## Class `AudioFormWSHandler`
 
@@ -115,248 +115,248 @@ Close every shared auto-mode backend (app cleanup).
 
 ## Alias `AudioQuestion`
 
-Re-exported from [`parrot_formdesigner.audio.models.AudioQuestion`](ref:parrot_formdesigner.audio.models).
+Re-exported from [`parrot_formdesigner.audio.models.AudioQuestion`](API-Reference-parrot_formdesigner.audio.models).
 
 ## Alias `AudioReceived`
 
-Re-exported from [`parrot_formdesigner.audio.events.AudioReceived`](ref:parrot_formdesigner.audio.events).
+Re-exported from [`parrot_formdesigner.audio.events.AudioReceived`](API-Reference-parrot_formdesigner.audio.events).
 
 ## Alias `AudioSegment`
 
-Re-exported from [`parrot_formdesigner.audio.events.AudioSegment`](ref:parrot_formdesigner.audio.events).
+Re-exported from [`parrot_formdesigner.audio.events.AudioSegment`](API-Reference-parrot_formdesigner.audio.events).
 
 ## Alias `AudioSegmentCache`
 
-Re-exported from [`parrot_formdesigner.audio.segments.AudioSegmentCache`](ref:parrot_formdesigner.audio.segments).
+Re-exported from [`parrot_formdesigner.audio.segments.AudioSegmentCache`](API-Reference-parrot_formdesigner.audio.segments).
 
 ## Alias `AudioSessionConfig`
 
-Re-exported from [`parrot_formdesigner.audio.models.AudioSessionConfig`](ref:parrot_formdesigner.audio.models).
+Re-exported from [`parrot_formdesigner.audio.models.AudioSessionConfig`](API-Reference-parrot_formdesigner.audio.models).
 
 ## Alias `AudioSessionState`
 
-Re-exported from [`parrot_formdesigner.audio.models.AudioSessionState`](ref:parrot_formdesigner.audio.models).
+Re-exported from [`parrot_formdesigner.audio.models.AudioSessionState`](API-Reference-parrot_formdesigner.audio.models).
 
 ## Alias `AudioSessionStore`
 
-Re-exported from [`parrot_formdesigner.audio.session_store.AudioSessionStore`](ref:parrot_formdesigner.audio.session_store).
+Re-exported from [`parrot_formdesigner.audio.session_store.AudioSessionStore`](API-Reference-parrot_formdesigner.audio.session_store).
 
 ## Alias `AudioSnapshot`
 
-Re-exported from [`parrot_formdesigner.audio.session_store.AudioSnapshot`](ref:parrot_formdesigner.audio.session_store).
+Re-exported from [`parrot_formdesigner.audio.session_store.AudioSnapshot`](API-Reference-parrot_formdesigner.audio.session_store).
 
 ## Alias `AuthContext`
 
-Re-exported from [`parrot_formdesigner.services.auth_context.AuthContext`](ref:parrot_formdesigner.services.auth_context).
+Re-exported from [`parrot_formdesigner.services.auth_context.AuthContext`](API-Reference-parrot_formdesigner.services.auth_context).
 
 ## Alias `BlobStored`
 
-Re-exported from [`parrot_formdesigner.audio.events.BlobStored`](ref:parrot_formdesigner.audio.events).
+Re-exported from [`parrot_formdesigner.audio.events.BlobStored`](API-Reference-parrot_formdesigner.audio.events).
 
 ## Alias `DeleteBlob`
 
-Re-exported from [`parrot_formdesigner.audio.events.DeleteBlob`](ref:parrot_formdesigner.audio.events).
+Re-exported from [`parrot_formdesigner.audio.events.DeleteBlob`](API-Reference-parrot_formdesigner.audio.events).
 
 ## Alias `Error`
 
-Re-exported from [`parrot_formdesigner.audio.events.Error`](ref:parrot_formdesigner.audio.events).
+Re-exported from [`parrot_formdesigner.audio.events.Error`](API-Reference-parrot_formdesigner.audio.events).
 
 ## Alias `FieldType`
 
-Re-exported from [`parrot_formdesigner.core.types.FieldType`](ref:parrot_formdesigner.core.types).
+Re-exported from [`parrot_formdesigner.core.types.FieldType`](API-Reference-parrot_formdesigner.core.types).
 
 ## Alias `FormComplete`
 
-Re-exported from [`parrot_formdesigner.audio.events.FormComplete`](ref:parrot_formdesigner.audio.events).
+Re-exported from [`parrot_formdesigner.audio.events.FormComplete`](API-Reference-parrot_formdesigner.audio.events).
 
 ## Alias `FormRegistry`
 
-Re-exported from [`parrot_formdesigner.services.registry.FormRegistry`](ref:parrot_formdesigner.services.registry).
+Re-exported from [`parrot_formdesigner.services.registry.FormRegistry`](API-Reference-parrot_formdesigner.services.registry).
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSubmissionStorage`
 
-Re-exported from [`parrot_formdesigner.services.submissions.FormSubmissionStorage`](ref:parrot_formdesigner.services.submissions).
+Re-exported from [`parrot_formdesigner.services.submissions.FormSubmissionStorage`](API-Reference-parrot_formdesigner.services.submissions).
 
 ## Alias `FormValidator`
 
-Re-exported from [`parrot_formdesigner.services.validators.FormValidator`](ref:parrot_formdesigner.services.validators).
+Re-exported from [`parrot_formdesigner.services.validators.FormValidator`](API-Reference-parrot_formdesigner.services.validators).
 
 ## Alias `IOFailed`
 
-Re-exported from [`parrot_formdesigner.audio.events.IOFailed`](ref:parrot_formdesigner.audio.events).
+Re-exported from [`parrot_formdesigner.audio.events.IOFailed`](API-Reference-parrot_formdesigner.audio.events).
 
 ## Alias `ImplausibleSubmission`
 
-Re-exported from [`parrot_formdesigner.services.submission_pipeline.ImplausibleSubmission`](ref:parrot_formdesigner.services.submission_pipeline).
+Re-exported from [`parrot_formdesigner.services.submission_pipeline.ImplausibleSubmission`](API-Reference-parrot_formdesigner.services.submission_pipeline).
 
 ## Alias `InboundEvent`
 
-Re-exported from [`parrot_formdesigner.audio.events.InboundEvent`](ref:parrot_formdesigner.audio.events).
+Re-exported from [`parrot_formdesigner.audio.events.InboundEvent`](API-Reference-parrot_formdesigner.audio.events).
 
 ## Alias `LLMValidationConfig`
 
-Re-exported from [`parrot_formdesigner.core.llm_validation.LLMValidationConfig`](ref:parrot_formdesigner.core.llm_validation).
+Re-exported from [`parrot_formdesigner.core.llm_validation.LLMValidationConfig`](API-Reference-parrot_formdesigner.core.llm_validation).
 
 ## Alias `LLMValueRefiner`
 
-Re-exported from [`parrot_formdesigner.audio.value_refiner.LLMValueRefiner`](ref:parrot_formdesigner.audio.value_refiner).
+Re-exported from [`parrot_formdesigner.audio.value_refiner.LLMValueRefiner`](API-Reference-parrot_formdesigner.audio.value_refiner).
 
 ## Alias `Narrator`
 
-Re-exported from [`parrot_formdesigner.audio.narration.engine.Narrator`](ref:parrot_formdesigner.audio.narration.engine).
+Re-exported from [`parrot_formdesigner.audio.narration.engine.Narrator`](API-Reference-parrot_formdesigner.audio.narration.engine).
 
 ## Alias `Outbound`
 
-Re-exported from [`parrot_formdesigner.audio.events.Outbound`](ref:parrot_formdesigner.audio.events).
+Re-exported from [`parrot_formdesigner.audio.events.Outbound`](API-Reference-parrot_formdesigner.audio.events).
 
 ## Alias `Phase`
 
-Re-exported from [`parrot_formdesigner.audio.models.Phase`](ref:parrot_formdesigner.audio.models).
+Re-exported from [`parrot_formdesigner.audio.models.Phase`](API-Reference-parrot_formdesigner.audio.models).
 
 ## Alias `PlanReady`
 
-Re-exported from [`parrot_formdesigner.audio.events.PlanReady`](ref:parrot_formdesigner.audio.events).
+Re-exported from [`parrot_formdesigner.audio.events.PlanReady`](API-Reference-parrot_formdesigner.audio.events).
 
 ## Alias `PlausibilityBlocked`
 
-Re-exported from [`parrot_formdesigner.services.plausibility.PlausibilityBlocked`](ref:parrot_formdesigner.services.plausibility).
+Re-exported from [`parrot_formdesigner.services.plausibility.PlausibilityBlocked`](API-Reference-parrot_formdesigner.services.plausibility).
 
 ## Alias `PlausibilityDone`
 
-Re-exported from [`parrot_formdesigner.audio.events.PlausibilityDone`](ref:parrot_formdesigner.audio.events).
+Re-exported from [`parrot_formdesigner.audio.events.PlausibilityDone`](API-Reference-parrot_formdesigner.audio.events).
 
 ## Alias `PlausibilityReport`
 
-Re-exported from [`parrot_formdesigner.core.llm_validation.PlausibilityReport`](ref:parrot_formdesigner.core.llm_validation).
+Re-exported from [`parrot_formdesigner.core.llm_validation.PlausibilityReport`](API-Reference-parrot_formdesigner.core.llm_validation).
 
 ## Alias `Question`
 
-Re-exported from [`parrot_formdesigner.audio.events.Question`](ref:parrot_formdesigner.audio.events).
+Re-exported from [`parrot_formdesigner.audio.events.Question`](API-Reference-parrot_formdesigner.audio.events).
 
 ## Alias `RefineValue`
 
-Re-exported from [`parrot_formdesigner.audio.events.RefineValue`](ref:parrot_formdesigner.audio.events).
+Re-exported from [`parrot_formdesigner.audio.events.RefineValue`](API-Reference-parrot_formdesigner.audio.events).
 
 ## Alias `Replan`
 
-Re-exported from [`parrot_formdesigner.audio.events.Replan`](ref:parrot_formdesigner.audio.events).
+Re-exported from [`parrot_formdesigner.audio.events.Replan`](API-Reference-parrot_formdesigner.audio.events).
 
 ## Alias `ResumeUnavailable`
 
-Re-exported from [`parrot_formdesigner.audio.session_store.ResumeUnavailable`](ref:parrot_formdesigner.audio.session_store).
+Re-exported from [`parrot_formdesigner.audio.session_store.ResumeUnavailable`](API-Reference-parrot_formdesigner.audio.session_store).
 
 ## Alias `RunPlausibility`
 
-Re-exported from [`parrot_formdesigner.audio.events.RunPlausibility`](ref:parrot_formdesigner.audio.events).
+Re-exported from [`parrot_formdesigner.audio.events.RunPlausibility`](API-Reference-parrot_formdesigner.audio.events).
 
 ## Alias `SaveSnapshot`
 
-Re-exported from [`parrot_formdesigner.audio.events.SaveSnapshot`](ref:parrot_formdesigner.audio.events).
+Re-exported from [`parrot_formdesigner.audio.events.SaveSnapshot`](API-Reference-parrot_formdesigner.audio.events).
 
 ## Alias `SessionEnded`
 
-Re-exported from [`parrot_formdesigner.audio.events.SessionEnded`](ref:parrot_formdesigner.audio.events).
+Re-exported from [`parrot_formdesigner.audio.events.SessionEnded`](API-Reference-parrot_formdesigner.audio.events).
 
 ## Alias `SnapshotConflict`
 
-Re-exported from [`parrot_formdesigner.audio.session_store.SnapshotConflict`](ref:parrot_formdesigner.audio.session_store).
+Re-exported from [`parrot_formdesigner.audio.session_store.SnapshotConflict`](API-Reference-parrot_formdesigner.audio.session_store).
 
 ## Alias `StartSession`
 
-Re-exported from [`parrot_formdesigner.audio.events.StartSession`](ref:parrot_formdesigner.audio.events).
+Re-exported from [`parrot_formdesigner.audio.events.StartSession`](API-Reference-parrot_formdesigner.audio.events).
 
 ## Alias `StoreBlob`
 
-Re-exported from [`parrot_formdesigner.audio.events.StoreBlob`](ref:parrot_formdesigner.audio.events).
+Re-exported from [`parrot_formdesigner.audio.events.StoreBlob`](API-Reference-parrot_formdesigner.audio.events).
 
 ## Alias `SubmissionPipeline`
 
-Re-exported from [`parrot_formdesigner.services.submission_pipeline.SubmissionPipeline`](ref:parrot_formdesigner.services.submission_pipeline).
+Re-exported from [`parrot_formdesigner.services.submission_pipeline.SubmissionPipeline`](API-Reference-parrot_formdesigner.services.submission_pipeline).
 
 ## Alias `SubmissionRejected`
 
-Re-exported from [`parrot_formdesigner.services.submission_pipeline.SubmissionRejected`](ref:parrot_formdesigner.services.submission_pipeline).
+Re-exported from [`parrot_formdesigner.services.submission_pipeline.SubmissionRejected`](API-Reference-parrot_formdesigner.services.submission_pipeline).
 
 ## Alias `Submit`
 
-Re-exported from [`parrot_formdesigner.audio.events.Submit`](ref:parrot_formdesigner.audio.events).
+Re-exported from [`parrot_formdesigner.audio.events.Submit`](API-Reference-parrot_formdesigner.audio.events).
 
 ## Alias `SubmitDone`
 
-Re-exported from [`parrot_formdesigner.audio.events.SubmitDone`](ref:parrot_formdesigner.audio.events).
+Re-exported from [`parrot_formdesigner.audio.events.SubmitDone`](API-Reference-parrot_formdesigner.audio.events).
 
 ## Alias `Synthesize`
 
-Re-exported from [`parrot_formdesigner.audio.events.Synthesize`](ref:parrot_formdesigner.audio.events).
+Re-exported from [`parrot_formdesigner.audio.events.Synthesize`](API-Reference-parrot_formdesigner.audio.events).
 
 ## Attribute `TTS_UNAVAILABLE_COOLDOWN_S`
 
 ## Alias `Transcribe`
 
-Re-exported from [`parrot_formdesigner.audio.events.Transcribe`](ref:parrot_formdesigner.audio.events).
+Re-exported from [`parrot_formdesigner.audio.events.Transcribe`](API-Reference-parrot_formdesigner.audio.events).
 
 ## Alias `TranscriptReady`
 
-Re-exported from [`parrot_formdesigner.audio.events.TranscriptReady`](ref:parrot_formdesigner.audio.events).
+Re-exported from [`parrot_formdesigner.audio.events.TranscriptReady`](API-Reference-parrot_formdesigner.audio.events).
 
 ## Alias `UnknownMessageType`
 
-Re-exported from [`parrot_formdesigner.audio.events.UnknownMessageType`](ref:parrot_formdesigner.audio.events).
+Re-exported from [`parrot_formdesigner.audio.events.UnknownMessageType`](API-Reference-parrot_formdesigner.audio.events).
 
 ## Alias `ValidationFailed`
 
-Re-exported from [`parrot_formdesigner.services.submission_pipeline.ValidationFailed`](ref:parrot_formdesigner.services.submission_pipeline).
+Re-exported from [`parrot_formdesigner.services.submission_pipeline.ValidationFailed`](API-Reference-parrot_formdesigner.services.submission_pipeline).
 
 ## Alias `ValueRefined`
 
-Re-exported from [`parrot_formdesigner.audio.events.ValueRefined`](ref:parrot_formdesigner.audio.events).
+Re-exported from [`parrot_formdesigner.audio.events.ValueRefined`](API-Reference-parrot_formdesigner.audio.events).
 
 ## Alias `ValueRefiner`
 
-Re-exported from [`parrot_formdesigner.audio.value_refiner.ValueRefiner`](ref:parrot_formdesigner.audio.value_refiner).
+Re-exported from [`parrot_formdesigner.audio.value_refiner.ValueRefiner`](API-Reference-parrot_formdesigner.audio.value_refiner).
 
 ## Alias `VoiceMode`
 
-Re-exported from [`parrot_formdesigner.audio.models.VoiceMode`](ref:parrot_formdesigner.audio.models).
+Re-exported from [`parrot_formdesigner.audio.models.VoiceMode`](API-Reference-parrot_formdesigner.audio.models).
 
 ## Alias `delete_recording`
 
-Re-exported from [`parrot_formdesigner.audio.recordings.delete_recording`](ref:parrot_formdesigner.audio.recordings).
+Re-exported from [`parrot_formdesigner.audio.recordings.delete_recording`](API-Reference-parrot_formdesigner.audio.recordings).
 
 ## Alias `is_io_request`
 
-Re-exported from [`parrot_formdesigner.audio.events.is_io_request`](ref:parrot_formdesigner.audio.events).
+Re-exported from [`parrot_formdesigner.audio.events.is_io_request`](API-Reference-parrot_formdesigner.audio.events).
 
 ## Alias `load_lexicon`
 
-Re-exported from [`parrot_formdesigner.audio.narration.lexicon.load_lexicon`](ref:parrot_formdesigner.audio.narration.lexicon).
+Re-exported from [`parrot_formdesigner.audio.narration.lexicon.load_lexicon`](API-Reference-parrot_formdesigner.audio.narration.lexicon).
 
 ## Attribute `logger`
 
 ## Alias `parse_inbound`
 
-Re-exported from [`parrot_formdesigner.audio.events.parse_inbound`](ref:parrot_formdesigner.audio.events).
+Re-exported from [`parrot_formdesigner.audio.events.parse_inbound`](API-Reference-parrot_formdesigner.audio.events).
 
 ## Alias `resolve_voice_config`
 
-Re-exported from [`parrot_formdesigner.core.voice.resolve_voice_config`](ref:parrot_formdesigner.core.voice).
+Re-exported from [`parrot_formdesigner.core.voice.resolve_voice_config`](API-Reference-parrot_formdesigner.core.voice).
 
 ## Alias `store_recording`
 
-Re-exported from [`parrot_formdesigner.audio.recordings.store_recording`](ref:parrot_formdesigner.audio.recordings).
+Re-exported from [`parrot_formdesigner.audio.recordings.store_recording`](API-Reference-parrot_formdesigner.audio.recordings).
 
 ## Alias `synthesize_with_fallback`
 
-Re-exported from [`parrot_formdesigner.renderers.audio.synthesize_with_fallback`](ref:parrot_formdesigner.renderers.audio).
+Re-exported from [`parrot_formdesigner.renderers.audio.synthesize_with_fallback`](API-Reference-parrot_formdesigner.renderers.audio).
 
 ## Alias `unwrap_voice`
 
-Re-exported from [`parrot_formdesigner.core.voice_answer.unwrap_voice`](ref:parrot_formdesigner.core.voice_answer).
+Re-exported from [`parrot_formdesigner.core.voice_answer.unwrap_voice`](API-Reference-parrot_formdesigner.core.voice_answer).
 
 ## Alias `wire_report`
 
-Re-exported from [`parrot_formdesigner.core.llm_validation.wire_report`](ref:parrot_formdesigner.core.llm_validation).
+Re-exported from [`parrot_formdesigner.core.llm_validation.wire_report`](API-Reference-parrot_formdesigner.core.llm_validation).

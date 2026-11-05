@@ -1,6 +1,6 @@
 # parrot.bots.flows.core.checkpoint.store.redis
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/flows/core/checkpoint/store/redis.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/flows/core/checkpoint/store/redis.py)
 
 RedisCheckpointStore — ephemeral tier (FEAT-399, TASK-2049).
 
@@ -21,27 +21,27 @@ ormsgpack bytes directly would raise ``UnicodeDecodeError`` on read.
 
 ## Alias `CheckpointStore`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.store.base.CheckpointStore`](ref:parrot.bots.flows.core.checkpoint.store.base).
+Re-exported from [`parrot.bots.flows.core.checkpoint.store.base.CheckpointStore`](API-Reference-parrot.bots.flows.core.checkpoint.store.base).
 
 ## Alias `FLOW_CHECKPOINT_HISTORY`
 
-Re-exported from [`parrot.conf.FLOW_CHECKPOINT_HISTORY`](ref:parrot.conf).
+Re-exported from [`parrot.conf.FLOW_CHECKPOINT_HISTORY`](API-Reference-parrot.conf).
 
 ## Alias `FLOW_CHECKPOINT_REDIS_TTL`
 
-Re-exported from [`parrot.conf.FLOW_CHECKPOINT_REDIS_TTL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.FLOW_CHECKPOINT_REDIS_TTL`](API-Reference-parrot.conf).
 
 ## Alias `FlowCheckpoint`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.model.FlowCheckpoint`](ref:parrot.bots.flows.core.checkpoint.model).
+Re-exported from [`parrot.bots.flows.core.checkpoint.model.FlowCheckpoint`](API-Reference-parrot.bots.flows.core.checkpoint.model).
 
 ## Alias `FlowStateSerializer`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.serializer.FlowStateSerializer`](ref:parrot.bots.flows.core.checkpoint.serializer).
+Re-exported from [`parrot.bots.flows.core.checkpoint.serializer.FlowStateSerializer`](API-Reference-parrot.bots.flows.core.checkpoint.serializer).
 
 ## Alias `REDIS_URL`
 
-Re-exported from [`parrot.conf.REDIS_URL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.REDIS_URL`](API-Reference-parrot.conf).
 
 ## Class `RedisCheckpointStore`
 

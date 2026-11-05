@@ -1,6 +1,6 @@
 # parrot.handlers.agent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/agent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/agent.py)
 
 AgentTalk - HTTP Handler for Agent Conversations
 =================================================
@@ -9,15 +9,15 @@ with support for multiple output modes and MCP server integration.
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.responses.AIMessage`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AIMessage`](API-Reference-parrot.models.responses).
 
 ## Alias `AbstractBot`
 
-Re-exported from [`parrot.bots.abstract.AbstractBot`](ref:parrot.bots.abstract).
+Re-exported from [`parrot.bots.abstract.AbstractBot`](API-Reference-parrot.bots.abstract).
 
 ## Alias `AgentResponse`
 
-Re-exported from [`parrot.models.responses.AgentResponse`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AgentResponse`](API-Reference-parrot.models.responses).
 
 ## Class `AgentTalk`
 
@@ -152,43 +152,43 @@ Returns information about the AgentTalk endpoint.
 
 ## Alias `AuthRequiredEnvelope`
 
-Re-exported from [`parrot.auth.oauth2.models.AuthRequiredEnvelope`](ref:parrot.auth.oauth2.models).
+Re-exported from [`parrot.auth.oauth2.models.AuthRequiredEnvelope`](API-Reference-parrot.auth.oauth2.models).
 
 ## Alias `AuthRequiredPayload`
 
-Re-exported from [`parrot.auth.credentials.AuthRequiredPayload`](ref:parrot.auth.credentials).
+Re-exported from [`parrot.auth.credentials.AuthRequiredPayload`](API-Reference-parrot.auth.credentials).
 
 ## Alias `AuthorizationRequired`
 
-Re-exported from [`parrot.auth.exceptions.AuthorizationRequired`](ref:parrot.auth.exceptions).
+Re-exported from [`parrot.auth.exceptions.AuthorizationRequired`](API-Reference-parrot.auth.exceptions).
 
 ## Alias `BotManager`
 
-Re-exported from [`parrot.manager.BotManager`](ref:parrot.manager).
+Re-exported from [`parrot.manager.BotManager`](API-Reference-parrot.manager).
 
 ## Alias `CredentialRequired`
 
-Re-exported from [`parrot.auth.credentials.CredentialRequired`](ref:parrot.auth.credentials).
+Re-exported from [`parrot.auth.credentials.CredentialRequired`](API-Reference-parrot.auth.credentials).
 
 ## Alias `DocumentDb`
 
-Re-exported from [`parrot.interfaces.documentdb.DocumentDb`](ref:parrot.interfaces.documentdb).
+Re-exported from [`parrot.interfaces.documentdb.DocumentDb`](API-Reference-parrot.interfaces.documentdb).
 
 ## Alias `HumanInteractionInterrupt`
 
-Re-exported from [`parrot.core.exceptions.HumanInteractionInterrupt`](ref:parrot.core.exceptions).
+Re-exported from [`parrot.core.exceptions.HumanInteractionInterrupt`](API-Reference-parrot.core.exceptions).
 
 ## Alias `MCPServerConfig`
 
-Re-exported from [`parrot.mcp.integration.MCPServerConfig`](ref:parrot.mcp.integration).
+Re-exported from [`parrot.mcp.integration.MCPServerConfig`](API-Reference-parrot.mcp.integration).
 
 ## Alias `OutputFormatter`
 
-Re-exported from [`parrot.outputs.OutputFormatter`](ref:parrot.outputs).
+Re-exported from [`parrot.outputs.OutputFormatter`](API-Reference-parrot.outputs).
 
 ## Alias `OutputMode`
 
-Re-exported from [`parrot.outputs.OutputMode`](ref:parrot.outputs).
+Re-exported from [`parrot.outputs.OutputMode`](API-Reference-parrot.outputs).
 
 ## Class `PausedEnvelope`
 
@@ -216,64 +216,64 @@ Fields:
 
 ## Alias `RedisConversation`
 
-Re-exported from [`parrot.memory.RedisConversation`](ref:parrot.memory).
+Re-exported from [`parrot.memory.RedisConversation`](API-Reference-parrot.memory).
 
 ## Alias `ToolManager`
 
-Re-exported from [`parrot.tools.manager.ToolManager`](ref:parrot.tools.manager).
+Re-exported from [`parrot.tools.manager.ToolManager`](API-Reference-parrot.tools.manager).
 
 ## Alias `ToolkitConfigService`
 
-Re-exported from [`parrot.handlers.toolkit_persistence.ToolkitConfigService`](ref:parrot.handlers.toolkit_persistence).
+Re-exported from [`parrot.handlers.toolkit_persistence.ToolkitConfigService`](API-Reference-parrot.handlers.toolkit_persistence).
 
 ## Alias `UserObjectsHandler`
 
-Re-exported from [`parrot.handlers.user_objects.UserObjectsHandler`](ref:parrot.handlers.user_objects).
+Re-exported from [`parrot.handlers.user_objects.UserObjectsHandler`](API-Reference-parrot.handlers.user_objects).
 
 ## Alias `WebSearchAgent`
 
-Re-exported from [`parrot.bots.search.WebSearchAgent`](ref:parrot.bots.search).
+Re-exported from [`parrot.bots.search.WebSearchAgent`](API-Reference-parrot.bots.search).
 
 ## Alias `agent_tooling_ref`
 
-Re-exported from [`parrot.tools.spec.agent_tooling_ref`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.agent_tooling_ref`](API-Reference-parrot.tools.spec).
 
 ## Alias `collect_auth_requirements`
 
-Re-exported from [`parrot.auth.pending.collect_auth_requirements`](ref:parrot.auth.pending).
+Re-exported from [`parrot.auth.pending.collect_auth_requirements`](API-Reference-parrot.auth.pending).
 
 ## Alias `current_turn_tracker`
 
-Re-exported from [`parrot.auth.retry_safety.current_turn_tracker`](ref:parrot.auth.retry_safety).
+Re-exported from [`parrot.auth.retry_safety.current_turn_tracker`](API-Reference-parrot.auth.retry_safety).
 
 ## Alias `get_toolkit_owner`
 
-Re-exported from [`parrot.tools.manager.get_toolkit_owner`](ref:parrot.tools.manager).
+Re-exported from [`parrot.tools.manager.get_toolkit_owner`](API-Reference-parrot.tools.manager).
 
 ## Alias `hydrate_params`
 
-Re-exported from [`parrot.tools.spec.hydrate_params`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.hydrate_params`](API-Reference-parrot.tools.spec).
 
 ## Alias `reset_current_web_session`
 
-Re-exported from [`parrot.handlers.web_hitl.reset_current_web_session`](ref:parrot.handlers.web_hitl).
+Re-exported from [`parrot.handlers.web_hitl.reset_current_web_session`](API-Reference-parrot.handlers.web_hitl).
 
 ## Alias `resolve_request_tenant`
 
-Re-exported from [`parrot.handlers.scope.resolve_request_tenant`](ref:parrot.handlers.scope).
+Re-exported from [`parrot.handlers.scope.resolve_request_tenant`](API-Reference-parrot.handlers.scope).
 
 ## Alias `resolve_user_id`
 
-Re-exported from [`parrot.auth.session_identity.resolve_user_id`](ref:parrot.auth.session_identity).
+Re-exported from [`parrot.auth.session_identity.resolve_user_id`](API-Reference-parrot.auth.session_identity).
 
 ## Alias `retrieve_vault_credential`
 
-Re-exported from [`parrot.security.vault_utils.retrieve_vault_credential`](ref:parrot.security.vault_utils).
+Re-exported from [`parrot.security.vault_utils.retrieve_vault_credential`](API-Reference-parrot.security.vault_utils).
 
 ## Alias `set_current_web_session`
 
-Re-exported from [`parrot.handlers.web_hitl.set_current_web_session`](ref:parrot.handlers.web_hitl).
+Re-exported from [`parrot.handlers.web_hitl.set_current_web_session`](API-Reference-parrot.handlers.web_hitl).
 
 ## Alias `track_turn`
 
-Re-exported from [`parrot.auth.retry_safety.track_turn`](ref:parrot.auth.retry_safety).
+Re-exported from [`parrot.auth.retry_safety.track_turn`](API-Reference-parrot.auth.retry_safety).

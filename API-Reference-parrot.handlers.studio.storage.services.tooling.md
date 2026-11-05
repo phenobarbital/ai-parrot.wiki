@@ -1,36 +1,36 @@
 # parrot.handlers.studio.storage.services.tooling
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/storage/services/tooling.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/storage/services/tooling.py)
 
 StudioToolingService (spec §2.5): FEAT-593 validation + secret split, persisted to ai_agent_tooling.
 
 ## Alias `AgentMCPServerSpec`
 
-Re-exported from [`parrot.tools.spec.AgentMCPServerSpec`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.AgentMCPServerSpec`](API-Reference-parrot.tools.spec).
 
 ## Alias `NormalizedTooling`
 
-Re-exported from [`parrot.tools.spec.NormalizedTooling`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.NormalizedTooling`](API-Reference-parrot.tools.spec).
 
 ## Alias `StudioAgentRecord`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioAgentRecord`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioAgentRecord`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioPartition`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioPartition`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioPartition`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioRepositories`
 
-Re-exported from [`parrot.handlers.studio.storage.repositories.StudioRepositories`](ref:parrot.handlers.studio.storage.repositories).
+Re-exported from [`parrot.handlers.studio.storage.repositories.StudioRepositories`](API-Reference-parrot.handlers.studio.storage.repositories).
 
 ## Alias `StudioToolingGate`
 
-Re-exported from [`parrot.handlers.studio.storage.services._common.StudioToolingGate`](ref:parrot.handlers.studio.storage.services._common).
+Re-exported from [`parrot.handlers.studio.storage.services._common.StudioToolingGate`](API-Reference-parrot.handlers.studio.storage.services._common).
 
 ## Alias `StudioToolingRecord`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioToolingRecord`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioToolingRecord`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Class `StudioToolingService`
 
@@ -138,19 +138,19 @@ Fields:
 
 ## Alias `StudioWriteGuard`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioWriteGuard`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioWriteGuard`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `ToolkitSpec`
 
-Re-exported from [`parrot.tools.spec.ToolkitSpec`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.ToolkitSpec`](API-Reference-parrot.tools.spec).
 
 ## Alias `delete_vault_credential`
 
-Re-exported from [`parrot.security.vault_utils.delete_vault_credential`](ref:parrot.security.vault_utils).
+Re-exported from [`parrot.security.vault_utils.delete_vault_credential`](API-Reference-parrot.security.vault_utils).
 
 ## Alias `flush_vault_writes`
 
-Re-exported from [`parrot.handlers.studio.tooling_store.flush_vault_writes`](ref:parrot.handlers.studio.tooling_store).
+Re-exported from [`parrot.handlers.studio.tooling_store.flush_vault_writes`](API-Reference-parrot.handlers.studio.tooling_store).
 
 ## Attribute `logger`
 
@@ -168,23 +168,23 @@ Returns: `StudioToolingRecord`
 
 ## Alias `normalized_tooling_for`
 
-Re-exported from [`parrot.handlers.studio.storage.services._common.normalized_tooling_for`](ref:parrot.handlers.studio.storage.services._common).
+Re-exported from [`parrot.handlers.studio.storage.services._common.normalized_tooling_for`](API-Reference-parrot.handlers.studio.storage.services._common).
 
 ## Alias `reject_server_managed`
 
-Re-exported from [`parrot.handlers.studio.tooling_store.reject_server_managed`](ref:parrot.handlers.studio.tooling_store).
+Re-exported from [`parrot.handlers.studio.tooling_store.reject_server_managed`](API-Reference-parrot.handlers.studio.tooling_store).
 
 ## Alias `split_mcp_secrets`
 
-Re-exported from [`parrot.handlers.studio.tooling_store.split_mcp_secrets`](ref:parrot.handlers.studio.tooling_store).
+Re-exported from [`parrot.handlers.studio.tooling_store.split_mcp_secrets`](API-Reference-parrot.handlers.studio.tooling_store).
 
 ## Alias `split_toolkit_secrets`
 
-Re-exported from [`parrot.handlers.studio.tooling_store.split_toolkit_secrets`](ref:parrot.handlers.studio.tooling_store).
+Re-exported from [`parrot.handlers.studio.tooling_store.split_toolkit_secrets`](API-Reference-parrot.handlers.studio.tooling_store).
 
 ## Alias `studio_transaction`
 
-Re-exported from [`parrot.handlers.studio.storage.repositories.studio_transaction`](ref:parrot.handlers.studio.storage.repositories).
+Re-exported from [`parrot.handlers.studio.storage.repositories.studio_transaction`](API-Reference-parrot.handlers.studio.storage.repositories).
 
 ## Function `toolkit_row`
 
@@ -200,12 +200,12 @@ Returns: `StudioToolingRecord`
 
 ## Alias `toolkit_schema_for`
 
-Re-exported from [`parrot.handlers.studio.tooling_store.toolkit_schema_for`](ref:parrot.handlers.studio.tooling_store).
+Re-exported from [`parrot.handlers.studio.tooling_store.toolkit_schema_for`](API-Reference-parrot.handlers.studio.tooling_store).
 
 ## Alias `toolkit_vault_name`
 
-Re-exported from [`parrot.tools.spec.toolkit_vault_name`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.toolkit_vault_name`](API-Reference-parrot.tools.spec).
 
 ## Alias `validate_toolkit_params`
 
-Re-exported from [`parrot.handlers.studio.tooling_store.validate_toolkit_params`](ref:parrot.handlers.studio.tooling_store).
+Re-exported from [`parrot.handlers.studio.tooling_store.validate_toolkit_params`](API-Reference-parrot.handlers.studio.tooling_store).

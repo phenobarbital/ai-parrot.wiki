@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.types.endcap_no_shelves_promotional
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/types/endcap_no_shelves_promotional.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/types/endcap_no_shelves_promotional.py)
 
 EndcapNoShelvesPromotional on the shared planogram cycle (FEAT-612).
 
@@ -10,19 +10,19 @@ current orchestrator.
 
 ## Alias `AbstractPlanogramType`
 
-Re-exported from [`parrot_pipelines.planogram.types.abstract.AbstractPlanogramType`](ref:parrot_pipelines.planogram.types.abstract).
+Re-exported from [`parrot_pipelines.planogram.types.abstract.AbstractPlanogramType`](API-Reference-parrot_pipelines.planogram.types.abstract).
 
 ## Alias `AnchorRule`
 
-Re-exported from [`parrot_pipelines.planogram.perception.slots.AnchorRule`](ref:parrot_pipelines.planogram.perception.slots).
+Re-exported from [`parrot_pipelines.planogram.perception.slots.AnchorRule`](API-Reference-parrot_pipelines.planogram.perception.slots).
 
 ## Alias `ComparisonResult`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.ComparisonResult`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.ComparisonResult`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `CycleContext`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.CycleContext`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.CycleContext`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Class `EndcapNoShelvesPromotional`
 
@@ -88,36 +88,36 @@ Returns: `ComparisonResult`
 
 ## Alias `IdentificationResult`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.IdentificationResult`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.IdentificationResult`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `IdentifyStrategy`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.IdentifyStrategy`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.IdentifyStrategy`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `LayoutProfile`
 
-Re-exported from [`parrot_pipelines.planogram.layout.LayoutProfile`](ref:parrot_pipelines.planogram.layout).
+Re-exported from [`parrot_pipelines.planogram.layout.LayoutProfile`](API-Reference-parrot_pipelines.planogram.layout).
 
 ## Alias `PerceptionResult`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.PerceptionResult`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.PerceptionResult`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `ShapeKind`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.ShapeKind`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.ShapeKind`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `ShapeProfile`
 
-Re-exported from [`parrot_pipelines.planogram.perception.profiles.ShapeProfile`](ref:parrot_pipelines.planogram.perception.profiles).
+Re-exported from [`parrot_pipelines.planogram.perception.profiles.ShapeProfile`](API-Reference-parrot_pipelines.planogram.perception.profiles).
 
 ## Alias `compare_observations`
 
-Re-exported from [`parrot_pipelines.planogram.stages.compare.compare_observations`](ref:parrot_pipelines.planogram.stages.compare).
+Re-exported from [`parrot_pipelines.planogram.stages.compare.compare_observations`](API-Reference-parrot_pipelines.planogram.stages.compare).
 
 ## Alias `identify_image`
 
-Re-exported from [`parrot_pipelines.planogram.stages.identify.identify_image`](ref:parrot_pipelines.planogram.stages.identify).
+Re-exported from [`parrot_pipelines.planogram.stages.identify.identify_image`](API-Reference-parrot_pipelines.planogram.stages.identify).
 
 ## Alias `perceive_image`
 
-Re-exported from [`parrot_pipelines.planogram.stages.perceive.perceive_image`](ref:parrot_pipelines.planogram.stages.perceive).
+Re-exported from [`parrot_pipelines.planogram.stages.perceive.perceive_image`](API-Reference-parrot_pipelines.planogram.stages.perceive).

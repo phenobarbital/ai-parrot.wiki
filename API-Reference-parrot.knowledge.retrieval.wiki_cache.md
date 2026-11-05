@@ -1,6 +1,6 @@
 # parrot.knowledge.retrieval.wiki_cache
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/retrieval/wiki_cache.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/retrieval/wiki_cache.py)
 
 `WikiSection`/`WikiPage` — the L1 synthesis cache (spec §6).
 
@@ -20,7 +20,7 @@ this module does not import from `parrot.knowledge.wiki`.
 
 ## Alias `DigestScope`
 
-Re-exported from [`parrot.knowledge.retrieval.digest.DigestScope`](ref:parrot.knowledge.retrieval.digest).
+Re-exported from [`parrot.knowledge.retrieval.digest.DigestScope`](API-Reference-parrot.knowledge.retrieval.digest).
 
 ## Class `GeneratorInfo`
 
@@ -35,11 +35,11 @@ Fields:
 
 ## Alias `NodeRef`
 
-Re-exported from [`parrot.knowledge.retrieval.models.NodeRef`](ref:parrot.knowledge.retrieval.models).
+Re-exported from [`parrot.knowledge.retrieval.models.NodeRef`](API-Reference-parrot.knowledge.retrieval.models).
 
 ## Alias `SectionKind`
 
-Re-exported from [`parrot.knowledge.retrieval.sections.SectionKind`](ref:parrot.knowledge.retrieval.sections).
+Re-exported from [`parrot.knowledge.retrieval.sections.SectionKind`](API-Reference-parrot.knowledge.retrieval.sections).
 
 ## Class `ServingDecision`
 

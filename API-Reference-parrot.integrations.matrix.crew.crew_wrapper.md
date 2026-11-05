@@ -1,6 +1,6 @@
 # parrot.integrations.matrix.crew.crew_wrapper
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/crew_wrapper.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/crew_wrapper.py)
 
 Per-agent message handler for the Matrix multi-agent crew.
 
@@ -10,15 +10,15 @@ streaming / chunking), and coordinator status notifications.
 
 ## Alias `MatrixAppService`
 
-Re-exported from [`parrot.integrations.matrix.appservice.MatrixAppService`](ref:parrot.integrations.matrix.appservice).
+Re-exported from [`parrot.integrations.matrix.appservice.MatrixAppService`](API-Reference-parrot.integrations.matrix.appservice).
 
 ## Alias `MatrixCoordinator`
 
-Re-exported from [`parrot.integrations.matrix.crew.coordinator.MatrixCoordinator`](ref:parrot.integrations.matrix.crew.coordinator).
+Re-exported from [`parrot.integrations.matrix.crew.coordinator.MatrixCoordinator`](API-Reference-parrot.integrations.matrix.crew.coordinator).
 
 ## Alias `MatrixCrewAgentEntry`
 
-Re-exported from [`parrot.integrations.matrix.crew.config.MatrixCrewAgentEntry`](ref:parrot.integrations.matrix.crew.config).
+Re-exported from [`parrot.integrations.matrix.crew.config.MatrixCrewAgentEntry`](API-Reference-parrot.integrations.matrix.crew.config).
 
 ## Class `MatrixCrewAgentWrapper`
 
@@ -76,20 +76,20 @@ timeout is reported as a ``success=False`` result.
 
 ## Alias `MatrixCrewRegistry`
 
-Re-exported from [`parrot.integrations.matrix.crew.registry.MatrixCrewRegistry`](ref:parrot.integrations.matrix.crew.registry).
+Re-exported from [`parrot.integrations.matrix.crew.registry.MatrixCrewRegistry`](API-Reference-parrot.integrations.matrix.crew.registry).
 
 ## Alias `ParrotEventType`
 
-Re-exported from [`parrot.integrations.matrix.events.ParrotEventType`](ref:parrot.integrations.matrix.events).
+Re-exported from [`parrot.integrations.matrix.events.ParrotEventType`](API-Reference-parrot.integrations.matrix.events).
 
 ## Alias `ResultEventContent`
 
-Re-exported from [`parrot.integrations.matrix.events.ResultEventContent`](ref:parrot.integrations.matrix.events).
+Re-exported from [`parrot.integrations.matrix.events.ResultEventContent`](API-Reference-parrot.integrations.matrix.events).
 
 ## Alias `TaskEventContent`
 
-Re-exported from [`parrot.integrations.matrix.events.TaskEventContent`](ref:parrot.integrations.matrix.events).
+Re-exported from [`parrot.integrations.matrix.events.TaskEventContent`](API-Reference-parrot.integrations.matrix.events).
 
 ## Alias `ctx`
 
-Re-exported from [`parrot.integrations.matrix.crew.context`](ref:parrot.integrations.matrix.crew).
+Re-exported from [`parrot.integrations.matrix.crew.context`](API-Reference-parrot.integrations.matrix.crew).

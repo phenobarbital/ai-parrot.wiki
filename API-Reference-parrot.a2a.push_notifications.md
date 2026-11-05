@@ -1,6 +1,6 @@
 # parrot.a2a.push_notifications
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/a2a/push_notifications.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/a2a/push_notifications.py)
 
 Push notification configuration store for the A2A v1.0 server (FEAT-272).
 
@@ -70,4 +70,4 @@ Returns: `bool`
 
 ## Alias `TaskPushNotificationConfig`
 
-Re-exported from [`parrot.a2a.models.TaskPushNotificationConfig`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.TaskPushNotificationConfig`](API-Reference-parrot.a2a.models).

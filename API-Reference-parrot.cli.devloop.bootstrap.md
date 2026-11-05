@@ -1,6 +1,6 @@
 # parrot.cli.devloop.bootstrap
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/cli/devloop/bootstrap.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/cli/devloop/bootstrap.py)
 
 Embedded runtime bootstrap and preflight for ``parrot devloop``.
 
@@ -152,7 +152,7 @@ Returns: `Tuple[str, str]`
 
 ## Alias `get_console`
 
-Re-exported from [`parrot.cli.console.get_console`](ref:parrot.cli.console).
+Re-exported from [`parrot.cli.console.get_console`](API-Reference-parrot.cli.console).
 
 ## Function `load_headless_brief`
 

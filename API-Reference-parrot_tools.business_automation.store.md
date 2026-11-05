@@ -1,6 +1,6 @@
 # parrot_tools.business_automation.store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/business_automation/store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/business_automation/store.py)
 
 PlanDirectoryStore — loads BusinessOperation/TemplatePlan/ScrapingFlow
 definitions from an external, private plans directory.
@@ -21,7 +21,7 @@ lint), rejects the **whole directory** — never silently skips one file.
 
 ## Alias `BusinessOperation`
 
-Re-exported from [`parrot_tools.business_automation.models.BusinessOperation`](ref:parrot_tools.business_automation.models).
+Re-exported from [`parrot_tools.business_automation.models.BusinessOperation`](API-Reference-parrot_tools.business_automation.models).
 
 ## Class `PlanDirectoryStore`
 
@@ -74,14 +74,14 @@ state is left untouched (see :meth:`load`).
 
 ## Alias `ScrapingFlow`
 
-Re-exported from [`parrot_tools.scraping.ScrapingFlow`](ref:parrot_tools.scraping).
+Re-exported from [`parrot_tools.scraping.ScrapingFlow`](API-Reference-parrot_tools.scraping).
 
 ## Alias `TemplatePlan`
 
-Re-exported from [`parrot_tools.scraping.TemplatePlan`](ref:parrot_tools.scraping).
+Re-exported from [`parrot_tools.scraping.TemplatePlan`](API-Reference-parrot_tools.scraping).
 
 ## Alias `lint_literal_credentials`
 
-Re-exported from [`parrot_tools.scraping.models.lint_literal_credentials`](ref:parrot_tools.scraping.models).
+Re-exported from [`parrot_tools.scraping.models.lint_literal_credentials`](API-Reference-parrot_tools.scraping.models).
 
 ## Attribute `logger`

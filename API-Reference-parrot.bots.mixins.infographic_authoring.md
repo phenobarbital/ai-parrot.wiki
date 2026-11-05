@@ -1,6 +1,6 @@
 # parrot.bots.mixins.infographic_authoring
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/mixins/infographic_authoring.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/mixins/infographic_authoring.py)
 
 InfographicAuthoringMixin — tier-1 infographic authoring for agents (FEAT-326).
 
@@ -23,15 +23,15 @@ added by TASK-1885.
 
 ## Alias `CreateSurface`
 
-Re-exported from [`parrot.outputs.a2ui.models.CreateSurface`](ref:parrot.outputs.a2ui.models).
+Re-exported from [`parrot.outputs.a2ui.models.CreateSurface`](API-Reference-parrot.outputs.a2ui.models).
 
 ## Alias `DataSourceSpec`
 
-Re-exported from [`parrot.outputs.a2ui.recipes.models.DataSourceSpec`](ref:parrot.outputs.a2ui.recipes.models).
+Re-exported from [`parrot.outputs.a2ui.recipes.models.DataSourceSpec`](API-Reference-parrot.outputs.a2ui.recipes.models).
 
 ## Alias `GapReport`
 
-Re-exported from [`parrot.tools.infographic_sections.GapReport`](ref:parrot.tools.infographic_sections).
+Re-exported from [`parrot.tools.infographic_sections.GapReport`](API-Reference-parrot.tools.infographic_sections).
 
 ## Class `InfographicAuthoringMixin`
 
@@ -184,66 +184,66 @@ nothing is saved.
 
 ## Alias `InfographicRecipe`
 
-Re-exported from [`parrot.outputs.a2ui.recipes.models.InfographicRecipe`](ref:parrot.outputs.a2ui.recipes.models).
+Re-exported from [`parrot.outputs.a2ui.recipes.models.InfographicRecipe`](API-Reference-parrot.outputs.a2ui.recipes.models).
 
 ## Alias `InfographicRenderResult`
 
-Re-exported from [`parrot.tools.infographic_toolkit.InfographicRenderResult`](ref:parrot.tools.infographic_toolkit).
+Re-exported from [`parrot.tools.infographic_toolkit.InfographicRenderResult`](API-Reference-parrot.tools.infographic_toolkit).
 
 ## Alias `InfographicToolkit`
 
-Re-exported from [`parrot.tools.infographic_toolkit.InfographicToolkit`](ref:parrot.tools.infographic_toolkit).
+Re-exported from [`parrot.tools.infographic_toolkit.InfographicToolkit`](API-Reference-parrot.tools.infographic_toolkit).
 
 ## Alias `InfographicValidationError`
 
-Re-exported from [`parrot.tools.infographic_toolkit.InfographicValidationError`](ref:parrot.tools.infographic_toolkit).
+Re-exported from [`parrot.tools.infographic_toolkit.InfographicValidationError`](API-Reference-parrot.tools.infographic_toolkit).
 
 ## Alias `LayoutSpec`
 
-Re-exported from [`parrot.outputs.a2ui.recipes.models.LayoutSpec`](ref:parrot.outputs.a2ui.recipes.models).
+Re-exported from [`parrot.outputs.a2ui.recipes.models.LayoutSpec`](API-Reference-parrot.outputs.a2ui.recipes.models).
 
 ## Alias `ProvenanceDescriptor`
 
-Re-exported from [`parrot.tools.infographic_sections.ProvenanceDescriptor`](ref:parrot.tools.infographic_sections).
+Re-exported from [`parrot.tools.infographic_sections.ProvenanceDescriptor`](API-Reference-parrot.tools.infographic_sections).
 
 ## Alias `RecipeNotFoundError`
 
-Re-exported from [`parrot.outputs.a2ui.recipes.store.RecipeNotFoundError`](ref:parrot.outputs.a2ui.recipes.store).
+Re-exported from [`parrot.outputs.a2ui.recipes.store.RecipeNotFoundError`](API-Reference-parrot.outputs.a2ui.recipes.store).
 
 ## Alias `RenderSpec`
 
-Re-exported from [`parrot.outputs.a2ui.recipes.models.RenderSpec`](ref:parrot.outputs.a2ui.recipes.models).
+Re-exported from [`parrot.outputs.a2ui.recipes.models.RenderSpec`](API-Reference-parrot.outputs.a2ui.recipes.models).
 
 ## Alias `SectionDescriptor`
 
-Re-exported from [`parrot.tools.infographic_sections.SectionDescriptor`](ref:parrot.tools.infographic_sections).
+Re-exported from [`parrot.tools.infographic_sections.SectionDescriptor`](API-Reference-parrot.tools.infographic_sections).
 
 ## Alias `SectionSpec`
 
-Re-exported from [`parrot.tools.infographic_sections.SectionSpec`](ref:parrot.tools.infographic_sections).
+Re-exported from [`parrot.tools.infographic_sections.SectionSpec`](API-Reference-parrot.tools.infographic_sections).
 
 ## Alias `TransformStep`
 
-Re-exported from [`parrot.outputs.a2ui.recipes.models.TransformStep`](ref:parrot.outputs.a2ui.recipes.models).
+Re-exported from [`parrot.outputs.a2ui.recipes.models.TransformStep`](API-Reference-parrot.outputs.a2ui.recipes.models).
 
 ## Alias `TransformerGap`
 
-Re-exported from [`parrot.tools.infographic_sections.TransformerGap`](ref:parrot.tools.infographic_sections).
+Re-exported from [`parrot.tools.infographic_sections.TransformerGap`](API-Reference-parrot.tools.infographic_sections).
 
 ## Alias `build_principal_context`
 
-Re-exported from [`parrot.auth.permission.build_principal_context`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.build_principal_context`](API-Reference-parrot.auth.permission).
 
 ## Alias `has_data_sources`
 
-Re-exported from [`parrot.outputs.a2ui.linked.has_data_sources`](ref:parrot.outputs.a2ui.linked).
+Re-exported from [`parrot.outputs.a2ui.linked.has_data_sources`](API-Reference-parrot.outputs.a2ui.linked).
 
 ## Attribute `logger`
 
 ## Alias `transformer_registry`
 
-Re-exported from [`parrot.outputs.a2ui.recipes.transformers.transformer_registry`](ref:parrot.outputs.a2ui.recipes.transformers).
+Re-exported from [`parrot.outputs.a2ui.recipes.transformers.transformer_registry`](API-Reference-parrot.outputs.a2ui.recipes.transformers).
 
 ## Alias `validate_descriptor_datasets`
 
-Re-exported from [`parrot.tools.infographic_sections.validate_descriptor_datasets`](ref:parrot.tools.infographic_sections).
+Re-exported from [`parrot.tools.infographic_sections.validate_descriptor_datasets`](API-Reference-parrot.tools.infographic_sections).

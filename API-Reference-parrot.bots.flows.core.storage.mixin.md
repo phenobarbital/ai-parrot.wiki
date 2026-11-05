@@ -1,6 +1,6 @@
 # parrot.bots.flows.core.storage.mixin
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/flows/core/storage/mixin.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/flows/core/storage/mixin.py)
 
 Flow Primitives — VectorStoreMixin.
 
@@ -11,7 +11,7 @@ Updated (TASK-976): ``AgentResult`` → ``NodeResult`` from ``flows.core.result`
 
 ## Alias `NodeResult`
 
-Re-exported from [`parrot.bots.flows.core.result.NodeResult`](ref:parrot.bots.flows.core.result).
+Re-exported from [`parrot.bots.flows.core.result.NodeResult`](API-Reference-parrot.bots.flows.core.result).
 
 ## Class `VectorStoreMixin`
 
@@ -51,8 +51,8 @@ Returns: `List[Tuple[str, NodeResult, float]]`
 
 ## Alias `VectorStoreProtocol`
 
-Re-exported from [`parrot.models.crew.VectorStoreProtocol`](ref:parrot.models.crew).
+Re-exported from [`parrot.models.crew.VectorStoreProtocol`](API-Reference-parrot.models.crew).
 
 ## Alias `lazy_import`
 
-Re-exported from [`parrot._imports.lazy_import`](ref:parrot._imports).
+Re-exported from [`parrot._imports.lazy_import`](API-Reference-parrot._imports).

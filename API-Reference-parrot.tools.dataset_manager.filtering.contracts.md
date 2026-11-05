@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.filtering.contracts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/dataset_manager/filtering/contracts.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/dataset_manager/filtering/contracts.py)
 
 Pure Pydantic contracts for common-field filtering (FEAT-225 Module 1).
 

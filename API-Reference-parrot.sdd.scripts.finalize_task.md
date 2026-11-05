@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.finalize_task
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/sdd/scripts/finalize_task.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/scripts/finalize_task.py)
 
 Finalize a verified task deterministically without committing or pushing.
 
@@ -37,7 +37,7 @@ The real git index changed for this task's own paths mid-operation.
 
 ## Alias `EvidenceRef`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.EvidenceRef`](ref:parrot.flows.dev_loop.sdd_coder.optimization_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.EvidenceRef`](API-Reference-parrot.flows.dev_loop.sdd_coder.optimization_models).
 
 ## Class `FinalizeTaskError`
 
@@ -53,7 +53,7 @@ close_task.sh failed, or a postcondition did not hold afterward.
 
 ## Alias `TaskCompletionEvidence`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.TaskCompletionEvidence`](ref:parrot.flows.dev_loop.sdd_coder.optimization_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.TaskCompletionEvidence`](API-Reference-parrot.flows.dev_loop.sdd_coder.optimization_models).
 
 ## Class `TaskEvidenceStaleError`
 
@@ -67,7 +67,7 @@ An active and a completed copy of the same task disagree on content.
 
 ## Alias `check_fidelity`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.check_fidelity`](ref:parrot.flows.dev_loop.sdd_coder.fidelity).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.check_fidelity`](API-Reference-parrot.flows.dev_loop.sdd_coder.fidelity).
 
 ## Function `finalize_task`
 
@@ -103,8 +103,8 @@ Returns: `int`
 
 ## Alias `parse_task_files`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.parse_task_files`](ref:parrot.flows.dev_loop.sdd_coder.fidelity).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.parse_task_files`](API-Reference-parrot.flows.dev_loop.sdd_coder.fidelity).
 
 ## Alias `resolve_durable_root`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.telemetry.resolve_durable_root`](ref:parrot.flows.dev_loop.sdd_coder.telemetry).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.telemetry.resolve_durable_root`](API-Reference-parrot.flows.dev_loop.sdd_coder.telemetry).

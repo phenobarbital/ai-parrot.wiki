@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.graph_store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/graph_store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/ontology/graph_store.py)
 
 ArangoDB wrapper for ontology graph operations.
 
@@ -343,31 +343,31 @@ Returns: `bool` — ``True`` when at least one edge was removed.
 
 ## Alias `DynamicQuery`
 
-Re-exported from [`parrot.knowledge.ontology.contracts.DynamicQuery`](ref:parrot.knowledge.ontology.contracts).
+Re-exported from [`parrot.knowledge.ontology.contracts.DynamicQuery`](API-Reference-parrot.knowledge.ontology.contracts).
 
 ## Alias `GraphDocumentStore`
 
-Re-exported from [`parrot.knowledge.ontology.contracts.GraphDocumentStore`](ref:parrot.knowledge.ontology.contracts).
+Re-exported from [`parrot.knowledge.ontology.contracts.GraphDocumentStore`](API-Reference-parrot.knowledge.ontology.contracts).
 
 ## Alias `OntologyTraversalStore`
 
-Re-exported from [`parrot.knowledge.ontology.contracts.OntologyTraversalStore`](ref:parrot.knowledge.ontology.contracts).
+Re-exported from [`parrot.knowledge.ontology.contracts.OntologyTraversalStore`](API-Reference-parrot.knowledge.ontology.contracts).
 
 ## Alias `QueryDialectMismatch`
 
-Re-exported from [`parrot.knowledge.ontology.exceptions.QueryDialectMismatch`](ref:parrot.knowledge.ontology.exceptions).
+Re-exported from [`parrot.knowledge.ontology.exceptions.QueryDialectMismatch`](API-Reference-parrot.knowledge.ontology.exceptions).
 
 ## Alias `TenantContext`
 
-Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `TraversalPattern`
 
-Re-exported from [`parrot.knowledge.ontology.schema.TraversalPattern`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.TraversalPattern`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `TraversalPatternUnavailable`
 
-Re-exported from [`parrot.knowledge.ontology.exceptions.TraversalPatternUnavailable`](ref:parrot.knowledge.ontology.exceptions).
+Re-exported from [`parrot.knowledge.ontology.exceptions.TraversalPatternUnavailable`](API-Reference-parrot.knowledge.ontology.exceptions).
 
 ## Class `UpsertResult`
 
@@ -385,8 +385,8 @@ Fields:
 
 ## Alias `merge_link_field`
 
-Re-exported from [`parrot.knowledge.ontology.schema.merge_link_field`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.merge_link_field`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `view_properties_match`
 
-Re-exported from [`parrot.knowledge.ontology.schema.view_properties_match`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.view_properties_match`](API-Reference-parrot.knowledge.ontology.schema).

@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui_renderers.folium_map
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-visualizations/src/parrot/outputs/a2ui_renderers/folium_map.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-visualizations/src/parrot/outputs/a2ui_renderers/folium_map.py)
 
 Folium map renderer (Module 5, satellite).
 
@@ -24,15 +24,15 @@ single-layer path — this is a pure additive extension, not a rewrite.
 
 ## Alias `AbstractA2UIRenderer`
 
-Re-exported from [`parrot.outputs.a2ui.renderers.AbstractA2UIRenderer`](ref:parrot.outputs.a2ui.renderers).
+Re-exported from [`parrot.outputs.a2ui.renderers.AbstractA2UIRenderer`](API-Reference-parrot.outputs.a2ui.renderers).
 
 ## Alias `BasicNode`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.base.BasicNode`](ref:parrot.outputs.a2ui.catalog.base).
+Re-exported from [`parrot.outputs.a2ui.catalog.base.BasicNode`](API-Reference-parrot.outputs.a2ui.catalog.base).
 
 ## Alias `CreateSurface`
 
-Re-exported from [`parrot.outputs.a2ui.models.CreateSurface`](ref:parrot.outputs.a2ui.models).
+Re-exported from [`parrot.outputs.a2ui.models.CreateSurface`](API-Reference-parrot.outputs.a2ui.models).
 
 ## Attribute `DEFAULT_CLUSTER_THRESHOLD`
 
@@ -62,19 +62,19 @@ Raises:
 
 ## Alias `RenderedArtifact`
 
-Re-exported from [`parrot.outputs.a2ui.artifacts.RenderedArtifact`](ref:parrot.outputs.a2ui.artifacts).
+Re-exported from [`parrot.outputs.a2ui.artifacts.RenderedArtifact`](API-Reference-parrot.outputs.a2ui.artifacts).
 
 ## Alias `RendererCapabilities`
 
-Re-exported from [`parrot.outputs.a2ui.renderers.RendererCapabilities`](ref:parrot.outputs.a2ui.renderers).
+Re-exported from [`parrot.outputs.a2ui.renderers.RendererCapabilities`](API-Reference-parrot.outputs.a2ui.renderers).
 
 ## Alias `VENDORED_ASSET_PATHS`
 
-Re-exported from [`parrot.outputs.a2ui_renderers._map_vendor.VENDORED_ASSET_PATHS`](ref:parrot.outputs.a2ui_renderers._map_vendor).
+Re-exported from [`parrot.outputs.a2ui_renderers._map_vendor.VENDORED_ASSET_PATHS`](API-Reference-parrot.outputs.a2ui_renderers._map_vendor).
 
 ## Alias `bake_envelope`
 
-Re-exported from [`parrot.outputs.a2ui.baking.bake_envelope`](ref:parrot.outputs.a2ui.baking).
+Re-exported from [`parrot.outputs.a2ui.baking.bake_envelope`](API-Reference-parrot.outputs.a2ui.baking).
 
 ## Function `build_map_document`
 
@@ -99,7 +99,7 @@ Returns: `tuple[bytes, list[dict[str, Any]]]` — ``(document_bytes, degradation
 
 ## Alias `degradation_record`
 
-Re-exported from [`parrot.outputs.a2ui.renderers.degrade.degradation_record`](ref:parrot.outputs.a2ui.renderers.degrade).
+Re-exported from [`parrot.outputs.a2ui.renderers.degrade.degradation_record`](API-Reference-parrot.outputs.a2ui.renderers.degrade).
 
 ## Attribute `logger`
 
@@ -109,4 +109,4 @@ Re-exported from `parrot`.
 
 ## Alias `register_a2ui_renderer`
 
-Re-exported from [`parrot.outputs.a2ui.renderers.register_a2ui_renderer`](ref:parrot.outputs.a2ui.renderers).
+Re-exported from [`parrot.outputs.a2ui.renderers.register_a2ui_renderer`](API-Reference-parrot.outputs.a2ui.renderers).

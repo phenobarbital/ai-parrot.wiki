@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.sandbox.projector
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/sandbox/projector.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/sandbox/projector.py)
 
 Live FormEventContext -> serialisable SandboxContext (FEAT-459 / M7).
 
@@ -13,11 +13,11 @@ broker, TASK-3171).
 
 ## Alias `AuthContext`
 
-Re-exported from [`parrot_formdesigner.services.auth_context.AuthContext`](ref:parrot_formdesigner.services.auth_context).
+Re-exported from [`parrot_formdesigner.services.auth_context.AuthContext`](API-Reference-parrot_formdesigner.services.auth_context).
 
 ## Alias `CapabilityTier`
 
-Re-exported from [`parrot_formdesigner.core.snippets.CapabilityTier`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.CapabilityTier`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Class `ContextProjector`
 
@@ -42,7 +42,7 @@ Raises:
 
 ## Alias `FormEventContext`
 
-Re-exported from [`parrot_formdesigner.core.events.FormEventContext`](ref:parrot_formdesigner.core.events).
+Re-exported from [`parrot_formdesigner.core.events.FormEventContext`](API-Reference-parrot_formdesigner.core.events).
 
 ## Attribute `SAFE_CLAIM_KEYS`
 
@@ -50,10 +50,10 @@ Type: `frozenset[str]`
 
 ## Alias `SandboxContext`
 
-Re-exported from [`parrot_formdesigner.core.snippets.SandboxContext`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.SandboxContext`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Alias `SnippetBundle`
 
-Re-exported from [`parrot_formdesigner.core.snippets.SnippetBundle`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.SnippetBundle`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Attribute `logger`

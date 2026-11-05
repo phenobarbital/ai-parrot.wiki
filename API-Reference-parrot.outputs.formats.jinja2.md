@@ -1,10 +1,10 @@
 # parrot.outputs.formats.jinja2
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-visualizations/src/parrot/outputs/formats/jinja2.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-visualizations/src/parrot/outputs/formats/jinja2.py)
 
 ## Alias `BaseRenderer`
 
-Re-exported from [`parrot.outputs.formats.base.BaseRenderer`](ref:parrot.outputs.formats.base).
+Re-exported from [`parrot.outputs.formats.base.BaseRenderer`](API-Reference-parrot.outputs.formats.base).
 
 ## Class `Jinja2Renderer`
 
@@ -25,8 +25,8 @@ Returns: `Tuple[str, str]` — A tuple containing the rendered content and the g
 
 ## Alias `OutputMode`
 
-Re-exported from [`parrot.models.outputs.OutputMode`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
 ## Alias `register_renderer`
 
-Re-exported from [`parrot.outputs.formats.register_renderer`](ref:parrot.outputs.formats).
+Re-exported from [`parrot.outputs.formats.register_renderer`](API-Reference-parrot.outputs.formats).

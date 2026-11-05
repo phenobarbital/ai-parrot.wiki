@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.autonomous_storage
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/autonomous_storage.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/autonomous_storage.py)
 
 `AutonomousFormStorage` — pointer-indexed form definitions.
 
@@ -147,16 +147,16 @@ Delegate to the inner storage.
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormStorage`
 
-Re-exported from [`parrot_formdesigner.services.registry.FormStorage`](ref:parrot_formdesigner.services.registry).
+Re-exported from [`parrot_formdesigner.services.registry.FormStorage`](API-Reference-parrot_formdesigner.services.registry).
 
 ## Alias `SinkAliasRegistry`
 
-Re-exported from [`parrot_formdesigner.services.sink_aliases.SinkAliasRegistry`](ref:parrot_formdesigner.services.sink_aliases).
+Re-exported from [`parrot_formdesigner.services.sink_aliases.SinkAliasRegistry`](API-Reference-parrot_formdesigner.services.sink_aliases).
 
 ## Alias `StyleSchema`
 
-Re-exported from [`parrot_formdesigner.core.style.StyleSchema`](ref:parrot_formdesigner.core.style).
+Re-exported from [`parrot_formdesigner.core.style.StyleSchema`](API-Reference-parrot_formdesigner.core.style).

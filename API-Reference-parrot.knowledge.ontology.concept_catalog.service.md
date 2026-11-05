@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.concept_catalog.service
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/concept_catalog/service.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/ontology/concept_catalog/service.py)
 
 Concept Catalog Service — sole SQL writer for ontology_concept* tables.
 
@@ -15,7 +15,7 @@ All within a single transaction.
 
 ## Alias `CascadeAlert`
 
-Re-exported from [`parrot.knowledge.ontology.concept_catalog.models.CascadeAlert`](ref:parrot.knowledge.ontology.concept_catalog.models).
+Re-exported from [`parrot.knowledge.ontology.concept_catalog.models.CascadeAlert`](API-Reference-parrot.knowledge.ontology.concept_catalog.models).
 
 ## Class `ConceptCatalogService`
 
@@ -233,20 +233,20 @@ Returns: `list[dict[str, Any]]` — List of audit entries ordered by occurred_at
 
 ## Alias `ConceptRow`
 
-Re-exported from [`parrot.knowledge.ontology.concept_catalog.models.ConceptRow`](ref:parrot.knowledge.ontology.concept_catalog.models).
+Re-exported from [`parrot.knowledge.ontology.concept_catalog.models.ConceptRow`](API-Reference-parrot.knowledge.ontology.concept_catalog.models).
 
 ## Alias `CycleError`
 
-Re-exported from [`parrot.knowledge.ontology.exceptions.CycleError`](ref:parrot.knowledge.ontology.exceptions).
+Re-exported from [`parrot.knowledge.ontology.exceptions.CycleError`](API-Reference-parrot.knowledge.ontology.exceptions).
 
 ## Alias `InvalidTransitionError`
 
-Re-exported from [`parrot.knowledge.ontology.exceptions.InvalidTransitionError`](ref:parrot.knowledge.ontology.exceptions).
+Re-exported from [`parrot.knowledge.ontology.exceptions.InvalidTransitionError`](API-Reference-parrot.knowledge.ontology.exceptions).
 
 ## Alias `IsaEdgeRow`
 
-Re-exported from [`parrot.knowledge.ontology.concept_catalog.models.IsaEdgeRow`](ref:parrot.knowledge.ontology.concept_catalog.models).
+Re-exported from [`parrot.knowledge.ontology.concept_catalog.models.IsaEdgeRow`](API-Reference-parrot.knowledge.ontology.concept_catalog.models).
 
 ## Alias `SynonymConflictError`
 
-Re-exported from [`parrot.knowledge.ontology.exceptions.SynonymConflictError`](ref:parrot.knowledge.ontology.exceptions).
+Re-exported from [`parrot.knowledge.ontology.exceptions.SynonymConflictError`](API-Reference-parrot.knowledge.ontology.exceptions).

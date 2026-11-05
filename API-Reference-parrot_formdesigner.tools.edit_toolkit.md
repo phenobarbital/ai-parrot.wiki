@@ -1,6 +1,6 @@
 # parrot_formdesigner.tools.edit_toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/tools/edit_toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/tools/edit_toolkit.py)
 
 EditToolkit — LLM-callable toolkit for surgical FormSchema editing.
 
@@ -25,15 +25,15 @@ authoritative, current list — do not hardcode a count here, it drifts):
 
 ## Alias `AddField`
 
-Re-exported from [`parrot_formdesigner.api.operations.AddField`](ref:parrot_formdesigner.api.operations).
+Re-exported from [`parrot_formdesigner.api.operations.AddField`](API-Reference-parrot_formdesigner.api.operations).
 
 ## Alias `AddSection`
 
-Re-exported from [`parrot_formdesigner.api.operations.AddSection`](ref:parrot_formdesigner.api.operations).
+Re-exported from [`parrot_formdesigner.api.operations.AddSection`](API-Reference-parrot_formdesigner.api.operations).
 
 ## Alias `DependencyRule`
 
-Re-exported from [`parrot_formdesigner.core.constraints.DependencyRule`](ref:parrot_formdesigner.core.constraints).
+Re-exported from [`parrot_formdesigner.core.constraints.DependencyRule`](API-Reference-parrot_formdesigner.core.constraints).
 
 ## Class `EditToolkit`
 
@@ -476,56 +476,56 @@ Returns: `dict` — Tool result dict.
 
 ## Alias `FormAssembler`
 
-Re-exported from [`parrot_formdesigner.assembler.FormAssembler`](ref:parrot_formdesigner.assembler).
+Re-exported from [`parrot_formdesigner.assembler.FormAssembler`](API-Reference-parrot_formdesigner.assembler).
 
 ## Alias `FormField`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormField`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormField`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSection`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSection`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSection`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSubsection`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSubsection`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSubsection`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `MoveField`
 
-Re-exported from [`parrot_formdesigner.api.operations.MoveField`](ref:parrot_formdesigner.api.operations).
+Re-exported from [`parrot_formdesigner.api.operations.MoveField`](API-Reference-parrot_formdesigner.api.operations).
 
 ## Alias `OperationError`
 
-Re-exported from [`parrot_formdesigner.api.operations.OperationError`](ref:parrot_formdesigner.api.operations).
+Re-exported from [`parrot_formdesigner.api.operations.OperationError`](API-Reference-parrot_formdesigner.api.operations).
 
 ## Alias `PostDependency`
 
-Re-exported from [`parrot_formdesigner.core.constraints.PostDependency`](ref:parrot_formdesigner.core.constraints).
+Re-exported from [`parrot_formdesigner.core.constraints.PostDependency`](API-Reference-parrot_formdesigner.core.constraints).
 
 ## Alias `RemoveField`
 
-Re-exported from [`parrot_formdesigner.api.operations.RemoveField`](ref:parrot_formdesigner.api.operations).
+Re-exported from [`parrot_formdesigner.api.operations.RemoveField`](API-Reference-parrot_formdesigner.api.operations).
 
 ## Alias `UpdateField`
 
-Re-exported from [`parrot_formdesigner.api.operations.UpdateField`](ref:parrot_formdesigner.api.operations).
+Re-exported from [`parrot_formdesigner.api.operations.UpdateField`](API-Reference-parrot_formdesigner.api.operations).
 
 ## Alias `UpdateFormMeta`
 
-Re-exported from [`parrot_formdesigner.api.operations.UpdateFormMeta`](ref:parrot_formdesigner.api.operations).
+Re-exported from [`parrot_formdesigner.api.operations.UpdateFormMeta`](API-Reference-parrot_formdesigner.api.operations).
 
 ## Alias `UpdateSectionMeta`
 
-Re-exported from [`parrot_formdesigner.api.operations.UpdateSectionMeta`](ref:parrot_formdesigner.api.operations).
+Re-exported from [`parrot_formdesigner.api.operations.UpdateSectionMeta`](API-Reference-parrot_formdesigner.api.operations).
 
 ## Alias `find_field_by_uid`
 
-Re-exported from [`parrot_formdesigner.core.resolution.find_field_by_uid`](ref:parrot_formdesigner.core.resolution).
+Re-exported from [`parrot_formdesigner.core.resolution.find_field_by_uid`](API-Reference-parrot_formdesigner.core.resolution).
 
 ## Alias `resolve_rule_references`
 
-Re-exported from [`parrot_formdesigner.core.resolution.resolve_rule_references`](ref:parrot_formdesigner.core.resolution).
+Re-exported from [`parrot_formdesigner.core.resolution.resolve_rule_references`](API-Reference-parrot_formdesigner.core.resolution).

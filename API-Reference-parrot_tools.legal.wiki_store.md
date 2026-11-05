@@ -1,6 +1,6 @@
 # parrot_tools.legal.wiki_store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/legal/wiki_store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/legal/wiki_store.py)
 
 ``OntologyLegalWikiStore`` — read-only FEAT-450 wiki-namespace adapter (R16).
 
@@ -244,4 +244,4 @@ Returns: `list[str]`
 
 ## Alias `search_articles`
 
-Re-exported from [`parrot_tools.legal.boe.queries.search_articles`](ref:parrot_tools.legal.boe.queries).
+Re-exported from [`parrot_tools.legal.boe.queries.search_articles`](API-Reference-parrot_tools.legal.boe.queries).

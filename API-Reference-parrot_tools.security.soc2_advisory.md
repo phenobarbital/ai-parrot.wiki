@@ -1,6 +1,6 @@
 # parrot_tools.security.soc2_advisory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/security/soc2_advisory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/security/soc2_advisory.py)
 
 SOC2AdvisoryToolkit — LLM-facing read-only SOC2 advisory tools.
 
@@ -13,15 +13,15 @@ Implements FEAT-226 spec §3 Module 2.
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot_tools.toolkit.AbstractToolkit`](ref:parrot_tools.toolkit).
+Re-exported from `parrot_tools.toolkit.AbstractToolkit`.
 
 ## Alias `ComplianceFramework`
 
-Re-exported from [`parrot_tools.security.models.ComplianceFramework`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.ComplianceFramework`](API-Reference-parrot_tools.security.models).
 
 ## Alias `ComplianceMapper`
 
-Re-exported from [`parrot_tools.security.reports.ComplianceMapper`](ref:parrot_tools.security.reports).
+Re-exported from [`parrot_tools.security.reports.ComplianceMapper`](API-Reference-parrot_tools.security.reports).
 
 ## Class `SOC2AdvisoryToolkit`
 
@@ -111,4 +111,4 @@ Returns: `dict` — JSON-serialisable dict of ``AdvisoryReport.model_dump``. On 
 
 ## Alias `SecurityAdvisoryEngine`
 
-Re-exported from [`parrot_tools.security.advisory_engine.SecurityAdvisoryEngine`](ref:parrot_tools.security.advisory_engine).
+Re-exported from [`parrot_tools.security.advisory_engine.SecurityAdvisoryEngine`](API-Reference-parrot_tools.security.advisory_engine).

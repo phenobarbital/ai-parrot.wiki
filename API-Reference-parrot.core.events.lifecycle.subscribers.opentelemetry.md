@@ -1,6 +1,6 @@
 # parrot.core.events.lifecycle.subscribers.opentelemetry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/core/events/lifecycle/subscribers/opentelemetry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/core/events/lifecycle/subscribers/opentelemetry.py)
 
 OpenTelemetrySubscriber — maps LifecycleEvents to OTel spans.
 
@@ -19,35 +19,35 @@ with a clear action message.
 
 ## Alias `AfterClientCallEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.AfterClientCallEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.AfterClientCallEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `AfterInvokeEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.AfterInvokeEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.AfterInvokeEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `AfterToolCallEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.AfterToolCallEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.AfterToolCallEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `BeforeClientCallEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.BeforeClientCallEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.BeforeClientCallEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `BeforeInvokeEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.BeforeInvokeEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.BeforeInvokeEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `BeforeToolCallEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.BeforeToolCallEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.BeforeToolCallEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `ClientCallFailedEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.ClientCallFailedEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.ClientCallFailedEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `InvokeFailedEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.InvokeFailedEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.InvokeFailedEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Class `OpenTelemetrySubscriber`
 
@@ -77,4 +77,4 @@ Register all Before/After/Failed subscribers with *registry*.
 
 ## Alias `ToolCallFailedEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.ToolCallFailedEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.ToolCallFailedEvent`](API-Reference-parrot.core.events.lifecycle.events).

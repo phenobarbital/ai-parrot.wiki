@@ -1,78 +1,78 @@
 # parrot_pipelines.planogram.plan
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/plan.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/plan.py)
 
 ## Alias `AbstractPipeline`
 
-Re-exported from [`parrot_pipelines.abstract.AbstractPipeline`](ref:parrot_pipelines.abstract).
+Re-exported from [`parrot_pipelines.abstract.AbstractPipeline`](API-Reference-parrot_pipelines.abstract).
 
 ## Alias `AssessmentStatus`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.AssessmentStatus`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.AssessmentStatus`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `ComparisonResult`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.ComparisonResult`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.ComparisonResult`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `CpuExecutor`
 
-Re-exported from [`parrot_pipelines.planogram.perception.executor.CpuExecutor`](ref:parrot_pipelines.planogram.perception.executor).
+Re-exported from [`parrot_pipelines.planogram.perception.executor.CpuExecutor`](API-Reference-parrot_pipelines.planogram.perception.executor).
 
 ## Alias `CreditPolicy`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.CreditPolicy`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.CreditPolicy`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `CycleContext`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.CycleContext`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.CycleContext`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `EndcapBacklitMultitier`
 
-Re-exported from [`parrot_pipelines.planogram.types.EndcapBacklitMultitier`](ref:parrot_pipelines.planogram.types).
+Re-exported from [`parrot_pipelines.planogram.types.EndcapBacklitMultitier`](API-Reference-parrot_pipelines.planogram.types).
 
 ## Alias `EndcapNoShelvesPromotional`
 
-Re-exported from [`parrot_pipelines.planogram.types.EndcapNoShelvesPromotional`](ref:parrot_pipelines.planogram.types).
+Re-exported from [`parrot_pipelines.planogram.types.EndcapNoShelvesPromotional`](API-Reference-parrot_pipelines.planogram.types).
 
 ## Alias `EvidenceWeights`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.EvidenceWeights`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.EvidenceWeights`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `GENERIC_DETECTION_PROMPT`
 
-Re-exported from [`parrot_pipelines.planogram.identification.detector.GENERIC_DETECTION_PROMPT`](ref:parrot_pipelines.planogram.identification.detector).
+Re-exported from [`parrot_pipelines.planogram.identification.detector.GENERIC_DETECTION_PROMPT`](API-Reference-parrot_pipelines.planogram.identification.detector).
 
 ## Alias `GraphicPanelDisplay`
 
-Re-exported from [`parrot_pipelines.planogram.types.GraphicPanelDisplay`](ref:parrot_pipelines.planogram.types).
+Re-exported from [`parrot_pipelines.planogram.types.GraphicPanelDisplay`](API-Reference-parrot_pipelines.planogram.types).
 
 ## Alias `IdentificationResult`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.IdentificationResult`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.IdentificationResult`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Attribute `ImageInput`
 
 ## Alias `InkWall`
 
-Re-exported from [`parrot_pipelines.planogram.types.InkWall`](ref:parrot_pipelines.planogram.types).
+Re-exported from [`parrot_pipelines.planogram.types.InkWall`](API-Reference-parrot_pipelines.planogram.types).
 
 ## Alias `LayoutProfile`
 
-Re-exported from [`parrot_pipelines.planogram.layout.LayoutProfile`](ref:parrot_pipelines.planogram.layout).
+Re-exported from [`parrot_pipelines.planogram.layout.LayoutProfile`](API-Reference-parrot_pipelines.planogram.layout).
 
 ## Attribute `MIGRATION_RUNBOOK`
 
 ## Alias `ObservationSource`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.ObservationSource`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.ObservationSource`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `OcrReader`
 
-Re-exported from [`parrot_pipelines.planogram.perception.ocr.OcrReader`](ref:parrot_pipelines.planogram.perception.ocr).
+Re-exported from [`parrot_pipelines.planogram.perception.ocr.OcrReader`](API-Reference-parrot_pipelines.planogram.perception.ocr).
 
 ## Alias `PerceptionResult`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.PerceptionResult`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.PerceptionResult`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Class `PlanogramCompliance`
 
@@ -158,80 +158,80 @@ Returns: `Image.Image`
 
 ## Alias `PlanogramConfig`
 
-Re-exported from [`parrot_pipelines.models.PlanogramConfig`](ref:parrot_pipelines.models).
+Re-exported from [`parrot_pipelines.models.PlanogramConfig`](API-Reference-parrot_pipelines.models).
 
 ## Alias `ProductCounter`
 
-Re-exported from [`parrot_pipelines.planogram.types.ProductCounter`](ref:parrot_pipelines.planogram.types).
+Re-exported from [`parrot_pipelines.planogram.types.ProductCounter`](API-Reference-parrot_pipelines.planogram.types).
 
 ## Alias `ProductOnShelves`
 
-Re-exported from [`parrot_pipelines.planogram.types.ProductOnShelves`](ref:parrot_pipelines.planogram.types).
+Re-exported from [`parrot_pipelines.planogram.types.ProductOnShelves`](API-Reference-parrot_pipelines.planogram.types).
 
 ## Alias `RenderRecord`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.RenderRecord`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.RenderRecord`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `ShapeKind`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.ShapeKind`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.ShapeKind`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `Slot`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.Slot`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.Slot`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `SlotsDefinition`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.definition.SlotsDefinition`](ref:parrot_pipelines.planogram.comparison.definition).
+Re-exported from [`parrot_pipelines.planogram.comparison.definition.SlotsDefinition`](API-Reference-parrot_pipelines.planogram.comparison.definition).
 
 ## Alias `SlotsDefinitionError`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.definition.SlotsDefinitionError`](ref:parrot_pipelines.planogram.comparison.definition).
+Re-exported from [`parrot_pipelines.planogram.comparison.definition.SlotsDefinitionError`](API-Reference-parrot_pipelines.planogram.comparison.definition).
 
 ## Alias `UNSET`
 
-Re-exported from [`parrot_pipelines.planogram.backend.UNSET`](ref:parrot_pipelines.planogram.backend).
+Re-exported from [`parrot_pipelines.planogram.backend.UNSET`](API-Reference-parrot_pipelines.planogram.backend).
 
 ## Alias `VisionAdapter`
 
-Re-exported from [`parrot_pipelines.planogram.identification.vision.VisionAdapter`](ref:parrot_pipelines.planogram.identification.vision).
+Re-exported from [`parrot_pipelines.planogram.identification.vision.VisionAdapter`](API-Reference-parrot_pipelines.planogram.identification.vision).
 
 ## Alias `count_usable_targets`
 
-Re-exported from [`parrot_pipelines.planogram.stages.perceive.count_usable_targets`](ref:parrot_pipelines.planogram.stages.perceive).
+Re-exported from [`parrot_pipelines.planogram.stages.perceive.count_usable_targets`](API-Reference-parrot_pipelines.planogram.stages.perceive).
 
 ## Alias `definition_coverage`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.definition.definition_coverage`](ref:parrot_pipelines.planogram.comparison.definition).
+Re-exported from [`parrot_pipelines.planogram.comparison.definition.definition_coverage`](API-Reference-parrot_pipelines.planogram.comparison.definition).
 
 ## Alias `llm_detect_shapes`
 
-Re-exported from [`parrot_pipelines.planogram.identification.detector.llm_detect_shapes`](ref:parrot_pipelines.planogram.identification.detector).
+Re-exported from [`parrot_pipelines.planogram.identification.detector.llm_detect_shapes`](API-Reference-parrot_pipelines.planogram.identification.detector).
 
 ## Alias `load_reference_bank`
 
-Re-exported from [`parrot_pipelines.planogram.identification.references.load_reference_bank`](ref:parrot_pipelines.planogram.identification.references).
+Re-exported from [`parrot_pipelines.planogram.identification.references.load_reference_bank`](API-Reference-parrot_pipelines.planogram.identification.references).
 
 ## Alias `load_slots_definition`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.definition.load_slots_definition`](ref:parrot_pipelines.planogram.comparison.definition).
+Re-exported from [`parrot_pipelines.planogram.comparison.definition.load_slots_definition`](API-Reference-parrot_pipelines.planogram.comparison.definition).
 
 ## Alias `rebuild_geometry`
 
-Re-exported from [`parrot_pipelines.planogram.stages.perceive.rebuild_geometry`](ref:parrot_pipelines.planogram.stages.perceive).
+Re-exported from [`parrot_pipelines.planogram.stages.perceive.rebuild_geometry`](API-Reference-parrot_pipelines.planogram.stages.perceive).
 
 ## Alias `render_roi_prompt`
 
-Re-exported from [`parrot_pipelines.planogram.identification.detector.render_roi_prompt`](ref:parrot_pipelines.planogram.identification.detector).
+Re-exported from [`parrot_pipelines.planogram.identification.detector.render_roi_prompt`](API-Reference-parrot_pipelines.planogram.identification.detector).
 
 ## Alias `resolve_layout_profile`
 
-Re-exported from [`parrot_pipelines.planogram.layout.resolve_layout_profile`](ref:parrot_pipelines.planogram.layout).
+Re-exported from [`parrot_pipelines.planogram.layout.resolve_layout_profile`](API-Reference-parrot_pipelines.planogram.layout).
 
 ## Alias `validate_bindings`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.definition.validate_bindings`](ref:parrot_pipelines.planogram.comparison.definition).
+Re-exported from [`parrot_pipelines.planogram.comparison.definition.validate_bindings`](API-Reference-parrot_pipelines.planogram.comparison.definition).
 
 ## Alias `validate_zone_selectors`
 
-Re-exported from [`parrot_pipelines.planogram.layout.validate_zone_selectors`](ref:parrot_pipelines.planogram.layout).
+Re-exported from [`parrot_pipelines.planogram.layout.validate_zone_selectors`](API-Reference-parrot_pipelines.planogram.layout).

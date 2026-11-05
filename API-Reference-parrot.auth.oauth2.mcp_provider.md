@@ -1,6 +1,6 @@
 # parrot.auth.oauth2.mcp_provider
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/auth/oauth2/mcp_provider.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/oauth2/mcp_provider.py)
 
 MCPOAuth2Provider — OAuth2 provider for MCP server connections.
 
@@ -21,11 +21,11 @@ Example::
 
 ## Alias `CredentialResolver`
 
-Re-exported from [`parrot.auth.credentials.CredentialResolver`](ref:parrot.auth.credentials).
+Re-exported from [`parrot.auth.credentials.CredentialResolver`](API-Reference-parrot.auth.credentials).
 
 ## Alias `MCPOAuth2Config`
 
-Re-exported from [`parrot.mcp.oauth2_config.MCPOAuth2Config`](ref:parrot.mcp.oauth2_config).
+Re-exported from [`parrot.mcp.oauth2_config.MCPOAuth2Config`](API-Reference-parrot.mcp.oauth2_config).
 
 ## Class `MCPOAuth2Provider`
 
@@ -73,11 +73,11 @@ Returns: `Any` — ``None`` — MCP tools arrive via the MCP protocol.
 
 ## Alias `OAuth2Provider`
 
-Re-exported from [`parrot.auth.oauth2.registry.OAuth2Provider`](ref:parrot.auth.oauth2.registry).
+Re-exported from [`parrot.auth.oauth2.registry.OAuth2Provider`](API-Reference-parrot.auth.oauth2.registry).
 
 ## Alias `VaultMCPTokenStorage`
 
-Re-exported from [`parrot.mcp.oauth2_storage.VaultMCPTokenStorage`](ref:parrot.mcp.oauth2_storage).
+Re-exported from [`parrot.mcp.oauth2_storage.VaultMCPTokenStorage`](API-Reference-parrot.mcp.oauth2_storage).
 
 ## Attribute `logger`
 
@@ -100,4 +100,4 @@ Returns: `MCPOAuth2Provider` — The newly registered :class:`MCPOAuth2Provider`
 
 ## Alias `register_oauth2_provider`
 
-Re-exported from [`parrot.auth.oauth2.registry.register_oauth2_provider`](ref:parrot.auth.oauth2.registry).
+Re-exported from [`parrot.auth.oauth2.registry.register_oauth2_provider`](API-Reference-parrot.auth.oauth2.registry).

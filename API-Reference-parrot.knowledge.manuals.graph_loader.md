@@ -1,6 +1,6 @@
 # parrot.knowledge.manuals.graph_loader
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/manuals/graph_loader.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/manuals/graph_loader.py)
 
 Publish the manual catalog into the tenant ontology graph (FEAT-601 M9).
 
@@ -78,15 +78,15 @@ Type: `frozenset[str]`
 
 ## Alias `ManualCard`
 
-Re-exported from [`parrot.knowledge.manuals.models.ManualCard`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.ManualCard`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Alias `ManualCardDataSource`
 
-Re-exported from [`parrot.knowledge.manuals.datasource.ManualCardDataSource`](ref:parrot.knowledge.manuals.datasource).
+Re-exported from [`parrot.knowledge.manuals.datasource.ManualCardDataSource`](API-Reference-parrot.knowledge.manuals.datasource).
 
 ## Alias `ManualCatalogStore`
 
-Re-exported from [`parrot.knowledge.manuals.catalog.ManualCatalogStore`](ref:parrot.knowledge.manuals.catalog).
+Re-exported from [`parrot.knowledge.manuals.catalog.ManualCatalogStore`](API-Reference-parrot.knowledge.manuals.catalog).
 
 ## Class `ManualGraphLoader`
 
@@ -161,19 +161,19 @@ Returns: `GraphPublicationReport`
 
 ## Alias `OWNED_EDGE_COLLECTIONS`
 
-Re-exported from [`parrot.knowledge.manuals.domain.OWNED_EDGE_COLLECTIONS`](ref:parrot.knowledge.manuals.domain).
+Re-exported from [`parrot.knowledge.manuals.domain.OWNED_EDGE_COLLECTIONS`](API-Reference-parrot.knowledge.manuals.domain).
 
 ## Alias `OWNED_VERTEX_COLLECTIONS`
 
-Re-exported from [`parrot.knowledge.manuals.domain.OWNED_VERTEX_COLLECTIONS`](ref:parrot.knowledge.manuals.domain).
+Re-exported from [`parrot.knowledge.manuals.domain.OWNED_VERTEX_COLLECTIONS`](API-Reference-parrot.knowledge.manuals.domain).
 
 ## Alias `PROCEDURES_DOMAIN`
 
-Re-exported from [`parrot.knowledge.manuals.domain.PROCEDURES_DOMAIN`](ref:parrot.knowledge.manuals.domain).
+Re-exported from [`parrot.knowledge.manuals.domain.PROCEDURES_DOMAIN`](API-Reference-parrot.knowledge.manuals.domain).
 
 ## Alias `ProceduresDomainNotLoaded`
 
-Re-exported from [`parrot.knowledge.manuals.domain.ProceduresDomainNotLoaded`](ref:parrot.knowledge.manuals.domain).
+Re-exported from [`parrot.knowledge.manuals.domain.ProceduresDomainNotLoaded`](API-Reference-parrot.knowledge.manuals.domain).
 
 ## Attribute `RELATIONAL_FIELDS`
 
@@ -181,7 +181,7 @@ Type: `frozenset[str]`
 
 ## Alias `RelinkReport`
 
-Re-exported from [`parrot.knowledge.manuals.tips.RelinkReport`](ref:parrot.knowledge.manuals.tips).
+Re-exported from [`parrot.knowledge.manuals.tips.RelinkReport`](API-Reference-parrot.knowledge.manuals.tips).
 
 ## Attribute `SEED_ORDER`
 
@@ -189,22 +189,22 @@ Type: `tuple[str, ...]`
 
 ## Alias `TECHNICIAN_COLLECTIONS`
 
-Re-exported from [`parrot.knowledge.manuals.domain.TECHNICIAN_COLLECTIONS`](ref:parrot.knowledge.manuals.domain).
+Re-exported from [`parrot.knowledge.manuals.domain.TECHNICIAN_COLLECTIONS`](API-Reference-parrot.knowledge.manuals.domain).
 
 ## Alias `TenantContext`
 
-Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `default_tenant_manager`
 
-Re-exported from [`parrot.knowledge.manuals.domain.default_tenant_manager`](ref:parrot.knowledge.manuals.domain).
+Re-exported from [`parrot.knowledge.manuals.domain.default_tenant_manager`](API-Reference-parrot.knowledge.manuals.domain).
 
 ## Attribute `logger`
 
 ## Alias `relink_tips`
 
-Re-exported from [`parrot.knowledge.manuals.tips.relink_tips`](ref:parrot.knowledge.manuals.tips).
+Re-exported from [`parrot.knowledge.manuals.tips.relink_tips`](API-Reference-parrot.knowledge.manuals.tips).
 
 ## Alias `resolve_context`
 
-Re-exported from [`parrot.knowledge.manuals.domain.resolve_context`](ref:parrot.knowledge.manuals.domain).
+Re-exported from [`parrot.knowledge.manuals.domain.resolve_context`](API-Reference-parrot.knowledge.manuals.domain).

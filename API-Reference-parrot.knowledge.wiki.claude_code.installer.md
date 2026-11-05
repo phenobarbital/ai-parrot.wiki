@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.claude_code.installer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/claude_code/installer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/claude_code/installer.py)
 
 Idempotent installer for the Claude Code wiki integration.
 
@@ -25,23 +25,23 @@ exactly the managed artifacts and nothing else.
 
 ## Alias `WikiConfigError`
 
-Re-exported from [`parrot.knowledge.wiki.project.WikiConfigError`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.WikiConfigError`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `WikiProjectConfig`
 
-Re-exported from [`parrot.knowledge.wiki.project.WikiProjectConfig`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.WikiProjectConfig`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `WikiRemoteConfig`
 
-Re-exported from [`parrot.knowledge.wiki.project.WikiRemoteConfig`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.WikiRemoteConfig`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `assets`
 
-Re-exported from [`parrot.knowledge.wiki.claude_code.assets`](ref:parrot.knowledge.wiki.claude_code).
+Re-exported from [`parrot.knowledge.wiki.claude_code.assets`](API-Reference-parrot.knowledge.wiki.claude_code).
 
 ## Alias `config_path`
 
-Re-exported from [`parrot.knowledge.wiki.project.config_path`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.config_path`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Function `install_claude_integration`
 
@@ -102,7 +102,7 @@ Returns: `dict[str, Any]` — Mapping of artifact name → bool (or detail strin
 
 ## Alias `load_effective_config`
 
-Re-exported from [`parrot.knowledge.wiki.project.load_effective_config`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.load_effective_config`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Attribute `logger`
 
@@ -126,11 +126,11 @@ Returns: `tuple[list[str], list[str]]` — (actions, warnings) — human-readabl
 
 ## Alias `resolve_portable_mode`
 
-Re-exported from [`parrot.mcp.portability.resolve_portable_mode`](ref:parrot.mcp.portability).
+Re-exported from [`parrot.mcp.portability.resolve_portable_mode`](API-Reference-parrot.mcp.portability).
 
 ## Alias `save_project_config`
 
-Re-exported from [`parrot.knowledge.wiki.project.save_project_config`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.save_project_config`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Function `server_tool_rule`
 
@@ -151,7 +151,7 @@ Returns: `str` — The ``permissions.allow`` rule for that server.
 
 ## Alias `shared_state_root`
 
-Re-exported from [`parrot.launcher.shared_state_root`](ref:parrot.launcher).
+Re-exported from [`parrot.launcher.shared_state_root`](API-Reference-parrot.launcher).
 
 ## Function `toolkit_server_names`
 

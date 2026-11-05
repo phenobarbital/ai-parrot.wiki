@@ -1,6 +1,6 @@
 # parrot.bots.prompts.domain_layers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/prompts/domain_layers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/prompts/domain_layers.py)
 
 Domain-specific prompt layers.
 
@@ -40,7 +40,7 @@ Type: `Final[Dict[str, Dict[str, str]]]`
 
 ## Alias `LayerPriority`
 
-Re-exported from [`parrot.bots.prompts.layers.LayerPriority`](ref:parrot.bots.prompts.layers).
+Re-exported from [`parrot.bots.prompts.layers.LayerPriority`](API-Reference-parrot.bots.prompts.layers).
 
 ## Attribute `OUTPUT_LANGUAGE_LAYER`
 
@@ -48,13 +48,13 @@ Re-exported from [`parrot.bots.prompts.layers.LayerPriority`](ref:parrot.bots.pr
 
 ## Alias `PromptLayer`
 
-Re-exported from [`parrot.bots.prompts.layers.PromptLayer`](ref:parrot.bots.prompts.layers).
+Re-exported from [`parrot.bots.prompts.layers.PromptLayer`](API-Reference-parrot.bots.prompts.layers).
 
 ## Attribute `RAG_GROUNDING_LAYER`
 
 ## Alias `RenderPhase`
 
-Re-exported from [`parrot.bots.prompts.layers.RenderPhase`](ref:parrot.bots.prompts.layers).
+Re-exported from [`parrot.bots.prompts.layers.RenderPhase`](API-Reference-parrot.bots.prompts.layers).
 
 ## Attribute `SQL_DIALECT_LAYER`
 

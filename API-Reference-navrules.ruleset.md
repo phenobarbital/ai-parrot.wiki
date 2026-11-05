@@ -1,42 +1,42 @@
 # navrules.ruleset
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/navrules/src/navrules/ruleset.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/navrules/src/navrules/ruleset.py)
 
 RuleSet: policy-driven evaluation over an ordered collection of rules.
 
 ## Alias `AbstractRule`
 
-Re-exported from [`navrules.abstract.AbstractRule`](ref:navrules.abstract).
+Re-exported from [`navrules.abstract.AbstractRule`](API-Reference-navrules.abstract).
 
 ## Attribute `Backend`
 
 ## Alias `ConditionRule`
 
-Re-exported from [`navrules.abstract.ConditionRule`](ref:navrules.abstract).
+Re-exported from [`navrules.abstract.ConditionRule`](API-Reference-navrules.abstract).
 
 ## Alias `Environment`
 
-Re-exported from [`navrules.environment.Environment`](ref:navrules.environment).
+Re-exported from [`navrules.environment.Environment`](API-Reference-navrules.environment).
 
 ## Alias `EvalContext`
 
-Re-exported from [`navrules.context.EvalContext`](ref:navrules.context).
+Re-exported from [`navrules.context.EvalContext`](API-Reference-navrules.context).
 
 ## Alias `HAS_RUST`
 
-Re-exported from [`navrules._native.HAS_RUST`](ref:navrules._native).
+Re-exported from [`navrules._native.HAS_RUST`](API-Reference-navrules._native).
 
 ## Alias `Policy`
 
-Re-exported from [`navrules.policies.Policy`](ref:navrules.policies).
+Re-exported from [`navrules.policies.Policy`](API-Reference-navrules.policies).
 
 ## Alias `RuleLoader`
 
-Re-exported from [`navrules.loader.RuleLoader`](ref:navrules.loader).
+Re-exported from [`navrules.loader.RuleLoader`](API-Reference-navrules.loader).
 
 ## Alias `RuleResult`
 
-Re-exported from [`navrules.policies.RuleResult`](ref:navrules.policies).
+Re-exported from [`navrules.policies.RuleResult`](API-Reference-navrules.policies).
 
 ## Class `RuleSet`
 
@@ -139,6 +139,6 @@ Returns: `RuleSetResult[T]`
 
 ## Alias `RuleSetResult`
 
-Re-exported from [`navrules.policies.RuleSetResult`](ref:navrules.policies).
+Re-exported from [`navrules.policies.RuleSetResult`](API-Reference-navrules.policies).
 
 ## Attribute `T`

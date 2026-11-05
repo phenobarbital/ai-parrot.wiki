@@ -1,6 +1,6 @@
 # parrot_formdesigner.core.tenant_errors
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/core/tenant_errors.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/core/tenant_errors.py)
 
 Typed tenant error responses shared by the API and UI layers (FEAT-421).
 

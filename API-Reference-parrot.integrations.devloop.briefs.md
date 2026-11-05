@@ -1,32 +1,32 @@
 # parrot.integrations.devloop.briefs
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/devloop/briefs.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/devloop/briefs.py)
 
 Command + requester + config → validated dev-loop brief (spec §3 Module 5, §7 defaults).
 
 ## Alias `DevLoopCommand`
 
-Re-exported from [`parrot.integrations.devloop.models.DevLoopCommand`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.DevLoopCommand`](API-Reference-parrot.integrations.devloop.models).
 
 ## Alias `DevLoopIntegrationConfig`
 
-Re-exported from [`parrot.integrations.devloop.models.DevLoopIntegrationConfig`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.DevLoopIntegrationConfig`](API-Reference-parrot.integrations.devloop.models).
 
 ## Alias `DevRequestBrief`
 
-Re-exported from [`parrot.flows.dev_flow.models.DevRequestBrief`](ref:parrot.flows.dev_flow.models).
+Re-exported from [`parrot.flows.dev_flow.models.DevRequestBrief`](API-Reference-parrot.flows.dev_flow.models).
 
 ## Alias `Requester`
 
-Re-exported from [`parrot.integrations.devloop.models.Requester`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.Requester`](API-Reference-parrot.integrations.devloop.models).
 
 ## Alias `ShellCriterion`
 
-Re-exported from [`parrot.flows.dev_loop.ShellCriterion`](ref:parrot.flows.dev_loop).
+Re-exported from [`parrot.flows.dev_loop.ShellCriterion`](API-Reference-parrot.flows.dev_loop).
 
 ## Alias `WorkBrief`
 
-Re-exported from [`parrot.flows.dev_loop.WorkBrief`](ref:parrot.flows.dev_loop).
+Re-exported from [`parrot.flows.dev_loop.WorkBrief`](API-Reference-parrot.flows.dev_loop).
 
 ## Function `brief_summary_fields`
 

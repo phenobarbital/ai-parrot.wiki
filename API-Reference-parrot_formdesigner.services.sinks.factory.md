@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.sinks.factory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/sinks/factory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/sinks/factory.py)
 
 `SinkFactory` — builds and caches sinks, and enforces coordinate immutability.
 
@@ -14,15 +14,15 @@ in one place forever and is why ``promote()`` needs no changes.
 
 ## Alias `AbstractSubmissionSink`
 
-Re-exported from [`parrot_formdesigner.services.sinks.base.AbstractSubmissionSink`](ref:parrot_formdesigner.services.sinks.base).
+Re-exported from [`parrot_formdesigner.services.sinks.base.AbstractSubmissionSink`](API-Reference-parrot_formdesigner.services.sinks.base).
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `SinkAliasRegistry`
 
-Re-exported from [`parrot_formdesigner.services.sink_aliases.SinkAliasRegistry`](ref:parrot_formdesigner.services.sink_aliases).
+Re-exported from [`parrot_formdesigner.services.sink_aliases.SinkAliasRegistry`](API-Reference-parrot_formdesigner.services.sink_aliases).
 
 ## Class `SinkFactory`
 
@@ -71,8 +71,8 @@ stranded outside the cache.
 
 ## Alias `SinkTargetMismatchError`
 
-Re-exported from [`parrot_formdesigner.services.sinks.base.SinkTargetMismatchError`](ref:parrot_formdesigner.services.sinks.base).
+Re-exported from [`parrot_formdesigner.services.sinks.base.SinkTargetMismatchError`](API-Reference-parrot_formdesigner.services.sinks.base).
 
 ## Alias `SubmissionTarget`
 
-Re-exported from [`parrot_formdesigner.core.persistence.SubmissionTarget`](ref:parrot_formdesigner.core.persistence).
+Re-exported from [`parrot_formdesigner.core.persistence.SubmissionTarget`](API-Reference-parrot_formdesigner.core.persistence).

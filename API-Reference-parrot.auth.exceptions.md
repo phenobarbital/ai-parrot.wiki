@@ -1,6 +1,6 @@
 # parrot.auth.exceptions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/auth/exceptions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/exceptions.py)
 
 Authentication and authorization exceptions for AI-Parrot.
 
@@ -10,7 +10,7 @@ the LLM, through :class:`parrot.tools.manager.ToolManager`).
 
 ## Alias `AuthRequiredPayload`
 
-Re-exported from [`parrot.auth.credentials.AuthRequiredPayload`](ref:parrot.auth.credentials).
+Re-exported from [`parrot.auth.credentials.AuthRequiredPayload`](API-Reference-parrot.auth.credentials).
 
 ## Class `AuthorizationRequired`
 

@@ -1,6 +1,6 @@
 # parrot.interfaces.file.session
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interfaces/file/session.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/file/session.py)
 
 Per-session, sandboxed file store addressed by opaque handles.
 
@@ -14,7 +14,7 @@ The manifest entry exists but its blob does not.
 
 ## Alias `OUTPUT_DIR`
 
-Re-exported from [`parrot.conf.OUTPUT_DIR`](ref:parrot.conf).
+Re-exported from [`parrot.conf.OUTPUT_DIR`](API-Reference-parrot.conf).
 
 ## Class `OutsideSandbox`
 

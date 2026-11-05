@@ -1,6 +1,6 @@
 # parrot.handlers.ui_surfaces_scope
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/ui_surfaces_scope.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/ui_surfaces_scope.py)
 
 Tenant/group scope resolution for the ui_surfaces plane (FEAT-535, Module 2).
 
@@ -19,7 +19,7 @@ record" rule — the owner is handled upstream by the caller
 
 ## Alias `EMPTY_SCOPE`
 
-Re-exported from [`parrot.handlers.scope.EMPTY_SCOPE`](ref:parrot.handlers.scope).
+Re-exported from [`parrot.handlers.scope.EMPTY_SCOPE`](API-Reference-parrot.handlers.scope).
 
 ## Attribute `SessionSurfaceScopeResolver`
 
@@ -29,7 +29,7 @@ Re-exported from [`parrot.handlers.scope.EMPTY_SCOPE`](ref:parrot.handlers.scope
 
 ## Alias `get_scope_resolver`
 
-Re-exported from [`parrot.handlers.scope.get_scope_resolver`](ref:parrot.handlers.scope).
+Re-exported from [`parrot.handlers.scope.get_scope_resolver`](API-Reference-parrot.handlers.scope).
 
 ## Function `scope_grants`
 

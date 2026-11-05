@@ -1,6 +1,6 @@
 # parrot_tools.company_info.tool
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/company_info/tool.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/company_info/tool.py)
 
 CompanyInfoToolkit - Unified toolkit for scraping company information from multiple sources.
 
@@ -22,7 +22,7 @@ Each public async method becomes a tool that:
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot_tools.toolkit.AbstractToolkit`](ref:parrot_tools.toolkit).
+Re-exported from `parrot_tools.toolkit.AbstractToolkit`.
 
 ## Attribute `COMPANY_SOURCES`
 
@@ -256,7 +256,7 @@ Type: `List[str]`
 
 ## Alias `DriverConfig`
 
-Re-exported from [`parrot_tools.scraping.toolkit_models.DriverConfig`](ref:parrot_tools.scraping.toolkit_models).
+Re-exported from [`parrot_tools.scraping.toolkit_models.DriverConfig`](API-Reference-parrot_tools.scraping.toolkit_models).
 
 ## Class `GoogleSearchResult`
 
@@ -304,8 +304,8 @@ Fields:
 
 ## Alias `driver_context`
 
-Re-exported from [`parrot_tools.scraping.driver_context.driver_context`](ref:parrot_tools.scraping.driver_context).
+Re-exported from [`parrot_tools.scraping.driver_context.driver_context`](API-Reference-parrot_tools.scraping.driver_context).
 
 ## Alias `tool_schema`
 
-Re-exported from [`parrot_tools.decorators.tool_schema`](ref:parrot_tools.decorators).
+Re-exported from `parrot_tools.decorators.tool_schema`.

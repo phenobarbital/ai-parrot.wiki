@@ -1,6 +1,6 @@
 # parrot.knowledge.manuals.tips
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/manuals/tips.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/manuals/tips.py)
 
 Technician tips: add, retire and re-link across manual revisions (FEAT-601 M9).
 
@@ -40,19 +40,19 @@ Fields:
 
 ## Alias `Step`
 
-Re-exported from [`parrot.knowledge.manuals.models.Step`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.Step`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Alias `TECHNICIAN_COLLECTIONS`
 
-Re-exported from [`parrot.knowledge.manuals.domain.TECHNICIAN_COLLECTIONS`](ref:parrot.knowledge.manuals.domain).
+Re-exported from [`parrot.knowledge.manuals.domain.TECHNICIAN_COLLECTIONS`](API-Reference-parrot.knowledge.manuals.domain).
 
 ## Alias `TenantContext`
 
-Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `Tip`
 
-Re-exported from [`parrot.knowledge.manuals.models.Tip`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.Tip`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Function `add_tip`
 

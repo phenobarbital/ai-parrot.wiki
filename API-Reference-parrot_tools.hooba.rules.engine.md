@@ -1,6 +1,6 @@
 # parrot_tools.hooba.rules.engine
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/hooba/rules/engine.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/hooba/rules/engine.py)
 
 Data-driven deductibility rules for Spanish autónomos (FEAT-602 M9). Pure after ``load``.
 
@@ -30,15 +30,15 @@ Fields:
 
 ## Alias `BankExpenseRow`
 
-Re-exported from [`parrot_tools.hooba.models.BankExpenseRow`](ref:parrot_tools.hooba.models).
+Re-exported from [`parrot_tools.hooba.models.BankExpenseRow`](API-Reference-parrot_tools.hooba.models).
 
 ## Alias `DeductibilityVerdict`
 
-Re-exported from [`parrot_tools.hooba.models.DeductibilityVerdict`](ref:parrot_tools.hooba.models).
+Re-exported from [`parrot_tools.hooba.models.DeductibilityVerdict`](API-Reference-parrot_tools.hooba.models).
 
 ## Alias `HoobaMapping`
 
-Re-exported from [`parrot_tools.hooba.models.HoobaMapping`](ref:parrot_tools.hooba.models).
+Re-exported from [`parrot_tools.hooba.models.HoobaMapping`](API-Reference-parrot_tools.hooba.models).
 
 ## Class `RuleEngine`
 

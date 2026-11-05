@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.runners.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/runners/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/runners/base.py)
 
 Runner adapter protocol and launcher normalisation (FEAT-709 M1). Stdlib only.
 
@@ -14,7 +14,7 @@ Type: `int`
 
 ## Alias `Invocation`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.Invocation`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.Invocation`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Attribute `LAUNCHER_PREFIXES`
 
@@ -22,7 +22,7 @@ Type: `tuple[tuple[str, ...], ...]`
 
 ## Alias `RunReport`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.RunReport`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.RunReport`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Class `RunnerAdapter`
 
@@ -135,11 +135,11 @@ Returns: `list[str]`
 
 ## Alias `ScopePolicy`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.policy.ScopePolicy`](ref:parrot.flows.dev_loop.test_scope.policy).
+Re-exported from [`parrot.flows.dev_loop.test_scope.policy.ScopePolicy`](API-Reference-parrot.flows.dev_loop.test_scope.policy).
 
 ## Alias `TestTarget`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.TestTarget`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.TestTarget`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Function `normalize_launcher_argv`
 
@@ -160,4 +160,4 @@ Returns: `list[str]`
 
 ## Alias `strip_env_prefix`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.contract.strip_env_prefix`](ref:parrot.flows.dev_loop.test_scope.contract).
+Re-exported from [`parrot.flows.dev_loop.test_scope.contract.strip_env_prefix`](API-Reference-parrot.flows.dev_loop.test_scope.contract).

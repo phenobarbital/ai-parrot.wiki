@@ -1,20 +1,20 @@
 # parrot_tools.metrics.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/metrics/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/metrics/toolkit.py)
 
 MetricsToolkit — tenant-scoped metric registry tools (FEAT-756, spec §3 M5).
 
 ## Alias `KPIFigures`
 
-Re-exported from [`parrot_tools.metrics.shapes.KPIFigures`](ref:parrot_tools.metrics.shapes).
+Re-exported from [`parrot_tools.metrics.shapes.KPIFigures`](API-Reference-parrot_tools.metrics.shapes).
 
 ## Alias `MetricExplanation`
 
-Re-exported from [`parrot_tools.metrics.models.MetricExplanation`](ref:parrot_tools.metrics.models).
+Re-exported from [`parrot_tools.metrics.models.MetricExplanation`](API-Reference-parrot_tools.metrics.models).
 
 ## Alias `MetricSummary`
 
-Re-exported from [`parrot_tools.metrics.models.MetricSummary`](ref:parrot_tools.metrics.models).
+Re-exported from [`parrot_tools.metrics.models.MetricSummary`](API-Reference-parrot_tools.metrics.models).
 
 ## Class `MetricsToolkit`
 
@@ -103,44 +103,44 @@ Returns: `MetricExplanation`
 
 ## Alias `PublishSurfaceTool`
 
-Re-exported from [`parrot_tools.ui_surfaces.PublishSurfaceTool`](ref:parrot_tools.ui_surfaces).
+Re-exported from [`parrot_tools.ui_surfaces.PublishSurfaceTool`](API-Reference-parrot_tools.ui_surfaces).
 
 ## Alias `QueryMetricResult`
 
-Re-exported from [`parrot_tools.metrics.models.QueryMetricResult`](ref:parrot_tools.metrics.models).
+Re-exported from [`parrot_tools.metrics.models.QueryMetricResult`](API-Reference-parrot_tools.metrics.models).
 
 ## Alias `QuerysourceToolkit`
 
-Re-exported from [`parrot_tools.querysource.QuerysourceToolkit`](ref:parrot_tools.querysource).
+Re-exported from [`parrot_tools.querysource.QuerysourceToolkit`](API-Reference-parrot_tools.querysource).
 
 ## Alias `aggregate`
 
-Re-exported from [`parrot_tools.metrics.shapes.aggregate`](ref:parrot_tools.metrics.shapes).
+Re-exported from [`parrot_tools.metrics.shapes.aggregate`](API-Reference-parrot_tools.metrics.shapes).
 
 ## Alias `build_linked_metric_envelope`
 
-Re-exported from [`parrot_tools.metrics.shapes.build_linked_metric_envelope`](ref:parrot_tools.metrics.shapes).
+Re-exported from [`parrot_tools.metrics.shapes.build_linked_metric_envelope`](API-Reference-parrot_tools.metrics.shapes).
 
 ## Alias `build_metric_envelope`
 
-Re-exported from [`parrot_tools.metrics.shapes.build_metric_envelope`](ref:parrot_tools.metrics.shapes).
+Re-exported from [`parrot_tools.metrics.shapes.build_metric_envelope`](API-Reference-parrot_tools.metrics.shapes).
 
 ## Alias `comparison_period`
 
-Re-exported from [`parrot_tools.metrics.periods.comparison_period`](ref:parrot_tools.metrics.periods).
+Re-exported from [`parrot_tools.metrics.periods.comparison_period`](API-Reference-parrot_tools.metrics.periods).
 
 ## Alias `executor_for`
 
-Re-exported from [`parrot_tools.metrics.executors.executor_for`](ref:parrot_tools.metrics.executors).
+Re-exported from [`parrot_tools.metrics.executors.executor_for`](API-Reference-parrot_tools.metrics.executors).
 
 ## Alias `figures`
 
-Re-exported from [`parrot_tools.metrics.shapes.figures`](ref:parrot_tools.metrics.shapes).
+Re-exported from [`parrot_tools.metrics.shapes.figures`](API-Reference-parrot_tools.metrics.shapes).
 
 ## Alias `resolve_period`
 
-Re-exported from [`parrot_tools.metrics.periods.resolve_period`](ref:parrot_tools.metrics.periods).
+Re-exported from [`parrot_tools.metrics.periods.resolve_period`](API-Reference-parrot_tools.metrics.periods).
 
 ## Alias `series_buckets`
 
-Re-exported from [`parrot_tools.metrics.periods.series_buckets`](ref:parrot_tools.metrics.periods).
+Re-exported from [`parrot_tools.metrics.periods.series_buckets`](API-Reference-parrot_tools.metrics.periods).

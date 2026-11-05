@@ -1,6 +1,6 @@
 # parrot.handlers.database.helpers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/database/helpers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/database/helpers.py)
 
 HTTP handler exposing DatabaseAgent metadata for frontend interaction.
 
@@ -14,7 +14,7 @@ Provides REST endpoints for database agent configuration data:
 
 ## Alias `DatabaseAgent`
 
-Re-exported from [`parrot.bots.database.agent.DatabaseAgent`](ref:parrot.bots.database.agent).
+Re-exported from [`parrot.bots.database.agent.DatabaseAgent`](API-Reference-parrot.bots.database.agent).
 
 ## Class `DatabaseDriversHandler`
 
@@ -153,11 +153,11 @@ Returns: `web.Response`
 
 ## Alias `OutputFormat`
 
-Re-exported from [`parrot.bots.database.models.OutputFormat`](ref:parrot.bots.database.models).
+Re-exported from [`parrot.bots.database.models.OutputFormat`](API-Reference-parrot.bots.database.models).
 
 ## Alias `QueryIntent`
 
-Re-exported from [`parrot.bots.database.models.QueryIntent`](ref:parrot.bots.database.models).
+Re-exported from [`parrot.bots.database.models.QueryIntent`](API-Reference-parrot.bots.database.models).
 
 ## Attribute `SUPPORTED_DRIVERS`
 
@@ -165,4 +165,4 @@ Type: `List[Dict[str, str]]`
 
 ## Alias `UserRole`
 
-Re-exported from [`parrot.bots.database.models.UserRole`](ref:parrot.bots.database.models).
+Re-exported from [`parrot.bots.database.models.UserRole`](API-Reference-parrot.bots.database.models).

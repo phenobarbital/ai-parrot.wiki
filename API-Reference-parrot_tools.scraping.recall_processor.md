@@ -1,6 +1,6 @@
 # parrot_tools.scraping.recall_processor
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/scraping/recall_processor.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/scraping/recall_processor.py)
 
 RecallProcessor — Post-extraction LLM recall for rag_text generation and gap-filling.
 
@@ -12,11 +12,11 @@ RecallProcessor makes a single LLM call to:
 
 ## Alias `ExtractedEntity`
 
-Re-exported from [`parrot_tools.scraping.extraction_models.ExtractedEntity`](ref:parrot_tools.scraping.extraction_models).
+Re-exported from [`parrot_tools.scraping.extraction_models.ExtractedEntity`](API-Reference-parrot_tools.scraping.extraction_models).
 
 ## Alias `ExtractionPlan`
 
-Re-exported from [`parrot_tools.scraping.extraction_models.ExtractionPlan`](ref:parrot_tools.scraping.extraction_models).
+Re-exported from [`parrot_tools.scraping.extraction_models.ExtractionPlan`](API-Reference-parrot_tools.scraping.extraction_models).
 
 ## Attribute `RECALL_PROMPT`
 

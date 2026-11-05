@@ -1,20 +1,20 @@
 # parrot_pipelines.planogram.layout
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/layout.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/layout.py)
 
 Validated layout profiles and configuration overrides (FEAT-612).
 
 ## Alias `AnchorRule`
 
-Re-exported from [`parrot_pipelines.planogram.perception.slots.AnchorRule`](ref:parrot_pipelines.planogram.perception.slots).
+Re-exported from [`parrot_pipelines.planogram.perception.slots.AnchorRule`](API-Reference-parrot_pipelines.planogram.perception.slots).
 
 ## Alias `CompletenessPolicy`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.definition.CompletenessPolicy`](ref:parrot_pipelines.planogram.comparison.definition).
+Re-exported from [`parrot_pipelines.planogram.comparison.definition.CompletenessPolicy`](API-Reference-parrot_pipelines.planogram.comparison.definition).
 
 ## Alias `IdentifyStrategy`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.IdentifyStrategy`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.IdentifyStrategy`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Attribute `LAYOUT_KEY`
 
@@ -66,19 +66,19 @@ Fields:
 
 ## Alias `ReportingPolicy`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.definition.ReportingPolicy`](ref:parrot_pipelines.planogram.comparison.definition).
+Re-exported from [`parrot_pipelines.planogram.comparison.definition.ReportingPolicy`](API-Reference-parrot_pipelines.planogram.comparison.definition).
 
 ## Alias `ShapeKind`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.ShapeKind`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.ShapeKind`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `ShapeProfile`
 
-Re-exported from [`parrot_pipelines.planogram.perception.profiles.ShapeProfile`](ref:parrot_pipelines.planogram.perception.profiles).
+Re-exported from [`parrot_pipelines.planogram.perception.profiles.ShapeProfile`](API-Reference-parrot_pipelines.planogram.perception.profiles).
 
 ## Alias `SlotsDefinition`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.definition.SlotsDefinition`](ref:parrot_pipelines.planogram.comparison.definition).
+Re-exported from [`parrot_pipelines.planogram.comparison.definition.SlotsDefinition`](API-Reference-parrot_pipelines.planogram.comparison.definition).
 
 ## Class `ZoneSelector`
 

@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.runners.pytest
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/runners/pytest.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/runners/pytest.py)
 
 Pytest runner adapter (FEAT-709 M3). Stdlib only.
 
@@ -8,7 +8,7 @@ Pytest runner adapter (FEAT-709 M3). Stdlib only.
 
 ## Alias `Invocation`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.Invocation`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.Invocation`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Attribute `PYTEST_NO_TESTS_EXIT`
 
@@ -137,32 +137,32 @@ Returns: `list[str]`
 
 ## Alias `RunReport`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.RunReport`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.RunReport`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Alias `ScopePolicy`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.policy.ScopePolicy`](ref:parrot.flows.dev_loop.test_scope.policy).
+Re-exported from [`parrot.flows.dev_loop.test_scope.policy.ScopePolicy`](API-Reference-parrot.flows.dev_loop.test_scope.policy).
 
 ## Alias `TIERS`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.policy.TIERS`](ref:parrot.flows.dev_loop.test_scope.policy).
+Re-exported from [`parrot.flows.dev_loop.test_scope.policy.TIERS`](API-Reference-parrot.flows.dev_loop.test_scope.policy).
 
 ## Alias `TestTarget`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.TestTarget`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.TestTarget`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Alias `distribution_of`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.mirror.distribution_of`](ref:parrot.flows.dev_loop.test_scope.mirror).
+Re-exported from [`parrot.flows.dev_loop.test_scope.mirror.distribution_of`](API-Reference-parrot.flows.dev_loop.test_scope.mirror).
 
 ## Alias `is_broad_pytest`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.contract.is_broad_pytest`](ref:parrot.flows.dev_loop.test_scope.contract).
+Re-exported from [`parrot.flows.dev_loop.test_scope.contract.is_broad_pytest`](API-Reference-parrot.flows.dev_loop.test_scope.contract).
 
 ## Alias `parse_junit_report`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.report.parse_junit_report`](ref:parrot.flows.dev_loop.test_scope.report).
+Re-exported from [`parrot.flows.dev_loop.test_scope.report.parse_junit_report`](API-Reference-parrot.flows.dev_loop.test_scope.report).
 
 ## Alias `pytest_file_targets`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.mirror.pytest_file_targets`](ref:parrot.flows.dev_loop.test_scope.mirror).
+Re-exported from [`parrot.flows.dev_loop.test_scope.mirror.pytest_file_targets`](API-Reference-parrot.flows.dev_loop.test_scope.mirror).

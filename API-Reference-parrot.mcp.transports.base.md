@@ -1,40 +1,40 @@
 # parrot.mcp.transports.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/mcp/transports/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/mcp/transports/base.py)
 
 ## Alias `APIKeyStore`
 
-Re-exported from [`parrot.mcp.oauth_server.APIKeyStore`](ref:parrot.mcp.oauth_server).
+Re-exported from [`parrot.mcp.oauth_server.APIKeyStore`](API-Reference-parrot.mcp.oauth_server).
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Alias `AuthMethod`
 
-Re-exported from [`parrot.mcp.config.AuthMethod`](ref:parrot.mcp.config).
+Re-exported from [`parrot.mcp.config.AuthMethod`](API-Reference-parrot.mcp.config).
 
 ## Alias `ExternalOAuthValidator`
 
-Re-exported from [`parrot.mcp.oauth_server.ExternalOAuthValidator`](ref:parrot.mcp.oauth_server).
+Re-exported from [`parrot.mcp.oauth_server.ExternalOAuthValidator`](API-Reference-parrot.mcp.oauth_server).
 
 ## Alias `LocalServerConfig`
 
-Re-exported from [`parrot.mcp.server_base.LocalServerConfig`](ref:parrot.mcp.server_base).
+Re-exported from [`parrot.mcp.server_base.LocalServerConfig`](API-Reference-parrot.mcp.server_base).
 
 ## Alias `MCPResource`
 
-Re-exported from [`parrot.mcp.resources.MCPResource`](ref:parrot.mcp.resources).
+Re-exported from [`parrot.mcp.resources.MCPResource`](API-Reference-parrot.mcp.resources).
 
 ## Attribute `MCPServerBase`
 
 ## Alias `MCPServerConfig`
 
-Re-exported from [`parrot.mcp.config.MCPServerConfig`](ref:parrot.mcp.config).
+Re-exported from [`parrot.mcp.config.MCPServerConfig`](API-Reference-parrot.mcp.config).
 
 ## Alias `OAuthAuthorizationServer`
 
-Re-exported from [`parrot.mcp.oauth_server.OAuthAuthorizationServer`](ref:parrot.mcp.oauth_server).
+Re-exported from [`parrot.mcp.oauth_server.OAuthAuthorizationServer`](API-Reference-parrot.mcp.oauth_server).
 
 ## Class `RemoteMCPServerBase`
 
@@ -117,4 +117,4 @@ Returns: `dict[str, Any]`
 
 ## Alias `WELL_KNOWN_PRM_PATH`
 
-Re-exported from [`parrot.mcp.oauth_server.WELL_KNOWN_PRM_PATH`](ref:parrot.mcp.oauth_server).
+Re-exported from [`parrot.mcp.oauth_server.WELL_KNOWN_PRM_PATH`](API-Reference-parrot.mcp.oauth_server).

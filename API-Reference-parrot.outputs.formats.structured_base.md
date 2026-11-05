@@ -1,6 +1,6 @@
 # parrot.outputs.formats.structured_base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-visualizations/src/parrot/outputs/formats/structured_base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-visualizations/src/parrot/outputs/formats/structured_base.py)
 
 FEAT-223 Module 1: Shared structured-output base mixin.
 
@@ -24,15 +24,15 @@ try/except and any error is logged at ``warning``, leaving
 
 ## Alias `OutputMode`
 
-Re-exported from [`parrot.models.outputs.OutputMode`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
 ## Alias `StructuredChartConfig`
 
-Re-exported from [`parrot.models.outputs.StructuredChartConfig`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.StructuredChartConfig`](API-Reference-parrot.models.outputs).
 
 ## Alias `StructuredMapConfig`
 
-Re-exported from [`parrot.models.outputs.StructuredMapConfig`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.StructuredMapConfig`](API-Reference-parrot.models.outputs).
 
 ## Class `StructuredOutputBase`
 
@@ -44,24 +44,24 @@ abstract method — it only adds extraction and envelope helpers.
 
 ## Alias `StructuredTableConfig`
 
-Re-exported from [`parrot.models.outputs.StructuredTableConfig`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.StructuredTableConfig`](API-Reference-parrot.models.outputs).
 
 ## Alias `TableRenderer`
 
-Re-exported from [`parrot.outputs.formats.table.TableRenderer`](ref:parrot.outputs.formats.table).
+Re-exported from [`parrot.outputs.formats.table.TableRenderer`](API-Reference-parrot.outputs.formats.table).
 
 ## Alias `chart_to_surface`
 
-Re-exported from [`parrot.outputs.a2ui.adapters.structured.chart_to_surface`](ref:parrot.outputs.a2ui.adapters.structured).
+Re-exported from [`parrot.outputs.a2ui.adapters.structured.chart_to_surface`](API-Reference-parrot.outputs.a2ui.adapters.structured).
 
 ## Alias `map_to_surface`
 
-Re-exported from [`parrot.outputs.a2ui.adapters.structured.map_to_surface`](ref:parrot.outputs.a2ui.adapters.structured).
+Re-exported from [`parrot.outputs.a2ui.adapters.structured.map_to_surface`](API-Reference-parrot.outputs.a2ui.adapters.structured).
 
 ## Alias `serialize`
 
-Re-exported from [`parrot.outputs.a2ui.serialization.serialize`](ref:parrot.outputs.a2ui.serialization).
+Re-exported from [`parrot.outputs.a2ui.serialization.serialize`](API-Reference-parrot.outputs.a2ui.serialization).
 
 ## Alias `table_to_surface`
 
-Re-exported from [`parrot.outputs.a2ui.adapters.structured.table_to_surface`](ref:parrot.outputs.a2ui.adapters.structured).
+Re-exported from [`parrot.outputs.a2ui.adapters.structured.table_to_surface`](API-Reference-parrot.outputs.a2ui.adapters.structured).

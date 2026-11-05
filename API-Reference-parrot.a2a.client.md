@@ -1,6 +1,6 @@
 # parrot.a2a.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/a2a/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/a2a/client.py)
 
 A2A Client - Connect to remote A2A agents from AI-Parrot.
 
@@ -313,48 +313,48 @@ Returns: `'A2ARemoteSkillTool'`
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Alias `AbstractToolArgsSchema`
 
-Re-exported from [`parrot.tools.abstract.AbstractToolArgsSchema`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractToolArgsSchema`](API-Reference-parrot.tools.abstract).
 
 ## Alias `AgentCard`
 
-Re-exported from [`parrot.a2a.models.AgentCard`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.AgentCard`](API-Reference-parrot.a2a.models).
 
 ## Alias `AgentSkill`
 
-Re-exported from [`parrot.a2a.models.AgentSkill`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.AgentSkill`](API-Reference-parrot.a2a.models).
 
 ## Alias `Artifact`
 
-Re-exported from [`parrot.a2a.models.Artifact`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.Artifact`](API-Reference-parrot.a2a.models).
 
 ## Alias `Message`
 
-Re-exported from [`parrot.a2a.models.Message`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.Message`](API-Reference-parrot.a2a.models).
 
 ## Alias `Part`
 
-Re-exported from [`parrot.a2a.models.Part`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.Part`](API-Reference-parrot.a2a.models).
 
 ## Alias `Task`
 
-Re-exported from [`parrot.a2a.models.Task`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.Task`](API-Reference-parrot.a2a.models).
 
 ## Alias `TaskPushNotificationConfig`
 
-Re-exported from [`parrot.a2a.models.TaskPushNotificationConfig`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.TaskPushNotificationConfig`](API-Reference-parrot.a2a.models).
 
 ## Alias `TaskState`
 
-Re-exported from [`parrot.a2a.models.TaskState`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.TaskState`](API-Reference-parrot.a2a.models).
 
 ## Alias `TaskStatus`
 
-Re-exported from [`parrot.a2a.models.TaskStatus`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.TaskStatus`](API-Reference-parrot.a2a.models).
 
 ## Alias `parse_task_state`
 
-Re-exported from [`parrot.a2a.models.parse_task_state`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.parse_task_state`](API-Reference-parrot.a2a.models).

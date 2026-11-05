@@ -1,12 +1,12 @@
 # parrot.handlers.metric_definitions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/metric_definitions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/metric_definitions.py)
 
 REST lane of the FEAT-756 metric registry: /api/v1/metrics[/schema|/{metric_id}].
 
 ## Alias `MetricDefinition`
 
-Re-exported from [`parrot.metrics.MetricDefinition`](ref:parrot.metrics).
+Re-exported from [`parrot.metrics.MetricDefinition`](API-Reference-parrot.metrics).
 
 ## Class `MetricDefinitionsHandler`
 
@@ -55,19 +55,19 @@ Returns: `web.Response`
 
 ## Alias `MetricVersionConflict`
 
-Re-exported from [`parrot.handlers.models.metric_definitions.MetricVersionConflict`](ref:parrot.handlers.models.metric_definitions).
+Re-exported from [`parrot.handlers.models.metric_definitions.MetricVersionConflict`](API-Reference-parrot.handlers.models.metric_definitions).
 
 ## Alias `MetricView`
 
-Re-exported from [`parrot.metrics.registry.MetricView`](ref:parrot.metrics.registry).
+Re-exported from [`parrot.metrics.registry.MetricView`](API-Reference-parrot.metrics.registry).
 
 ## Alias `PgMetricDefinitionStore`
 
-Re-exported from [`parrot.handlers.models.metric_definitions.PgMetricDefinitionStore`](ref:parrot.handlers.models.metric_definitions).
+Re-exported from [`parrot.handlers.models.metric_definitions.PgMetricDefinitionStore`](API-Reference-parrot.handlers.models.metric_definitions).
 
 ## Alias `RequestScope`
 
-Re-exported from [`parrot.handlers.scope.RequestScope`](ref:parrot.handlers.scope).
+Re-exported from [`parrot.handlers.scope.RequestScope`](API-Reference-parrot.handlers.scope).
 
 ## Class `UpsertMetricRequest`
 
@@ -81,4 +81,4 @@ Fields:
 
 ## Alias `get_scope_resolver`
 
-Re-exported from [`parrot.handlers.scope.get_scope_resolver`](ref:parrot.handlers.scope).
+Re-exported from [`parrot.handlers.scope.get_scope_resolver`](API-Reference-parrot.handlers.scope).

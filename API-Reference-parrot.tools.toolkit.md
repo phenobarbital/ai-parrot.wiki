@@ -1,20 +1,20 @@
 # parrot.tools.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/toolkit.py)
 
 AbstractToolkit for creating collections of tools from class methods.
 
 ## Alias `AbstractPermissionResolver`
 
-Re-exported from [`parrot.auth.resolver.AbstractPermissionResolver`](ref:parrot.auth.resolver).
+Re-exported from [`parrot.auth.resolver.AbstractPermissionResolver`](API-Reference-parrot.auth.resolver).
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Alias `AbstractToolArgsSchema`
 
-Re-exported from [`parrot.tools.abstract.AbstractToolArgsSchema`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractToolArgsSchema`](API-Reference-parrot.tools.abstract).
 
 ## Class `AbstractToolkit`
 
@@ -184,19 +184,19 @@ Returns: `dict[str, Any]` — Dictionary with toolkit information
 
 ## Alias `BASE_STATIC_URL`
 
-Re-exported from [`parrot.conf.BASE_STATIC_URL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.BASE_STATIC_URL`](API-Reference-parrot.conf).
 
 ## Alias `ConfigOption`
 
-Re-exported from [`parrot.tools.config_schema.ConfigOption`](ref:parrot.tools.config_schema).
+Re-exported from [`parrot.tools.config_schema.ConfigOption`](API-Reference-parrot.tools.config_schema).
 
 ## Alias `PermissionContext`
 
-Re-exported from [`parrot.auth.permission.PermissionContext`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.PermissionContext`](API-Reference-parrot.auth.permission).
 
 ## Alias `ServerManagedToolkit`
 
-Re-exported from [`parrot.tools.execution_gates.ServerManagedToolkit`](ref:parrot.tools.execution_gates).
+Re-exported from [`parrot.tools.execution_gates.ServerManagedToolkit`](API-Reference-parrot.tools.execution_gates).
 
 ## Class `ToolkitTool`
 
@@ -212,11 +212,11 @@ A specialized AbstractTool that wraps a method from a toolkit.
 
 ## Alias `checked_args_schema`
 
-Re-exported from [`parrot.tools.execution_gates.checked_args_schema`](ref:parrot.tools.execution_gates).
+Re-exported from [`parrot.tools.execution_gates.checked_args_schema`](API-Reference-parrot.tools.execution_gates).
 
 ## Alias `checked_executor`
 
-Re-exported from [`parrot.tools.execution_gates.checked_executor`](ref:parrot.tools.execution_gates).
+Re-exported from [`parrot.tools.execution_gates.checked_executor`](API-Reference-parrot.tools.execution_gates).
 
 ## Function `effective_access`
 
@@ -235,4 +235,4 @@ Returns: `Optional[str]`
 
 ## Alias `toolkit_server_params`
 
-Re-exported from [`parrot.tools.execution_gates.toolkit_server_params`](ref:parrot.tools.execution_gates).
+Re-exported from [`parrot.tools.execution_gates.toolkit_server_params`](API-Reference-parrot.tools.execution_gates).

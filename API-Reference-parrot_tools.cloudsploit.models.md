@@ -1,6 +1,6 @@
 # parrot_tools.cloudsploit.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/cloudsploit/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/cloudsploit/models.py)
 
 Pydantic data models for CloudSploit security scanning toolkit.
 

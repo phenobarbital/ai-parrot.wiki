@@ -1,6 +1,6 @@
 # parrot_tools.reddit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/reddit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/reddit.py)
 
 Reddit Toolkit for AI-Parrot.
 
@@ -9,7 +9,7 @@ implementing proper backoff retry for rate limiting and OAuth2 authentication.
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot_tools.toolkit.AbstractToolkit`](ref:parrot_tools.toolkit).
+Re-exported from `parrot_tools.toolkit.AbstractToolkit`.
 
 ## Class `Forbidden`
 
@@ -78,7 +78,7 @@ Fields:
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot_tools.abstract.ToolResult`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.ToolResult`.
 
 ## Function `safe_author`
 

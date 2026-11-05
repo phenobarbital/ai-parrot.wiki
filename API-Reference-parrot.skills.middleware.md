@@ -1,6 +1,6 @@
 # parrot.skills.middleware
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/skills/middleware.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/skills/middleware.py)
 
 Skill trigger middleware for the prompt pipeline.
 
@@ -11,15 +11,15 @@ triggers.
 
 ## Alias `AbstractBot`
 
-Re-exported from [`parrot.bots.abstract.AbstractBot`](ref:parrot.bots.abstract).
+Re-exported from [`parrot.bots.abstract.AbstractBot`](API-Reference-parrot.bots.abstract).
 
 ## Alias `PromptMiddleware`
 
-Re-exported from [`parrot.bots.middleware.PromptMiddleware`](ref:parrot.bots.middleware).
+Re-exported from [`parrot.bots.middleware.PromptMiddleware`](API-Reference-parrot.bots.middleware).
 
 ## Alias `SkillFileRegistry`
 
-Re-exported from [`parrot.skills.file_registry.SkillFileRegistry`](ref:parrot.skills.file_registry).
+Re-exported from [`parrot.skills.file_registry.SkillFileRegistry`](API-Reference-parrot.skills.file_registry).
 
 ## Function `create_skill_trigger_middleware`
 
@@ -47,4 +47,4 @@ Returns: `PromptMiddleware` — A configured PromptMiddleware instance.
 
 ## Alias `set_active_skill`
 
-Re-exported from [`parrot.skills.tenancy.set_active_skill`](ref:parrot.skills.tenancy).
+Re-exported from [`parrot.skills.tenancy.set_active_skill`](API-Reference-parrot.skills.tenancy).

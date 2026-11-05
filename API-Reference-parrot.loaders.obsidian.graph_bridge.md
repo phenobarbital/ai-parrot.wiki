@@ -1,6 +1,6 @@
 # parrot.loaders.obsidian.graph_bridge
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/loaders/obsidian/graph_bridge.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/loaders/obsidian/graph_bridge.py)
 
 ObsidianGraphBridge — vault link graph → GraphIndex nodes/edges.
 
@@ -23,15 +23,15 @@ in ``domain_tags``):
 
 ## Alias `EdgeKind`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.EdgeKind`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.EdgeKind`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `NodeKind`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.NodeKind`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.NodeKind`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `ObsidianCanvas`
 
-Re-exported from [`parrot.interfaces.obsidian.ObsidianCanvas`](ref:parrot.interfaces.obsidian).
+Re-exported from [`parrot.interfaces.obsidian.ObsidianCanvas`](API-Reference-parrot.interfaces.obsidian).
 
 ## Class `ObsidianGraphBridge`
 
@@ -96,18 +96,18 @@ Returns: `tuple[list[UniversalNode], list[UniversalEdge]]` — ``(nodes, edges)`
 
 ## Alias `ObsidianNote`
 
-Re-exported from [`parrot.interfaces.obsidian.ObsidianNote`](ref:parrot.interfaces.obsidian).
+Re-exported from [`parrot.interfaces.obsidian.ObsidianNote`](API-Reference-parrot.interfaces.obsidian).
 
 ## Alias `UniversalEdge`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.UniversalEdge`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.UniversalEdge`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `UniversalNode`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `VaultIndex`
 
-Re-exported from [`parrot.interfaces.obsidian.VaultIndex`](ref:parrot.interfaces.obsidian).
+Re-exported from [`parrot.interfaces.obsidian.VaultIndex`](API-Reference-parrot.interfaces.obsidian).
 
 ## Attribute `logger`

@@ -1,24 +1,24 @@
 # parrot.handlers.studio.storage.draft_repository
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/storage/draft_repository.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/storage/draft_repository.py)
 
 Agent Studio draft repository (spec §2.5): partitioned, guarded access to ``navigator.ai_agent_drafts``.
 
 ## Alias `NAVIGATOR_SCHEMA`
 
-Re-exported from [`parrot.handlers.studio.storage.repositories.NAVIGATOR_SCHEMA`](ref:parrot.handlers.studio.storage.repositories).
+Re-exported from [`parrot.handlers.studio.storage.repositories.NAVIGATOR_SCHEMA`](API-Reference-parrot.handlers.studio.storage.repositories).
 
 ## Alias `StudioAgentBundle`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioAgentBundle`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioAgentBundle`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioAgentHead`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioAgentHead`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioAgentHead`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioDraftRecord`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioDraftRecord`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioDraftRecord`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Class `StudioDraftRepository`
 
@@ -153,12 +153,12 @@ Returns: `bool`
 
 ## Alias `StudioNotFound`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioNotFound`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioNotFound`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioPartition`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioPartition`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioPartition`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioWriteGuard`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioWriteGuard`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioWriteGuard`](API-Reference-parrot.handlers.studio.storage.models).

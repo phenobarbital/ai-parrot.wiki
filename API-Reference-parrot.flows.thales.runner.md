@@ -1,6 +1,6 @@
 # parrot.flows.thales.runner
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/thales/runner.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/thales/runner.py)
 
 ThalesRunner — public Python API for the "Thales" research flow (FEAT-425 Module 5).
 
@@ -14,67 +14,67 @@ and aggregated into ``ThalesResult``.
 
 ## Alias `Artifact`
 
-Re-exported from [`parrot.storage.models.Artifact`](ref:parrot.storage.models).
+Re-exported from [`parrot.storage.models.Artifact`](API-Reference-parrot.storage.models).
 
 ## Alias `ArtifactRef`
 
-Re-exported from [`parrot.flows.thales.models.ArtifactRef`](ref:parrot.flows.thales.models).
+Re-exported from [`parrot.flows.thales.models.ArtifactRef`](API-Reference-parrot.flows.thales.models).
 
 ## Alias `ArtifactStore`
 
-Re-exported from [`parrot.storage.artifacts.ArtifactStore`](ref:parrot.storage.artifacts).
+Re-exported from [`parrot.storage.artifacts.ArtifactStore`](API-Reference-parrot.storage.artifacts).
 
 ## Alias `ArtifactType`
 
-Re-exported from [`parrot.storage.models.ArtifactType`](ref:parrot.storage.models).
+Re-exported from [`parrot.storage.models.ArtifactType`](API-Reference-parrot.storage.models).
 
 ## Alias `Bibliography`
 
-Re-exported from [`parrot.flows.thales.models.Bibliography`](ref:parrot.flows.thales.models).
+Re-exported from [`parrot.flows.thales.models.Bibliography`](API-Reference-parrot.flows.thales.models).
 
 ## Alias `DEFAULT_DEEP_RESEARCH_LLM`
 
-Re-exported from [`parrot.flows.thales.factories.DEFAULT_DEEP_RESEARCH_LLM`](ref:parrot.flows.thales.factories).
+Re-exported from [`parrot.flows.thales.factories.DEFAULT_DEEP_RESEARCH_LLM`](API-Reference-parrot.flows.thales.factories).
 
 ## Alias `DROPPED_DECK_SENTINEL`
 
-Re-exported from [`parrot.flows.thales.nodes.deck_builder.DROPPED_DECK_SENTINEL`](ref:parrot.flows.thales.nodes.deck_builder).
+Re-exported from [`parrot.flows.thales.nodes.deck_builder.DROPPED_DECK_SENTINEL`](API-Reference-parrot.flows.thales.nodes.deck_builder).
 
 ## Alias `FlowContext`
 
-Re-exported from [`parrot.bots.flows.core.context.FlowContext`](ref:parrot.bots.flows.core.context).
+Re-exported from [`parrot.bots.flows.core.context.FlowContext`](API-Reference-parrot.bots.flows.core.context).
 
 ## Alias `InfographicToolkit`
 
-Re-exported from [`parrot.tools.infographic_toolkit.InfographicToolkit`](ref:parrot.tools.infographic_toolkit).
+Re-exported from [`parrot.tools.infographic_toolkit.InfographicToolkit`](API-Reference-parrot.tools.infographic_toolkit).
 
 ## Alias `LLMFactory`
 
-Re-exported from [`parrot.clients.factory.LLMFactory`](ref:parrot.clients.factory).
+Re-exported from [`parrot.clients.factory.LLMFactory`](API-Reference-parrot.clients.factory).
 
 ## Alias `PlannerNode`
 
-Re-exported from [`parrot.flows.thales.nodes.PlannerNode`](ref:parrot.flows.thales.nodes).
+Re-exported from [`parrot.flows.thales.nodes.PlannerNode`](API-Reference-parrot.flows.thales.nodes).
 
 ## Alias `ResearchAngle`
 
-Re-exported from [`parrot.flows.thales.models.ResearchAngle`](ref:parrot.flows.thales.models).
+Re-exported from [`parrot.flows.thales.models.ResearchAngle`](API-Reference-parrot.flows.thales.models).
 
 ## Alias `ResearchDeck`
 
-Re-exported from [`parrot.flows.thales.models.ResearchDeck`](ref:parrot.flows.thales.models).
+Re-exported from [`parrot.flows.thales.models.ResearchDeck`](API-Reference-parrot.flows.thales.models).
 
 ## Alias `ThalesConfig`
 
-Re-exported from [`parrot.flows.thales.models.ThalesConfig`](ref:parrot.flows.thales.models).
+Re-exported from [`parrot.flows.thales.models.ThalesConfig`](API-Reference-parrot.flows.thales.models).
 
 ## Alias `ThalesNodeDeps`
 
-Re-exported from [`parrot.flows.thales.definition.ThalesNodeDeps`](ref:parrot.flows.thales.definition).
+Re-exported from [`parrot.flows.thales.definition.ThalesNodeDeps`](API-Reference-parrot.flows.thales.definition).
 
 ## Alias `ThalesResult`
 
-Re-exported from [`parrot.flows.thales.models.ThalesResult`](ref:parrot.flows.thales.models).
+Re-exported from [`parrot.flows.thales.models.ThalesResult`](API-Reference-parrot.flows.thales.models).
 
 ## Class `ThalesRunner`
 
@@ -122,4 +122,4 @@ Raises:
 
 ## Alias `assemble_thales_flow`
 
-Re-exported from [`parrot.flows.thales.definition.assemble_thales_flow`](ref:parrot.flows.thales.definition).
+Re-exported from [`parrot.flows.thales.definition.assemble_thales_flow`](API-Reference-parrot.flows.thales.definition).

@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.rest_field_resolver
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/rest_field_resolver.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/rest_field_resolver.py)
 
 RestFieldResolver service for FieldType.REST form fields.
 
@@ -45,7 +45,7 @@ Fields:
 
 ## Alias `AuthContext`
 
-Re-exported from [`parrot_formdesigner.services.auth_context.AuthContext`](ref:parrot_formdesigner.services.auth_context).
+Re-exported from [`parrot_formdesigner.services.auth_context.AuthContext`](API-Reference-parrot_formdesigner.services.auth_context).
 
 ## Class `CallbackRestFieldSpec`
 
@@ -196,6 +196,6 @@ Fields:
 
 ## Alias `get_form_callback`
 
-Re-exported from [`parrot_formdesigner.services.callback_registry.get_form_callback`](ref:parrot_formdesigner.services.callback_registry).
+Re-exported from [`parrot_formdesigner.services.callback_registry.get_form_callback`](API-Reference-parrot_formdesigner.services.callback_registry).
 
 ## Attribute `logger`

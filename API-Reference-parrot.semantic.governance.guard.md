@@ -1,6 +1,6 @@
 # parrot.semantic.governance.guard
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-semantic/src/parrot/semantic/governance/guard.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-semantic/src/parrot/semantic/governance/guard.py)
 
 Positive SQL guard: single SELECT, allowlisted tables/columns/functions, forced LIMIT.
 
@@ -10,15 +10,15 @@ Type: `frozenset[str]`
 
 ## Alias `Limits`
 
-Re-exported from [`parrot.semantic.models.Limits`](ref:parrot.semantic.models).
+Re-exported from [`parrot.semantic.models.Limits`](API-Reference-parrot.semantic.models).
 
 ## Alias `ModelPolicy`
 
-Re-exported from [`parrot.semantic.policy.ModelPolicy`](ref:parrot.semantic.policy).
+Re-exported from [`parrot.semantic.policy.ModelPolicy`](API-Reference-parrot.semantic.policy).
 
 ## Alias `PhysicalSchema`
 
-Re-exported from [`parrot.semantic.loader.PhysicalSchema`](ref:parrot.semantic.loader).
+Re-exported from [`parrot.semantic.loader.PhysicalSchema`](API-Reference-parrot.semantic.loader).
 
 ## Class `PositiveGuard`
 
@@ -51,7 +51,7 @@ Raises:
 
 ## Alias `SemanticValidationError`
 
-Re-exported from [`parrot.semantic.errors.SemanticValidationError`](ref:parrot.semantic.errors).
+Re-exported from [`parrot.semantic.errors.SemanticValidationError`](API-Reference-parrot.semantic.errors).
 
 ## Function `effective_allowed_functions`
 

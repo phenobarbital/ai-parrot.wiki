@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.brief_meta
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/sdd/scripts/brief_meta.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/scripts/brief_meta.py)
 
 Brief frontmatter model and worktree/index planning for ``/sdd-brief`` (FEAT-698).
 
@@ -60,17 +60,17 @@ Fields:
 
 ## Alias `SddConfig`
 
-Re-exported from [`parrot.sdd.config.SddConfig`](ref:parrot.sdd.config).
+Re-exported from [`parrot.sdd.config.SddConfig`](API-Reference-parrot.sdd.config).
 
 ## Attribute `SourceType`
 
 ## Alias `WORKTREE_ROOT`
 
-Re-exported from [`parrot.sdd.scripts.sdd_meta.WORKTREE_ROOT`](ref:parrot.sdd.scripts.sdd_meta).
+Re-exported from [`parrot.sdd.scripts.sdd_meta.WORKTREE_ROOT`](API-Reference-parrot.sdd.scripts.sdd_meta).
 
 ## Alias `WorktreePlan`
 
-Re-exported from [`parrot.sdd.scripts.sdd_meta.WorktreePlan`](ref:parrot.sdd.scripts.sdd_meta).
+Re-exported from [`parrot.sdd.scripts.sdd_meta.WorktreePlan`](API-Reference-parrot.sdd.scripts.sdd_meta).
 
 ## Function `brief_base_branches`
 
@@ -136,7 +136,7 @@ Returns: `str`
 
 ## Alias `load_sdd_config`
 
-Re-exported from [`parrot.sdd.config.load_sdd_config`](ref:parrot.sdd.config).
+Re-exported from [`parrot.sdd.config.load_sdd_config`](API-Reference-parrot.sdd.config).
 
 ## Attribute `logger`
 

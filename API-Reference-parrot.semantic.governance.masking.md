@@ -1,28 +1,28 @@
 # parrot.semantic.governance.masking
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-semantic/src/parrot/semantic/governance/masking.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-semantic/src/parrot/semantic/governance/masking.py)
 
 Rewrite projected masked columns per MaskRule.strategy (null / md5-hash / partial).
 
 ## Alias `ColumnUse`
 
-Re-exported from [`parrot.semantic.governance.lineage.ColumnUse`](ref:parrot.semantic.governance.lineage).
+Re-exported from [`parrot.semantic.governance.lineage.ColumnUse`](API-Reference-parrot.semantic.governance.lineage).
 
 ## Alias `MaskRule`
 
-Re-exported from [`parrot.semantic.policy.MaskRule`](ref:parrot.semantic.policy).
+Re-exported from [`parrot.semantic.policy.MaskRule`](API-Reference-parrot.semantic.policy).
 
 ## Alias `ModelPolicy`
 
-Re-exported from [`parrot.semantic.policy.ModelPolicy`](ref:parrot.semantic.policy).
+Re-exported from [`parrot.semantic.policy.ModelPolicy`](API-Reference-parrot.semantic.policy).
 
 ## Alias `PhysicalSchema`
 
-Re-exported from [`parrot.semantic.loader.PhysicalSchema`](ref:parrot.semantic.loader).
+Re-exported from [`parrot.semantic.loader.PhysicalSchema`](API-Reference-parrot.semantic.loader).
 
 ## Alias `SemanticAccessError`
 
-Re-exported from [`parrot.semantic.errors.SemanticAccessError`](ref:parrot.semantic.errors).
+Re-exported from [`parrot.semantic.errors.SemanticAccessError`](API-Reference-parrot.semantic.errors).
 
 ## Function `apply_masks`
 

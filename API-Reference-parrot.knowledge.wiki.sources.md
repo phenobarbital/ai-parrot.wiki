@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.sources
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/sources.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/sources.py)
 
 Source collection manager for the LLM Wiki feature (FEAT-260).
 
@@ -378,11 +378,11 @@ constraint).
 
 ## Alias `SourceManifestEntry`
 
-Re-exported from [`parrot.knowledge.wiki.models.SourceManifestEntry`](ref:parrot.knowledge.wiki.models).
+Re-exported from [`parrot.knowledge.wiki.models.SourceManifestEntry`](API-Reference-parrot.knowledge.wiki.models).
 
 ## Alias `create_source_backend`
 
-Re-exported from [`parrot.knowledge.wiki.sources_backend.create_source_backend`](ref:parrot.knowledge.wiki.sources_backend).
+Re-exported from [`parrot.knowledge.wiki.sources_backend.create_source_backend`](API-Reference-parrot.knowledge.wiki.sources_backend).
 
 ## Function `format_decision_log_details`
 

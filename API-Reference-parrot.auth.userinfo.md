@@ -1,6 +1,6 @@
 # parrot.auth.userinfo
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/auth/userinfo.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/userinfo.py)
 
 UserInfoService — curated, structured employee profile (FEAT-406).
 
@@ -56,7 +56,7 @@ Fields:
 
 ## Alias `TTLCache`
 
-Re-exported from [`parrot.stores.kb.cache.TTLCache`](ref:parrot.stores.kb.cache).
+Re-exported from [`parrot.stores.kb.cache.TTLCache`](API-Reference-parrot.stores.kb.cache).
 
 ## Class `UserInfoService`
 
@@ -107,6 +107,6 @@ Returns: `EmployeeProfile | None` — The `EmployeeProfile` when exactly one `au
 
 ## Alias `lazy_import`
 
-Re-exported from [`parrot._imports.lazy_import`](ref:parrot._imports).
+Re-exported from [`parrot._imports.lazy_import`](API-Reference-parrot._imports).
 
 ## Attribute `logger`

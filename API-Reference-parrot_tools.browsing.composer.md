@@ -1,6 +1,6 @@
 # parrot_tools.browsing.composer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/browsing/composer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/browsing/composer.py)
 
 Composer — deterministic expansion of catalogued actions into a flat,
 executable sequence.
@@ -17,7 +17,7 @@ Handles:
 
 ## Alias `ActionCatalog`
 
-Re-exported from [`parrot_tools.browsing.catalog.ActionCatalog`](ref:parrot_tools.browsing.catalog).
+Re-exported from [`parrot_tools.browsing.catalog.ActionCatalog`](API-Reference-parrot_tools.browsing.catalog).
 
 ## Attribute `MAX_COMPOSE_DEPTH`
 
@@ -41,7 +41,7 @@ Fields:
 
 ## Alias `SiteAction`
 
-Re-exported from [`parrot_tools.browsing.models.SiteAction`](ref:parrot_tools.browsing.models).
+Re-exported from [`parrot_tools.browsing.models.SiteAction`](API-Reference-parrot_tools.browsing.models).
 
 ## Function `expand_action`
 
@@ -94,12 +94,12 @@ Raises:
 
 ## Alias `render_value`
 
-Re-exported from [`parrot_tools.browsing.templating.render_value`](ref:parrot_tools.browsing.templating).
+Re-exported from [`parrot_tools.browsing.templating.render_value`](API-Reference-parrot_tools.browsing.templating).
 
 ## Alias `resolve_params`
 
-Re-exported from [`parrot_tools.browsing.templating.resolve_params`](ref:parrot_tools.browsing.templating).
+Re-exported from [`parrot_tools.browsing.templating.resolve_params`](API-Reference-parrot_tools.browsing.templating).
 
 ## Alias `slugify`
 
-Re-exported from [`parrot_tools.browsing.models.slugify`](ref:parrot_tools.browsing.models).
+Re-exported from [`parrot_tools.browsing.models.slugify`](API-Reference-parrot_tools.browsing.models).

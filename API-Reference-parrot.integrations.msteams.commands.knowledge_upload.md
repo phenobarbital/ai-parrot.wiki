@@ -1,6 +1,6 @@
 # parrot.integrations.msteams.commands.knowledge_upload
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/commands/knowledge_upload.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msteams/commands/knowledge_upload.py)
 
 MS Teams commands for chat-driven knowledge upload (FEAT-647).
 
@@ -12,11 +12,11 @@ Type: `dict[str, UploadTargetKind]`
 
 ## Alias `KnowledgeUploadService`
 
-Re-exported from [`parrot.integrations.knowledge_upload.service.KnowledgeUploadService`](ref:parrot.integrations.knowledge_upload.service).
+Re-exported from [`parrot.integrations.knowledge_upload.service.KnowledgeUploadService`](API-Reference-parrot.integrations.knowledge_upload.service).
 
 ## Alias `MSTeamsCommandRouter`
 
-Re-exported from [`parrot.integrations.msteams.commands.MSTeamsCommandRouter`](ref:parrot.integrations.msteams.commands).
+Re-exported from [`parrot.integrations.msteams.commands.MSTeamsCommandRouter`](API-Reference-parrot.integrations.msteams.commands).
 
 ## Class `TeamsKnowledgeUpload`
 
@@ -78,19 +78,19 @@ Validate, pre-authorize, download, submit, and arrange a proactive completion no
 
 ## Alias `UploadOutcome`
 
-Re-exported from [`parrot.integrations.knowledge_upload.models.UploadOutcome`](ref:parrot.integrations.knowledge_upload.models).
+Re-exported from [`parrot.integrations.knowledge_upload.models.UploadOutcome`](API-Reference-parrot.integrations.knowledge_upload.models).
 
 ## Alias `UploadRequest`
 
-Re-exported from [`parrot.integrations.knowledge_upload.models.UploadRequest`](ref:parrot.integrations.knowledge_upload.models).
+Re-exported from [`parrot.integrations.knowledge_upload.models.UploadRequest`](API-Reference-parrot.integrations.knowledge_upload.models).
 
 ## Alias `UploadTargetKind`
 
-Re-exported from [`parrot.integrations.knowledge_upload.models.UploadTargetKind`](ref:parrot.integrations.knowledge_upload.models).
+Re-exported from [`parrot.integrations.knowledge_upload.models.UploadTargetKind`](API-Reference-parrot.integrations.knowledge_upload.models).
 
 ## Alias `UploaderIdentity`
 
-Re-exported from [`parrot.integrations.knowledge_upload.models.UploaderIdentity`](ref:parrot.integrations.knowledge_upload.models).
+Re-exported from [`parrot.integrations.knowledge_upload.models.UploaderIdentity`](API-Reference-parrot.integrations.knowledge_upload.models).
 
 ## Function `register_knowledge_upload_commands`
 

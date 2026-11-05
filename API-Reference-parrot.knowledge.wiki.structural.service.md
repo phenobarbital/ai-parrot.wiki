@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.structural.service
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/structural/service.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/structural/service.py)
 
 ``StructuralService`` — symbol lookup, code outline, blast radius.
 
@@ -14,7 +14,7 @@ facts.
 
 ## Alias `BaseWikiStore`
 
-Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Class `BlastRadiusOutput`
 
@@ -45,11 +45,11 @@ Fields:
 
 ## Alias `DEFAULT_EXCLUDE_DIRS`
 
-Re-exported from [`parrot.knowledge.wiki.repo_scan.DEFAULT_EXCLUDE_DIRS`](ref:parrot.knowledge.wiki.repo_scan).
+Re-exported from [`parrot.knowledge.wiki.repo_scan.DEFAULT_EXCLUDE_DIRS`](API-Reference-parrot.knowledge.wiki.repo_scan).
 
 ## Alias `FederatedWikiStore`
 
-Re-exported from [`parrot.knowledge.wiki.federation.FederatedWikiStore`](ref:parrot.knowledge.wiki.federation).
+Re-exported from [`parrot.knowledge.wiki.federation.FederatedWikiStore`](API-Reference-parrot.knowledge.wiki.federation).
 
 ## Class `ImpactedSymbol`
 
@@ -150,7 +150,7 @@ Fields:
 
 ## Alias `SymbolKind`
 
-Re-exported from [`parrot.knowledge.wiki.symbols.SymbolKind`](ref:parrot.knowledge.wiki.symbols).
+Re-exported from [`parrot.knowledge.wiki.symbols.SymbolKind`](API-Reference-parrot.knowledge.wiki.symbols).
 
 ## Class `SymbolLookupOutput`
 
@@ -166,42 +166,42 @@ Fields:
 
 ## Alias `SymbolRecord`
 
-Re-exported from [`parrot.knowledge.wiki.symbols.SymbolRecord`](ref:parrot.knowledge.wiki.symbols).
+Re-exported from [`parrot.knowledge.wiki.symbols.SymbolRecord`](API-Reference-parrot.knowledge.wiki.symbols).
 
 ## Alias `WikiProjectConfig`
 
-Re-exported from [`parrot.knowledge.wiki.project.WikiProjectConfig`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.WikiProjectConfig`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `file_concept_id`
 
-Re-exported from [`parrot.knowledge.wiki.repo_scan.file_concept_id`](ref:parrot.knowledge.wiki.repo_scan).
+Re-exported from [`parrot.knowledge.wiki.repo_scan.file_concept_id`](API-Reference-parrot.knowledge.wiki.repo_scan).
 
 ## Attribute `logger`
 
 ## Alias `parse_sym_id`
 
-Re-exported from [`parrot.knowledge.wiki.symbols.parse_sym_id`](ref:parrot.knowledge.wiki.symbols).
+Re-exported from [`parrot.knowledge.wiki.symbols.parse_sym_id`](API-Reference-parrot.knowledge.wiki.symbols).
 
 ## Alias `qualify_id`
 
-Re-exported from [`parrot.knowledge.wiki.context.qualify_id`](ref:parrot.knowledge.wiki.context).
+Re-exported from [`parrot.knowledge.wiki.context.qualify_id`](API-Reference-parrot.knowledge.wiki.context).
 
 ## Alias `scan_repository`
 
-Re-exported from [`parrot.knowledge.wiki.repo_scan.scan_repository`](ref:parrot.knowledge.wiki.repo_scan).
+Re-exported from [`parrot.knowledge.wiki.repo_scan.scan_repository`](API-Reference-parrot.knowledge.wiki.repo_scan).
 
 ## Alias `split_namespaced_id`
 
-Re-exported from [`parrot.knowledge.wiki.context.split_namespaced_id`](ref:parrot.knowledge.wiki.context).
+Re-exported from [`parrot.knowledge.wiki.context.split_namespaced_id`](API-Reference-parrot.knowledge.wiki.context).
 
 ## Alias `sym_concept_id`
 
-Re-exported from [`parrot.knowledge.wiki.symbols.sym_concept_id`](ref:parrot.knowledge.wiki.symbols).
+Re-exported from [`parrot.knowledge.wiki.symbols.sym_concept_id`](API-Reference-parrot.knowledge.wiki.symbols).
 
 ## Alias `symbol_from_page`
 
-Re-exported from [`parrot.knowledge.wiki.symbols.symbol_from_page`](ref:parrot.knowledge.wiki.symbols).
+Re-exported from [`parrot.knowledge.wiki.symbols.symbol_from_page`](API-Reference-parrot.knowledge.wiki.symbols).
 
 ## Alias `wiki_write_lock`
 
-Re-exported from [`parrot.knowledge.wiki.project.wiki_write_lock`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.wiki_write_lock`](API-Reference-parrot.knowledge.wiki.project).

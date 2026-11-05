@@ -1,12 +1,12 @@
 # parrot.experts.activation
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/experts/activation.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/experts/activation.py)
 
 Attribution scope for an expert activation (FEAT-778 M3, G8).
 
 ## Alias `ExpertAgent`
 
-Re-exported from [`parrot.experts.agent.ExpertAgent`](ref:parrot.experts.agent).
+Re-exported from [`parrot.experts.agent.ExpertAgent`](API-Reference-parrot.experts.agent).
 
 ## Function `activate_expert`
 
@@ -24,8 +24,8 @@ Returns: `AsyncIterator['ExpertAgent']`
 
 ## Alias `agent_identity`
 
-Re-exported from [`parrot.observability.context.agent_identity`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.agent_identity`](API-Reference-parrot.observability.context).
 
 ## Alias `usage_attribution`
 
-Re-exported from [`parrot.observability.context.usage_attribution`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.usage_attribution`](API-Reference-parrot.observability.context).

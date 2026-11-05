@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.workday.handlers.import_reported_time_blocks
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/import_reported_time_blocks.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/import_reported_time_blocks.py)
 
 ImportReportedTimeBlocksType — handler for Import_Reported_Time_Blocks.
 
@@ -14,7 +14,7 @@ Acknowledgment shape (same as Import_Time_Clock_Events):
 
 ## Alias `ClockEventResult`
 
-Re-exported from [`parrot_tools.interfaces.workday.models.clock_event.ClockEventResult`](ref:parrot_tools.interfaces.workday.models.clock_event).
+Re-exported from [`parrot_tools.interfaces.workday.models.clock_event.ClockEventResult`](API-Reference-parrot_tools.interfaces.workday.models.clock_event).
 
 ## Class `ImportReportedTimeBlocksType`
 
@@ -63,8 +63,8 @@ Returns: `pd.DataFrame` — DataFrame with one row per input block: submitted, e
 
 ## Alias `ReportedTimeBlock`
 
-Re-exported from [`parrot_tools.interfaces.workday.models.clock_event.ReportedTimeBlock`](ref:parrot_tools.interfaces.workday.models.clock_event).
+Re-exported from [`parrot_tools.interfaces.workday.models.clock_event.ReportedTimeBlock`](API-Reference-parrot_tools.interfaces.workday.models.clock_event).
 
 ## Alias `WorkdayWriteTypeBase`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.base.WorkdayWriteTypeBase`](ref:parrot_tools.interfaces.workday.handlers.base).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.base.WorkdayWriteTypeBase`](API-Reference-parrot_tools.interfaces.workday.handlers.base).

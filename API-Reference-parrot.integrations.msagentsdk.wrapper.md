@@ -1,6 +1,6 @@
 # parrot.integrations.msagentsdk.wrapper
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msagentsdk/wrapper.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msagentsdk/wrapper.py)
 
 Integration wrapper for the Microsoft 365 Agents SDK.
 
@@ -10,19 +10,19 @@ aiohttp application, and bridges incoming HTTP requests to
 
 ## Alias `AbstractBot`
 
-Re-exported from [`parrot.bots.abstract.AbstractBot`](ref:parrot.bots.abstract).
+Re-exported from [`parrot.bots.abstract.AbstractBot`](API-Reference-parrot.bots.abstract).
 
 ## Alias `CanonicalIdentityMapper`
 
-Re-exported from [`parrot.auth.identity.CanonicalIdentityMapper`](ref:parrot.auth.identity).
+Re-exported from [`parrot.auth.identity.CanonicalIdentityMapper`](API-Reference-parrot.auth.identity).
 
 ## Alias `CredentialBroker`
 
-Re-exported from [`parrot.auth.broker.CredentialBroker`](ref:parrot.auth.broker).
+Re-exported from [`parrot.auth.broker.CredentialBroker`](API-Reference-parrot.auth.broker).
 
 ## Alias `MSAgentSDKConfig`
 
-Re-exported from [`parrot.integrations.msagentsdk.models.MSAgentSDKConfig`](ref:parrot.integrations.msagentsdk.models).
+Re-exported from [`parrot.integrations.msagentsdk.models.MSAgentSDKConfig`](API-Reference-parrot.integrations.msagentsdk.models).
 
 ## Class `MSAgentSDKWrapper`
 

@@ -1,6 +1,6 @@
 # parrot_tools.scraping.plan_generator
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/scraping/plan_generator.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/scraping/plan_generator.py)
 
 PlanGenerator — LLM-based scraping plan generation.
 
@@ -13,7 +13,7 @@ the JSON response into a ScrapingPlan.
 
 ## Alias `PageSnapshot`
 
-Re-exported from [`parrot_tools.scraping.page_snapshot.PageSnapshot`](ref:parrot_tools.scraping.page_snapshot).
+Re-exported from [`parrot_tools.scraping.page_snapshot.PageSnapshot`](API-Reference-parrot_tools.scraping.page_snapshot).
 
 ## Class `PlanGenerator`
 
@@ -77,10 +77,10 @@ Returns: `ScrapingPlan` — A refined ``ScrapingPlan`` (full replacement, not a 
 
 ## Alias `ScrapingPlan`
 
-Re-exported from [`parrot_tools.scraping.plan.ScrapingPlan`](ref:parrot_tools.scraping.plan).
+Re-exported from [`parrot_tools.scraping.plan.ScrapingPlan`](API-Reference-parrot_tools.scraping.plan).
 
 ## Alias `fetch_snapshot`
 
-Re-exported from [`parrot_tools.scraping.page_snapshot.fetch_snapshot`](ref:parrot_tools.scraping.page_snapshot).
+Re-exported from [`parrot_tools.scraping.page_snapshot.fetch_snapshot`](API-Reference-parrot_tools.scraping.page_snapshot).
 
 ## Attribute `logger`

@@ -1,6 +1,6 @@
 # parrot.tools.compression.stage
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/compression/stage.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/compression/stage.py)
 
 ``CompressionStage`` — the pure, independently testable core of the
 tool-result compression pipeline (spec Sec 3 Module 2).
@@ -17,11 +17,11 @@ touch ``parrot.tools.manager``. Wiring this stage into
 
 ## Alias `BudgetRouter`
 
-Re-exported from [`parrot.tools.compression.budget.BudgetRouter`](ref:parrot.tools.compression.budget).
+Re-exported from [`parrot.tools.compression.budget.BudgetRouter`](API-Reference-parrot.tools.compression.budget).
 
 ## Alias `CompressionOutcome`
 
-Re-exported from [`parrot.tools.compression.protocol.CompressionOutcome`](ref:parrot.tools.compression.protocol).
+Re-exported from [`parrot.tools.compression.protocol.CompressionOutcome`](API-Reference-parrot.tools.compression.protocol).
 
 ## Class `CompressionStage`
 
@@ -59,19 +59,19 @@ Returns: `tuple[Any, dict[str, Any]]` — A ``(payload, compression_metadata)`` 
 
 ## Alias `CompressionTee`
 
-Re-exported from [`parrot.tools.compression.tee.CompressionTee`](ref:parrot.tools.compression.tee).
+Re-exported from [`parrot.tools.compression.tee.CompressionTee`](API-Reference-parrot.tools.compression.tee).
 
 ## Alias `CompressorRegistry`
 
-Re-exported from [`parrot.tools.compression.registry.CompressorRegistry`](ref:parrot.tools.compression.registry).
+Re-exported from [`parrot.tools.compression.registry.CompressorRegistry`](API-Reference-parrot.tools.compression.registry).
 
 ## Alias `FilterLevel`
 
-Re-exported from [`parrot.tools.compression.levels.FilterLevel`](ref:parrot.tools.compression.levels).
+Re-exported from [`parrot.tools.compression.levels.FilterLevel`](API-Reference-parrot.tools.compression.levels).
 
 ## Alias `Route`
 
-Re-exported from [`parrot.tools.compression.budget.Route`](ref:parrot.tools.compression.budget).
+Re-exported from [`parrot.tools.compression.budget.Route`](API-Reference-parrot.tools.compression.budget).
 
 ## Attribute `TeeCallback`
 
@@ -79,18 +79,18 @@ Re-exported from [`parrot.tools.compression.budget.Route`](ref:parrot.tools.comp
 
 ## Alias `attach_tee_pointer`
 
-Re-exported from [`parrot.tools.compression.tee.attach_tee_pointer`](ref:parrot.tools.compression.tee).
+Re-exported from [`parrot.tools.compression.tee.attach_tee_pointer`](API-Reference-parrot.tools.compression.tee).
 
 ## Alias `cap`
 
-Re-exported from [`parrot.tools.compression.levels.cap`](ref:parrot.tools.compression.levels).
+Re-exported from [`parrot.tools.compression.levels.cap`](API-Reference-parrot.tools.compression.levels).
 
 ## Alias `get_codec`
 
-Re-exported from [`parrot.tools.compression.protocol.get_codec`](ref:parrot.tools.compression.protocol).
+Re-exported from [`parrot.tools.compression.protocol.get_codec`](API-Reference-parrot.tools.compression.protocol).
 
 ## Alias `is_rust_available`
 
-Re-exported from [`parrot.tools.compression.budget.is_rust_available`](ref:parrot.tools.compression.budget).
+Re-exported from [`parrot.tools.compression.budget.is_rust_available`](API-Reference-parrot.tools.compression.budget).
 
 ## Attribute `logger`

@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.tree_ops
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/pageindex/tree_ops.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/tree_ops.py)
 
 Mutation helpers for PageIndex trees.
 
@@ -33,7 +33,7 @@ Returns: `bool`
 
 ## Alias `find_node_by_id`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.find_node_by_id`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.find_node_by_id`](API-Reference-parrot.knowledge.pageindex.utils).
 
 ## Function `make_folder_node`
 
@@ -85,4 +85,4 @@ Returns: `list[str]`
 
 ## Alias `write_node_id`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.write_node_id`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.write_node_id`](API-Reference-parrot.knowledge.pageindex.utils).

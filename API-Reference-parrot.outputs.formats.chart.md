@@ -1,6 +1,6 @@
 # parrot.outputs.formats.chart
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-visualizations/src/parrot/outputs/formats/chart.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-visualizations/src/parrot/outputs/formats/chart.py)
 
 ## Class `BaseChart`
 
@@ -26,6 +26,6 @@ Returns: `str` — HTML string based on mode
 
 ## Alias `BaseRenderer`
 
-Re-exported from [`parrot.outputs.formats.base.BaseRenderer`](ref:parrot.outputs.formats.base).
+Re-exported from [`parrot.outputs.formats.base.BaseRenderer`](API-Reference-parrot.outputs.formats.base).
 
 ## Attribute `IPYWIDGETS_AVAILABLE`

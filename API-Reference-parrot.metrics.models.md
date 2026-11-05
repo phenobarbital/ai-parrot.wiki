@@ -1,6 +1,6 @@
 # parrot.metrics.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/metrics/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/metrics/models.py)
 
 Metric definition models (FEAT-756 §2). Pure Pydantic — no a2ui / tools imports.
 
@@ -277,4 +277,4 @@ Fields:
 
 ## Alias `validate_tenant_id`
 
-Re-exported from [`parrot.skills.tenancy.validate_tenant_id`](ref:parrot.skills.tenancy).
+Re-exported from [`parrot.skills.tenancy.validate_tenant_id`](API-Reference-parrot.skills.tenancy).

@@ -1,6 +1,6 @@
 # parrot.memory.dream.brain
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/memory/dream/brain.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/memory/dream/brain.py)
 
 BrainStore — lean wiki writer/reader for the dream cycle (FEAT-390).
 
@@ -81,16 +81,16 @@ Returns: `str` — The page id in the destination store (same as ``page_id`` whe
 
 ## Alias `WikiPageRecord`
 
-Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `create_wiki_store`
 
-Re-exported from [`parrot.knowledge.wiki.create_wiki_store`](ref:parrot.knowledge.wiki).
+Re-exported from [`parrot.knowledge.wiki.create_wiki_store`](API-Reference-parrot.knowledge.wiki).
 
 ## Alias `estimate_tokens`
 
-Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `pack_results`
 
-Re-exported from [`parrot.knowledge.wiki.pack_results`](ref:parrot.knowledge.wiki).
+Re-exported from [`parrot.knowledge.wiki.pack_results`](API-Reference-parrot.knowledge.wiki).

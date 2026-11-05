@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.linked.pytransform
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/outputs/a2ui/linked/pytransform.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/linked/pytransform.py)
 
 Server-side Python transformers for linked sources (FEAT-636 M2).
 
@@ -10,7 +10,7 @@ REGISTERED NAME from ``transformer_registry`` (G1: never stored or dynamically i
 
 ## Alias `PythonTransform`
 
-Re-exported from [`parrot.outputs.a2ui.linked.models.PythonTransform`](ref:parrot.outputs.a2ui.linked.models).
+Re-exported from [`parrot.outputs.a2ui.linked.models.PythonTransform`](API-Reference-parrot.outputs.a2ui.linked.models).
 
 ## Attribute `TRANSFORMER_NOT_REGISTERED`
 

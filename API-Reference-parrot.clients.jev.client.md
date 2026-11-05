@@ -1,6 +1,6 @@
 # parrot.clients.jev.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-jev/src/parrot/clients/jev/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-jev/src/parrot/clients/jev/client.py)
 
 TypeSafe AI System One client (Jev) for AI-Parrot.
 
@@ -34,15 +34,15 @@ the status → error mapping) is implemented here over ``aiohttp`` with
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.AIMessage`](ref:parrot.models).
+Re-exported from [`parrot.models.AIMessage`](API-Reference-parrot.models).
 
 ## Alias `AbstractClient`
 
-Re-exported from [`parrot.clients.base.AbstractClient`](ref:parrot.clients.base).
+Re-exported from [`parrot.clients.base.AbstractClient`](API-Reference-parrot.clients.base).
 
 ## Alias `CompletionUsage`
 
-Re-exported from [`parrot.models.CompletionUsage`](ref:parrot.models).
+Re-exported from [`parrot.models.CompletionUsage`](API-Reference-parrot.models).
 
 ## Attribute `DEFAULT_BASE_URL`
 
@@ -50,15 +50,15 @@ Re-exported from [`parrot.models.CompletionUsage`](ref:parrot.models).
 
 ## Alias `HistoryMessage`
 
-Re-exported from [`parrot.memory.render.HistoryMessage`](ref:parrot.memory.render).
+Re-exported from [`parrot.memory.render.HistoryMessage`](API-Reference-parrot.memory.render).
 
 ## Alias `InvokeResult`
 
-Re-exported from [`parrot.models.responses.InvokeResult`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.InvokeResult`](API-Reference-parrot.models.responses).
 
 ## Alias `JevAPIError`
 
-Re-exported from [`parrot.clients.jev.exceptions.JevAPIError`](ref:parrot.clients.jev.exceptions).
+Re-exported from [`parrot.clients.jev.exceptions.JevAPIError`](API-Reference-parrot.clients.jev.exceptions).
 
 ## Class `JevClient`
 
@@ -286,23 +286,23 @@ Returns: `List[AIMessage]` — The ``AIMessage`` for each request, in order.
 
 ## Alias `JevConfigurationError`
 
-Re-exported from [`parrot.clients.jev.exceptions.JevConfigurationError`](ref:parrot.clients.jev.exceptions).
+Re-exported from [`parrot.clients.jev.exceptions.JevConfigurationError`](API-Reference-parrot.clients.jev.exceptions).
 
 ## Alias `JevConnectionError`
 
-Re-exported from [`parrot.clients.jev.exceptions.JevConnectionError`](ref:parrot.clients.jev.exceptions).
+Re-exported from [`parrot.clients.jev.exceptions.JevConnectionError`](API-Reference-parrot.clients.jev.exceptions).
 
 ## Alias `JevError`
 
-Re-exported from [`parrot.clients.jev.exceptions.JevError`](ref:parrot.clients.jev.exceptions).
+Re-exported from [`parrot.clients.jev.exceptions.JevError`](API-Reference-parrot.clients.jev.exceptions).
 
 ## Alias `JevModel`
 
-Re-exported from [`parrot.clients.jev.models.JevModel`](ref:parrot.clients.jev.models).
+Re-exported from [`parrot.clients.jev.models.JevModel`](API-Reference-parrot.clients.jev.models).
 
 ## Alias `ListModelsResponse`
 
-Re-exported from [`parrot.clients.jev.models.ListModelsResponse`](ref:parrot.clients.jev.models).
+Re-exported from [`parrot.clients.jev.models.ListModelsResponse`](API-Reference-parrot.clients.jev.models).
 
 ## Attribute `MAX_RETRY_AFTER`
 
@@ -310,21 +310,21 @@ Re-exported from [`parrot.clients.jev.models.ListModelsResponse`](ref:parrot.cli
 
 ## Alias `MessageResponse`
 
-Re-exported from [`parrot.clients.base.MessageResponse`](ref:parrot.clients.base).
+Re-exported from [`parrot.clients.base.MessageResponse`](API-Reference-parrot.clients.base).
 
 ## Alias `ModelMetadata`
 
-Re-exported from [`parrot.clients.jev.models.ModelMetadata`](ref:parrot.clients.jev.models).
+Re-exported from [`parrot.clients.jev.models.ModelMetadata`](API-Reference-parrot.clients.jev.models).
 
 ## Alias `QuestionInput`
 
-Re-exported from [`parrot.clients.jev.models.QuestionInput`](ref:parrot.clients.jev.models).
+Re-exported from [`parrot.clients.jev.models.QuestionInput`](API-Reference-parrot.clients.jev.models).
 
 ## Attribute `QuestionsInput`
 
 ## Alias `REQUEST_ID_HEADER`
 
-Re-exported from [`parrot.clients.jev.exceptions.REQUEST_ID_HEADER`](ref:parrot.clients.jev.exceptions).
+Re-exported from [`parrot.clients.jev.exceptions.REQUEST_ID_HEADER`](API-Reference-parrot.clients.jev.exceptions).
 
 ## Attribute `RETRYABLE_STATUSES`
 
@@ -332,36 +332,36 @@ Re-exported from [`parrot.clients.jev.exceptions.REQUEST_ID_HEADER`](ref:parrot.
 
 ## Alias `StateContent`
 
-Re-exported from [`parrot.clients.jev.models.JSONContent`](ref:parrot.clients.jev.models).
+Re-exported from [`parrot.clients.jev.models.JSONContent`](API-Reference-parrot.clients.jev.models).
 
 ## Alias `StructuredOutputConfig`
 
-Re-exported from [`parrot.models.StructuredOutputConfig`](ref:parrot.models).
+Re-exported from [`parrot.models.StructuredOutputConfig`](API-Reference-parrot.models).
 
 ## Alias `SystemOneResponse`
 
-Re-exported from [`parrot.clients.jev.models.SystemOneResponse`](ref:parrot.clients.jev.models).
+Re-exported from [`parrot.clients.jev.models.SystemOneResponse`](API-Reference-parrot.clients.jev.models).
 
 ## Alias `answers_to_type`
 
-Re-exported from [`parrot.clients.jev.schema.answers_to_type`](ref:parrot.clients.jev.schema).
+Re-exported from [`parrot.clients.jev.schema.answers_to_type`](API-Reference-parrot.clients.jev.schema).
 
 ## Alias `api_error`
 
-Re-exported from [`parrot.clients.jev.exceptions.api_error`](ref:parrot.clients.jev.exceptions).
+Re-exported from [`parrot.clients.jev.exceptions.api_error`](API-Reference-parrot.clients.jev.exceptions).
 
 ## Alias `current_session_id`
 
-Re-exported from [`parrot.observability.context.current_session_id`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_session_id`](API-Reference-parrot.observability.context).
 
 ## Alias `current_user_id`
 
-Re-exported from [`parrot.observability.context.current_user_id`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_user_id`](API-Reference-parrot.observability.context).
 
 ## Alias `normalize_questions`
 
-Re-exported from [`parrot.clients.jev.models.normalize_questions`](ref:parrot.clients.jev.models).
+Re-exported from [`parrot.clients.jev.models.normalize_questions`](API-Reference-parrot.clients.jev.models).
 
 ## Alias `questions_from_type`
 
-Re-exported from [`parrot.clients.jev.schema.questions_from_type`](ref:parrot.clients.jev.schema).
+Re-exported from [`parrot.clients.jev.schema.questions_from_type`](API-Reference-parrot.clients.jev.schema).

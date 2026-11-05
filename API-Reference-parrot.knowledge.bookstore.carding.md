@@ -1,6 +1,6 @@
 # parrot.knowledge.bookstore.carding
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/bookstore/carding.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/bookstore/carding.py)
 
 Card derivation helpers — slugs, ToC digests, and LLM carding.
 
@@ -10,15 +10,15 @@ library stays usable without any model configured.
 
 ## Alias `CardDraft`
 
-Re-exported from [`parrot.knowledge.bookstore.models.CardDraft`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.CardDraft`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Alias `Genre`
 
-Re-exported from [`parrot.knowledge.bookstore.models.Genre`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.Genre`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Alias `TocEntry`
 
-Re-exported from [`parrot.knowledge.bookstore.models.TocEntry`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.TocEntry`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Function `derive_toc`
 

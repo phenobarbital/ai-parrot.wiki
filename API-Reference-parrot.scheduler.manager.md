@@ -1,6 +1,6 @@
 # parrot.scheduler.manager
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/scheduler/manager.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/scheduler/manager.py)
 
 Agent scheduler layer for AI-Parrot (FEAT-644).
 
@@ -42,7 +42,7 @@ Base startup, then BotManager fallback (``app['bot_manager']``) and bot schedule
 
 ## Alias `ScheduleType`
 
-Re-exported from [`parrot.scheduler.base.ScheduleType`](ref:parrot.scheduler.base).
+Re-exported from [`parrot.scheduler.base.ScheduleType`](API-Reference-parrot.scheduler.base).
 
 ## Function `schedule`
 

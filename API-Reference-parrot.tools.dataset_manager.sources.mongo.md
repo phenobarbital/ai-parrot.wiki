@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.sources.mongo
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/mongo.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/mongo.py)
 
 MongoSource — DataSource subclass for MongoDB/DocumentDB collections.
 
@@ -17,7 +17,7 @@ credentials dict with host/port/user/password/database keys.
 
 ## Alias `DataSource`
 
-Re-exported from [`parrot.tools.dataset_manager.sources.base.DataSource`](ref:parrot.tools.dataset_manager.sources.base).
+Re-exported from [`parrot.tools.dataset_manager.sources.base.DataSource`](API-Reference-parrot.tools.dataset_manager.sources.base).
 
 ## Class `MongoSource`
 
@@ -90,6 +90,6 @@ Returns: `str` — String describing the MongoDB collection, database, and field
 
 ## Alias `lazy_import`
 
-Re-exported from [`parrot._imports.lazy_import`](ref:parrot._imports).
+Re-exported from [`parrot._imports.lazy_import`](API-Reference-parrot._imports).
 
 ## Attribute `logger`

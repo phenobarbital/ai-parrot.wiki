@@ -1,6 +1,6 @@
 # parrot.bots.flows.core.checkpoint.store.durable
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/flows/core/checkpoint/store/durable.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/flows/core/checkpoint/store/durable.py)
 
 DurableCheckpointStore — sqlite | postgres | mongodb (FEAT-399, TASK-2050).
 
@@ -41,7 +41,7 @@ signatures differ enough that this is NOT a copy-paste of
 
 ## Alias `CheckpointStore`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.store.base.CheckpointStore`](ref:parrot.bots.flows.core.checkpoint.store.base).
+Re-exported from [`parrot.bots.flows.core.checkpoint.store.base.CheckpointStore`](API-Reference-parrot.bots.flows.core.checkpoint.store.base).
 
 ## Class `DurableCheckpointStore`
 
@@ -182,12 +182,12 @@ Release the underlying connection. Safe to call multiple times.
 
 ## Alias `FLOW_CHECKPOINT_DURABLE_STORE`
 
-Re-exported from [`parrot.conf.FLOW_CHECKPOINT_DURABLE_STORE`](ref:parrot.conf).
+Re-exported from [`parrot.conf.FLOW_CHECKPOINT_DURABLE_STORE`](API-Reference-parrot.conf).
 
 ## Alias `FlowCheckpoint`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.model.FlowCheckpoint`](ref:parrot.bots.flows.core.checkpoint.model).
+Re-exported from [`parrot.bots.flows.core.checkpoint.model.FlowCheckpoint`](API-Reference-parrot.bots.flows.core.checkpoint.model).
 
 ## Alias `FlowStateSerializer`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.serializer.FlowStateSerializer`](ref:parrot.bots.flows.core.checkpoint.serializer).
+Re-exported from [`parrot.bots.flows.core.checkpoint.serializer.FlowStateSerializer`](API-Reference-parrot.bots.flows.core.checkpoint.serializer).

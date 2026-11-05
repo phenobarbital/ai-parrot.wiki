@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog.viz_core.graph
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/viz_core/graph.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/viz_core/graph.py)
 
 The ``Graph`` viz-core catalog component (FEAT-529 Module 2).
 
@@ -21,15 +21,15 @@ carried its identity/instructions, no registration).
 
 ## Alias `BasicNode`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.base.BasicNode`](ref:parrot.outputs.a2ui.catalog.base).
+Re-exported from [`parrot.outputs.a2ui.catalog.base.BasicNode`](API-Reference-parrot.outputs.a2ui.catalog.base).
 
 ## Alias `BasicTree`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.base.BasicTree`](ref:parrot.outputs.a2ui.catalog.base).
+Re-exported from [`parrot.outputs.a2ui.catalog.base.BasicTree`](API-Reference-parrot.outputs.a2ui.catalog.base).
 
 ## Alias `Component`
 
-Re-exported from [`parrot.outputs.a2ui.models.Component`](ref:parrot.outputs.a2ui.models).
+Re-exported from [`parrot.outputs.a2ui.models.Component`](API-Reference-parrot.outputs.a2ui.models).
 
 ## Attribute `GRAPH_C4_AUTHORING_NOTES`
 
@@ -78,24 +78,24 @@ Returns: `BasicTree`
 
 ## Alias `GraphEdge`
 
-Re-exported from [`parrot.outputs.a2ui.graph.GraphEdge`](ref:parrot.outputs.a2ui.graph).
+Re-exported from [`parrot.outputs.a2ui.graph.GraphEdge`](API-Reference-parrot.outputs.a2ui.graph).
 
 ## Alias `GraphSpec`
 
-Re-exported from [`parrot.outputs.a2ui.graph.GraphSpec`](ref:parrot.outputs.a2ui.graph).
+Re-exported from [`parrot.outputs.a2ui.graph.GraphSpec`](API-Reference-parrot.outputs.a2ui.graph).
 
 ## Alias `VIZ_CORE_CATALOG_ID`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.viz_core.VIZ_CORE_CATALOG_ID`](ref:parrot.outputs.a2ui.catalog.viz_core).
+Re-exported from [`parrot.outputs.a2ui.catalog.viz_core.VIZ_CORE_CATALOG_ID`](API-Reference-parrot.outputs.a2ui.catalog.viz_core).
 
 ## Alias `derive_schema`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.parrot._derive.derive_schema`](ref:parrot.outputs.a2ui.catalog.parrot._derive).
+Re-exported from [`parrot.outputs.a2ui.catalog.parrot._derive.derive_schema`](API-Reference-parrot.outputs.a2ui.catalog.parrot._derive).
 
 ## Alias `register_component`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.register_component`](ref:parrot.outputs.a2ui.catalog).
+Re-exported from [`parrot.outputs.a2ui.catalog.register_component`](API-Reference-parrot.outputs.a2ui.catalog).
 
 ## Alias `to_mermaid`
 
-Re-exported from [`parrot.outputs.a2ui.graph.to_mermaid`](ref:parrot.outputs.a2ui.graph).
+Re-exported from [`parrot.outputs.a2ui.graph.to_mermaid`](API-Reference-parrot.outputs.a2ui.graph).

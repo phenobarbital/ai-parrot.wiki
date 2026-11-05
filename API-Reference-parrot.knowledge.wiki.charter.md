@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.charter
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/charter.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/charter.py)
 
 Editorial charter models, YAML loader, and fingerprinting (FEAT-402).
 
@@ -225,7 +225,7 @@ Fields:
 
 ## Alias `WikiPageCategory`
 
-Re-exported from [`parrot.knowledge.wiki.models.WikiPageCategory`](ref:parrot.knowledge.wiki.models).
+Re-exported from [`parrot.knowledge.wiki.models.WikiPageCategory`](API-Reference-parrot.knowledge.wiki.models).
 
 ## Function `append_example`
 

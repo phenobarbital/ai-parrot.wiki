@@ -1,6 +1,6 @@
 # parrot.e2e._verdict
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/e2e/_verdict.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/e2e/_verdict.py)
 
 Shared required-node verdict computation for the E2E runner and evidence verifier.
 
@@ -24,7 +24,7 @@ Attributes:
 
 ## Alias `ScenarioResult`
 
-Re-exported from [`parrot.e2e.models.ScenarioResult`](ref:parrot.e2e.models).
+Re-exported from [`parrot.e2e.models.ScenarioResult`](API-Reference-parrot.e2e.models).
 
 ## Function `evaluate_required_nodes`
 

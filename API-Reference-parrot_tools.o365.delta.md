@@ -1,6 +1,6 @@
 # parrot_tools.o365.delta
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/o365/delta.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/o365/delta.py)
 
 Microsoft Graph drive delta support for AI-Parrot O365 tools.
 

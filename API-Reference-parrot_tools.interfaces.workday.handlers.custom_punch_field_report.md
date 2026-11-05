@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.workday.handlers.custom_punch_field_report
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/custom_punch_field_report.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/custom_punch_field_report.py)
 
 Type handler for Workday Custom Punch - Field Report.
 
@@ -9,7 +9,7 @@ that might not be available in the REST API response.
 
 ## Alias `CustomPunchFieldReportEntry`
 
-Re-exported from [`parrot_tools.interfaces.workday.models.custom_punch_field_report.CustomPunchFieldReportEntry`](ref:parrot_tools.interfaces.workday.models.custom_punch_field_report).
+Re-exported from [`parrot_tools.interfaces.workday.models.custom_punch_field_report.CustomPunchFieldReportEntry`](API-Reference-parrot_tools.interfaces.workday.models.custom_punch_field_report).
 
 ## Class `CustomPunchFieldReportType`
 
@@ -43,8 +43,8 @@ Returns: `pd.DataFrame` — DataFrame with all custom punch field report entries
 
 ## Alias `WorkdayTypeBase`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.base.WorkdayTypeBase`](ref:parrot_tools.interfaces.workday.handlers.base).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.base.WorkdayTypeBase`](API-Reference-parrot_tools.interfaces.workday.handlers.base).
 
 ## Alias `parse_custom_punch_field_report_data`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.custom_punch_field_report_parsers.parse_custom_punch_field_report_data`](ref:parrot_tools.interfaces.workday.parsers.custom_punch_field_report_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.custom_punch_field_report_parsers.parse_custom_punch_field_report_data`](API-Reference-parrot_tools.interfaces.workday.parsers.custom_punch_field_report_parsers).

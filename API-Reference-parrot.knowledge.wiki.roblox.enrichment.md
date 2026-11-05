@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.roblox.enrichment
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/roblox/enrichment.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/roblox/enrichment.py)
 
 Source-owned Roblox body enrichment and dependency digest (FEAT-532 TASK-2907).
 
@@ -27,27 +27,27 @@ responsibility, not this module's.
 
 ## Alias `FileSlice`
 
-Re-exported from [`parrot.knowledge.wiki.repo_scan.FileSlice`](ref:parrot.knowledge.wiki.repo_scan).
+Re-exported from [`parrot.knowledge.wiki.repo_scan.FileSlice`](API-Reference-parrot.knowledge.wiki.repo_scan).
 
 ## Alias `RepoScan`
 
-Re-exported from [`parrot.knowledge.wiki.repo_scan.RepoScan`](ref:parrot.knowledge.wiki.repo_scan).
+Re-exported from [`parrot.knowledge.wiki.repo_scan.RepoScan`](API-Reference-parrot.knowledge.wiki.repo_scan).
 
 ## Alias `RobloxApiCatalog`
 
-Re-exported from [`parrot.knowledge.wiki.roblox.models.RobloxApiCatalog`](ref:parrot.knowledge.wiki.roblox.models).
+Re-exported from [`parrot.knowledge.wiki.roblox.models.RobloxApiCatalog`](API-Reference-parrot.knowledge.wiki.roblox.models).
 
 ## Alias `RobloxFileEnrichment`
 
-Re-exported from [`parrot.knowledge.wiki.roblox.models.RobloxFileEnrichment`](ref:parrot.knowledge.wiki.roblox.models).
+Re-exported from [`parrot.knowledge.wiki.roblox.models.RobloxFileEnrichment`](API-Reference-parrot.knowledge.wiki.roblox.models).
 
 ## Alias `RobloxInstanceIndex`
 
-Re-exported from [`parrot.knowledge.wiki.roblox.models.RobloxInstanceIndex`](ref:parrot.knowledge.wiki.roblox.models).
+Re-exported from [`parrot.knowledge.wiki.roblox.models.RobloxInstanceIndex`](API-Reference-parrot.knowledge.wiki.roblox.models).
 
 ## Alias `class_page_id`
 
-Re-exported from [`parrot.knowledge.wiki.roblox.models.class_page_id`](ref:parrot.knowledge.wiki.roblox.models).
+Re-exported from [`parrot.knowledge.wiki.roblox.models.class_page_id`](API-Reference-parrot.knowledge.wiki.roblox.models).
 
 ## Function `enrich_repo_scan`
 
@@ -67,22 +67,22 @@ Returns: `tuple[RepoScan, dict[str, RobloxFileEnrichment]]` — ``(enriched_scan
 
 ## Alias `enum_page_id`
 
-Re-exported from [`parrot.knowledge.wiki.roblox.models.enum_page_id`](ref:parrot.knowledge.wiki.roblox.models).
+Re-exported from [`parrot.knowledge.wiki.roblox.models.enum_page_id`](API-Reference-parrot.knowledge.wiki.roblox.models).
 
 ## Alias `estimate_tokens`
 
-Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `extract_api_reference_candidates`
 
-Re-exported from [`parrot.knowledge.wiki.roblox.references.extract_api_reference_candidates`](ref:parrot.knowledge.wiki.roblox.references).
+Re-exported from [`parrot.knowledge.wiki.roblox.references.extract_api_reference_candidates`](API-Reference-parrot.knowledge.wiki.roblox.references).
 
 ## Alias `file_concept_id`
 
-Re-exported from [`parrot.knowledge.wiki.repo_scan.file_concept_id`](ref:parrot.knowledge.wiki.repo_scan).
+Re-exported from [`parrot.knowledge.wiki.repo_scan.file_concept_id`](API-Reference-parrot.knowledge.wiki.repo_scan).
 
 ## Attribute `logger`
 
 ## Alias `qualify_id`
 
-Re-exported from [`parrot.knowledge.wiki.context.qualify_id`](ref:parrot.knowledge.wiki.context).
+Re-exported from [`parrot.knowledge.wiki.context.qualify_id`](API-Reference-parrot.knowledge.wiki.context).

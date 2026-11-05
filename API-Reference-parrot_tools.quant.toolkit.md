@@ -1,6 +1,6 @@
 # parrot_tools.quant.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/quant/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/quant/toolkit.py)
 
 QuantToolkit - Quantitative Risk Analysis Toolkit.
 
@@ -16,19 +16,19 @@ Designed for allocation to:
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot_tools.toolkit.AbstractToolkit`](ref:parrot_tools.toolkit).
+Re-exported from `parrot_tools.toolkit.AbstractToolkit`.
 
 ## Alias `AssetRiskInput`
 
-Re-exported from [`parrot_tools.quant.models.AssetRiskInput`](ref:parrot_tools.quant.models).
+Re-exported from [`parrot_tools.quant.models.AssetRiskInput`](API-Reference-parrot_tools.quant.models).
 
 ## Alias `PiotroskiInput`
 
-Re-exported from [`parrot_tools.quant.models.PiotroskiInput`](ref:parrot_tools.quant.models).
+Re-exported from [`parrot_tools.quant.models.PiotroskiInput`](API-Reference-parrot_tools.quant.models).
 
 ## Alias `PortfolioRiskInput`
 
-Re-exported from [`parrot_tools.quant.models.PortfolioRiskInput`](ref:parrot_tools.quant.models).
+Re-exported from [`parrot_tools.quant.models.PortfolioRiskInput`](API-Reference-parrot_tools.quant.models).
 
 ## Class `QuantToolkit`
 
@@ -269,24 +269,24 @@ position_impacts, worst_position, best_position
 
 ## Alias `StressScenario`
 
-Re-exported from [`parrot_tools.quant.models.StressScenario`](ref:parrot_tools.quant.models).
+Re-exported from [`parrot_tools.quant.models.StressScenario`](API-Reference-parrot_tools.quant.models).
 
 ## Alias `correlation`
 
-Re-exported from [`parrot_tools.quant.correlation`](ref:parrot_tools.quant).
+Re-exported from [`parrot_tools.quant.correlation`](API-Reference-parrot_tools.quant).
 
 ## Alias `piotroski`
 
-Re-exported from [`parrot_tools.quant.piotroski`](ref:parrot_tools.quant).
+Re-exported from [`parrot_tools.quant.piotroski`](API-Reference-parrot_tools.quant).
 
 ## Alias `risk_metrics`
 
-Re-exported from [`parrot_tools.quant.risk_metrics`](ref:parrot_tools.quant).
+Re-exported from [`parrot_tools.quant.risk_metrics`](API-Reference-parrot_tools.quant).
 
 ## Alias `stress_testing`
 
-Re-exported from [`parrot_tools.quant.stress_testing`](ref:parrot_tools.quant).
+Re-exported from [`parrot_tools.quant.stress_testing`](API-Reference-parrot_tools.quant).
 
 ## Alias `volatility`
 
-Re-exported from [`parrot_tools.quant.volatility`](ref:parrot_tools.quant).
+Re-exported from [`parrot_tools.quant.volatility`](API-Reference-parrot_tools.quant).

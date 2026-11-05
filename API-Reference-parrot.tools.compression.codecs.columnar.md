@@ -1,6 +1,6 @@
 # parrot.tools.compression.codecs.columnar
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/compression/codecs/columnar.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/compression/codecs/columnar.py)
 
 ``columnar`` codec — row-oriented ``list[dict]`` -> split columnar form.
 
@@ -92,18 +92,18 @@ Returns: `CompressionOutcome` — class:`CompressionOutcome`. ``lossy`` is ``Tru
 
 ## Alias `CompressionOutcome`
 
-Re-exported from [`parrot.tools.compression.protocol.CompressionOutcome`](ref:parrot.tools.compression.protocol).
+Re-exported from [`parrot.tools.compression.protocol.CompressionOutcome`](API-Reference-parrot.tools.compression.protocol).
 
 ## Alias `FilterLevel`
 
-Re-exported from [`parrot.tools.compression.levels.FilterLevel`](ref:parrot.tools.compression.levels).
+Re-exported from [`parrot.tools.compression.levels.FilterLevel`](API-Reference-parrot.tools.compression.levels).
 
 ## Alias `lazy_import`
 
-Re-exported from [`parrot._imports.lazy_import`](ref:parrot._imports).
+Re-exported from [`parrot._imports.lazy_import`](API-Reference-parrot._imports).
 
 ## Attribute `logger`
 
 ## Alias `register_codec`
 
-Re-exported from [`parrot.tools.compression.protocol.register_codec`](ref:parrot.tools.compression.protocol).
+Re-exported from [`parrot.tools.compression.protocol.register_codec`](API-Reference-parrot.tools.compression.protocol).

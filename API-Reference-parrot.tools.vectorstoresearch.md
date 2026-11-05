@@ -1,6 +1,6 @@
 # parrot.tools.vectorstoresearch
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/vectorstoresearch.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/vectorstoresearch.py)
 
 VectorStoreSearchTool - A tool for performing similarity search on vector stores.
 
@@ -9,27 +9,27 @@ similarity searches based on user queries.
 
 ## Alias `AbstractStore`
 
-Re-exported from [`parrot.stores.AbstractStore`](ref:parrot.stores).
+Re-exported from [`parrot.stores.AbstractStore`](API-Reference-parrot.stores).
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Alias `AbstractToolArgsSchema`
 
-Re-exported from [`parrot.tools.abstract.AbstractToolArgsSchema`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractToolArgsSchema`](API-Reference-parrot.tools.abstract).
 
 ## Alias `SearchResult`
 
-Re-exported from [`parrot.models.stores.SearchResult`](ref:parrot.models.stores).
+Re-exported from [`parrot.models.stores.SearchResult`](API-Reference-parrot.models.stores).
 
 ## Alias `StoreConfig`
 
-Re-exported from [`parrot.models.stores.StoreConfig`](ref:parrot.models.stores).
+Re-exported from [`parrot.models.stores.StoreConfig`](API-Reference-parrot.models.stores).
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot.tools.abstract.ToolResult`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.ToolResult`](API-Reference-parrot.tools.abstract).
 
 ## Class `VectorSearchArgs`
 
@@ -94,4 +94,4 @@ Returns: `ToolResult` — ToolResult containing the search results
 
 ## Alias `supported_stores`
 
-Re-exported from [`parrot.stores.supported_stores`](ref:parrot.stores).
+Re-exported from [`parrot.stores.supported_stores`](API-Reference-parrot.stores).

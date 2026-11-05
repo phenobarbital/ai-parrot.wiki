@@ -1,6 +1,6 @@
 # parrot.integrations.msteams.proactive
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/proactive.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msteams/proactive.py)
 
 Proactive 1:1 bootstrap and Redis-backed conversation-reference cache.
 
@@ -164,7 +164,7 @@ OQ-4).  Also refreshes ``service_url``.
 
 ## Alias `ResolvedTeamsUser`
 
-Re-exported from [`parrot.integrations.msteams.graph.ResolvedTeamsUser`](ref:parrot.integrations.msteams.graph).
+Re-exported from [`parrot.integrations.msteams.graph.ResolvedTeamsUser`](API-Reference-parrot.integrations.msteams.graph).
 
 ## Class `SentActivityStore`
 

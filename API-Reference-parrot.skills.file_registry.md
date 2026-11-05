@@ -1,6 +1,6 @@
 # parrot.skills.file_registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/skills/file_registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/skills/file_registry.py)
 
 Filesystem-based skill registry with eager loading.
 
@@ -10,7 +10,7 @@ at configure time, discovers both single-file (``{name}.md``) and composite
 
 ## Alias `SkillDefinition`
 
-Re-exported from [`parrot.skills.models.SkillDefinition`](ref:parrot.skills.models).
+Re-exported from [`parrot.skills.models.SkillDefinition`](API-Reference-parrot.skills.models).
 
 ## Class `SkillFileRegistry`
 
@@ -86,4 +86,4 @@ Returns: `bool`
 
 ## Alias `discover_skills_in_dir`
 
-Re-exported from [`parrot.skills.parsers.discover_skills_in_dir`](ref:parrot.skills.parsers).
+Re-exported from [`parrot.skills.parsers.discover_skills_in_dir`](API-Reference-parrot.skills.parsers).

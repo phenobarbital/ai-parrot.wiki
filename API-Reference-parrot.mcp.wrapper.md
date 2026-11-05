@@ -1,10 +1,10 @@
 # parrot.mcp.wrapper
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/mcp/wrapper.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/mcp/wrapper.py)
 
 ## Alias `SimpleMCPServer`
 
-Re-exported from [`parrot.mcp.simple_server.SimpleMCPServer`](ref:parrot.mcp.simple_server).
+Re-exported from [`parrot.mcp.simple_server.SimpleMCPServer`](API-Reference-parrot.mcp.simple_server).
 
 ## Function `load_server_from_config`
 

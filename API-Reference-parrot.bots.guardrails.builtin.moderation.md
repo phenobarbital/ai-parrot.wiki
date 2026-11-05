@@ -1,6 +1,6 @@
 # parrot.bots.guardrails.builtin.moderation
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/guardrails/builtin/moderation.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/guardrails/builtin/moderation.py)
 
 ModerationGuardrail — reference interface + stub backend.
 
@@ -20,23 +20,23 @@ See ``sdd/specs/guardrails-infrastructure.spec.md`` §3 Module 4.
 
 ## Alias `Guardrail`
 
-Re-exported from [`parrot.bots.guardrails.base.Guardrail`](ref:parrot.bots.guardrails.base).
+Re-exported from [`parrot.bots.guardrails.base.Guardrail`](API-Reference-parrot.bots.guardrails.base).
 
 ## Alias `GuardrailAction`
 
-Re-exported from [`parrot.bots.guardrails.base.GuardrailAction`](ref:parrot.bots.guardrails.base).
+Re-exported from [`parrot.bots.guardrails.base.GuardrailAction`](API-Reference-parrot.bots.guardrails.base).
 
 ## Alias `GuardrailContext`
 
-Re-exported from [`parrot.bots.guardrails.base.GuardrailContext`](ref:parrot.bots.guardrails.base).
+Re-exported from [`parrot.bots.guardrails.base.GuardrailContext`](API-Reference-parrot.bots.guardrails.base).
 
 ## Alias `GuardrailResult`
 
-Re-exported from [`parrot.bots.guardrails.base.GuardrailResult`](ref:parrot.bots.guardrails.base).
+Re-exported from [`parrot.bots.guardrails.base.GuardrailResult`](API-Reference-parrot.bots.guardrails.base).
 
 ## Alias `GuardrailStage`
 
-Re-exported from [`parrot.bots.guardrails.base.GuardrailStage`](ref:parrot.bots.guardrails.base).
+Re-exported from [`parrot.bots.guardrails.base.GuardrailStage`](API-Reference-parrot.bots.guardrails.base).
 
 ## Class `ModerationBackend`
 

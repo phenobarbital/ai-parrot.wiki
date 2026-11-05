@@ -1,6 +1,6 @@
 # parrot.auth.agent_guard
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/auth/agent_guard.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/agent_guard.py)
 
 Agent-level PBAC guard for bot resolution.
 
@@ -38,7 +38,7 @@ Attributes:
 
 ## Alias `PolicyRuleConfig`
 
-Re-exported from [`parrot.auth.models.PolicyRuleConfig`](ref:parrot.auth.models).
+Re-exported from [`parrot.auth.models.PolicyRuleConfig`](API-Reference-parrot.auth.models).
 
 ## Function `enforce_agent_access`
 

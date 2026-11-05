@@ -1,24 +1,24 @@
 # parrot.stores.postgres
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-embeddings/src/parrot/stores/postgres.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-embeddings/src/parrot/stores/postgres.py)
 
 ## Alias `AbstractStore`
 
-Re-exported from [`parrot.stores.abstract.AbstractStore`](ref:parrot.stores.abstract).
+Re-exported from [`parrot.stores.abstract.AbstractStore`](API-Reference-parrot.stores.abstract).
 
 ## Class `Base`
 
 ## Alias `DistanceStrategy`
 
-Re-exported from [`parrot.stores.models.DistanceStrategy`](ref:parrot.stores.models).
+Re-exported from [`parrot.stores.models.DistanceStrategy`](API-Reference-parrot.stores.models).
 
 ## Alias `Document`
 
-Re-exported from [`parrot.stores.models.Document`](ref:parrot.stores.models).
+Re-exported from [`parrot.stores.models.Document`](API-Reference-parrot.stores.models).
 
 ## Alias `LateChunkingProcessor`
 
-Re-exported from [`parrot.stores.utils.chunking.LateChunkingProcessor`](ref:parrot.stores.utils.chunking).
+Re-exported from [`parrot.stores.utils.chunking.LateChunkingProcessor`](API-Reference-parrot.stores.utils.chunking).
 
 ## Class `PgVectorStore`
 
@@ -570,11 +570,11 @@ Raises:
 
 ## Alias `SearchResult`
 
-Re-exported from [`parrot.stores.models.SearchResult`](ref:parrot.stores.models).
+Re-exported from [`parrot.stores.models.SearchResult`](API-Reference-parrot.stores.models).
 
 ## Alias `default_sqlalchemy_pg`
 
-Re-exported from [`parrot.conf.default_sqlalchemy_pg`](ref:parrot.conf).
+Re-exported from [`parrot.conf.default_sqlalchemy_pg`](API-Reference-parrot.conf).
 
 ## Function `vector_distance`
 

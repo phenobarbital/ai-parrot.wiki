@@ -1,6 +1,6 @@
 # parrot_loaders.image
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-loaders/src/parrot_loaders/image.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-loaders/src/parrot_loaders/image.py)
 
 ImageLoader: OCR-based image loader with layout-aware text extraction.
 
@@ -12,7 +12,7 @@ so it integrates safely with the async-first AI-Parrot framework.
 
 ## Alias `HeuristicLayoutAnalyzer`
 
-Re-exported from [`parrot_loaders.ocr.layout.HeuristicLayoutAnalyzer`](ref:parrot_loaders.ocr.layout).
+Re-exported from [`parrot_loaders.ocr.layout.HeuristicLayoutAnalyzer`](API-Reference-parrot_loaders.ocr.layout).
 
 ## Class `ImageLoader`
 
@@ -44,12 +44,12 @@ Attributes:
 
 ## Alias `OCRBlock`
 
-Re-exported from [`parrot_loaders.ocr.models.OCRBlock`](ref:parrot_loaders.ocr.models).
+Re-exported from [`parrot_loaders.ocr.models.OCRBlock`](API-Reference-parrot_loaders.ocr.models).
 
 ## Alias `get_ocr_backend`
 
-Re-exported from [`parrot_loaders.ocr.get_ocr_backend`](ref:parrot_loaders.ocr).
+Re-exported from [`parrot_loaders.ocr.get_ocr_backend`](API-Reference-parrot_loaders.ocr).
 
 ## Alias `render_markdown`
 
-Re-exported from [`parrot_loaders.ocr.layout.render_markdown`](ref:parrot_loaders.ocr.layout).
+Re-exported from [`parrot_loaders.ocr.layout.render_markdown`](API-Reference-parrot_loaders.ocr.layout).

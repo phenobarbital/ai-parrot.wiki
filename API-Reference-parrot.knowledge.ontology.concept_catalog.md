@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.concept_catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/concept_catalog/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/ontology/concept_catalog/__init__.py)
 
 Concept Catalog sub-package for FEAT-159 Topic-Authority Ontology Curation.
 
@@ -9,12 +9,12 @@ for managing per-tenant Concept entities and is_a taxonomy in Postgres.
 
 ## Alias `CascadeAlert`
 
-Re-exported from [`parrot.knowledge.ontology.concept_catalog.models.CascadeAlert`](ref:parrot.knowledge.ontology.concept_catalog.models).
+Re-exported from [`parrot.knowledge.ontology.concept_catalog.models.CascadeAlert`](API-Reference-parrot.knowledge.ontology.concept_catalog.models).
 
 ## Alias `ConceptRow`
 
-Re-exported from [`parrot.knowledge.ontology.concept_catalog.models.ConceptRow`](ref:parrot.knowledge.ontology.concept_catalog.models).
+Re-exported from [`parrot.knowledge.ontology.concept_catalog.models.ConceptRow`](API-Reference-parrot.knowledge.ontology.concept_catalog.models).
 
 ## Alias `IsaEdgeRow`
 
-Re-exported from [`parrot.knowledge.ontology.concept_catalog.models.IsaEdgeRow`](ref:parrot.knowledge.ontology.concept_catalog.models).
+Re-exported from [`parrot.knowledge.ontology.concept_catalog.models.IsaEdgeRow`](API-Reference-parrot.knowledge.ontology.concept_catalog.models).

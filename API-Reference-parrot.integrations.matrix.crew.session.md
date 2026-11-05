@@ -1,6 +1,6 @@
 # parrot.integrations.matrix.crew.session
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/session.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/session.py)
 
 Collaborative session orchestrator for Matrix multi-agent investigation.
 
@@ -17,31 +17,31 @@ collaborative investigation triggered by ``!investigate`` in a Matrix room:
 
 ## Alias `AgentAnswer`
 
-Re-exported from [`parrot.integrations.matrix.events.AgentAnswer`](ref:parrot.integrations.matrix.events).
+Re-exported from [`parrot.integrations.matrix.events.AgentAnswer`](API-Reference-parrot.integrations.matrix.events).
 
 ## Alias `AgentRoundResult`
 
-Re-exported from [`parrot.integrations.matrix.crew.session_models.AgentRoundResult`](ref:parrot.integrations.matrix.crew.session_models).
+Re-exported from [`parrot.integrations.matrix.crew.session_models.AgentRoundResult`](API-Reference-parrot.integrations.matrix.crew.session_models).
 
 ## Alias `BotManager`
 
-Re-exported from [`parrot.manager.BotManager`](ref:parrot.manager).
+Re-exported from [`parrot.manager.BotManager`](API-Reference-parrot.manager).
 
 ## Alias `CollaborativeConfig`
 
-Re-exported from [`parrot.integrations.matrix.crew.config.CollaborativeConfig`](ref:parrot.integrations.matrix.crew.config).
+Re-exported from [`parrot.integrations.matrix.crew.config.CollaborativeConfig`](API-Reference-parrot.integrations.matrix.crew.config).
 
 ## Alias `CollaborativeSessionState`
 
-Re-exported from [`parrot.integrations.matrix.crew.session_models.CollaborativeSessionState`](ref:parrot.integrations.matrix.crew.session_models).
+Re-exported from [`parrot.integrations.matrix.crew.session_models.CollaborativeSessionState`](API-Reference-parrot.integrations.matrix.crew.session_models).
 
 ## Alias `MatrixAgentCard`
 
-Re-exported from [`parrot.integrations.matrix.crew.registry.MatrixAgentCard`](ref:parrot.integrations.matrix.crew.registry).
+Re-exported from [`parrot.integrations.matrix.crew.registry.MatrixAgentCard`](API-Reference-parrot.integrations.matrix.crew.registry).
 
 ## Alias `MatrixAppService`
 
-Re-exported from [`parrot.integrations.matrix.appservice.MatrixAppService`](ref:parrot.integrations.matrix.appservice).
+Re-exported from [`parrot.integrations.matrix.appservice.MatrixAppService`](API-Reference-parrot.integrations.matrix.appservice).
 
 ## Class `MatrixCollaborativeSession`
 
@@ -109,24 +109,24 @@ Cancel the session and post a notice to the room.
 
 ## Alias `MatrixCrewAgentWrapper`
 
-Re-exported from [`parrot.integrations.matrix.crew.crew_wrapper.MatrixCrewAgentWrapper`](ref:parrot.integrations.matrix.crew.crew_wrapper).
+Re-exported from [`parrot.integrations.matrix.crew.crew_wrapper.MatrixCrewAgentWrapper`](API-Reference-parrot.integrations.matrix.crew.crew_wrapper).
 
 ## Alias `MatrixCrewRegistry`
 
-Re-exported from [`parrot.integrations.matrix.crew.registry.MatrixCrewRegistry`](ref:parrot.integrations.matrix.crew.registry).
+Re-exported from [`parrot.integrations.matrix.crew.registry.MatrixCrewRegistry`](API-Reference-parrot.integrations.matrix.crew.registry).
 
 ## Alias `SessionPhase`
 
-Re-exported from [`parrot.integrations.matrix.crew.session_models.SessionPhase`](ref:parrot.integrations.matrix.crew.session_models).
+Re-exported from [`parrot.integrations.matrix.crew.session_models.SessionPhase`](API-Reference-parrot.integrations.matrix.crew.session_models).
 
 ## Alias `TunnelRegistry`
 
-Re-exported from [`parrot.integrations.matrix.crew.tunnel.TunnelRegistry`](ref:parrot.integrations.matrix.crew.tunnel).
+Re-exported from [`parrot.integrations.matrix.crew.tunnel.TunnelRegistry`](API-Reference-parrot.integrations.matrix.crew.tunnel).
 
 ## Alias `ctx`
 
-Re-exported from [`parrot.integrations.matrix.crew.context`](ref:parrot.integrations.matrix.crew).
+Re-exported from [`parrot.integrations.matrix.crew.context`](API-Reference-parrot.integrations.matrix.crew).
 
 ## Alias `parse_mention`
 
-Re-exported from [`parrot.integrations.matrix.crew.mention.parse_mention`](ref:parrot.integrations.matrix.crew.mention).
+Re-exported from [`parrot.integrations.matrix.crew.mention.parse_mention`](API-Reference-parrot.integrations.matrix.crew.mention).

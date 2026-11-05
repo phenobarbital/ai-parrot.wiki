@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.schema_overlay.validator
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/schema_overlay/validator.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/ontology/schema_overlay/validator.py)
 
 Schema Overlay dry-run validator (FEAT-159 TASK-1094).
 
@@ -25,51 +25,51 @@ A ``ONTOLOGY_DRY_RUN_TIMEOUT_S`` timeout (default 10 s) is enforced via
 
 ## Alias `AQLValidationError`
 
-Re-exported from [`parrot.knowledge.ontology.exceptions.AQLValidationError`](ref:parrot.knowledge.ontology.exceptions).
+Re-exported from [`parrot.knowledge.ontology.exceptions.AQLValidationError`](API-Reference-parrot.knowledge.ontology.exceptions).
 
 ## Alias `DryRunCheck`
 
-Re-exported from [`parrot.knowledge.ontology.schema_overlay.models.DryRunCheck`](ref:parrot.knowledge.ontology.schema_overlay.models).
+Re-exported from [`parrot.knowledge.ontology.schema_overlay.models.DryRunCheck`](API-Reference-parrot.knowledge.ontology.schema_overlay.models).
 
 ## Alias `DryRunReport`
 
-Re-exported from [`parrot.knowledge.ontology.schema_overlay.models.DryRunReport`](ref:parrot.knowledge.ontology.schema_overlay.models).
+Re-exported from [`parrot.knowledge.ontology.schema_overlay.models.DryRunReport`](API-Reference-parrot.knowledge.ontology.schema_overlay.models).
 
 ## Alias `EntityDef`
 
-Re-exported from [`parrot.knowledge.ontology.schema.EntityDef`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.EntityDef`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `FrameworkOverrideError`
 
-Re-exported from [`parrot.knowledge.ontology.exceptions.FrameworkOverrideError`](ref:parrot.knowledge.ontology.exceptions).
+Re-exported from [`parrot.knowledge.ontology.exceptions.FrameworkOverrideError`](API-Reference-parrot.knowledge.ontology.exceptions).
 
 ## Alias `ONTOLOGY_DRY_RUN_TIMEOUT_S`
 
-Re-exported from [`parrot.conf.ONTOLOGY_DRY_RUN_TIMEOUT_S`](ref:parrot.conf).
+Re-exported from [`parrot.conf.ONTOLOGY_DRY_RUN_TIMEOUT_S`](API-Reference-parrot.conf).
 
 ## Alias `OntologyDefinition`
 
-Re-exported from [`parrot.knowledge.ontology.schema.OntologyDefinition`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.OntologyDefinition`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `OntologyMerger`
 
-Re-exported from [`parrot.knowledge.ontology.merger.OntologyMerger`](ref:parrot.knowledge.ontology.merger).
+Re-exported from [`parrot.knowledge.ontology.merger.OntologyMerger`](API-Reference-parrot.knowledge.ontology.merger).
 
 ## Alias `RelationDef`
 
-Re-exported from [`parrot.knowledge.ontology.schema.RelationDef`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.RelationDef`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `SchemaOverlayRow`
 
-Re-exported from [`parrot.knowledge.ontology.schema_overlay.models.SchemaOverlayRow`](ref:parrot.knowledge.ontology.schema_overlay.models).
+Re-exported from [`parrot.knowledge.ontology.schema_overlay.models.SchemaOverlayRow`](API-Reference-parrot.knowledge.ontology.schema_overlay.models).
 
 ## Alias `TenantOntologyManager`
 
-Re-exported from [`parrot.knowledge.ontology.tenant.TenantOntologyManager`](ref:parrot.knowledge.ontology.tenant).
+Re-exported from [`parrot.knowledge.ontology.tenant.TenantOntologyManager`](API-Reference-parrot.knowledge.ontology.tenant).
 
 ## Alias `TraversalPattern`
 
-Re-exported from [`parrot.knowledge.ontology.schema.TraversalPattern`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.TraversalPattern`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Function `dry_run_overlay`
 
@@ -94,4 +94,4 @@ Returns: `DryRunReport` — ``DryRunReport`` with ``ok``, per-check results, and
 
 ## Alias `validate_aql`
 
-Re-exported from [`parrot.knowledge.ontology.validators.validate_aql`](ref:parrot.knowledge.ontology.validators).
+Re-exported from [`parrot.knowledge.ontology.validators.validate_aql`](API-Reference-parrot.knowledge.ontology.validators).

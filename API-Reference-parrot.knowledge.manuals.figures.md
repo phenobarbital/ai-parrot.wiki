@@ -1,6 +1,6 @@
 # parrot.knowledge.manuals.figures
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/manuals/figures.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/manuals/figures.py)
 
 Figure extraction, deterministic pairing, vision captioning and storage (FEAT-601 M6).
 
@@ -16,15 +16,15 @@ Figure extraction, deterministic pairing, vision captioning and storage (FEAT-60
 
 ## Alias `Callout`
 
-Re-exported from [`parrot.knowledge.manuals.models.Callout`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.Callout`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Alias `CalloutLink`
 
-Re-exported from [`parrot.knowledge.manuals.models.CalloutLink`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.CalloutLink`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Alias `CalloutMap`
 
-Re-exported from [`parrot.knowledge.manuals.models.CalloutMap`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.CalloutMap`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Class `CalloutMapper`
 
@@ -61,11 +61,11 @@ Fields:
 
 ## Alias `MediaLink`
 
-Re-exported from [`parrot.knowledge.manuals.models.MediaLink`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.MediaLink`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Alias `MediaRef`
 
-Re-exported from [`parrot.knowledge.manuals.models.MediaRef`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.MediaRef`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Class `MediaUnavailable`
 
@@ -75,15 +75,15 @@ A storage backend cannot produce an http(s) URL for a media key.
 
 ## Alias `PageImage`
 
-Re-exported from [`parrot.knowledge.pageindex.pdf_to_markdown.PageImage`](ref:parrot.knowledge.pageindex.pdf_to_markdown).
+Re-exported from [`parrot.knowledge.pageindex.pdf_to_markdown.PageImage`](API-Reference-parrot.knowledge.pageindex.pdf_to_markdown).
 
 ## Alias `PartRef`
 
-Re-exported from [`parrot.knowledge.manuals.models.PartRef`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.PartRef`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Alias `StepDraft`
 
-Re-exported from [`parrot.knowledge.manuals.carding.StepDraft`](ref:parrot.knowledge.manuals.carding).
+Re-exported from [`parrot.knowledge.manuals.carding.StepDraft`](API-Reference-parrot.knowledge.manuals.carding).
 
 ## Class `VisionCaptioner`
 
@@ -149,7 +149,7 @@ Returns: `list[FigureCandidate]` — class:`FigureCandidate` per extracted image
 
 ## Alias `extract_page_images`
 
-Re-exported from [`parrot.knowledge.pageindex.pdf_to_markdown.extract_page_images`](ref:parrot.knowledge.pageindex.pdf_to_markdown).
+Re-exported from [`parrot.knowledge.pageindex.pdf_to_markdown.extract_page_images`](API-Reference-parrot.knowledge.pageindex.pdf_to_markdown).
 
 ## Function `is_exploded_view`
 

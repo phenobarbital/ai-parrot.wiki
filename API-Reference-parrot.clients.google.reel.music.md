@@ -1,6 +1,6 @@
 # parrot.clients.google.reel.music
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-google/src/parrot/clients/google/reel/music.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-google/src/parrot/clients/google/reel/music.py)
 
 Music policy, isolated Lyria session and verified PCM->WAV encoding (FEAT-564, spec module M5).
 
@@ -22,7 +22,7 @@ documented conventions, flagged distinctly from the wire-verified rate.
 
 ## Alias `GoogleGenAIClient`
 
-Re-exported from [`parrot.clients.google.client.GoogleGenAIClient`](ref:parrot.clients.google.client).
+Re-exported from [`parrot.clients.google.client.GoogleGenAIClient`](API-Reference-parrot.clients.google.client).
 
 ## Class `MusicOutcome`
 
@@ -38,11 +38,11 @@ Fields:
 
 ## Alias `ReelError`
 
-Re-exported from [`parrot.clients.google.reel.errors.ReelError`](ref:parrot.clients.google.reel.errors).
+Re-exported from [`parrot.clients.google.reel.errors.ReelError`](API-Reference-parrot.clients.google.reel.errors).
 
 ## Alias `ReelErrorCode`
 
-Re-exported from [`parrot.clients.google.reel.errors.ReelErrorCode`](ref:parrot.clients.google.reel.errors).
+Re-exported from [`parrot.clients.google.reel.errors.ReelErrorCode`](API-Reference-parrot.clients.google.reel.errors).
 
 ## Class `ReelMusicService`
 
@@ -84,7 +84,7 @@ generation failed.
 
 ## Alias `VideoReelRequest`
 
-Re-exported from [`parrot.models.google.VideoReelRequest`](ref:parrot.models.google).
+Re-exported from [`parrot.models.google.VideoReelRequest`](API-Reference-parrot.models.google).
 
 ## Function `write_pcm_wav`
 

@@ -1,12 +1,12 @@
 # parrot.flows.dev_loop.models.moonshot
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/models/moonshot.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/models/moonshot.py)
 
 Moonshot (Kimi) dispatch profile for the dev-loop flow.
 
 ## Alias `LLMCodeDispatchProfile`
 
-Re-exported from [`parrot.flows.dev_loop.models.llm.LLMCodeDispatchProfile`](ref:parrot.flows.dev_loop.models.llm).
+Re-exported from [`parrot.flows.dev_loop.models.llm.LLMCodeDispatchProfile`](API-Reference-parrot.flows.dev_loop.models.llm).
 
 ## Class `MoonshotCodeDispatchProfile`
 

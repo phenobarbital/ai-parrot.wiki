@@ -1,6 +1,6 @@
 # parrot_formdesigner.ui.telegram
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/ui/telegram.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/ui/telegram.py)
 
 Telegram WebApp handlers for parrot-formdesigner.
 
@@ -9,15 +9,15 @@ a REST fallback endpoint for payloads exceeding the 4 KB sendData() limit.
 
 ## Alias `FormRegistry`
 
-Re-exported from [`parrot_formdesigner.services.registry.FormRegistry`](ref:parrot_formdesigner.services.registry).
+Re-exported from [`parrot_formdesigner.services.registry.FormRegistry`](API-Reference-parrot_formdesigner.services.registry).
 
 ## Alias `FormValidator`
 
-Re-exported from [`parrot_formdesigner.services.validators.FormValidator`](ref:parrot_formdesigner.services.validators).
+Re-exported from [`parrot_formdesigner.services.validators.FormValidator`](API-Reference-parrot_formdesigner.services.validators).
 
 ## Alias `HTML5Renderer`
 
-Re-exported from [`parrot_formdesigner.renderers.html5.HTML5Renderer`](ref:parrot_formdesigner.renderers.html5).
+Re-exported from [`parrot_formdesigner.renderers.html5.HTML5Renderer`](API-Reference-parrot_formdesigner.renderers.html5).
 
 ## Class `TelegramWebAppHandler`
 
@@ -57,6 +57,6 @@ Returns: `web.Response` — JSON response with is_valid and errors.
 
 ## Alias `declared_tenant`
 
-Re-exported from [`parrot_formdesigner.core.tenant.declared_tenant`](ref:parrot_formdesigner.core.tenant).
+Re-exported from [`parrot_formdesigner.core.tenant.declared_tenant`](API-Reference-parrot_formdesigner.core.tenant).
 
 ## Attribute `logger`

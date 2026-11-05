@@ -1,6 +1,6 @@
 # parrot.integrations.a2a.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/a2a/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/a2a/models.py)
 
 Data models for exposing AI-Parrot agents as A2A (Agent-to-Agent) services.
 

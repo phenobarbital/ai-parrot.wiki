@@ -1,6 +1,6 @@
 # parrot_tools.quickeda
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/quickeda.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/quickeda.py)
 
 Quick EDA Tool - Comprehensive Exploratory Data Analysis for pandas DataFrames.
 
@@ -11,7 +11,7 @@ dependency (vl-convert-python) is required for this report.
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot_tools.abstract.AbstractTool`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.AbstractTool`.
 
 ## Class `EdaUtils`
 

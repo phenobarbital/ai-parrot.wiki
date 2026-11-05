@@ -1,6 +1,6 @@
 # parrot.bots.flows.core.checkpoint.store.factory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/flows/core/checkpoint/store/factory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/flows/core/checkpoint/store/factory.py)
 
 Factory for resolving CheckpointStore backends (FEAT-399, TASK-2048).
 
@@ -13,11 +13,11 @@ actually selected.
 
 ## Alias `CheckpointStore`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.store.base.CheckpointStore`](ref:parrot.bots.flows.core.checkpoint.store.base).
+Re-exported from [`parrot.bots.flows.core.checkpoint.store.base.CheckpointStore`](API-Reference-parrot.bots.flows.core.checkpoint.store.base).
 
 ## Alias `FLOW_CHECKPOINT_STORE`
 
-Re-exported from [`parrot.conf.FLOW_CHECKPOINT_STORE`](ref:parrot.conf).
+Re-exported from [`parrot.conf.FLOW_CHECKPOINT_STORE`](API-Reference-parrot.conf).
 
 ## Function `get_checkpoint_store`
 

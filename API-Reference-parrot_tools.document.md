@@ -1,6 +1,6 @@
 # parrot_tools.document
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/document.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/document.py)
 
 AbstractDocumentTool - Base class for document generation tools.
 
@@ -82,7 +82,7 @@ Returns: `Dict[str, Any]`
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot_tools.abstract.AbstractTool`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.AbstractTool`.
 
 ## Class `DocumentGenerationArgs`
 
@@ -138,8 +138,8 @@ Fields:
 
 ## Alias `ExportsToStoreMixin`
 
-Re-exported from [`parrot_tools._exports.ExportsToStoreMixin`](ref:parrot_tools._exports).
+Re-exported from [`parrot_tools._exports.ExportsToStoreMixin`](API-Reference-parrot_tools._exports).
 
 ## Alias `safe_template_name`
 
-Re-exported from [`parrot_tools._exports.safe_template_name`](ref:parrot_tools._exports).
+Re-exported from [`parrot_tools._exports.safe_template_name`](API-Reference-parrot_tools._exports).

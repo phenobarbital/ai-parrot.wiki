@@ -1,6 +1,6 @@
 # parrot_tools.ddgo
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/ddgo.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/ddgo.py)
 
 DuckDuckGo Search Toolkit for AI-Parrot.
 
@@ -9,7 +9,7 @@ removing all Langchain dependencies and implementing proper backoff retry for ra
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot_tools.toolkit.AbstractToolkit`](ref:parrot_tools.toolkit).
+Re-exported from `parrot_tools.toolkit.AbstractToolkit`.
 
 ## Class `DuckDuckGoToolkit`
 
@@ -128,7 +128,7 @@ Fields:
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot_tools.abstract.ToolResult`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.ToolResult`.
 
 ## Class `VideoSearchArgs`
 

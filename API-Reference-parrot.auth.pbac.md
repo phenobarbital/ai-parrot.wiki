@@ -1,6 +1,6 @@
 # parrot.auth.pbac
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/auth/pbac.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/pbac.py)
 
 PBAC (Policy-Based Access Control) setup and initialization for AI-Parrot.
 
@@ -18,15 +18,15 @@ Typical usage in app.py::
 
 ## Alias `DataPlanePolicyGuard`
 
-Re-exported from [`parrot.auth.dataplane_guard.DataPlanePolicyGuard`](ref:parrot.auth.dataplane_guard).
+Re-exported from [`parrot.auth.dataplane_guard.DataPlanePolicyGuard`](API-Reference-parrot.auth.dataplane_guard).
 
 ## Alias `PARROT_SAAS_MODE`
 
-Re-exported from [`parrot.conf.PARROT_SAAS_MODE`](ref:parrot.conf).
+Re-exported from [`parrot.conf.PARROT_SAAS_MODE`](API-Reference-parrot.conf).
 
 ## Alias `RlsRegistry`
 
-Re-exported from [`parrot.auth.rls_registry.RlsRegistry`](ref:parrot.auth.rls_registry).
+Re-exported from [`parrot.auth.rls_registry.RlsRegistry`](API-Reference-parrot.auth.rls_registry).
 
 ## Attribute `logger`
 

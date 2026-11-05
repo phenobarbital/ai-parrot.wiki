@@ -1,6 +1,6 @@
 # parrot.handlers.agents.data
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/agents/data.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/agents/data.py)
 
 ## Class `DataAnalystHandler`
 
@@ -22,12 +22,12 @@ Returns: `web.Response`
 
 ## Alias `PandasAgent`
 
-Re-exported from [`parrot.bots.data.PandasAgent`](ref:parrot.bots.data).
+Re-exported from [`parrot.bots.data.PandasAgent`](API-Reference-parrot.bots.data).
 
 ## Alias `agent_registry`
 
-Re-exported from [`parrot.registry.agent_registry`](ref:parrot.registry).
+Re-exported from [`parrot.registry.agent_registry`](API-Reference-parrot.registry).
 
 ## Alias `validate_path_segment`
 
-Re-exported from [`parrot.utils.paths.validate_path_segment`](ref:parrot.utils.paths).
+Re-exported from [`parrot.utils.paths.validate_path_segment`](API-Reference-parrot.utils.paths).

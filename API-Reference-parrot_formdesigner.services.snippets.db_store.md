@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.snippets.db_store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/snippets/db_store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/snippets/db_store.py)
 
 Tenant-scoped, versioned snippet store with a read-through cache.
 
@@ -20,11 +20,11 @@ written. Trust this file, not the spec prose, for the migration number.)
 
 ## Alias `CapabilityManifest`
 
-Re-exported from [`parrot_formdesigner.core.snippets.CapabilityManifest`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.CapabilityManifest`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Alias `CapabilityTier`
 
-Re-exported from [`parrot_formdesigner.core.snippets.CapabilityTier`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.CapabilityTier`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Class `DbSnippetStore`
 
@@ -123,15 +123,15 @@ aiohttp on_shutdown — mirrors FormRegistry.on_shutdown (registry.py:750).
 
 ## Alias `SnippetBundle`
 
-Re-exported from [`parrot_formdesigner.core.snippets.SnippetBundle`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.SnippetBundle`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Alias `SnippetSource`
 
-Re-exported from [`parrot_formdesigner.core.snippets.SnippetSource`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.SnippetSource`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Alias `SnippetStatus`
 
-Re-exported from [`parrot_formdesigner.core.snippets.SnippetStatus`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.SnippetStatus`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Attribute `TenantTierCapOverrides`
 

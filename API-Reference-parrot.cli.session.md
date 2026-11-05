@@ -1,6 +1,6 @@
 # parrot.cli.session
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/cli/session.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/cli/session.py)
 
 Turn execution boundary for the ``parrot agent`` presenters (FEAT-573, spec §3 M5).
 
@@ -9,63 +9,63 @@ the Textual workspace consume the ``TurnEvent`` stream produced here.
 
 ## Alias `AfterToolCallEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.AfterToolCallEvent`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.AfterToolCallEvent`](API-Reference-parrot.core.events.lifecycle).
 
 ## Alias `BackendCapabilities`
 
-Re-exported from [`parrot.cli.events.BackendCapabilities`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.BackendCapabilities`](API-Reference-parrot.cli.events).
 
 ## Alias `BeforeToolCallEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.BeforeToolCallEvent`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.BeforeToolCallEvent`](API-Reference-parrot.core.events.lifecycle).
 
 ## Alias `ConversationTurn`
 
-Re-exported from [`parrot.cli.commands.ConversationTurn`](ref:parrot.cli.commands).
+Re-exported from [`parrot.cli.commands.ConversationTurn`](API-Reference-parrot.cli.commands).
 
 ## Alias `OutputMode`
 
-Re-exported from [`parrot.models.outputs.OutputMode`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
 ## Alias `TextDelta`
 
-Re-exported from [`parrot.cli.events.TextDelta`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.TextDelta`](API-Reference-parrot.cli.events).
 
 ## Alias `ToolCall`
 
-Re-exported from [`parrot.models.basic.ToolCall`](ref:parrot.models.basic).
+Re-exported from [`parrot.models.basic.ToolCall`](API-Reference-parrot.models.basic).
 
 ## Alias `ToolCallFailedEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.ToolCallFailedEvent`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.ToolCallFailedEvent`](API-Reference-parrot.core.events.lifecycle).
 
 ## Alias `ToolFailed`
 
-Re-exported from [`parrot.cli.events.ToolFailed`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.ToolFailed`](API-Reference-parrot.cli.events).
 
 ## Alias `ToolFinished`
 
-Re-exported from [`parrot.cli.events.ToolFinished`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.ToolFinished`](API-Reference-parrot.cli.events).
 
 ## Alias `ToolStarted`
 
-Re-exported from [`parrot.cli.events.ToolStarted`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.ToolStarted`](API-Reference-parrot.cli.events).
 
 ## Alias `TurnCancelled`
 
-Re-exported from [`parrot.cli.events.TurnCancelled`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.TurnCancelled`](API-Reference-parrot.cli.events).
 
 ## Alias `TurnCompleted`
 
-Re-exported from [`parrot.cli.events.TurnCompleted`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.TurnCompleted`](API-Reference-parrot.cli.events).
 
 ## Alias `TurnEvent`
 
-Re-exported from [`parrot.cli.events.TurnEvent`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.TurnEvent`](API-Reference-parrot.cli.events).
 
 ## Alias `TurnFailed`
 
-Re-exported from [`parrot.cli.events.TurnFailed`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.TurnFailed`](API-Reference-parrot.cli.events).
 
 ## Class `TurnInProgressError`
 
@@ -159,24 +159,24 @@ to :meth:`add_post_turn_hook`.
 
 ## Alias `TurnStarted`
 
-Re-exported from [`parrot.cli.events.TurnStarted`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.TurnStarted`](API-Reference-parrot.cli.events).
 
 ## Alias `get_global_registry`
 
-Re-exported from [`parrot.core.events.lifecycle.get_global_registry`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.get_global_registry`](API-Reference-parrot.core.events.lifecycle).
 
 ## Alias `in_turn_scope`
 
-Re-exported from [`parrot.core.events.lifecycle.turn_scope.in_turn_scope`](ref:parrot.core.events.lifecycle.turn_scope).
+Re-exported from [`parrot.core.events.lifecycle.turn_scope.in_turn_scope`](API-Reference-parrot.core.events.lifecycle.turn_scope).
 
 ## Alias `save_session_pointer`
 
-Re-exported from [`parrot.cli.modes.save_session_pointer`](ref:parrot.cli.modes).
+Re-exported from [`parrot.cli.modes.save_session_pointer`](API-Reference-parrot.cli.modes).
 
 ## Alias `summarize_message_text`
 
-Re-exported from [`parrot.cli.events.summarize_message_text`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.summarize_message_text`](API-Reference-parrot.cli.events).
 
 ## Alias `turn_scope`
 
-Re-exported from [`parrot.core.events.lifecycle.turn_scope.turn_scope`](ref:parrot.core.events.lifecycle.turn_scope).
+Re-exported from [`parrot.core.events.lifecycle.turn_scope.turn_scope`](API-Reference-parrot.core.events.lifecycle.turn_scope).

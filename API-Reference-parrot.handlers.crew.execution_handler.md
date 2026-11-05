@@ -1,10 +1,10 @@
 # parrot.handlers.crew.execution_handler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/crew/execution_handler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/crew/execution_handler.py)
 
 ## Alias `AgentCrew`
 
-Re-exported from [`parrot.bots.flows.crew.AgentCrew`](ref:parrot.bots.flows.crew).
+Re-exported from [`parrot.bots.flows.crew.AgentCrew`](API-Reference-parrot.bots.flows.crew).
 
 ## Class `CrewExecutionHandler`
 
@@ -131,16 +131,16 @@ honored if it matches the resolved tenant (otherwise 400).
 
 ## Alias `ExecutionMode`
 
-Re-exported from [`parrot.handlers.crew.models.ExecutionMode`](ref:parrot.handlers.crew.models).
+Re-exported from [`parrot.handlers.crew.models.ExecutionMode`](API-Reference-parrot.handlers.crew.models).
 
 ## Alias `JobManager`
 
-Re-exported from [`parrot.handlers.jobs.JobManager`](ref:parrot.handlers.jobs).
+Re-exported from [`parrot.handlers.jobs.JobManager`](API-Reference-parrot.handlers.jobs).
 
 ## Alias `JobStatus`
 
-Re-exported from [`parrot.handlers.crew.models.JobStatus`](ref:parrot.handlers.crew.models).
+Re-exported from [`parrot.handlers.crew.models.JobStatus`](API-Reference-parrot.handlers.crew.models).
 
 ## Alias `resolve_session_tenant`
 
-Re-exported from [`parrot.handlers.crew._tenancy.resolve_session_tenant`](ref:parrot.handlers.crew._tenancy).
+Re-exported from [`parrot.handlers.crew._tenancy.resolve_session_tenant`](API-Reference-parrot.handlers.crew._tenancy).

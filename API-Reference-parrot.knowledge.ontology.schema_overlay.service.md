@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.schema_overlay.service
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/schema_overlay/service.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/ontology/schema_overlay/service.py)
 
 Schema Overlay Service (FEAT-159 TASK-1095).
 
@@ -26,23 +26,23 @@ If the dry-run fails, state stays at ``pending_review``, the
 
 ## Alias `DryRunFailedError`
 
-Re-exported from [`parrot.knowledge.ontology.exceptions.DryRunFailedError`](ref:parrot.knowledge.ontology.exceptions).
+Re-exported from [`parrot.knowledge.ontology.exceptions.DryRunFailedError`](API-Reference-parrot.knowledge.ontology.exceptions).
 
 ## Alias `DryRunReport`
 
-Re-exported from [`parrot.knowledge.ontology.schema_overlay.models.DryRunReport`](ref:parrot.knowledge.ontology.schema_overlay.models).
+Re-exported from [`parrot.knowledge.ontology.schema_overlay.models.DryRunReport`](API-Reference-parrot.knowledge.ontology.schema_overlay.models).
 
 ## Alias `InvalidTransitionError`
 
-Re-exported from [`parrot.knowledge.ontology.exceptions.InvalidTransitionError`](ref:parrot.knowledge.ontology.exceptions).
+Re-exported from [`parrot.knowledge.ontology.exceptions.InvalidTransitionError`](API-Reference-parrot.knowledge.ontology.exceptions).
 
 ## Alias `OntologyMerger`
 
-Re-exported from [`parrot.knowledge.ontology.merger.OntologyMerger`](ref:parrot.knowledge.ontology.merger).
+Re-exported from [`parrot.knowledge.ontology.merger.OntologyMerger`](API-Reference-parrot.knowledge.ontology.merger).
 
 ## Alias `SchemaOverlayRow`
 
-Re-exported from [`parrot.knowledge.ontology.schema_overlay.models.SchemaOverlayRow`](ref:parrot.knowledge.ontology.schema_overlay.models).
+Re-exported from [`parrot.knowledge.ontology.schema_overlay.models.SchemaOverlayRow`](API-Reference-parrot.knowledge.ontology.schema_overlay.models).
 
 ## Class `SchemaOverlayService`
 
@@ -197,8 +197,8 @@ Returns: `list[dict[str, Any]]` — List of audit record dicts.
 
 ## Alias `TenantOntologyManager`
 
-Re-exported from [`parrot.knowledge.ontology.tenant.TenantOntologyManager`](ref:parrot.knowledge.ontology.tenant).
+Re-exported from [`parrot.knowledge.ontology.tenant.TenantOntologyManager`](API-Reference-parrot.knowledge.ontology.tenant).
 
 ## Alias `dry_run_overlay`
 
-Re-exported from [`parrot.knowledge.ontology.schema_overlay.validator.dry_run_overlay`](ref:parrot.knowledge.ontology.schema_overlay.validator).
+Re-exported from [`parrot.knowledge.ontology.schema_overlay.validator.dry_run_overlay`](API-Reference-parrot.knowledge.ontology.schema_overlay.validator).

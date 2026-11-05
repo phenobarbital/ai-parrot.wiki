@@ -1,6 +1,6 @@
 # parrot_tools.scraping.crawl_strategy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/scraping/crawl_strategy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/scraping/crawl_strategy.py)
 
 Pluggable crawl traversal strategies for the CrawlEngine.
 
@@ -46,11 +46,11 @@ Append nodes to the end of the frontier.
 
 ## Alias `CrawlGraph`
 
-Re-exported from [`parrot_tools.scraping.crawl_graph.CrawlGraph`](ref:parrot_tools.scraping.crawl_graph).
+Re-exported from [`parrot_tools.scraping.crawl_graph.CrawlGraph`](API-Reference-parrot_tools.scraping.crawl_graph).
 
 ## Alias `CrawlNode`
 
-Re-exported from [`parrot_tools.scraping.crawl_graph.CrawlNode`](ref:parrot_tools.scraping.crawl_graph).
+Re-exported from [`parrot_tools.scraping.crawl_graph.CrawlNode`](API-Reference-parrot_tools.scraping.crawl_graph).
 
 ## Class `CrawlStrategy`
 

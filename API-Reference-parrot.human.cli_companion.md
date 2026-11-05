@@ -1,6 +1,6 @@
 # parrot.human.cli_companion
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/human/cli_companion.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/human/cli_companion.py)
 
 CLI Companion for Human-in-the-Loop.
 
@@ -19,7 +19,7 @@ Features:
 
 ## Alias `CLIHumanChannel`
 
-Re-exported from [`parrot.human.channels.cli.CLIHumanChannel`](ref:parrot.human.channels.cli).
+Re-exported from [`parrot.human.channels.cli.CLIHumanChannel`](API-Reference-parrot.human.channels.cli).
 
 ## Attribute `HAS_CLICK`
 
@@ -56,11 +56,11 @@ Clean shutdown.
 
 ## Alias `HumanInteraction`
 
-Re-exported from [`parrot.human.models.HumanInteraction`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.HumanInteraction`](API-Reference-parrot.human.models).
 
 ## Alias `HumanResponse`
 
-Re-exported from [`parrot.human.models.HumanResponse`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.HumanResponse`](API-Reference-parrot.human.models).
 
 ## Function `main`
 

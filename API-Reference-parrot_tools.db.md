@@ -1,6 +1,6 @@
 # parrot_tools.db
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/db.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/db.py)
 
 Unified Database Tool for AI-Parrot
 
@@ -9,11 +9,11 @@ validation, and execution into a single, powerful database interface.
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot_tools.abstract.AbstractTool`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.AbstractTool`.
 
 ## Alias `AbstractToolArgsSchema`
 
-Re-exported from [`parrot_tools.abstract.AbstractToolArgsSchema`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.AbstractToolArgsSchema`.
 
 ## Class `DatabaseFlavor`
 
@@ -113,4 +113,4 @@ Fields:
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot_tools.abstract.ToolResult`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.ToolResult`.

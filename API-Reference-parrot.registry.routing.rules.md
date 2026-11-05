@@ -1,6 +1,6 @@
 # parrot.registry.routing.rules
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/registry/routing/rules.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/registry/routing/rules.py)
 
 Fast-path rules engine for the store-level router (FEAT-111 Module 4).
 
@@ -27,15 +27,15 @@ Type: `list[StoreRule]`
 
 ## Alias `StoreRule`
 
-Re-exported from [`parrot.registry.routing.models.StoreRule`](ref:parrot.registry.routing.models).
+Re-exported from [`parrot.registry.routing.models.StoreRule`](API-Reference-parrot.registry.routing.models).
 
 ## Alias `StoreScore`
 
-Re-exported from [`parrot.registry.routing.models.StoreScore`](ref:parrot.registry.routing.models).
+Re-exported from [`parrot.registry.routing.models.StoreScore`](API-Reference-parrot.registry.routing.models).
 
 ## Alias `StoreType`
 
-Re-exported from [`parrot.models.StoreType`](ref:parrot.models).
+Re-exported from [`parrot.models.StoreType`](API-Reference-parrot.models).
 
 ## Function `apply_rules`
 

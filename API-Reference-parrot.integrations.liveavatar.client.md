@@ -1,6 +1,6 @@
 # parrot.integrations.liveavatar.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/client.py)
 
 LiveAvatar HTTP client and session lifecycle (FEAT-242 Phase A — Module 1).
 
@@ -28,15 +28,15 @@ future, move this call to AvatarWebSocket (TASK-003).
 
 ## Alias `AvatarSessionHandle`
 
-Re-exported from [`parrot.integrations.liveavatar.models.AvatarSessionHandle`](ref:parrot.integrations.liveavatar.models).
+Re-exported from [`parrot.integrations.liveavatar.models.AvatarSessionHandle`](API-Reference-parrot.integrations.liveavatar.models).
 
 ## Alias `FullModeConfig`
 
-Re-exported from [`parrot.integrations.liveavatar.models.FullModeConfig`](ref:parrot.integrations.liveavatar.models).
+Re-exported from [`parrot.integrations.liveavatar.models.FullModeConfig`](API-Reference-parrot.integrations.liveavatar.models).
 
 ## Alias `FullModeSessionHandle`
 
-Re-exported from [`parrot.integrations.liveavatar.models.FullModeSessionHandle`](ref:parrot.integrations.liveavatar.models).
+Re-exported from [`parrot.integrations.liveavatar.models.FullModeSessionHandle`](API-Reference-parrot.integrations.liveavatar.models).
 
 ## Class `LiveAvatarClient`
 
@@ -240,4 +240,4 @@ Raises:
 
 ## Alias `LiveAvatarConfig`
 
-Re-exported from [`parrot.integrations.liveavatar.models.LiveAvatarConfig`](ref:parrot.integrations.liveavatar.models).
+Re-exported from [`parrot.integrations.liveavatar.models.LiveAvatarConfig`](API-Reference-parrot.integrations.liveavatar.models).

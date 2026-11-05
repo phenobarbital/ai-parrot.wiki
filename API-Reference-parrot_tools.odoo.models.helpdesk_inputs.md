@@ -1,6 +1,6 @@
 # parrot_tools.odoo.models.helpdesk_inputs
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/odoo/models/helpdesk_inputs.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/odoo/models/helpdesk_inputs.py)
 
 Pydantic input schemas for :class:`~parrot_tools.odoo.helpdesk.OdooHelpdeskToolkit` tools.
 
@@ -225,7 +225,7 @@ Attributes:
 
 ## Alias `OdooDomain`
 
-Re-exported from [`parrot_tools.odoo.models.inputs.OdooDomain`](ref:parrot_tools.odoo.models.inputs).
+Re-exported from [`parrot_tools.odoo.models.inputs.OdooDomain`](API-Reference-parrot_tools.odoo.models.inputs).
 
 ## Class `ReassignTicketInput`
 

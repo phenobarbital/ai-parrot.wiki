@@ -1,6 +1,6 @@
 # parrot.observability.recorders
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/observability/recorders/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/observability/recorders/__init__.py)
 
 Pluggable usage/token/cost recording backends.
 
@@ -19,36 +19,36 @@ its report-facing ``SeatUsage`` roll-up model.
 
 ## Alias `AbstractLogger`
 
-Re-exported from [`parrot.observability.recorders.base.AbstractLogger`](ref:parrot.observability.recorders.base).
+Re-exported from [`parrot.observability.recorders.base.AbstractLogger`](API-Reference-parrot.observability.recorders.base).
 
 ## Alias `CapabilityCallRecord`
 
-Re-exported from [`parrot.observability.recorders.models.CapabilityCallRecord`](ref:parrot.observability.recorders.models).
+Re-exported from [`parrot.observability.recorders.models.CapabilityCallRecord`](API-Reference-parrot.observability.recorders.models).
 
 ## Alias `LoggingUsageRecorder`
 
-Re-exported from [`parrot.observability.recorders.logging_recorder.LoggingUsageRecorder`](ref:parrot.observability.recorders.logging_recorder).
+Re-exported from [`parrot.observability.recorders.logging_recorder.LoggingUsageRecorder`](API-Reference-parrot.observability.recorders.logging_recorder).
 
 ## Alias `OpenLitUsageRecorder`
 
-Re-exported from [`parrot.observability.recorders.openlit_recorder.OpenLitUsageRecorder`](ref:parrot.observability.recorders.openlit_recorder).
+Re-exported from [`parrot.observability.recorders.openlit_recorder.OpenLitUsageRecorder`](API-Reference-parrot.observability.recorders.openlit_recorder).
 
 ## Alias `RunLedgerRecorder`
 
-Re-exported from [`parrot.observability.recorders.run_ledger.RunLedgerRecorder`](ref:parrot.observability.recorders.run_ledger).
+Re-exported from [`parrot.observability.recorders.run_ledger.RunLedgerRecorder`](API-Reference-parrot.observability.recorders.run_ledger).
 
 ## Alias `SeatUsage`
 
-Re-exported from [`parrot.observability.recorders.run_ledger.SeatUsage`](ref:parrot.observability.recorders.run_ledger).
+Re-exported from [`parrot.observability.recorders.run_ledger.SeatUsage`](API-Reference-parrot.observability.recorders.run_ledger).
 
 ## Alias `UsageRecord`
 
-Re-exported from [`parrot.observability.recorders.models.UsageRecord`](ref:parrot.observability.recorders.models).
+Re-exported from [`parrot.observability.recorders.models.UsageRecord`](API-Reference-parrot.observability.recorders.models).
 
 ## Alias `UsageRecordingSubscriber`
 
-Re-exported from [`parrot.observability.recorders.subscriber.UsageRecordingSubscriber`](ref:parrot.observability.recorders.subscriber).
+Re-exported from [`parrot.observability.recorders.subscriber.UsageRecordingSubscriber`](API-Reference-parrot.observability.recorders.subscriber).
 
 ## Alias `build_recorders_from_config`
 
-Re-exported from [`parrot.observability.recorders.factory.build_recorders_from_config`](ref:parrot.observability.recorders.factory).
+Re-exported from [`parrot.observability.recorders.factory.build_recorders_from_config`](API-Reference-parrot.observability.recorders.factory).

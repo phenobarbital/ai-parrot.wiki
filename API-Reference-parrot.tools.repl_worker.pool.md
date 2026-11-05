@@ -1,6 +1,6 @@
 # parrot.tools.repl_worker.pool
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/repl_worker/pool.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/repl_worker/pool.py)
 
 Worker pool lifecycle: prewarm, TTL eviction, ceiling, crash restart (FEAT-380 Module 4).
 
@@ -30,15 +30,15 @@ everything about *which* worker serves *which* session, and for how long:
 
 ## Alias `WorkerBootstrapError`
 
-Re-exported from [`parrot.tools.repl_worker.handle.WorkerBootstrapError`](ref:parrot.tools.repl_worker.handle).
+Re-exported from [`parrot.tools.repl_worker.handle.WorkerBootstrapError`](API-Reference-parrot.tools.repl_worker.handle).
 
 ## Alias `WorkerConfig`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.WorkerConfig`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.WorkerConfig`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `WorkerHandle`
 
-Re-exported from [`parrot.tools.repl_worker.handle.WorkerHandle`](ref:parrot.tools.repl_worker.handle).
+Re-exported from [`parrot.tools.repl_worker.handle.WorkerHandle`](API-Reference-parrot.tools.repl_worker.handle).
 
 ## Class `WorkerPool`
 

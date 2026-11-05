@@ -1,6 +1,6 @@
 # parrot_tools.sensitivity_analysis
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/sensitivity_analysis.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/sensitivity_analysis.py)
 
 SensitivityAnalysisTool — One-at-a-time sensitivity analysis.
 
@@ -9,15 +9,15 @@ Generates tornado-style rankings and elasticity coefficients.
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot_tools.abstract.AbstractTool`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.AbstractTool`.
 
 ## Alias `DerivedMetric`
 
-Re-exported from [`parrot_tools.whatif.DerivedMetric`](ref:parrot_tools.whatif).
+Re-exported from [`parrot_tools.whatif.DerivedMetric`](API-Reference-parrot_tools.whatif).
 
 ## Alias `MetricsCalculator`
 
-Re-exported from [`parrot_tools.whatif.MetricsCalculator`](ref:parrot_tools.whatif).
+Re-exported from [`parrot_tools.whatif.MetricsCalculator`](API-Reference-parrot_tools.whatif).
 
 ## Class `SensitivityAnalysisInput`
 
@@ -54,4 +54,4 @@ Attributes:
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot_tools.abstract.ToolResult`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.ToolResult`.

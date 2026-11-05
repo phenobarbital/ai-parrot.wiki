@@ -1,16 +1,16 @@
 # parrot.integrations.devloop.parser
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/devloop/parser.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/devloop/parser.py)
 
 ``/devloop`` text → :class:`DevLoopCommand` (spec §3 Module 5, FEAT-555).
 
 ## Alias `CommandSyntaxError`
 
-Re-exported from [`parrot.integrations.devloop.models.CommandSyntaxError`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.CommandSyntaxError`](API-Reference-parrot.integrations.devloop.models).
 
 ## Alias `DevLoopCommand`
 
-Re-exported from [`parrot.integrations.devloop.models.DevLoopCommand`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.DevLoopCommand`](API-Reference-parrot.integrations.devloop.models).
 
 ## Attribute `USAGE`
 

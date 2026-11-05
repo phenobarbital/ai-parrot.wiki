@@ -1,6 +1,6 @@
 # parrot.voice.tts.synthesizer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/voice/tts/synthesizer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/voice/tts/synthesizer.py)
 
 Voice Synthesizer Service.
 
@@ -14,15 +14,15 @@ Added by FEAT-213 (Telegram Voice Reply TTS Output).
 
 ## Alias `AbstractTTSBackend`
 
-Re-exported from [`parrot.voice.tts.backend.AbstractTTSBackend`](ref:parrot.voice.tts.backend).
+Re-exported from [`parrot.voice.tts.backend.AbstractTTSBackend`](API-Reference-parrot.voice.tts.backend).
 
 ## Alias `SynthesisResult`
 
-Re-exported from [`parrot.voice.tts.models.SynthesisResult`](ref:parrot.voice.tts.models).
+Re-exported from [`parrot.voice.tts.models.SynthesisResult`](API-Reference-parrot.voice.tts.models).
 
 ## Alias `TTSConfig`
 
-Re-exported from [`parrot.voice.tts.models.TTSConfig`](ref:parrot.voice.tts.models).
+Re-exported from [`parrot.voice.tts.models.TTSConfig`](API-Reference-parrot.voice.tts.models).
 
 ## Class `VoiceSynthesizer`
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.retrieval.escalation
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/retrieval/escalation.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/retrieval/escalation.py)
 
 `SufficiencyCheck` + the sequential escalation driver (spec §4.4).
 
@@ -17,11 +17,11 @@ unimplemented policy is never reported as having run.
 
 ## Alias `ContextBundle`
 
-Re-exported from [`parrot.knowledge.retrieval.models.ContextBundle`](ref:parrot.knowledge.retrieval.models).
+Re-exported from [`parrot.knowledge.retrieval.models.ContextBundle`](API-Reference-parrot.knowledge.retrieval.models).
 
 ## Alias `DerivedSymbolIndex`
 
-Re-exported from [`parrot.knowledge.retrieval.symbols.DerivedSymbolIndex`](ref:parrot.knowledge.retrieval.symbols).
+Re-exported from [`parrot.knowledge.retrieval.symbols.DerivedSymbolIndex`](API-Reference-parrot.knowledge.retrieval.symbols).
 
 ## Class `EscalationMode`
 
@@ -37,31 +37,31 @@ Attributes:
 
 ## Alias `EscalationStep`
 
-Re-exported from [`parrot.knowledge.retrieval.classifier.EscalationStep`](ref:parrot.knowledge.retrieval.classifier).
+Re-exported from [`parrot.knowledge.retrieval.classifier.EscalationStep`](API-Reference-parrot.knowledge.retrieval.classifier).
 
 ## Alias `QueryClass`
 
-Re-exported from [`parrot.knowledge.retrieval.classifier.QueryClass`](ref:parrot.knowledge.retrieval.classifier).
+Re-exported from [`parrot.knowledge.retrieval.classifier.QueryClass`](API-Reference-parrot.knowledge.retrieval.classifier).
 
 ## Alias `RetrievalBudget`
 
-Re-exported from [`parrot.knowledge.retrieval.models.RetrievalBudget`](ref:parrot.knowledge.retrieval.models).
+Re-exported from [`parrot.knowledge.retrieval.models.RetrievalBudget`](API-Reference-parrot.knowledge.retrieval.models).
 
 ## Alias `RetrievalPolicyProtocol`
 
-Re-exported from [`parrot.knowledge.retrieval.policies.base.RetrievalPolicyProtocol`](ref:parrot.knowledge.retrieval.policies.base).
+Re-exported from [`parrot.knowledge.retrieval.policies.base.RetrievalPolicyProtocol`](API-Reference-parrot.knowledge.retrieval.policies.base).
 
 ## Alias `RetrievalRequest`
 
-Re-exported from [`parrot.knowledge.retrieval.models.RetrievalRequest`](ref:parrot.knowledge.retrieval.models).
+Re-exported from [`parrot.knowledge.retrieval.models.RetrievalRequest`](API-Reference-parrot.knowledge.retrieval.models).
 
 ## Alias `RetrievalRoutingDecision`
 
-Re-exported from [`parrot.knowledge.retrieval.classifier.RetrievalRoutingDecision`](ref:parrot.knowledge.retrieval.classifier).
+Re-exported from [`parrot.knowledge.retrieval.classifier.RetrievalRoutingDecision`](API-Reference-parrot.knowledge.retrieval.classifier).
 
 ## Alias `Seed`
 
-Re-exported from [`parrot.knowledge.retrieval.policies.base.Seed`](ref:parrot.knowledge.retrieval.policies.base).
+Re-exported from [`parrot.knowledge.retrieval.policies.base.Seed`](API-Reference-parrot.knowledge.retrieval.policies.base).
 
 ## Class `SufficiencyCheck`
 

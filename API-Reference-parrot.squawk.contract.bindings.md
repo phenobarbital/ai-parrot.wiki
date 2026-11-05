@@ -1,12 +1,12 @@
 # parrot.squawk.contract.bindings
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-squawk/src/parrot/squawk/contract/bindings.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-squawk/src/parrot/squawk/contract/bindings.py)
 
 Serving-side bindings: which tool (or LLM-backed runner) serves each capability; contract assembly + version rules.
 
 ## Alias `CAP_ID_PATTERN`
 
-Re-exported from [`parrot.interagent.CAP_ID_PATTERN`](ref:parrot.interagent).
+Re-exported from [`parrot.interagent.CAP_ID_PATTERN`](API-Reference-parrot.interagent).
 
 ## Class `CapabilityBinding`
 
@@ -22,7 +22,7 @@ Fields:
 
 ## Alias `CapabilityCategory`
 
-Re-exported from [`parrot.interagent.CapabilityCategory`](ref:parrot.interagent).
+Re-exported from [`parrot.interagent.CapabilityCategory`](API-Reference-parrot.interagent).
 
 ## Class `LLMBackedSpec`
 
@@ -38,11 +38,11 @@ Fields:
 
 ## Alias `SquawkCapability`
 
-Re-exported from [`parrot.interagent.SquawkCapability`](ref:parrot.interagent).
+Re-exported from [`parrot.interagent.SquawkCapability`](API-Reference-parrot.interagent).
 
 ## Alias `SquawkContract`
 
-Re-exported from [`parrot.interagent.SquawkContract`](ref:parrot.interagent).
+Re-exported from [`parrot.interagent.SquawkContract`](API-Reference-parrot.interagent).
 
 ## Function `build_contract`
 

@@ -1,6 +1,6 @@
 # parrot.agents.obsidian
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/agents/obsidian.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/agents/obsidian.py)
 
 Fireflies → Obsidian Sync Agent
 
@@ -14,23 +14,23 @@ The sync operation is safe to schedule every 8 hours via /schedule.
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.responses.AIMessage`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AIMessage`](API-Reference-parrot.models.responses).
 
 ## Alias `BasicAgent`
 
-Re-exported from [`parrot.bots.agent.BasicAgent`](ref:parrot.bots.agent).
+Re-exported from [`parrot.bots.agent.BasicAgent`](API-Reference-parrot.bots.agent).
 
 ## Alias `ConceptType`
 
-Re-exported from [`parrot.knowledge.okf.ontology.ConceptType`](ref:parrot.knowledge.okf.ontology).
+Re-exported from [`parrot.knowledge.okf.ontology.ConceptType`](API-Reference-parrot.knowledge.okf.ontology).
 
 ## Alias `FIREFLIES_REGISTRY_DIR`
 
-Re-exported from [`parrot.agents.conf.FIREFLIES_REGISTRY_DIR`](ref:parrot.agents.conf).
+Re-exported from [`parrot.agents.conf.FIREFLIES_REGISTRY_DIR`](API-Reference-parrot.agents.conf).
 
 ## Alias `FIREFLIES_SYNC_OVERLAP_DAYS`
 
-Re-exported from [`parrot.agents.conf.FIREFLIES_SYNC_OVERLAP_DAYS`](ref:parrot.agents.conf).
+Re-exported from [`parrot.agents.conf.FIREFLIES_SYNC_OVERLAP_DAYS`](API-Reference-parrot.agents.conf).
 
 ## Class `FirefliesFilters`
 
@@ -182,18 +182,18 @@ Returns: `Dict[str, Any]` — Dict with: - status: 'ok' | 'error' - analyzed: li
 
 ## Alias `MeetingRegistry`
 
-Re-exported from [`parrot.agents.meeting_registry.MeetingRegistry`](ref:parrot.agents.meeting_registry).
+Re-exported from [`parrot.agents.meeting_registry.MeetingRegistry`](API-Reference-parrot.agents.meeting_registry).
 
 ## Alias `ObsidianToolkit`
 
-Re-exported from [`parrot.tools.obsidian.ObsidianToolkit`](ref:parrot.tools.obsidian).
+Re-exported from [`parrot.tools.obsidian.ObsidianToolkit`](API-Reference-parrot.tools.obsidian).
 
 ## Alias `RelationType`
 
-Re-exported from [`parrot.knowledge.okf.ontology.RelationType`](ref:parrot.knowledge.okf.ontology).
+Re-exported from [`parrot.knowledge.okf.ontology.RelationType`](API-Reference-parrot.knowledge.okf.ontology).
 
 ## Attribute `logger`
 
 ## Alias `project_okf_block`
 
-Re-exported from [`parrot.interfaces.obsidian.okf.project_okf_block`](ref:parrot.interfaces.obsidian.okf).
+Re-exported from [`parrot.interfaces.obsidian.okf.project_okf_block`](API-Reference-parrot.interfaces.obsidian.okf).

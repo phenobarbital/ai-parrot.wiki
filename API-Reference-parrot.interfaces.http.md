@@ -1,6 +1,6 @@
 # parrot.interfaces.http
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interfaces/http.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/http.py)
 
 ## Class `ComponentError`
 
@@ -8,7 +8,7 @@ Base class for component errors.
 
 ## Alias `CredentialsInterface`
 
-Re-exported from [`parrot.interfaces.credentials.CredentialsInterface`](ref:parrot.interfaces.credentials).
+Re-exported from [`parrot.interfaces.credentials.CredentialsInterface`](API-Reference-parrot.interfaces.credentials).
 
 ## Class `DuckDuckGoSearchException`
 
@@ -16,19 +16,19 @@ Fallback stub used when duckduckgo-search is not installed.
 
 ## Alias `GOOGLE_SEARCH_API_KEY`
 
-Re-exported from [`parrot.conf.GOOGLE_SEARCH_API_KEY`](ref:parrot.conf).
+Re-exported from [`parrot.conf.GOOGLE_SEARCH_API_KEY`](API-Reference-parrot.conf).
 
 ## Alias `GOOGLE_SEARCH_ENGINE_ID`
 
-Re-exported from [`parrot.conf.GOOGLE_SEARCH_ENGINE_ID`](ref:parrot.conf).
+Re-exported from [`parrot.conf.GOOGLE_SEARCH_ENGINE_ID`](API-Reference-parrot.conf).
 
 ## Alias `HTTPCLIENT_MAX_SEMAPHORE`
 
-Re-exported from [`parrot.conf.HTTPCLIENT_MAX_SEMAPHORE`](ref:parrot.conf).
+Re-exported from [`parrot.conf.HTTPCLIENT_MAX_SEMAPHORE`](API-Reference-parrot.conf).
 
 ## Alias `HTTPCLIENT_MAX_WORKERS`
 
-Re-exported from [`parrot.conf.HTTPCLIENT_MAX_WORKERS`](ref:parrot.conf).
+Re-exported from [`parrot.conf.HTTPCLIENT_MAX_WORKERS`](API-Reference-parrot.conf).
 
 ## Class `HTTPService`
 
@@ -324,7 +324,7 @@ Returns: `Dict[str, Any]`
 
 ## Alias `PandasDataframe`
 
-Re-exported from [`parrot.interfaces.dataframes.PandasDataframe`](ref:parrot.interfaces.dataframes).
+Re-exported from [`parrot.interfaces.dataframes.PandasDataframe`](API-Reference-parrot.interfaces.dataframes).
 
 ## Class `RatelimitException`
 
@@ -332,7 +332,7 @@ Fallback stub used when duckduckgo-search is not installed.
 
 ## Alias `SafeDict`
 
-Re-exported from [`parrot.utils.SafeDict`](ref:parrot.utils).
+Re-exported from [`parrot.utils.SafeDict`](API-Reference-parrot.utils).
 
 ## Class `TimeoutException`
 
@@ -352,7 +352,7 @@ Check if the exception is a 502 Bad Gateway error.
 
 ## Alias `cPrint`
 
-Re-exported from [`parrot.utils.cPrint`](ref:parrot.utils).
+Re-exported from [`parrot.utils.cPrint`](API-Reference-parrot.utils).
 
 ## Attribute `impersonates`
 

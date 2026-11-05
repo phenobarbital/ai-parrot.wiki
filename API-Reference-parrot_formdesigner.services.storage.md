@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.storage
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/storage.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/storage.py)
 
 PostgreSQL Form Storage for the forms abstraction layer.
 
@@ -56,15 +56,15 @@ Usage (externally-managed pool — backward compatible):
 
 ## Alias `FormDialect`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormDialect`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormDialect`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormStorage`
 
-Re-exported from [`parrot_formdesigner.services.registry.FormStorage`](ref:parrot_formdesigner.services.registry).
+Re-exported from [`parrot_formdesigner.services.registry.FormStorage`](API-Reference-parrot_formdesigner.services.registry).
 
 ## Class `PostgresFormStorage`
 
@@ -243,14 +243,14 @@ Returns: `list[dict[str, Any]]` — Rows of ``{"version", "created_at", "updated
 
 ## Alias `StyleSchema`
 
-Re-exported from [`parrot_formdesigner.core.style.StyleSchema`](ref:parrot_formdesigner.core.style).
+Re-exported from [`parrot_formdesigner.core.style.StyleSchema`](API-Reference-parrot_formdesigner.core.style).
 
 ## Attribute `logger`
 
 ## Alias `qualified_table`
 
-Re-exported from [`parrot_formdesigner.services._identifiers.qualified_table`](ref:parrot_formdesigner.services._identifiers).
+Re-exported from [`parrot_formdesigner.services._identifiers.qualified_table`](API-Reference-parrot_formdesigner.services._identifiers).
 
 ## Alias `validate_identifier`
 
-Re-exported from [`parrot_formdesigner.services._identifiers.validate_identifier`](ref:parrot_formdesigner.services._identifiers).
+Re-exported from [`parrot_formdesigner.services._identifiers.validate_identifier`](API-Reference-parrot_formdesigner.services._identifiers).

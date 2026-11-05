@@ -1,6 +1,6 @@
 # parrot.clients.factory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/clients/factory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/clients/factory.py)
 
 LLM client factory: string-spec parsing + provider discovery/catalogue.
 
@@ -35,7 +35,7 @@ unchanged, whether they read it inline or hold on to the imported name.
 
 ## Alias `AbstractClient`
 
-Re-exported from [`parrot.clients.base.AbstractClient`](ref:parrot.clients.base).
+Re-exported from [`parrot.clients.base.AbstractClient`](API-Reference-parrot.clients.base).
 
 ## Class `LLMFactory`
 

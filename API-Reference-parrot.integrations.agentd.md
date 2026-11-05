@@ -1,6 +1,6 @@
 # parrot.integrations.agentd
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/agentd/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/agentd/__init__.py)
 
 Agent CLI Daemon (agentd) — per-agent *Nix service subsystem.
 
@@ -15,76 +15,76 @@ wire-protocol layer (``protocol.py``) exists so far.
 
 ## Alias `AGENT_BUSY`
 
-Re-exported from [`parrot.integrations.agentd.protocol.AGENT_BUSY`](ref:parrot.integrations.agentd.protocol).
+Re-exported from [`parrot.integrations.agentd.protocol.AGENT_BUSY`](API-Reference-parrot.integrations.agentd.protocol).
 
 ## Alias `INTERNAL_ERROR`
 
-Re-exported from [`parrot.integrations.agentd.protocol.INTERNAL_ERROR`](ref:parrot.integrations.agentd.protocol).
+Re-exported from [`parrot.integrations.agentd.protocol.INTERNAL_ERROR`](API-Reference-parrot.integrations.agentd.protocol).
 
 ## Alias `INVALID_PARAMS`
 
-Re-exported from [`parrot.integrations.agentd.protocol.INVALID_PARAMS`](ref:parrot.integrations.agentd.protocol).
+Re-exported from [`parrot.integrations.agentd.protocol.INVALID_PARAMS`](API-Reference-parrot.integrations.agentd.protocol).
 
 ## Alias `INVALID_REQUEST`
 
-Re-exported from [`parrot.integrations.agentd.protocol.INVALID_REQUEST`](ref:parrot.integrations.agentd.protocol).
+Re-exported from [`parrot.integrations.agentd.protocol.INVALID_REQUEST`](API-Reference-parrot.integrations.agentd.protocol).
 
 ## Alias `JSONRPC_VERSION`
 
-Re-exported from [`parrot.integrations.agentd.protocol.JSONRPC_VERSION`](ref:parrot.integrations.agentd.protocol).
+Re-exported from [`parrot.integrations.agentd.protocol.JSONRPC_VERSION`](API-Reference-parrot.integrations.agentd.protocol).
 
 ## Alias `METHOD_NOT_FOUND`
 
-Re-exported from [`parrot.integrations.agentd.protocol.METHOD_NOT_FOUND`](ref:parrot.integrations.agentd.protocol).
+Re-exported from [`parrot.integrations.agentd.protocol.METHOD_NOT_FOUND`](API-Reference-parrot.integrations.agentd.protocol).
 
 ## Alias `MalformedMessageError`
 
-Re-exported from [`parrot.integrations.agentd.protocol.MalformedMessageError`](ref:parrot.integrations.agentd.protocol).
+Re-exported from [`parrot.integrations.agentd.protocol.MalformedMessageError`](API-Reference-parrot.integrations.agentd.protocol).
 
 ## Alias `OversizedLineError`
 
-Re-exported from [`parrot.integrations.agentd.protocol.OversizedLineError`](ref:parrot.integrations.agentd.protocol).
+Re-exported from [`parrot.integrations.agentd.protocol.OversizedLineError`](API-Reference-parrot.integrations.agentd.protocol).
 
 ## Alias `PARSE_ERROR`
 
-Re-exported from [`parrot.integrations.agentd.protocol.PARSE_ERROR`](ref:parrot.integrations.agentd.protocol).
+Re-exported from [`parrot.integrations.agentd.protocol.PARSE_ERROR`](API-Reference-parrot.integrations.agentd.protocol).
 
 ## Alias `ProtocolError`
 
-Re-exported from [`parrot.integrations.agentd.protocol.ProtocolError`](ref:parrot.integrations.agentd.protocol).
+Re-exported from [`parrot.integrations.agentd.protocol.ProtocolError`](API-Reference-parrot.integrations.agentd.protocol).
 
 ## Alias `RpcError`
 
-Re-exported from [`parrot.integrations.agentd.protocol.RpcError`](ref:parrot.integrations.agentd.protocol).
+Re-exported from [`parrot.integrations.agentd.protocol.RpcError`](API-Reference-parrot.integrations.agentd.protocol).
 
 ## Alias `RpcNotification`
 
-Re-exported from [`parrot.integrations.agentd.protocol.RpcNotification`](ref:parrot.integrations.agentd.protocol).
+Re-exported from [`parrot.integrations.agentd.protocol.RpcNotification`](API-Reference-parrot.integrations.agentd.protocol).
 
 ## Alias `RpcRequest`
 
-Re-exported from [`parrot.integrations.agentd.protocol.RpcRequest`](ref:parrot.integrations.agentd.protocol).
+Re-exported from [`parrot.integrations.agentd.protocol.RpcRequest`](API-Reference-parrot.integrations.agentd.protocol).
 
 ## Alias `RpcResponse`
 
-Re-exported from [`parrot.integrations.agentd.protocol.RpcResponse`](ref:parrot.integrations.agentd.protocol).
+Re-exported from [`parrot.integrations.agentd.protocol.RpcResponse`](API-Reference-parrot.integrations.agentd.protocol).
 
 ## Alias `SCHEDULER_UNAVAILABLE`
 
-Re-exported from [`parrot.integrations.agentd.protocol.SCHEDULER_UNAVAILABLE`](ref:parrot.integrations.agentd.protocol).
+Re-exported from [`parrot.integrations.agentd.protocol.SCHEDULER_UNAVAILABLE`](API-Reference-parrot.integrations.agentd.protocol).
 
 ## Alias `SCHEDULE_NOT_FOUND`
 
-Re-exported from [`parrot.integrations.agentd.protocol.SCHEDULE_NOT_FOUND`](ref:parrot.integrations.agentd.protocol).
+Re-exported from [`parrot.integrations.agentd.protocol.SCHEDULE_NOT_FOUND`](API-Reference-parrot.integrations.agentd.protocol).
 
 ## Alias `UNKNOWN_AGENT_METHOD`
 
-Re-exported from [`parrot.integrations.agentd.protocol.UNKNOWN_AGENT_METHOD`](ref:parrot.integrations.agentd.protocol).
+Re-exported from [`parrot.integrations.agentd.protocol.UNKNOWN_AGENT_METHOD`](API-Reference-parrot.integrations.agentd.protocol).
 
 ## Alias `read_message`
 
-Re-exported from [`parrot.integrations.agentd.protocol.read_message`](ref:parrot.integrations.agentd.protocol).
+Re-exported from [`parrot.integrations.agentd.protocol.read_message`](API-Reference-parrot.integrations.agentd.protocol).
 
 ## Alias `write_message`
 
-Re-exported from [`parrot.integrations.agentd.protocol.write_message`](ref:parrot.integrations.agentd.protocol).
+Re-exported from [`parrot.integrations.agentd.protocol.write_message`](API-Reference-parrot.integrations.agentd.protocol).

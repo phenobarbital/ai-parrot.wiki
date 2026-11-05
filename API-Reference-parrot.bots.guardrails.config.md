@@ -1,6 +1,6 @@
 # parrot.bots.guardrails.config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/guardrails/config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/guardrails/config.py)
 
 Guardrail configuration coercion — legacy-flag mapping + pipeline building.
 
@@ -12,23 +12,23 @@ flags (``strict_mode``, ``block_on_threat``, ``injection_detection``,
 
 ## Alias `Guardrail`
 
-Re-exported from [`parrot.bots.guardrails.base.Guardrail`](ref:parrot.bots.guardrails.base).
+Re-exported from [`parrot.bots.guardrails.base.Guardrail`](API-Reference-parrot.bots.guardrails.base).
 
 ## Alias `GuardrailPipeline`
 
-Re-exported from [`parrot.bots.guardrails.pipeline.GuardrailPipeline`](ref:parrot.bots.guardrails.pipeline).
+Re-exported from [`parrot.bots.guardrails.pipeline.GuardrailPipeline`](API-Reference-parrot.bots.guardrails.pipeline).
 
 ## Alias `GuardrailStage`
 
-Re-exported from [`parrot.bots.guardrails.base.GuardrailStage`](ref:parrot.bots.guardrails.base).
+Re-exported from [`parrot.bots.guardrails.base.GuardrailStage`](API-Reference-parrot.bots.guardrails.base).
 
 ## Alias `GuardrailTelemetryEntry`
 
-Re-exported from [`parrot.bots.guardrails.pipeline.GuardrailTelemetryEntry`](ref:parrot.bots.guardrails.pipeline).
+Re-exported from [`parrot.bots.guardrails.pipeline.GuardrailTelemetryEntry`](API-Reference-parrot.bots.guardrails.pipeline).
 
 ## Alias `build_guardrails`
 
-Re-exported from [`parrot.bots.guardrails.registry.build_guardrails`](ref:parrot.bots.guardrails.registry).
+Re-exported from [`parrot.bots.guardrails.registry.build_guardrails`](API-Reference-parrot.bots.guardrails.registry).
 
 ## Function `build_pipelines_from_config`
 
@@ -56,4 +56,4 @@ Raises:
 
 ## Alias `expand_presets`
 
-Re-exported from [`parrot.bots.guardrails.registry.expand_presets`](ref:parrot.bots.guardrails.registry).
+Re-exported from [`parrot.bots.guardrails.registry.expand_presets`](API-Reference-parrot.bots.guardrails.registry).

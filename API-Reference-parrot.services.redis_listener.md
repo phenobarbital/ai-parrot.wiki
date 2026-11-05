@@ -1,20 +1,20 @@
 # parrot.services.redis_listener
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/services/redis_listener.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/services/redis_listener.py)
 
 Redis Streams listener for IPC with the web server.
 
 ## Alias `AgentTask`
 
-Re-exported from [`parrot.services.models.AgentTask`](ref:parrot.services.models).
+Re-exported from [`parrot.services.models.AgentTask`](API-Reference-parrot.services.models).
 
 ## Alias `DeliveryChannel`
 
-Re-exported from [`parrot.services.models.DeliveryChannel`](ref:parrot.services.models).
+Re-exported from [`parrot.services.models.DeliveryChannel`](API-Reference-parrot.services.models).
 
 ## Alias `DeliveryConfig`
 
-Re-exported from [`parrot.services.models.DeliveryConfig`](ref:parrot.services.models).
+Re-exported from [`parrot.services.models.DeliveryConfig`](API-Reference-parrot.services.models).
 
 ## Class `RedisTaskListener`
 
@@ -85,4 +85,4 @@ Signal the listener to stop.
 
 ## Alias `TaskResult`
 
-Re-exported from [`parrot.services.models.TaskResult`](ref:parrot.services.models).
+Re-exported from [`parrot.services.models.TaskResult`](API-Reference-parrot.services.models).

@@ -1,6 +1,6 @@
 # parrot.stores.parents.factory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/stores/parents/factory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/stores/parents/factory.py)
 
 Factory for creating AbstractParentSearcher instances from a config dict.
 
@@ -25,15 +25,15 @@ Usage::
 
 ## Alias `AbstractParentSearcher`
 
-Re-exported from [`parrot.stores.parents.abstract.AbstractParentSearcher`](ref:parrot.stores.parents.abstract).
+Re-exported from [`parrot.stores.parents.abstract.AbstractParentSearcher`](API-Reference-parrot.stores.parents.abstract).
 
 ## Alias `AbstractStore`
 
-Re-exported from [`parrot.stores.abstract.AbstractStore`](ref:parrot.stores.abstract).
+Re-exported from [`parrot.stores.abstract.AbstractStore`](API-Reference-parrot.stores.abstract).
 
 ## Alias `ConfigError`
 
-Re-exported from [`parrot.exceptions.ConfigError`](ref:parrot.exceptions).
+Re-exported from [`parrot.exceptions.ConfigError`](API-Reference-parrot.exceptions).
 
 ## Attribute `PARENT_SEARCHER_TYPES`
 

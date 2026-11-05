@@ -1,6 +1,6 @@
 # parrot_loaders.audio
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-loaders/src/parrot_loaders/audio.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-loaders/src/parrot_loaders/audio.py)
 
 ## Class `AudioLoader`
 
@@ -44,4 +44,4 @@ Returns: `list`
 
 ## Alias `BaseVideoLoader`
 
-Re-exported from [`parrot_loaders.basevideo.BaseVideoLoader`](ref:parrot_loaders.basevideo).
+Re-exported from [`parrot_loaders.basevideo.BaseVideoLoader`](API-Reference-parrot_loaders.basevideo).

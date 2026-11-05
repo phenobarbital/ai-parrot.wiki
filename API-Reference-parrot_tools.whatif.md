@@ -1,13 +1,13 @@
 # parrot_tools.whatif
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/whatif.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/whatif.py)
 
 What-If Scenario Analysis Tool for AI-Parrot
 Supports derived metrics, constraints, and optimization
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot_tools.abstract.AbstractTool`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.AbstractTool`.
 
 ## Class `Action`
 
@@ -245,7 +245,7 @@ Returns: `str`
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot_tools.abstract.ToolResult`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.ToolResult`.
 
 ## Attribute `WHATIF_SYSTEM_PROMPT`
 

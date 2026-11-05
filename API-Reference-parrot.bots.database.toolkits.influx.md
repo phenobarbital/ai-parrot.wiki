@@ -1,6 +1,6 @@
 # parrot.bots.database.toolkits.influx
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/database/toolkits/influx.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/database/toolkits/influx.py)
 
 InfluxDBToolkit — InfluxDB Flux query support.
 
@@ -9,7 +9,7 @@ InfluxDB uses Flux query language, not SQL.
 
 ## Alias `DatabaseToolkit`
 
-Re-exported from [`parrot.bots.database.toolkits.base.DatabaseToolkit`](ref:parrot.bots.database.toolkits.base).
+Re-exported from [`parrot.bots.database.toolkits.base.DatabaseToolkit`](API-Reference-parrot.bots.database.toolkits.base).
 
 ## Class `InfluxDBToolkit`
 
@@ -111,8 +111,8 @@ Returns: `List[str]` — List of bucket names.
 
 ## Alias `QueryExecutionResponse`
 
-Re-exported from [`parrot.bots.database.models.QueryExecutionResponse`](ref:parrot.bots.database.models).
+Re-exported from [`parrot.bots.database.models.QueryExecutionResponse`](API-Reference-parrot.bots.database.models).
 
 ## Alias `TableMetadata`
 
-Re-exported from [`parrot.bots.database.models.TableMetadata`](ref:parrot.bots.database.models).
+Re-exported from [`parrot.bots.database.models.TableMetadata`](API-Reference-parrot.bots.database.models).

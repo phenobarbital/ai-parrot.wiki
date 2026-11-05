@@ -1,6 +1,6 @@
 # parrot.bots.flows.core.result
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/flows/core/result.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/flows/core/result.py)
 
 Flow Primitives — Result Models.
 
@@ -19,11 +19,11 @@ in ``parrot.models.crew`` (wired up in TASK-920).
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.responses.AIMessage`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AIMessage`](API-Reference-parrot.models.responses).
 
 ## Alias `AgentResponse`
 
-Re-exported from [`parrot.models.responses.AgentResponse`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AgentResponse`](API-Reference-parrot.models.responses).
 
 ## Class `FlowResult`
 
@@ -92,11 +92,11 @@ Returns: `Dict[str, Any]` — Dictionary containing all essential fields.
 
 ## Alias `FlowStatus`
 
-Re-exported from [`parrot.bots.flows.core.types.FlowStatus`](ref:parrot.bots.flows.core.types).
+Re-exported from [`parrot.bots.flows.core.types.FlowStatus`](API-Reference-parrot.bots.flows.core.types).
 
 ## Alias `InfographicRenderResult`
 
-Re-exported from [`parrot.tools.infographic_toolkit.InfographicRenderResult`](ref:parrot.tools.infographic_toolkit).
+Re-exported from [`parrot.tools.infographic_toolkit.InfographicRenderResult`](API-Reference-parrot.tools.infographic_toolkit).
 
 ## Class `NodeExecutionInfo`
 

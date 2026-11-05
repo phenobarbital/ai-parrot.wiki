@@ -1,6 +1,6 @@
 # parrot.bots.document
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/document.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/document.py)
 
 DocumentAgent - Specialized agent for document processing without Langchain.
 
@@ -13,23 +13,23 @@ Migrated from NotebookAgent to use native Parrot architecture:
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.responses.AIMessage`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AIMessage`](API-Reference-parrot.models.responses).
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Alias `AgentResponse`
 
-Re-exported from [`parrot.models.responses.AgentResponse`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AgentResponse`](API-Reference-parrot.models.responses).
 
 ## Alias `BASE_STATIC_URL`
 
-Re-exported from [`parrot.conf.BASE_STATIC_URL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.BASE_STATIC_URL`](API-Reference-parrot.conf).
 
 ## Alias `BasicAgent`
 
-Re-exported from [`parrot.bots.agent.BasicAgent`](ref:parrot.bots.agent).
+Re-exported from [`parrot.bots.agent.BasicAgent`](API-Reference-parrot.bots.agent).
 
 ## Attribute `DOCUMENT_AGENT_SYSTEM_PROMPT`
 
@@ -141,18 +141,18 @@ Returns: `Dict[str, Any]` — Analysis results
 
 ## Alias `ExcelTool`
 
-Re-exported from [`parrot.tools.excel.ExcelTool`](ref:parrot.tools.excel).
+Re-exported from `parrot.tools.excel.ExcelTool`.
 
 ## Attribute `FORMAT_INSTRUCTIONS`
 
 ## Alias `GoogleVoiceTool`
 
-Re-exported from [`parrot.tools.gvoice.GoogleVoiceTool`](ref:parrot.tools.gvoice).
+Re-exported from `parrot.tools.gvoice.GoogleVoiceTool`.
 
 ## Alias `MSWordTool`
 
-Re-exported from [`parrot.tools.msword.MSWordTool`](ref:parrot.tools.msword).
+Re-exported from `parrot.tools.msword.MSWordTool`.
 
 ## Alias `WordToMarkdownTool`
 
-Re-exported from [`parrot.tools.msword.WordToMarkdownTool`](ref:parrot.tools.msword).
+Re-exported from `parrot.tools.msword.WordToMarkdownTool`.

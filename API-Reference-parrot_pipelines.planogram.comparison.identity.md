@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.comparison.identity
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/comparison/identity.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/comparison/identity.py)
 
 Shared, descriptor-aware identity resolution: photo evidence -> one catalogue product id (FEAT-612).
 
@@ -16,19 +16,19 @@ Type: `Tuple[str, ...]`
 
 ## Alias `Descriptors`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.definition.Descriptors`](ref:parrot_pipelines.planogram.comparison.definition).
+Re-exported from [`parrot_pipelines.planogram.comparison.definition.Descriptors`](API-Reference-parrot_pipelines.planogram.comparison.definition).
 
 ## Alias `FacingDefinition`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.definition.FacingDefinition`](ref:parrot_pipelines.planogram.comparison.definition).
+Re-exported from [`parrot_pipelines.planogram.comparison.definition.FacingDefinition`](API-Reference-parrot_pipelines.planogram.comparison.definition).
 
 ## Alias `Identification`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.Identification`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.Identification`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `SlotsDefinition`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.definition.SlotsDefinition`](ref:parrot_pipelines.planogram.comparison.definition).
+Re-exported from [`parrot_pipelines.planogram.comparison.definition.SlotsDefinition`](API-Reference-parrot_pipelines.planogram.comparison.definition).
 
 ## Function `names_product`
 

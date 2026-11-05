@@ -1,12 +1,12 @@
 # parrot.tools.tooling_policy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/tooling_policy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/tooling_policy.py)
 
 Host-owned tenant tooling policy (FEAT-622 M7, review R1). Pure and synchronous: no I/O.
 
 ## Alias `AgentMCPServerSpec`
 
-Re-exported from [`parrot.tools.spec.AgentMCPServerSpec`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.AgentMCPServerSpec`](API-Reference-parrot.tools.spec).
 
 ## Class `HostMCPServer`
 
@@ -22,11 +22,11 @@ Fields:
 
 ## Alias `NormalizedTooling`
 
-Re-exported from [`parrot.tools.spec.NormalizedTooling`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.NormalizedTooling`](API-Reference-parrot.tools.spec).
 
 ## Alias `SECRET_MASK`
 
-Re-exported from [`parrot.tools.spec.SECRET_MASK`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.SECRET_MASK`](API-Reference-parrot.tools.spec).
 
 ## Attribute `TenantMCPTransport`
 
@@ -254,13 +254,13 @@ Returns: `TenantToolingPolicy`
 
 ## Alias `get_toolkit_resolver`
 
-Re-exported from [`parrot.tools.resolver.get_toolkit_resolver`](ref:parrot.tools.resolver).
+Re-exported from [`parrot.tools.resolver.get_toolkit_resolver`](API-Reference-parrot.tools.resolver).
 
 ## Attribute `logger`
 
 ## Alias `mcp_vault_name`
 
-Re-exported from [`parrot.tools.spec.mcp_vault_name`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.mcp_vault_name`](API-Reference-parrot.tools.spec).
 
 ## Function `set_tenant_tooling_policy`
 
@@ -275,7 +275,7 @@ Register the host policy once, before startup completes.
 
 ## Alias `toolkit_vault_name`
 
-Re-exported from [`parrot.tools.spec.toolkit_vault_name`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.toolkit_vault_name`](API-Reference-parrot.tools.spec).
 
 ## Function `unchanged_slugs`
 

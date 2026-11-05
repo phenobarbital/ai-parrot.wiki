@@ -1,6 +1,6 @@
 # parrot.auth.oauth2.service
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/auth/oauth2/service.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/oauth2/service.py)
 
 IntegrationsService — orchestration layer for the OAuth2 integration flows.
 
@@ -19,23 +19,23 @@ This was resolved as the correct behaviour for FEAT-144 Q-B.
 
 ## Alias `AuthRequiredPayload`
 
-Re-exported from [`parrot.auth.credentials.AuthRequiredPayload`](ref:parrot.auth.credentials).
+Re-exported from [`parrot.auth.credentials.AuthRequiredPayload`](API-Reference-parrot.auth.credentials).
 
 ## Alias `ConnectInitResponse`
 
-Re-exported from [`parrot.auth.oauth2.models.ConnectInitResponse`](ref:parrot.auth.oauth2.models).
+Re-exported from [`parrot.auth.oauth2.models.ConnectInitResponse`](API-Reference-parrot.auth.oauth2.models).
 
 ## Alias `ConnectionAuthorizer`
 
-Re-exported from [`parrot.auth.oauth2.authorization.ConnectionAuthorizer`](ref:parrot.auth.oauth2.authorization).
+Re-exported from [`parrot.auth.oauth2.authorization.ConnectionAuthorizer`](API-Reference-parrot.auth.oauth2.authorization).
 
 ## Alias `DisconnectResponse`
 
-Re-exported from [`parrot.auth.oauth2.models.DisconnectResponse`](ref:parrot.auth.oauth2.models).
+Re-exported from [`parrot.auth.oauth2.models.DisconnectResponse`](API-Reference-parrot.auth.oauth2.models).
 
 ## Alias `IntegrationDescriptor`
 
-Re-exported from [`parrot.auth.oauth2.models.IntegrationDescriptor`](ref:parrot.auth.oauth2.models).
+Re-exported from [`parrot.auth.oauth2.models.IntegrationDescriptor`](API-Reference-parrot.auth.oauth2.models).
 
 ## Class `IntegrationsService`
 
@@ -233,46 +233,46 @@ Returns: `Dict[str, Any]`
 
 ## Alias `NotConnected`
 
-Re-exported from [`parrot.auth.oauth2.models.NotConnected`](ref:parrot.auth.oauth2.models).
+Re-exported from [`parrot.auth.oauth2.models.NotConnected`](API-Reference-parrot.auth.oauth2.models).
 
 ## Alias `OAuth2ProviderRegistry`
 
-Re-exported from [`parrot.auth.oauth2.registry.OAuth2ProviderRegistry`](ref:parrot.auth.oauth2.registry).
+Re-exported from [`parrot.auth.oauth2.registry.OAuth2ProviderRegistry`](API-Reference-parrot.auth.oauth2.registry).
 
 ## Alias `PermissionContext`
 
-Re-exported from [`parrot.auth.permission.PermissionContext`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.PermissionContext`](API-Reference-parrot.auth.permission).
 
 ## Alias `Principal`
 
-Re-exported from [`parrot.auth.principal.Principal`](ref:parrot.auth.principal).
+Re-exported from [`parrot.auth.principal.Principal`](API-Reference-parrot.auth.principal).
 
 ## Alias `PulledToken`
 
-Re-exported from [`parrot.auth.oauth2.models.PulledToken`](ref:parrot.auth.oauth2.models).
+Re-exported from [`parrot.auth.oauth2.models.PulledToken`](API-Reference-parrot.auth.oauth2.models).
 
 ## Alias `UsersIntegrationRow`
 
-Re-exported from [`parrot.auth.oauth2.models.UsersIntegrationRow`](ref:parrot.auth.oauth2.models).
+Re-exported from [`parrot.auth.oauth2.models.UsersIntegrationRow`](API-Reference-parrot.auth.oauth2.models).
 
 ## Alias `WhoAmI`
 
-Re-exported from [`parrot.auth.oauth2.models.WhoAmI`](ref:parrot.auth.oauth2.models).
+Re-exported from [`parrot.auth.oauth2.models.WhoAmI`](API-Reference-parrot.auth.oauth2.models).
 
 ## Alias `delete_users_integration`
 
-Re-exported from [`parrot.auth.oauth2.persistence.delete_users_integration`](ref:parrot.auth.oauth2.persistence).
+Re-exported from [`parrot.auth.oauth2.persistence.delete_users_integration`](API-Reference-parrot.auth.oauth2.persistence).
 
 ## Alias `get_users_integration`
 
-Re-exported from [`parrot.auth.oauth2.persistence.get_users_integration`](ref:parrot.auth.oauth2.persistence).
+Re-exported from [`parrot.auth.oauth2.persistence.get_users_integration`](API-Reference-parrot.auth.oauth2.persistence).
 
 ## Alias `list_users_integrations`
 
-Re-exported from [`parrot.auth.oauth2.persistence.list_users_integrations`](ref:parrot.auth.oauth2.persistence).
+Re-exported from [`parrot.auth.oauth2.persistence.list_users_integrations`](API-Reference-parrot.auth.oauth2.persistence).
 
 ## Attribute `logger`
 
 ## Alias `upsert_users_integration`
 
-Re-exported from [`parrot.auth.oauth2.persistence.upsert_users_integration`](ref:parrot.auth.oauth2.persistence).
+Re-exported from [`parrot.auth.oauth2.persistence.upsert_users_integration`](API-Reference-parrot.auth.oauth2.persistence).

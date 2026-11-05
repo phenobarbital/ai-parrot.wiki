@@ -1,6 +1,6 @@
 # parrot.cli.devloop.intake
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/cli/devloop/intake.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/cli/devloop/intake.py)
 
 Free-text feature intake for ``parrot devloop`` (FEAT-388, Module 2).
 
@@ -21,11 +21,11 @@ are deferred into method bodies so importing this module (and therefore
 
 ## Alias `DevAgentSpec`
 
-Re-exported from [`parrot.flows.dev_loop.models.DevAgentSpec`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.DevAgentSpec`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Alias `FeatureBrief`
 
-Re-exported from [`parrot.flows.dev_loop.models.FeatureBrief`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.FeatureBrief`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Class `FeatureDraft`
 
@@ -126,4 +126,4 @@ Returns: `FeatureBrief` — A ``FeatureBrief(document_kind="brainstorm")`` ready
 
 ## Alias `JudgePanelConfig`
 
-Re-exported from [`parrot.flows.dev_loop.models.JudgePanelConfig`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.JudgePanelConfig`](API-Reference-parrot.flows.dev_loop.models).

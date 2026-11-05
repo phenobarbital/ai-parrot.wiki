@@ -1,12 +1,12 @@
 # parrot.knowledge.pageindex.ebook
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/pageindex/ebook.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/ebook.py)
 
 Convert source ebook relationships to a tree without Markdown inference.
 
 ## Alias `EbookSection`
 
-Re-exported from [`parrot.loaders.ebook.EbookSection`](ref:parrot.loaders.ebook).
+Re-exported from [`parrot.loaders.ebook.EbookSection`](API-Reference-parrot.loaders.ebook).
 
 ## Function `ebook_tree`
 

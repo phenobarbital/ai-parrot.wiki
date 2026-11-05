@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.check_spec_consequences
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/sdd/scripts/check_spec_consequences.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/scripts/check_spec_consequences.py)
 
 Decision-audit gate for SDD specs (FEAT-784 M9).
 
@@ -10,15 +10,15 @@ prints a warning when an existing report is contrary.
 
 ## Alias `AUDIT_NOT_CONFIGURED`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.AUDIT_NOT_CONFIGURED`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.AUDIT_NOT_CONFIGURED`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DECISIONS_HEADING`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.spec_entries.DECISIONS_HEADING`](ref:parrot.knowledge.wiki.decisions.spec_entries).
+Re-exported from [`parrot.knowledge.wiki.decisions.spec_entries.DECISIONS_HEADING`](API-Reference-parrot.knowledge.wiki.decisions.spec_entries).
 
 ## Alias `DEFAULT_BUDGET_TOKENS`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.render.DEFAULT_BUDGET_TOKENS`](ref:parrot.knowledge.wiki.decisions.render).
+Re-exported from [`parrot.knowledge.wiki.decisions.render.DEFAULT_BUDGET_TOKENS`](API-Reference-parrot.knowledge.wiki.decisions.render).
 
 ## Attribute `EXIT_BY_STATUS`
 
@@ -28,15 +28,15 @@ Re-exported from [`parrot.knowledge.wiki.decisions.render.DEFAULT_BUDGET_TOKENS`
 
 ## Alias `check_spec`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.consequences_render.check_spec`](ref:parrot.knowledge.wiki.decisions.consequences_render).
+Re-exported from [`parrot.knowledge.wiki.decisions.consequences_render.check_spec`](API-Reference-parrot.knowledge.wiki.decisions.consequences_render).
 
 ## Alias `extract_block`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.spec_entries.extract_block`](ref:parrot.knowledge.wiki.decisions.spec_entries).
+Re-exported from [`parrot.knowledge.wiki.decisions.spec_entries.extract_block`](API-Reference-parrot.knowledge.wiki.decisions.spec_entries).
 
 ## Alias `is_configured`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.spec_audit.is_configured`](ref:parrot.knowledge.wiki.decisions.spec_audit).
+Re-exported from [`parrot.knowledge.wiki.decisions.spec_audit.is_configured`](API-Reference-parrot.knowledge.wiki.decisions.spec_audit).
 
 ## Function `main`
 
@@ -52,8 +52,8 @@ Returns: `int`
 
 ## Alias `open_consequence_service`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.spec_audit.open_consequence_service`](ref:parrot.knowledge.wiki.decisions.spec_audit).
+Re-exported from [`parrot.knowledge.wiki.decisions.spec_audit.open_consequence_service`](API-Reference-parrot.knowledge.wiki.decisions.spec_audit).
 
 ## Alias `render_spec`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.consequences_render.render_spec`](ref:parrot.knowledge.wiki.decisions.consequences_render).
+Re-exported from [`parrot.knowledge.wiki.decisions.consequences_render.render_spec`](API-Reference-parrot.knowledge.wiki.decisions.consequences_render).

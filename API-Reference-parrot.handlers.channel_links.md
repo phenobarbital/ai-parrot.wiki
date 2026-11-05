@@ -1,12 +1,12 @@
 # parrot.handlers.channel_links
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/channel_links.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/channel_links.py)
 
 Channel-link preview and explicit confirm (FEAT-777 M2, D2).
 
 ## Alias `ChannelLinkPreview`
 
-Re-exported from [`parrot.auth.oauth2.models.ChannelLinkPreview`](ref:parrot.auth.oauth2.models).
+Re-exported from [`parrot.auth.oauth2.models.ChannelLinkPreview`](API-Reference-parrot.auth.oauth2.models).
 
 ## Class `ChannelLinksHandler`
 
@@ -30,6 +30,6 @@ Returns: `web.Response`
 
 ## Alias `IdentityMappingService`
 
-Re-exported from [`parrot.services.identity_mapping.IdentityMappingService`](ref:parrot.services.identity_mapping).
+Re-exported from [`parrot.services.identity_mapping.IdentityMappingService`](API-Reference-parrot.services.identity_mapping).
 
 ## Attribute `logger`

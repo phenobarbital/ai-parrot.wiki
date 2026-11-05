@@ -1,12 +1,12 @@
 # parrot.metrics.matching
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/metrics/matching.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/metrics/matching.py)
 
 Phrase to metric-id matching with lexical and embedding lanes (FEAT-756 M3).
 
 ## Alias `DimensionSpec`
 
-Re-exported from [`parrot.metrics.models.DimensionSpec`](ref:parrot.metrics.models).
+Re-exported from [`parrot.metrics.models.DimensionSpec`](API-Reference-parrot.metrics.models).
 
 ## Class `MetricMatcher`
 
@@ -72,7 +72,7 @@ Returns: `str | None`
 
 ## Alias `PeriodPreset`
 
-Re-exported from [`parrot.metrics.models.PeriodPreset`](ref:parrot.metrics.models).
+Re-exported from [`parrot.metrics.models.PeriodPreset`](API-Reference-parrot.metrics.models).
 
 ## Function `normalize`
 

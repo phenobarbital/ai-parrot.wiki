@@ -1,16 +1,16 @@
 # parrot.advisors.tools.undo
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-advisors/src/parrot/advisors/tools/undo.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-advisors/src/parrot/advisors/tools/undo.py)
 
 UndoSelectionTool - Reverts to the previous selection state (Memento pattern).
 
 ## Alias `BaseAdvisorTool`
 
-Re-exported from [`parrot.advisors.tools.base.BaseAdvisorTool`](ref:parrot.advisors.tools.base).
+Re-exported from [`parrot.advisors.tools.base.BaseAdvisorTool`](API-Reference-parrot.advisors.tools.base).
 
 ## Alias `ProductAdvisorToolArgs`
 
-Re-exported from [`parrot.advisors.tools.base.ProductAdvisorToolArgs`](ref:parrot.advisors.tools.base).
+Re-exported from [`parrot.advisors.tools.base.ProductAdvisorToolArgs`](API-Reference-parrot.advisors.tools.base).
 
 ## Class `RedoSelectionTool`
 
@@ -27,7 +27,7 @@ Attributes:
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot.tools.abstract.ToolResult`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.ToolResult`](API-Reference-parrot.tools.abstract).
 
 ## Class `UndoSelectionArgs`
 

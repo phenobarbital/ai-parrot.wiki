@@ -1,28 +1,28 @@
 # parrot.semantic.engines
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-semantic/src/parrot/semantic/engines/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-semantic/src/parrot/semantic/engines/__init__.py)
 
 Single native compiler entry point; caches contain pre-governance output only.
 
 ## Alias `CompileCache`
 
-Re-exported from [`parrot.semantic.cache.CompileCache`](ref:parrot.semantic.cache).
+Re-exported from [`parrot.semantic.cache.CompileCache`](API-Reference-parrot.semantic.cache).
 
 ## Alias `CompiledQuery`
 
-Re-exported from [`parrot.semantic.models.CompiledQuery`](ref:parrot.semantic.models).
+Re-exported from [`parrot.semantic.models.CompiledQuery`](API-Reference-parrot.semantic.models).
 
 ## Alias `LoadedModel`
 
-Re-exported from [`parrot.semantic.loader.LoadedModel`](ref:parrot.semantic.loader).
+Re-exported from [`parrot.semantic.loader.LoadedModel`](API-Reference-parrot.semantic.loader).
 
 ## Alias `NativeCompiler`
 
-Re-exported from [`parrot.semantic.engines.native.NativeCompiler`](ref:parrot.semantic.engines.native).
+Re-exported from [`parrot.semantic.engines.native.NativeCompiler`](API-Reference-parrot.semantic.engines.native).
 
 ## Alias `SemanticQuery`
 
-Re-exported from [`parrot.semantic.models.SemanticQuery`](ref:parrot.semantic.models).
+Re-exported from [`parrot.semantic.models.SemanticQuery`](API-Reference-parrot.semantic.models).
 
 ## Function `compile`
 

@@ -1,16 +1,16 @@
 # parrot.autonomous.transport.filesystem.cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/autonomous/transport/filesystem/cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/autonomous/transport/filesystem/cli.py)
 
 CLI overlay for FilesystemTransport — human-in-the-loop observation and messaging.
 
 ## Alias `ActivityFeed`
 
-Re-exported from [`parrot.autonomous.transport.filesystem.feed.ActivityFeed`](ref:parrot.autonomous.transport.filesystem.feed).
+Re-exported from [`parrot.autonomous.transport.filesystem.feed.ActivityFeed`](API-Reference-parrot.autonomous.transport.filesystem.feed).
 
 ## Alias `AgentRegistry`
 
-Re-exported from [`parrot.autonomous.transport.filesystem.registry.AgentRegistry`](ref:parrot.autonomous.transport.filesystem.registry).
+Re-exported from [`parrot.autonomous.transport.filesystem.registry.AgentRegistry`](API-Reference-parrot.autonomous.transport.filesystem.registry).
 
 ## Class `CrewCLI`
 
@@ -55,7 +55,7 @@ Render state using ``rich`` for formatted terminal output.
 
 ## Alias `FilesystemTransportConfig`
 
-Re-exported from [`parrot.autonomous.transport.filesystem.config.FilesystemTransportConfig`](ref:parrot.autonomous.transport.filesystem.config).
+Re-exported from [`parrot.autonomous.transport.filesystem.config.FilesystemTransportConfig`](API-Reference-parrot.autonomous.transport.filesystem.config).
 
 ## Attribute `logger`
 

@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.checkpoint
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/checkpoint.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/checkpoint.py)
 
 Dev Workflow Recovery Adapter — DevCheckpointCoordinator (spec §3 Module 3).
 
@@ -60,23 +60,23 @@ any ``run_flow()`` call) is safe and has no other side effect.
 
 ## Alias `AgentsFlow`
 
-Re-exported from [`parrot.bots.flows.AgentsFlow`](ref:parrot.bots.flows).
+Re-exported from [`parrot.bots.flows.AgentsFlow`](API-Reference-parrot.bots.flows).
 
 ## Alias `CheckpointFingerprintMismatchError`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.CheckpointFingerprintMismatchError`](ref:parrot.bots.flows.core.checkpoint).
+Re-exported from [`parrot.bots.flows.core.checkpoint.CheckpointFingerprintMismatchError`](API-Reference-parrot.bots.flows.core.checkpoint).
 
 ## Alias `CheckpointInputMetadata`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.CheckpointInputMetadata`](ref:parrot.bots.flows.core.checkpoint).
+Re-exported from [`parrot.bots.flows.core.checkpoint.CheckpointInputMetadata`](API-Reference-parrot.bots.flows.core.checkpoint).
 
 ## Alias `CheckpointPersistenceError`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.CheckpointPersistenceError`](ref:parrot.bots.flows.core.checkpoint).
+Re-exported from [`parrot.bots.flows.core.checkpoint.CheckpointPersistenceError`](API-Reference-parrot.bots.flows.core.checkpoint).
 
 ## Alias `CheckpointStore`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.CheckpointStore`](ref:parrot.bots.flows.core.checkpoint).
+Re-exported from [`parrot.bots.flows.core.checkpoint.CheckpointStore`](API-Reference-parrot.bots.flows.core.checkpoint).
 
 ## Class `DevCheckpointCoordinator`
 
@@ -147,31 +147,31 @@ itself fails (e.g. Redis unavailable).
 
 ## Alias `DevelopmentOutput`
 
-Re-exported from [`parrot.flows.dev_loop.models.DevelopmentOutput`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.DevelopmentOutput`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Alias `FlowCheckpoint`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.FlowCheckpoint`](ref:parrot.bots.flows.core.checkpoint).
+Re-exported from [`parrot.bots.flows.core.checkpoint.FlowCheckpoint`](API-Reference-parrot.bots.flows.core.checkpoint).
 
 ## Alias `FlowContext`
 
-Re-exported from [`parrot.bots.flows.FlowContext`](ref:parrot.bots.flows).
+Re-exported from [`parrot.bots.flows.FlowContext`](API-Reference-parrot.bots.flows).
 
 ## Alias `FlowDefinition`
 
-Re-exported from [`parrot.bots.flows.flow.definition.FlowDefinition`](ref:parrot.bots.flows.flow.definition).
+Re-exported from [`parrot.bots.flows.flow.definition.FlowDefinition`](API-Reference-parrot.bots.flows.flow.definition).
 
 ## Alias `FlowLockedError`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.FlowLockedError`](ref:parrot.bots.flows.core.checkpoint).
+Re-exported from [`parrot.bots.flows.core.checkpoint.FlowLockedError`](API-Reference-parrot.bots.flows.core.checkpoint).
 
 ## Alias `FlowStateSerializer`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.FlowStateSerializer`](ref:parrot.bots.flows.core.checkpoint).
+Re-exported from [`parrot.bots.flows.core.checkpoint.FlowStateSerializer`](API-Reference-parrot.bots.flows.core.checkpoint).
 
 ## Alias `PlannerOutput`
 
-Re-exported from [`parrot.flows.dev_loop.models.PlannerOutput`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.PlannerOutput`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Class `RecoveredArtifactError`
 
@@ -185,7 +185,7 @@ invalid state (spec §2 step 5).
 
 ## Alias `ResearchOutput`
 
-Re-exported from [`parrot.flows.dev_loop.models.ResearchOutput`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.ResearchOutput`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Attribute `TOPOLOGY_VERSION`
 
@@ -213,7 +213,7 @@ Returns: `str` — Hex-encoded SHA-256 digest.
 
 ## Alias `get_checkpoint_store`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.get_checkpoint_store`](ref:parrot.bots.flows.core.checkpoint).
+Re-exported from [`parrot.bots.flows.core.checkpoint.get_checkpoint_store`](API-Reference-parrot.bots.flows.core.checkpoint).
 
 ## Attribute `logger`
 

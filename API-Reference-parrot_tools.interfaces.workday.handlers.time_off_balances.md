@@ -1,10 +1,10 @@
 # parrot_tools.interfaces.workday.handlers.time_off_balances
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/time_off_balances.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/time_off_balances.py)
 
 ## Alias `TimeOffBalance`
 
-Re-exported from [`parrot_tools.interfaces.workday.models.time_off_balance.TimeOffBalance`](ref:parrot_tools.interfaces.workday.models.time_off_balance).
+Re-exported from [`parrot_tools.interfaces.workday.models.time_off_balance.TimeOffBalance`](API-Reference-parrot_tools.interfaces.workday.models.time_off_balance).
 
 ## Class `TimeOffBalanceType`
 
@@ -67,8 +67,8 @@ Returns: `pd.DataFrame`
 
 ## Alias `WorkdayTypeBase`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.base.WorkdayTypeBase`](ref:parrot_tools.interfaces.workday.handlers.base).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.base.WorkdayTypeBase`](API-Reference-parrot_tools.interfaces.workday.handlers.base).
 
 ## Alias `parse_time_off_balance_data`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.time_off_balance_parsers.parse_time_off_balance_data`](ref:parrot_tools.interfaces.workday.parsers.time_off_balance_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.time_off_balance_parsers.parse_time_off_balance_data`](API-Reference-parrot_tools.interfaces.workday.parsers.time_off_balance_parsers).

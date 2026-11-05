@@ -1,6 +1,6 @@
 # parrot_loaders.ocr.layoutlm
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-loaders/src/parrot_loaders/ocr/layoutlm.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-loaders/src/parrot_loaders/ocr/layoutlm.py)
 
 LayoutLMv3 semantic layout analyzer for parrot_loaders.
 
@@ -48,14 +48,14 @@ Returns: `LayoutResult` — class:`LayoutResult` with lines labelled by semantic
 
 ## Alias `LayoutLine`
 
-Re-exported from [`parrot_loaders.ocr.models.LayoutLine`](ref:parrot_loaders.ocr.models).
+Re-exported from [`parrot_loaders.ocr.models.LayoutLine`](API-Reference-parrot_loaders.ocr.models).
 
 ## Alias `LayoutResult`
 
-Re-exported from [`parrot_loaders.ocr.models.LayoutResult`](ref:parrot_loaders.ocr.models).
+Re-exported from [`parrot_loaders.ocr.models.LayoutResult`](API-Reference-parrot_loaders.ocr.models).
 
 ## Alias `OCRBlock`
 
-Re-exported from [`parrot_loaders.ocr.models.OCRBlock`](ref:parrot_loaders.ocr.models).
+Re-exported from [`parrot_loaders.ocr.models.OCRBlock`](API-Reference-parrot_loaders.ocr.models).
 
 ## Attribute `logger`

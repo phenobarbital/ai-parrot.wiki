@@ -1,6 +1,6 @@
 # parrot_tools.odoo.models.helpdesk_entities
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/odoo/models/helpdesk_entities.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/odoo/models/helpdesk_entities.py)
 
 Pydantic entities for the Softhealer helpdesk models (``sh.helpdesk.*`` / ``helpdesk.*``).
 
@@ -264,4 +264,4 @@ Attributes:
 
 ## Alias `Many2one`
 
-Re-exported from [`parrot_tools.odoo.models.entities.Many2one`](ref:parrot_tools.odoo.models.entities).
+Re-exported from [`parrot_tools.odoo.models.entities.Many2one`](API-Reference-parrot_tools.odoo.models.entities).

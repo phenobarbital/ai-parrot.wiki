@@ -1,12 +1,12 @@
 # parrot_tools.dftohtml
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/dftohtml.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/dftohtml.py)
 
 DataFrame to HTML Tool - Convert pandas DataFrames to styled HTML tables.
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot_tools.abstract.AbstractTool`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.AbstractTool`.
 
 ## Class `DfToHtmlArgs`
 
@@ -50,4 +50,4 @@ Attributes:
 
 ## Alias `ExportsToStoreMixin`
 
-Re-exported from [`parrot_tools._exports.ExportsToStoreMixin`](ref:parrot_tools._exports).
+Re-exported from [`parrot_tools._exports.ExportsToStoreMixin`](API-Reference-parrot_tools._exports).

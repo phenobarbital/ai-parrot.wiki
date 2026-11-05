@@ -1,16 +1,16 @@
 # parrot.scheduler.coordination
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/scheduler/coordination.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/scheduler/coordination.py)
 
 Cross-worker fire coordination for the agent scheduler (FEAT-631).
 
 ## Alias `CACHE_HOST`
 
-Re-exported from [`parrot.conf.CACHE_HOST`](ref:parrot.conf).
+Re-exported from [`parrot.conf.CACHE_HOST`](API-Reference-parrot.conf).
 
 ## Alias `CACHE_PORT`
 
-Re-exported from [`parrot.conf.CACHE_PORT`](ref:parrot.conf).
+Re-exported from [`parrot.conf.CACHE_PORT`](API-Reference-parrot.conf).
 
 ## Attribute `CURRENT_RUN_TIME`
 
@@ -200,7 +200,7 @@ Close the Redis client without allowing shutdown errors to escape.
 
 ## Alias `SchedulerConfigError`
 
-Re-exported from [`parrot.scheduler.sanitize.SchedulerConfigError`](ref:parrot.scheduler.sanitize).
+Re-exported from [`parrot.scheduler.sanitize.SchedulerConfigError`](API-Reference-parrot.scheduler.sanitize).
 
 ## Attribute `UnavailableHook`
 
@@ -249,4 +249,4 @@ Returns: `int`
 
 ## Alias `sanitize_redis_settings`
 
-Re-exported from [`parrot.scheduler.sanitize.sanitize_redis_settings`](ref:parrot.scheduler.sanitize).
+Re-exported from [`parrot.scheduler.sanitize.sanitize_redis_settings`](API-Reference-parrot.scheduler.sanitize).

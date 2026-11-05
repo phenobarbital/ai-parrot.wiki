@@ -1,6 +1,6 @@
 # parrot.autonomous.transport.filesystem.channel
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/autonomous/transport/filesystem/channel.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/autonomous/transport/filesystem/channel.py)
 
 ChannelManager — broadcast channels via JSONL files.
 
@@ -63,6 +63,6 @@ Returns: `List[str]` — Sorted list of channel names (without ``.jsonl`` extens
 
 ## Alias `FilesystemTransportConfig`
 
-Re-exported from [`parrot.autonomous.transport.filesystem.config.FilesystemTransportConfig`](ref:parrot.autonomous.transport.filesystem.config).
+Re-exported from [`parrot.autonomous.transport.filesystem.config.FilesystemTransportConfig`](API-Reference-parrot.autonomous.transport.filesystem.config).
 
 ## Attribute `logger`

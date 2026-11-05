@@ -1,6 +1,6 @@
 # parrot.knowledge.retrieval.classifier
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/retrieval/classifier.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/retrieval/classifier.py)
 
 `QueryClassifier` — the decision list that routes a query to a policy.
 
@@ -16,7 +16,7 @@ concern). Do not import or extend it here.
 
 ## Alias `DerivedSymbolIndex`
 
-Re-exported from [`parrot.knowledge.retrieval.symbols.DerivedSymbolIndex`](ref:parrot.knowledge.retrieval.symbols).
+Re-exported from [`parrot.knowledge.retrieval.symbols.DerivedSymbolIndex`](API-Reference-parrot.knowledge.retrieval.symbols).
 
 ## Class `EscalationStep`
 
@@ -98,11 +98,11 @@ Returns: `RetrievalRoutingDecision` — The `RetrievalRoutingDecision` — `matc
 
 ## Alias `QueryFeatures`
 
-Re-exported from [`parrot.knowledge.retrieval.features.QueryFeatures`](ref:parrot.knowledge.retrieval.features).
+Re-exported from [`parrot.knowledge.retrieval.features.QueryFeatures`](API-Reference-parrot.knowledge.retrieval.features).
 
 ## Alias `RetrievalBudget`
 
-Re-exported from [`parrot.knowledge.retrieval.models.RetrievalBudget`](ref:parrot.knowledge.retrieval.models).
+Re-exported from [`parrot.knowledge.retrieval.models.RetrievalBudget`](API-Reference-parrot.knowledge.retrieval.models).
 
 ## Class `RetrievalRoutingDecision`
 
@@ -125,6 +125,6 @@ Fields:
 
 ## Alias `extract_features`
 
-Re-exported from [`parrot.knowledge.retrieval.features.extract_features`](ref:parrot.knowledge.retrieval.features).
+Re-exported from [`parrot.knowledge.retrieval.features.extract_features`](API-Reference-parrot.knowledge.retrieval.features).
 
 ## Attribute `logger`

@@ -1,6 +1,6 @@
 # parrot.core.hooks.sharepoint
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/core/hooks/sharepoint.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/core/hooks/sharepoint.py)
 
 SharePoint webhook hook — Microsoft Graph API subscription management.
 

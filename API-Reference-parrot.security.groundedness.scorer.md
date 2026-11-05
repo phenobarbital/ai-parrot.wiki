@@ -1,6 +1,6 @@
 # parrot.security.groundedness.scorer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/security/groundedness/scorer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/security/groundedness/scorer.py)
 
 Deterministic groundedness scorer.
 
@@ -15,27 +15,27 @@ Pure, synchronous, deterministic — no LLM, no network call.
 
 ## Alias `Atom`
 
-Re-exported from [`parrot.security.groundedness.models.Atom`](ref:parrot.security.groundedness.models).
+Re-exported from [`parrot.security.groundedness.models.Atom`](API-Reference-parrot.security.groundedness.models).
 
 ## Alias `AtomKind`
 
-Re-exported from [`parrot.security.groundedness.models.AtomKind`](ref:parrot.security.groundedness.models).
+Re-exported from [`parrot.security.groundedness.models.AtomKind`](API-Reference-parrot.security.groundedness.models).
 
 ## Alias `AtomVerdict`
 
-Re-exported from [`parrot.security.groundedness.policy.AtomVerdict`](ref:parrot.security.groundedness.policy).
+Re-exported from [`parrot.security.groundedness.policy.AtomVerdict`](API-Reference-parrot.security.groundedness.policy).
 
 ## Alias `EvidenceIndex`
 
-Re-exported from [`parrot.security.groundedness.evidence.EvidenceIndex`](ref:parrot.security.groundedness.evidence).
+Re-exported from [`parrot.security.groundedness.evidence.EvidenceIndex`](API-Reference-parrot.security.groundedness.evidence).
 
 ## Alias `GroundednessPolicy`
 
-Re-exported from [`parrot.security.groundedness.policy.GroundednessPolicy`](ref:parrot.security.groundedness.policy).
+Re-exported from [`parrot.security.groundedness.policy.GroundednessPolicy`](API-Reference-parrot.security.groundedness.policy).
 
 ## Alias `GroundednessReport`
 
-Re-exported from [`parrot.security.groundedness.policy.GroundednessReport`](ref:parrot.security.groundedness.policy).
+Re-exported from [`parrot.security.groundedness.policy.GroundednessReport`](API-Reference-parrot.security.groundedness.policy).
 
 ## Class `GroundednessScorer`
 
@@ -60,8 +60,8 @@ Returns: `GroundednessReport` — The assembled :class:`GroundednessReport`.
 
 ## Alias `count_significant_digits`
 
-Re-exported from [`parrot.security.groundedness.normalize.count_significant_digits`](ref:parrot.security.groundedness.normalize).
+Re-exported from [`parrot.security.groundedness.normalize.count_significant_digits`](API-Reference-parrot.security.groundedness.normalize).
 
 ## Alias `extract_atoms`
 
-Re-exported from [`parrot.security.groundedness.extractors.extract_atoms`](ref:parrot.security.groundedness.extractors).
+Re-exported from [`parrot.security.groundedness.extractors.extract_atoms`](API-Reference-parrot.security.groundedness.extractors).

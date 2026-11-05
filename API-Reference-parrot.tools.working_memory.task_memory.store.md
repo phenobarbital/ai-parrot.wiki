@@ -1,6 +1,6 @@
 # parrot.tools.working_memory.task_memory.store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/working_memory/task_memory/store/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/working_memory/task_memory/store/__init__.py)
 
 Task-memory store backends (FEAT-538).
 
@@ -24,36 +24,36 @@ bug rather than a behaviour difference.
 
 ## Alias `BaseTaskMemoryStore`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.store._base.BaseTaskMemoryStore`](ref:parrot.tools.working_memory.task_memory.store._base).
+Re-exported from [`parrot.tools.working_memory.task_memory.store._base.BaseTaskMemoryStore`](API-Reference-parrot.tools.working_memory.task_memory.store._base).
 
 ## Alias `EventClassification`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.store._base.EventClassification`](ref:parrot.tools.working_memory.task_memory.store._base).
+Re-exported from [`parrot.tools.working_memory.task_memory.store._base.EventClassification`](API-Reference-parrot.tools.working_memory.task_memory.store._base).
 
 ## Alias `MAX_PAGE_LIMIT`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.store._base.MAX_PAGE_LIMIT`](ref:parrot.tools.working_memory.task_memory.store._base).
+Re-exported from [`parrot.tools.working_memory.task_memory.store._base.MAX_PAGE_LIMIT`](API-Reference-parrot.tools.working_memory.task_memory.store._base).
 
 ## Alias `bounded_limit`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.store._base.bounded_limit`](ref:parrot.tools.working_memory.task_memory.store._base).
+Re-exported from [`parrot.tools.working_memory.task_memory.store._base.bounded_limit`](API-Reference-parrot.tools.working_memory.task_memory.store._base).
 
 ## Alias `classify_events`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.store._base.classify_events`](ref:parrot.tools.working_memory.task_memory.store._base).
+Re-exported from [`parrot.tools.working_memory.task_memory.store._base.classify_events`](API-Reference-parrot.tools.working_memory.task_memory.store._base).
 
 ## Alias `decode_cursor`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.store._base.decode_cursor`](ref:parrot.tools.working_memory.task_memory.store._base).
+Re-exported from [`parrot.tools.working_memory.task_memory.store._base.decode_cursor`](API-Reference-parrot.tools.working_memory.task_memory.store._base).
 
 ## Alias `encode_cursor`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.store._base.encode_cursor`](ref:parrot.tools.working_memory.task_memory.store._base).
+Re-exported from [`parrot.tools.working_memory.task_memory.store._base.encode_cursor`](API-Reference-parrot.tools.working_memory.task_memory.store._base).
 
 ## Alias `ensure_scope`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.store._base.ensure_scope`](ref:parrot.tools.working_memory.task_memory.store._base).
+Re-exported from [`parrot.tools.working_memory.task_memory.store._base.ensure_scope`](API-Reference-parrot.tools.working_memory.task_memory.store._base).
 
 ## Alias `goal_preview`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.store._base.goal_preview`](ref:parrot.tools.working_memory.task_memory.store._base).
+Re-exported from [`parrot.tools.working_memory.task_memory.store._base.goal_preview`](API-Reference-parrot.tools.working_memory.task_memory.store._base).

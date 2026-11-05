@@ -1,6 +1,6 @@
 # parrot_tools.docker.compose
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/docker/compose.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/docker/compose.py)
 
 Docker Compose file generator.
 
@@ -56,4 +56,4 @@ Returns: `bool` — True if the file is valid, False otherwise.
 
 ## Alias `ComposeServiceDef`
 
-Re-exported from [`parrot_tools.docker.models.ComposeServiceDef`](ref:parrot_tools.docker.models).
+Re-exported from [`parrot_tools.docker.models.ComposeServiceDef`](API-Reference-parrot_tools.docker.models).

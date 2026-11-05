@@ -1,6 +1,6 @@
 # parrot.mcp.transports.quic
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/mcp/transports/quic.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/mcp/transports/quic.py)
 
 QUIC/HTTP3 MCP Server Implementation
 ====================================
@@ -66,7 +66,7 @@ Returns: `Dict[str, Any]`
 
 ## Alias `MCPServerConfig`
 
-Re-exported from [`parrot.mcp.config.MCPServerConfig`](ref:parrot.mcp.config).
+Re-exported from [`parrot.mcp.config.MCPServerConfig`](API-Reference-parrot.mcp.config).
 
 ## Class `QuicMCPClientProtocol`
 
@@ -297,7 +297,7 @@ Disconnect from MCP server.
 
 ## Alias `RemoteMCPServerBase`
 
-Re-exported from [`parrot.mcp.transports.base.RemoteMCPServerBase`](ref:parrot.mcp.transports.base).
+Re-exported from [`parrot.mcp.transports.base.RemoteMCPServerBase`](API-Reference-parrot.mcp.transports.base).
 
 ## Class `SerializationFormat`
 

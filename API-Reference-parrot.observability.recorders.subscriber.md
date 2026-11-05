@@ -1,6 +1,6 @@
 # parrot.observability.recorders.subscriber
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/observability/recorders/subscriber.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/observability/recorders/subscriber.py)
 
 UsageRecordingSubscriber — turns LLM-call events into UsageRecords + fan-out.
 
@@ -14,27 +14,27 @@ It implements the ``EventProvider`` protocol (synchronous ``register``).
 
 ## Alias `AbstractLogger`
 
-Re-exported from [`parrot.observability.recorders.base.AbstractLogger`](ref:parrot.observability.recorders.base).
+Re-exported from [`parrot.observability.recorders.base.AbstractLogger`](API-Reference-parrot.observability.recorders.base).
 
 ## Alias `AfterClientCallEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.AfterClientCallEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.AfterClientCallEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `ClientCallFailedEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.ClientCallFailedEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.ClientCallFailedEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `CostCalculator`
 
-Re-exported from [`parrot.observability.cost.calculator.CostCalculator`](ref:parrot.observability.cost.calculator).
+Re-exported from [`parrot.observability.cost.calculator.CostCalculator`](API-Reference-parrot.observability.cost.calculator).
 
 ## Alias `EventRegistry`
 
-Re-exported from [`parrot.core.events.lifecycle.EventRegistry`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.EventRegistry`](API-Reference-parrot.core.events.lifecycle).
 
 ## Alias `UsageRecord`
 
-Re-exported from [`parrot.observability.recorders.models.UsageRecord`](ref:parrot.observability.recorders.models).
+Re-exported from [`parrot.observability.recorders.models.UsageRecord`](API-Reference-parrot.observability.recorders.models).
 
 ## Class `UsageRecordingSubscriber`
 
@@ -70,22 +70,22 @@ Close all recorders (flush stateful backends).
 
 ## Alias `current_component`
 
-Re-exported from [`parrot.observability.context.current_component`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_component`](API-Reference-parrot.observability.context).
 
 ## Alias `current_run_id`
 
-Re-exported from [`parrot.observability.context.current_run_id`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_run_id`](API-Reference-parrot.observability.context).
 
 ## Alias `current_seat`
 
-Re-exported from [`parrot.observability.context.current_seat`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_seat`](API-Reference-parrot.observability.context).
 
 ## Alias `current_usage_attribution`
 
-Re-exported from [`parrot.observability.context.current_usage_attribution`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_usage_attribution`](API-Reference-parrot.observability.context).
 
 ## Attribute `logger`
 
 ## Alias `resolve_gen_ai_system`
 
-Re-exported from [`parrot.observability.attributes.resolve_gen_ai_system`](ref:parrot.observability.attributes).
+Re-exported from [`parrot.observability.attributes.resolve_gen_ai_system`](API-Reference-parrot.observability.attributes).

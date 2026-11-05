@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.ledger.sdd_ingest
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/sdd_ingest.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/sdd_ingest.py)
 
 SDD Graph Ingestion — parse SDD specs and task indexes into the ledger graph.
 
@@ -12,11 +12,11 @@ Implements spec §3 Module 7.
 
 ## Alias `DocTaxonomy`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.sdd_meta.DocTaxonomy`](ref:parrot.knowledge.wiki.ledger.sdd_meta).
+Re-exported from [`parrot.knowledge.wiki.ledger.sdd_meta.DocTaxonomy`](API-Reference-parrot.knowledge.wiki.ledger.sdd_meta).
 
 ## Alias `LedgerStore`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.store.LedgerStore`](ref:parrot.knowledge.wiki.ledger.store).
+Re-exported from [`parrot.knowledge.wiki.ledger.store.LedgerStore`](API-Reference-parrot.knowledge.wiki.ledger.store).
 
 ## Class `SDDGraphIngest`
 
@@ -39,14 +39,14 @@ Returns: `dict[str, int]` — Stats dict: {'specs': N, 'tasks': M, 'edges': E}.
 
 ## Alias `WikiPageRecord`
 
-Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Attribute `logger`
 
 ## Alias `parse_spec_meta`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.sdd_meta.parse`](ref:parrot.knowledge.wiki.ledger.sdd_meta).
+Re-exported from [`parrot.knowledge.wiki.ledger.sdd_meta.parse`](API-Reference-parrot.knowledge.wiki.ledger.sdd_meta).
 
 ## Alias `parse_taxonomy`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.sdd_meta.parse_taxonomy`](ref:parrot.knowledge.wiki.ledger.sdd_meta).
+Re-exported from [`parrot.knowledge.wiki.ledger.sdd_meta.parse_taxonomy`](API-Reference-parrot.knowledge.wiki.ledger.sdd_meta).

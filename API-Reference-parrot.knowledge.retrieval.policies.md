@@ -1,6 +1,6 @@
 # parrot.knowledge.retrieval.policies
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/retrieval/policies/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/retrieval/policies/__init__.py)
 
 Retrieval policies (spec §5) — the four-stage seed/expand/prune/assemble
 implementations `QueryClassifier` routes queries to.
@@ -20,22 +20,22 @@ non-circular home.
 
 ## Alias `DirectSymbolPolicy`
 
-Re-exported from [`parrot.knowledge.retrieval.policies.direct_symbol.DirectSymbolPolicy`](ref:parrot.knowledge.retrieval.policies.direct_symbol).
+Re-exported from [`parrot.knowledge.retrieval.policies.direct_symbol.DirectSymbolPolicy`](API-Reference-parrot.knowledge.retrieval.policies.direct_symbol).
 
 ## Attribute `RetrievalPolicy`
 
 ## Alias `RetrievalPolicyProtocol`
 
-Re-exported from [`parrot.knowledge.retrieval.policies.base.RetrievalPolicyProtocol`](ref:parrot.knowledge.retrieval.policies.base).
+Re-exported from [`parrot.knowledge.retrieval.policies.base.RetrievalPolicyProtocol`](API-Reference-parrot.knowledge.retrieval.policies.base).
 
 ## Alias `Seed`
 
-Re-exported from [`parrot.knowledge.retrieval.policies.base.Seed`](ref:parrot.knowledge.retrieval.policies.base).
+Re-exported from [`parrot.knowledge.retrieval.policies.base.Seed`](API-Reference-parrot.knowledge.retrieval.policies.base).
 
 ## Alias `Subgraph`
 
-Re-exported from [`parrot.knowledge.retrieval.policies.base.Subgraph`](ref:parrot.knowledge.retrieval.policies.base).
+Re-exported from [`parrot.knowledge.retrieval.policies.base.Subgraph`](API-Reference-parrot.knowledge.retrieval.policies.base).
 
 ## Alias `VectorSeedPolicy`
 
-Re-exported from [`parrot.knowledge.retrieval.policies.vector_seed.VectorSeedPolicy`](ref:parrot.knowledge.retrieval.policies.vector_seed).
+Re-exported from [`parrot.knowledge.retrieval.policies.vector_seed.VectorSeedPolicy`](API-Reference-parrot.knowledge.retrieval.policies.vector_seed).

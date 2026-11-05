@@ -1,6 +1,6 @@
 # parrot.observability.recorders.openlit_recorder
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/observability/recorders/openlit_recorder.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/observability/recorders/openlit_recorder.py)
 
 OpenLitUsageRecorder — pushes UsageRecords as GenAI SemConv OTel spans.
 
@@ -16,7 +16,7 @@ Spec §3 Module 4.
 
 ## Alias `AbstractLogger`
 
-Re-exported from [`parrot.observability.recorders.base.AbstractLogger`](ref:parrot.observability.recorders.base).
+Re-exported from [`parrot.observability.recorders.base.AbstractLogger`](API-Reference-parrot.observability.recorders.base).
 
 ## Class `OpenLitUsageRecorder`
 
@@ -69,6 +69,6 @@ contract (called from best-effort shutdown paths).
 
 ## Alias `UsageRecord`
 
-Re-exported from [`parrot.observability.recorders.models.UsageRecord`](ref:parrot.observability.recorders.models).
+Re-exported from [`parrot.observability.recorders.models.UsageRecord`](API-Reference-parrot.observability.recorders.models).
 
 ## Attribute `logger`

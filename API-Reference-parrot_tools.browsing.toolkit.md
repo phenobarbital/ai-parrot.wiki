@@ -1,6 +1,6 @@
 # parrot_tools.browsing.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/browsing/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/browsing/toolkit.py)
 
 WebBrowsingToolkit — catalogued, deterministic web navigation for agents.
 
@@ -28,45 +28,45 @@ Key traits:
 
 ## Alias `AbstractDriver`
 
-Re-exported from [`parrot_tools.scraping.drivers.abstract.AbstractDriver`](ref:parrot_tools.scraping.drivers.abstract).
+Re-exported from [`parrot_tools.scraping.drivers.abstract.AbstractDriver`](API-Reference-parrot_tools.scraping.drivers.abstract).
 
 ## Alias `ActionCatalog`
 
-Re-exported from [`parrot_tools.browsing.catalog.ActionCatalog`](ref:parrot_tools.browsing.catalog).
+Re-exported from [`parrot_tools.browsing.catalog.ActionCatalog`](API-Reference-parrot_tools.browsing.catalog).
 
 ## Alias `ActionParam`
 
-Re-exported from [`parrot_tools.browsing.models.ActionParam`](ref:parrot_tools.browsing.models).
+Re-exported from [`parrot_tools.browsing.models.ActionParam`](API-Reference-parrot_tools.browsing.models).
 
 ## Alias `ActionRunSummary`
 
-Re-exported from [`parrot_tools.browsing.models.ActionRunSummary`](ref:parrot_tools.browsing.models).
+Re-exported from [`parrot_tools.browsing.models.ActionRunSummary`](API-Reference-parrot_tools.browsing.models).
 
 ## Alias `ComposedRef`
 
-Re-exported from [`parrot_tools.browsing.models.ComposedRef`](ref:parrot_tools.browsing.models).
+Re-exported from [`parrot_tools.browsing.models.ComposedRef`](API-Reference-parrot_tools.browsing.models).
 
 ## Attribute `DEFAULT_MAX_LOOP_ITERATIONS`
 
 ## Alias `ResolvedAction`
 
-Re-exported from [`parrot_tools.browsing.composer.ResolvedAction`](ref:parrot_tools.browsing.composer).
+Re-exported from [`parrot_tools.browsing.composer.ResolvedAction`](API-Reference-parrot_tools.browsing.composer).
 
 ## Alias `ScrapingResult`
 
-Re-exported from [`parrot_tools.scraping.models.ScrapingResult`](ref:parrot_tools.scraping.models).
+Re-exported from [`parrot_tools.scraping.models.ScrapingResult`](API-Reference-parrot_tools.scraping.models).
 
 ## Alias `SequenceRunResult`
 
-Re-exported from [`parrot_tools.browsing.models.SequenceRunResult`](ref:parrot_tools.browsing.models).
+Re-exported from [`parrot_tools.browsing.models.SequenceRunResult`](API-Reference-parrot_tools.browsing.models).
 
 ## Alias `SiteAction`
 
-Re-exported from [`parrot_tools.browsing.models.SiteAction`](ref:parrot_tools.browsing.models).
+Re-exported from [`parrot_tools.browsing.models.SiteAction`](API-Reference-parrot_tools.browsing.models).
 
 ## Alias `SiteInfo`
 
-Re-exported from [`parrot_tools.browsing.models.SiteInfo`](ref:parrot_tools.browsing.models).
+Re-exported from [`parrot_tools.browsing.models.SiteInfo`](API-Reference-parrot_tools.browsing.models).
 
 ## Class `WebBrowsingToolkit`
 
@@ -287,38 +287,38 @@ Returns: `Dict[str, Any]` — ``{"status": "ok", "result": {...SequenceRunResult
 
 ## Alias `WebScrapingToolkit`
 
-Re-exported from [`parrot_tools.scraping.toolkit.WebScrapingToolkit`](ref:parrot_tools.scraping.toolkit).
+Re-exported from [`parrot_tools.scraping.toolkit.WebScrapingToolkit`](API-Reference-parrot_tools.scraping.toolkit).
 
 ## Alias `WebTaskRequest`
 
-Re-exported from [`parrot_tools.browsing.models.WebTaskRequest`](ref:parrot_tools.browsing.models).
+Re-exported from [`parrot_tools.browsing.models.WebTaskRequest`](API-Reference-parrot_tools.browsing.models).
 
 ## Alias `collect_placeholders`
 
-Re-exported from [`parrot_tools.browsing.templating.collect_placeholders`](ref:parrot_tools.browsing.templating).
+Re-exported from [`parrot_tools.browsing.templating.collect_placeholders`](API-Reference-parrot_tools.browsing.templating).
 
 ## Alias `collect_value_placeholders`
 
-Re-exported from [`parrot_tools.browsing.templating.collect_value_placeholders`](ref:parrot_tools.browsing.templating).
+Re-exported from [`parrot_tools.browsing.templating.collect_value_placeholders`](API-Reference-parrot_tools.browsing.templating).
 
 ## Alias `execute_plan_steps`
 
-Re-exported from [`parrot_tools.scraping.executor.execute_plan_steps`](ref:parrot_tools.scraping.executor).
+Re-exported from [`parrot_tools.scraping.executor.execute_plan_steps`](API-Reference-parrot_tools.scraping.executor).
 
 ## Alias `expand_sequence`
 
-Re-exported from [`parrot_tools.browsing.composer.expand_sequence`](ref:parrot_tools.browsing.composer).
+Re-exported from [`parrot_tools.browsing.composer.expand_sequence`](API-Reference-parrot_tools.browsing.composer).
 
 ## Alias `find_literal_credentials`
 
-Re-exported from [`parrot_tools.browsing.templating.find_literal_credentials`](ref:parrot_tools.browsing.templating).
+Re-exported from [`parrot_tools.browsing.templating.find_literal_credentials`](API-Reference-parrot_tools.browsing.templating).
 
 ## Attribute `logger`
 
 ## Alias `render_steps`
 
-Re-exported from [`parrot_tools.browsing.templating.render_steps`](ref:parrot_tools.browsing.templating).
+Re-exported from [`parrot_tools.browsing.templating.render_steps`](API-Reference-parrot_tools.browsing.templating).
 
 ## Alias `validate_loop_bounds`
 
-Re-exported from [`parrot_tools.browsing.templating.validate_loop_bounds`](ref:parrot_tools.browsing.templating).
+Re-exported from [`parrot_tools.browsing.templating.validate_loop_bounds`](API-Reference-parrot_tools.browsing.templating).

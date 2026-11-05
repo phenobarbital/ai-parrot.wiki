@@ -1,6 +1,6 @@
 # parrot.models.interactive
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/models/interactive.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/models/interactive.py)
 
 Models for Interactive HTML Artifacts ("vibe-coding" canvas).
 
@@ -49,7 +49,7 @@ Fields:
 
 ## Alias `JSBundle`
 
-Re-exported from [`parrot.models.infographic.JSBundle`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.JSBundle`](API-Reference-parrot.models.infographic).
 
 ## Attribute `LibraryCategory`
 

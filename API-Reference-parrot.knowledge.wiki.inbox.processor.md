@@ -1,44 +1,44 @@
 # parrot.knowledge.wiki.inbox.processor
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/inbox/processor.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/inbox/processor.py)
 
 Crash-safe autonomous inbox processing with one asynchronous lock owner.
 
 ## Alias `AcquiredDocument`
 
-Re-exported from [`parrot.knowledge.wiki.documents.AcquiredDocument`](ref:parrot.knowledge.wiki.documents).
+Re-exported from [`parrot.knowledge.wiki.documents.AcquiredDocument`](API-Reference-parrot.knowledge.wiki.documents).
 
 ## Alias `BaseWikiStore`
 
-Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `Charter`
 
-Re-exported from [`parrot.knowledge.wiki.charter.Charter`](ref:parrot.knowledge.wiki.charter).
+Re-exported from [`parrot.knowledge.wiki.charter.Charter`](API-Reference-parrot.knowledge.wiki.charter).
 
 ## Alias `DocPageWriter`
 
-Re-exported from [`parrot.knowledge.wiki.inbox.pages.DocPageWriter`](ref:parrot.knowledge.wiki.inbox.pages).
+Re-exported from [`parrot.knowledge.wiki.inbox.pages.DocPageWriter`](API-Reference-parrot.knowledge.wiki.inbox.pages).
 
 ## Alias `DocumentAcquirer`
 
-Re-exported from [`parrot.knowledge.wiki.documents.DocumentAcquirer`](ref:parrot.knowledge.wiki.documents).
+Re-exported from [`parrot.knowledge.wiki.documents.DocumentAcquirer`](API-Reference-parrot.knowledge.wiki.documents).
 
 ## Alias `DocumentAcquisitionError`
 
-Re-exported from [`parrot.knowledge.wiki.documents.DocumentAcquisitionError`](ref:parrot.knowledge.wiki.documents).
+Re-exported from [`parrot.knowledge.wiki.documents.DocumentAcquisitionError`](API-Reference-parrot.knowledge.wiki.documents).
 
 ## Alias `DocumentRef`
 
-Re-exported from [`parrot.knowledge.wiki.documents.DocumentRef`](ref:parrot.knowledge.wiki.documents).
+Re-exported from [`parrot.knowledge.wiki.documents.DocumentRef`](API-Reference-parrot.knowledge.wiki.documents).
 
 ## Alias `InboxClassifier`
 
-Re-exported from [`parrot.knowledge.wiki.inbox.classify.InboxClassifier`](ref:parrot.knowledge.wiki.inbox.classify).
+Re-exported from [`parrot.knowledge.wiki.inbox.classify.InboxClassifier`](API-Reference-parrot.knowledge.wiki.inbox.classify).
 
 ## Alias `InboxDocResult`
 
-Re-exported from [`parrot.knowledge.wiki.inbox.models.InboxDocResult`](ref:parrot.knowledge.wiki.inbox.models).
+Re-exported from [`parrot.knowledge.wiki.inbox.models.InboxDocResult`](API-Reference-parrot.knowledge.wiki.inbox.models).
 
 ## Class `InboxLockBusy`
 
@@ -112,7 +112,7 @@ Returns: `list[str]`
 
 ## Alias `InboxRunReport`
 
-Re-exported from [`parrot.knowledge.wiki.inbox.models.InboxRunReport`](ref:parrot.knowledge.wiki.inbox.models).
+Re-exported from [`parrot.knowledge.wiki.inbox.models.InboxRunReport`](API-Reference-parrot.knowledge.wiki.inbox.models).
 
 ## Class `InboxRuntime`
 
@@ -139,51 +139,51 @@ Fields:
 
 ## Alias `IngestTriageRouter`
 
-Re-exported from [`parrot.knowledge.wiki.triage.IngestTriageRouter`](ref:parrot.knowledge.wiki.triage).
+Re-exported from [`parrot.knowledge.wiki.triage.IngestTriageRouter`](API-Reference-parrot.knowledge.wiki.triage).
 
 ## Alias `LLMCaller`
 
-Re-exported from [`parrot.knowledge.graphindex.protocols.LLMCaller`](ref:parrot.knowledge.graphindex.protocols).
+Re-exported from [`parrot.knowledge.graphindex.protocols.LLMCaller`](API-Reference-parrot.knowledge.graphindex.protocols).
 
 ## Alias `LinkProposer`
 
-Re-exported from [`parrot.knowledge.wiki.inbox.links.LinkProposer`](ref:parrot.knowledge.wiki.inbox.links).
+Re-exported from [`parrot.knowledge.wiki.inbox.links.LinkProposer`](API-Reference-parrot.knowledge.wiki.inbox.links).
 
 ## Alias `SourceCollectionManager`
 
-Re-exported from [`parrot.knowledge.wiki.sources.SourceCollectionManager`](ref:parrot.knowledge.wiki.sources).
+Re-exported from [`parrot.knowledge.wiki.sources.SourceCollectionManager`](API-Reference-parrot.knowledge.wiki.sources).
 
 ## Alias `WikiBookkeeper`
 
-Re-exported from [`parrot.knowledge.wiki.bookkeeper.WikiBookkeeper`](ref:parrot.knowledge.wiki.bookkeeper).
+Re-exported from [`parrot.knowledge.wiki.bookkeeper.WikiBookkeeper`](API-Reference-parrot.knowledge.wiki.bookkeeper).
 
 ## Alias `WikiCombinedSearch`
 
-Re-exported from [`parrot.knowledge.wiki.search.WikiCombinedSearch`](ref:parrot.knowledge.wiki.search).
+Re-exported from [`parrot.knowledge.wiki.search.WikiCombinedSearch`](API-Reference-parrot.knowledge.wiki.search).
 
 ## Alias `WikiConfig`
 
-Re-exported from [`parrot.knowledge.wiki.models.WikiConfig`](ref:parrot.knowledge.wiki.models).
+Re-exported from [`parrot.knowledge.wiki.models.WikiConfig`](API-Reference-parrot.knowledge.wiki.models).
 
 ## Alias `WikiConfigError`
 
-Re-exported from [`parrot.knowledge.wiki.project.WikiConfigError`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.WikiConfigError`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `WikiIngestOrchestrator`
 
-Re-exported from [`parrot.knowledge.wiki.ingest.WikiIngestOrchestrator`](ref:parrot.knowledge.wiki.ingest).
+Re-exported from [`parrot.knowledge.wiki.ingest.WikiIngestOrchestrator`](API-Reference-parrot.knowledge.wiki.ingest).
 
 ## Alias `WikiProjectConfig`
 
-Re-exported from [`parrot.knowledge.wiki.project.WikiProjectConfig`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.WikiProjectConfig`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `archive_destination`
 
-Re-exported from [`parrot.knowledge.wiki.inbox.archive.archive_destination`](ref:parrot.knowledge.wiki.inbox.archive).
+Re-exported from [`parrot.knowledge.wiki.inbox.archive.archive_destination`](API-Reference-parrot.knowledge.wiki.inbox.archive).
 
 ## Alias `archive_original`
 
-Re-exported from [`parrot.knowledge.wiki.inbox.archive.archive_original`](ref:parrot.knowledge.wiki.inbox.archive).
+Re-exported from [`parrot.knowledge.wiki.inbox.archive.archive_original`](API-Reference-parrot.knowledge.wiki.inbox.archive).
 
 ## Function `detect_fireflies_id`
 
@@ -199,28 +199,28 @@ Returns: `str | None`
 
 ## Alias `repoint_source`
 
-Re-exported from [`parrot.knowledge.wiki.inbox.archive.repoint_source`](ref:parrot.knowledge.wiki.inbox.archive).
+Re-exported from [`parrot.knowledge.wiki.inbox.archive.repoint_source`](API-Reference-parrot.knowledge.wiki.inbox.archive).
 
 ## Alias `resolve_sources`
 
-Re-exported from [`parrot.knowledge.wiki.documents.resolve_sources`](ref:parrot.knowledge.wiki.documents).
+Re-exported from [`parrot.knowledge.wiki.documents.resolve_sources`](API-Reference-parrot.knowledge.wiki.documents).
 
 ## Alias `slugify_doc_id`
 
-Re-exported from [`parrot.knowledge.wiki.inbox.classify.slugify_doc_id`](ref:parrot.knowledge.wiki.inbox.classify).
+Re-exported from [`parrot.knowledge.wiki.inbox.classify.slugify_doc_id`](API-Reference-parrot.knowledge.wiki.inbox.classify).
 
 ## Alias `validate_inbox_paths`
 
-Re-exported from [`parrot.knowledge.wiki.project.validate_inbox_paths`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.validate_inbox_paths`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `wiki_write_lock`
 
-Re-exported from [`parrot.knowledge.wiki.project.wiki_write_lock`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.wiki_write_lock`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `write_doc_markdown`
 
-Re-exported from [`parrot.knowledge.wiki.inbox.projection.write_doc_markdown`](ref:parrot.knowledge.wiki.inbox.projection).
+Re-exported from [`parrot.knowledge.wiki.inbox.projection.write_doc_markdown`](API-Reference-parrot.knowledge.wiki.inbox.projection).
 
 ## Alias `write_inbox_index`
 
-Re-exported from [`parrot.knowledge.wiki.inbox.projection.write_inbox_index`](ref:parrot.knowledge.wiki.inbox.projection).
+Re-exported from [`parrot.knowledge.wiki.inbox.projection.write_inbox_index`](API-Reference-parrot.knowledge.wiki.inbox.projection).

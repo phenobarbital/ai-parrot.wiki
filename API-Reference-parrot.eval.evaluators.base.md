@@ -1,6 +1,6 @@
 # parrot.eval.evaluators.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/eval/evaluators/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/eval/evaluators/base.py)
 
 Abstract base classes for evaluation metrics and evaluators.
 
@@ -32,11 +32,11 @@ Returns: `EvalResult` — ``EvalResult`` with per-metric scores and an overall `
 
 ## Alias `EvalResult`
 
-Re-exported from [`parrot.eval.models.EvalResult`](ref:parrot.eval.models).
+Re-exported from [`parrot.eval.models.EvalResult`](API-Reference-parrot.eval.models).
 
 ## Alias `EvalTask`
 
-Re-exported from [`parrot.eval.models.EvalTask`](ref:parrot.eval.models).
+Re-exported from [`parrot.eval.models.EvalTask`](API-Reference-parrot.eval.models).
 
 ## Class `Metric`
 
@@ -68,12 +68,12 @@ Returns: `MetricScore` — ``MetricScore`` with a normalized ``value`` in ``[0.0
 
 ## Alias `MetricScore`
 
-Re-exported from [`parrot.eval.models.MetricScore`](ref:parrot.eval.models).
+Re-exported from [`parrot.eval.models.MetricScore`](API-Reference-parrot.eval.models).
 
 ## Alias `Sandbox`
 
-Re-exported from [`parrot.eval.sandbox.base.Sandbox`](ref:parrot.eval.sandbox.base).
+Re-exported from [`parrot.eval.sandbox.base.Sandbox`](API-Reference-parrot.eval.sandbox.base).
 
 ## Alias `Trajectory`
 
-Re-exported from [`parrot.eval.models.Trajectory`](ref:parrot.eval.models).
+Re-exported from [`parrot.eval.models.Trajectory`](API-Reference-parrot.eval.models).

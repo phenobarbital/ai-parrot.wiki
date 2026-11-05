@@ -1,12 +1,12 @@
 # parrot.knowledge.lint.packs.okf
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/lint/packs/okf.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/lint/packs/okf.py)
 
 OKF rule pack: the four classic knowledge-base checks (FEAT-625).
 
 ## Alias `Finding`
 
-Re-exported from [`parrot.knowledge.lint.models.Finding`](ref:parrot.knowledge.lint.models).
+Re-exported from [`parrot.knowledge.lint.models.Finding`](API-Reference-parrot.knowledge.lint.models).
 
 ## Attribute `KIND_TO_RULE`
 
@@ -14,13 +14,13 @@ Type: `dict[str, str]`
 
 ## Alias `Severity`
 
-Re-exported from [`parrot.knowledge.lint.models.Severity`](ref:parrot.knowledge.lint.models).
+Re-exported from [`parrot.knowledge.lint.models.Severity`](API-Reference-parrot.knowledge.lint.models).
 
 ## Attribute `logger`
 
 ## Alias `make_fingerprint`
 
-Re-exported from [`parrot.knowledge.lint.rule.make_fingerprint`](ref:parrot.knowledge.lint.rule).
+Re-exported from [`parrot.knowledge.lint.rule.make_fingerprint`](API-Reference-parrot.knowledge.lint.rule).
 
 ## Function `okf_findings`
 

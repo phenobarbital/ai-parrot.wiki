@@ -1,24 +1,24 @@
 # parrot.metrics.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/metrics/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/metrics/registry.py)
 
 Tenant-aware metric registry: MetricView overlay + MetricRegistry service (FEAT-756 M3).
 
 ## Alias `MetricDefinition`
 
-Re-exported from [`parrot.metrics.models.MetricDefinition`](ref:parrot.metrics.models).
+Re-exported from [`parrot.metrics.models.MetricDefinition`](API-Reference-parrot.metrics.models).
 
 ## Alias `MetricMatch`
 
-Re-exported from [`parrot.metrics.models.MetricMatch`](ref:parrot.metrics.models).
+Re-exported from [`parrot.metrics.models.MetricMatch`](API-Reference-parrot.metrics.models).
 
 ## Alias `MetricMatcher`
 
-Re-exported from [`parrot.metrics.matching.MetricMatcher`](ref:parrot.metrics.matching).
+Re-exported from [`parrot.metrics.matching.MetricMatcher`](API-Reference-parrot.metrics.matching).
 
 ## Alias `MetricNotFound`
 
-Re-exported from [`parrot.metrics.errors.MetricNotFound`](ref:parrot.metrics.errors).
+Re-exported from [`parrot.metrics.errors.MetricNotFound`](API-Reference-parrot.metrics.errors).
 
 ## Class `MetricRegistry`
 
@@ -114,7 +114,7 @@ Drop the cached views of one tenant, or every cached view when tenant is omitted
 
 ## Alias `MetricStore`
 
-Re-exported from [`parrot.metrics.store.MetricStore`](ref:parrot.metrics.store).
+Re-exported from [`parrot.metrics.store.MetricStore`](API-Reference-parrot.metrics.store).
 
 ## Class `MetricView`
 

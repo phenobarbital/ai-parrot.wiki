@@ -1,6 +1,6 @@
 # parrot.server.ui.catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/server/ui/catalog.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/server/ui/catalog.py)
 
 Admin UI catalog endpoint — ``GET /api/v1/admin/catalog``.
 
@@ -53,11 +53,11 @@ Fields:
 
 ## Alias `RedisKnowledgeBase`
 
-Re-exported from [`parrot.stores.kb.RedisKnowledgeBase`](ref:parrot.stores.kb).
+Re-exported from [`parrot.stores.kb.RedisKnowledgeBase`](API-Reference-parrot.stores.kb).
 
 ## Alias `SUPPORTED_CLIENTS`
 
-Re-exported from [`parrot.clients.factory.SUPPORTED_CLIENTS`](ref:parrot.clients.factory).
+Re-exported from [`parrot.clients.factory.SUPPORTED_CLIENTS`](API-Reference-parrot.clients.factory).
 
 ## Function `build_catalog`
 

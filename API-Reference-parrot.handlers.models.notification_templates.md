@@ -1,6 +1,6 @@
 # parrot.handlers.models.notification_templates
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/models/notification_templates.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/models/notification_templates.py)
 
 Database model for stored Jinja2 notification templates.
 
@@ -42,4 +42,4 @@ Meta NotificationTemplate.
 
 ## Alias `PARROT_SCHEMA`
 
-Re-exported from [`parrot.conf.PARROT_SCHEMA`](ref:parrot.conf).
+Re-exported from [`parrot.conf.PARROT_SCHEMA`](API-Reference-parrot.conf).

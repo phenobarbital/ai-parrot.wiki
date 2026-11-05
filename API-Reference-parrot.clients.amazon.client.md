@@ -1,6 +1,6 @@
 # parrot.clients.amazon.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/client.py)
 
 Amazon provider aggregator module (FEAT-523 folder convention, TASK-2845).
 
@@ -16,16 +16,16 @@ folder satisfies the three-canonical-files convention
 
 ## Alias `BedrockConverseBase`
 
-Re-exported from [`parrot.clients.amazon.bedrock.BedrockConverseBase`](ref:parrot.clients.amazon.bedrock).
+Re-exported from [`parrot.clients.amazon.bedrock.BedrockConverseBase`](API-Reference-parrot.clients.amazon.bedrock).
 
 ## Alias `BedrockConverseClient`
 
-Re-exported from [`parrot.clients.amazon.bedrock.BedrockConverseClient`](ref:parrot.clients.amazon.bedrock).
+Re-exported from [`parrot.clients.amazon.bedrock.BedrockConverseClient`](API-Reference-parrot.clients.amazon.bedrock).
 
 ## Alias `BedrockMantleClient`
 
-Re-exported from [`parrot.clients.amazon.nova.BedrockMantleClient`](ref:parrot.clients.amazon.nova).
+Re-exported from [`parrot.clients.amazon.nova.BedrockMantleClient`](API-Reference-parrot.clients.amazon.nova).
 
 ## Alias `NovaClient`
 
-Re-exported from [`parrot.clients.amazon.nova.NovaClient`](ref:parrot.clients.amazon.nova).
+Re-exported from [`parrot.clients.amazon.nova.NovaClient`](API-Reference-parrot.clients.amazon.nova).

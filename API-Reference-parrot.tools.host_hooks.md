@@ -1,6 +1,6 @@
 # parrot.tools.host_hooks
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/host_hooks.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/host_hooks.py)
 
 Hooks a HOST (e.g. the Agent Studio service) registers to police the tools of the agents it builds.
 
@@ -43,7 +43,7 @@ audit line. The direct ``POST /tools/{slug}/execute`` route runs the same guardr
 
 ## Alias `ToolParamRefused`
 
-Re-exported from [`parrot.tools.tooling_policy.ToolParamRefused`](ref:parrot.tools.tooling_policy).
+Re-exported from [`parrot.tools.tooling_policy.ToolParamRefused`](API-Reference-parrot.tools.tooling_policy).
 
 ## Attribute `ToolkitParamHook`
 

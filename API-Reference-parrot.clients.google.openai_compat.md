@@ -1,6 +1,6 @@
 # parrot.clients.google.openai_compat
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-google/src/parrot/clients/google/openai_compat.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-google/src/parrot/clients/google/openai_compat.py)
 
 Gemini via Google's OpenAI-compatible endpoint (FEAT-549, spec §3 M3).
 
@@ -22,8 +22,8 @@ OpenAI-SDK-shaped client for Gemini models.
 
 ## Alias `GoogleModel`
 
-Re-exported from [`parrot.clients.google.models.GoogleModel`](ref:parrot.clients.google.models).
+Re-exported from [`parrot.clients.google.models.GoogleModel`](API-Reference-parrot.clients.google.models).
 
 ## Alias `OpenAIBaseClient`
 
-Re-exported from [`parrot.clients.openai_base.OpenAIBaseClient`](ref:parrot.clients.openai_base).
+Re-exported from [`parrot.clients.openai_base.OpenAIBaseClient`](API-Reference-parrot.clients.openai_base).

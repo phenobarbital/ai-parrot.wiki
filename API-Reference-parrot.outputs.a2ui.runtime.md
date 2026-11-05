@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.runtime
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/outputs/a2ui/runtime/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/runtime/__init__.py)
 
 A2UI Agent Functions runtime (FEAT-469) — pure protocol, no agent imports.
 
@@ -13,23 +13,23 @@ injection instead. The concrete adapters over ``ToolManager``/
 
 ## Alias `A2UICallContext`
 
-Re-exported from [`parrot.outputs.a2ui.runtime.models.A2UICallContext`](ref:parrot.outputs.a2ui.runtime.models).
+Re-exported from [`parrot.outputs.a2ui.runtime.models.A2UICallContext`](API-Reference-parrot.outputs.a2ui.runtime.models).
 
 ## Alias `A2UIErrorCode`
 
-Re-exported from [`parrot.outputs.a2ui.runtime.models.A2UIErrorCode`](ref:parrot.outputs.a2ui.runtime.models).
+Re-exported from [`parrot.outputs.a2ui.runtime.models.A2UIErrorCode`](API-Reference-parrot.outputs.a2ui.runtime.models).
 
 ## Alias `A2UIRuntime`
 
-Re-exported from [`parrot.outputs.a2ui.runtime.dispatch.A2UIRuntime`](ref:parrot.outputs.a2ui.runtime.dispatch).
+Re-exported from [`parrot.outputs.a2ui.runtime.dispatch.A2UIRuntime`](API-Reference-parrot.outputs.a2ui.runtime.dispatch).
 
 ## Alias `DispatchResult`
 
-Re-exported from [`parrot.outputs.a2ui.runtime.models.DispatchResult`](ref:parrot.outputs.a2ui.runtime.models).
+Re-exported from [`parrot.outputs.a2ui.runtime.models.DispatchResult`](API-Reference-parrot.outputs.a2ui.runtime.models).
 
 ## Alias `FunctionCallRecord`
 
-Re-exported from [`parrot.outputs.a2ui.runtime.models.FunctionCallRecord`](ref:parrot.outputs.a2ui.runtime.models).
+Re-exported from [`parrot.outputs.a2ui.runtime.models.FunctionCallRecord`](API-Reference-parrot.outputs.a2ui.runtime.models).
 
 ## Class `FunctionExecutor`
 
@@ -89,7 +89,7 @@ Returns: `FunctionCallRecord | None`
 
 ## Alias `SurfaceState`
 
-Re-exported from [`parrot.outputs.a2ui.runtime.models.SurfaceState`](ref:parrot.outputs.a2ui.runtime.models).
+Re-exported from [`parrot.outputs.a2ui.runtime.models.SurfaceState`](API-Reference-parrot.outputs.a2ui.runtime.models).
 
 ## Class `SurfaceStateStore`
 
@@ -132,4 +132,4 @@ Remove a surface's stored state.
 
 ## Alias `error_envelope`
 
-Re-exported from [`parrot.outputs.a2ui.runtime.models.error_envelope`](ref:parrot.outputs.a2ui.runtime.models).
+Re-exported from [`parrot.outputs.a2ui.runtime.models.error_envelope`](API-Reference-parrot.outputs.a2ui.runtime.models).

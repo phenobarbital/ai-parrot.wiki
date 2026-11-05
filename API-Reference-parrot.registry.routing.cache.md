@@ -1,6 +1,6 @@
 # parrot.registry.routing.cache
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/registry/routing/cache.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/registry/routing/cache.py)
 
 Asyncio-safe LRU cache for store routing decisions (FEAT-111 Module 6).
 
@@ -60,7 +60,7 @@ Store *decision* under *key*, evicting the LRU entry if needed.
 
 ## Alias `StoreRoutingDecision`
 
-Re-exported from [`parrot.registry.routing.models.StoreRoutingDecision`](ref:parrot.registry.routing.models).
+Re-exported from [`parrot.registry.routing.models.StoreRoutingDecision`](API-Reference-parrot.registry.routing.models).
 
 ## Function `build_cache_key`
 

@@ -1,12 +1,12 @@
 # parrot.handlers.semantic
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/semantic.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/semantic.py)
 
 Authenticated semantic-layer HTTP views with trusted session identity.
 
 ## Alias `PermissionContext`
 
-Re-exported from [`parrot.auth.PermissionContext`](ref:parrot.auth).
+Re-exported from [`parrot.auth.PermissionContext`](API-Reference-parrot.auth).
 
 ## Class `SemanticLayerHandler`
 
@@ -30,4 +30,4 @@ Returns: `web.Response`
 
 ## Alias `UserSession`
 
-Re-exported from [`parrot.auth.UserSession`](ref:parrot.auth).
+Re-exported from [`parrot.auth.UserSession`](API-Reference-parrot.auth).

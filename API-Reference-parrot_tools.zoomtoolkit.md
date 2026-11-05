@@ -1,6 +1,6 @@
 # parrot_tools.zoomtoolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/zoomtoolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/zoomtoolkit.py)
 
 ## Class `GetAccountSettingsInput`
 
@@ -14,7 +14,7 @@ Fields:
 
 ## Alias `ZoomUsInterface`
 
-Re-exported from [`parrot_tools.zoom.client.ZoomUsInterface`](ref:parrot_tools.zoom.client).
+Re-exported from [`parrot_tools.zoom.client.ZoomUsInterface`](API-Reference-parrot_tools.zoom.client).
 
 ## Class `ZoomUsToolkit`
 

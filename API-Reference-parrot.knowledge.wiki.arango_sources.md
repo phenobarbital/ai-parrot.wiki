@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.arango_sources
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/arango_sources.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/arango_sources.py)
 
 ArangoDB source-manifest backend (FEAT-540 M7).
 
@@ -139,4 +139,4 @@ Returns: `list[SourceManifestEntry]`
 
 ## Alias `SourceManifestEntry`
 
-Re-exported from [`parrot.knowledge.wiki.models.SourceManifestEntry`](ref:parrot.knowledge.wiki.models).
+Re-exported from [`parrot.knowledge.wiki.models.SourceManifestEntry`](API-Reference-parrot.knowledge.wiki.models).

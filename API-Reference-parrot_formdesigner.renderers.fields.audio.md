@@ -1,6 +1,6 @@
 # parrot_formdesigner.renderers.fields.audio
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/renderers/fields/audio.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/renderers/fields/audio.py)
 
 AudioFieldRenderer — HTML5 field renderer for FieldType.AUDIO.
 
@@ -51,8 +51,8 @@ Returns: `str` — HTML string with the recording button, waveform, hidden input
 
 ## Alias `FormField`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormField`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormField`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `LocalizedString`
 
-Re-exported from [`parrot_formdesigner.core.types.LocalizedString`](ref:parrot_formdesigner.core.types).
+Re-exported from [`parrot_formdesigner.core.types.LocalizedString`](API-Reference-parrot_formdesigner.core.types).

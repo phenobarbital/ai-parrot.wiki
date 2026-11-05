@@ -1,6 +1,6 @@
 # parrot.clients.openai_base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/clients/openai_base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/clients/openai_base.py)
 
 OpenAI-compatible wire protocol base client.
 
@@ -20,43 +20,43 @@ See ``sdd/specs/openai-compatible-clients.spec.md`` (FEAT-438) §3 Module 1.
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.AIMessage`](ref:parrot.models).
+Re-exported from [`parrot.models.AIMessage`](API-Reference-parrot.models).
 
 ## Alias `AIMessageFactory`
 
-Re-exported from [`parrot.models.AIMessageFactory`](ref:parrot.models).
+Re-exported from [`parrot.models.AIMessageFactory`](API-Reference-parrot.models).
 
 ## Alias `AbstractClient`
 
-Re-exported from [`parrot.clients.base.AbstractClient`](ref:parrot.clients.base).
+Re-exported from [`parrot.clients.base.AbstractClient`](API-Reference-parrot.clients.base).
 
 ## Alias `BudgetAccountingError`
 
-Re-exported from [`parrot.core.exceptions.BudgetAccountingError`](ref:parrot.core.exceptions).
+Re-exported from [`parrot.core.exceptions.BudgetAccountingError`](API-Reference-parrot.core.exceptions).
 
 ## Alias `BudgetError`
 
-Re-exported from [`parrot.core.exceptions.BudgetError`](ref:parrot.core.exceptions).
+Re-exported from [`parrot.core.exceptions.BudgetError`](API-Reference-parrot.core.exceptions).
 
 ## Alias `BudgetExhausted`
 
-Re-exported from [`parrot.core.exceptions.BudgetExhausted`](ref:parrot.core.exceptions).
+Re-exported from [`parrot.core.exceptions.BudgetExhausted`](API-Reference-parrot.core.exceptions).
 
 ## Alias `CompletionUsage`
 
-Re-exported from [`parrot.models.CompletionUsage`](ref:parrot.models).
+Re-exported from [`parrot.models.CompletionUsage`](API-Reference-parrot.models).
 
 ## Alias `HistoryMessage`
 
-Re-exported from [`parrot.memory.render.HistoryMessage`](ref:parrot.memory.render).
+Re-exported from [`parrot.memory.render.HistoryMessage`](API-Reference-parrot.memory.render).
 
 ## Alias `InvokeError`
 
-Re-exported from [`parrot.exceptions.InvokeError`](ref:parrot.exceptions).
+Re-exported from [`parrot.exceptions.InvokeError`](API-Reference-parrot.exceptions).
 
 ## Alias `InvokeResult`
 
-Re-exported from [`parrot.models.responses.InvokeResult`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.InvokeResult`](API-Reference-parrot.models.responses).
 
 ## Class `OpenAIBaseClient`
 
@@ -243,32 +243,32 @@ initialized.
 
 ## Alias `StructuredOutputConfig`
 
-Re-exported from [`parrot.models.StructuredOutputConfig`](ref:parrot.models).
+Re-exported from [`parrot.models.StructuredOutputConfig`](API-Reference-parrot.models).
 
 ## Alias `TOKEN_BUDGET_STATE_KEY`
 
-Re-exported from [`parrot.clients.budget_scope.TOKEN_BUDGET_STATE_KEY`](ref:parrot.clients.budget_scope).
+Re-exported from [`parrot.clients.budget_scope.TOKEN_BUDGET_STATE_KEY`](API-Reference-parrot.clients.budget_scope).
 
 ## Alias `ToolCall`
 
-Re-exported from [`parrot.models.ToolCall`](ref:parrot.models).
+Re-exported from [`parrot.models.ToolCall`](API-Reference-parrot.models).
 
 ## Alias `ToolFormat`
 
-Re-exported from [`parrot.tools.manager.ToolFormat`](ref:parrot.tools.manager).
+Re-exported from [`parrot.tools.manager.ToolFormat`](API-Reference-parrot.tools.manager).
 
 ## Alias `current_budget_scope`
 
-Re-exported from [`parrot.clients.budget_scope.current_budget_scope`](ref:parrot.clients.budget_scope).
+Re-exported from [`parrot.clients.budget_scope.current_budget_scope`](API-Reference-parrot.clients.budget_scope).
 
 ## Alias `current_session_id`
 
-Re-exported from [`parrot.observability.context.current_session_id`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_session_id`](API-Reference-parrot.observability.context).
 
 ## Alias `current_user_id`
 
-Re-exported from [`parrot.observability.context.current_user_id`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_user_id`](API-Reference-parrot.observability.context).
 
 ## Alias `quiet_http_loggers`
 
-Re-exported from [`parrot.utils.http_logging.quiet_http_loggers`](ref:parrot.utils.http_logging).
+Re-exported from [`parrot.utils.http_logging.quiet_http_loggers`](API-Reference-parrot.utils.http_logging).

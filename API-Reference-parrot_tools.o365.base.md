@@ -1,6 +1,6 @@
 # parrot_tools.o365.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/o365/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/o365/base.py)
 
 Office365 Tools for AI-Parrot.
 
@@ -12,11 +12,11 @@ Supports multiple authentication modes:
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot_tools.abstract.AbstractTool`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.AbstractTool`.
 
 ## Alias `AbstractToolArgsSchema`
 
-Re-exported from [`parrot_tools.abstract.AbstractToolArgsSchema`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.AbstractToolArgsSchema`.
 
 ## Class `O365AuthMode`
 
@@ -88,4 +88,4 @@ Attributes:
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot_tools.abstract.ToolResult`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.ToolResult`.

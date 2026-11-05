@@ -1,6 +1,6 @@
 # parrot.knowledge.lint.packs.adr
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/lint/packs/adr.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/lint/packs/adr.py)
 
 ADR rule pack — decision status consistency (FEAT-625).
 
@@ -56,32 +56,32 @@ Returns: `list[Finding]`
 
 ## Alias `DecisionError`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionError`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionError`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionRecord`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionRecord`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionRecord`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionRepository`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.repository.DecisionRepository`](ref:parrot.knowledge.wiki.decisions.repository).
+Re-exported from [`parrot.knowledge.wiki.decisions.repository.DecisionRepository`](API-Reference-parrot.knowledge.wiki.decisions.repository).
 
 ## Alias `Finding`
 
-Re-exported from [`parrot.knowledge.lint.models.Finding`](ref:parrot.knowledge.lint.models).
+Re-exported from [`parrot.knowledge.lint.models.Finding`](API-Reference-parrot.knowledge.lint.models).
 
 ## Alias `FixResult`
 
-Re-exported from [`parrot.knowledge.lint.models.FixResult`](ref:parrot.knowledge.lint.models).
+Re-exported from [`parrot.knowledge.lint.models.FixResult`](API-Reference-parrot.knowledge.lint.models).
 
 ## Alias `LintContext`
 
-Re-exported from [`parrot.knowledge.lint.context.LintContext`](ref:parrot.knowledge.lint.context).
+Re-exported from [`parrot.knowledge.lint.context.LintContext`](API-Reference-parrot.knowledge.lint.context).
 
 ## Alias `Severity`
 
-Re-exported from [`parrot.knowledge.lint.models.Severity`](ref:parrot.knowledge.lint.models).
+Re-exported from [`parrot.knowledge.lint.models.Severity`](API-Reference-parrot.knowledge.lint.models).
 
 ## Alias `make_fingerprint`
 
-Re-exported from [`parrot.knowledge.lint.rule.make_fingerprint`](ref:parrot.knowledge.lint.rule).
+Re-exported from [`parrot.knowledge.lint.rule.make_fingerprint`](API-Reference-parrot.knowledge.lint.rule).

@@ -1,6 +1,6 @@
 # parrot_tools.codeinterpreter.tool
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/codeinterpreter/tool.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/codeinterpreter/tool.py)
 
 CodeInterpreterTool - Parrot Tool for comprehensive code analysis.
 
@@ -13,11 +13,11 @@ Agent-as-Tool that wraps an LLM agent with specialized capabilities for:
 
 ## Alias `CODE_INTERPRETER_SYSTEM_PROMPT`
 
-Re-exported from [`parrot_tools.codeinterpreter.prompts.CODE_INTERPRETER_SYSTEM_PROMPT`](ref:parrot_tools.codeinterpreter.prompts).
+Re-exported from [`parrot_tools.codeinterpreter.prompts.CODE_INTERPRETER_SYSTEM_PROMPT`](API-Reference-parrot_tools.codeinterpreter.prompts).
 
 ## Alias `CodeAnalysisResponse`
 
-Re-exported from [`parrot_tools.codeinterpreter.models.CodeAnalysisResponse`](ref:parrot_tools.codeinterpreter.models).
+Re-exported from [`parrot_tools.codeinterpreter.models.CodeAnalysisResponse`](API-Reference-parrot_tools.codeinterpreter.models).
 
 ## Class `CodeInterpreterArgs`
 
@@ -152,44 +152,44 @@ Clean up resources (Docker containers, temp files, etc.)
 
 ## Alias `DebugResponse`
 
-Re-exported from [`parrot_tools.codeinterpreter.models.DebugResponse`](ref:parrot_tools.codeinterpreter.models).
+Re-exported from [`parrot_tools.codeinterpreter.models.DebugResponse`](API-Reference-parrot_tools.codeinterpreter.models).
 
 ## Alias `DocumentationResponse`
 
-Re-exported from [`parrot_tools.codeinterpreter.models.DocumentationResponse`](ref:parrot_tools.codeinterpreter.models).
+Re-exported from [`parrot_tools.codeinterpreter.models.DocumentationResponse`](API-Reference-parrot_tools.codeinterpreter.models).
 
 ## Alias `ExecutionStatus`
 
-Re-exported from [`parrot_tools.codeinterpreter.models.ExecutionStatus`](ref:parrot_tools.codeinterpreter.models).
+Re-exported from [`parrot_tools.codeinterpreter.models.ExecutionStatus`](API-Reference-parrot_tools.codeinterpreter.models).
 
 ## Alias `ExplanationResponse`
 
-Re-exported from [`parrot_tools.codeinterpreter.models.ExplanationResponse`](ref:parrot_tools.codeinterpreter.models).
+Re-exported from [`parrot_tools.codeinterpreter.models.ExplanationResponse`](API-Reference-parrot_tools.codeinterpreter.models).
 
 ## Alias `FileOperationsTool`
 
-Re-exported from [`parrot_tools.codeinterpreter.internals.FileOperationsTool`](ref:parrot_tools.codeinterpreter.internals).
+Re-exported from [`parrot_tools.codeinterpreter.internals.FileOperationsTool`](API-Reference-parrot_tools.codeinterpreter.internals).
 
 ## Alias `OperationType`
 
-Re-exported from [`parrot_tools.codeinterpreter.models.OperationType`](ref:parrot_tools.codeinterpreter.models).
+Re-exported from [`parrot_tools.codeinterpreter.models.OperationType`](API-Reference-parrot_tools.codeinterpreter.models).
 
 ## Alias `PythonExecutionTool`
 
-Re-exported from [`parrot_tools.codeinterpreter.internals.PythonExecutionTool`](ref:parrot_tools.codeinterpreter.internals).
+Re-exported from [`parrot_tools.codeinterpreter.internals.PythonExecutionTool`](API-Reference-parrot_tools.codeinterpreter.internals).
 
 ## Alias `StaticAnalysisTool`
 
-Re-exported from [`parrot_tools.codeinterpreter.internals.StaticAnalysisTool`](ref:parrot_tools.codeinterpreter.internals).
+Re-exported from [`parrot_tools.codeinterpreter.internals.StaticAnalysisTool`](API-Reference-parrot_tools.codeinterpreter.internals).
 
 ## Alias `TestGenerationResponse`
 
-Re-exported from [`parrot_tools.codeinterpreter.models.TestGenerationResponse`](ref:parrot_tools.codeinterpreter.models).
+Re-exported from [`parrot_tools.codeinterpreter.models.TestGenerationResponse`](API-Reference-parrot_tools.codeinterpreter.models).
 
 ## Alias `calculate_code_hash`
 
-Re-exported from [`parrot_tools.codeinterpreter.internals.calculate_code_hash`](ref:parrot_tools.codeinterpreter.internals).
+Re-exported from [`parrot_tools.codeinterpreter.internals.calculate_code_hash`](API-Reference-parrot_tools.codeinterpreter.internals).
 
 ## Alias `create_executor`
 
-Re-exported from [`parrot_tools.codeinterpreter.executor.create_executor`](ref:parrot_tools.codeinterpreter.executor).
+Re-exported from [`parrot_tools.codeinterpreter.executor.create_executor`](API-Reference-parrot_tools.codeinterpreter.executor).

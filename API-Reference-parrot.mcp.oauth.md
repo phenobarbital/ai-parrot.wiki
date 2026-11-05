@@ -1,6 +1,6 @@
 # parrot.mcp.oauth
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/mcp/oauth.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/mcp/oauth.py)
 
 ## Class `InMemoryTokenStore`
 
@@ -196,12 +196,12 @@ unavailability — both are logged at warning level without raising.
 
 ## Alias `delete_vault_credential`
 
-Re-exported from [`parrot.security.vault_utils.delete_vault_credential`](ref:parrot.security.vault_utils).
+Re-exported from [`parrot.security.vault_utils.delete_vault_credential`](API-Reference-parrot.security.vault_utils).
 
 ## Alias `retrieve_vault_credential`
 
-Re-exported from [`parrot.security.vault_utils.retrieve_vault_credential`](ref:parrot.security.vault_utils).
+Re-exported from [`parrot.security.vault_utils.retrieve_vault_credential`](API-Reference-parrot.security.vault_utils).
 
 ## Alias `store_vault_credential`
 
-Re-exported from [`parrot.security.vault_utils.store_vault_credential`](ref:parrot.security.vault_utils).
+Re-exported from [`parrot.security.vault_utils.store_vault_credential`](API-Reference-parrot.security.vault_utils).

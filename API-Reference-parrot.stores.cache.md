@@ -1,10 +1,10 @@
 # parrot.stores.cache
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/stores/cache.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/stores/cache.py)
 
 ## Alias `REDIS_HISTORY_URL`
 
-Re-exported from [`parrot.conf.REDIS_HISTORY_URL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.REDIS_HISTORY_URL`](API-Reference-parrot.conf).
 
 ## Class `SemanticVectorCache`
 

@@ -1,6 +1,6 @@
 # parrot.bots.database.toolkits.documentdb
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/database/toolkits/documentdb.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/database/toolkits/documentdb.py)
 
 DocumentDBToolkit — MongoDB Query Language (MQL) support.
 
@@ -9,7 +9,7 @@ uses its own query language, not SQL.
 
 ## Alias `DatabaseToolkit`
 
-Re-exported from [`parrot.bots.database.toolkits.base.DatabaseToolkit`](ref:parrot.bots.database.toolkits.base).
+Re-exported from [`parrot.bots.database.toolkits.base.DatabaseToolkit`](API-Reference-parrot.bots.database.toolkits.base).
 
 ## Class `DocumentDBToolkit`
 
@@ -100,8 +100,8 @@ Returns: `str` — String describing the collection's field structure.
 
 ## Alias `QueryExecutionResponse`
 
-Re-exported from [`parrot.bots.database.models.QueryExecutionResponse`](ref:parrot.bots.database.models).
+Re-exported from [`parrot.bots.database.models.QueryExecutionResponse`](API-Reference-parrot.bots.database.models).
 
 ## Alias `TableMetadata`
 
-Re-exported from [`parrot.bots.database.models.TableMetadata`](ref:parrot.bots.database.models).
+Re-exported from [`parrot.bots.database.models.TableMetadata`](API-Reference-parrot.bots.database.models).

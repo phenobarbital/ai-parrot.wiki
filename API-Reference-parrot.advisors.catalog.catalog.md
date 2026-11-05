@@ -1,6 +1,6 @@
 # parrot.advisors.catalog.catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-advisors/src/parrot/advisors/catalog/catalog.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-advisors/src/parrot/advisors/catalog/catalog.py)
 
 ProductCatalog - Abstraction over PgVectorStore for product management.
 
@@ -12,11 +12,11 @@ Provides:
 
 ## Alias `FeatureType`
 
-Re-exported from [`parrot.advisors.models.FeatureType`](ref:parrot.advisors.models).
+Re-exported from [`parrot.advisors.models.FeatureType`](API-Reference-parrot.advisors.models).
 
 ## Alias `PgVectorStore`
 
-Re-exported from [`parrot.stores.postgres.PgVectorStore`](ref:parrot.stores.postgres).
+Re-exported from [`parrot.stores.postgres.PgVectorStore`](API-Reference-parrot.stores.postgres).
 
 ## Class `ProductCatalog`
 
@@ -162,11 +162,11 @@ Close database connections.
 
 ## Alias `ProductDimensions`
 
-Re-exported from [`parrot.advisors.models.ProductDimensions`](ref:parrot.advisors.models).
+Re-exported from [`parrot.advisors.models.ProductDimensions`](API-Reference-parrot.advisors.models).
 
 ## Alias `ProductFeature`
 
-Re-exported from [`parrot.advisors.models.ProductFeature`](ref:parrot.advisors.models).
+Re-exported from [`parrot.advisors.models.ProductFeature`](API-Reference-parrot.advisors.models).
 
 ## Class `ProductSearchResult`
 
@@ -188,8 +188,8 @@ Fields:
 
 ## Alias `ProductSpec`
 
-Re-exported from [`parrot.advisors.models.ProductSpec`](ref:parrot.advisors.models).
+Re-exported from [`parrot.advisors.models.ProductSpec`](API-Reference-parrot.advisors.models).
 
 ## Alias `SearchResult`
 
-Re-exported from [`parrot.models.stores.SearchResult`](ref:parrot.models.stores).
+Re-exported from [`parrot.models.stores.SearchResult`](API-Reference-parrot.models.stores).

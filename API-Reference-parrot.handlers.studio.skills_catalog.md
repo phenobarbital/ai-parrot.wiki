@@ -1,6 +1,6 @@
 # parrot.handlers.studio.skills_catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/skills_catalog/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/skills_catalog/__init__.py)
 
 Shared skills catalog — org-wide, category-ordered, owner-filterable
 (FEAT-467 TASK-2515).
@@ -24,19 +24,19 @@ Shared code reads ``_get_shared_skill_registry`` / ``create_skill_registry`` /
 
 ## Alias `AGENTS_DIR`
 
-Re-exported from [`parrot.conf.AGENTS_DIR`](ref:parrot.conf).
+Re-exported from [`parrot.conf.AGENTS_DIR`](API-Reference-parrot.conf).
 
 ## Alias `DEFAULT_ORG_ID`
 
-Re-exported from [`parrot.handlers.studio.skills_catalog._helpers.DEFAULT_ORG_ID`](ref:parrot.handlers.studio.skills_catalog._helpers).
+Re-exported from [`parrot.handlers.studio.skills_catalog._helpers.DEFAULT_ORG_ID`](API-Reference-parrot.handlers.studio.skills_catalog._helpers).
 
 ## Alias `SHARED_NAMESPACE_SUFFIX`
 
-Re-exported from [`parrot.handlers.studio.skills_catalog._helpers.SHARED_NAMESPACE_SUFFIX`](ref:parrot.handlers.studio.skills_catalog._helpers).
+Re-exported from [`parrot.handlers.studio.skills_catalog._helpers.SHARED_NAMESPACE_SUFFIX`](API-Reference-parrot.handlers.studio.skills_catalog._helpers).
 
 ## Alias `SkillsCatalogGlue`
 
-Re-exported from [`parrot.handlers.studio.skills_catalog._glue.SkillsCatalogGlue`](ref:parrot.handlers.studio.skills_catalog._glue).
+Re-exported from [`parrot.handlers.studio.skills_catalog._glue.SkillsCatalogGlue`](API-Reference-parrot.handlers.studio.skills_catalog._glue).
 
 ## Class `StudioSkillVisibilityHandler`
 
@@ -115,20 +115,20 @@ Resync the derived index (database mode: rebuilt from Postgres).
 
 ## Alias `create_skill_registry`
 
-Re-exported from [`parrot.skills.store.create_skill_registry`](ref:parrot.skills.store).
+Re-exported from [`parrot.skills.store.create_skill_registry`](API-Reference-parrot.skills.store).
 
 ## Alias `index_published_skill`
 
-Re-exported from [`parrot.handlers.studio.skills_catalog._helpers.index_published_skill`](ref:parrot.handlers.studio.skills_catalog._helpers).
+Re-exported from [`parrot.handlers.studio.skills_catalog._helpers.index_published_skill`](API-Reference-parrot.handlers.studio.skills_catalog._helpers).
 
 ## Alias `logger`
 
-Re-exported from [`parrot.handlers.studio.skills_catalog._helpers.logger`](ref:parrot.handlers.studio.skills_catalog._helpers).
+Re-exported from [`parrot.handlers.studio.skills_catalog._helpers.logger`](API-Reference-parrot.handlers.studio.skills_catalog._helpers).
 
 ## Alias `org_id_from_session`
 
-Re-exported from [`parrot.handlers.studio.skills_catalog._helpers.org_id_from_session`](ref:parrot.handlers.studio.skills_catalog._helpers).
+Re-exported from [`parrot.handlers.studio.skills_catalog._helpers.org_id_from_session`](API-Reference-parrot.handlers.studio.skills_catalog._helpers).
 
 ## Alias `reconcile_skills_catalog`
 
-Re-exported from [`parrot.handlers.studio.skills_catalog._helpers.reconcile_skills_catalog`](ref:parrot.handlers.studio.skills_catalog._helpers).
+Re-exported from [`parrot.handlers.studio.skills_catalog._helpers.reconcile_skills_catalog`](API-Reference-parrot.handlers.studio.skills_catalog._helpers).

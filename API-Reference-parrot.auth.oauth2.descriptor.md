@@ -1,6 +1,6 @@
 # parrot.auth.oauth2.descriptor
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/auth/oauth2/descriptor.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/oauth2/descriptor.py)
 
 Typed OAuth2 provider descriptors (FEAT-773 M3, S10).
 
@@ -9,19 +9,19 @@ Client credentials never live in a descriptor — they come from navconfig ``OAU
 
 ## Alias `AbstractOAuth2Manager`
 
-Re-exported from [`parrot.auth.oauth2_base.AbstractOAuth2Manager`](ref:parrot.auth.oauth2_base).
+Re-exported from [`parrot.auth.oauth2_base.AbstractOAuth2Manager`](API-Reference-parrot.auth.oauth2_base).
 
 ## Alias `AbstractOAuth2TokenSet`
 
-Re-exported from [`parrot.auth.oauth2_base.AbstractOAuth2TokenSet`](ref:parrot.auth.oauth2_base).
+Re-exported from [`parrot.auth.oauth2_base.AbstractOAuth2TokenSet`](API-Reference-parrot.auth.oauth2_base).
 
 ## Alias `ConnectionEventPublisher`
 
-Re-exported from [`parrot.auth.oauth2.events.ConnectionEventPublisher`](ref:parrot.auth.oauth2.events).
+Re-exported from [`parrot.auth.oauth2.events.ConnectionEventPublisher`](API-Reference-parrot.auth.oauth2.events).
 
 ## Alias `CredentialStore`
 
-Re-exported from [`parrot.auth.oauth2_base.CredentialStore`](ref:parrot.auth.oauth2_base).
+Re-exported from [`parrot.auth.oauth2_base.CredentialStore`](API-Reference-parrot.auth.oauth2_base).
 
 ## Class `DescriptorOAuth2Provider`
 
@@ -53,11 +53,11 @@ Returns: `Any`
 
 ## Alias `DeviceAuthorization`
 
-Re-exported from [`parrot.auth.oauth2.device_code.DeviceAuthorization`](ref:parrot.auth.oauth2.device_code).
+Re-exported from [`parrot.auth.oauth2.device_code.DeviceAuthorization`](API-Reference-parrot.auth.oauth2.device_code).
 
 ## Alias `DeviceCodeError`
 
-Re-exported from [`parrot.auth.oauth2.device_code.DeviceCodeError`](ref:parrot.auth.oauth2.device_code).
+Re-exported from [`parrot.auth.oauth2.device_code.DeviceCodeError`](API-Reference-parrot.auth.oauth2.device_code).
 
 ## Class `IdentityProbe`
 
@@ -72,11 +72,11 @@ Fields:
 
 ## Alias `InvalidGrantError`
 
-Re-exported from [`parrot.auth.oauth2_base.InvalidGrantError`](ref:parrot.auth.oauth2_base).
+Re-exported from [`parrot.auth.oauth2_base.InvalidGrantError`](API-Reference-parrot.auth.oauth2_base).
 
 ## Alias `OAuth2Provider`
 
-Re-exported from [`parrot.auth.oauth2.registry.OAuth2Provider`](ref:parrot.auth.oauth2.registry).
+Re-exported from [`parrot.auth.oauth2.registry.OAuth2Provider`](API-Reference-parrot.auth.oauth2.registry).
 
 ## Class `OAuth2ProviderDescriptor`
 
@@ -131,7 +131,7 @@ Returns: `PostExchangeHook`
 
 ## Alias `Principal`
 
-Re-exported from [`parrot.auth.principal.Principal`](ref:parrot.auth.principal).
+Re-exported from [`parrot.auth.principal.Principal`](API-Reference-parrot.auth.principal).
 
 ## Class `RefreshPolicy`
 
@@ -148,11 +148,11 @@ Fields:
 
 ## Alias `RefreshTransientError`
 
-Re-exported from [`parrot.auth.oauth2_base.RefreshTransientError`](ref:parrot.auth.oauth2_base).
+Re-exported from [`parrot.auth.oauth2_base.RefreshTransientError`](API-Reference-parrot.auth.oauth2_base).
 
 ## Alias `SLOW_DOWN_INCREMENT_S`
 
-Re-exported from [`parrot.auth.oauth2.device_code.SLOW_DOWN_INCREMENT_S`](ref:parrot.auth.oauth2.device_code).
+Re-exported from [`parrot.auth.oauth2.device_code.SLOW_DOWN_INCREMENT_S`](API-Reference-parrot.auth.oauth2.device_code).
 
 ## Class `StandardOAuth2Manager`
 
@@ -237,12 +237,12 @@ Returns: `List[DescriptorOAuth2Provider]`
 
 ## Alias `register_oauth2_provider`
 
-Re-exported from [`parrot.auth.oauth2.registry.register_oauth2_provider`](ref:parrot.auth.oauth2.registry).
+Re-exported from [`parrot.auth.oauth2.registry.register_oauth2_provider`](API-Reference-parrot.auth.oauth2.registry).
 
 ## Alias `request_device_authorization`
 
-Re-exported from [`parrot.auth.oauth2.device_code.request_device_authorization`](ref:parrot.auth.oauth2.device_code).
+Re-exported from [`parrot.auth.oauth2.device_code.request_device_authorization`](API-Reference-parrot.auth.oauth2.device_code).
 
 ## Alias `request_device_token`
 
-Re-exported from [`parrot.auth.oauth2.device_code.request_device_token`](ref:parrot.auth.oauth2.device_code).
+Re-exported from [`parrot.auth.oauth2.device_code.request_device_token`](API-Reference-parrot.auth.oauth2.device_code).

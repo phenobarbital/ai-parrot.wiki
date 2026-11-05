@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.sinks.csv_file
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/sinks/csv_file.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/sinks/csv_file.py)
 
 `CsvFileSink` — lock-free single-line append to a local CSV file.
 
@@ -20,7 +20,7 @@ Two decisions constrain this sink tightly (spec section 8, resolved):
 
 ## Alias `AbstractSubmissionSink`
 
-Re-exported from [`parrot_formdesigner.services.sinks.base.AbstractSubmissionSink`](ref:parrot_formdesigner.services.sinks.base).
+Re-exported from [`parrot_formdesigner.services.sinks.base.AbstractSubmissionSink`](API-Reference-parrot_formdesigner.services.sinks.base).
 
 ## Class `CsvFileSink`
 
@@ -90,28 +90,28 @@ Raises:
 
 ## Alias `CsvFileTarget`
 
-Re-exported from [`parrot_formdesigner.core.persistence.CsvFileTarget`](ref:parrot_formdesigner.core.persistence).
+Re-exported from [`parrot_formdesigner.core.persistence.CsvFileTarget`](API-Reference-parrot_formdesigner.core.persistence).
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSubmission`
 
-Re-exported from [`parrot_formdesigner.services.submissions.FormSubmission`](ref:parrot_formdesigner.services.submissions).
+Re-exported from [`parrot_formdesigner.services.submissions.FormSubmission`](API-Reference-parrot_formdesigner.services.submissions).
 
 ## Alias `SinkAliasRegistry`
 
-Re-exported from [`parrot_formdesigner.services.sink_aliases.SinkAliasRegistry`](ref:parrot_formdesigner.services.sink_aliases).
+Re-exported from [`parrot_formdesigner.services.sink_aliases.SinkAliasRegistry`](API-Reference-parrot_formdesigner.services.sink_aliases).
 
 ## Alias `SinkCapability`
 
-Re-exported from [`parrot_formdesigner.core.persistence.SinkCapability`](ref:parrot_formdesigner.core.persistence).
+Re-exported from [`parrot_formdesigner.core.persistence.SinkCapability`](API-Reference-parrot_formdesigner.core.persistence).
 
 ## Alias `SinkUnavailableError`
 
-Re-exported from [`parrot_formdesigner.services.sinks.base.SinkUnavailableError`](ref:parrot_formdesigner.services.sinks.base).
+Re-exported from [`parrot_formdesigner.services.sinks.base.SinkUnavailableError`](API-Reference-parrot_formdesigner.services.sinks.base).
 
 ## Alias `column_names_for`
 
-Re-exported from [`parrot_formdesigner.services.sinks.mapper.column_names_for`](ref:parrot_formdesigner.services.sinks.mapper).
+Re-exported from [`parrot_formdesigner.services.sinks.mapper.column_names_for`](API-Reference-parrot_formdesigner.services.sinks.mapper).

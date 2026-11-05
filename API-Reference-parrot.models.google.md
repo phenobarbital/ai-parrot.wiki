@@ -1,6 +1,6 @@
 # parrot.models.google
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/models/google.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/models/google.py)
 
 Google Related Models to be used in GenAI.
 

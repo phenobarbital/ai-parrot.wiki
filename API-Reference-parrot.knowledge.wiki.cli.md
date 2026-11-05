@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/cli.py)
 
 ``wikitoolkit`` — machine-first CLI over the LLM Wiki retrieval plane.
 
@@ -17,159 +17,159 @@ Exposed two ways:
 
 ## Alias `BaseWikiStore`
 
-Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `Charter`
 
-Re-exported from [`parrot.knowledge.wiki.charter.Charter`](ref:parrot.knowledge.wiki.charter).
+Re-exported from [`parrot.knowledge.wiki.charter.Charter`](API-Reference-parrot.knowledge.wiki.charter).
 
 ## Alias `ClaimHeldByOther`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.index.ClaimHeldByOther`](ref:parrot.knowledge.wiki.ledger.index).
+Re-exported from [`parrot.knowledge.wiki.ledger.index.ClaimHeldByOther`](API-Reference-parrot.knowledge.wiki.ledger.index).
 
 ## Alias `DEFAULT_BUDGET_TOKENS`
 
-Re-exported from [`parrot.knowledge.wiki.context.DEFAULT_BUDGET_TOKENS`](ref:parrot.knowledge.wiki.context).
+Re-exported from [`parrot.knowledge.wiki.context.DEFAULT_BUDGET_TOKENS`](API-Reference-parrot.knowledge.wiki.context).
 
 ## Alias `DocumentAcquirer`
 
-Re-exported from [`parrot.knowledge.wiki.documents.DocumentAcquirer`](ref:parrot.knowledge.wiki.documents).
+Re-exported from [`parrot.knowledge.wiki.documents.DocumentAcquirer`](API-Reference-parrot.knowledge.wiki.documents).
 
 ## Alias `DocumentAcquisitionError`
 
-Re-exported from [`parrot.knowledge.wiki.documents.DocumentAcquisitionError`](ref:parrot.knowledge.wiki.documents).
+Re-exported from [`parrot.knowledge.wiki.documents.DocumentAcquisitionError`](API-Reference-parrot.knowledge.wiki.documents).
 
 ## Alias `FederatedWikiStore`
 
-Re-exported from [`parrot.knowledge.wiki.federation.FederatedWikiStore`](ref:parrot.knowledge.wiki.federation).
+Re-exported from [`parrot.knowledge.wiki.federation.FederatedWikiStore`](API-Reference-parrot.knowledge.wiki.federation).
 
 ## Alias `FixPlan`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.fix_planner.FixPlan`](ref:parrot.knowledge.wiki.ledger.fix_planner).
+Re-exported from [`parrot.knowledge.wiki.ledger.fix_planner.FixPlan`](API-Reference-parrot.knowledge.wiki.ledger.fix_planner).
 
 ## Alias `InboxRuntime`
 
-Re-exported from [`parrot.knowledge.wiki.inbox.processor.InboxRuntime`](ref:parrot.knowledge.wiki.inbox.processor).
+Re-exported from [`parrot.knowledge.wiki.inbox.processor.InboxRuntime`](API-Reference-parrot.knowledge.wiki.inbox.processor).
 
 ## Alias `IntegrationError`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.integration.IntegrationError`](ref:parrot.knowledge.wiki.ledger.integration).
+Re-exported from [`parrot.knowledge.wiki.ledger.integration.IntegrationError`](API-Reference-parrot.knowledge.wiki.ledger.integration).
 
 ## Alias `IssueKind`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueKind`](ref:parrot.knowledge.wiki.ledger.events).
+Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueKind`](API-Reference-parrot.knowledge.wiki.ledger.events).
 
 ## Alias `IssueSeverity`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueSeverity`](ref:parrot.knowledge.wiki.ledger.events).
+Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueSeverity`](API-Reference-parrot.knowledge.wiki.ledger.events).
 
 ## Alias `IssueStatus`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueStatus`](ref:parrot.knowledge.wiki.ledger.events).
+Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueStatus`](API-Reference-parrot.knowledge.wiki.ledger.events).
 
 ## Alias `Lane`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.fix_planner.Lane`](ref:parrot.knowledge.wiki.ledger.fix_planner).
+Re-exported from [`parrot.knowledge.wiki.ledger.fix_planner.Lane`](API-Reference-parrot.knowledge.wiki.ledger.fix_planner).
 
 ## Alias `LazyAdrGroup`
 
-Re-exported from [`parrot.knowledge.wiki.lazy_commands.LazyAdrGroup`](ref:parrot.knowledge.wiki.lazy_commands).
+Re-exported from [`parrot.knowledge.wiki.lazy_commands.LazyAdrGroup`](API-Reference-parrot.knowledge.wiki.lazy_commands).
 
 ## Alias `LazyGroup`
 
-Re-exported from [`parrot.knowledge.wiki.lazy_commands.LazyGroup`](ref:parrot.knowledge.wiki.lazy_commands).
+Re-exported from [`parrot.knowledge.wiki.lazy_commands.LazyGroup`](API-Reference-parrot.knowledge.wiki.lazy_commands).
 
 ## Alias `LedgerDeliveryReport`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.outbox.LedgerDeliveryReport`](ref:parrot.knowledge.wiki.ledger.outbox).
+Re-exported from [`parrot.knowledge.wiki.ledger.outbox.LedgerDeliveryReport`](API-Reference-parrot.knowledge.wiki.ledger.outbox).
 
 ## Alias `LedgerIntegrator`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.integration.LedgerIntegrator`](ref:parrot.knowledge.wiki.ledger.integration).
+Re-exported from [`parrot.knowledge.wiki.ledger.integration.LedgerIntegrator`](API-Reference-parrot.knowledge.wiki.ledger.integration).
 
 ## Alias `LedgerOutbox`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.outbox.LedgerOutbox`](ref:parrot.knowledge.wiki.ledger.outbox).
+Re-exported from [`parrot.knowledge.wiki.ledger.outbox.LedgerOutbox`](API-Reference-parrot.knowledge.wiki.ledger.outbox).
 
 ## Alias `LedgerService`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.service.LedgerService`](ref:parrot.knowledge.wiki.ledger.service).
+Re-exported from [`parrot.knowledge.wiki.ledger.service.LedgerService`](API-Reference-parrot.knowledge.wiki.ledger.service).
 
 ## Alias `NamespaceSkip`
 
-Re-exported from [`parrot.knowledge.wiki.federation.NamespaceSkip`](ref:parrot.knowledge.wiki.federation).
+Re-exported from [`parrot.knowledge.wiki.federation.NamespaceSkip`](API-Reference-parrot.knowledge.wiki.federation).
 
 ## Alias `OutboxLockedError`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.outbox.OutboxLockedError`](ref:parrot.knowledge.wiki.ledger.outbox).
+Re-exported from [`parrot.knowledge.wiki.ledger.outbox.OutboxLockedError`](API-Reference-parrot.knowledge.wiki.ledger.outbox).
 
 ## Alias `PARROT_DIR`
 
-Re-exported from [`parrot.knowledge.wiki.project.PARROT_DIR`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.PARROT_DIR`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Attribute `REGISTRY_LOCK_WAIT_SECONDS`
 
 ## Alias `SHARED_LOG_REL_PATH`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.shared_log.SHARED_LOG_REL_PATH`](ref:parrot.knowledge.wiki.ledger.shared_log).
+Re-exported from [`parrot.knowledge.wiki.ledger.shared_log.SHARED_LOG_REL_PATH`](API-Reference-parrot.knowledge.wiki.ledger.shared_log).
 
 ## Alias `SQLiteWikiStore`
 
-Re-exported from [`parrot.knowledge.wiki.store.SQLiteWikiStore`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.SQLiteWikiStore`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `SchemaPlaneService`
 
-Re-exported from [`parrot.knowledge.wiki.schema.service.SchemaPlaneService`](ref:parrot.knowledge.wiki.schema.service).
+Re-exported from [`parrot.knowledge.wiki.schema.service.SchemaPlaneService`](API-Reference-parrot.knowledge.wiki.schema.service).
 
 ## Alias `SchemaSourceConfig`
 
-Re-exported from [`parrot.knowledge.wiki.schema.models.SchemaSourceConfig`](ref:parrot.knowledge.wiki.schema.models).
+Re-exported from [`parrot.knowledge.wiki.schema.models.SchemaSourceConfig`](API-Reference-parrot.knowledge.wiki.schema.models).
 
 ## Alias `SourceCollectionManager`
 
-Re-exported from [`parrot.knowledge.wiki.sources.SourceCollectionManager`](ref:parrot.knowledge.wiki.sources).
+Re-exported from [`parrot.knowledge.wiki.sources.SourceCollectionManager`](API-Reference-parrot.knowledge.wiki.sources).
 
 ## Alias `StrictLedgerReadError`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.outbox.StrictLedgerReadError`](ref:parrot.knowledge.wiki.ledger.outbox).
+Re-exported from [`parrot.knowledge.wiki.ledger.outbox.StrictLedgerReadError`](API-Reference-parrot.knowledge.wiki.ledger.outbox).
 
 ## Alias `SymbolKind`
 
-Re-exported from [`parrot.knowledge.wiki.symbols.SymbolKind`](ref:parrot.knowledge.wiki.symbols).
+Re-exported from [`parrot.knowledge.wiki.symbols.SymbolKind`](API-Reference-parrot.knowledge.wiki.symbols).
 
 ## Attribute `UPSERT_LOCK_WAIT_SECONDS`
 
 ## Alias `WikiConfigError`
 
-Re-exported from [`parrot.knowledge.wiki.project.WikiConfigError`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.WikiConfigError`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `WikiEffectiveConfig`
 
-Re-exported from [`parrot.knowledge.wiki.project.WikiEffectiveConfig`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.WikiEffectiveConfig`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `WikiNamespaceConfig`
 
-Re-exported from [`parrot.knowledge.wiki.project.WikiNamespaceConfig`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.WikiNamespaceConfig`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `WikiProjectConfig`
 
-Re-exported from [`parrot.knowledge.wiki.project.WikiProjectConfig`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.WikiProjectConfig`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `WikiRuntimeError`
 
-Re-exported from [`parrot.knowledge.wiki.runtime.WikiRuntimeError`](ref:parrot.knowledge.wiki.runtime).
+Re-exported from [`parrot.knowledge.wiki.runtime.WikiRuntimeError`](API-Reference-parrot.knowledge.wiki.runtime).
 
 ## Alias `WikiStoreBusy`
 
-Re-exported from [`parrot.knowledge.wiki.store.WikiStoreBusy`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.WikiStoreBusy`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `all_scanners`
 
-Re-exported from [`parrot.knowledge.wiki.languages.all_scanners`](ref:parrot.knowledge.wiki.languages).
+Re-exported from [`parrot.knowledge.wiki.languages.all_scanners`](API-Reference-parrot.knowledge.wiki.languages).
 
 ## Alias `astgrep`
 
-Re-exported from [`parrot.knowledge.wiki.languages.astgrep`](ref:parrot.knowledge.wiki.languages).
+Re-exported from [`parrot.knowledge.wiki.languages.astgrep`](API-Reference-parrot.knowledge.wiki.languages).
 
 ## Function `audit`
 
@@ -216,19 +216,19 @@ map, a wiki_stats.json build report, and a README.md entry point.
 
 ## Alias `build_ingest_runtime`
 
-Re-exported from [`parrot.knowledge.wiki.runtime.build_ingest_runtime`](ref:parrot.knowledge.wiki.runtime).
+Re-exported from [`parrot.knowledge.wiki.runtime.build_ingest_runtime`](API-Reference-parrot.knowledge.wiki.runtime).
 
 ## Alias `build_novelty_scorer`
 
-Re-exported from [`parrot.knowledge.wiki.runtime.build_novelty_scorer`](ref:parrot.knowledge.wiki.runtime).
+Re-exported from [`parrot.knowledge.wiki.runtime.build_novelty_scorer`](API-Reference-parrot.knowledge.wiki.runtime).
 
 ## Alias `build_triage_adapters`
 
-Re-exported from [`parrot.knowledge.wiki.runtime.build_triage_adapters`](ref:parrot.knowledge.wiki.runtime).
+Re-exported from [`parrot.knowledge.wiki.runtime.build_triage_adapters`](API-Reference-parrot.knowledge.wiki.runtime).
 
 ## Alias `changed_languages`
 
-Re-exported from [`parrot.knowledge.wiki.languages.fingerprint.changed_languages`](ref:parrot.knowledge.wiki.languages.fingerprint).
+Re-exported from [`parrot.knowledge.wiki.languages.fingerprint.changed_languages`](API-Reference-parrot.knowledge.wiki.languages.fingerprint).
 
 ## Function `claude_hook`
 
@@ -263,19 +263,19 @@ is token-budgeted for LLM-agent consumption.
 
 ## Alias `config_path`
 
-Re-exported from [`parrot.knowledge.wiki.project.config_path`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.config_path`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `create_wiki_store`
 
-Re-exported from [`parrot.knowledge.wiki.store.create_wiki_store`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.create_wiki_store`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `current_fingerprint`
 
-Re-exported from [`parrot.knowledge.wiki.languages.fingerprint.current_fingerprint`](ref:parrot.knowledge.wiki.languages.fingerprint).
+Re-exported from [`parrot.knowledge.wiki.languages.fingerprint.current_fingerprint`](API-Reference-parrot.knowledge.wiki.languages.fingerprint).
 
 ## Alias `derive_env_overlay`
 
-Re-exported from [`parrot.knowledge.wiki.project.derive_env_overlay`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.derive_env_overlay`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Function `export`
 
@@ -293,15 +293,15 @@ root index.md — the `--wiki` action of the /parrotwiki command.
 
 ## Alias `find_project_root`
 
-Re-exported from [`parrot.knowledge.wiki.project.find_project_root`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.find_project_root`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `find_shared_root`
 
-Re-exported from [`parrot.knowledge.wiki.project.find_shared_root`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.find_shared_root`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `global_registry_path`
 
-Re-exported from [`parrot.knowledge.wiki.project.global_registry_path`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.global_registry_path`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Function `ground`
 
@@ -437,19 +437,19 @@ Register the corpus once as a namespace (see the runbook):
 
 ## Alias `is_inside_wiki_bundle`
 
-Re-exported from [`parrot.knowledge.wiki.repo_scan.is_inside_wiki_bundle`](ref:parrot.knowledge.wiki.repo_scan).
+Re-exported from [`parrot.knowledge.wiki.repo_scan.is_inside_wiki_bundle`](API-Reference-parrot.knowledge.wiki.repo_scan).
 
 ## Alias `is_linked_worktree`
 
-Re-exported from [`parrot.knowledge.wiki.project.is_linked_worktree`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.is_linked_worktree`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `is_server_backend`
 
-Re-exported from [`parrot.knowledge.wiki.store.is_server_backend`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.is_server_backend`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `is_wiki_relevant`
 
-Re-exported from [`parrot.knowledge.wiki.repo_scan.is_wiki_relevant`](ref:parrot.knowledge.wiki.repo_scan).
+Re-exported from [`parrot.knowledge.wiki.repo_scan.is_wiki_relevant`](API-Reference-parrot.knowledge.wiki.repo_scan).
 
 ## Function `ledger`
 
@@ -786,19 +786,19 @@ Lint the wiki graph, export, memories and ADRs; --fix applies safe fixes.
 
 ## Alias `load_effective_config`
 
-Re-exported from [`parrot.knowledge.wiki.project.load_effective_config`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.load_effective_config`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `load_fingerprint`
 
-Re-exported from [`parrot.knowledge.wiki.languages.fingerprint.load_fingerprint`](ref:parrot.knowledge.wiki.languages.fingerprint).
+Re-exported from [`parrot.knowledge.wiki.languages.fingerprint.load_fingerprint`](API-Reference-parrot.knowledge.wiki.languages.fingerprint).
 
 ## Alias `load_global_registry`
 
-Re-exported from [`parrot.knowledge.wiki.project.load_global_registry`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.load_global_registry`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `load_project_config`
 
-Re-exported from [`parrot.knowledge.wiki.project.load_project_config`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.load_project_config`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Function `main`
 
@@ -834,11 +834,11 @@ List saved memories and agent-authored pages (newest first).
 
 ## Alias `merge_namespaces`
 
-Re-exported from [`parrot.knowledge.wiki.project.merge_namespaces`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.merge_namespaces`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `normalize_issue_id`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.service.normalize_issue_id`](ref:parrot.knowledge.wiki.ledger.service).
+Re-exported from [`parrot.knowledge.wiki.ledger.service.normalize_issue_id`](API-Reference-parrot.knowledge.wiki.ledger.service).
 
 ## Function `note`
 
@@ -916,11 +916,11 @@ Remove namespace NAME from this repo (or the global registry).
 
 ## Alias `open_namespace_store`
 
-Re-exported from [`parrot.knowledge.wiki.federation.open_namespace_store`](ref:parrot.knowledge.wiki.federation).
+Re-exported from [`parrot.knowledge.wiki.federation.open_namespace_store`](API-Reference-parrot.knowledge.wiki.federation).
 
 ## Alias `pack_results`
 
-Re-exported from [`parrot.knowledge.wiki.context.pack_results`](ref:parrot.knowledge.wiki.context).
+Re-exported from [`parrot.knowledge.wiki.context.pack_results`](API-Reference-parrot.knowledge.wiki.context).
 
 ## Function `page`
 
@@ -943,25 +943,25 @@ PAGE_ID may carry a namespace prefix (``other::file:a.py``); with
 
 ## Alias `parrot_home`
 
-Re-exported from [`parrot.knowledge.wiki.project.parrot_home`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.parrot_home`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `parse_sym_id`
 
-Re-exported from [`parrot.knowledge.wiki.symbols.parse_sym_id`](ref:parrot.knowledge.wiki.symbols).
+Re-exported from [`parrot.knowledge.wiki.symbols.parse_sym_id`](API-Reference-parrot.knowledge.wiki.symbols).
 
 ## Attribute `path_option`
 
 ## Alias `persistence_for_project`
 
-Re-exported from [`parrot.knowledge.wiki.runtime.persistence_for_project`](ref:parrot.knowledge.wiki.runtime).
+Re-exported from [`parrot.knowledge.wiki.runtime.persistence_for_project`](API-Reference-parrot.knowledge.wiki.runtime).
 
 ## Alias `plan_fix_batch`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.fix_planner.plan_fix_batch`](ref:parrot.knowledge.wiki.ledger.fix_planner).
+Re-exported from [`parrot.knowledge.wiki.ledger.fix_planner.plan_fix_batch`](API-Reference-parrot.knowledge.wiki.ledger.fix_planner).
 
 ## Alias `qualify_id`
 
-Re-exported from [`parrot.knowledge.wiki.context.qualify_id`](ref:parrot.knowledge.wiki.context).
+Re-exported from [`parrot.knowledge.wiki.context.qualify_id`](API-Reference-parrot.knowledge.wiki.context).
 
 ## Function `query`
 
@@ -1045,39 +1045,39 @@ audited commit.
 
 ## Alias `remote_cli`
 
-Re-exported from [`parrot.knowledge.wiki.remote_cli`](ref:parrot.knowledge.wiki).
+Re-exported from [`parrot.knowledge.wiki.remote_cli`](API-Reference-parrot.knowledge.wiki).
 
 ## Alias `resolve_entry_base`
 
-Re-exported from [`parrot.knowledge.wiki.project.resolve_entry_base`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.resolve_entry_base`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `resolve_namespaces`
 
-Re-exported from [`parrot.knowledge.wiki.federation.resolve_namespaces`](ref:parrot.knowledge.wiki.federation).
+Re-exported from [`parrot.knowledge.wiki.federation.resolve_namespaces`](API-Reference-parrot.knowledge.wiki.federation).
 
 ## Alias `resolve_sources`
 
-Re-exported from [`parrot.knowledge.wiki.documents.resolve_sources`](ref:parrot.knowledge.wiki.documents).
+Re-exported from [`parrot.knowledge.wiki.documents.resolve_sources`](API-Reference-parrot.knowledge.wiki.documents).
 
 ## Alias `save_env_overlay`
 
-Re-exported from [`parrot.knowledge.wiki.project.save_env_overlay`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.save_env_overlay`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `save_fingerprint`
 
-Re-exported from [`parrot.knowledge.wiki.languages.fingerprint.save_fingerprint`](ref:parrot.knowledge.wiki.languages.fingerprint).
+Re-exported from [`parrot.knowledge.wiki.languages.fingerprint.save_fingerprint`](API-Reference-parrot.knowledge.wiki.languages.fingerprint).
 
 ## Alias `save_global_registry`
 
-Re-exported from [`parrot.knowledge.wiki.project.save_global_registry`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.save_global_registry`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `save_project_config`
 
-Re-exported from [`parrot.knowledge.wiki.project.save_project_config`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.save_project_config`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `scan_repository`
 
-Re-exported from [`parrot.knowledge.wiki.repo_scan.scan_repository`](ref:parrot.knowledge.wiki.repo_scan).
+Re-exported from [`parrot.knowledge.wiki.repo_scan.scan_repository`](API-Reference-parrot.knowledge.wiki.repo_scan).
 
 ## Function `schema`
 
@@ -1180,15 +1180,15 @@ TLS and high availability. Requires `pip install 'ai-parrot[wikitoolkit-server]'
 
 ## Alias `shared_log_files`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.shared_log.shared_log_files`](ref:parrot.knowledge.wiki.ledger.shared_log).
+Re-exported from [`parrot.knowledge.wiki.ledger.shared_log.shared_log_files`](API-Reference-parrot.knowledge.wiki.ledger.shared_log).
 
 ## Alias `split_namespaced_id`
 
-Re-exported from [`parrot.knowledge.wiki.context.split_namespaced_id`](ref:parrot.knowledge.wiki.context).
+Re-exported from [`parrot.knowledge.wiki.context.split_namespaced_id`](API-Reference-parrot.knowledge.wiki.context).
 
 ## Alias `sqlite_policy_from_config`
 
-Re-exported from [`parrot.knowledge.wiki.project.sqlite_policy_from_config`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.sqlite_policy_from_config`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Function `status`
 
@@ -1204,7 +1204,7 @@ Show wiki plane statistics, namespaces, and source staleness.
 
 ## Alias `structural_enabled`
 
-Re-exported from [`parrot.knowledge.wiki.languages.render.structural_enabled`](ref:parrot.knowledge.wiki.languages.render).
+Re-exported from [`parrot.knowledge.wiki.languages.render.structural_enabled`](API-Reference-parrot.knowledge.wiki.languages.render).
 
 ## Function `symbols`
 
@@ -1330,7 +1330,7 @@ In remote mode the pages travel through ``wiki_sync_push`` and ``--env`` is igno
 
 ## Alias `truncate_to_tokens`
 
-Re-exported from [`parrot.knowledge.wiki.context.truncate_to_tokens`](ref:parrot.knowledge.wiki.context).
+Re-exported from [`parrot.knowledge.wiki.context.truncate_to_tokens`](API-Reference-parrot.knowledge.wiki.context).
 
 ## Function `upsert`
 
@@ -1372,7 +1372,7 @@ Render tokens and cost for one feature.
 
 ## Alias `validate_namespace_name`
 
-Re-exported from [`parrot.knowledge.wiki.project.validate_namespace_name`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.validate_namespace_name`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Function `wiki`
 
@@ -1391,8 +1391,8 @@ grepping raw files.
 
 ## Alias `wiki_backend_names`
 
-Re-exported from [`parrot.knowledge.wiki.store.wiki_backend_names`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.wiki_backend_names`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `wiki_write_lock`
 
-Re-exported from [`parrot.knowledge.wiki.project.wiki_write_lock`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.wiki_write_lock`](API-Reference-parrot.knowledge.wiki.project).

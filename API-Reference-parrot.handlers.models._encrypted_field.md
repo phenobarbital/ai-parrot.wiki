@@ -1,6 +1,6 @@
 # parrot.handlers.models._encrypted_field
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/models/_encrypted_field.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/models/_encrypted_field.py)
 
 Transparent authenticated encryption for postgres TEXT columns.
 
@@ -26,19 +26,19 @@ exposed then); those legacy blobs are converted by the offline migrator
 
 ## Alias `decrypt_credential`
 
-Re-exported from [`parrot.security.credentials_utils.decrypt_credential`](ref:parrot.security.credentials_utils).
+Re-exported from [`parrot.security.credentials_utils.decrypt_credential`](API-Reference-parrot.security.credentials_utils).
 
 ## Alias `encrypt_credential`
 
-Re-exported from [`parrot.security.credentials_utils.encrypt_credential`](ref:parrot.security.credentials_utils).
+Re-exported from [`parrot.security.credentials_utils.encrypt_credential`](API-Reference-parrot.security.credentials_utils).
 
 ## Alias `get_vault_keyring`
 
-Re-exported from [`parrot.security.vault_utils.get_vault_keyring`](ref:parrot.security.vault_utils).
+Re-exported from [`parrot.security.vault_utils.get_vault_keyring`](API-Reference-parrot.security.vault_utils).
 
 ## Alias `normalize_user_id`
 
-Re-exported from [`parrot.security.credentials_utils.normalize_user_id`](ref:parrot.security.credentials_utils).
+Re-exported from [`parrot.security.credentials_utils.normalize_user_id`](API-Reference-parrot.security.credentials_utils).
 
 ## Function `seal`
 

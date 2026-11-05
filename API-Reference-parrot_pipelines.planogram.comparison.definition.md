@@ -1,12 +1,12 @@
 # parrot_pipelines.planogram.comparison.definition
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/comparison/definition.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/comparison/definition.py)
 
 Slots definition: what a fixture is expected to hold, plus the rule bindings that target it.
 
 ## Alias `APPEARANCE_VALUES`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.APPEARANCE_VALUES`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.APPEARANCE_VALUES`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Attribute `AttributeValue`
 

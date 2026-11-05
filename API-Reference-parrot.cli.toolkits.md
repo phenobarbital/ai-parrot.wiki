@@ -1,6 +1,6 @@
 # parrot.cli.toolkits
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/cli/toolkits.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/cli/toolkits.py)
 
 `parrot toolkits` — install and manage local MCP toolkit servers (FEAT-570).
 
@@ -11,7 +11,7 @@ wikitoolkit is deliberately invisible here — it stays owned by `parrot claude 
 
 ## Alias `LinkedWorktreeError`
 
-Re-exported from [`parrot.launcher.LinkedWorktreeError`](ref:parrot.launcher).
+Re-exported from [`parrot.launcher.LinkedWorktreeError`](API-Reference-parrot.launcher).
 
 ## Function `disable`
 
@@ -58,7 +58,7 @@ Seed selected toolkits at the resolved target using the selected command form.
 
 ## Alias `install_root`
 
-Re-exported from [`parrot.launcher.install_root`](ref:parrot.launcher).
+Re-exported from [`parrot.launcher.install_root`](API-Reference-parrot.launcher).
 
 ## Function `list_`
 
@@ -72,7 +72,7 @@ Show every available toolkit with its state, hosts, drift and dependencies.
 
 ## Alias `require_primary_checkout`
 
-Re-exported from [`parrot.launcher.require_primary_checkout`](ref:parrot.launcher).
+Re-exported from [`parrot.launcher.require_primary_checkout`](API-Reference-parrot.launcher).
 
 ## Function `status`
 

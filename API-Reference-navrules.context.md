@@ -1,6 +1,6 @@
 # navrules.context
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/navrules/src/navrules/context.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/navrules/src/navrules/context.py)
 
 Evaluation context: the subject (user/employee) side of a rule evaluation.
 
@@ -10,7 +10,7 @@ Unifies the three duplicated context builders behind ``from_user()``.
 
 ## Alias `Environment`
 
-Re-exported from [`navrules.environment.Environment`](ref:navrules.environment).
+Re-exported from [`navrules.environment.Environment`](API-Reference-navrules.environment).
 
 ## Class `EvalContext`
 
@@ -117,8 +117,8 @@ Returns: `dict[str, Any]`
 
 ## Alias `FunctionRegistry`
 
-Re-exported from [`navrules.registry.FunctionRegistry`](ref:navrules.registry).
+Re-exported from [`navrules.registry.FunctionRegistry`](API-Reference-navrules.registry).
 
 ## Alias `default_registry`
 
-Re-exported from [`navrules.registry.default_registry`](ref:navrules.registry).
+Re-exported from [`navrules.registry.default_registry`](API-Reference-navrules.registry).

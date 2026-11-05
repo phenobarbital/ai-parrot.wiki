@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.thumbnail
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/thumbnail.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/thumbnail.py)
 
 Server-side thumbnail generation for image uploads (FEAT-460).
 
@@ -11,11 +11,11 @@ blocking the event loop.
 
 ## Alias `AbstractBlobStorage`
 
-Re-exported from [`parrot_formdesigner.services.blob_storage.AbstractBlobStorage`](ref:parrot_formdesigner.services.blob_storage).
+Re-exported from [`parrot_formdesigner.services.blob_storage.AbstractBlobStorage`](API-Reference-parrot_formdesigner.services.blob_storage).
 
 ## Alias `BlobMetadata`
 
-Re-exported from [`parrot_formdesigner.services.blob_storage.BlobMetadata`](ref:parrot_formdesigner.services.blob_storage).
+Re-exported from [`parrot_formdesigner.services.blob_storage.BlobMetadata`](API-Reference-parrot_formdesigner.services.blob_storage).
 
 ## Class `ThumbnailService`
 

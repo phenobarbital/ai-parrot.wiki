@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.baseline
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/baseline.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/baseline.py)
 
 Baseline-aware verdict: classify branch failures against origin/<base_branch> (FEAT-699, spec §3 M5).
 
@@ -13,7 +13,7 @@ The base ref cannot be checked out into a runnable tree.
 
 ## Alias `BaselineVerdict`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.BaselineVerdict`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.BaselineVerdict`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Function `classify_failures`
 
@@ -34,7 +34,7 @@ Returns: `tuple[BaselineVerdict, ...]`
 
 ## Alias `distribution_of`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.mirror.distribution_of`](ref:parrot.flows.dev_loop.test_scope.mirror).
+Re-exported from [`parrot.flows.dev_loop.test_scope.mirror.distribution_of`](API-Reference-parrot.flows.dev_loop.test_scope.mirror).
 
 ## Function `gate_failed`
 
@@ -52,7 +52,7 @@ Returns: `bool`
 
 ## Alias `parse_junit`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.report.parse_junit`](ref:parrot.flows.dev_loop.test_scope.report).
+Re-exported from [`parrot.flows.dev_loop.test_scope.report.parse_junit`](API-Reference-parrot.flows.dev_loop.test_scope.report).
 
 ## Function `prepare_baseline_checkout`
 

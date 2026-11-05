@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/toolkit.py)
 
 ``DevLoopToolkit`` — the dev loop as tools an agent can call.
 
@@ -39,7 +39,7 @@ after the plan.
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](ref:parrot.tools.toolkit).
+Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.tools.toolkit).
 
 ## Attribute `ApprovalMode`
 
@@ -64,7 +64,7 @@ Returns: `Dict[str, Any]` — The same mapping, enriched. Implementations must n
 
 ## Alias `DevLoopRunner`
 
-Re-exported from [`parrot.flows.dev_loop.runner.DevLoopRunner`](ref:parrot.flows.dev_loop.runner).
+Re-exported from [`parrot.flows.dev_loop.runner.DevLoopRunner`](API-Reference-parrot.flows.dev_loop.runner).
 
 ## Class `DevLoopToolkit`
 
@@ -217,6 +217,6 @@ Raises:
 
 ## Alias `WorkBrief`
 
-Re-exported from [`parrot.flows.dev_loop.models.WorkBrief`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.WorkBrief`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Attribute `logger`

@@ -1,6 +1,6 @@
 # parrot.bots.studio.tools.agents
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/studio/tools/agents.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/studio/tools/agents.py)
 
 YAML-agent factory tool (absorbs AgentFactory) and its database-mode path.
 
@@ -23,4 +23,4 @@ Returns: `dict` — The ``finalize_agent_registration`` result dict (``yaml_path
 
 ## Alias `tool`
 
-Re-exported from [`parrot.tools.tool`](ref:parrot.tools).
+Re-exported from [`parrot.tools.tool`](API-Reference-parrot.tools).

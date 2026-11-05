@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/store.py)
 
 WikiStore — single-file SQLite retrieval plane for the LLM Wiki.
 
@@ -906,7 +906,7 @@ Type: `float`
 
 ## Alias `SymbolRecord`
 
-Re-exported from [`parrot.knowledge.wiki.symbols.SymbolRecord`](ref:parrot.knowledge.wiki.symbols).
+Re-exported from [`parrot.knowledge.wiki.symbols.SymbolRecord`](API-Reference-parrot.knowledge.wiki.symbols).
 
 ## Attribute `WIKI_FTS_SQL`
 

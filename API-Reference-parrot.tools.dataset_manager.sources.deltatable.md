@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.sources.deltatable
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/deltatable.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/deltatable.py)
 
 DeltaTableSource — DataSource subclass for Delta Lake tables.
 
@@ -22,7 +22,7 @@ an existing Parquet file.
 
 ## Alias `DataSource`
 
-Re-exported from [`parrot.tools.dataset_manager.sources.base.DataSource`](ref:parrot.tools.dataset_manager.sources.base).
+Re-exported from [`parrot.tools.dataset_manager.sources.base.DataSource`](API-Reference-parrot.tools.dataset_manager.sources.base).
 
 ## Class `DeltaTableSource`
 
@@ -123,6 +123,6 @@ Raises:
 
 ## Alias `lazy_import`
 
-Re-exported from [`parrot._imports.lazy_import`](ref:parrot._imports).
+Re-exported from [`parrot._imports.lazy_import`](API-Reference-parrot._imports).
 
 ## Attribute `logger`

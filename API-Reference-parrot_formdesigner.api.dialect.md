@@ -1,6 +1,6 @@
 # parrot_formdesigner.api.dialect
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/api/dialect.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/api/dialect.py)
 
 Dialect negotiation for the form contract endpoints (FEAT-650, spec §3 M2).
 
@@ -24,31 +24,31 @@ A negotiation failure with an HTTP status and JSON payload.
 
 ## Alias `FieldOption`
 
-Re-exported from [`parrot_formdesigner.core.options.FieldOption`](ref:parrot_formdesigner.core.options).
+Re-exported from [`parrot_formdesigner.core.options.FieldOption`](API-Reference-parrot_formdesigner.core.options).
 
 ## Alias `FormDialect`
 
-Re-exported from [`parrot_formdesigner.core.FormDialect`](ref:parrot_formdesigner.core).
+Re-exported from [`parrot_formdesigner.core.FormDialect`](API-Reference-parrot_formdesigner.core).
 
 ## Alias `FormField`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormField`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormField`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSubsection`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSubsection`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSubsection`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `RenderedForm`
 
-Re-exported from [`parrot_formdesigner.core.schema.RenderedForm`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.RenderedForm`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `get_renderer`
 
-Re-exported from [`parrot_formdesigner.api.render.get_renderer`](ref:parrot_formdesigner.api.render).
+Re-exported from [`parrot_formdesigner.api.render.get_renderer`](API-Reference-parrot_formdesigner.api.render).
 
 ## Attribute `logger`
 
@@ -106,4 +106,4 @@ Raises:
 
 ## Alias `supported_formats`
 
-Re-exported from [`parrot_formdesigner.api.render.supported_formats`](ref:parrot_formdesigner.api.render).
+Re-exported from [`parrot_formdesigner.api.render.supported_formats`](API-Reference-parrot_formdesigner.api.render).

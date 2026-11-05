@@ -1,6 +1,6 @@
 # parrot_loaders.ocr.tesseract
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-loaders/src/parrot_loaders/ocr/tesseract.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-loaders/src/parrot_loaders/ocr/tesseract.py)
 
 Tesseract OCR backend for parrot_loaders.
 
@@ -9,7 +9,7 @@ Words are grouped into paragraph-level blocks for structured output.
 
 ## Alias `OCRBlock`
 
-Re-exported from [`parrot_loaders.ocr.models.OCRBlock`](ref:parrot_loaders.ocr.models).
+Re-exported from [`parrot_loaders.ocr.models.OCRBlock`](API-Reference-parrot_loaders.ocr.models).
 
 ## Class `TesseractBackend`
 

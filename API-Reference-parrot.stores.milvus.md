@@ -1,6 +1,6 @@
 # parrot.stores.milvus
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-embeddings/src/parrot/stores/milvus.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-embeddings/src/parrot/stores/milvus.py)
 
 MilvusStore: Vector Store implementation using Milvus.
 
@@ -13,69 +13,69 @@ Provides vector similarity search with:
 
 ## Alias `AbstractStore`
 
-Re-exported from [`parrot.stores.abstract.AbstractStore`](ref:parrot.stores.abstract).
+Re-exported from [`parrot.stores.abstract.AbstractStore`](API-Reference-parrot.stores.abstract).
 
 ## Alias `DistanceStrategy`
 
-Re-exported from [`parrot.stores.models.DistanceStrategy`](ref:parrot.stores.models).
+Re-exported from [`parrot.stores.models.DistanceStrategy`](API-Reference-parrot.stores.models).
 
 ## Alias `Document`
 
-Re-exported from [`parrot.stores.models.Document`](ref:parrot.stores.models).
+Re-exported from [`parrot.stores.models.Document`](API-Reference-parrot.stores.models).
 
 ## Attribute `MILVUS_AVAILABLE`
 
 ## Alias `MILVUS_CA_CERT`
 
-Re-exported from [`parrot.conf.MILVUS_CA_CERT`](ref:parrot.conf).
+Re-exported from [`parrot.conf.MILVUS_CA_CERT`](API-Reference-parrot.conf).
 
 ## Alias `MILVUS_HOST`
 
-Re-exported from [`parrot.conf.MILVUS_HOST`](ref:parrot.conf).
+Re-exported from [`parrot.conf.MILVUS_HOST`](API-Reference-parrot.conf).
 
 ## Alias `MILVUS_PASSWORD`
 
-Re-exported from [`parrot.conf.MILVUS_PASSWORD`](ref:parrot.conf).
+Re-exported from [`parrot.conf.MILVUS_PASSWORD`](API-Reference-parrot.conf).
 
 ## Alias `MILVUS_PORT`
 
-Re-exported from [`parrot.conf.MILVUS_PORT`](ref:parrot.conf).
+Re-exported from [`parrot.conf.MILVUS_PORT`](API-Reference-parrot.conf).
 
 ## Alias `MILVUS_PROTOCOL`
 
-Re-exported from [`parrot.conf.MILVUS_PROTOCOL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.MILVUS_PROTOCOL`](API-Reference-parrot.conf).
 
 ## Alias `MILVUS_SECURE`
 
-Re-exported from [`parrot.conf.MILVUS_SECURE`](ref:parrot.conf).
+Re-exported from [`parrot.conf.MILVUS_SECURE`](API-Reference-parrot.conf).
 
 ## Alias `MILVUS_SERVER_CERT`
 
-Re-exported from [`parrot.conf.MILVUS_SERVER_CERT`](ref:parrot.conf).
+Re-exported from [`parrot.conf.MILVUS_SERVER_CERT`](API-Reference-parrot.conf).
 
 ## Alias `MILVUS_SERVER_KEY`
 
-Re-exported from [`parrot.conf.MILVUS_SERVER_KEY`](ref:parrot.conf).
+Re-exported from [`parrot.conf.MILVUS_SERVER_KEY`](API-Reference-parrot.conf).
 
 ## Alias `MILVUS_SERVER_NAME`
 
-Re-exported from [`parrot.conf.MILVUS_SERVER_NAME`](ref:parrot.conf).
+Re-exported from [`parrot.conf.MILVUS_SERVER_NAME`](API-Reference-parrot.conf).
 
 ## Alias `MILVUS_TOKEN`
 
-Re-exported from [`parrot.conf.MILVUS_TOKEN`](ref:parrot.conf).
+Re-exported from [`parrot.conf.MILVUS_TOKEN`](API-Reference-parrot.conf).
 
 ## Alias `MILVUS_URL`
 
-Re-exported from [`parrot.conf.MILVUS_URL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.MILVUS_URL`](API-Reference-parrot.conf).
 
 ## Alias `MILVUS_USER`
 
-Re-exported from [`parrot.conf.MILVUS_USER`](ref:parrot.conf).
+Re-exported from [`parrot.conf.MILVUS_USER`](API-Reference-parrot.conf).
 
 ## Alias `MILVUS_USE_TLSv2`
 
-Re-exported from [`parrot.conf.MILVUS_USE_TLSv2`](ref:parrot.conf).
+Re-exported from [`parrot.conf.MILVUS_USE_TLSv2`](API-Reference-parrot.conf).
 
 ## Class `MilvusStore`
 
@@ -356,4 +356,4 @@ Returns: `List[SearchResult]` — List of ``SearchResult`` objects.
 
 ## Alias `SearchResult`
 
-Re-exported from [`parrot.stores.models.SearchResult`](ref:parrot.stores.models).
+Re-exported from [`parrot.stores.models.SearchResult`](API-Reference-parrot.stores.models).

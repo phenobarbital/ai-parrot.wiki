@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.validators
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/validators.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/ontology/validators.py)
 
 AQL security validation for LLM-generated queries.
 
@@ -9,11 +9,11 @@ depth-limited, and does not access system collections or execute JavaScript.
 
 ## Alias `AQLValidationError`
 
-Re-exported from [`parrot.knowledge.ontology.exceptions.AQLValidationError`](ref:parrot.knowledge.ontology.exceptions).
+Re-exported from [`parrot.knowledge.ontology.exceptions.AQLValidationError`](API-Reference-parrot.knowledge.ontology.exceptions).
 
 ## Alias `QueryValidationError`
 
-Re-exported from [`parrot.knowledge.ontology.exceptions.QueryValidationError`](ref:parrot.knowledge.ontology.exceptions).
+Re-exported from [`parrot.knowledge.ontology.exceptions.QueryValidationError`](API-Reference-parrot.knowledge.ontology.exceptions).
 
 ## Function `register_query_validator`
 

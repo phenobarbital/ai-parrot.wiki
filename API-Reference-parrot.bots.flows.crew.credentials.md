@@ -1,6 +1,6 @@
 # parrot.bots.flows.crew.credentials
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/flows/crew/credentials.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/flows/crew/credentials.py)
 
 Default Google credential for handler-built AgentCrews.
 
@@ -40,7 +40,7 @@ Returns: `bool` — ``True`` when the key was injected, ``False`` otherwise.
 
 ## Alias `conf`
 
-Re-exported from [`parrot.conf`](ref:parrot).
+Re-exported from [`parrot.conf`](API-Reference-parrot).
 
 ## Function `get_crew_google_api_key`
 

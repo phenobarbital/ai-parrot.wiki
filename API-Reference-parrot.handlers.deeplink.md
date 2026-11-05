@@ -1,6 +1,6 @@
 # parrot.handlers.deeplink
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/deeplink.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/deeplink.py)
 
 A2UI deep-link web resume route (FEAT-273 Module 8, web channel; FEAT-469
 TASK-2574 routes the resume through ``A2UIRuntime.dispatch``).
@@ -23,11 +23,11 @@ expired" response (no payload echo, no stack trace). Registration is via
 
 ## Alias `A2UIRuntime`
 
-Re-exported from [`parrot.outputs.a2ui.runtime.dispatch.A2UIRuntime`](ref:parrot.outputs.a2ui.runtime.dispatch).
+Re-exported from [`parrot.outputs.a2ui.runtime.dispatch.A2UIRuntime`](API-Reference-parrot.outputs.a2ui.runtime.dispatch).
 
 ## Alias `DeepLinkExpiredError`
 
-Re-exported from [`parrot.outputs.a2ui.deeplink.DeepLinkExpiredError`](ref:parrot.outputs.a2ui.deeplink).
+Re-exported from [`parrot.outputs.a2ui.deeplink.DeepLinkExpiredError`](API-Reference-parrot.outputs.a2ui.deeplink).
 
 ## Class `DeepLinkResumeHandler`
 
@@ -94,13 +94,13 @@ Returns: `web.Response`
 
 ## Alias `DeepLinkService`
 
-Re-exported from [`parrot.outputs.a2ui.deeplink.DeepLinkService`](ref:parrot.outputs.a2ui.deeplink).
+Re-exported from [`parrot.outputs.a2ui.deeplink.DeepLinkService`](API-Reference-parrot.outputs.a2ui.deeplink).
 
 ## Attribute `ResumeInvoker`
 
 ## Alias `ResumePayload`
 
-Re-exported from [`parrot.outputs.a2ui.deeplink.ResumePayload`](ref:parrot.outputs.a2ui.deeplink).
+Re-exported from [`parrot.outputs.a2ui.deeplink.ResumePayload`](API-Reference-parrot.outputs.a2ui.deeplink).
 
 ## Attribute `RuntimeFactory`
 

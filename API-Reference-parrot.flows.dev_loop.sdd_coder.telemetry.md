@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.telemetry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/telemetry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/telemetry.py)
 
 Durable per-attempt token telemetry for sdd-coder (FEAT-554).
 
@@ -12,7 +12,7 @@ timings ONLY — never prompt text, tool arguments or exception messages
 
 ## Alias `AttemptRecord`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.AttemptRecord`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.AttemptRecord`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Class `AttemptUsageRow`
 
@@ -121,7 +121,7 @@ Fields:
 
 ## Alias `UsageRecord`
 
-Re-exported from [`parrot.observability.recorders.models.UsageRecord`](ref:parrot.observability.recorders.models).
+Re-exported from [`parrot.observability.recorders.models.UsageRecord`](API-Reference-parrot.observability.recorders.models).
 
 ## Function `build_attempt_row`
 

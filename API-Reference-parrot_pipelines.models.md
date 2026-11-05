@@ -1,10 +1,10 @@
 # parrot_pipelines.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/models.py)
 
 ## Alias `DetectionGridConfig`
 
-Re-exported from [`parrot_pipelines.planogram.grid.models.DetectionGridConfig`](ref:parrot_pipelines.planogram.grid.models).
+Re-exported from [`parrot_pipelines.planogram.grid.models.DetectionGridConfig`](API-Reference-parrot_pipelines.planogram.grid.models).
 
 ## Class `EndcapGeometry`
 

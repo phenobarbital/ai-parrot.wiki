@@ -1,6 +1,6 @@
 # parrot.handlers.models.users_bots
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/models/users_bots.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/models/users_bots.py)
 
 Database model for per-user defined bots (``navigator.users_bots``).
 
@@ -15,7 +15,7 @@ happens transparently at write time.
 
 ## Alias `PARROT_SCHEMA`
 
-Re-exported from [`parrot.conf.PARROT_SCHEMA`](ref:parrot.conf).
+Re-exported from [`parrot.conf.PARROT_SCHEMA`](API-Reference-parrot.conf).
 
 ## Class `UserBotModel`
 
@@ -119,8 +119,8 @@ Returns: `dict`
 
 ## Alias `seal`
 
-Re-exported from [`parrot.handlers.models._encrypted_field.seal`](ref:parrot.handlers.models._encrypted_field).
+Re-exported from [`parrot.handlers.models._encrypted_field.seal`](API-Reference-parrot.handlers.models._encrypted_field).
 
 ## Alias `unseal`
 
-Re-exported from [`parrot.handlers.models._encrypted_field.unseal`](ref:parrot.handlers.models._encrypted_field).
+Re-exported from [`parrot.handlers.models._encrypted_field.unseal`](API-Reference-parrot.handlers.models._encrypted_field).

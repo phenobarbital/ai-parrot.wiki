@@ -1,6 +1,6 @@
 # parrot.tools.working_memory.tests.test_answer_memory_bridge
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/working_memory/tests/test_answer_memory_bridge.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/working_memory/tests/test_answer_memory_bridge.py)
 
 Tests for the AnswerMemory bridge in WorkingMemoryToolkit.
 
@@ -14,15 +14,15 @@ Covers:
 
 ## Alias `AnswerMemory`
 
-Re-exported from [`parrot.memory.AnswerMemory`](ref:parrot.memory).
+Re-exported from [`parrot.memory.AnswerMemory`](API-Reference-parrot.memory).
 
 ## Alias `EntryType`
 
-Re-exported from [`parrot.tools.working_memory.EntryType`](ref:parrot.tools.working_memory).
+Re-exported from [`parrot.tools.working_memory.EntryType`](API-Reference-parrot.tools.working_memory).
 
 ## Alias `GenericEntry`
 
-Re-exported from [`parrot.tools.working_memory.GenericEntry`](ref:parrot.tools.working_memory).
+Re-exported from [`parrot.tools.working_memory.GenericEntry`](API-Reference-parrot.tools.working_memory).
 
 ## Class `TestAutoInjection`
 
@@ -171,6 +171,6 @@ save_interaction() tool method.
 
 ## Alias `WorkingMemoryToolkit`
 
-Re-exported from [`parrot.tools.working_memory.WorkingMemoryToolkit`](ref:parrot.tools.working_memory).
+Re-exported from [`parrot.tools.working_memory.WorkingMemoryToolkit`](API-Reference-parrot.tools.working_memory).
 
 ## Attribute `pytestmark`

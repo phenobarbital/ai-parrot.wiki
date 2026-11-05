@@ -1,12 +1,12 @@
 # parrot.eval.evaluators.composite
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/eval/evaluators/composite.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/eval/evaluators/composite.py)
 
 CompositeEvaluator — combine any registered metrics (FEAT-652, Module 2).
 
 ## Alias `AbstractEvaluator`
 
-Re-exported from [`parrot.eval.evaluators.base.AbstractEvaluator`](ref:parrot.eval.evaluators.base).
+Re-exported from [`parrot.eval.evaluators.base.AbstractEvaluator`](API-Reference-parrot.eval.evaluators.base).
 
 ## Class `CompositeEvaluator`
 
@@ -35,30 +35,30 @@ Returns: `EvalResult`
 
 ## Alias `EvalResult`
 
-Re-exported from [`parrot.eval.models.EvalResult`](ref:parrot.eval.models).
+Re-exported from [`parrot.eval.models.EvalResult`](API-Reference-parrot.eval.models).
 
 ## Alias `EvalTask`
 
-Re-exported from [`parrot.eval.models.EvalTask`](ref:parrot.eval.models).
+Re-exported from [`parrot.eval.models.EvalTask`](API-Reference-parrot.eval.models).
 
 ## Alias `Metric`
 
-Re-exported from [`parrot.eval.evaluators.base.Metric`](ref:parrot.eval.evaluators.base).
+Re-exported from [`parrot.eval.evaluators.base.Metric`](API-Reference-parrot.eval.evaluators.base).
 
 ## Alias `MetricScore`
 
-Re-exported from [`parrot.eval.models.MetricScore`](ref:parrot.eval.models).
+Re-exported from [`parrot.eval.models.MetricScore`](API-Reference-parrot.eval.models).
 
 ## Alias `Sandbox`
 
-Re-exported from [`parrot.eval.sandbox.base.Sandbox`](ref:parrot.eval.sandbox.base).
+Re-exported from [`parrot.eval.sandbox.base.Sandbox`](API-Reference-parrot.eval.sandbox.base).
 
 ## Alias `Trajectory`
 
-Re-exported from [`parrot.eval.models.Trajectory`](ref:parrot.eval.models).
+Re-exported from [`parrot.eval.models.Trajectory`](API-Reference-parrot.eval.models).
 
 ## Attribute `logger`
 
 ## Alias `register_evaluator`
 
-Re-exported from [`parrot.eval.registry.register_evaluator`](ref:parrot.eval.registry).
+Re-exported from [`parrot.eval.registry.register_evaluator`](API-Reference-parrot.eval.registry).

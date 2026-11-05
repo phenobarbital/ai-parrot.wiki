@@ -1,20 +1,20 @@
 # parrot.knowledge.wiki.standup.collectors.decisions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/standup/collectors/decisions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/standup/collectors/decisions.py)
 
 Collect decisions items without making missing sources fatal.
 
 ## Alias `BriefItem`
 
-Re-exported from [`parrot.knowledge.wiki.standup.models.BriefItem`](ref:parrot.knowledge.wiki.standup.models).
+Re-exported from [`parrot.knowledge.wiki.standup.models.BriefItem`](API-Reference-parrot.knowledge.wiki.standup.models).
 
 ## Alias `CollectContext`
 
-Re-exported from [`parrot.knowledge.wiki.standup.collectors.CollectContext`](ref:parrot.knowledge.wiki.standup.collectors).
+Re-exported from [`parrot.knowledge.wiki.standup.collectors.CollectContext`](API-Reference-parrot.knowledge.wiki.standup.collectors).
 
 ## Alias `DecisionRepository`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.repository.DecisionRepository`](ref:parrot.knowledge.wiki.decisions.repository).
+Re-exported from [`parrot.knowledge.wiki.decisions.repository.DecisionRepository`](API-Reference-parrot.knowledge.wiki.decisions.repository).
 
 ## Function `collect`
 

@@ -1,6 +1,6 @@
 # parrot_tools.code_toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/code_toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/code_toolkit.py)
 
 Code toolkit for spec-driven coding tasks.
 
@@ -10,7 +10,7 @@ lazy because the SDK is experimental and optional.
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot_tools.toolkit.AbstractToolkit`](ref:parrot_tools.toolkit).
+Re-exported from `parrot_tools.toolkit.AbstractToolkit`.
 
 ## Class `CodeToolkit`
 
@@ -284,4 +284,4 @@ Returns: `dict[str, Any]`
 
 ## Alias `tool_schema`
 
-Re-exported from [`parrot_tools.decorators.tool_schema`](ref:parrot_tools.decorators).
+Re-exported from `parrot_tools.decorators.tool_schema`.

@@ -1,6 +1,6 @@
 # parrot.tools.repl_worker.handle
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/repl_worker/handle.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/repl_worker/handle.py)
 
 Host-side handle to one per-session REPL worker process (FEAT-380 Module 3).
 
@@ -21,35 +21,35 @@ TASK-1942 (``WorkerPool``) — this module only owns ONE worker's lifecycle.
 
 ## Alias `ExecRequest`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.ExecRequest`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.ExecRequest`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `ExecResult`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.ExecResult`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.ExecResult`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `GetVarRequest`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.GetVarRequest`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.GetVarRequest`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `InjectDfRequest`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.InjectDfRequest`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.InjectDfRequest`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `ListNsRequest`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.ListNsRequest`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.ListNsRequest`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `ListNsResponse`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.ListNsResponse`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.ListNsResponse`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `MemoryVerdict`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.MemoryVerdict`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.MemoryVerdict`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `NamespaceLossError`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.NamespaceLossError`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.NamespaceLossError`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Class `NamespaceTimeoutError`
 
@@ -66,43 +66,43 @@ human-readable message (spec G3).
 
 ## Alias `PingRequest`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.PingRequest`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.PingRequest`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `PongResponse`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.PongResponse`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.PongResponse`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `ProcessObserver`
 
-Re-exported from [`parrot.tools.repl_worker.observer.ProcessObserver`](ref:parrot.tools.repl_worker.observer).
+Re-exported from [`parrot.tools.repl_worker.observer.ProcessObserver`](API-Reference-parrot.tools.repl_worker.observer).
 
 ## Alias `ReadyResponse`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.ReadyResponse`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.ReadyResponse`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `ResetRequest`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.ResetRequest`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.ResetRequest`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `SetVarRequest`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.SetVarRequest`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.SetVarRequest`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `SnapshotRequest`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.SnapshotRequest`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.SnapshotRequest`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `SnapshotResponse`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.SnapshotResponse`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.SnapshotResponse`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `TransportEnvelope`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.TransportEnvelope`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.TransportEnvelope`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `ValueResponse`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.ValueResponse`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.ValueResponse`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Class `WorkerBootstrapError`
 
@@ -118,7 +118,7 @@ observed cause and the tail of the worker's stderr.
 
 ## Alias `WorkerConfig`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.WorkerConfig`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.WorkerConfig`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Class `WorkerHandle`
 
@@ -334,15 +334,15 @@ correctness; the stream-close below is opportunistic cleanup.
 
 ## Alias `decode_snapshot`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.decode_snapshot`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.decode_snapshot`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `decode_value`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.decode_value`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.decode_value`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `encode_value`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.encode_value`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.encode_value`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Attribute `logger`
 
@@ -371,20 +371,20 @@ Returns: `str` — ``"state=... threads=... vmpeak=... wchan=... cpu=...s"`` or 
 
 ## Alias `read_frame`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.read_frame`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.read_frame`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `read_proc_cpu_seconds`
 
-Re-exported from [`parrot.tools.repl_worker.observer.read_proc_cpu_seconds`](ref:parrot.tools.repl_worker.observer).
+Re-exported from [`parrot.tools.repl_worker.observer.read_proc_cpu_seconds`](API-Reference-parrot.tools.repl_worker.observer).
 
 ## Alias `read_proc_status`
 
-Re-exported from [`parrot.tools.repl_worker.observer.read_proc_status`](ref:parrot.tools.repl_worker.observer).
+Re-exported from [`parrot.tools.repl_worker.observer.read_proc_status`](API-Reference-parrot.tools.repl_worker.observer).
 
 ## Alias `read_proc_wchan`
 
-Re-exported from [`parrot.tools.repl_worker.observer.read_proc_wchan`](ref:parrot.tools.repl_worker.observer).
+Re-exported from [`parrot.tools.repl_worker.observer.read_proc_wchan`](API-Reference-parrot.tools.repl_worker.observer).
 
 ## Alias `write_frame`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.write_frame`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.write_frame`](API-Reference-parrot.tools.repl_worker.protocol).

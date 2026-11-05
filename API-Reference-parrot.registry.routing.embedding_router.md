@@ -1,6 +1,6 @@
 # parrot.registry.routing.embedding_router
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/registry/routing/embedding_router.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/registry/routing/embedding_router.py)
 
 EmbeddingIntentRouter — deterministic, embedding-based output-mode router.
 
@@ -106,11 +106,11 @@ Returns: `RouteScore` — class:`RouteScore`. ``mode is None`` when the best sco
 
 ## Alias `OutputMode`
 
-Re-exported from [`parrot.models.outputs.OutputMode`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
 ## Alias `OutputShape`
 
-Re-exported from [`parrot.registry.routing.route_labels.OutputShape`](ref:parrot.registry.routing.route_labels).
+Re-exported from [`parrot.registry.routing.route_labels.OutputShape`](API-Reference-parrot.registry.routing.route_labels).
 
 ## Class `RouteScore`
 
@@ -129,4 +129,4 @@ Attributes:
 
 ## Alias `parse_route_label`
 
-Re-exported from [`parrot.registry.routing.route_labels.parse_route_label`](ref:parrot.registry.routing.route_labels).
+Re-exported from [`parrot.registry.routing.route_labels.parse_route_label`](API-Reference-parrot.registry.routing.route_labels).

@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.builder
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/graphindex/builder.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/graphindex/builder.py)
 
 Pipeline Builder — GraphIndexBuilder Orchestrator.
 
@@ -20,27 +20,27 @@ Entry points:
 
 ## Alias `BuildResult`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.BuildResult`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.BuildResult`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `CodeExtractor`
 
-Re-exported from [`parrot.knowledge.graphindex.extractors.code.CodeExtractor`](ref:parrot.knowledge.graphindex.extractors.code).
+Re-exported from [`parrot.knowledge.graphindex.extractors.code.CodeExtractor`](API-Reference-parrot.knowledge.graphindex.extractors.code).
 
 ## Alias `CommunitiesResult`
 
-Re-exported from [`parrot.knowledge.graphindex.communities.CommunitiesResult`](ref:parrot.knowledge.graphindex.communities).
+Re-exported from [`parrot.knowledge.graphindex.communities.CommunitiesResult`](API-Reference-parrot.knowledge.graphindex.communities).
 
 ## Alias `Embedder`
 
-Re-exported from [`parrot.knowledge.graphindex.protocols.Embedder`](ref:parrot.knowledge.graphindex.protocols).
+Re-exported from [`parrot.knowledge.graphindex.protocols.Embedder`](API-Reference-parrot.knowledge.graphindex.protocols).
 
 ## Alias `EmbeddingPersistence`
 
-Re-exported from [`parrot.knowledge.graphindex.protocols.EmbeddingPersistence`](ref:parrot.knowledge.graphindex.protocols).
+Re-exported from [`parrot.knowledge.graphindex.protocols.EmbeddingPersistence`](API-Reference-parrot.knowledge.graphindex.protocols).
 
 ## Alias `GraphAssembler`
 
-Re-exported from [`parrot.knowledge.graphindex.assemble.GraphAssembler`](ref:parrot.knowledge.graphindex.assemble).
+Re-exported from [`parrot.knowledge.graphindex.assemble.GraphAssembler`](API-Reference-parrot.knowledge.graphindex.assemble).
 
 ## Class `GraphIndexBuilder`
 
@@ -129,82 +129,82 @@ Raises:
 
 ## Alias `GraphPersistence`
 
-Re-exported from [`parrot.knowledge.graphindex.protocols.GraphPersistence`](ref:parrot.knowledge.graphindex.protocols).
+Re-exported from [`parrot.knowledge.graphindex.protocols.GraphPersistence`](API-Reference-parrot.knowledge.graphindex.protocols).
 
 ## Alias `IncrementalPersistence`
 
-Re-exported from [`parrot.knowledge.graphindex.protocols.IncrementalPersistence`](ref:parrot.knowledge.graphindex.protocols).
+Re-exported from [`parrot.knowledge.graphindex.protocols.IncrementalPersistence`](API-Reference-parrot.knowledge.graphindex.protocols).
 
 ## Alias `IngestResult`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.IngestResult`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.IngestResult`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `LoaderExtractor`
 
-Re-exported from [`parrot.knowledge.graphindex.extractors.loader.LoaderExtractor`](ref:parrot.knowledge.graphindex.extractors.loader).
+Re-exported from [`parrot.knowledge.graphindex.extractors.loader.LoaderExtractor`](API-Reference-parrot.knowledge.graphindex.extractors.loader).
 
 ## Alias `PLAIN_TEXT_EXTENSIONS`
 
-Re-exported from [`parrot.knowledge.graphindex.extractors.loader.PLAIN_TEXT_EXTENSIONS`](ref:parrot.knowledge.graphindex.extractors.loader).
+Re-exported from [`parrot.knowledge.graphindex.extractors.loader.PLAIN_TEXT_EXTENSIONS`](API-Reference-parrot.knowledge.graphindex.extractors.loader).
 
 ## Alias `PageIndexer`
 
-Re-exported from [`parrot.knowledge.graphindex.protocols.PageIndexer`](ref:parrot.knowledge.graphindex.protocols).
+Re-exported from [`parrot.knowledge.graphindex.protocols.PageIndexer`](API-Reference-parrot.knowledge.graphindex.protocols).
 
 ## Alias `PlainTextLoader`
 
-Re-exported from [`parrot.knowledge.graphindex.extractors.loader.PlainTextLoader`](ref:parrot.knowledge.graphindex.extractors.loader).
+Re-exported from [`parrot.knowledge.graphindex.extractors.loader.PlainTextLoader`](API-Reference-parrot.knowledge.graphindex.extractors.loader).
 
 ## Alias `Provenance`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.Provenance`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.Provenance`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `ResolutionConfig`
 
-Re-exported from [`parrot.knowledge.graphindex.resolve.ResolutionConfig`](ref:parrot.knowledge.graphindex.resolve).
+Re-exported from [`parrot.knowledge.graphindex.resolve.ResolutionConfig`](API-Reference-parrot.knowledge.graphindex.resolve).
 
 ## Alias `SignalRelevanceConfig`
 
-Re-exported from [`parrot.knowledge.graphindex.signals.SignalRelevanceConfig`](ref:parrot.knowledge.graphindex.signals).
+Re-exported from [`parrot.knowledge.graphindex.signals.SignalRelevanceConfig`](API-Reference-parrot.knowledge.graphindex.signals).
 
 ## Alias `SkillExtractor`
 
-Re-exported from [`parrot.knowledge.graphindex.extractors.skill.SkillExtractor`](ref:parrot.knowledge.graphindex.extractors.skill).
+Re-exported from [`parrot.knowledge.graphindex.extractors.skill.SkillExtractor`](API-Reference-parrot.knowledge.graphindex.extractors.skill).
 
 ## Alias `SourceConfig`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.SourceConfig`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.SourceConfig`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `TenantContext`
 
-Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `UniversalEdge`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.UniversalEdge`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.UniversalEdge`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `UniversalNode`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `compute_analytics`
 
-Re-exported from [`parrot.knowledge.graphindex.analytics.compute_analytics`](ref:parrot.knowledge.graphindex.analytics).
+Re-exported from [`parrot.knowledge.graphindex.analytics.compute_analytics`](API-Reference-parrot.knowledge.graphindex.analytics).
 
 ## Alias `compute_inter_community_graph`
 
-Re-exported from [`parrot.knowledge.graphindex.inter_community.compute_inter_community_graph`](ref:parrot.knowledge.graphindex.inter_community).
+Re-exported from [`parrot.knowledge.graphindex.inter_community.compute_inter_community_graph`](API-Reference-parrot.knowledge.graphindex.inter_community).
 
 ## Alias `detect_communities`
 
-Re-exported from [`parrot.knowledge.graphindex.communities.detect_communities`](ref:parrot.knowledge.graphindex.communities).
+Re-exported from [`parrot.knowledge.graphindex.communities.detect_communities`](API-Reference-parrot.knowledge.graphindex.communities).
 
 ## Alias `generate_report`
 
-Re-exported from [`parrot.knowledge.graphindex.analytics.generate_report`](ref:parrot.knowledge.graphindex.analytics).
+Re-exported from [`parrot.knowledge.graphindex.analytics.generate_report`](API-Reference-parrot.knowledge.graphindex.analytics).
 
 ## Attribute `logger`
 
 ## Alias `resolve_cross_domain`
 
-Re-exported from [`parrot.knowledge.graphindex.resolve.resolve_cross_domain`](ref:parrot.knowledge.graphindex.resolve).
+Re-exported from [`parrot.knowledge.graphindex.resolve.resolve_cross_domain`](API-Reference-parrot.knowledge.graphindex.resolve).

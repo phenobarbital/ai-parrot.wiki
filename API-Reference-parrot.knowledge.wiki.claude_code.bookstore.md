@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.claude_code.bookstore
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/claude_code/bookstore.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/claude_code/bookstore.py)
 
 Managed Bookstore MCP and skill installation for Claude Code.
 
@@ -11,7 +11,7 @@ skill-file convention (in place of Codex's TOML MCP table and
 
 ## Alias `BOOKSTORE_SKILL`
 
-Re-exported from [`parrot.knowledge.wiki.claude_code.bookstore_assets.BOOKSTORE_SKILL`](ref:parrot.knowledge.wiki.claude_code.bookstore_assets).
+Re-exported from [`parrot.knowledge.wiki.claude_code.bookstore_assets.BOOKSTORE_SKILL`](API-Reference-parrot.knowledge.wiki.claude_code.bookstore_assets).
 
 ## Attribute `BOOKSTORE_SKIPPED`
 
@@ -57,7 +57,7 @@ Returns: `dict`
 
 ## Alias `resolve_locations`
 
-Re-exported from [`parrot.knowledge.bookstore.config.resolve_locations`](ref:parrot.knowledge.bookstore.config).
+Re-exported from [`parrot.knowledge.bookstore.config.resolve_locations`](API-Reference-parrot.knowledge.bookstore.config).
 
 ## Function `uninstall_bookstore`
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.bookstore.relations
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/bookstore/relations.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/bookstore/relations.py)
 
 Deterministic (LLM-free) relation computation for the book graph.
 
@@ -13,63 +13,63 @@ and cross-scope routing (see ``Bookstore._write_deterministic``).
 
 ## Alias `BookCard`
 
-Re-exported from [`parrot.knowledge.bookstore.models.BookCard`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.BookCard`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Alias `BookCommunity`
 
-Re-exported from [`parrot.knowledge.bookstore.models.BookCommunity`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.BookCommunity`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Alias `BookRelation`
 
-Re-exported from [`parrot.knowledge.bookstore.models.BookRelation`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.BookRelation`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Alias `CommunitiesResult`
 
-Re-exported from [`parrot.knowledge.graphindex.communities.CommunitiesResult`](ref:parrot.knowledge.graphindex.communities).
+Re-exported from [`parrot.knowledge.graphindex.communities.CommunitiesResult`](API-Reference-parrot.knowledge.graphindex.communities).
 
 ## Alias `Community`
 
-Re-exported from [`parrot.knowledge.graphindex.communities.Community`](ref:parrot.knowledge.graphindex.communities).
+Re-exported from [`parrot.knowledge.graphindex.communities.Community`](API-Reference-parrot.knowledge.graphindex.communities).
 
 ## Alias `CommunityLabelDraft`
 
-Re-exported from [`parrot.knowledge.bookstore.models.CommunityLabelDraft`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.CommunityLabelDraft`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Alias `EdgeKind`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.EdgeKind`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.EdgeKind`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `GraphAssembler`
 
-Re-exported from [`parrot.knowledge.graphindex.assemble.GraphAssembler`](ref:parrot.knowledge.graphindex.assemble).
+Re-exported from [`parrot.knowledge.graphindex.assemble.GraphAssembler`](API-Reference-parrot.knowledge.graphindex.assemble).
 
 ## Alias `InterCommunityGraph`
 
-Re-exported from [`parrot.knowledge.graphindex.inter_community.InterCommunityGraph`](ref:parrot.knowledge.graphindex.inter_community).
+Re-exported from [`parrot.knowledge.graphindex.inter_community.InterCommunityGraph`](API-Reference-parrot.knowledge.graphindex.inter_community).
 
 ## Alias `NodeKind`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.NodeKind`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.NodeKind`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `Provenance`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.Provenance`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.Provenance`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `REL_WEIGHTS`
 
-Re-exported from [`parrot.knowledge.bookstore.models.REL_WEIGHTS`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.REL_WEIGHTS`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Alias `RelationDraft`
 
-Re-exported from [`parrot.knowledge.bookstore.models.RelationDraft`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.RelationDraft`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Alias `UniversalEdge`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.UniversalEdge`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.UniversalEdge`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `UniversalNode`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Function `build_book_graph`
 
@@ -133,11 +133,11 @@ Returns: `list[BookCommunity]` — class:`BookCommunity` per community in ``resu
 
 ## Alias `compute_inter_community_graph`
 
-Re-exported from [`parrot.knowledge.graphindex.inter_community.compute_inter_community_graph`](ref:parrot.knowledge.graphindex.inter_community).
+Re-exported from [`parrot.knowledge.graphindex.inter_community.compute_inter_community_graph`](API-Reference-parrot.knowledge.graphindex.inter_community).
 
 ## Alias `derive_community_label`
 
-Re-exported from [`parrot.knowledge.graphindex.communities.derive_community_label`](ref:parrot.knowledge.graphindex.communities).
+Re-exported from [`parrot.knowledge.graphindex.communities.derive_community_label`](API-Reference-parrot.knowledge.graphindex.communities).
 
 ## Function `detect_book_communities`
 
@@ -157,7 +157,7 @@ Returns: `tuple[CommunitiesResult, InterCommunityGraph, GraphAssembler]` — ``(
 
 ## Alias `detect_communities`
 
-Re-exported from [`parrot.knowledge.graphindex.communities.detect_communities`](ref:parrot.knowledge.graphindex.communities).
+Re-exported from [`parrot.knowledge.graphindex.communities.detect_communities`](API-Reference-parrot.knowledge.graphindex.communities).
 
 ## Function `deterministic_relations`
 
@@ -258,4 +258,4 @@ Returns: `list[BookRelation]` — ``origin="llm"`` edges directed from ``card`` 
 
 ## Alias `slugify`
 
-Re-exported from [`parrot.knowledge.bookstore.carding.slugify`](ref:parrot.knowledge.bookstore.carding).
+Re-exported from [`parrot.knowledge.bookstore.carding.slugify`](API-Reference-parrot.knowledge.bookstore.carding).

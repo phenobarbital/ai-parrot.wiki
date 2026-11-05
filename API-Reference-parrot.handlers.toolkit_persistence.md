@@ -1,6 +1,6 @@
 # parrot.handlers.toolkit_persistence
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/toolkit_persistence.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/toolkit_persistence.py)
 
 Per-user toolkit overrides (FEAT-593) — DocumentDB ``user_toolkit_configs``.
 
@@ -10,7 +10,7 @@ Type: `str`
 
 ## Alias `DocumentDb`
 
-Re-exported from [`parrot.interfaces.documentdb.DocumentDb`](ref:parrot.interfaces.documentdb).
+Re-exported from [`parrot.interfaces.documentdb.DocumentDb`](API-Reference-parrot.interfaces.documentdb).
 
 ## Class `ToolkitConfigService`
 

@@ -1,48 +1,48 @@
 # parrot_tools.hooba.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/hooba/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/hooba/toolkit.py)
 
 HoobaToolkit — drafts-only Hooba automation for AI-Parrot agents (FEAT-602 M6).
 
 ## Alias `BbvaImporter`
 
-Re-exported from [`parrot_tools.hooba.importer.BbvaImporter`](ref:parrot_tools.hooba.importer).
+Re-exported from [`parrot_tools.hooba.importer.BbvaImporter`](API-Reference-parrot_tools.hooba.importer).
 
 ## Alias `ContactDraft`
 
-Re-exported from [`parrot_tools.hooba.models.ContactDraft`](ref:parrot_tools.hooba.models).
+Re-exported from [`parrot_tools.hooba.models.ContactDraft`](API-Reference-parrot_tools.hooba.models).
 
 ## Alias `ContactMatch`
 
-Re-exported from [`parrot_tools.hooba.models.ContactMatch`](ref:parrot_tools.hooba.models).
+Re-exported from [`parrot_tools.hooba.models.ContactMatch`](API-Reference-parrot_tools.hooba.models).
 
 ## Alias `ContactReceipt`
 
-Re-exported from [`parrot_tools.hooba.models.ContactReceipt`](ref:parrot_tools.hooba.models).
+Re-exported from [`parrot_tools.hooba.models.ContactReceipt`](API-Reference-parrot_tools.hooba.models).
 
 ## Alias `DraftReceipt`
 
-Re-exported from [`parrot_tools.hooba.models.DraftReceipt`](ref:parrot_tools.hooba.models).
+Re-exported from [`parrot_tools.hooba.models.DraftReceipt`](API-Reference-parrot_tools.hooba.models).
 
 ## Alias `ExpenseDraftBatch`
 
-Re-exported from [`parrot_tools.hooba.models.ExpenseDraftBatch`](ref:parrot_tools.hooba.models).
+Re-exported from [`parrot_tools.hooba.models.ExpenseDraftBatch`](API-Reference-parrot_tools.hooba.models).
 
 ## Alias `HoobaLookupError`
 
-Re-exported from [`parrot_tools.hooba.models.HoobaLookupError`](ref:parrot_tools.hooba.models).
+Re-exported from [`parrot_tools.hooba.models.HoobaLookupError`](API-Reference-parrot_tools.hooba.models).
 
 ## Alias `HoobaOpenAPIToolkit`
 
-Re-exported from [`parrot_tools.hooba.openapi.HoobaOpenAPIToolkit`](ref:parrot_tools.hooba.openapi).
+Re-exported from [`parrot_tools.hooba.openapi.HoobaOpenAPIToolkit`](API-Reference-parrot_tools.hooba.openapi).
 
 ## Alias `HoobaSettings`
 
-Re-exported from [`parrot_tools.hooba.settings.HoobaSettings`](ref:parrot_tools.hooba.settings).
+Re-exported from [`parrot_tools.hooba.settings.HoobaSettings`](API-Reference-parrot_tools.hooba.settings).
 
 ## Alias `HoobaStateError`
 
-Re-exported from [`parrot_tools.hooba.models.HoobaStateError`](ref:parrot_tools.hooba.models).
+Re-exported from [`parrot_tools.hooba.models.HoobaStateError`](API-Reference-parrot_tools.hooba.models).
 
 ## Class `HoobaToolkit`
 
@@ -235,52 +235,52 @@ Returns: `dict` — ToolResult dict whose result is an ExpenseDraftBatch.
 
 ## Alias `HoobaWebAdapter`
 
-Re-exported from [`parrot_tools.hooba.web.HoobaWebAdapter`](ref:parrot_tools.hooba.web).
+Re-exported from [`parrot_tools.hooba.web.HoobaWebAdapter`](API-Reference-parrot_tools.hooba.web).
 
 ## Alias `InvoiceDraft`
 
-Re-exported from [`parrot_tools.hooba.models.InvoiceDraft`](ref:parrot_tools.hooba.models).
+Re-exported from [`parrot_tools.hooba.models.InvoiceDraft`](API-Reference-parrot_tools.hooba.models).
 
 ## Alias `OperationKind`
 
-Re-exported from [`parrot_tools.business_automation.models.OperationKind`](ref:parrot_tools.business_automation.models).
+Re-exported from [`parrot_tools.business_automation.models.OperationKind`](API-Reference-parrot_tools.business_automation.models).
 
 ## Alias `PurchaseInvoiceDraft`
 
-Re-exported from [`parrot_tools.hooba.models.PurchaseInvoiceDraft`](ref:parrot_tools.hooba.models).
+Re-exported from [`parrot_tools.hooba.models.PurchaseInvoiceDraft`](API-Reference-parrot_tools.hooba.models).
 
 ## Alias `RuleEngine`
 
-Re-exported from [`parrot_tools.hooba.rules.RuleEngine`](ref:parrot_tools.hooba.rules).
+Re-exported from [`parrot_tools.hooba.rules.RuleEngine`](API-Reference-parrot_tools.hooba.rules).
 
 ## Alias `bank_marker`
 
-Re-exported from [`parrot_tools.hooba.reconcile.bank_marker`](ref:parrot_tools.hooba.reconcile).
+Re-exported from [`parrot_tools.hooba.reconcile.bank_marker`](API-Reference-parrot_tools.hooba.reconcile).
 
 ## Alias `make_login_hook`
 
-Re-exported from [`parrot_tools.hooba.credentials.make_login_hook`](ref:parrot_tools.hooba.credentials).
+Re-exported from [`parrot_tools.hooba.credentials.make_login_hook`](API-Reference-parrot_tools.hooba.credentials).
 
 ## Alias `manifest_path_for`
 
-Re-exported from [`parrot_tools.hooba.bank.manifest_path_for`](ref:parrot_tools.hooba.bank).
+Re-exported from [`parrot_tools.hooba.bank.manifest_path_for`](API-Reference-parrot_tools.hooba.bank).
 
 ## Alias `match_charges`
 
-Re-exported from [`parrot_tools.hooba.reconcile.match_charges`](ref:parrot_tools.hooba.reconcile).
+Re-exported from [`parrot_tools.hooba.reconcile.match_charges`](API-Reference-parrot_tools.hooba.reconcile).
 
 ## Alias `parse_bbva_statement`
 
-Re-exported from [`parrot_tools.hooba.bank.parse_bbva_statement`](ref:parrot_tools.hooba.bank).
+Re-exported from [`parrot_tools.hooba.bank.parse_bbva_statement`](API-Reference-parrot_tools.hooba.bank).
 
 ## Alias `payment_method_urn`
 
-Re-exported from [`parrot_tools.hooba.reconcile.payment_method_urn`](ref:parrot_tools.hooba.reconcile).
+Re-exported from [`parrot_tools.hooba.reconcile.payment_method_urn`](API-Reference-parrot_tools.hooba.reconcile).
 
 ## Alias `reconcile`
 
-Re-exported from [`parrot_tools.hooba.bank.reconcile`](ref:parrot_tools.hooba.bank).
+Re-exported from [`parrot_tools.hooba.bank.reconcile`](API-Reference-parrot_tools.hooba.bank).
 
 ## Alias `register_hooba_provider`
 
-Re-exported from [`parrot_tools.hooba.credentials.register_hooba_provider`](ref:parrot_tools.hooba.credentials).
+Re-exported from [`parrot_tools.hooba.credentials.register_hooba_provider`](API-Reference-parrot_tools.hooba.credentials).

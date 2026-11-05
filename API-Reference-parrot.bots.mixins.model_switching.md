@@ -1,6 +1,6 @@
 # parrot.bots.mixins.model_switching
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/mixins/model_switching.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/mixins/model_switching.py)
 
 ModelSwitchingMixin — dual-LLM model switching for AbstractBot.
 
@@ -40,19 +40,19 @@ Limitations (v1): only non-streaming calls (``ask``) are switched;
 
 ## Alias `AbstractClient`
 
-Re-exported from [`parrot.clients.base.AbstractClient`](ref:parrot.clients.base).
+Re-exported from [`parrot.clients.base.AbstractClient`](API-Reference-parrot.clients.base).
 
 ## Alias `BudgetError`
 
-Re-exported from [`parrot.core.exceptions.BudgetError`](ref:parrot.core.exceptions).
+Re-exported from [`parrot.core.exceptions.BudgetError`](API-Reference-parrot.core.exceptions).
 
 ## Alias `CompletionUsage`
 
-Re-exported from [`parrot.models.basic.CompletionUsage`](ref:parrot.models.basic).
+Re-exported from [`parrot.models.basic.CompletionUsage`](API-Reference-parrot.models.basic).
 
 ## Alias `ConfigError`
 
-Re-exported from [`parrot.exceptions.ConfigError`](ref:parrot.exceptions).
+Re-exported from [`parrot.exceptions.ConfigError`](API-Reference-parrot.exceptions).
 
 ## Class `ModelSwitchMode`
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.languages.luau_guard
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/languages/luau_guard.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/languages/luau_guard.py)
 
 Measured Luau parse admission/cancellation/fallback guard (FEAT-532 TASK-2899).
 

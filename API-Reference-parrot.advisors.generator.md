@@ -1,6 +1,6 @@
 # parrot.advisors.generator
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-advisors/src/parrot/advisors/generator.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-advisors/src/parrot/advisors/generator.py)
 
 LLM-Powered Question Generator for Product Selection.
 
@@ -8,49 +8,49 @@ Analyzes a product catalog and generates optimal discriminant questions.
 
 ## Alias `AbstractClient`
 
-Re-exported from [`parrot.clients.base.AbstractClient`](ref:parrot.clients.base).
+Re-exported from [`parrot.clients.base.AbstractClient`](API-Reference-parrot.clients.base).
 
 ## Alias `AbstractStore`
 
-Re-exported from [`parrot.stores.abstract.AbstractStore`](ref:parrot.stores.abstract).
+Re-exported from [`parrot.stores.abstract.AbstractStore`](API-Reference-parrot.stores.abstract).
 
 ## Alias `AnswerOption`
 
-Re-exported from [`parrot.advisors.questions.AnswerOption`](ref:parrot.advisors.questions).
+Re-exported from [`parrot.advisors.questions.AnswerOption`](API-Reference-parrot.advisors.questions).
 
 ## Alias `AnswerType`
 
-Re-exported from [`parrot.advisors.questions.AnswerType`](ref:parrot.advisors.questions).
+Re-exported from [`parrot.advisors.questions.AnswerType`](API-Reference-parrot.advisors.questions).
 
 ## Alias `CatalogAnalysis`
 
-Re-exported from [`parrot.advisors.questions.CatalogAnalysis`](ref:parrot.advisors.questions).
+Re-exported from [`parrot.advisors.questions.CatalogAnalysis`](API-Reference-parrot.advisors.questions).
 
 ## Alias `DiscriminantQuestion`
 
-Re-exported from [`parrot.advisors.questions.DiscriminantQuestion`](ref:parrot.advisors.questions).
+Re-exported from [`parrot.advisors.questions.DiscriminantQuestion`](API-Reference-parrot.advisors.questions).
 
 ## Alias `FeatureAnalyzer`
 
-Re-exported from [`parrot.advisors.questions.FeatureAnalyzer`](ref:parrot.advisors.questions).
+Re-exported from [`parrot.advisors.questions.FeatureAnalyzer`](API-Reference-parrot.advisors.questions).
 
 ## Alias `GeneratedQuestion`
 
-Re-exported from [`parrot.advisors.questions.GeneratedQuestion`](ref:parrot.advisors.questions).
+Re-exported from [`parrot.advisors.questions.GeneratedQuestion`](API-Reference-parrot.advisors.questions).
 
 ## Alias `ProductSpec`
 
-Re-exported from [`parrot.advisors.models.ProductSpec`](ref:parrot.advisors.models).
+Re-exported from [`parrot.advisors.models.ProductSpec`](API-Reference-parrot.advisors.models).
 
 ## Attribute `QUESTION_GENERATION_PROMPT`
 
 ## Alias `QuestionCategory`
 
-Re-exported from [`parrot.advisors.questions.QuestionCategory`](ref:parrot.advisors.questions).
+Re-exported from [`parrot.advisors.questions.QuestionCategory`](API-Reference-parrot.advisors.questions).
 
 ## Alias `QuestionGenerationResponse`
 
-Re-exported from [`parrot.advisors.questions.QuestionGenerationResponse`](ref:parrot.advisors.questions).
+Re-exported from [`parrot.advisors.questions.QuestionGenerationResponse`](API-Reference-parrot.advisors.questions).
 
 ## Class `QuestionGenerator`
 
@@ -80,13 +80,13 @@ Returns: `QuestionSet` — QuestionSet with generated questions
 
 ## Alias `QuestionSet`
 
-Re-exported from [`parrot.advisors.questions.QuestionSet`](ref:parrot.advisors.questions).
+Re-exported from [`parrot.advisors.questions.QuestionSet`](API-Reference-parrot.advisors.questions).
 
 ## Attribute `SPACE_QUESTION_TEMPLATE`
 
 ## Alias `ValueMapping`
 
-Re-exported from [`parrot.advisors.questions.ValueMapping`](ref:parrot.advisors.questions).
+Re-exported from [`parrot.advisors.questions.ValueMapping`](API-Reference-parrot.advisors.questions).
 
 ## Function `generate_discriminant_questions`
 

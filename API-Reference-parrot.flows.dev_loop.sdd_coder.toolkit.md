@@ -1,108 +1,108 @@
 # parrot.flows.dev_loop.sdd_coder.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/toolkit.py)
 
 `parrot mcp-local sdd-coder` — MCP surface of the sdd_coder kernel (FEAT-549, spec §3 M5).
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](ref:parrot.tools.toolkit).
+Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.tools.toolkit).
 
 ## Alias `CoderBgStatusArgs`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderBgStatusArgs`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderBgStatusArgs`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `CoderBgWaitArgs`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderBgWaitArgs`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderBgWaitArgs`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `CoderCleanupArgs`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderCleanupArgs`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderCleanupArgs`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `CoderDeliveryReportArgs`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderDeliveryReportArgs`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderDeliveryReportArgs`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `CoderEndExecutionArgs`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderEndExecutionArgs`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderEndExecutionArgs`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `CoderError`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderError`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderError`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `CoderFailure`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.engine.CoderFailure`](ref:parrot.flows.dev_loop.sdd_coder.engine).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.engine.CoderFailure`](API-Reference-parrot.flows.dev_loop.sdd_coder.engine).
 
 ## Alias `CoderFeedbackReportArgs`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderFeedbackReportArgs`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderFeedbackReportArgs`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `CoderJob`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderJob`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderJob`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `CoderJobView`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderJobView`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderJobView`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `CoderMergeArgs`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderMergeArgs`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderMergeArgs`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `CoderPlanArgs`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderPlanArgs`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderPlanArgs`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `CoderPlanRequestArgs`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderPlanRequestArgs`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderPlanRequestArgs`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `CoderPrepareNativeArgs`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderPrepareNativeArgs`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderPrepareNativeArgs`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `CoderReadArtifactArgs`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderReadArtifactArgs`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderReadArtifactArgs`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `CoderRecordFeedbackArgs`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderRecordFeedbackArgs`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderRecordFeedbackArgs`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `CoderRecordNativeObservationArgs`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderRecordNativeObservationArgs`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderRecordNativeObservationArgs`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `CoderRecordReviewArgs`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderRecordReviewArgs`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderRecordReviewArgs`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `CoderResult`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderResult`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderResult`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `CoderRunChunkArgs`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderRunChunkArgs`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderRunChunkArgs`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `CoderRunValidationArgs`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderRunValidationArgs`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderRunValidationArgs`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `CoderStatusArgs`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderStatusArgs`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderStatusArgs`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `CoderTaskContextArgs`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderTaskContextArgs`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderTaskContextArgs`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `CoderWaitArgs`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderWaitArgs`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderWaitArgs`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Attribute `EXCLUSIVE_WAIT_S`
 
@@ -110,11 +110,11 @@ Type: `float`
 
 ## Alias `RosterConfig`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.RosterConfig`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.RosterConfig`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `SddCoderEngine`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.engine.SddCoderEngine`](ref:parrot.flows.dev_loop.sdd_coder.engine).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.engine.SddCoderEngine`](API-Reference-parrot.flows.dev_loop.sdd_coder.engine).
 
 ## Class `SddCoderToolkit`
 
@@ -571,8 +571,8 @@ Returns: `CoderResult`
 
 ## Alias `SuspendModelArgs`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.SuspendModelArgs`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.SuspendModelArgs`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `project_response`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.views.project_response`](ref:parrot.flows.dev_loop.sdd_coder.views).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.views.project_response`](API-Reference-parrot.flows.dev_loop.sdd_coder.views).

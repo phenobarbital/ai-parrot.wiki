@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.project
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/project.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/project.py)
 
 Per-repository wiki configuration for the ``wikitoolkit`` CLI.
 
@@ -32,7 +32,7 @@ Type: `dict[str, str]`
 
 ## Alias `DecisionConfig`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionConfig`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionConfig`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Attribute `GLOBAL_REGISTRY_FILENAME`
 
@@ -99,11 +99,11 @@ Fields:
 
 ## Alias `SQLitePragmaPolicy`
 
-Re-exported from [`parrot.knowledge.wiki.store.SQLitePragmaPolicy`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.SQLitePragmaPolicy`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `SchemaPlaneConfig`
 
-Re-exported from [`parrot.knowledge.wiki.schema.models.SchemaPlaneConfig`](ref:parrot.knowledge.wiki.schema.models).
+Re-exported from [`parrot.knowledge.wiki.schema.models.SchemaPlaneConfig`](API-Reference-parrot.knowledge.wiki.schema.models).
 
 ## Class `StandupConfig`
 

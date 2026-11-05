@@ -1,6 +1,6 @@
 # parrot.clients.google.reel.clip
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-google/src/parrot/clients/google/reel/clip.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-google/src/parrot/clients/google/reel/clip.py)
 
 Generated clip record shared by the Veo and Omni adapters (FEAT-564, spec module M2).
 

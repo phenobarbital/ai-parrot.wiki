@@ -1,6 +1,6 @@
 # parrot_tools.odoo.transport.json2
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/odoo/transport/json2.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/odoo/transport/json2.py)
 
 External JSON-2 transport for Odoo 19+.
 
@@ -15,7 +15,7 @@ the toolkit-facing ``execute_kw`` contract but translates the ORM calls used by
 
 ## Alias `AbstractOdooTransport`
 
-Re-exported from [`parrot_tools.odoo.transport.base.AbstractOdooTransport`](ref:parrot_tools.odoo.transport.base).
+Re-exported from [`parrot_tools.odoo.transport.base.AbstractOdooTransport`](API-Reference-parrot_tools.odoo.transport.base).
 
 ## Class `Json2Transport`
 

@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.claude_compaction_driver
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/claude_compaction_driver.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/claude_compaction_driver.py)
 
 Concrete receipt-reading compaction driver for the main Claude Code loop.
 
@@ -54,20 +54,20 @@ Raises:
 
 ## Alias `CompactionReceipt`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.CompactionReceipt`](ref:parrot.flows.dev_loop.sdd_coder.optimization_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.CompactionReceipt`](API-Reference-parrot.flows.dev_loop.sdd_coder.optimization_models).
 
 ## Alias `ExecutionEvidenceStore`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.evidence.ExecutionEvidenceStore`](ref:parrot.flows.dev_loop.sdd_coder.evidence).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.evidence.ExecutionEvidenceStore`](API-Reference-parrot.flows.dev_loop.sdd_coder.evidence).
 
 ## Alias `ReviewCheckpoint`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.ReviewCheckpoint`](ref:parrot.flows.dev_loop.sdd_coder.optimization_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.ReviewCheckpoint`](API-Reference-parrot.flows.dev_loop.sdd_coder.optimization_models).
 
 ## Alias `WorkflowEvent`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.WorkflowEvent`](ref:parrot.flows.dev_loop.sdd_coder.optimization_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.WorkflowEvent`](API-Reference-parrot.flows.dev_loop.sdd_coder.optimization_models).
 
 ## Alias `compaction_status`
 
-Re-exported from [`parrot.knowledge.wiki.claude_code.compaction.compaction_status`](ref:parrot.knowledge.wiki.claude_code.compaction).
+Re-exported from [`parrot.knowledge.wiki.claude_code.compaction.compaction_status`](API-Reference-parrot.knowledge.wiki.claude_code.compaction).

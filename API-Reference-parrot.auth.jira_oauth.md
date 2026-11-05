@@ -1,6 +1,6 @@
 # parrot.auth.jira_oauth
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/auth/jira_oauth.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/jira_oauth.py)
 
 Jira OAuth 2.0 provider backed by the standard OAuth engine.
 
@@ -10,11 +10,11 @@ Jira OAuth 2.0 provider backed by the standard OAuth engine.
 
 ## Alias `AbstractOAuth2TokenSet`
 
-Re-exported from [`parrot.auth.oauth2_base.AbstractOAuth2TokenSet`](ref:parrot.auth.oauth2_base).
+Re-exported from [`parrot.auth.oauth2_base.AbstractOAuth2TokenSet`](API-Reference-parrot.auth.oauth2_base).
 
 ## Alias `CredentialStore`
 
-Re-exported from [`parrot.auth.oauth2_base.CredentialStore`](ref:parrot.auth.oauth2_base).
+Re-exported from [`parrot.auth.oauth2_base.CredentialStore`](API-Reference-parrot.auth.oauth2_base).
 
 ## Attribute `DEFAULT_SCOPES`
 
@@ -74,19 +74,19 @@ Attributes:
 
 ## Alias `OAuth2ProviderDescriptor`
 
-Re-exported from [`parrot.auth.oauth2.descriptor.OAuth2ProviderDescriptor`](ref:parrot.auth.oauth2.descriptor).
+Re-exported from [`parrot.auth.oauth2.descriptor.OAuth2ProviderDescriptor`](API-Reference-parrot.auth.oauth2.descriptor).
 
 ## Alias `Principal`
 
-Re-exported from [`parrot.auth.principal.Principal`](ref:parrot.auth.principal).
+Re-exported from [`parrot.auth.principal.Principal`](API-Reference-parrot.auth.principal).
 
 ## Alias `RefreshPolicy`
 
-Re-exported from [`parrot.auth.oauth2.descriptor.RefreshPolicy`](ref:parrot.auth.oauth2.descriptor).
+Re-exported from [`parrot.auth.oauth2.descriptor.RefreshPolicy`](API-Reference-parrot.auth.oauth2.descriptor).
 
 ## Alias `StandardOAuth2Manager`
 
-Re-exported from [`parrot.auth.oauth2.descriptor.StandardOAuth2Manager`](ref:parrot.auth.oauth2.descriptor).
+Re-exported from [`parrot.auth.oauth2.descriptor.StandardOAuth2Manager`](API-Reference-parrot.auth.oauth2.descriptor).
 
 ## Attribute `TOKEN_URL`
 
@@ -157,7 +157,7 @@ Returns: `Dict[str, Any]`
 
 ## Alias `post_exchange_hooks`
 
-Re-exported from [`parrot.auth.oauth2.descriptor.post_exchange_hooks`](ref:parrot.auth.oauth2.descriptor).
+Re-exported from [`parrot.auth.oauth2.descriptor.post_exchange_hooks`](API-Reference-parrot.auth.oauth2.descriptor).
 
 ## Function `refresh_access_token`
 
@@ -181,4 +181,4 @@ Raises:
 
 ## Alias `resolve_principal`
 
-Re-exported from [`parrot.auth.principal.resolve_principal`](ref:parrot.auth.principal).
+Re-exported from [`parrot.auth.principal.resolve_principal`](API-Reference-parrot.auth.principal).

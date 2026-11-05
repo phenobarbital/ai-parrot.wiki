@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.sinks.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/sinks/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/sinks/base.py)
 
 Submission sink ABC, capability enforcement and error taxonomy.
 
@@ -118,15 +118,15 @@ Raises:
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSubmission`
 
-Re-exported from [`parrot_formdesigner.services.submissions.FormSubmission`](ref:parrot_formdesigner.services.submissions).
+Re-exported from [`parrot_formdesigner.services.submissions.FormSubmission`](API-Reference-parrot_formdesigner.services.submissions).
 
 ## Alias `SinkCapability`
 
-Re-exported from [`parrot_formdesigner.core.persistence.SinkCapability`](ref:parrot_formdesigner.core.persistence).
+Re-exported from [`parrot_formdesigner.core.persistence.SinkCapability`](API-Reference-parrot_formdesigner.core.persistence).
 
 ## Class `SinkError`
 

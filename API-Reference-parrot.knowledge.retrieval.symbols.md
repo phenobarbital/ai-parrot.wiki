@@ -1,6 +1,6 @@
 # parrot.knowledge.retrieval.symbols
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/retrieval/symbols.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/retrieval/symbols.py)
 
 `DerivedSymbolIndex` — in-process qualname index over L0 nodes (OQ-7).
 
@@ -77,14 +77,14 @@ Returns: `str | None`
 
 ## Alias `NodeKind`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.NodeKind`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.NodeKind`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `NodeRef`
 
-Re-exported from [`parrot.knowledge.retrieval.models.NodeRef`](ref:parrot.knowledge.retrieval.models).
+Re-exported from [`parrot.knowledge.retrieval.models.NodeRef`](API-Reference-parrot.knowledge.retrieval.models).
 
 ## Alias `UniversalNode`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Attribute `logger`

@@ -1,12 +1,12 @@
 # parrot.roost.carriers.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/roost/carriers/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/roost/carriers/base.py)
 
 Carrier contract (FEAT-747 M7). The protocol is identical on every carrier; only payload passing differs.
 
 ## Alias `AgentAddress`
 
-Re-exported from [`parrot.roost.messages.AgentAddress`](ref:parrot.roost.messages).
+Re-exported from [`parrot.roost.messages.AgentAddress`](API-Reference-parrot.roost.messages).
 
 ## Class `Carrier`
 
@@ -70,13 +70,13 @@ Base class for carrier failures.
 
 ## Alias `CarrierKind`
 
-Re-exported from [`parrot.roost.performatives.CarrierKind`](ref:parrot.roost.performatives).
+Re-exported from [`parrot.roost.performatives.CarrierKind`](API-Reference-parrot.roost.performatives).
 
 ## Attribute `Inbound`
 
 ## Alias `RoostMessage`
 
-Re-exported from [`parrot.roost.messages.RoostMessage`](ref:parrot.roost.messages).
+Re-exported from [`parrot.roost.messages.RoostMessage`](API-Reference-parrot.roost.messages).
 
 ## Class `Undeliverable`
 

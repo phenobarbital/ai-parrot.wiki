@@ -1,6 +1,6 @@
 # parrot.cli.principal
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/cli/principal.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/cli/principal.py)
 
 Navigator principal for CLI surfaces (FEAT-774 M2): login file + GET /api/v1/connections/me.
 
@@ -43,31 +43,31 @@ Returns: `Optional[Tuple[Principal, frozenset[str]]]`
 
 ## Alias `LoginExpired`
 
-Re-exported from [`parrot.cli.login.LoginExpired`](ref:parrot.cli.login).
+Re-exported from [`parrot.cli.login.LoginExpired`](API-Reference-parrot.cli.login).
 
 ## Alias `LoginFileError`
 
-Re-exported from [`parrot.cli.login.LoginFileError`](ref:parrot.cli.login).
+Re-exported from [`parrot.cli.login.LoginFileError`](API-Reference-parrot.cli.login).
 
 ## Alias `LoginStore`
 
-Re-exported from [`parrot.cli.login.LoginStore`](ref:parrot.cli.login).
+Re-exported from [`parrot.cli.login.LoginStore`](API-Reference-parrot.cli.login).
 
 ## Alias `NotLoggedIn`
 
-Re-exported from [`parrot.auth.oauth2.remote_client.NotLoggedIn`](ref:parrot.auth.oauth2.remote_client).
+Re-exported from [`parrot.auth.oauth2.remote_client.NotLoggedIn`](API-Reference-parrot.auth.oauth2.remote_client).
 
 ## Alias `PermissionContext`
 
-Re-exported from [`parrot.auth.permission.PermissionContext`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.PermissionContext`](API-Reference-parrot.auth.permission).
 
 ## Alias `Principal`
 
-Re-exported from [`parrot.auth.principal.Principal`](ref:parrot.auth.principal).
+Re-exported from [`parrot.auth.principal.Principal`](API-Reference-parrot.auth.principal).
 
 ## Alias `ServerConnectionsClient`
 
-Re-exported from [`parrot.auth.oauth2.remote_client.ServerConnectionsClient`](ref:parrot.auth.oauth2.remote_client).
+Re-exported from [`parrot.auth.oauth2.remote_client.ServerConnectionsClient`](API-Reference-parrot.auth.oauth2.remote_client).
 
 ## Function `build_cli_permission_context`
 
@@ -84,6 +84,6 @@ Returns: `PermissionContext`
 
 ## Alias `build_principal_context`
 
-Re-exported from [`parrot.auth.permission.build_principal_context`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.build_principal_context`](API-Reference-parrot.auth.permission).
 
 ## Attribute `logger`

@@ -1,22 +1,22 @@
 # parrot.mcp.integration
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/mcp/integration.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/mcp/integration.py)
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Alias `AuthorizationRequired`
 
-Re-exported from [`parrot.auth.exceptions.AuthorizationRequired`](ref:parrot.auth.exceptions).
+Re-exported from [`parrot.auth.exceptions.AuthorizationRequired`](API-Reference-parrot.auth.exceptions).
 
 ## Alias `ChromeManager`
 
-Re-exported from [`parrot.mcp.chrome.ChromeManager`](ref:parrot.mcp.chrome).
+Re-exported from [`parrot.mcp.chrome.ChromeManager`](API-Reference-parrot.mcp.chrome).
 
 ## Alias `InMemoryTokenStore`
 
-Re-exported from [`parrot.mcp.oauth.InMemoryTokenStore`](ref:parrot.mcp.oauth).
+Re-exported from [`parrot.mcp.oauth.InMemoryTokenStore`](API-Reference-parrot.mcp.oauth).
 
 ## Class `MCPClient`
 
@@ -101,7 +101,7 @@ Disconnect from MCP server.
 
 ## Alias `MCPConnectionError`
 
-Re-exported from [`parrot.mcp.client.MCPConnectionError`](ref:parrot.mcp.client).
+Re-exported from [`parrot.mcp.client.MCPConnectionError`](API-Reference-parrot.mcp.client).
 
 ## Class `MCPEnabledMixin`
 
@@ -483,15 +483,15 @@ at once, typically during agent creation or from configuration files.
 
 ## Alias `MCPOAuth2Config`
 
-Re-exported from [`parrot.mcp.oauth2_config.MCPOAuth2Config`](ref:parrot.mcp.oauth2_config).
+Re-exported from [`parrot.mcp.oauth2_config.MCPOAuth2Config`](API-Reference-parrot.mcp.oauth2_config).
 
 ## Alias `MCPRateLimitError`
 
-Re-exported from [`parrot.mcp.client.MCPRateLimitError`](ref:parrot.mcp.client).
+Re-exported from [`parrot.mcp.client.MCPRateLimitError`](API-Reference-parrot.mcp.client).
 
 ## Alias `MCPServerConfig`
 
-Re-exported from [`parrot.mcp.client.MCPClientConfig`](ref:parrot.mcp.client).
+Re-exported from [`parrot.mcp.client.MCPClientConfig`](API-Reference-parrot.mcp.client).
 
 ## Class `MCPToolProxy`
 
@@ -541,23 +541,23 @@ Raised when an MCP HTTP server fails the handshake validation check.
 
 ## Alias `ReadonlyContext`
 
-Re-exported from [`parrot.mcp.context.ReadonlyContext`](ref:parrot.mcp.context).
+Re-exported from [`parrot.mcp.context.ReadonlyContext`](API-Reference-parrot.mcp.context).
 
 ## Alias `RedisTokenStore`
 
-Re-exported from [`parrot.mcp.oauth.RedisTokenStore`](ref:parrot.mcp.oauth).
+Re-exported from [`parrot.mcp.oauth.RedisTokenStore`](API-Reference-parrot.mcp.oauth).
 
 ## Alias `TokenStore`
 
-Re-exported from [`parrot.mcp.oauth.TokenStore`](ref:parrot.mcp.oauth).
+Re-exported from [`parrot.mcp.oauth.TokenStore`](API-Reference-parrot.mcp.oauth).
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot.tools.abstract.ToolResult`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.ToolResult`](API-Reference-parrot.tools.abstract).
 
 ## Alias `VaultTokenStore`
 
-Re-exported from [`parrot.mcp.oauth.VaultTokenStore`](ref:parrot.mcp.oauth).
+Re-exported from [`parrot.mcp.oauth.VaultTokenStore`](API-Reference-parrot.mcp.oauth).
 
 ## Function `create_alphavantage_mcp_server`
 
@@ -886,11 +886,11 @@ Returns: `Optional[ChromeManager]` — The ``ChromeManager`` for the port, or ``
 
 ## Alias `get_mcp_oauth2_preset`
 
-Re-exported from [`parrot.mcp.oauth2_config.get_mcp_oauth2_preset`](ref:parrot.mcp.oauth2_config).
+Re-exported from [`parrot.mcp.oauth2_config.get_mcp_oauth2_preset`](API-Reference-parrot.mcp.oauth2_config).
 
 ## Alias `quic_attr`
 
-Re-exported from [`parrot.mcp._quic.quic_attr`](ref:parrot.mcp._quic).
+Re-exported from [`parrot.mcp._quic.quic_attr`](API-Reference-parrot.mcp._quic).
 
 ## Function `validate_mcp_http`
 

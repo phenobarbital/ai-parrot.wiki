@@ -1,20 +1,20 @@
 # parrot.knowledge.wiki.inbox.classify
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/inbox/classify.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/inbox/classify.py)
 
 Taxonomy-bound document classification and deterministic tag/id normalization.
 
 ## Alias `AcquiredDocument`
 
-Re-exported from [`parrot.knowledge.wiki.documents.AcquiredDocument`](ref:parrot.knowledge.wiki.documents).
+Re-exported from [`parrot.knowledge.wiki.documents.AcquiredDocument`](API-Reference-parrot.knowledge.wiki.documents).
 
 ## Alias `DocumentMetadata`
 
-Re-exported from [`parrot.knowledge.wiki.documents.DocumentMetadata`](ref:parrot.knowledge.wiki.documents).
+Re-exported from [`parrot.knowledge.wiki.documents.DocumentMetadata`](API-Reference-parrot.knowledge.wiki.documents).
 
 ## Alias `InboxClassification`
 
-Re-exported from [`parrot.knowledge.wiki.inbox.models.InboxClassification`](ref:parrot.knowledge.wiki.inbox.models).
+Re-exported from [`parrot.knowledge.wiki.inbox.models.InboxClassification`](API-Reference-parrot.knowledge.wiki.inbox.models).
 
 ## Class `InboxClassificationError`
 
@@ -49,19 +49,19 @@ Raises:
 
 ## Alias `LLMCaller`
 
-Re-exported from [`parrot.knowledge.graphindex.protocols.LLMCaller`](ref:parrot.knowledge.graphindex.protocols).
+Re-exported from [`parrot.knowledge.graphindex.protocols.LLMCaller`](API-Reference-parrot.knowledge.graphindex.protocols).
 
 ## Alias `ManifestDocEntry`
 
-Re-exported from [`parrot.knowledge.wiki.review.ManifestDocEntry`](ref:parrot.knowledge.wiki.review).
+Re-exported from [`parrot.knowledge.wiki.review.ManifestDocEntry`](API-Reference-parrot.knowledge.wiki.review).
 
 ## Alias `ResolvedClassification`
 
-Re-exported from [`parrot.knowledge.wiki.inbox.models.ResolvedClassification`](ref:parrot.knowledge.wiki.inbox.models).
+Re-exported from [`parrot.knowledge.wiki.inbox.models.ResolvedClassification`](API-Reference-parrot.knowledge.wiki.inbox.models).
 
 ## Alias `Taxonomy`
 
-Re-exported from [`parrot.knowledge.wiki.charter.Taxonomy`](ref:parrot.knowledge.wiki.charter).
+Re-exported from [`parrot.knowledge.wiki.charter.Taxonomy`](API-Reference-parrot.knowledge.wiki.charter).
 
 ## Function `build_classification_prompt`
 

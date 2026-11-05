@@ -1,14 +1,14 @@
 # parrot.embeddings.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/embeddings/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/embeddings/base.py)
 
 ## Alias `CUDA_DEFAULT_DEVICE`
 
-Re-exported from [`parrot.conf.CUDA_DEFAULT_DEVICE`](ref:parrot.conf).
+Re-exported from [`parrot.conf.CUDA_DEFAULT_DEVICE`](API-Reference-parrot.conf).
 
 ## Alias `EMBEDDING_DEVICE`
 
-Re-exported from [`parrot.conf.EMBEDDING_DEVICE`](ref:parrot.conf).
+Re-exported from [`parrot.conf.EMBEDDING_DEVICE`](API-Reference-parrot.conf).
 
 ## Class `EmbeddingModel`
 
@@ -87,4 +87,4 @@ Returns: `np.ndarray`
 
 ## Alias `lazy_import`
 
-Re-exported from [`parrot._imports.lazy_import`](ref:parrot._imports).
+Re-exported from [`parrot._imports.lazy_import`](API-Reference-parrot._imports).

@@ -1,6 +1,6 @@
 # parrot.bots.studio.tools
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/studio/tools/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/studio/tools/__init__.py)
 
 AgentStudio meta-agent tools (FEAT-467 TASK-2521).
 
@@ -41,7 +41,7 @@ so patching ``parrot.bots.studio.tools.<name>`` keeps taking effect.
 
 ## Alias `AGENTS_DIR`
 
-Re-exported from [`parrot.conf.AGENTS_DIR`](ref:parrot.conf).
+Re-exported from [`parrot.conf.AGENTS_DIR`](API-Reference-parrot.conf).
 
 ## Function `build_studio_tools`
 
@@ -60,44 +60,44 @@ Returns: `list`
 
 ## Alias `create_yaml_agent`
 
-Re-exported from [`parrot.bots.studio.tools.agents.create_yaml_agent`](ref:parrot.bots.studio.tools.agents).
+Re-exported from [`parrot.bots.studio.tools.agents.create_yaml_agent`](API-Reference-parrot.bots.studio.tools.agents).
 
 ## Alias `current_context`
 
-Re-exported from [`parrot.utils.helpers.current_context`](ref:parrot.utils.helpers).
+Re-exported from [`parrot.utils.helpers.current_context`](API-Reference-parrot.utils.helpers).
 
 ## Alias `list_agent_base_classes`
 
-Re-exported from [`parrot.bots.studio.tools.introspection.list_agent_base_classes`](ref:parrot.bots.studio.tools.introspection).
+Re-exported from [`parrot.bots.studio.tools.introspection.list_agent_base_classes`](API-Reference-parrot.bots.studio.tools.introspection).
 
 ## Alias `list_available_tools`
 
-Re-exported from [`parrot.bots.studio.tools.introspection.list_available_tools`](ref:parrot.bots.studio.tools.introspection).
+Re-exported from [`parrot.bots.studio.tools.introspection.list_available_tools`](API-Reference-parrot.bots.studio.tools.introspection).
 
 ## Alias `list_existing_agents`
 
-Re-exported from [`parrot.bots.studio.tools.introspection.list_existing_agents`](ref:parrot.bots.studio.tools.introspection).
+Re-exported from [`parrot.bots.studio.tools.introspection.list_existing_agents`](API-Reference-parrot.bots.studio.tools.introspection).
 
 ## Alias `publish_skill_to_catalog`
 
-Re-exported from [`parrot.bots.studio.tools.catalog.publish_skill_to_catalog`](ref:parrot.bots.studio.tools.catalog).
+Re-exported from [`parrot.bots.studio.tools.catalog.publish_skill_to_catalog`](API-Reference-parrot.bots.studio.tools.catalog).
 
 ## Alias `save_agent_bundle`
 
-Re-exported from [`parrot.bots.studio.tools.drafts.save_agent_bundle`](ref:parrot.bots.studio.tools.drafts).
+Re-exported from [`parrot.bots.studio.tools.drafts.save_agent_bundle`](API-Reference-parrot.bots.studio.tools.drafts).
 
 ## Alias `save_agent_draft`
 
-Re-exported from [`parrot.bots.studio.tools.drafts.save_agent_draft`](ref:parrot.bots.studio.tools.drafts).
+Re-exported from [`parrot.bots.studio.tools.drafts.save_agent_draft`](API-Reference-parrot.bots.studio.tools.drafts).
 
 ## Alias `write_identity_file`
 
-Re-exported from [`parrot.bots.studio.tools.assets.write_identity_file`](ref:parrot.bots.studio.tools.assets).
+Re-exported from [`parrot.bots.studio.tools.assets.write_identity_file`](API-Reference-parrot.bots.studio.tools.assets).
 
 ## Alias `write_kb_file`
 
-Re-exported from [`parrot.bots.studio.tools.assets.write_kb_file`](ref:parrot.bots.studio.tools.assets).
+Re-exported from [`parrot.bots.studio.tools.assets.write_kb_file`](API-Reference-parrot.bots.studio.tools.assets).
 
 ## Alias `write_skill_file`
 
-Re-exported from [`parrot.bots.studio.tools.assets.write_skill_file`](ref:parrot.bots.studio.tools.assets).
+Re-exported from [`parrot.bots.studio.tools.assets.write_skill_file`](API-Reference-parrot.bots.studio.tools.assets).

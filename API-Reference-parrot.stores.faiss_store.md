@@ -1,6 +1,6 @@
 # parrot.stores.faiss_store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-embeddings/src/parrot/stores/faiss_store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-embeddings/src/parrot/stores/faiss_store.py)
 
 FAISSStore: In-memory Vector Store implementation using FAISS.
 
@@ -15,15 +15,15 @@ Provides high-performance vector similarity search with:
 
 ## Alias `AbstractStore`
 
-Re-exported from [`parrot.stores.abstract.AbstractStore`](ref:parrot.stores.abstract).
+Re-exported from [`parrot.stores.abstract.AbstractStore`](API-Reference-parrot.stores.abstract).
 
 ## Alias `DistanceStrategy`
 
-Re-exported from [`parrot.stores.models.DistanceStrategy`](ref:parrot.stores.models).
+Re-exported from [`parrot.stores.models.DistanceStrategy`](API-Reference-parrot.stores.models).
 
 ## Alias `Document`
 
-Re-exported from [`parrot.stores.models.Document`](ref:parrot.stores.models).
+Re-exported from [`parrot.stores.models.Document`](API-Reference-parrot.stores.models).
 
 ## Class `FAISSStore`
 
@@ -338,8 +338,8 @@ Returns: `FAISSStore` — A hydrated :class:`FAISSStore` instance.
 
 ## Alias `SearchResult`
 
-Re-exported from [`parrot.stores.models.SearchResult`](ref:parrot.stores.models).
+Re-exported from [`parrot.stores.models.SearchResult`](API-Reference-parrot.stores.models).
 
 ## Alias `quiet_faiss_loader`
 
-Re-exported from [`parrot.utils.faiss_logging.quiet_faiss_loader`](ref:parrot.utils.faiss_logging).
+Re-exported from [`parrot.utils.faiss_logging.quiet_faiss_loader`](API-Reference-parrot.utils.faiss_logging).

@@ -1,6 +1,6 @@
 # parrot.flows.thales.nodes.bibliography
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/thales/nodes/bibliography.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/thales/nodes/bibliography.py)
 
 BibliographyNode + `format_apa` — deterministic APA-ish formatting (FEAT-425 Module 3).
 
@@ -10,11 +10,11 @@ it as a fan-in over all of a run's ``ResearchDeck``s.
 
 ## Alias `AgentTaskMachine`
 
-Re-exported from [`parrot.bots.flows.core.fsm.AgentTaskMachine`](ref:parrot.bots.flows.core.fsm).
+Re-exported from [`parrot.bots.flows.core.fsm.AgentTaskMachine`](API-Reference-parrot.bots.flows.core.fsm).
 
 ## Alias `Bibliography`
 
-Re-exported from [`parrot.flows.thales.models.Bibliography`](ref:parrot.flows.thales.models).
+Re-exported from [`parrot.flows.thales.models.Bibliography`](API-Reference-parrot.flows.thales.models).
 
 ## Class `BibliographyNode`
 
@@ -56,23 +56,23 @@ Returns: `str` — The ``Bibliography`` as JSON.
 
 ## Alias `DependencyResults`
 
-Re-exported from [`parrot.bots.flows.core.types.DependencyResults`](ref:parrot.bots.flows.core.types).
+Re-exported from [`parrot.bots.flows.core.types.DependencyResults`](API-Reference-parrot.bots.flows.core.types).
 
 ## Alias `FlowContext`
 
-Re-exported from [`parrot.bots.flows.core.context.FlowContext`](ref:parrot.bots.flows.core.context).
+Re-exported from [`parrot.bots.flows.core.context.FlowContext`](API-Reference-parrot.bots.flows.core.context).
 
 ## Alias `Node`
 
-Re-exported from [`parrot.bots.flows.core.node.Node`](ref:parrot.bots.flows.core.node).
+Re-exported from [`parrot.bots.flows.core.node.Node`](API-Reference-parrot.bots.flows.core.node).
 
 ## Alias `ResearchDeck`
 
-Re-exported from [`parrot.flows.thales.models.ResearchDeck`](ref:parrot.flows.thales.models).
+Re-exported from [`parrot.flows.thales.models.ResearchDeck`](API-Reference-parrot.flows.thales.models).
 
 ## Alias `SourceClaim`
 
-Re-exported from [`parrot.flows.thales.models.SourceClaim`](ref:parrot.flows.thales.models).
+Re-exported from [`parrot.flows.thales.models.SourceClaim`](API-Reference-parrot.flows.thales.models).
 
 ## Function `format_apa`
 
@@ -88,4 +88,4 @@ Returns: `Bibliography` — A ``Bibliography`` with deduplicated, deterministica
 
 ## Alias `register_thales_node`
 
-Re-exported from [`parrot.flows.thales.nodes.registry.register_thales_node`](ref:parrot.flows.thales.nodes.registry).
+Re-exported from [`parrot.flows.thales.nodes.registry.register_thales_node`](API-Reference-parrot.flows.thales.nodes.registry).

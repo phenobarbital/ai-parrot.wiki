@@ -1,6 +1,6 @@
 # parrot.tools.resolver
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/resolver.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/resolver.py)
 
 Single slug → class authority for toolkits and tools (FEAT-622 M1).
 
@@ -9,7 +9,7 @@ Merges, in order: built-in explicit entries, ``parrot_tools.TOOL_REGISTRY`` and 
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](ref:parrot.tools.toolkit).
+Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.tools.toolkit).
 
 ## Class `ToolkitEntry`
 
@@ -105,7 +105,7 @@ Drop the cache (tests / hot reload only).
 
 ## Alias `discover_from_walk`
 
-Re-exported from [`parrot.tools.discovery.discover_from_walk`](ref:parrot.tools.discovery).
+Re-exported from [`parrot.tools.discovery.discover_from_walk`](API-Reference-parrot.tools.discovery).
 
 ## Function `get_toolkit_resolver`
 
@@ -119,4 +119,4 @@ Returns: `ToolkitResolver`
 
 ## Alias `resolve_class`
 
-Re-exported from [`parrot.tools.discovery.resolve_class`](ref:parrot.tools.discovery).
+Re-exported from [`parrot.tools.discovery.resolve_class`](API-Reference-parrot.tools.discovery).

@@ -1,12 +1,12 @@
 # parrot.autonomous.transport.filesystem.inbox
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/autonomous/transport/filesystem/inbox.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/autonomous/transport/filesystem/inbox.py)
 
 InboxManager — point-to-point message delivery via filesystem.
 
 ## Alias `FilesystemTransportConfig`
 
-Re-exported from [`parrot.autonomous.transport.filesystem.config.FilesystemTransportConfig`](ref:parrot.autonomous.transport.filesystem.config).
+Re-exported from [`parrot.autonomous.transport.filesystem.config.FilesystemTransportConfig`](API-Reference-parrot.autonomous.transport.filesystem.config).
 
 ## Class `InboxManager`
 

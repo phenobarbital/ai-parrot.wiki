@@ -1,6 +1,6 @@
 # parrot.clients.google.reel.profiles
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-google/src/parrot/clients/google/reel/profiles.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-google/src/parrot/clients/google/reel/profiles.py)
 
 API-specific video model capability registry (FEAT-564, spec module M2).
 
@@ -19,11 +19,11 @@ data came from.
 
 ## Alias `ReelErrorCode`
 
-Re-exported from [`parrot.clients.google.reel.errors.ReelErrorCode`](ref:parrot.clients.google.reel.errors).
+Re-exported from [`parrot.clients.google.reel.errors.ReelErrorCode`](API-Reference-parrot.clients.google.reel.errors).
 
 ## Alias `ReelValidationError`
 
-Re-exported from [`parrot.clients.google.reel.errors.ReelValidationError`](ref:parrot.clients.google.reel.errors).
+Re-exported from [`parrot.clients.google.reel.errors.ReelValidationError`](API-Reference-parrot.clients.google.reel.errors).
 
 ## Class `VideoModelProfile`
 

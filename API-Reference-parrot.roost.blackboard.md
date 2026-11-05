@@ -1,12 +1,12 @@
 # parrot.roost.blackboard
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/roost/blackboard.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/roost/blackboard.py)
 
 Roost blackboard — versioned single-writer keys with ACLs and subscriptions (FEAT-747 M6).
 
 ## Alias `AgentAddress`
 
-Re-exported from [`parrot.roost.messages.AgentAddress`](ref:parrot.roost.messages).
+Re-exported from [`parrot.roost.messages.AgentAddress`](API-Reference-parrot.roost.messages).
 
 ## Class `Blackboard`
 
@@ -173,7 +173,7 @@ Returns: `list[str]`
 
 ## Alias `InteractionProtocol`
 
-Re-exported from [`parrot.roost.performatives.InteractionProtocol`](ref:parrot.roost.performatives).
+Re-exported from [`parrot.roost.performatives.InteractionProtocol`](API-Reference-parrot.roost.performatives).
 
 ## Class `KeyACL`
 
@@ -188,7 +188,7 @@ Fields:
 
 ## Alias `Performative`
 
-Re-exported from [`parrot.roost.performatives.Performative`](ref:parrot.roost.performatives).
+Re-exported from [`parrot.roost.performatives.Performative`](API-Reference-parrot.roost.performatives).
 
 ## Class `ReadDeniedError`
 
@@ -196,7 +196,7 @@ The reader is not allowed to read the key.
 
 ## Alias `RoostMessage`
 
-Re-exported from [`parrot.roost.messages.RoostMessage`](ref:parrot.roost.messages).
+Re-exported from [`parrot.roost.messages.RoostMessage`](API-Reference-parrot.roost.messages).
 
 ## Class `StaleWriteError`
 

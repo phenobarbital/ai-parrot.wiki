@@ -1,6 +1,6 @@
 # parrot.bots.flows.core.node
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/flows/core/node.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/flows/core/node.py)
 
 Flow Primitives — Node Hierarchy.
 
@@ -38,11 +38,11 @@ Key difference from ``parrot.bots.flow.node``:
 
 ## Alias `ActionCallback`
 
-Re-exported from [`parrot.bots.flows.core.types.ActionCallback`](ref:parrot.bots.flows.core.types).
+Re-exported from [`parrot.bots.flows.core.types.ActionCallback`](API-Reference-parrot.bots.flows.core.types).
 
 ## Alias `AgentLike`
 
-Re-exported from [`parrot.bots.flows.core.types.AgentLike`](ref:parrot.bots.flows.core.types).
+Re-exported from [`parrot.bots.flows.core.types.AgentLike`](API-Reference-parrot.bots.flows.core.types).
 
 ## Class `AgentNode`
 
@@ -116,11 +116,11 @@ Returns: `Any` — Dict with keys ``'response'``, ``'output'``, ``'execution_tim
 
 ## Alias `AgentTaskMachine`
 
-Re-exported from [`parrot.bots.flows.core.fsm.AgentTaskMachine`](ref:parrot.bots.flows.core.fsm).
+Re-exported from [`parrot.bots.flows.core.fsm.AgentTaskMachine`](API-Reference-parrot.bots.flows.core.fsm).
 
 ## Alias `DependencyResults`
 
-Re-exported from [`parrot.bots.flows.core.types.DependencyResults`](ref:parrot.bots.flows.core.types).
+Re-exported from [`parrot.bots.flows.core.types.DependencyResults`](API-Reference-parrot.bots.flows.core.types).
 
 ## Class `EndNode`
 
@@ -183,7 +183,7 @@ No-op -- nothing to configure.
 
 ## Alias `FlowContext`
 
-Re-exported from [`parrot.bots.flows.core.context.FlowContext`](ref:parrot.bots.flows.core.context).
+Re-exported from [`parrot.bots.flows.core.context.FlowContext`](API-Reference-parrot.bots.flows.core.context).
 
 ## Class `Node`
 

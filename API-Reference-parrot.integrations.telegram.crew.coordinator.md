@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.crew.coordinator
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/crew/coordinator.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/telegram/crew/coordinator.py)
 
 CoordinatorBot — manages the pinned registry message in a crew supergroup.
 
@@ -10,7 +10,7 @@ visibility of the crew's collective state.
 
 ## Alias `AgentCard`
 
-Re-exported from [`parrot.integrations.telegram.crew.agent_card.AgentCard`](ref:parrot.integrations.telegram.crew.agent_card).
+Re-exported from [`parrot.integrations.telegram.crew.agent_card.AgentCard`](API-Reference-parrot.integrations.telegram.crew.agent_card).
 
 ## Class `CoordinatorBot`
 
@@ -85,6 +85,6 @@ Silently ignores Telegram "message not modified" errors.
 
 ## Alias `CrewRegistry`
 
-Re-exported from [`parrot.integrations.telegram.crew.registry.CrewRegistry`](ref:parrot.integrations.telegram.crew.registry).
+Re-exported from [`parrot.integrations.telegram.crew.registry.CrewRegistry`](API-Reference-parrot.integrations.telegram.crew.registry).
 
 ## Attribute `logger`

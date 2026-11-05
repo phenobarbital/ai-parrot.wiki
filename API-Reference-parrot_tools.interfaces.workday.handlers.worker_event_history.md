@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.workday.handlers.worker_event_history
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/worker_event_history.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/worker_event_history.py)
 
 Worker event history handler (FEAT-706, HR WSDL ``Get_Worker_Event_History``).
 
@@ -10,7 +10,7 @@ Type: `str`
 
 ## Alias `ResolvedWorkerReference`
 
-Re-exported from [`parrot_tools.interfaces.workday.models.worker_event.ResolvedWorkerReference`](ref:parrot_tools.interfaces.workday.models.worker_event).
+Re-exported from [`parrot_tools.interfaces.workday.models.worker_event.ResolvedWorkerReference`](API-Reference-parrot_tools.interfaces.workday.models.worker_event).
 
 ## Attribute `SYSTEM_ID_WID`
 
@@ -22,11 +22,11 @@ Type: `tuple[str, ...]`
 
 ## Alias `WorkdayTypeBase`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.base.WorkdayTypeBase`](ref:parrot_tools.interfaces.workday.handlers.base).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.base.WorkdayTypeBase`](API-Reference-parrot_tools.interfaces.workday.handlers.base).
 
 ## Alias `WorkerEvent`
 
-Re-exported from [`parrot_tools.interfaces.workday.models.worker_event.WorkerEvent`](ref:parrot_tools.interfaces.workday.models.worker_event).
+Re-exported from [`parrot_tools.interfaces.workday.models.worker_event.WorkerEvent`](API-Reference-parrot_tools.interfaces.workday.models.worker_event).
 
 ## Class `WorkerEventHistoryType`
 
@@ -100,15 +100,15 @@ Raises:
 
 ## Alias `ensure_list`
 
-Re-exported from [`parrot_tools.interfaces.workday.utils.utils.ensure_list`](ref:parrot_tools.interfaces.workday.utils.utils).
+Re-exported from [`parrot_tools.interfaces.workday.utils.utils.ensure_list`](API-Reference-parrot_tools.interfaces.workday.utils.utils).
 
 ## Alias `extract_by_type`
 
-Re-exported from [`parrot_tools.interfaces.workday.utils.utils.extract_by_type`](ref:parrot_tools.interfaces.workday.utils.utils).
+Re-exported from [`parrot_tools.interfaces.workday.utils.utils.extract_by_type`](API-Reference-parrot_tools.interfaces.workday.utils.utils).
 
 ## Alias `first`
 
-Re-exported from [`parrot_tools.interfaces.workday.utils.utils.first`](ref:parrot_tools.interfaces.workday.utils.utils).
+Re-exported from [`parrot_tools.interfaces.workday.utils.utils.first`](API-Reference-parrot_tools.interfaces.workday.utils.utils).
 
 ## Attribute `logger`
 

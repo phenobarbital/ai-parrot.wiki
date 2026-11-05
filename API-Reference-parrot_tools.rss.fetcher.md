@@ -1,6 +1,6 @@
 # parrot_tools.rss.fetcher
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/rss/fetcher.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/rss/fetcher.py)
 
 Article and feed fetching for the RSS Feed Reader Toolkit.
 
@@ -80,7 +80,7 @@ Quit the shared Selenium driver, ignoring shutdown errors.
 
 ## Alias `FetchedPage`
 
-Re-exported from [`parrot_tools.rss.models.FetchedPage`](ref:parrot_tools.rss.models).
+Re-exported from [`parrot_tools.rss.models.FetchedPage`](API-Reference-parrot_tools.rss.models).
 
 ## Attribute `HAS_FEEDPARSER`
 

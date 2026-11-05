@@ -1,6 +1,6 @@
 # parrot.flows.dev_flow
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_flow/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_flow/__init__.py)
 
 Dev-flow — SDD-oriented AgentsFlow for feature development (FEAT-412).
 
@@ -26,36 +26,36 @@ drags in aiohttp/redis/dispatcher machinery.
 
 ## Alias `DevFlowBrief`
 
-Re-exported from [`parrot.flows.dev_flow.models.DevFlowBrief`](ref:parrot.flows.dev_flow.models).
+Re-exported from [`parrot.flows.dev_flow.models.DevFlowBrief`](API-Reference-parrot.flows.dev_flow.models).
 
 ## Alias `DevFlowModelPlan`
 
-Re-exported from [`parrot.flows.dev_flow.models.DevFlowModelPlan`](ref:parrot.flows.dev_flow.models).
+Re-exported from [`parrot.flows.dev_flow.models.DevFlowModelPlan`](API-Reference-parrot.flows.dev_flow.models).
 
 ## Alias `DevRequestBrief`
 
-Re-exported from [`parrot.flows.dev_flow.models.DevRequestBrief`](ref:parrot.flows.dev_flow.models).
+Re-exported from [`parrot.flows.dev_flow.models.DevRequestBrief`](API-Reference-parrot.flows.dev_flow.models).
 
 ## Alias `DevRequestKind`
 
-Re-exported from [`parrot.flows.dev_flow.models.DevRequestKind`](ref:parrot.flows.dev_flow.models).
+Re-exported from [`parrot.flows.dev_flow.models.DevRequestKind`](API-Reference-parrot.flows.dev_flow.models).
 
 ## Alias `IdeationOutput`
 
-Re-exported from [`parrot.flows.dev_flow.models.IdeationOutput`](ref:parrot.flows.dev_flow.models).
+Re-exported from [`parrot.flows.dev_flow.models.IdeationOutput`](API-Reference-parrot.flows.dev_flow.models).
 
 ## Alias `ResearchPartnerPlan`
 
-Re-exported from [`parrot.flows.dev_flow.models.ResearchPartnerPlan`](ref:parrot.flows.dev_flow.models).
+Re-exported from [`parrot.flows.dev_flow.models.ResearchPartnerPlan`](API-Reference-parrot.flows.dev_flow.models).
 
 ## Alias `ReviewPairPlan`
 
-Re-exported from [`parrot.flows.dev_flow.models.ReviewPairPlan`](ref:parrot.flows.dev_flow.models).
+Re-exported from [`parrot.flows.dev_flow.models.ReviewPairPlan`](API-Reference-parrot.flows.dev_flow.models).
 
 ## Alias `parse_dev_brief`
 
-Re-exported from [`parrot.flows.dev_flow.models.parse_dev_brief`](ref:parrot.flows.dev_flow.models).
+Re-exported from [`parrot.flows.dev_flow.models.parse_dev_brief`](API-Reference-parrot.flows.dev_flow.models).
 
 ## Alias `resolve_model_plan`
 
-Re-exported from [`parrot.flows.dev_flow.models.resolve_model_plan`](ref:parrot.flows.dev_flow.models).
+Re-exported from [`parrot.flows.dev_flow.models.resolve_model_plan`](API-Reference-parrot.flows.dev_flow.models).

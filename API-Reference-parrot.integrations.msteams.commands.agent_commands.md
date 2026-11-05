@@ -1,6 +1,6 @@
 # parrot.integrations.msteams.commands.agent_commands
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/commands/agent_commands.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msteams/commands/agent_commands.py)
 
 Core agent commands for MS Teams (FEAT-XXX).
 
@@ -129,8 +129,8 @@ Handle /clear -- clear conversation history.
 
 ## Alias `MSTeamsCommandRouter`
 
-Re-exported from [`parrot.integrations.msteams.commands.MSTeamsCommandRouter`](ref:parrot.integrations.msteams.commands).
+Re-exported from [`parrot.integrations.msteams.commands.MSTeamsCommandRouter`](API-Reference-parrot.integrations.msteams.commands).
 
 ## Alias `parse_kwargs`
 
-Re-exported from [`parrot.integrations.utils.parse_kwargs`](ref:parrot.integrations.utils).
+Re-exported from [`parrot.integrations.utils.parse_kwargs`](API-Reference-parrot.integrations.utils).

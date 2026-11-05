@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui_renderers._graph_svg
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-visualizations/src/parrot/outputs/a2ui_renderers/_graph_svg.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-visualizations/src/parrot/outputs/a2ui_renderers/_graph_svg.py)
 
 Shared static ``Graph`` SVG renderer (FEAT-529 Module 6).
 

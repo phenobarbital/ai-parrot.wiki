@@ -1,6 +1,6 @@
 # parrot.integrations.matrix.crew.swarm
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/swarm.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/swarm.py)
 
 Concurrent swarm session manager for the Matrix agent swarm (FEAT-463).
 
@@ -11,15 +11,15 @@ single-session-per-room limit with a concurrent, per-session-id map.
 
 ## Alias `CollaborativeConfig`
 
-Re-exported from [`parrot.integrations.matrix.crew.config.CollaborativeConfig`](ref:parrot.integrations.matrix.crew.config).
+Re-exported from [`parrot.integrations.matrix.crew.config.CollaborativeConfig`](API-Reference-parrot.integrations.matrix.crew.config).
 
 ## Alias `MatrixCollaborativeSession`
 
-Re-exported from [`parrot.integrations.matrix.crew.session.MatrixCollaborativeSession`](ref:parrot.integrations.matrix.crew.session).
+Re-exported from [`parrot.integrations.matrix.crew.session.MatrixCollaborativeSession`](API-Reference-parrot.integrations.matrix.crew.session).
 
 ## Alias `MatrixCrewTransport`
 
-Re-exported from [`parrot.integrations.matrix.crew.transport.MatrixCrewTransport`](ref:parrot.integrations.matrix.crew.transport).
+Re-exported from [`parrot.integrations.matrix.crew.transport.MatrixCrewTransport`](API-Reference-parrot.integrations.matrix.crew.transport).
 
 ## Class `SwarmSessionManager`
 

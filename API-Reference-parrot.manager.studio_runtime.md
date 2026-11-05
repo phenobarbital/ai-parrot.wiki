@@ -1,12 +1,12 @@
 # parrot.manager.studio_runtime
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/manager/studio_runtime.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/manager/studio_runtime.py)
 
 Studio agent runtime (spec §2.6/§2.7/§2.7a). Instances live only in StudioRuntimeCache.
 
 ## Alias `StudioAgentBuilder`
 
-Re-exported from [`parrot.manager.studio_builder.StudioAgentBuilder`](ref:parrot.manager.studio_builder).
+Re-exported from [`parrot.manager.studio_builder.StudioAgentBuilder`](API-Reference-parrot.manager.studio_builder).
 
 ## Class `StudioAgentRuntime`
 
@@ -156,11 +156,11 @@ runtime created; the shared root goes away only when it is empty.
 
 ## Alias `StudioCacheEntry`
 
-Re-exported from [`parrot.manager.studio_cache.StudioCacheEntry`](ref:parrot.manager.studio_cache).
+Re-exported from [`parrot.manager.studio_cache.StudioCacheEntry`](API-Reference-parrot.manager.studio_cache).
 
 ## Alias `StudioRuntimeCache`
 
-Re-exported from [`parrot.manager.studio_cache.StudioRuntimeCache`](ref:parrot.manager.studio_cache).
+Re-exported from [`parrot.manager.studio_cache.StudioRuntimeCache`](API-Reference-parrot.manager.studio_cache).
 
 ## Function `add_studio_runtime_hooks`
 

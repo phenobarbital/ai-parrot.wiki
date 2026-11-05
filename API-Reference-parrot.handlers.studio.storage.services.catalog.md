@@ -1,6 +1,6 @@
 # parrot.handlers.studio.storage.services.catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/storage/services/catalog.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/storage/services/catalog.py)
 
 StudioSkillCatalogService (spec §2.5): partitioned catalogue + derived per-pod search index location.
 
@@ -8,27 +8,27 @@ StudioSkillCatalogService (spec §2.5): partitioned catalogue + derived per-pod 
 
 ## Alias `StudioAssetInput`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioAssetInput`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioAssetInput`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioAssetRecord`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioAssetRecord`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioAssetRecord`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioAssetService`
 
-Re-exported from [`parrot.handlers.studio.storage.services.assets.StudioAssetService`](ref:parrot.handlers.studio.storage.services.assets).
+Re-exported from [`parrot.handlers.studio.storage.services.assets.StudioAssetService`](API-Reference-parrot.handlers.studio.storage.services.assets).
 
 ## Alias `StudioNotFound`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioNotFound`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioNotFound`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioPartition`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioPartition`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioPartition`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioRepositories`
 
-Re-exported from [`parrot.handlers.studio.storage.repositories.StudioRepositories`](ref:parrot.handlers.studio.storage.repositories).
+Re-exported from [`parrot.handlers.studio.storage.repositories.StudioRepositories`](API-Reference-parrot.handlers.studio.storage.repositories).
 
 ## Class `StudioSkillCatalogService`
 
@@ -190,11 +190,11 @@ Returns: `list[StudioSkillRecord]`
 
 ## Alias `StudioSkillRecord`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioSkillRecord`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioSkillRecord`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioWriteGuard`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioWriteGuard`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioWriteGuard`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Attribute `logger`
 
@@ -216,12 +216,12 @@ Returns: `tuple[str, Path]`
 
 ## Alias `studio_runtime_dir`
 
-Re-exported from [`parrot.handlers.studio.storage.services._common.studio_runtime_dir`](ref:parrot.handlers.studio.storage.services._common).
+Re-exported from [`parrot.handlers.studio.storage.services._common.studio_runtime_dir`](API-Reference-parrot.handlers.studio.storage.services._common).
 
 ## Alias `studio_transaction`
 
-Re-exported from [`parrot.handlers.studio.storage.repositories.studio_transaction`](ref:parrot.handlers.studio.storage.repositories).
+Re-exported from [`parrot.handlers.studio.storage.repositories.studio_transaction`](API-Reference-parrot.handlers.studio.storage.repositories).
 
 ## Alias `validate_visibility`
 
-Re-exported from [`parrot.handlers.studio.storage.services._common.validate_visibility`](ref:parrot.handlers.studio.storage.services._common).
+Re-exported from [`parrot.handlers.studio.storage.services._common.validate_visibility`](API-Reference-parrot.handlers.studio.storage.services._common).

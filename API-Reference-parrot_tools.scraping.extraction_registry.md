@@ -1,6 +1,6 @@
 # parrot_tools.scraping.extraction_registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/scraping/extraction_registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/scraping/extraction_registry.py)
 
 ExtractionPlanRegistry — Disk-backed registry for ExtractionPlans.
 
@@ -15,11 +15,11 @@ Extends ``BasePlanRegistry`` with extraction-specific lifecycle management:
 
 ## Alias `BasePlanRegistry`
 
-Re-exported from [`parrot_tools.scraping.base_registry.BasePlanRegistry`](ref:parrot_tools.scraping.base_registry).
+Re-exported from [`parrot_tools.scraping.base_registry.BasePlanRegistry`](API-Reference-parrot_tools.scraping.base_registry).
 
 ## Alias `ExtractionPlan`
 
-Re-exported from [`parrot_tools.scraping.extraction_models.ExtractionPlan`](ref:parrot_tools.scraping.extraction_models).
+Re-exported from [`parrot_tools.scraping.extraction_models.ExtractionPlan`](API-Reference-parrot_tools.scraping.extraction_models).
 
 ## Class `ExtractionPlanRegistry`
 

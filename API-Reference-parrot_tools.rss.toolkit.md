@@ -1,6 +1,6 @@
 # parrot_tools.rss.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/rss/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/rss/toolkit.py)
 
 RSS Feed Reader Toolkit.
 
@@ -15,25 +15,25 @@ Feed parsing requires the ``rss`` extra: ``pip install ai-parrot-tools[rss]``.
 
 ## Alias `ArticleFetcher`
 
-Re-exported from [`parrot_tools.rss.fetcher.ArticleFetcher`](ref:parrot_tools.rss.fetcher).
+Re-exported from [`parrot_tools.rss.fetcher.ArticleFetcher`](API-Reference-parrot_tools.rss.fetcher).
 
 ## Attribute `FeedConfig`
 
 ## Alias `FeedItemMetadata`
 
-Re-exported from [`parrot_tools.rss.models.FeedItemMetadata`](ref:parrot_tools.rss.models).
+Re-exported from [`parrot_tools.rss.models.FeedItemMetadata`](API-Reference-parrot_tools.rss.models).
 
 ## Alias `FeedSite`
 
-Re-exported from [`parrot_tools.rss.models.FeedSite`](ref:parrot_tools.rss.models).
+Re-exported from [`parrot_tools.rss.models.FeedSite`](API-Reference-parrot_tools.rss.models).
 
 ## Alias `GetContentInput`
 
-Re-exported from [`parrot_tools.rss.models.GetContentInput`](ref:parrot_tools.rss.models).
+Re-exported from [`parrot_tools.rss.models.GetContentInput`](API-Reference-parrot_tools.rss.models).
 
 ## Alias `HAS_FEEDPARSER`
 
-Re-exported from [`parrot_tools.rss.fetcher.HAS_FEEDPARSER`](ref:parrot_tools.rss.fetcher).
+Re-exported from [`parrot_tools.rss.fetcher.HAS_FEEDPARSER`](API-Reference-parrot_tools.rss.fetcher).
 
 ## Class `RSSFeedReaderToolkit`
 
@@ -129,16 +129,16 @@ Returns: `List[Dict[str, Any]]` — A list of archived item metadata dictionarie
 
 ## Alias `RSSStorage`
 
-Re-exported from [`parrot_tools.rss.storage.RSSStorage`](ref:parrot_tools.rss.storage).
+Re-exported from [`parrot_tools.rss.storage.RSSStorage`](API-Reference-parrot_tools.rss.storage).
 
 ## Alias `SUMMARY_MAX_CHARS`
 
-Re-exported from [`parrot_tools.rss.models.SUMMARY_MAX_CHARS`](ref:parrot_tools.rss.models).
+Re-exported from [`parrot_tools.rss.models.SUMMARY_MAX_CHARS`](API-Reference-parrot_tools.rss.models).
 
 ## Alias `extract_text`
 
-Re-exported from [`parrot_tools.rss.fetcher.extract_text`](ref:parrot_tools.rss.fetcher).
+Re-exported from [`parrot_tools.rss.fetcher.extract_text`](API-Reference-parrot_tools.rss.fetcher).
 
 ## Alias `make_item_id`
 
-Re-exported from [`parrot_tools.rss.models.make_item_id`](ref:parrot_tools.rss.models).
+Re-exported from [`parrot_tools.rss.models.make_item_id`](API-Reference-parrot_tools.rss.models).

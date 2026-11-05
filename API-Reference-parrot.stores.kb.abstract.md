@@ -1,6 +1,6 @@
 # parrot.stores.kb.abstract
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/stores/kb/abstract.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/stores/kb/abstract.py)
 
 ## Class `AbstractKnowledgeBase`
 
@@ -68,4 +68,4 @@ Returns: `str`
 
 ## Alias `RequestContext`
 
-Re-exported from [`parrot.utils.helpers.RequestContext`](ref:parrot.utils.helpers).
+Re-exported from [`parrot.utils.helpers.RequestContext`](API-Reference-parrot.utils.helpers).

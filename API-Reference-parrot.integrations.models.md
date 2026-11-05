@@ -1,12 +1,12 @@
 # parrot.integrations.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/models.py)
 
 Shared configuration models for Bot Integrations.
 
 ## Alias `A2AAgentConfig`
 
-Re-exported from [`parrot.integrations.a2a.models.A2AAgentConfig`](ref:parrot.integrations.a2a.models).
+Re-exported from [`parrot.integrations.a2a.models.A2AAgentConfig`](API-Reference-parrot.integrations.a2a.models).
 
 ## Class `IntegrationBotConfig`
 
@@ -47,24 +47,24 @@ Returns: `List[str]`
 
 ## Alias `MSAgentIntegrationConfig`
 
-Re-exported from [`parrot.integrations.msagentsdk.models.MSAgentIntegrationConfig`](ref:parrot.integrations.msagentsdk.models).
+Re-exported from [`parrot.integrations.msagentsdk.models.MSAgentIntegrationConfig`](API-Reference-parrot.integrations.msagentsdk.models).
 
 ## Alias `MSAgentSDKConfig`
 
-Re-exported from [`parrot.integrations.msagentsdk.models.MSAgentSDKConfig`](ref:parrot.integrations.msagentsdk.models).
+Re-exported from [`parrot.integrations.msagentsdk.models.MSAgentSDKConfig`](API-Reference-parrot.integrations.msagentsdk.models).
 
 ## Alias `MSTeamsAgentConfig`
 
-Re-exported from [`parrot.integrations.msteams.models.MSTeamsAgentConfig`](ref:parrot.integrations.msteams.models).
+Re-exported from [`parrot.integrations.msteams.models.MSTeamsAgentConfig`](API-Reference-parrot.integrations.msteams.models).
 
 ## Alias `SlackAgentConfig`
 
-Re-exported from [`parrot.integrations.slack.models.SlackAgentConfig`](ref:parrot.integrations.slack.models).
+Re-exported from [`parrot.integrations.slack.models.SlackAgentConfig`](API-Reference-parrot.integrations.slack.models).
 
 ## Alias `TelegramAgentConfig`
 
-Re-exported from [`parrot.integrations.telegram.models.TelegramAgentConfig`](ref:parrot.integrations.telegram.models).
+Re-exported from [`parrot.integrations.telegram.models.TelegramAgentConfig`](API-Reference-parrot.integrations.telegram.models).
 
 ## Alias `WhatsAppAgentConfig`
 
-Re-exported from [`parrot.integrations.whatsapp.models.WhatsAppAgentConfig`](ref:parrot.integrations.whatsapp.models).
+Re-exported from [`parrot.integrations.whatsapp.models.WhatsAppAgentConfig`](API-Reference-parrot.integrations.whatsapp.models).

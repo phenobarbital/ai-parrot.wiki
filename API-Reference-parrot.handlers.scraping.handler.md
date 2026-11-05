@@ -1,6 +1,6 @@
 # parrot.handlers.scraping.handler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/scraping/handler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/scraping/handler.py)
 
 ScrapingHandler — Class-based HTTP view for plan CRUD and scrape/crawl execution.
 
@@ -10,23 +10,23 @@ and integrates with a BasicAgent for LLM-powered plan generation.
 
 ## Alias `CrawlRequest`
 
-Re-exported from [`parrot.handlers.scraping.models.CrawlRequest`](ref:parrot.handlers.scraping.models).
+Re-exported from [`parrot.handlers.scraping.models.CrawlRequest`](API-Reference-parrot.handlers.scraping.models).
 
 ## Alias `JobManager`
 
-Re-exported from [`parrot.handlers.jobs.job.JobManager`](ref:parrot.handlers.jobs.job).
+Re-exported from [`parrot.handlers.jobs.job.JobManager`](API-Reference-parrot.handlers.jobs.job).
 
 ## Alias `PlanCreateRequest`
 
-Re-exported from [`parrot.handlers.scraping.models.PlanCreateRequest`](ref:parrot.handlers.scraping.models).
+Re-exported from [`parrot.handlers.scraping.models.PlanCreateRequest`](API-Reference-parrot.handlers.scraping.models).
 
 ## Alias `PlanSaveRequest`
 
-Re-exported from [`parrot.handlers.scraping.models.PlanSaveRequest`](ref:parrot.handlers.scraping.models).
+Re-exported from [`parrot.handlers.scraping.models.PlanSaveRequest`](API-Reference-parrot.handlers.scraping.models).
 
 ## Alias `ScrapeRequest`
 
-Re-exported from [`parrot.handlers.scraping.models.ScrapeRequest`](ref:parrot.handlers.scraping.models).
+Re-exported from [`parrot.handlers.scraping.models.ScrapeRequest`](API-Reference-parrot.handlers.scraping.models).
 
 ## Class `ScrapingHandler`
 
@@ -106,4 +106,4 @@ Register routes and lifecycle signals on the aiohttp application.
 
 ## Alias `WebScrapingToolkit`
 
-Re-exported from [`parrot.tools.scraping.WebScrapingToolkit`](ref:parrot.tools.scraping).
+Re-exported from `parrot.tools.scraping.WebScrapingToolkit`.

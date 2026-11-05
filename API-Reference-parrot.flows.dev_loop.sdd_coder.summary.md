@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.summary
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/summary.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/summary.py)
 
 Per-seat roll-up of ``sdd-coder`` jobs — the "who did what, for how long,
 at what token cost" table of a feature run.

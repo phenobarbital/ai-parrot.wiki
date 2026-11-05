@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.worktree_baseline
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/sdd/scripts/worktree_baseline.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/scripts/worktree_baseline.py)
 
 Runnable baseline checkout of a base ref, with the compiled extensions in place.
 

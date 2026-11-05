@@ -1,6 +1,6 @@
 # parrot.tools.abstract
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/abstract.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/abstract.py)
 
 Abstract Tool base class for all function-calling tools.in ai-parrot framework.
 
@@ -189,39 +189,39 @@ framework injects them before validation at execution time.
 
 ## Alias `AbstractToolExecutor`
 
-Re-exported from [`parrot.tools.executors.abstract.AbstractToolExecutor`](ref:parrot.tools.executors.abstract).
+Re-exported from [`parrot.tools.executors.abstract.AbstractToolExecutor`](API-Reference-parrot.tools.executors.abstract).
 
 ## Alias `AfterToolCallEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.AfterToolCallEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.AfterToolCallEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `BASE_STATIC_URL`
 
-Re-exported from [`parrot.conf.BASE_STATIC_URL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.BASE_STATIC_URL`](API-Reference-parrot.conf).
 
 ## Alias `BeforeToolCallEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.BeforeToolCallEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.BeforeToolCallEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `CredentialBroker`
 
-Re-exported from [`parrot.auth.broker.CredentialBroker`](ref:parrot.auth.broker).
+Re-exported from [`parrot.auth.broker.CredentialBroker`](API-Reference-parrot.auth.broker).
 
 ## Alias `EventEmitterMixin`
 
-Re-exported from [`parrot.core.events.lifecycle.EventEmitterMixin`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.EventEmitterMixin`](API-Reference-parrot.core.events.lifecycle).
 
 ## Alias `OUTPUT_DIR`
 
-Re-exported from [`parrot.conf.OUTPUT_DIR`](ref:parrot.conf).
+Re-exported from [`parrot.conf.OUTPUT_DIR`](API-Reference-parrot.conf).
 
 ## Alias `STATIC_DIR`
 
-Re-exported from [`parrot.conf.STATIC_DIR`](ref:parrot.conf).
+Re-exported from [`parrot.conf.STATIC_DIR`](API-Reference-parrot.conf).
 
 ## Alias `ToolCallFailedEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.ToolCallFailedEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.ToolCallFailedEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Class `ToolResult`
 
@@ -251,7 +251,7 @@ Attributes:
 
 ## Alias `TraceContext`
 
-Re-exported from [`parrot.core.events.lifecycle.TraceContext`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.TraceContext`](API-Reference-parrot.core.events.lifecycle).
 
 ## Function `current_a2ui_surface_state`
 
@@ -284,10 +284,10 @@ Returns: `Optional[Any]` — The resolved credential (token, API-key dict, …) 
 
 ## Alias `current_turn_tracker`
 
-Re-exported from [`parrot.auth.retry_safety.current_turn_tracker`](ref:parrot.auth.retry_safety).
+Re-exported from [`parrot.auth.retry_safety.current_turn_tracker`](API-Reference-parrot.auth.retry_safety).
 
 ## Alias `gates`
 
-Re-exported from [`parrot.tools.execution_gates`](ref:parrot.tools).
+Re-exported from [`parrot.tools.execution_gates`](API-Reference-parrot.tools).
 
 ## Attribute `logger`

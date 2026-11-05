@@ -1,6 +1,6 @@
 # parrot.integrations.liveavatar.speaker
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/speaker.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/speaker.py)
 
 Per-turn avatar speaker (FEAT-242 Phase A — chat→avatar wiring).
 
@@ -49,7 +49,7 @@ Usage (avatar-OFF / FEAT-256)::
 
 ## Alias `AvatarSessionHandle`
 
-Re-exported from [`parrot.integrations.liveavatar.models.AvatarSessionHandle`](ref:parrot.integrations.liveavatar.models).
+Re-exported from [`parrot.integrations.liveavatar.models.AvatarSessionHandle`](API-Reference-parrot.integrations.liveavatar.models).
 
 ## Class `AvatarTurnSpeaker`
 
@@ -129,12 +129,12 @@ Tear down the consumer task and close the WebSocket (idempotent).
 
 ## Alias `AvatarWebSocket`
 
-Re-exported from [`parrot.integrations.liveavatar.avatar_ws.AvatarWebSocket`](ref:parrot.integrations.liveavatar.avatar_ws).
+Re-exported from [`parrot.integrations.liveavatar.avatar_ws.AvatarWebSocket`](API-Reference-parrot.integrations.liveavatar.avatar_ws).
 
 ## Alias `RoomAudioPublisher`
 
-Re-exported from [`parrot.integrations.liveavatar.room_audio_publisher.RoomAudioPublisher`](ref:parrot.integrations.liveavatar.room_audio_publisher).
+Re-exported from [`parrot.integrations.liveavatar.room_audio_publisher.RoomAudioPublisher`](API-Reference-parrot.integrations.liveavatar.room_audio_publisher).
 
 ## Alias `SpeakableFlattener`
 
-Re-exported from [`parrot.integrations.liveavatar.speakable.SpeakableFlattener`](ref:parrot.integrations.liveavatar.speakable).
+Re-exported from [`parrot.integrations.liveavatar.speakable.SpeakableFlattener`](API-Reference-parrot.integrations.liveavatar.speakable).

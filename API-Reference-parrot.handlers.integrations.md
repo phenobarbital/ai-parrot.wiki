@@ -1,6 +1,6 @@
 # parrot.handlers.integrations
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/integrations.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/integrations.py)
 
 HTTP handler for the OAuth2 integrations endpoints.
 
@@ -59,10 +59,10 @@ Returns: `web.Response` — ``DisconnectResponse`` JSON on success.
 
 ## Alias `IntegrationsService`
 
-Re-exported from [`parrot.auth.oauth2.service.IntegrationsService`](ref:parrot.auth.oauth2.service).
+Re-exported from [`parrot.auth.oauth2.service.IntegrationsService`](API-Reference-parrot.auth.oauth2.service).
 
 ## Alias `WEB_OAUTH_ALLOWED_ORIGINS`
 
-Re-exported from [`parrot.conf.WEB_OAUTH_ALLOWED_ORIGINS`](ref:parrot.conf).
+Re-exported from [`parrot.conf.WEB_OAUTH_ALLOWED_ORIGINS`](API-Reference-parrot.conf).
 
 ## Attribute `logger`

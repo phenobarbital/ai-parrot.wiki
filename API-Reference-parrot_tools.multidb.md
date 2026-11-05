@@ -1,6 +1,6 @@
 # parrot_tools.multidb
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/multidb.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/multidb.py)
 
 Multi-Tier Schema Metadata Caching System for AI-Parrot DatabaseTool
 
@@ -14,7 +14,7 @@ for this common case while gracefully handling discovery of new tables.
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot_tools.abstract.AbstractTool`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.AbstractTool`.
 
 ## Class `EnhancedDatabaseTool`
 

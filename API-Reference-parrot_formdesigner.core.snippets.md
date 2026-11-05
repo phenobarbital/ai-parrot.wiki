@@ -1,6 +1,6 @@
 # parrot_formdesigner.core.snippets
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/core/snippets.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/core/snippets.py)
 
 Snippet, manifest, and sandbox-boundary models for FEAT-459.
 
@@ -63,11 +63,11 @@ Declared power level of a snippet; selects its executor (spec §2).
 
 ## Alias `EventResolution`
 
-Re-exported from [`parrot_formdesigner.core.events.EventResolution`](ref:parrot_formdesigner.core.events).
+Re-exported from [`parrot_formdesigner.core.events.EventResolution`](API-Reference-parrot_formdesigner.core.events).
 
 ## Alias `FormEventName`
 
-Re-exported from [`parrot_formdesigner.core.events.FormEventName`](ref:parrot_formdesigner.core.events).
+Re-exported from [`parrot_formdesigner.core.events.FormEventName`](API-Reference-parrot_formdesigner.core.events).
 
 ## Class `SandboxContext`
 

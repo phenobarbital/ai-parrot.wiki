@@ -1,6 +1,6 @@
 # parrot_tools.cloudsploit.reports
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/cloudsploit/reports.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/cloudsploit/reports.py)
 
 Report generator for CloudSploit scan results.
 
@@ -9,17 +9,17 @@ Uses Jinja2 for templating and xhtml2pdf for PDF generation.
 
 ## Alias `ComparisonReport`
 
-Re-exported from [`parrot_tools.cloudsploit.models.ComparisonReport`](ref:parrot_tools.cloudsploit.models).
+Re-exported from [`parrot_tools.cloudsploit.models.ComparisonReport`](API-Reference-parrot_tools.cloudsploit.models).
 
 ## Attribute `DEFAULT_MAX_FINDINGS`
 
 ## Alias `EcrCollectionResult`
 
-Re-exported from [`parrot_tools.cloudsploit.models.EcrCollectionResult`](ref:parrot_tools.cloudsploit.models).
+Re-exported from [`parrot_tools.cloudsploit.models.EcrCollectionResult`](API-Reference-parrot_tools.cloudsploit.models).
 
 ## Alias `EcrSeverity`
 
-Re-exported from [`parrot_tools.cloudsploit.models.EcrSeverity`](ref:parrot_tools.cloudsploit.models).
+Re-exported from [`parrot_tools.cloudsploit.models.EcrSeverity`](API-Reference-parrot_tools.cloudsploit.models).
 
 ## Class `ReportGenerator`
 
@@ -101,4 +101,4 @@ Returns: `str` — Rendered HTML string when ``output_path`` is ``None``, otherw
 
 ## Alias `ScanResult`
 
-Re-exported from [`parrot_tools.cloudsploit.models.ScanResult`](ref:parrot_tools.cloudsploit.models).
+Re-exported from [`parrot_tools.cloudsploit.models.ScanResult`](API-Reference-parrot_tools.cloudsploit.models).

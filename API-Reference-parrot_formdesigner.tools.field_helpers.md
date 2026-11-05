@@ -1,6 +1,6 @@
 # parrot_formdesigner.tools.field_helpers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/tools/field_helpers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/tools/field_helpers.py)
 
 Helper utilities for supported form field definitions.
 
@@ -10,7 +10,7 @@ form creation/editing flows where agents or UIs need quick reference payloads.
 
 ## Alias `FieldType`
 
-Re-exported from [`parrot_formdesigner.core.types.FieldType`](ref:parrot_formdesigner.core.types).
+Re-exported from [`parrot_formdesigner.core.types.FieldType`](API-Reference-parrot_formdesigner.core.types).
 
 ## Function `get_dependency_rule_snippets`
 

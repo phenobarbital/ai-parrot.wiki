@@ -1,10 +1,10 @@
 # parrot.utils
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/utils/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/utils/__init__.py)
 
 ## Alias `SafeDict`
 
-Re-exported from [`parrot.utils.types.SafeDict`](ref:parrot.utils.types).
+Re-exported from `parrot.utils.types.SafeDict`.
 
 ## Function `cPrint`
 
@@ -19,4 +19,4 @@ Console Print.
 
 ## Alias `parse_toml_config`
 
-Re-exported from [`parrot.utils.toml.parse_toml_config`](ref:parrot.utils.toml).
+Re-exported from [`parrot.utils.toml.parse_toml_config`](API-Reference-parrot.utils.toml).

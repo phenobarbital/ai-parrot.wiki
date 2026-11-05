@@ -1,6 +1,6 @@
 # parrot.tools.spawn
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/spawn.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/spawn.py)
 
 SpawnSubAgentTool — ephemeral sub-agent spawner (FEAT-208).
 
@@ -28,7 +28,7 @@ Usage::
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Class `SpawnSubAgentInput`
 

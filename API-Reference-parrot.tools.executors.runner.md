@@ -1,6 +1,6 @@
 # parrot.tools.executors.runner
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/executors/runner.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/executors/runner.py)
 
 In-process envelope runner shared by LocalToolExecutor and the k8s/qworker worker entrypoints.
 
@@ -17,11 +17,11 @@ on the caller side (or will, when the result returns).
 
 ## Alias `ToolExecutionEnvelope`
 
-Re-exported from [`parrot.tools.executors.abstract.ToolExecutionEnvelope`](ref:parrot.tools.executors.abstract).
+Re-exported from [`parrot.tools.executors.abstract.ToolExecutionEnvelope`](API-Reference-parrot.tools.executors.abstract).
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot.tools.abstract.ToolResult`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.ToolResult`](API-Reference-parrot.tools.abstract).
 
 ## Attribute `logger`
 

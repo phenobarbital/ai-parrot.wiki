@@ -1,6 +1,6 @@
 # parrot.scheduler.jobs
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/scheduler/jobs.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/scheduler/jobs.py)
 
 Picklable APScheduler entrypoints for the scheduler (FEAT-631).
 
@@ -19,7 +19,7 @@ Type: `Final[object]`
 
 ## Alias `SchedulerManager`
 
-Re-exported from [`parrot.scheduler.base.SchedulerManager`](ref:parrot.scheduler.base).
+Re-exported from [`parrot.scheduler.base.SchedulerManager`](API-Reference-parrot.scheduler.base).
 
 ## Function `get_manager`
 

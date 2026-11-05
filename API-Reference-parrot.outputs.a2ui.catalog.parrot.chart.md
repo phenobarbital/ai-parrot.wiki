@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog.parrot.chart
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/chart.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/chart.py)
 
 A2UI ``Chart`` catalog component (Module 5, FEAT-470 TASK-2539 — v1.0 lowering).
 
@@ -18,11 +18,11 @@ lowered tree here contains only Basic Catalog primitives.
 
 ## Alias `BasicNode`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.base.BasicNode`](ref:parrot.outputs.a2ui.catalog.base).
+Re-exported from [`parrot.outputs.a2ui.catalog.base.BasicNode`](API-Reference-parrot.outputs.a2ui.catalog.base).
 
 ## Alias `BasicTree`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.base.BasicTree`](ref:parrot.outputs.a2ui.catalog.base).
+Re-exported from [`parrot.outputs.a2ui.catalog.base.BasicTree`](API-Reference-parrot.outputs.a2ui.catalog.base).
 
 ## Attribute `CHART_INSTRUCTIONS`
 
@@ -53,16 +53,16 @@ Returns: `BasicTree`
 
 ## Alias `Component`
 
-Re-exported from [`parrot.outputs.a2ui.models.Component`](ref:parrot.outputs.a2ui.models).
+Re-exported from [`parrot.outputs.a2ui.models.Component`](API-Reference-parrot.outputs.a2ui.models).
 
 ## Alias `StructuredChartConfig`
 
-Re-exported from [`parrot.models.outputs.StructuredChartConfig`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.StructuredChartConfig`](API-Reference-parrot.models.outputs).
 
 ## Alias `derive_schema`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.parrot._derive.derive_schema`](ref:parrot.outputs.a2ui.catalog.parrot._derive).
+Re-exported from [`parrot.outputs.a2ui.catalog.parrot._derive.derive_schema`](API-Reference-parrot.outputs.a2ui.catalog.parrot._derive).
 
 ## Alias `register_component`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.register_component`](ref:parrot.outputs.a2ui.catalog).
+Re-exported from [`parrot.outputs.a2ui.catalog.register_component`](API-Reference-parrot.outputs.a2ui.catalog).

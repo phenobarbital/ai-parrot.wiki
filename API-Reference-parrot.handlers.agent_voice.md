@@ -1,6 +1,6 @@
 # parrot.handlers.agent_voice
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/agent_voice.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/agent_voice.py)
 
 HTTP handler for voice agent interaction (FEAT-231).
 
@@ -35,7 +35,7 @@ Added by FEAT-231 (AgentTalk Voice Support).
 
 ## Alias `AgentTalk`
 
-Re-exported from [`parrot.handlers.agent.AgentTalk`](ref:parrot.handlers.agent).
+Re-exported from [`parrot.handlers.agent.AgentTalk`](API-Reference-parrot.handlers.agent).
 
 ## Class `AgentTranscribeOnly`
 

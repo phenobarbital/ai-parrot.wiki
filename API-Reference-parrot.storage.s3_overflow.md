@@ -1,6 +1,6 @@
 # parrot.storage.s3_overflow
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/storage/s3_overflow.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/storage/s3_overflow.py)
 
 S3 Overflow Manager — backward-compatible subclass of OverflowStore.
 
@@ -13,11 +13,11 @@ FEAT-116: dynamodb-fallback-redis — Module 2 (OverflowStore generalization).
 
 ## Alias `OverflowStore`
 
-Re-exported from [`parrot.storage.overflow.OverflowStore`](ref:parrot.storage.overflow).
+Re-exported from [`parrot.storage.overflow.OverflowStore`](API-Reference-parrot.storage.overflow).
 
 ## Alias `S3FileManager`
 
-Re-exported from [`parrot.interfaces.file.s3.S3FileManager`](ref:parrot.interfaces.file.s3).
+Re-exported from [`parrot.interfaces.file.s3.S3FileManager`](API-Reference-parrot.interfaces.file.s3).
 
 ## Class `S3OverflowManager`
 

@@ -1,6 +1,6 @@
 # parrot.outputs.formats.infographic_html
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-visualizations/src/parrot/outputs/formats/infographic_html.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-visualizations/src/parrot/outputs/formats/infographic_html.py)
 
 Infographic HTML Renderer for AI-Parrot.
 
@@ -14,103 +14,103 @@ negotiation in get_infographic() decides which one to use.
 
 ## Alias `AccordionBlock`
 
-Re-exported from [`parrot.models.infographic.AccordionBlock`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.AccordionBlock`](API-Reference-parrot.models.infographic).
 
 ## Alias `AccordionItem`
 
-Re-exported from [`parrot.models.infographic.AccordionItem`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.AccordionItem`](API-Reference-parrot.models.infographic).
 
 ## Alias `BaseRenderer`
 
-Re-exported from [`parrot.outputs.formats.base.BaseRenderer`](ref:parrot.outputs.formats.base).
+Re-exported from [`parrot.outputs.formats.base.BaseRenderer`](API-Reference-parrot.outputs.formats.base).
 
 ## Alias `BlockType`
 
-Re-exported from [`parrot.models.infographic.BlockType`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.BlockType`](API-Reference-parrot.models.infographic).
 
 ## Alias `BulletListBlock`
 
-Re-exported from [`parrot.models.infographic.BulletListBlock`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.BulletListBlock`](API-Reference-parrot.models.infographic).
 
 ## Alias `BulletListStyle`
 
-Re-exported from [`parrot.models.infographic.BulletListStyle`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.BulletListStyle`](API-Reference-parrot.models.infographic).
 
 ## Alias `CalloutBlock`
 
-Re-exported from [`parrot.models.infographic.CalloutBlock`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.CalloutBlock`](API-Reference-parrot.models.infographic).
 
 ## Alias `CalloutLevel`
 
-Re-exported from [`parrot.models.infographic.CalloutLevel`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.CalloutLevel`](API-Reference-parrot.models.infographic).
 
 ## Alias `CardGridBlock`
 
-Re-exported from [`parrot.models.infographic.CardGridBlock`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.CardGridBlock`](API-Reference-parrot.models.infographic).
 
 ## Alias `ChainBlock`
 
-Re-exported from [`parrot.models.infographic.ChainBlock`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.ChainBlock`](API-Reference-parrot.models.infographic).
 
 ## Alias `ChainNode`
 
-Re-exported from [`parrot.models.infographic.ChainNode`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.ChainNode`](API-Reference-parrot.models.infographic).
 
 ## Alias `ChangelogEntry`
 
-Re-exported from [`parrot.models.infographic.ChangelogEntry`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.ChangelogEntry`](API-Reference-parrot.models.infographic).
 
 ## Alias `ChartBlock`
 
-Re-exported from [`parrot.models.infographic.ChartBlock`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.ChartBlock`](API-Reference-parrot.models.infographic).
 
 ## Alias `ChartDataSeries`
 
-Re-exported from [`parrot.models.infographic.ChartDataSeries`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.ChartDataSeries`](API-Reference-parrot.models.infographic).
 
 ## Alias `ChartType`
 
-Re-exported from [`parrot.models.infographic.ChartType`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.ChartType`](API-Reference-parrot.models.infographic).
 
 ## Alias `ChecklistBlock`
 
-Re-exported from [`parrot.models.infographic.ChecklistBlock`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.ChecklistBlock`](API-Reference-parrot.models.infographic).
 
 ## Alias `ChecklistItem`
 
-Re-exported from [`parrot.models.infographic.ChecklistItem`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.ChecklistItem`](API-Reference-parrot.models.infographic).
 
 ## Alias `CodeBlock`
 
-Re-exported from [`parrot.models.infographic.CodeBlock`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.CodeBlock`](API-Reference-parrot.models.infographic).
 
 ## Alias `ColumnDef`
 
-Re-exported from [`parrot.models.infographic.ColumnDef`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.ColumnDef`](API-Reference-parrot.models.infographic).
 
 ## Alias `DesignSystem`
 
-Re-exported from [`parrot.outputs.formats.assets.design_system.DesignSystem`](ref:parrot.outputs.formats.assets.design_system).
+Re-exported from [`parrot.outputs.formats.assets.design_system.DesignSystem`](API-Reference-parrot.outputs.formats.assets.design_system).
 
 ## Alias `DividerBlock`
 
-Re-exported from [`parrot.models.infographic.DividerBlock`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.DividerBlock`](API-Reference-parrot.models.infographic).
 
 ## Alias `DocumentMeta`
 
-Re-exported from [`parrot.models.infographic.DocumentMeta`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.DocumentMeta`](API-Reference-parrot.models.infographic).
 
 ## Alias `GridCard`
 
-Re-exported from [`parrot.models.infographic.GridCard`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.GridCard`](API-Reference-parrot.models.infographic).
 
 ## Alias `HeroCardBlock`
 
-Re-exported from [`parrot.models.infographic.HeroCardBlock`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.HeroCardBlock`](API-Reference-parrot.models.infographic).
 
 ## Alias `ImageBlock`
 
-Re-exported from [`parrot.models.infographic.ImageBlock`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.ImageBlock`](API-Reference-parrot.models.infographic).
 
 ## Class `InfographicHTMLRenderer`
 
@@ -159,82 +159,82 @@ Returns: `str` — Complete HTML5 string with inline CSS.
 
 ## Alias `InfographicResponse`
 
-Re-exported from [`parrot.models.infographic.InfographicResponse`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.InfographicResponse`](API-Reference-parrot.models.infographic).
 
 ## Alias `OutputMode`
 
-Re-exported from [`parrot.models.outputs.OutputMode`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
 ## Alias `ProgressBlock`
 
-Re-exported from [`parrot.models.infographic.ProgressBlock`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.ProgressBlock`](API-Reference-parrot.models.infographic).
 
 ## Alias `QuoteBlock`
 
-Re-exported from [`parrot.models.infographic.QuoteBlock`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.QuoteBlock`](API-Reference-parrot.models.infographic).
 
 ## Attribute `SETLANG_JS`
 
 ## Alias `StepItem`
 
-Re-exported from [`parrot.models.infographic.StepItem`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.StepItem`](API-Reference-parrot.models.infographic).
 
 ## Alias `StepsBlock`
 
-Re-exported from [`parrot.models.infographic.StepsBlock`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.StepsBlock`](API-Reference-parrot.models.infographic).
 
 ## Alias `SummaryBlock`
 
-Re-exported from [`parrot.models.infographic.SummaryBlock`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.SummaryBlock`](API-Reference-parrot.models.infographic).
 
 ## Attribute `TAB_JS`
 
 ## Alias `TabPane`
 
-Re-exported from [`parrot.models.infographic.TabPane`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.TabPane`](API-Reference-parrot.models.infographic).
 
 ## Alias `TabViewBlock`
 
-Re-exported from [`parrot.models.infographic.TabViewBlock`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.TabViewBlock`](API-Reference-parrot.models.infographic).
 
 ## Alias `TableBlock`
 
-Re-exported from [`parrot.models.infographic.TableBlock`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.TableBlock`](API-Reference-parrot.models.infographic).
 
 ## Alias `TableStyle`
 
-Re-exported from [`parrot.models.infographic.TableStyle`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.TableStyle`](API-Reference-parrot.models.infographic).
 
 ## Alias `ThemeConfig`
 
-Re-exported from [`parrot.models.infographic.ThemeConfig`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.ThemeConfig`](API-Reference-parrot.models.infographic).
 
 ## Alias `TimelineBlock`
 
-Re-exported from [`parrot.models.infographic.TimelineBlock`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.TimelineBlock`](API-Reference-parrot.models.infographic).
 
 ## Alias `TitleBlock`
 
-Re-exported from [`parrot.models.infographic.TitleBlock`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.TitleBlock`](API-Reference-parrot.models.infographic).
 
 ## Alias `TrendDirection`
 
-Re-exported from [`parrot.models.infographic.TrendDirection`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.TrendDirection`](API-Reference-parrot.models.infographic).
 
 ## Alias `format_cell`
 
-Re-exported from [`parrot.outputs.a2ui_renderers._table_format.format_cell`](ref:parrot.outputs.a2ui_renderers._table_format).
+Re-exported from [`parrot.outputs.a2ui_renderers._table_format.format_cell`](API-Reference-parrot.outputs.a2ui_renderers._table_format).
 
 ## Alias `is_numeric_column`
 
-Re-exported from [`parrot.outputs.a2ui_renderers._table_format.is_numeric_column`](ref:parrot.outputs.a2ui_renderers._table_format).
+Re-exported from [`parrot.outputs.a2ui_renderers._table_format.is_numeric_column`](API-Reference-parrot.outputs.a2ui_renderers._table_format).
 
 ## Attribute `logger`
 
 ## Alias `register_renderer`
 
-Re-exported from [`parrot.outputs.formats.register_renderer`](ref:parrot.outputs.formats).
+Re-exported from [`parrot.outputs.formats.register_renderer`](API-Reference-parrot.outputs.formats).
 
 ## Alias `theme_registry`
 
-Re-exported from [`parrot.models.infographic.theme_registry`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.theme_registry`](API-Reference-parrot.models.infographic).

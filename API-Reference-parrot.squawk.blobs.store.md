@@ -1,6 +1,6 @@
 # parrot.squawk.blobs.store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-squawk/src/parrot/squawk/blobs/store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-squawk/src/parrot/squawk/blobs/store.py)
 
 Content-addressed byte-object store with owner/grant ACL, TTL and dedup (FEAT-746 M5).
 
@@ -24,15 +24,15 @@ Fields:
 
 ## Alias `HandleClaimError`
 
-Re-exported from [`parrot.interagent.HandleClaimError`](ref:parrot.interagent).
+Re-exported from [`parrot.interagent.HandleClaimError`](API-Reference-parrot.interagent).
 
 ## Alias `HandleOwner`
 
-Re-exported from [`parrot.interagent.HandleOwner`](ref:parrot.interagent).
+Re-exported from [`parrot.interagent.HandleOwner`](API-Reference-parrot.interagent).
 
 ## Alias `MediaType`
 
-Re-exported from [`parrot.interagent.MediaType`](ref:parrot.interagent).
+Re-exported from [`parrot.interagent.MediaType`](API-Reference-parrot.interagent).
 
 ## Class `SquawkBlobStore`
 

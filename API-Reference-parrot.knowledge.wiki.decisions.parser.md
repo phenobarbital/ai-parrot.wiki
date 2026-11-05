@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.decisions.parser
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/parser.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/parser.py)
 
 Bounded ADR Markdown subset parser (FEAT-578 Module 3).
 
@@ -14,29 +14,29 @@ produced elsewhere (``decisions/generation.py``).
 
 ## Alias `ADR_PARSE_FAILED`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_PARSE_FAILED`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_PARSE_FAILED`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Attribute `ADR_REFERENCE_RE`
 
 ## Alias `ADR_STATUS_CONFLICT`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_STATUS_CONFLICT`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_STATUS_CONFLICT`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionDiagnostic`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionDiagnostic`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionDiagnostic`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionLink`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionLink`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionLink`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionRecord`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionRecord`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionRecord`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `EvidenceRef`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.EvidenceRef`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.EvidenceRef`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Attribute `FILENAME_ID_RE`
 
@@ -48,7 +48,7 @@ Re-exported from [`parrot.knowledge.wiki.decisions.models.EvidenceRef`](ref:parr
 
 ## Alias `documented_decision_id`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.codec.documented_decision_id`](ref:parrot.knowledge.wiki.decisions.codec).
+Re-exported from [`parrot.knowledge.wiki.decisions.codec.documented_decision_id`](API-Reference-parrot.knowledge.wiki.decisions.codec).
 
 ## Function `normalize_adr_alias`
 
@@ -65,7 +65,7 @@ Returns: `str | None`
 
 ## Alias `normalize_rel_path`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.codec.normalize_rel_path`](ref:parrot.knowledge.wiki.decisions.codec).
+Re-exported from [`parrot.knowledge.wiki.decisions.codec.normalize_rel_path`](API-Reference-parrot.knowledge.wiki.decisions.codec).
 
 ## Function `parse_adr`
 

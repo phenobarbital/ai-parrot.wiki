@@ -1,6 +1,6 @@
 # parrot.loaders.abstract
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/loaders/abstract.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/loaders/abstract.py)
 
 ## Class `AbstractLoader`
 
@@ -287,43 +287,43 @@ Returns: `list[Document]` — List of chunked documents
 
 ## Alias `CUDA_DEFAULT_DEVICE`
 
-Re-exported from [`parrot.conf.CUDA_DEFAULT_DEVICE`](ref:parrot.conf).
+Re-exported from [`parrot.conf.CUDA_DEFAULT_DEVICE`](API-Reference-parrot.conf).
 
 ## Alias `CUDA_DEFAULT_DEVICE_NUMBER`
 
-Re-exported from [`parrot.conf.CUDA_DEFAULT_DEVICE_NUMBER`](ref:parrot.conf).
+Re-exported from [`parrot.conf.CUDA_DEFAULT_DEVICE_NUMBER`](API-Reference-parrot.conf).
 
 ## Alias `DEFAULT_GROQ_MODEL`
 
-Re-exported from [`parrot.conf.DEFAULT_GROQ_MODEL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.DEFAULT_GROQ_MODEL`](API-Reference-parrot.conf).
 
 ## Alias `DEFAULT_LLM_MODEL`
 
-Re-exported from [`parrot.conf.DEFAULT_LLM_MODEL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.DEFAULT_LLM_MODEL`](API-Reference-parrot.conf).
 
 ## Alias `DEFAULT_LLM_TEMPERATURE`
 
-Re-exported from [`parrot.conf.DEFAULT_LLM_TEMPERATURE`](ref:parrot.conf).
+Re-exported from [`parrot.conf.DEFAULT_LLM_TEMPERATURE`](API-Reference-parrot.conf).
 
 ## Alias `Document`
 
-Re-exported from [`parrot.stores.models.Document`](ref:parrot.stores.models).
+Re-exported from [`parrot.stores.models.Document`](API-Reference-parrot.stores.models).
 
 ## Alias `LLMFactory`
 
-Re-exported from [`parrot.clients.factory.LLMFactory`](ref:parrot.clients.factory).
+Re-exported from [`parrot.clients.factory.LLMFactory`](API-Reference-parrot.clients.factory).
 
 ## Alias `LateChunkingProcessor`
 
-Re-exported from [`parrot.stores.utils.chunking.LateChunkingProcessor`](ref:parrot.stores.utils.chunking).
+Re-exported from [`parrot.stores.utils.chunking.LateChunkingProcessor`](API-Reference-parrot.stores.utils.chunking).
 
 ## Alias `MarkdownTextSplitter`
 
-Re-exported from [`parrot.loaders.splitters.MarkdownTextSplitter`](ref:parrot.loaders.splitters).
+Re-exported from [`parrot.loaders.splitters.MarkdownTextSplitter`](API-Reference-parrot.loaders.splitters).
 
 ## Alias `SemanticTextSplitter`
 
-Re-exported from [`parrot.loaders.splitters.SemanticTextSplitter`](ref:parrot.loaders.splitters).
+Re-exported from [`parrot.loaders.splitters.SemanticTextSplitter`](API-Reference-parrot.loaders.splitters).
 
 ## Class `Seq2SeqGenerator`
 
@@ -345,4 +345,4 @@ pipelines produced, so callers keep reading ``result[0]["summary_text"]``.
 
 ## Alias `TokenTextSplitter`
 
-Re-exported from [`parrot.loaders.splitters.TokenTextSplitter`](ref:parrot.loaders.splitters).
+Re-exported from [`parrot.loaders.splitters.TokenTextSplitter`](API-Reference-parrot.loaders.splitters).

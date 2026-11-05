@@ -1,6 +1,6 @@
 # parrot.observability.recorders.factory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/observability/recorders/factory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/observability/recorders/factory.py)
 
 build_recorders_from_config — map an ObservabilityConfig to recorder backends.
 
@@ -10,15 +10,15 @@ about concrete backend classes.
 
 ## Alias `AbstractLogger`
 
-Re-exported from [`parrot.observability.recorders.base.AbstractLogger`](ref:parrot.observability.recorders.base).
+Re-exported from [`parrot.observability.recorders.base.AbstractLogger`](API-Reference-parrot.observability.recorders.base).
 
 ## Alias `LoggingUsageRecorder`
 
-Re-exported from [`parrot.observability.recorders.logging_recorder.LoggingUsageRecorder`](ref:parrot.observability.recorders.logging_recorder).
+Re-exported from [`parrot.observability.recorders.logging_recorder.LoggingUsageRecorder`](API-Reference-parrot.observability.recorders.logging_recorder).
 
 ## Alias `ObservabilityConfig`
 
-Re-exported from [`parrot.observability.config.ObservabilityConfig`](ref:parrot.observability.config).
+Re-exported from [`parrot.observability.config.ObservabilityConfig`](API-Reference-parrot.observability.config).
 
 ## Function `build_recorders_from_config`
 

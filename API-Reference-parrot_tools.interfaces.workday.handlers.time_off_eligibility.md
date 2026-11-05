@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.workday.handlers.time_off_eligibility
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/time_off_eligibility.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/time_off_eligibility.py)
 
 TimeOffEligibilityType — read handler for Get_Time_Off_Types.
 
@@ -10,7 +10,7 @@ Workday Absence Management and returns them as a list of
 
 ## Alias `TimeOffEligibility`
 
-Re-exported from [`parrot_tools.interfaces.workday.models.time_off_eligibility.TimeOffEligibility`](ref:parrot_tools.interfaces.workday.models.time_off_eligibility).
+Re-exported from [`parrot_tools.interfaces.workday.models.time_off_eligibility.TimeOffEligibility`](API-Reference-parrot_tools.interfaces.workday.models.time_off_eligibility).
 
 ## Class `TimeOffEligibilityType`
 
@@ -31,4 +31,4 @@ Returns: `pd.DataFrame` — DataFrame with columns: time_off_type_id, name, desc
 
 ## Alias `WorkdayTypeBase`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.base.WorkdayTypeBase`](ref:parrot_tools.interfaces.workday.handlers.base).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.base.WorkdayTypeBase`](API-Reference-parrot_tools.interfaces.workday.handlers.base).

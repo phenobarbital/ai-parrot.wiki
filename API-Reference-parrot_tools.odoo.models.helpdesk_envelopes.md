@@ -1,16 +1,16 @@
 # parrot_tools.odoo.models.helpdesk_envelopes
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/odoo/models/helpdesk_envelopes.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/odoo/models/helpdesk_envelopes.py)
 
 Result envelopes returned by :class:`~parrot_tools.odoo.helpdesk.OdooHelpdeskToolkit` tools.
 
 ## Alias `FieldSelectionMetadata`
 
-Re-exported from [`parrot_tools.odoo.models.envelopes.FieldSelectionMetadata`](ref:parrot_tools.odoo.models.envelopes).
+Re-exported from [`parrot_tools.odoo.models.envelopes.FieldSelectionMetadata`](API-Reference-parrot_tools.odoo.models.envelopes).
 
 ## Alias `HelpdeskMessage`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_entities.HelpdeskMessage`](ref:parrot_tools.odoo.models.helpdesk_entities).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_entities.HelpdeskMessage`](API-Reference-parrot_tools.odoo.models.helpdesk_entities).
 
 ## Class `HelpdeskReferenceItem`
 
@@ -38,27 +38,27 @@ Fields:
 
 ## Alias `HelpdeskSla`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_entities.HelpdeskSla`](ref:parrot_tools.odoo.models.helpdesk_entities).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_entities.HelpdeskSla`](API-Reference-parrot_tools.odoo.models.helpdesk_entities).
 
 ## Alias `HelpdeskSlaStatus`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_entities.HelpdeskSlaStatus`](ref:parrot_tools.odoo.models.helpdesk_entities).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_entities.HelpdeskSlaStatus`](API-Reference-parrot_tools.odoo.models.helpdesk_entities).
 
 ## Alias `HelpdeskStageInfo`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_entities.HelpdeskStageInfo`](ref:parrot_tools.odoo.models.helpdesk_entities).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_entities.HelpdeskStageInfo`](API-Reference-parrot_tools.odoo.models.helpdesk_entities).
 
 ## Alias `HelpdeskTicket`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_entities.HelpdeskTicket`](ref:parrot_tools.odoo.models.helpdesk_entities).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_entities.HelpdeskTicket`](API-Reference-parrot_tools.odoo.models.helpdesk_entities).
 
 ## Alias `HelpdeskTicketAlarm`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_entities.HelpdeskTicketAlarm`](ref:parrot_tools.odoo.models.helpdesk_entities).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_entities.HelpdeskTicketAlarm`](API-Reference-parrot_tools.odoo.models.helpdesk_entities).
 
 ## Alias `Many2one`
 
-Re-exported from [`parrot_tools.odoo.models.entities.Many2one`](ref:parrot_tools.odoo.models.entities).
+Re-exported from [`parrot_tools.odoo.models.entities.Many2one`](API-Reference-parrot_tools.odoo.models.entities).
 
 ## Class `SlaPolicyListResult`
 

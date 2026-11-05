@@ -1,28 +1,28 @@
 # parrot.handlers.studio.toolkit_overrides
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/toolkit_overrides.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/toolkit_overrides.py)
 
 Per-user toolkit override endpoints (FEAT-593): /agents/{name}/toolkits/{slug}/me.
 
 ## Alias `AgentToolingStore`
 
-Re-exported from [`parrot.handlers.studio.tooling_store.AgentToolingStore`](ref:parrot.handlers.studio.tooling_store).
+Re-exported from [`parrot.handlers.studio.tooling_store.AgentToolingStore`](API-Reference-parrot.handlers.studio.tooling_store).
 
 ## Alias `SECRET_MASK`
 
-Re-exported from [`parrot.tools.spec.SECRET_MASK`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.SECRET_MASK`](API-Reference-parrot.tools.spec).
 
 ## Alias `ServerManagedParamsRejected`
 
-Re-exported from [`parrot.handlers.studio.tooling_store.ServerManagedParamsRejected`](ref:parrot.handlers.studio.tooling_store).
+Re-exported from [`parrot.handlers.studio.tooling_store.ServerManagedParamsRejected`](API-Reference-parrot.handlers.studio.tooling_store).
 
 ## Alias `StudioBaseView`
 
-Re-exported from [`parrot.handlers.studio._base.StudioBaseView`](ref:parrot.handlers.studio._base).
+Re-exported from [`parrot.handlers.studio._base.StudioBaseView`](API-Reference-parrot.handlers.studio._base).
 
 ## Alias `StudioError`
 
-Re-exported from [`parrot.handlers.studio.models.StudioError`](ref:parrot.handlers.studio.models).
+Re-exported from [`parrot.handlers.studio.models.StudioError`](API-Reference-parrot.handlers.studio.models).
 
 ## Class `StudioUserToolkitOverrideHandler`
 
@@ -48,32 +48,32 @@ Remove the caller's override and its user-scoped vault credential.
 
 ## Alias `ToolkitConfigService`
 
-Re-exported from [`parrot.handlers.toolkit_persistence.ToolkitConfigService`](ref:parrot.handlers.toolkit_persistence).
+Re-exported from [`parrot.handlers.toolkit_persistence.ToolkitConfigService`](API-Reference-parrot.handlers.toolkit_persistence).
 
 ## Alias `UserToolkitOverride`
 
-Re-exported from [`parrot.handlers.toolkit_persistence.UserToolkitOverride`](ref:parrot.handlers.toolkit_persistence).
+Re-exported from [`parrot.handlers.toolkit_persistence.UserToolkitOverride`](API-Reference-parrot.handlers.toolkit_persistence).
 
 ## Alias `delete_vault_credential`
 
-Re-exported from [`parrot.security.vault_utils.delete_vault_credential`](ref:parrot.security.vault_utils).
+Re-exported from [`parrot.security.vault_utils.delete_vault_credential`](API-Reference-parrot.security.vault_utils).
 
 ## Alias `reject_server_managed`
 
-Re-exported from [`parrot.handlers.studio.tooling_store.reject_server_managed`](ref:parrot.handlers.studio.tooling_store).
+Re-exported from [`parrot.handlers.studio.tooling_store.reject_server_managed`](API-Reference-parrot.handlers.studio.tooling_store).
 
 ## Alias `retrieve_vault_credential`
 
-Re-exported from [`parrot.security.vault_utils.retrieve_vault_credential`](ref:parrot.security.vault_utils).
+Re-exported from [`parrot.security.vault_utils.retrieve_vault_credential`](API-Reference-parrot.security.vault_utils).
 
 ## Alias `secret_paths`
 
-Re-exported from [`parrot.tools.config_schema.secret_paths`](ref:parrot.tools.config_schema).
+Re-exported from [`parrot.tools.config_schema.secret_paths`](API-Reference-parrot.tools.config_schema).
 
 ## Alias `store_vault_credential`
 
-Re-exported from [`parrot.security.vault_utils.store_vault_credential`](ref:parrot.security.vault_utils).
+Re-exported from [`parrot.security.vault_utils.store_vault_credential`](API-Reference-parrot.security.vault_utils).
 
 ## Alias `toolkit_override_vault_name`
 
-Re-exported from [`parrot.tools.spec.toolkit_override_vault_name`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.toolkit_override_vault_name`](API-Reference-parrot.tools.spec).

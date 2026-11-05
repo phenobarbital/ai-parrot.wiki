@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.concept_catalog.seed
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/concept_catalog/seed.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/ontology/concept_catalog/seed.py)
 
 Concept Catalog YAML seed utility (FEAT-159 TASK-1090).
 
@@ -21,11 +21,11 @@ Usage (example)::
 
 ## Alias `ConceptCatalogService`
 
-Re-exported from [`parrot.knowledge.ontology.concept_catalog.service.ConceptCatalogService`](ref:parrot.knowledge.ontology.concept_catalog.service).
+Re-exported from [`parrot.knowledge.ontology.concept_catalog.service.ConceptCatalogService`](API-Reference-parrot.knowledge.ontology.concept_catalog.service).
 
 ## Alias `SynonymConflictError`
 
-Re-exported from [`parrot.knowledge.ontology.exceptions.SynonymConflictError`](ref:parrot.knowledge.ontology.exceptions).
+Re-exported from [`parrot.knowledge.ontology.exceptions.SynonymConflictError`](API-Reference-parrot.knowledge.ontology.exceptions).
 
 ## Attribute `logger`
 

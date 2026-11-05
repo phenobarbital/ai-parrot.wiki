@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.recipes.migrate
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/outputs/a2ui/recipes/migrate.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/recipes/migrate.py)
 
 Recipe schema migration — v1 -> v2 ``LayoutSpec`` (Module 6, FEAT-470 TASK-2542).
 

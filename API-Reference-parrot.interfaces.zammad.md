@@ -1,6 +1,6 @@
 # parrot.interfaces.zammad
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interfaces/zammad.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/zammad.py)
 
 Zammad helpdesk interface via REST API v1.
 
@@ -63,31 +63,31 @@ Fields:
 
 ## Alias `ZAMMAD_DEFAULT_CATALOG`
 
-Re-exported from [`parrot.conf.ZAMMAD_DEFAULT_CATALOG`](ref:parrot.conf).
+Re-exported from [`parrot.conf.ZAMMAD_DEFAULT_CATALOG`](API-Reference-parrot.conf).
 
 ## Alias `ZAMMAD_DEFAULT_CUSTOMER`
 
-Re-exported from [`parrot.conf.ZAMMAD_DEFAULT_CUSTOMER`](ref:parrot.conf).
+Re-exported from [`parrot.conf.ZAMMAD_DEFAULT_CUSTOMER`](API-Reference-parrot.conf).
 
 ## Alias `ZAMMAD_DEFAULT_GROUP`
 
-Re-exported from [`parrot.conf.ZAMMAD_DEFAULT_GROUP`](ref:parrot.conf).
+Re-exported from [`parrot.conf.ZAMMAD_DEFAULT_GROUP`](API-Reference-parrot.conf).
 
 ## Alias `ZAMMAD_DEFAULT_ROLE`
 
-Re-exported from [`parrot.conf.ZAMMAD_DEFAULT_ROLE`](ref:parrot.conf).
+Re-exported from [`parrot.conf.ZAMMAD_DEFAULT_ROLE`](API-Reference-parrot.conf).
 
 ## Alias `ZAMMAD_INSTANCE`
 
-Re-exported from [`parrot.conf.ZAMMAD_INSTANCE`](ref:parrot.conf).
+Re-exported from [`parrot.conf.ZAMMAD_INSTANCE`](API-Reference-parrot.conf).
 
 ## Alias `ZAMMAD_ORGANIZATION`
 
-Re-exported from [`parrot.conf.ZAMMAD_ORGANIZATION`](ref:parrot.conf).
+Re-exported from [`parrot.conf.ZAMMAD_ORGANIZATION`](API-Reference-parrot.conf).
 
 ## Alias `ZAMMAD_TOKEN`
 
-Re-exported from [`parrot.conf.ZAMMAD_TOKEN`](ref:parrot.conf).
+Re-exported from [`parrot.conf.ZAMMAD_TOKEN`](API-Reference-parrot.conf).
 
 ## Class `ZammadAuthError`
 

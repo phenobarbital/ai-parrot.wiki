@@ -1,6 +1,6 @@
 # parrot.mcp.server_base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/mcp/server_base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/mcp/server_base.py)
 
 Core MCP server base — tool registration + JSON-RPC handlers only.
 
@@ -11,7 +11,7 @@ or resources — those remain server-only concerns handled by
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Attribute `DEFAULT_PROTOCOL_VERSION`
 
@@ -126,7 +126,7 @@ Stop the MCP server.
 
 ## Alias `MCPToolAdapter`
 
-Re-exported from [`parrot.mcp.adapter.MCPToolAdapter`](ref:parrot.mcp.adapter).
+Re-exported from [`parrot.mcp.adapter.MCPToolAdapter`](API-Reference-parrot.mcp.adapter).
 
 ## Attribute `SUPPORTED_PROTOCOL_VERSIONS`
 
@@ -134,7 +134,7 @@ Type: `tuple[str, ...]`
 
 ## Alias `ToolExecutionContext`
 
-Re-exported from [`parrot.mcp.adapter.ToolExecutionContext`](ref:parrot.mcp.adapter).
+Re-exported from [`parrot.mcp.adapter.ToolExecutionContext`](API-Reference-parrot.mcp.adapter).
 
 ## Function `negotiate_protocol_version`
 

@@ -1,28 +1,28 @@
 # parrot_tools.google.lyria
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/google/lyria.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/google/lyria.py)
 
 LyriaToolkit — Google Lyria music generation toolkit for ai-parrot.
 
 ## Alias `BYTES_PER_SECOND`
 
-Re-exported from [`parrot_tools.google.audio_utils.BYTES_PER_SECOND`](ref:parrot_tools.google.audio_utils).
+Re-exported from [`parrot_tools.google.audio_utils.BYTES_PER_SECOND`](API-Reference-parrot_tools.google.audio_utils).
 
 ## Alias `DEFAULT_CHANNELS`
 
-Re-exported from [`parrot_tools.google.audio_utils.DEFAULT_CHANNELS`](ref:parrot_tools.google.audio_utils).
+Re-exported from [`parrot_tools.google.audio_utils.DEFAULT_CHANNELS`](API-Reference-parrot_tools.google.audio_utils).
 
 ## Alias `DEFAULT_SAMPLE_RATE`
 
-Re-exported from [`parrot_tools.google.audio_utils.DEFAULT_SAMPLE_RATE`](ref:parrot_tools.google.audio_utils).
+Re-exported from [`parrot_tools.google.audio_utils.DEFAULT_SAMPLE_RATE`](API-Reference-parrot_tools.google.audio_utils).
 
 ## Alias `LyriaMusicParameters`
 
-Re-exported from [`parrot_tools.google.lyria_models.LyriaMusicParameters`](ref:parrot_tools.google.lyria_models).
+Re-exported from [`parrot_tools.google.lyria_models.LyriaMusicParameters`](API-Reference-parrot_tools.google.lyria_models).
 
 ## Alias `LyriaMusicResult`
 
-Re-exported from [`parrot_tools.google.lyria_models.LyriaMusicResult`](ref:parrot_tools.google.lyria_models).
+Re-exported from [`parrot_tools.google.lyria_models.LyriaMusicResult`](API-Reference-parrot_tools.google.lyria_models).
 
 ## Class `LyriaToolkit`
 
@@ -92,18 +92,18 @@ Returns: `Dict[str, Any]` — Dict matching `LyriaMusicParameters` fields.
 
 ## Alias `async_save_pcm_to_wav`
 
-Re-exported from [`parrot_tools.google.audio_utils.async_save_pcm_to_wav`](ref:parrot_tools.google.audio_utils).
+Re-exported from [`parrot_tools.google.audio_utils.async_save_pcm_to_wav`](API-Reference-parrot_tools.google.audio_utils).
 
 ## Alias `async_slice_wav_file`
 
-Re-exported from [`parrot_tools.google.audio_utils.async_slice_wav_file`](ref:parrot_tools.google.audio_utils).
+Re-exported from [`parrot_tools.google.audio_utils.async_slice_wav_file`](API-Reference-parrot_tools.google.audio_utils).
 
 ## Attribute `logger`
 
 ## Alias `parse_natural_music_request`
 
-Re-exported from [`parrot_tools.google.lyria_models.parse_natural_music_request`](ref:parrot_tools.google.lyria_models).
+Re-exported from [`parrot_tools.google.lyria_models.parse_natural_music_request`](API-Reference-parrot_tools.google.lyria_models).
 
 ## Alias `seconds_to_pcm_bytes`
 
-Re-exported from [`parrot_tools.google.audio_utils.seconds_to_pcm_bytes`](ref:parrot_tools.google.audio_utils).
+Re-exported from [`parrot_tools.google.audio_utils.seconds_to_pcm_bytes`](API-Reference-parrot_tools.google.audio_utils).

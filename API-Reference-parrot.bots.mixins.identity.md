@@ -1,6 +1,6 @@
 # parrot.bots.mixins.identity
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/mixins/identity.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/mixins/identity.py)
 
 IdentityMixin — file-based identity injection + hot reload (FEAT-321).
 
@@ -28,15 +28,15 @@ See ``sdd/specs/promptbuilder-identity-capability.spec.md`` §2-3, §7.
 
 ## Alias `CAPABILITIES_LAYER`
 
-Re-exported from [`parrot.bots.prompts.domain_layers.CAPABILITIES_LAYER`](ref:parrot.bots.prompts.domain_layers).
+Re-exported from [`parrot.bots.prompts.domain_layers.CAPABILITIES_LAYER`](API-Reference-parrot.bots.prompts.domain_layers).
 
 ## Alias `IDENTITY_FILES`
 
-Re-exported from [`parrot.bots.prompts.identity.IDENTITY_FILES`](ref:parrot.bots.prompts.identity).
+Re-exported from [`parrot.bots.prompts.identity.IDENTITY_FILES`](API-Reference-parrot.bots.prompts.identity).
 
 ## Alias `IdentityFields`
 
-Re-exported from [`parrot.bots.prompts.identity.IdentityFields`](ref:parrot.bots.prompts.identity).
+Re-exported from [`parrot.bots.prompts.identity.IdentityFields`](API-Reference-parrot.bots.prompts.identity).
 
 ## Class `IdentityMixin`
 
@@ -71,8 +71,8 @@ Attributes:
 
 ## Alias `PromptBuilder`
 
-Re-exported from [`parrot.bots.prompts.builder.PromptBuilder`](ref:parrot.bots.prompts.builder).
+Re-exported from [`parrot.bots.prompts.builder.PromptBuilder`](API-Reference-parrot.bots.prompts.builder).
 
 ## Alias `load_identity`
 
-Re-exported from [`parrot.bots.prompts.identity.load_identity`](ref:parrot.bots.prompts.identity).
+Re-exported from [`parrot.bots.prompts.identity.load_identity`](API-Reference-parrot.bots.prompts.identity).

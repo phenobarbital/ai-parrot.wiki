@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.ledger.fix_planner
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/fix_planner.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/fix_planner.py)
 
 Pure fix planner for the SDD work ledger (FEAT-572 Module 1).
 
@@ -78,11 +78,11 @@ Fields:
 
 ## Alias `IssueKind`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueKind`](ref:parrot.knowledge.wiki.ledger.events).
+Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueKind`](API-Reference-parrot.knowledge.wiki.ledger.events).
 
 ## Alias `IssueSeverity`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueSeverity`](ref:parrot.knowledge.wiki.ledger.events).
+Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueSeverity`](API-Reference-parrot.knowledge.wiki.ledger.events).
 
 ## Attribute `Lane`
 
@@ -108,7 +108,7 @@ Fields:
 
 ## Alias `SEVERITY_ORDER`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.events.SEVERITY_ORDER`](ref:parrot.knowledge.wiki.ledger.events).
+Re-exported from [`parrot.knowledge.wiki.ledger.events.SEVERITY_ORDER`](API-Reference-parrot.knowledge.wiki.ledger.events).
 
 ## Function `decide_lane`
 

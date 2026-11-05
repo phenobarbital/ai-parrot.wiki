@@ -1,12 +1,12 @@
 # parrot.services.agent_service
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/services/agent_service.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/services/agent_service.py)
 
 AgentService — standalone asyncio runtime for autonomous AI agents.
 
 ## Alias `AbstractBot`
 
-Re-exported from [`parrot.bots.abstract.AbstractBot`](ref:parrot.bots.abstract).
+Re-exported from [`parrot.bots.abstract.AbstractBot`](API-Reference-parrot.bots.abstract).
 
 ## Class `AgentService`
 
@@ -71,44 +71,44 @@ Returns: `dict`
 
 ## Alias `AgentServiceConfig`
 
-Re-exported from [`parrot.services.models.AgentServiceConfig`](ref:parrot.services.models).
+Re-exported from [`parrot.services.models.AgentServiceConfig`](API-Reference-parrot.services.models).
 
 ## Alias `AgentTask`
 
-Re-exported from [`parrot.services.models.AgentTask`](ref:parrot.services.models).
+Re-exported from [`parrot.services.models.AgentTask`](API-Reference-parrot.services.models).
 
 ## Alias `BotManager`
 
-Re-exported from [`parrot.manager.BotManager`](ref:parrot.manager).
+Re-exported from [`parrot.manager.BotManager`](API-Reference-parrot.manager).
 
 ## Alias `DeliveryChannel`
 
-Re-exported from [`parrot.services.models.DeliveryChannel`](ref:parrot.services.models).
+Re-exported from [`parrot.services.models.DeliveryChannel`](API-Reference-parrot.services.models).
 
 ## Alias `DeliveryRouter`
 
-Re-exported from [`parrot.services.delivery.DeliveryRouter`](ref:parrot.services.delivery).
+Re-exported from [`parrot.services.delivery.DeliveryRouter`](API-Reference-parrot.services.delivery).
 
 ## Alias `HeartbeatScheduler`
 
-Re-exported from [`parrot.services.heartbeat.HeartbeatScheduler`](ref:parrot.services.heartbeat).
+Re-exported from [`parrot.services.heartbeat.HeartbeatScheduler`](API-Reference-parrot.services.heartbeat).
 
 ## Alias `RedisTaskListener`
 
-Re-exported from [`parrot.services.redis_listener.RedisTaskListener`](ref:parrot.services.redis_listener).
+Re-exported from [`parrot.services.redis_listener.RedisTaskListener`](API-Reference-parrot.services.redis_listener).
 
 ## Alias `TaskQueue`
 
-Re-exported from [`parrot.services.task_queue.TaskQueue`](ref:parrot.services.task_queue).
+Re-exported from [`parrot.services.task_queue.TaskQueue`](API-Reference-parrot.services.task_queue).
 
 ## Alias `TaskResult`
 
-Re-exported from [`parrot.services.models.TaskResult`](ref:parrot.services.models).
+Re-exported from [`parrot.services.models.TaskResult`](API-Reference-parrot.services.models).
 
 ## Alias `TaskStatus`
 
-Re-exported from [`parrot.services.models.TaskStatus`](ref:parrot.services.models).
+Re-exported from [`parrot.services.models.TaskStatus`](API-Reference-parrot.services.models).
 
 ## Alias `WorkerPool`
 
-Re-exported from [`parrot.services.worker_pool.WorkerPool`](ref:parrot.services.worker_pool).
+Re-exported from [`parrot.services.worker_pool.WorkerPool`](API-Reference-parrot.services.worker_pool).

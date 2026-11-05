@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.identification.verify
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/identification/verify.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/identification/verify.py)
 
 Closed-set, evidence-gated verification of unresolved identifications.
 
@@ -14,19 +14,19 @@ Type: `str`
 
 ## Alias `CycleContext`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.CycleContext`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.CycleContext`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `FacingDefinition`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.definition.FacingDefinition`](ref:parrot_pipelines.planogram.comparison.definition).
+Re-exported from [`parrot_pipelines.planogram.comparison.definition.FacingDefinition`](API-Reference-parrot_pipelines.planogram.comparison.definition).
 
 ## Alias `Identification`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.Identification`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.Identification`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `SlotsDefinition`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.definition.SlotsDefinition`](ref:parrot_pipelines.planogram.comparison.definition).
+Re-exported from [`parrot_pipelines.planogram.comparison.definition.SlotsDefinition`](API-Reference-parrot_pipelines.planogram.comparison.definition).
 
 ## Attribute `VERIFY_PROMPT_VERSION`
 
@@ -51,7 +51,7 @@ Fields:
 
 ## Alias `VisionError`
 
-Re-exported from [`parrot_pipelines.planogram.identification.vision.VisionError`](ref:parrot_pipelines.planogram.identification.vision).
+Re-exported from [`parrot_pipelines.planogram.identification.vision.VisionError`](API-Reference-parrot_pipelines.planogram.identification.vision).
 
 ## Function `crop_and_encode`
 
@@ -69,7 +69,7 @@ Returns: `bytes` — PNG bytes of the crop.
 
 ## Alias `encode_png`
 
-Re-exported from [`parrot_pipelines.planogram.identification.vision.encode_png`](ref:parrot_pipelines.planogram.identification.vision).
+Re-exported from [`parrot_pipelines.planogram.identification.vision.encode_png`](API-Reference-parrot_pipelines.planogram.identification.vision).
 
 ## Attribute `logger`
 

@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/models.py)
 
 Pydantic payloads of the sdd_coder kernel (spec §2 "Data Models"). No logic, no I/O.
 
@@ -38,7 +38,7 @@ Fields:
 
 ## Alias `COMPLEXITY_ERROR_CODES`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.COMPLEXITY_ERROR_CODES`](ref:parrot.flows.dev_loop.sdd_coder.complexity_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.COMPLEXITY_ERROR_CODES`](API-Reference-parrot.flows.dev_loop.sdd_coder.complexity_models).
 
 ## Class `CleanupReport`
 
@@ -129,7 +129,7 @@ Fields:
 
 ## Alias `CoderFeedback`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.coder_feedback.CoderFeedback`](ref:parrot.knowledge.wiki.ledger.coder_feedback).
+Re-exported from [`parrot.knowledge.wiki.ledger.coder_feedback.CoderFeedback`](API-Reference-parrot.knowledge.wiki.ledger.coder_feedback).
 
 ## Class `CoderFeedbackReportArgs`
 
@@ -306,7 +306,7 @@ Fields:
 
 ## Alias `CoderReview`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.coder_reviews.CoderReview`](ref:parrot.knowledge.wiki.ledger.coder_reviews).
+Re-exported from [`parrot.knowledge.wiki.ledger.coder_reviews.CoderReview`](API-Reference-parrot.knowledge.wiki.ledger.coder_reviews).
 
 ## Class `CoderRunChunkArgs`
 
@@ -368,23 +368,23 @@ Attributes:
 
 ## Alias `ComplexityAssessment`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.ComplexityAssessment`](ref:parrot.flows.dev_loop.sdd_coder.complexity_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.ComplexityAssessment`](API-Reference-parrot.flows.dev_loop.sdd_coder.complexity_models).
 
 ## Alias `ComplexityBlock`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.ComplexityBlock`](ref:parrot.flows.dev_loop.sdd_coder.complexity_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.ComplexityBlock`](API-Reference-parrot.flows.dev_loop.sdd_coder.complexity_models).
 
 ## Alias `ComplexityPolicy`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.ComplexityPolicy`](ref:parrot.flows.dev_loop.sdd_coder.complexity_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.ComplexityPolicy`](API-Reference-parrot.flows.dev_loop.sdd_coder.complexity_models).
 
 ## Alias `DevAgentBackend`
 
-Re-exported from [`parrot.flows.dev_loop.models.DevAgentBackend`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.DevAgentBackend`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Alias `DevelopmentOutput`
 
-Re-exported from [`parrot.flows.dev_loop.models.DevelopmentOutput`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.DevelopmentOutput`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Attribute `ERROR_CODES`
 
@@ -396,7 +396,7 @@ Type: `frozenset[str]`
 
 ## Alias `EvidenceRef`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.EvidenceRef`](ref:parrot.flows.dev_loop.sdd_coder.optimization_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.EvidenceRef`](API-Reference-parrot.flows.dev_loop.sdd_coder.optimization_models).
 
 ## Class `ExecutionPoolView`
 
@@ -511,7 +511,7 @@ Fields:
 
 ## Alias `ModelKey`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.coder_suspensions.ModelKey`](ref:parrot.knowledge.wiki.ledger.coder_suspensions).
+Re-exported from [`parrot.knowledge.wiki.ledger.coder_suspensions.ModelKey`](API-Reference-parrot.knowledge.wiki.ledger.coder_suspensions).
 
 ## Class `NativeObservation`
 
@@ -733,7 +733,7 @@ Fields:
 
 ## Alias `SeatUsageSummary`
 
-Re-exported from [`parrot.flows.dev_loop.models.SeatUsageSummary`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.SeatUsageSummary`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Class `SuspendModelArgs`
 
@@ -754,11 +754,11 @@ Attributes:
 
 ## Alias `SuspensionPolicy`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.coder_suspensions.SuspensionPolicy`](ref:parrot.knowledge.wiki.ledger.coder_suspensions).
+Re-exported from [`parrot.knowledge.wiki.ledger.coder_suspensions.SuspensionPolicy`](API-Reference-parrot.knowledge.wiki.ledger.coder_suspensions).
 
 ## Alias `SuspensionReason`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.coder_suspensions.SuspensionReason`](ref:parrot.knowledge.wiki.ledger.coder_suspensions).
+Re-exported from [`parrot.knowledge.wiki.ledger.coder_suspensions.SuspensionReason`](API-Reference-parrot.knowledge.wiki.ledger.coder_suspensions).
 
 ## Attribute `TaskOutcome`
 

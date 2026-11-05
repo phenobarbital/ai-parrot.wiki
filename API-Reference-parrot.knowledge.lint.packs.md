@@ -1,16 +1,16 @@
 # parrot.knowledge.lint.packs
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/lint/packs/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/lint/packs/__init__.py)
 
 Lint rule packs (FEAT-625).
 
 ## Alias `LintOptions`
 
-Re-exported from [`parrot.knowledge.lint.models.LintOptions`](ref:parrot.knowledge.lint.models).
+Re-exported from [`parrot.knowledge.lint.models.LintOptions`](API-Reference-parrot.knowledge.lint.models).
 
 ## Alias `LintRule`
 
-Re-exported from [`parrot.knowledge.lint.rule.LintRule`](ref:parrot.knowledge.lint.rule).
+Re-exported from [`parrot.knowledge.lint.rule.LintRule`](API-Reference-parrot.knowledge.lint.rule).
 
 ## Function `default_rules`
 

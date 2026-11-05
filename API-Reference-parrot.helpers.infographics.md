@@ -1,6 +1,6 @@
 # parrot.helpers.infographics
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/helpers/infographics.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/helpers/infographics.py)
 
 Helper façade for the infographic template and theme registries.
 
@@ -10,11 +10,11 @@ to import registry singletons directly.
 
 ## Alias `InfographicTemplate`
 
-Re-exported from [`parrot.models.infographic_templates.InfographicTemplate`](ref:parrot.models.infographic_templates).
+Re-exported from [`parrot.models.infographic_templates.InfographicTemplate`](API-Reference-parrot.models.infographic_templates).
 
 ## Alias `ThemeConfig`
 
-Re-exported from [`parrot.models.infographic.ThemeConfig`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.ThemeConfig`](API-Reference-parrot.models.infographic).
 
 ## Function `get_template`
 
@@ -50,7 +50,7 @@ Raises:
 
 ## Alias `infographic_registry`
 
-Re-exported from [`parrot.models.infographic_templates.infographic_registry`](ref:parrot.models.infographic_templates).
+Re-exported from [`parrot.models.infographic_templates.infographic_registry`](API-Reference-parrot.models.infographic_templates).
 
 ## Function `list_templates`
 
@@ -122,4 +122,4 @@ instance.
 
 ## Alias `theme_registry`
 
-Re-exported from [`parrot.models.infographic.theme_registry`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.theme_registry`](API-Reference-parrot.models.infographic).

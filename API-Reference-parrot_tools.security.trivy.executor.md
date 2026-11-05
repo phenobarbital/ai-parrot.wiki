@@ -1,6 +1,6 @@
 # parrot_tools.security.trivy.executor
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/security/trivy/executor.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/security/trivy/executor.py)
 
 Trivy executor for running security scans.
 
@@ -9,7 +9,7 @@ and helper methods for common scan types.
 
 ## Alias `BaseExecutor`
 
-Re-exported from [`parrot_tools.security.base_executor.BaseExecutor`](ref:parrot_tools.security.base_executor).
+Re-exported from [`parrot_tools.security.base_executor.BaseExecutor`](API-Reference-parrot_tools.security.base_executor).
 
 ## Class `ImageNotFoundError`
 
@@ -21,7 +21,7 @@ downloading the vulnerability DB only to fail on image resolution.
 
 ## Alias `TrivyConfig`
 
-Re-exported from [`parrot_tools.security.trivy.config.TrivyConfig`](ref:parrot_tools.security.trivy.config).
+Re-exported from [`parrot_tools.security.trivy.config.TrivyConfig`](API-Reference-parrot_tools.security.trivy.config).
 
 ## Class `TrivyExecutor`
 

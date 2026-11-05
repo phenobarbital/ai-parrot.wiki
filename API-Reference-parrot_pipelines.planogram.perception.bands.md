@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.perception.bands
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/perception/bands.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/perception/bands.py)
 
 Fixture-relative vertical bands: several observed zone fragments, one configured zone.
 
@@ -26,7 +26,7 @@ Attributes:
 
 ## Alias `FixtureMembership`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.FixtureMembership`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.FixtureMembership`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Attribute `MIN_X_OVERLAP`
 
@@ -36,7 +36,7 @@ Re-exported from [`parrot_pipelines.planogram.contracts.FixtureMembership`](ref:
 
 ## Alias `Shape`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.Shape`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.Shape`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Function `assign_bands`
 

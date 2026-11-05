@@ -1,10 +1,10 @@
 # parrot.embeddings.openai
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-embeddings/src/parrot/embeddings/openai.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-embeddings/src/parrot/embeddings/openai.py)
 
 ## Alias `EmbeddingModel`
 
-Re-exported from [`parrot.embeddings.base.EmbeddingModel`](ref:parrot.embeddings.base).
+Re-exported from [`parrot.embeddings.base.EmbeddingModel`](API-Reference-parrot.embeddings.base).
 
 ## Class `OpenAIEmbeddingModel`
 

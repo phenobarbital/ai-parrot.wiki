@@ -1,10 +1,10 @@
 # parrot.outputs.formatter
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/outputs/formatter.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/outputs/formatter.py)
 
 ## Alias `AbstractClient`
 
-Re-exported from [`parrot.clients.base.AbstractClient`](ref:parrot.clients.base).
+Re-exported from [`parrot.clients.base.AbstractClient`](API-Reference-parrot.clients.base).
 
 ## Attribute `DEFAULT_RETRY_PROMPTS`
 
@@ -133,7 +133,7 @@ Returns: `OutputRetryResult` — OutputRetryResult with success status, content,
 
 ## Alias `OutputMode`
 
-Re-exported from [`parrot.models.outputs.OutputMode`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
 ## Class `OutputRetryConfig`
 
@@ -202,18 +202,18 @@ Fields:
 
 ## Alias `TemplateEngine`
 
-Re-exported from [`parrot.template.engine.TemplateEngine`](ref:parrot.template.engine).
+Re-exported from [`parrot.template.engine.TemplateEngine`](API-Reference-parrot.template.engine).
 
 ## Alias `get_output_prompt`
 
-Re-exported from [`parrot.outputs.formats.get_output_prompt`](ref:parrot.outputs.formats).
+Re-exported from [`parrot.outputs.formats.get_output_prompt`](API-Reference-parrot.outputs.formats).
 
 ## Alias `get_renderer`
 
-Re-exported from [`parrot.outputs.formats.get_renderer`](ref:parrot.outputs.formats).
+Re-exported from [`parrot.outputs.formats.get_renderer`](API-Reference-parrot.outputs.formats).
 
 ## Alias `has_system_prompt`
 
-Re-exported from [`parrot.outputs.formats.has_system_prompt`](ref:parrot.outputs.formats).
+Re-exported from [`parrot.outputs.formats.has_system_prompt`](API-Reference-parrot.outputs.formats).
 
 ## Attribute `logger`

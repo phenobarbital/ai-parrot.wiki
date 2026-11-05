@@ -1,24 +1,24 @@
 # parrot.knowledge.wiki.decisions.operations
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/operations.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/operations.py)
 
 Framework-free decision-plane operations (FEAT-540 M3).
 
 ## Alias `ADR_PATH_OUTSIDE_ROOT`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_PATH_OUTSIDE_ROOT`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_PATH_OUTSIDE_ROOT`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DEFAULT_BUDGET_TOKENS`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.render.DEFAULT_BUDGET_TOKENS`](ref:parrot.knowledge.wiki.decisions.render).
+Re-exported from [`parrot.knowledge.wiki.decisions.render.DEFAULT_BUDGET_TOKENS`](API-Reference-parrot.knowledge.wiki.decisions.render).
 
 ## Alias `DecisionDossier`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionDossier`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionDossier`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionError`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionError`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionError`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Class `DecisionGenerateInput`
 
@@ -60,7 +60,7 @@ Fields:
 
 ## Alias `OperationResult`
 
-Re-exported from [`parrot.knowledge.wiki.operations.OperationResult`](ref:parrot.knowledge.wiki.operations).
+Re-exported from [`parrot.knowledge.wiki.operations.OperationResult`](API-Reference-parrot.knowledge.wiki.operations).
 
 ## Class `SpecConsequencesInput`
 
@@ -76,7 +76,7 @@ Fields:
 
 ## Alias `estimate_tokens`
 
-Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Function `op_decision_generate`
 
@@ -136,8 +136,8 @@ Returns: `OperationResult` — Rendered Markdown text with the report (``check``
 
 ## Alias `render_dossier_text`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.render.render_dossier_text`](ref:parrot.knowledge.wiki.decisions.render).
+Re-exported from [`parrot.knowledge.wiki.decisions.render.render_dossier_text`](API-Reference-parrot.knowledge.wiki.decisions.render).
 
 ## Alias `truncate_to_tokens`
 
-Re-exported from [`parrot.knowledge.wiki.context.truncate_to_tokens`](ref:parrot.knowledge.wiki.context).
+Re-exported from [`parrot.knowledge.wiki.context.truncate_to_tokens`](API-Reference-parrot.knowledge.wiki.context).

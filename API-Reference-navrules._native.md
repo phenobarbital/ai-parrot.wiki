@@ -1,6 +1,6 @@
 # navrules._native
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/navrules/src/navrules/_native/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/navrules/src/navrules/_native/__init__.py)
 
 Native (Rust) backend shim.
 
@@ -13,4 +13,4 @@ Python with ``HAS_RUST = False``. The environment variable
 
 ## Alias `navrules/_native/_navrules/*`
 
-Re-exported from [`navrules._native._navrules`](ref:navrules._native).
+Re-exported from [`navrules._native._navrules`](API-Reference-navrules._native).

@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.background
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/background.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/background.py)
 
 Authoritative background registrations; never adopt arbitrary process ids.
 
@@ -51,7 +51,7 @@ indistinguishable from (and exactly as safe as) "never registered".
 
 ## Alias `BackgroundRegistration`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.BackgroundRegistration`](ref:parrot.flows.dev_loop.sdd_coder.optimization_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.BackgroundRegistration`](API-Reference-parrot.flows.dev_loop.sdd_coder.optimization_models).
 
 ## Class `BackgroundRegistry`
 
@@ -91,35 +91,35 @@ Returns: `BackgroundStatus`
 
 ## Alias `BackgroundStatus`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.BackgroundStatus`](ref:parrot.flows.dev_loop.sdd_coder.optimization_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.BackgroundStatus`](API-Reference-parrot.flows.dev_loop.sdd_coder.optimization_models).
 
 ## Alias `BaselineVerdict`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.BaselineVerdict`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.BaselineVerdict`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Alias `EvidenceRef`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.EvidenceRef`](ref:parrot.flows.dev_loop.sdd_coder.optimization_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.EvidenceRef`](API-Reference-parrot.flows.dev_loop.sdd_coder.optimization_models).
 
 ## Alias `ExecutionEvidenceStore`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.evidence.ExecutionEvidenceStore`](ref:parrot.flows.dev_loop.sdd_coder.evidence).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.evidence.ExecutionEvidenceStore`](API-Reference-parrot.flows.dev_loop.sdd_coder.evidence).
 
 ## Alias `Invocation`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.Invocation`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.Invocation`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Alias `RunReport`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.RunReport`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.RunReport`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Alias `RunnerRegistry`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.runners.registry.RunnerRegistry`](ref:parrot.flows.dev_loop.test_scope.runners.registry).
+Re-exported from [`parrot.flows.dev_loop.test_scope.runners.registry.RunnerRegistry`](API-Reference-parrot.flows.dev_loop.test_scope.runners.registry).
 
 ## Alias `ScopePlan`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.ScopePlan`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.ScopePlan`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Class `ValidationSupervisor`
 
@@ -254,62 +254,62 @@ Returns: `bool`
 
 ## Alias `ValidationVerdict`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.ValidationVerdict`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.ValidationVerdict`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Alias `baseline`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.baseline`](ref:parrot.flows.dev_loop.test_scope).
+Re-exported from [`parrot.flows.dev_loop.test_scope.baseline`](API-Reference-parrot.flows.dev_loop.test_scope).
 
 ## Alias `build_verdict`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.verdict.build_verdict`](ref:parrot.flows.dev_loop.test_scope.verdict).
+Re-exported from [`parrot.flows.dev_loop.test_scope.verdict.build_verdict`](API-Reference-parrot.flows.dev_loop.test_scope.verdict).
 
 ## Alias `changed_files`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.select.changed_files`](ref:parrot.flows.dev_loop.test_scope.select).
+Re-exported from [`parrot.flows.dev_loop.test_scope.select.changed_files`](API-Reference-parrot.flows.dev_loop.test_scope.select).
 
 ## Alias `contract_from_index_header`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.contract.contract_from_index_header`](ref:parrot.flows.dev_loop.test_scope.contract).
+Re-exported from [`parrot.flows.dev_loop.test_scope.contract.contract_from_index_header`](API-Reference-parrot.flows.dev_loop.test_scope.contract).
 
 ## Alias `green_cache`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.green_cache`](ref:parrot.flows.dev_loop.test_scope).
+Re-exported from [`parrot.flows.dev_loop.test_scope.green_cache`](API-Reference-parrot.flows.dev_loop.test_scope).
 
 ## Alias `iter_index_files`
 
-Re-exported from [`parrot.flows.dev_loop.task_scheduler.iter_index_files`](ref:parrot.flows.dev_loop.task_scheduler).
+Re-exported from [`parrot.flows.dev_loop.task_scheduler.iter_index_files`](API-Reference-parrot.flows.dev_loop.task_scheduler).
 
 ## Alias `load_index_header`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.contract.load_index_header`](ref:parrot.flows.dev_loop.test_scope.contract).
+Re-exported from [`parrot.flows.dev_loop.test_scope.contract.load_index_header`](API-Reference-parrot.flows.dev_loop.test_scope.contract).
 
 ## Alias `load_registry`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.runners.registry.load_registry`](ref:parrot.flows.dev_loop.test_scope.runners.registry).
+Re-exported from [`parrot.flows.dev_loop.test_scope.runners.registry.load_registry`](API-Reference-parrot.flows.dev_loop.test_scope.runners.registry).
 
 ## Attribute `logger`
 
 ## Alias `parse_validation_commands`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.contract.parse_validation_commands`](ref:parrot.flows.dev_loop.test_scope.contract).
+Re-exported from [`parrot.flows.dev_loop.test_scope.contract.parse_validation_commands`](API-Reference-parrot.flows.dev_loop.test_scope.contract).
 
 ## Alias `plan_tests`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.select.plan_tests`](ref:parrot.flows.dev_loop.test_scope.select).
+Re-exported from [`parrot.flows.dev_loop.test_scope.select.plan_tests`](API-Reference-parrot.flows.dev_loop.test_scope.select).
 
 ## Alias `protected_argv`
 
-Re-exported from [`parrot.flows.dev_loop.worktree_environment.protected_argv`](ref:parrot.flows.dev_loop.worktree_environment).
+Re-exported from `parrot.flows.dev_loop.worktree_environment.protected_argv`.
 
 ## Alias `test_report`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.report`](ref:parrot.flows.dev_loop.test_scope).
+Re-exported from [`parrot.flows.dev_loop.test_scope.report`](API-Reference-parrot.flows.dev_loop.test_scope).
 
 ## Alias `verdict_from_json`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.verdict.verdict_from_json`](ref:parrot.flows.dev_loop.test_scope.verdict).
+Re-exported from [`parrot.flows.dev_loop.test_scope.verdict.verdict_from_json`](API-Reference-parrot.flows.dev_loop.test_scope.verdict).
 
 ## Alias `verdict_to_json`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.verdict.verdict_to_json`](ref:parrot.flows.dev_loop.test_scope.verdict).
+Re-exported from [`parrot.flows.dev_loop.test_scope.verdict.verdict_to_json`](API-Reference-parrot.flows.dev_loop.test_scope.verdict).

@@ -1,6 +1,6 @@
 # parrot.integrations.knowledge_upload.targets.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/knowledge_upload/targets/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/knowledge_upload/targets/base.py)
 
 Ingest target contract for knowledge uploads.
 
@@ -40,12 +40,12 @@ Returns: `UploadOutcome`
 
 ## Alias `UploadOutcome`
 
-Re-exported from [`parrot.integrations.knowledge_upload.models.UploadOutcome`](ref:parrot.integrations.knowledge_upload.models).
+Re-exported from [`parrot.integrations.knowledge_upload.models.UploadOutcome`](API-Reference-parrot.integrations.knowledge_upload.models).
 
 ## Alias `UploadRequest`
 
-Re-exported from [`parrot.integrations.knowledge_upload.models.UploadRequest`](ref:parrot.integrations.knowledge_upload.models).
+Re-exported from [`parrot.integrations.knowledge_upload.models.UploadRequest`](API-Reference-parrot.integrations.knowledge_upload.models).
 
 ## Alias `UploadTargetKind`
 
-Re-exported from [`parrot.integrations.knowledge_upload.models.UploadTargetKind`](ref:parrot.integrations.knowledge_upload.models).
+Re-exported from [`parrot.integrations.knowledge_upload.models.UploadTargetKind`](API-Reference-parrot.integrations.knowledge_upload.models).

@@ -1,20 +1,20 @@
 # parrot_tools.procedures.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/procedures/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/procedures/toolkit.py)
 
 Procedures toolkit — every action is authorized before it runs (FEAT-601 M11).
 
 ## Alias `AssembledProcedure`
 
-Re-exported from [`parrot_tools.procedures.assembly.AssembledProcedure`](ref:parrot_tools.procedures.assembly).
+Re-exported from [`parrot_tools.procedures.assembly.AssembledProcedure`](API-Reference-parrot_tools.procedures.assembly).
 
 ## Alias `AuthorizationDenied`
 
-Re-exported from [`parrot_tools.procedures.retrieval.AuthorizationDenied`](ref:parrot_tools.procedures.retrieval).
+Re-exported from [`parrot_tools.procedures.retrieval.AuthorizationDenied`](API-Reference-parrot_tools.procedures.retrieval).
 
 ## Alias `Clarification`
 
-Re-exported from [`parrot_tools.procedures.retrieval.Clarification`](ref:parrot_tools.procedures.retrieval).
+Re-exported from [`parrot_tools.procedures.retrieval.Clarification`](API-Reference-parrot_tools.procedures.retrieval).
 
 ## Attribute `GUIDED_TOOLS`
 
@@ -24,11 +24,11 @@ Type: `tuple[str, ...]`
 
 ## Alias `PatternPlan`
 
-Re-exported from [`parrot_tools.procedures.retrieval.PatternPlan`](ref:parrot_tools.procedures.retrieval).
+Re-exported from [`parrot_tools.procedures.retrieval.PatternPlan`](API-Reference-parrot_tools.procedures.retrieval).
 
 ## Alias `ProceduresAnswerService`
 
-Re-exported from [`parrot_tools.procedures.service.ProceduresAnswerService`](ref:parrot_tools.procedures.service).
+Re-exported from [`parrot_tools.procedures.service.ProceduresAnswerService`](API-Reference-parrot_tools.procedures.service).
 
 ## Class `ProceduresToolkit`
 
@@ -260,14 +260,14 @@ Returns: `dict[str, Any]`
 
 ## Alias `RequestContext`
 
-Re-exported from [`parrot_tools.procedures.retrieval.RequestContext`](ref:parrot_tools.procedures.retrieval).
+Re-exported from [`parrot_tools.procedures.retrieval.RequestContext`](API-Reference-parrot_tools.procedures.retrieval).
 
 ## Attribute `logger`
 
 ## Alias `record_completion`
 
-Re-exported from [`parrot_tools.procedures.guided.record_completion`](ref:parrot_tools.procedures.guided).
+Re-exported from [`parrot_tools.procedures.guided.record_completion`](API-Reference-parrot_tools.procedures.guided).
 
 ## Alias `task_steps_for`
 
-Re-exported from [`parrot_tools.procedures.guided.task_steps_for`](ref:parrot_tools.procedures.guided).
+Re-exported from [`parrot_tools.procedures.guided.task_steps_for`](API-Reference-parrot_tools.procedures.guided).

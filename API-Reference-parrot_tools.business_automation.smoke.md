@@ -1,6 +1,6 @@
 # parrot_tools.business_automation.smoke
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/business_automation/smoke.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/business_automation/smoke.py)
 
 SmokeCheck — scheduled canary mechanism (FEAT-453, Decision D4).
 
@@ -18,11 +18,11 @@ against a mocked flow executor — never a real third-party site.
 
 ## Alias `BusinessAutomationToolkit`
 
-Re-exported from [`parrot_tools.business_automation.toolkit.BusinessAutomationToolkit`](ref:parrot_tools.business_automation.toolkit).
+Re-exported from [`parrot_tools.business_automation.toolkit.BusinessAutomationToolkit`](API-Reference-parrot_tools.business_automation.toolkit).
 
 ## Alias `OperationKind`
 
-Re-exported from [`parrot_tools.business_automation.models.OperationKind`](ref:parrot_tools.business_automation.models).
+Re-exported from [`parrot_tools.business_automation.models.OperationKind`](API-Reference-parrot_tools.business_automation.models).
 
 ## Class `SmokeCheck`
 

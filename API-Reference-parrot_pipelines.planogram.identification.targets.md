@@ -1,34 +1,34 @@
 # parrot_pipelines.planogram.identification.targets
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/identification/targets.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/identification/targets.py)
 
 Own-box local OCR of identification targets (FEAT-612, spec §2 Stage 2 / Module 3).
 
 ## Alias `CycleContext`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.CycleContext`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.CycleContext`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `OcrReading`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.OcrReading`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.OcrReading`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Attribute `OcrTarget`
 
 ## Alias `PerceptionResult`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.PerceptionResult`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.PerceptionResult`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `Shape`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.Shape`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.Shape`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `ShapeKind`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.ShapeKind`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.ShapeKind`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `Slot`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.Slot`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.Slot`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Function `crop_box`
 
@@ -60,7 +60,7 @@ Returns: `List[OcrTarget]`
 
 ## Alias `read_crop`
 
-Re-exported from [`parrot_pipelines.planogram.perception.ocr.read_crop`](ref:parrot_pipelines.planogram.perception.ocr).
+Re-exported from [`parrot_pipelines.planogram.perception.ocr.read_crop`](API-Reference-parrot_pipelines.planogram.perception.ocr).
 
 ## Function `read_target_text`
 
@@ -90,4 +90,4 @@ Returns: `str`
 
 ## Alias `usable_shapes`
 
-Re-exported from [`parrot_pipelines.planogram.perception.membership.usable_shapes`](ref:parrot_pipelines.planogram.perception.membership).
+Re-exported from [`parrot_pipelines.planogram.perception.membership.usable_shapes`](API-Reference-parrot_pipelines.planogram.perception.membership).

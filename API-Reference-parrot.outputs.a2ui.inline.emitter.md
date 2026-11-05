@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.inline.emitter
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/outputs/a2ui/inline/emitter.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/inline/emitter.py)
 
 Inline A2UI component emitter (FEAT-755).
 

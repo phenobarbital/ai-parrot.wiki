@@ -1,6 +1,6 @@
 # parrot.security.groundedness.extractors
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/security/groundedness/extractors.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/security/groundedness/extractors.py)
 
 Deterministic hard-data atom extraction for groundedness scoring.
 
@@ -11,11 +11,11 @@ bare number. Stdlib only (``re``, ``datetime``, ``unicodedata``).
 
 ## Alias `Atom`
 
-Re-exported from [`parrot.security.groundedness.models.Atom`](ref:parrot.security.groundedness.models).
+Re-exported from [`parrot.security.groundedness.models.Atom`](API-Reference-parrot.security.groundedness.models).
 
 ## Alias `AtomKind`
 
-Re-exported from [`parrot.security.groundedness.models.AtomKind`](ref:parrot.security.groundedness.models).
+Re-exported from [`parrot.security.groundedness.models.AtomKind`](API-Reference-parrot.security.groundedness.models).
 
 ## Attribute `DEFAULT_MIN_NUMBER_DIGITS`
 
@@ -44,16 +44,16 @@ Returns: `list[Atom]` — The extracted atoms, ordered by their start offset in 
 
 ## Alias `nfkc_normalize`
 
-Re-exported from [`parrot.security.groundedness.normalize.nfkc_normalize`](ref:parrot.security.groundedness.normalize).
+Re-exported from [`parrot.security.groundedness.normalize.nfkc_normalize`](API-Reference-parrot.security.groundedness.normalize).
 
 ## Alias `normalize_date`
 
-Re-exported from [`parrot.security.groundedness.normalize.normalize_date`](ref:parrot.security.groundedness.normalize).
+Re-exported from [`parrot.security.groundedness.normalize.normalize_date`](API-Reference-parrot.security.groundedness.normalize).
 
 ## Alias `normalize_identifier`
 
-Re-exported from [`parrot.security.groundedness.normalize.normalize_identifier`](ref:parrot.security.groundedness.normalize).
+Re-exported from [`parrot.security.groundedness.normalize.normalize_identifier`](API-Reference-parrot.security.groundedness.normalize).
 
 ## Alias `normalize_number`
 
-Re-exported from [`parrot.security.groundedness.normalize.normalize_number`](ref:parrot.security.groundedness.normalize).
+Re-exported from [`parrot.security.groundedness.normalize.normalize_number`](API-Reference-parrot.security.groundedness.normalize).

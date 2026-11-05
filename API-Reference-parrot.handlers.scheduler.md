@@ -1,16 +1,16 @@
 # parrot.handlers.scheduler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/scheduler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/scheduler.py)
 
 REST handlers for Parrot scheduler management.
 
 ## Alias `NotEditableError`
 
-Re-exported from [`parrot.scheduler.base.NotEditableError`](ref:parrot.scheduler.base).
+Re-exported from [`parrot.scheduler.base.NotEditableError`](API-Reference-parrot.scheduler.base).
 
 ## Alias `ScheduleType`
 
-Re-exported from [`parrot.scheduler.ScheduleType`](ref:parrot.scheduler).
+Re-exported from [`parrot.scheduler.ScheduleType`](API-Reference-parrot.scheduler).
 
 ## Class `SchedulerCallbacksHandler`
 
@@ -59,7 +59,7 @@ Returns: `list[dict[str, Any]]`
 
 ## Alias `SchedulerConfigError`
 
-Re-exported from [`parrot.scheduler.sanitize.SchedulerConfigError`](ref:parrot.scheduler.sanitize).
+Re-exported from [`parrot.scheduler.sanitize.SchedulerConfigError`](API-Reference-parrot.scheduler.sanitize).
 
 ## Class `SchedulerJobsHandler`
 
@@ -138,16 +138,16 @@ Returns: `web.Response`
 
 ## Alias `SchedulerRunNowConflictError`
 
-Re-exported from [`parrot.scheduler.base.SchedulerRunNowConflictError`](ref:parrot.scheduler.base).
+Re-exported from [`parrot.scheduler.base.SchedulerRunNowConflictError`](API-Reference-parrot.scheduler.base).
 
 ## Alias `SchedulerUnavailableError`
 
-Re-exported from [`parrot.scheduler.base.SchedulerUnavailableError`](ref:parrot.scheduler.base).
+Re-exported from [`parrot.scheduler.base.SchedulerUnavailableError`](API-Reference-parrot.scheduler.base).
 
 ## Alias `TargetMissingError`
 
-Re-exported from [`parrot.scheduler.base.TargetMissingError`](ref:parrot.scheduler.base).
+Re-exported from [`parrot.scheduler.base.TargetMissingError`](API-Reference-parrot.scheduler.base).
 
 ## Alias `list_supported_callbacks`
 
-Re-exported from [`parrot.scheduler.functions.list_supported_callbacks`](ref:parrot.scheduler.functions).
+Re-exported from [`parrot.scheduler.functions.list_supported_callbacks`](API-Reference-parrot.scheduler.functions).

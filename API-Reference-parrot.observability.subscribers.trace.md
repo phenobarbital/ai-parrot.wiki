@@ -1,6 +1,6 @@
 # parrot.observability.subscribers.trace
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/observability/subscribers/trace.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/observability/subscribers/trace.py)
 
 GenAIOpenTelemetrySubscriber — rich GenAI SemConv span subscriber.
 
@@ -19,47 +19,47 @@ Design points:
 
 ## Alias `AfterClientCallEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.AfterClientCallEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.AfterClientCallEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `AfterInvokeEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.AfterInvokeEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.AfterInvokeEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `AfterToolCallEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.AfterToolCallEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.AfterToolCallEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `AgentStatusChangedEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.AgentStatusChangedEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.AgentStatusChangedEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `BeforeClientCallEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.BeforeClientCallEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.BeforeClientCallEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `BeforeInvokeEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.BeforeInvokeEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.BeforeInvokeEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `BeforeToolCallEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.BeforeToolCallEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.BeforeToolCallEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `ClientCallFailedEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.ClientCallFailedEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.ClientCallFailedEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `ClientStreamChunkEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.ClientStreamChunkEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.ClientStreamChunkEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `CostCalculator`
 
-Re-exported from [`parrot.observability.cost.calculator.CostCalculator`](ref:parrot.observability.cost.calculator).
+Re-exported from [`parrot.observability.cost.calculator.CostCalculator`](API-Reference-parrot.observability.cost.calculator).
 
 ## Alias `EventRegistry`
 
-Re-exported from [`parrot.core.events.lifecycle.EventRegistry`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.EventRegistry`](API-Reference-parrot.core.events.lifecycle).
 
 ## Class `GenAIOpenTelemetrySubscriber`
 
@@ -90,62 +90,62 @@ Subscribe all handlers to *registry*.
 
 ## Alias `InvokeFailedEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.InvokeFailedEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.InvokeFailedEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `LifecycleEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.LifecycleEvent`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.LifecycleEvent`](API-Reference-parrot.core.events.lifecycle).
 
 ## Alias `MessageAddedEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.MessageAddedEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.MessageAddedEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `ToolCallFailedEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.ToolCallFailedEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.ToolCallFailedEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `build_after_client_attrs`
 
-Re-exported from [`parrot.observability.attributes.build_after_client_attrs`](ref:parrot.observability.attributes).
+Re-exported from [`parrot.observability.attributes.build_after_client_attrs`](API-Reference-parrot.observability.attributes).
 
 ## Alias `build_after_invoke_attrs`
 
-Re-exported from [`parrot.observability.attributes.build_after_invoke_attrs`](ref:parrot.observability.attributes).
+Re-exported from [`parrot.observability.attributes.build_after_invoke_attrs`](API-Reference-parrot.observability.attributes).
 
 ## Alias `build_after_tool_attrs`
 
-Re-exported from [`parrot.observability.attributes.build_after_tool_attrs`](ref:parrot.observability.attributes).
+Re-exported from [`parrot.observability.attributes.build_after_tool_attrs`](API-Reference-parrot.observability.attributes).
 
 ## Alias `build_before_client_attrs`
 
-Re-exported from [`parrot.observability.attributes.build_before_client_attrs`](ref:parrot.observability.attributes).
+Re-exported from [`parrot.observability.attributes.build_before_client_attrs`](API-Reference-parrot.observability.attributes).
 
 ## Alias `build_before_invoke_attrs`
 
-Re-exported from [`parrot.observability.attributes.build_before_invoke_attrs`](ref:parrot.observability.attributes).
+Re-exported from [`parrot.observability.attributes.build_before_invoke_attrs`](API-Reference-parrot.observability.attributes).
 
 ## Alias `build_before_tool_attrs`
 
-Re-exported from [`parrot.observability.attributes.build_before_tool_attrs`](ref:parrot.observability.attributes).
+Re-exported from [`parrot.observability.attributes.build_before_tool_attrs`](API-Reference-parrot.observability.attributes).
 
 ## Alias `build_client_failed_attrs`
 
-Re-exported from [`parrot.observability.attributes.build_client_failed_attrs`](ref:parrot.observability.attributes).
+Re-exported from [`parrot.observability.attributes.build_client_failed_attrs`](API-Reference-parrot.observability.attributes).
 
 ## Alias `build_invoke_failed_attrs`
 
-Re-exported from [`parrot.observability.attributes.build_invoke_failed_attrs`](ref:parrot.observability.attributes).
+Re-exported from [`parrot.observability.attributes.build_invoke_failed_attrs`](API-Reference-parrot.observability.attributes).
 
 ## Alias `build_message_event_attrs`
 
-Re-exported from [`parrot.observability.attributes.build_message_event_attrs`](ref:parrot.observability.attributes).
+Re-exported from [`parrot.observability.attributes.build_message_event_attrs`](API-Reference-parrot.observability.attributes).
 
 ## Alias `build_tool_failed_attrs`
 
-Re-exported from [`parrot.observability.attributes.build_tool_failed_attrs`](ref:parrot.observability.attributes).
+Re-exported from [`parrot.observability.attributes.build_tool_failed_attrs`](API-Reference-parrot.observability.attributes).
 
 ## Attribute `logger`
 
 ## Alias `resolve_gen_ai_system`
 
-Re-exported from [`parrot.observability.attributes.resolve_gen_ai_system`](ref:parrot.observability.attributes).
+Re-exported from [`parrot.observability.attributes.resolve_gen_ai_system`](API-Reference-parrot.observability.attributes).

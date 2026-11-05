@@ -1,12 +1,12 @@
 # parrot.advisors.tools.search
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-advisors/src/parrot/advisors/tools/search.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-advisors/src/parrot/advisors/tools/search.py)
 
 Product Search Tool - Direct product lookup and search.
 
 ## Alias `BaseAdvisorTool`
 
-Re-exported from [`parrot.advisors.tools.base.BaseAdvisorTool`](ref:parrot.advisors.tools.base).
+Re-exported from [`parrot.advisors.tools.base.BaseAdvisorTool`](API-Reference-parrot.advisors.tools.base).
 
 ## Class `GetProductDetailsTool`
 
@@ -30,11 +30,11 @@ Attributes:
 
 ## Alias `ProductAdvisorToolArgs`
 
-Re-exported from [`parrot.advisors.tools.base.ProductAdvisorToolArgs`](ref:parrot.advisors.tools.base).
+Re-exported from [`parrot.advisors.tools.base.ProductAdvisorToolArgs`](API-Reference-parrot.advisors.tools.base).
 
 ## Alias `ProductSpec`
 
-Re-exported from [`parrot.advisors.models.ProductSpec`](ref:parrot.advisors.models).
+Re-exported from [`parrot.advisors.models.ProductSpec`](API-Reference-parrot.advisors.models).
 
 ## Class `SearchProductsArgs`
 
@@ -67,4 +67,4 @@ Attributes:
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot.advisors.tools.base.ToolResult`](ref:parrot.advisors.tools.base).
+Re-exported from [`parrot.advisors.tools.base.ToolResult`](API-Reference-parrot.advisors.tools.base).

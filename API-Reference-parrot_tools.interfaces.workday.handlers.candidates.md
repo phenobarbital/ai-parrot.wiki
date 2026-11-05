@@ -1,10 +1,10 @@
 # parrot_tools.interfaces.workday.handlers.candidates
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/candidates.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/candidates.py)
 
 ## Alias `Candidate`
 
-Re-exported from [`parrot_tools.interfaces.workday.models.candidate.Candidate`](ref:parrot_tools.interfaces.workday.models.candidate).
+Re-exported from [`parrot_tools.interfaces.workday.models.candidate.Candidate`](API-Reference-parrot_tools.interfaces.workday.models.candidate).
 
 ## Class `CandidateType`
 
@@ -35,56 +35,56 @@ Returns: `pd.DataFrame`
 
 ## Alias `WorkdayTypeBase`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.base.WorkdayTypeBase`](ref:parrot_tools.interfaces.workday.handlers.base).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.base.WorkdayTypeBase`](API-Reference-parrot_tools.interfaces.workday.handlers.base).
 
 ## Alias `parse_candidate_applications`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.candidate_parsers.parse_candidate_applications`](ref:parrot_tools.interfaces.workday.parsers.candidate_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.candidate_parsers.parse_candidate_applications`](API-Reference-parrot_tools.interfaces.workday.parsers.candidate_parsers).
 
 ## Alias `parse_candidate_contact_data`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.candidate_parsers.parse_candidate_contact_data`](ref:parrot_tools.interfaces.workday.parsers.candidate_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.candidate_parsers.parse_candidate_contact_data`](API-Reference-parrot_tools.interfaces.workday.parsers.candidate_parsers).
 
 ## Alias `parse_candidate_document_data`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.candidate_parsers.parse_candidate_document_data`](ref:parrot_tools.interfaces.workday.parsers.candidate_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.candidate_parsers.parse_candidate_document_data`](API-Reference-parrot_tools.interfaces.workday.parsers.candidate_parsers).
 
 ## Alias `parse_candidate_education_data`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.candidate_parsers.parse_candidate_education_data`](ref:parrot_tools.interfaces.workday.parsers.candidate_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.candidate_parsers.parse_candidate_education_data`](API-Reference-parrot_tools.interfaces.workday.parsers.candidate_parsers).
 
 ## Alias `parse_candidate_experience_data`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.candidate_parsers.parse_candidate_experience_data`](ref:parrot_tools.interfaces.workday.parsers.candidate_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.candidate_parsers.parse_candidate_experience_data`](API-Reference-parrot_tools.interfaces.workday.parsers.candidate_parsers).
 
 ## Alias `parse_candidate_language_data`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.candidate_parsers.parse_candidate_language_data`](ref:parrot_tools.interfaces.workday.parsers.candidate_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.candidate_parsers.parse_candidate_language_data`](API-Reference-parrot_tools.interfaces.workday.parsers.candidate_parsers).
 
 ## Alias `parse_candidate_personal_data`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.candidate_parsers.parse_candidate_personal_data`](ref:parrot_tools.interfaces.workday.parsers.candidate_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.candidate_parsers.parse_candidate_personal_data`](API-Reference-parrot_tools.interfaces.workday.parsers.candidate_parsers).
 
 ## Alias `parse_candidate_prospect_data`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.candidate_parsers.parse_candidate_prospect_data`](ref:parrot_tools.interfaces.workday.parsers.candidate_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.candidate_parsers.parse_candidate_prospect_data`](API-Reference-parrot_tools.interfaces.workday.parsers.candidate_parsers).
 
 ## Alias `parse_candidate_recruitment_data`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.candidate_parsers.parse_candidate_recruitment_data`](ref:parrot_tools.interfaces.workday.parsers.candidate_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.candidate_parsers.parse_candidate_recruitment_data`](API-Reference-parrot_tools.interfaces.workday.parsers.candidate_parsers).
 
 ## Alias `parse_candidate_reference`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.candidate_parsers.parse_candidate_reference`](ref:parrot_tools.interfaces.workday.parsers.candidate_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.candidate_parsers.parse_candidate_reference`](API-Reference-parrot_tools.interfaces.workday.parsers.candidate_parsers).
 
 ## Alias `parse_candidate_skills_data`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.candidate_parsers.parse_candidate_skills_data`](ref:parrot_tools.interfaces.workday.parsers.candidate_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.candidate_parsers.parse_candidate_skills_data`](API-Reference-parrot_tools.interfaces.workday.parsers.candidate_parsers).
 
 ## Alias `parse_candidate_status_data`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.candidate_parsers.parse_candidate_status_data`](ref:parrot_tools.interfaces.workday.parsers.candidate_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.candidate_parsers.parse_candidate_status_data`](API-Reference-parrot_tools.interfaces.workday.parsers.candidate_parsers).
 
 ## Alias `safe_serialize`
 
-Re-exported from [`parrot_tools.interfaces.workday.utils.safe_serialize`](ref:parrot_tools.interfaces.workday.utils).
+Re-exported from [`parrot_tools.interfaces.workday.utils.safe_serialize`](API-Reference-parrot_tools.interfaces.workday.utils).

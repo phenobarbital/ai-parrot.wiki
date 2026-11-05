@@ -1,12 +1,12 @@
 # parrot_tools.procedures.guided
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/procedures/guided.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/procedures/guided.py)
 
 Guided-mode helpers for procedure task plans (FEAT-601 M11).
 
 ## Alias `AssembledProcedure`
 
-Re-exported from [`parrot_tools.procedures.assembly.AssembledProcedure`](ref:parrot_tools.procedures.assembly).
+Re-exported from [`parrot_tools.procedures.assembly.AssembledProcedure`](API-Reference-parrot_tools.procedures.assembly).
 
 ## Attribute `logger`
 

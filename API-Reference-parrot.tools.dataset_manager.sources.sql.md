@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.sources.sql
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/sql.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/sql.py)
 
 SQLQuerySource — user-provided SQL with {param} interpolation.
 
@@ -9,7 +9,7 @@ All {param} placeholders are validated and safely escaped at fetch() time.
 
 ## Alias `DataSource`
 
-Re-exported from [`parrot.tools.dataset_manager.sources.base.DataSource`](ref:parrot.tools.dataset_manager.sources.base).
+Re-exported from [`parrot.tools.dataset_manager.sources.base.DataSource`](API-Reference-parrot.tools.dataset_manager.sources.base).
 
 ## Class `SQLQuerySource`
 
@@ -71,8 +71,8 @@ Raises:
 
 ## Alias `get_default_credentials`
 
-Re-exported from [`parrot.interfaces.database.get_default_credentials`](ref:parrot.interfaces.database).
+Re-exported from [`parrot.interfaces.database.get_default_credentials`](API-Reference-parrot.interfaces.database).
 
 ## Alias `lazy_import`
 
-Re-exported from [`parrot._imports.lazy_import`](ref:parrot._imports).
+Re-exported from [`parrot._imports.lazy_import`](API-Reference-parrot._imports).

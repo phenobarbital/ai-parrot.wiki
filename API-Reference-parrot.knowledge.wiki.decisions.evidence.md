@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.decisions.evidence
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/evidence.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/evidence.py)
 
 ADR citations, evidence refs and freshness checks (FEAT-578 Module 3).
 
@@ -11,15 +11,15 @@ literal is data, not rationale, so ``x = "see ADR-42"`` is never a citation
 
 ## Alias `ADR_PARSE_FAILED`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_PARSE_FAILED`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_PARSE_FAILED`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `ADR_PATH_OUTSIDE_ROOT`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_PATH_OUTSIDE_ROOT`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_PATH_OUTSIDE_ROOT`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `ADR_SOURCE_UNAVAILABLE`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_SOURCE_UNAVAILABLE`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_SOURCE_UNAVAILABLE`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Class `Citation`
 
@@ -51,15 +51,15 @@ Fields:
 
 ## Alias `DecisionDiagnostic`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionDiagnostic`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionDiagnostic`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionError`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionError`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionError`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `EvidenceRef`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.EvidenceRef`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.EvidenceRef`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Attribute `FRESHNESS_CURRENT`
 
@@ -107,7 +107,7 @@ Returns: `tuple[list[Citation], list[DecisionDiagnostic]]` — ``(citations, dia
 
 ## Alias `normalize_adr_alias`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.parser.normalize_adr_alias`](ref:parrot.knowledge.wiki.decisions.parser).
+Re-exported from [`parrot.knowledge.wiki.decisions.parser.normalize_adr_alias`](API-Reference-parrot.knowledge.wiki.decisions.parser).
 
 ## Function `sha1_of_span`
 
@@ -123,7 +123,7 @@ Returns: `str`
 
 ## Alias `sym_concept_id`
 
-Re-exported from [`parrot.knowledge.wiki.symbols.sym_concept_id`](ref:parrot.knowledge.wiki.symbols).
+Re-exported from [`parrot.knowledge.wiki.symbols.sym_concept_id`](API-Reference-parrot.knowledge.wiki.symbols).
 
 ## Function `verify_freshness`
 

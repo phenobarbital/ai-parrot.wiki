@@ -1,6 +1,6 @@
 # parrot.sdd.config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/sdd/config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/config.py)
 
 Per-repository SDD configuration (`sdd/config.json`) — FEAT-633 rev 0.2, amendment C6.
 
@@ -31,7 +31,7 @@ Raised when ``sdd/config.json`` exists but cannot be used.
 
 ## Alias `TechwikiConfig`
 
-Re-exported from [`parrot.sdd.techwiki.config.TechwikiConfig`](ref:parrot.sdd.techwiki.config).
+Re-exported from [`parrot.sdd.techwiki.config.TechwikiConfig`](API-Reference-parrot.sdd.techwiki.config).
 
 ## Function `default_sdd_config`
 

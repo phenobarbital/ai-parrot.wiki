@@ -1,6 +1,6 @@
 # parrot.skills.tools
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/skills/tools.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/skills/tools.py)
 
 SkillRegistry Tools for AI-Parrot Agents.
 
@@ -22,11 +22,11 @@ dependency:
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](ref:parrot.tools.toolkit).
+Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.tools.toolkit).
 
 ## Class `DocumentSkillArgs`
 
@@ -92,15 +92,15 @@ Fields:
 
 ## Alias `SearchSkillArgs`
 
-Re-exported from [`parrot.skills.models.SearchSkillArgs`](ref:parrot.skills.models).
+Re-exported from [`parrot.skills.models.SearchSkillArgs`](API-Reference-parrot.skills.models).
 
 ## Alias `SkillCategory`
 
-Re-exported from [`parrot.skills.models.SkillCategory`](ref:parrot.skills.models).
+Re-exported from [`parrot.skills.models.SkillCategory`](API-Reference-parrot.skills.models).
 
 ## Alias `SkillFileRegistry`
 
-Re-exported from [`parrot.skills.file_registry.SkillFileRegistry`](ref:parrot.skills.file_registry).
+Re-exported from [`parrot.skills.file_registry.SkillFileRegistry`](API-Reference-parrot.skills.file_registry).
 
 ## Class `SkillFileToolkit`
 
@@ -195,7 +195,7 @@ Returns: `ToolResult`
 
 ## Alias `SkillRegistry`
 
-Re-exported from [`parrot.skills.store.SkillRegistry`](ref:parrot.skills.store).
+Re-exported from [`parrot.skills.store.SkillRegistry`](API-Reference-parrot.skills.store).
 
 ## Class `SkillRegistryToolkit`
 
@@ -295,7 +295,7 @@ Returns: `ToolResult`
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot.tools.abstract.ToolResult`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.ToolResult`](API-Reference-parrot.tools.abstract).
 
 ## Class `UpdateSkillArgs`
 
@@ -334,4 +334,4 @@ Returns: `List[AbstractTool]` — List of :class:`~parrot.tools.abstract.Abstrac
 
 ## Alias `tool_schema`
 
-Re-exported from [`parrot.tools.decorators.tool_schema`](ref:parrot.tools.decorators).
+Re-exported from [`parrot.tools.decorators.tool_schema`](API-Reference-parrot.tools.decorators).

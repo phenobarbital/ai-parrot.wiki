@@ -1,28 +1,28 @@
 # parrot.integrations.slack.devloop.transport
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/slack/devloop/transport.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/slack/devloop/transport.py)
 
 SlackDevLoopTransport — the only Slack-facing implementation of DevLoopTransport (FEAT-555 M11).
 
 ## Alias `GateView`
 
-Re-exported from [`parrot.integrations.devloop.models.GateView`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.GateView`](API-Reference-parrot.integrations.devloop.models).
 
 ## Alias `Requester`
 
-Re-exported from [`parrot.integrations.devloop.models.Requester`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.Requester`](API-Reference-parrot.integrations.devloop.models).
 
 ## Alias `RunEvent`
 
-Re-exported from [`parrot.integrations.devloop.models.RunEvent`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.RunEvent`](API-Reference-parrot.integrations.devloop.models).
 
 ## Alias `RunRecord`
 
-Re-exported from [`parrot.integrations.devloop.models.RunRecord`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.RunRecord`](API-Reference-parrot.integrations.devloop.models).
 
 ## Alias `SlackAgentWrapper`
 
-Re-exported from [`parrot.integrations.slack.wrapper.SlackAgentWrapper`](ref:parrot.integrations.slack.wrapper).
+Re-exported from [`parrot.integrations.slack.wrapper.SlackAgentWrapper`](API-Reference-parrot.integrations.slack.wrapper).
 
 ## Class `SlackDevLoopTransport`
 
@@ -166,4 +166,4 @@ window, so the last state is always shown.
 
 ## Alias `blocks`
 
-Re-exported from [`parrot.integrations.slack.devloop.blocks`](ref:parrot.integrations.slack.devloop).
+Re-exported from [`parrot.integrations.slack.devloop.blocks`](API-Reference-parrot.integrations.slack.devloop).

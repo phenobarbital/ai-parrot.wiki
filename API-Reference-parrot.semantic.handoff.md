@@ -1,6 +1,6 @@
 # parrot.semantic.handoff
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-semantic/src/parrot/semantic/handoff.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-semantic/src/parrot/semantic/handoff.py)
 
 Guarded host dataset-sink contract and per-read semantic authorization.
 
@@ -92,33 +92,33 @@ Raises:
 
 ## Alias `LoadedModel`
 
-Re-exported from [`parrot.semantic.loader.LoadedModel`](ref:parrot.semantic.loader).
+Re-exported from [`parrot.semantic.loader.LoadedModel`](API-Reference-parrot.semantic.loader).
 
 ## Alias `PbacGate`
 
-Re-exported from [`parrot.semantic.governance.pbac.PbacGate`](ref:parrot.semantic.governance.pbac).
+Re-exported from [`parrot.semantic.governance.pbac.PbacGate`](API-Reference-parrot.semantic.governance.pbac).
 
 ## Alias `PhysicalResources`
 
-Re-exported from [`parrot.tools.dataset_manager.sources.resolver.PhysicalResources`](ref:parrot.tools.dataset_manager.sources.resolver).
+Re-exported from [`parrot.tools.dataset_manager.sources.resolver.PhysicalResources`](API-Reference-parrot.tools.dataset_manager.sources.resolver).
 
 ## Attribute `ReadAuthorizer`
 
 ## Alias `ResultHandle`
 
-Re-exported from [`parrot.semantic.results.ResultHandle`](ref:parrot.semantic.results).
+Re-exported from [`parrot.semantic.results.ResultHandle`](API-Reference-parrot.semantic.results).
 
 ## Alias `RoleCatalog`
 
-Re-exported from [`parrot.semantic.catalog.RoleCatalog`](ref:parrot.semantic.catalog).
+Re-exported from [`parrot.semantic.catalog.RoleCatalog`](API-Reference-parrot.semantic.catalog).
 
 ## Alias `SemanticRequestIdentity`
 
-Re-exported from [`parrot.semantic.context.SemanticRequestIdentity`](ref:parrot.semantic.context).
+Re-exported from [`parrot.semantic.context.SemanticRequestIdentity`](API-Reference-parrot.semantic.context).
 
 ## Alias `SemanticResultError`
 
-Re-exported from [`parrot.semantic.errors.SemanticResultError`](ref:parrot.semantic.errors).
+Re-exported from [`parrot.semantic.errors.SemanticResultError`](API-Reference-parrot.semantic.errors).
 
 ## Function `build_read_authorizer`
 
@@ -149,4 +149,4 @@ Returns: `tuple[str, str, str, str]`
 
 ## Alias `subject_digest`
 
-Re-exported from [`parrot.semantic.governance.pipeline.subject_digest`](ref:parrot.semantic.governance.pipeline).
+Re-exported from [`parrot.semantic.governance.pipeline.subject_digest`](API-Reference-parrot.semantic.governance.pipeline).

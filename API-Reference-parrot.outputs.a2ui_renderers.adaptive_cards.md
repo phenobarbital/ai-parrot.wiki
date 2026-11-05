@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui_renderers.adaptive_cards
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-visualizations/src/parrot/outputs/a2ui_renderers/adaptive_cards.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-visualizations/src/parrot/outputs/a2ui_renderers/adaptive_cards.py)
 
 Adaptive Cards renderer (Module 5/7, satellite, FEAT-470 TASK-2543/TASK-2545).
 
@@ -47,27 +47,27 @@ one) are STILL rendered as display text (``TextBlock``), never
 
 ## Alias `ACAction`
 
-Re-exported from [`parrot.outputs.cards.actions.ACAction`](ref:parrot.outputs.cards.actions).
+Re-exported from [`parrot.outputs.cards.actions.ACAction`](API-Reference-parrot.outputs.cards.actions).
 
 ## Alias `ACElement`
 
-Re-exported from [`parrot.outputs.cards.elements.ACElement`](ref:parrot.outputs.cards.elements).
+Re-exported from [`parrot.outputs.cards.elements.ACElement`](API-Reference-parrot.outputs.cards.elements).
 
 ## Alias `AbstractA2UIRenderer`
 
-Re-exported from [`parrot.outputs.a2ui.renderers.AbstractA2UIRenderer`](ref:parrot.outputs.a2ui.renderers).
+Re-exported from [`parrot.outputs.a2ui.renderers.AbstractA2UIRenderer`](API-Reference-parrot.outputs.a2ui.renderers).
 
 ## Alias `ActionMessage`
 
-Re-exported from [`parrot.outputs.a2ui.models.ActionMessage`](ref:parrot.outputs.a2ui.models).
+Re-exported from [`parrot.outputs.a2ui.models.ActionMessage`](API-Reference-parrot.outputs.a2ui.models).
 
 ## Alias `ActionOpenUrl`
 
-Re-exported from [`parrot.outputs.cards.ActionOpenUrl`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.ActionOpenUrl`](API-Reference-parrot.outputs.cards).
 
 ## Alias `ActionSubmit`
 
-Re-exported from [`parrot.outputs.cards.ActionSubmit`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.ActionSubmit`](API-Reference-parrot.outputs.cards).
 
 ## Class `AdaptiveCardsRenderer`
 
@@ -89,111 +89,111 @@ Returns: `RenderedArtifact` — A ``RenderedArtifact`` with ``mime_type="applica
 
 ## Alias `BasicNode`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.base.BasicNode`](ref:parrot.outputs.a2ui.catalog.base).
+Re-exported from [`parrot.outputs.a2ui.catalog.base.BasicNode`](API-Reference-parrot.outputs.a2ui.catalog.base).
 
 ## Alias `CardSpec`
 
-Re-exported from [`parrot.outputs.cards.CardSpec`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.CardSpec`](API-Reference-parrot.outputs.cards).
 
 ## Alias `CatalogValidationError`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.base.CatalogValidationError`](ref:parrot.outputs.a2ui.catalog.base).
+Re-exported from [`parrot.outputs.a2ui.catalog.base.CatalogValidationError`](API-Reference-parrot.outputs.a2ui.catalog.base).
 
 ## Alias `Column`
 
-Re-exported from [`parrot.outputs.cards.Column`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.Column`](API-Reference-parrot.outputs.cards).
 
 ## Alias `ColumnSet`
 
-Re-exported from [`parrot.outputs.cards.ColumnSet`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.ColumnSet`](API-Reference-parrot.outputs.cards).
 
 ## Alias `Component`
 
-Re-exported from [`parrot.outputs.a2ui.models.Component`](ref:parrot.outputs.a2ui.models).
+Re-exported from [`parrot.outputs.a2ui.models.Component`](API-Reference-parrot.outputs.a2ui.models).
 
 ## Alias `Container`
 
-Re-exported from [`parrot.outputs.cards.Container`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.Container`](API-Reference-parrot.outputs.cards).
 
 ## Alias `CreateSurface`
 
-Re-exported from [`parrot.outputs.a2ui.models.CreateSurface`](ref:parrot.outputs.a2ui.models).
+Re-exported from [`parrot.outputs.a2ui.models.CreateSurface`](API-Reference-parrot.outputs.a2ui.models).
 
 ## Alias `DEFAULT_ADAPTIVE_CARD_VERSION`
 
-Re-exported from [`parrot.outputs.cards.DEFAULT_ADAPTIVE_CARD_VERSION`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.DEFAULT_ADAPTIVE_CARD_VERSION`](API-Reference-parrot.outputs.cards).
 
 ## Alias `DeepLink`
 
-Re-exported from [`parrot.outputs.a2ui.artifacts.DeepLink`](ref:parrot.outputs.a2ui.artifacts).
+Re-exported from [`parrot.outputs.a2ui.artifacts.DeepLink`](API-Reference-parrot.outputs.a2ui.artifacts).
 
 ## Alias `Image`
 
-Re-exported from [`parrot.outputs.cards.Image`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.Image`](API-Reference-parrot.outputs.cards).
 
 ## Alias `InputChoice`
 
-Re-exported from [`parrot.outputs.cards.InputChoice`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.InputChoice`](API-Reference-parrot.outputs.cards).
 
 ## Alias `InputChoiceSet`
 
-Re-exported from [`parrot.outputs.cards.InputChoiceSet`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.InputChoiceSet`](API-Reference-parrot.outputs.cards).
 
 ## Alias `InputDate`
 
-Re-exported from [`parrot.outputs.cards.InputDate`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.InputDate`](API-Reference-parrot.outputs.cards).
 
 ## Alias `InputNumber`
 
-Re-exported from [`parrot.outputs.cards.InputNumber`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.InputNumber`](API-Reference-parrot.outputs.cards).
 
 ## Alias `InputText`
 
-Re-exported from [`parrot.outputs.cards.InputText`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.InputText`](API-Reference-parrot.outputs.cards).
 
 ## Alias `InputTime`
 
-Re-exported from [`parrot.outputs.cards.InputTime`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.InputTime`](API-Reference-parrot.outputs.cards).
 
 ## Alias `InputToggle`
 
-Re-exported from [`parrot.outputs.cards.InputToggle`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.InputToggle`](API-Reference-parrot.outputs.cards).
 
 ## Alias `RawElementsSection`
 
-Re-exported from [`parrot.outputs.cards.RawElementsSection`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.RawElementsSection`](API-Reference-parrot.outputs.cards).
 
 ## Alias `RenderedArtifact`
 
-Re-exported from [`parrot.outputs.a2ui.artifacts.RenderedArtifact`](ref:parrot.outputs.a2ui.artifacts).
+Re-exported from [`parrot.outputs.a2ui.artifacts.RenderedArtifact`](API-Reference-parrot.outputs.a2ui.artifacts).
 
 ## Alias `RendererCapabilities`
 
-Re-exported from [`parrot.outputs.a2ui.renderers.RendererCapabilities`](ref:parrot.outputs.a2ui.renderers).
+Re-exported from [`parrot.outputs.a2ui.renderers.RendererCapabilities`](API-Reference-parrot.outputs.a2ui.renderers).
 
 ## Alias `TabSpec`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.base.TabSpec`](ref:parrot.outputs.a2ui.catalog.base).
+Re-exported from [`parrot.outputs.a2ui.catalog.base.TabSpec`](API-Reference-parrot.outputs.a2ui.catalog.base).
 
 ## Alias `TextBlock`
 
-Re-exported from [`parrot.outputs.cards.TextBlock`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.TextBlock`](API-Reference-parrot.outputs.cards).
 
 ## Alias `bake_envelope`
 
-Re-exported from [`parrot.outputs.a2ui.baking.bake_envelope`](ref:parrot.outputs.a2ui.baking).
+Re-exported from [`parrot.outputs.a2ui.baking.bake_envelope`](API-Reference-parrot.outputs.a2ui.baking).
 
 ## Alias `degradation_record`
 
-Re-exported from [`parrot.outputs.a2ui.renderers.degrade.degradation_record`](ref:parrot.outputs.a2ui.renderers.degrade).
+Re-exported from [`parrot.outputs.a2ui.renderers.degrade.degradation_record`](API-Reference-parrot.outputs.a2ui.renderers.degrade).
 
 ## Alias `degrade`
 
-Re-exported from [`parrot.outputs.a2ui.renderers.degrade.degrade`](ref:parrot.outputs.a2ui.renderers.degrade).
+Re-exported from [`parrot.outputs.a2ui.renderers.degrade.degrade`](API-Reference-parrot.outputs.a2ui.renderers.degrade).
 
 ## Alias `get_component`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.get_component`](ref:parrot.outputs.a2ui.catalog).
+Re-exported from [`parrot.outputs.a2ui.catalog.get_component`](API-Reference-parrot.outputs.a2ui.catalog).
 
 ## Attribute `logger`
 
@@ -203,24 +203,24 @@ Re-exported from `parrot`.
 
 ## Alias `parse_html_document_placeholder_title`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.parrot.htmldocument.parse_html_document_placeholder_title`](ref:parrot.outputs.a2ui.catalog.parrot.htmldocument).
+Re-exported from [`parrot.outputs.a2ui.catalog.parrot.htmldocument.parse_html_document_placeholder_title`](API-Reference-parrot.outputs.a2ui.catalog.parrot.htmldocument).
 
 ## Alias `register_a2ui_renderer`
 
-Re-exported from [`parrot.outputs.a2ui.renderers.register_a2ui_renderer`](ref:parrot.outputs.a2ui.renderers).
+Re-exported from [`parrot.outputs.a2ui.renderers.register_a2ui_renderer`](API-Reference-parrot.outputs.a2ui.renderers).
 
 ## Alias `render_card`
 
-Re-exported from [`parrot.outputs.cards.render`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.render`](API-Reference-parrot.outputs.cards).
 
 ## Alias `resolve_catalog`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.resolve_catalog`](ref:parrot.outputs.a2ui.catalog).
+Re-exported from [`parrot.outputs.a2ui.catalog.resolve_catalog`](API-Reference-parrot.outputs.a2ui.catalog).
 
 ## Alias `serialize_a2ui_message`
 
-Re-exported from [`parrot.outputs.a2ui.serialization.serialize`](ref:parrot.outputs.a2ui.serialization).
+Re-exported from [`parrot.outputs.a2ui.serialization.serialize`](API-Reference-parrot.outputs.a2ui.serialization).
 
 ## Alias `to_components`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.base.to_components`](ref:parrot.outputs.a2ui.catalog.base).
+Re-exported from [`parrot.outputs.a2ui.catalog.base.to_components`](API-Reference-parrot.outputs.a2ui.catalog.base).

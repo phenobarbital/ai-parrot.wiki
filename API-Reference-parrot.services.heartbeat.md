@@ -1,6 +1,6 @@
 # parrot.services.heartbeat
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/services/heartbeat.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/services/heartbeat.py)
 
 Heartbeat scheduler for periodic agent wake-ups.
 
@@ -8,15 +8,15 @@ APScheduler is an optional dependency — install with: pip install ai-parrot[sc
 
 ## Alias `AgentTask`
 
-Re-exported from [`parrot.services.models.AgentTask`](ref:parrot.services.models).
+Re-exported from [`parrot.services.models.AgentTask`](API-Reference-parrot.services.models).
 
 ## Alias `DeliveryConfig`
 
-Re-exported from [`parrot.services.models.DeliveryConfig`](ref:parrot.services.models).
+Re-exported from [`parrot.services.models.DeliveryConfig`](API-Reference-parrot.services.models).
 
 ## Alias `HeartbeatConfig`
 
-Re-exported from [`parrot.services.models.HeartbeatConfig`](ref:parrot.services.models).
+Re-exported from [`parrot.services.models.HeartbeatConfig`](API-Reference-parrot.services.models).
 
 ## Class `HeartbeatScheduler`
 
@@ -63,8 +63,8 @@ Stop the APScheduler.
 
 ## Alias `TaskPriority`
 
-Re-exported from [`parrot.services.models.TaskPriority`](ref:parrot.services.models).
+Re-exported from [`parrot.services.models.TaskPriority`](API-Reference-parrot.services.models).
 
 ## Alias `lazy_import`
 
-Re-exported from [`parrot._imports.lazy_import`](ref:parrot._imports).
+Re-exported from [`parrot._imports.lazy_import`](API-Reference-parrot._imports).

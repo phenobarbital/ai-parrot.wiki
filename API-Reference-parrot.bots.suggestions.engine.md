@@ -1,24 +1,24 @@
 # parrot.bots.suggestions.engine
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/suggestions/engine.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/suggestions/engine.py)
 
 Suggestion engine: lane gating, guards, dedupe and caps (FEAT-752).
 
 ## Alias `LANES`
 
-Re-exported from [`parrot.bots.suggestions.protocol.LANES`](ref:parrot.bots.suggestions.protocol).
+Re-exported from [`parrot.bots.suggestions.protocol.LANES`](API-Reference-parrot.bots.suggestions.protocol).
 
 ## Alias `OutputMode`
 
-Re-exported from [`parrot.models.outputs.OutputMode`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
 ## Alias `Suggestion`
 
-Re-exported from [`parrot.models.suggestions.Suggestion`](ref:parrot.models.suggestions).
+Re-exported from [`parrot.models.suggestions.Suggestion`](API-Reference-parrot.models.suggestions).
 
 ## Alias `SuggestionContext`
 
-Re-exported from [`parrot.bots.suggestions.protocol.SuggestionContext`](ref:parrot.bots.suggestions.protocol).
+Re-exported from [`parrot.bots.suggestions.protocol.SuggestionContext`](API-Reference-parrot.bots.suggestions.protocol).
 
 ## Class `SuggestionEngine`
 
@@ -64,15 +64,15 @@ Returns: `tuple[list[Suggestion], dict[str, Any]]`
 
 ## Alias `SuggestionProvider`
 
-Re-exported from [`parrot.bots.suggestions.protocol.SuggestionProvider`](ref:parrot.bots.suggestions.protocol).
+Re-exported from [`parrot.bots.suggestions.protocol.SuggestionProvider`](API-Reference-parrot.bots.suggestions.protocol).
 
 ## Alias `SuggestionSource`
 
-Re-exported from [`parrot.models.suggestions.SuggestionSource`](ref:parrot.models.suggestions).
+Re-exported from [`parrot.models.suggestions.SuggestionSource`](API-Reference-parrot.models.suggestions).
 
 ## Alias `get_renderer`
 
-Re-exported from [`parrot.outputs.formats.get_renderer`](ref:parrot.outputs.formats).
+Re-exported from [`parrot.outputs.formats.get_renderer`](API-Reference-parrot.outputs.formats).
 
 ## Function `renderer_available`
 

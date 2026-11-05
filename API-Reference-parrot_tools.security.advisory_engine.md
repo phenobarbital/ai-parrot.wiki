@@ -1,6 +1,6 @@
 # parrot_tools.security.advisory_engine
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/security/advisory_engine.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/security/advisory_engine.py)
 
 SecurityAdvisoryEngine — day-over-day diff and SOC2 control mapping.
 
@@ -46,11 +46,11 @@ Fields:
 
 ## Alias `ComplianceFramework`
 
-Re-exported from [`parrot_tools.security.models.ComplianceFramework`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.ComplianceFramework`](API-Reference-parrot_tools.security.models).
 
 ## Alias `ComplianceMapper`
 
-Re-exported from [`parrot_tools.security.reports.ComplianceMapper`](ref:parrot_tools.security.reports).
+Re-exported from [`parrot_tools.security.reports.ComplianceMapper`](API-Reference-parrot_tools.security.reports).
 
 ## Class `FindingDelta`
 
@@ -71,7 +71,7 @@ Fields:
 
 ## Alias `FindingSource`
 
-Re-exported from [`parrot_tools.security.models.FindingSource`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.FindingSource`](API-Reference-parrot_tools.security.models).
 
 ## Class `SecurityAdvisoryEngine`
 
@@ -111,15 +111,15 @@ Returns: `AdvisoryReport` — An ``AdvisoryReport`` with signed severity delta, 
 
 ## Alias `SecurityFinding`
 
-Re-exported from [`parrot_tools.security.models.SecurityFinding`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.SecurityFinding`](API-Reference-parrot_tools.security.models).
 
 ## Alias `SeverityLevel`
 
-Re-exported from [`parrot_tools.security.models.SeverityLevel`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.SeverityLevel`](API-Reference-parrot_tools.security.models).
 
 ## Alias `get_report_parser`
 
-Re-exported from [`parrot_tools.security.parsers.get_report_parser`](ref:parrot_tools.security.parsers).
+Re-exported from [`parrot_tools.security.parsers.get_report_parser`](API-Reference-parrot_tools.security.parsers).
 
 ## Function `parse_findings`
 

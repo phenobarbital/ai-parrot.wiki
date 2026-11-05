@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.ledger.integration
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/integration.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/integration.py)
 
 Canonical integration of sealed ledger batches into origin/dev (FEAT-758 Module 2).
 
@@ -10,7 +10,7 @@ Type: `tuple[str, ...]`
 
 ## Alias `ARCHIVE_REL_DIR`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.shared_log.ARCHIVE_REL_DIR`](ref:parrot.knowledge.wiki.ledger.shared_log).
+Re-exported from [`parrot.knowledge.wiki.ledger.shared_log.ARCHIVE_REL_DIR`](API-Reference-parrot.knowledge.wiki.ledger.shared_log).
 
 ## Class `GitResult`
 
@@ -30,19 +30,19 @@ The local repository cannot safely perform a ledger delivery.
 
 ## Alias `LedgerBatch`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.outbox.LedgerBatch`](ref:parrot.knowledge.wiki.ledger.outbox).
+Re-exported from [`parrot.knowledge.wiki.ledger.outbox.LedgerBatch`](API-Reference-parrot.knowledge.wiki.ledger.outbox).
 
 ## Alias `LedgerDeliveryConflict`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.outbox.LedgerDeliveryConflict`](ref:parrot.knowledge.wiki.ledger.outbox).
+Re-exported from [`parrot.knowledge.wiki.ledger.outbox.LedgerDeliveryConflict`](API-Reference-parrot.knowledge.wiki.ledger.outbox).
 
 ## Alias `LedgerDeliveryReport`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.outbox.LedgerDeliveryReport`](ref:parrot.knowledge.wiki.ledger.outbox).
+Re-exported from [`parrot.knowledge.wiki.ledger.outbox.LedgerDeliveryReport`](API-Reference-parrot.knowledge.wiki.ledger.outbox).
 
 ## Alias `LedgerEvent`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.events.LedgerEvent`](ref:parrot.knowledge.wiki.ledger.events).
+Re-exported from [`parrot.knowledge.wiki.ledger.events.LedgerEvent`](API-Reference-parrot.knowledge.wiki.ledger.events).
 
 ## Class `LedgerIntegrator`
 
@@ -89,11 +89,11 @@ Returns: `list[str]`
 
 ## Alias `LedgerOutbox`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.outbox.LedgerOutbox`](ref:parrot.knowledge.wiki.ledger.outbox).
+Re-exported from [`parrot.knowledge.wiki.ledger.outbox.LedgerOutbox`](API-Reference-parrot.knowledge.wiki.ledger.outbox).
 
 ## Alias `LedgerService`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.service.LedgerService`](ref:parrot.knowledge.wiki.ledger.service).
+Re-exported from [`parrot.knowledge.wiki.ledger.service.LedgerService`](API-Reference-parrot.knowledge.wiki.ledger.service).
 
 ## Class `MergePlan`
 
@@ -117,17 +117,17 @@ Attributes:
 
 ## Alias `SHARED_LOG_REL_PATH`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.shared_log.SHARED_LOG_REL_PATH`](ref:parrot.knowledge.wiki.ledger.shared_log).
+Re-exported from [`parrot.knowledge.wiki.ledger.shared_log.SHARED_LOG_REL_PATH`](API-Reference-parrot.knowledge.wiki.ledger.shared_log).
 
 ## Alias `StrictLedgerReadError`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.outbox.StrictLedgerReadError`](ref:parrot.knowledge.wiki.ledger.outbox).
+Re-exported from [`parrot.knowledge.wiki.ledger.outbox.StrictLedgerReadError`](API-Reference-parrot.knowledge.wiki.ledger.outbox).
 
 ## Attribute `TERMINAL`
 
 ## Alias `WikiStoreBusy`
 
-Re-exported from [`parrot.knowledge.wiki.store.WikiStoreBusy`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.WikiStoreBusy`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Function `build_scratch_snapshot`
 
@@ -145,7 +145,7 @@ Returns: `bool`
 
 ## Alias `canonical_json_dumps`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.events.canonical_json_dumps`](ref:parrot.knowledge.wiki.ledger.events).
+Re-exported from [`parrot.knowledge.wiki.ledger.events.canonical_json_dumps`](API-Reference-parrot.knowledge.wiki.ledger.events).
 
 ## Function `drop_redundant_closes`
 
@@ -215,8 +215,8 @@ Returns: `list[tuple[bytes, LedgerEvent]]`
 
 ## Alias `read_strict_events`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.outbox.read_strict_events`](ref:parrot.knowledge.wiki.ledger.outbox).
+Re-exported from [`parrot.knowledge.wiki.ledger.outbox.read_strict_events`](API-Reference-parrot.knowledge.wiki.ledger.outbox).
 
 ## Alias `shared_log_files`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.shared_log.shared_log_files`](ref:parrot.knowledge.wiki.ledger.shared_log).
+Re-exported from [`parrot.knowledge.wiki.ledger.shared_log.shared_log_files`](API-Reference-parrot.knowledge.wiki.ledger.shared_log).

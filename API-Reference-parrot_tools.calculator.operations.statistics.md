@@ -1,6 +1,6 @@
 # parrot_tools.calculator.operations.statistics
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/calculator/operations/statistics.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/calculator/operations/statistics.py)
 
 Statistical operations.
 
@@ -60,4 +60,4 @@ Returns: `float`
 
 ## Alias `operation`
 
-Re-exported from [`parrot_tools.calculator.operations.operation`](ref:parrot_tools.calculator.operations).
+Re-exported from [`parrot_tools.calculator.operations.operation`](API-Reference-parrot_tools.calculator.operations).

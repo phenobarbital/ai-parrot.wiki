@@ -1,10 +1,10 @@
 # parrot.outputs.formats.echarts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-visualizations/src/parrot/outputs/formats/echarts.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-visualizations/src/parrot/outputs/formats/echarts.py)
 
 ## Alias `BaseChart`
 
-Re-exported from [`parrot.outputs.formats.chart.BaseChart`](ref:parrot.outputs.formats.chart).
+Re-exported from [`parrot.outputs.formats.chart.BaseChart`](API-Reference-parrot.outputs.formats.chart).
 
 ## Attribute `ECHARTS_BASE_PROMPT`
 
@@ -12,7 +12,7 @@ Re-exported from [`parrot.outputs.formats.chart.BaseChart`](ref:parrot.outputs.f
 
 ## Alias `EChartsMapsMixin`
 
-Re-exported from [`parrot.outputs.formats.mixins.emaps.EChartsMapsMixin`](ref:parrot.outputs.formats.mixins.emaps).
+Re-exported from [`parrot.outputs.formats.mixins.emaps.EChartsMapsMixin`](API-Reference-parrot.outputs.formats.mixins.emaps).
 
 ## Class `EChartsRenderer`
 
@@ -67,16 +67,16 @@ Returns: `Tuple[Any, Optional[Any]]`
 
 ## Alias `OutputMode`
 
-Re-exported from [`parrot.models.outputs.OutputMode`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
 ## Attribute `RICH_AVAILABLE`
 
 ## Alias `get_echarts_system_prompt_with_geo`
 
-Re-exported from [`parrot.outputs.formats.mixins.emaps.get_echarts_system_prompt_with_geo`](ref:parrot.outputs.formats.mixins.emaps).
+Re-exported from [`parrot.outputs.formats.mixins.emaps.get_echarts_system_prompt_with_geo`](API-Reference-parrot.outputs.formats.mixins.emaps).
 
 ## Attribute `logger`
 
 ## Alias `register_renderer`
 
-Re-exported from [`parrot.outputs.formats.register_renderer`](ref:parrot.outputs.formats).
+Re-exported from [`parrot.outputs.formats.register_renderer`](API-Reference-parrot.outputs.formats).

@@ -1,12 +1,12 @@
 # parrot.metrics.context
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/metrics/context.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/metrics/context.py)
 
 Per-task metric match ContextVar and tenant resolution (FEAT-756 M3, D3).
 
 ## Alias `MetricMatch`
 
-Re-exported from [`parrot.metrics.models.MetricMatch`](ref:parrot.metrics.models).
+Re-exported from [`parrot.metrics.models.MetricMatch`](API-Reference-parrot.metrics.models).
 
 ## Function `bind_metric_match`
 
@@ -30,7 +30,7 @@ Returns: `MetricMatch | None`
 
 ## Alias `current_skill_tenant`
 
-Re-exported from [`parrot.skills.tenancy.current_skill_tenant`](ref:parrot.skills.tenancy).
+Re-exported from [`parrot.skills.tenancy.current_skill_tenant`](API-Reference-parrot.skills.tenancy).
 
 ## Function `reset_metric_match`
 
@@ -66,4 +66,4 @@ Returns: `str | None`
 
 ## Alias `validate_tenant_id`
 
-Re-exported from [`parrot.skills.tenancy.validate_tenant_id`](ref:parrot.skills.tenancy).
+Re-exported from [`parrot.skills.tenancy.validate_tenant_id`](API-Reference-parrot.skills.tenancy).

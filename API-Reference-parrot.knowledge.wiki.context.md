@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.context
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/context.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/context.py)
 
 Token-efficient context packing for wiki retrieval results.
 
@@ -37,7 +37,7 @@ Fields:
 
 ## Alias `estimate_tokens`
 
-Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Function `first_sentence`
 

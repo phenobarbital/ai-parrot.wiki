@@ -1,6 +1,6 @@
 # parrot.bots.prompts.builder
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/prompts/builder.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/prompts/builder.py)
 
 Composable system prompt builder.
 
@@ -15,11 +15,11 @@ See spec: sdd/specs/composable-prompt-layer.spec.md (Section 3.3)
 
 ## Alias `CacheableSegment`
 
-Re-exported from [`parrot.bots.prompts.segments.CacheableSegment`](ref:parrot.bots.prompts.segments).
+Re-exported from [`parrot.bots.prompts.segments.CacheableSegment`](API-Reference-parrot.bots.prompts.segments).
 
 ## Alias `LayerPriority`
 
-Re-exported from [`parrot.bots.prompts.layers.LayerPriority`](ref:parrot.bots.prompts.layers).
+Re-exported from [`parrot.bots.prompts.layers.LayerPriority`](API-Reference-parrot.bots.prompts.layers).
 
 ## Class `PromptBuilder`
 
@@ -223,8 +223,8 @@ Returns: `List[CacheableSegment]` — Ordered list of :class:`CacheableSegment` 
 
 ## Alias `PromptLayer`
 
-Re-exported from [`parrot.bots.prompts.layers.PromptLayer`](ref:parrot.bots.prompts.layers).
+Re-exported from [`parrot.bots.prompts.layers.PromptLayer`](API-Reference-parrot.bots.prompts.layers).
 
 ## Alias `RenderPhase`
 
-Re-exported from [`parrot.bots.prompts.layers.RenderPhase`](ref:parrot.bots.prompts.layers).
+Re-exported from [`parrot.bots.prompts.layers.RenderPhase`](API-Reference-parrot.bots.prompts.layers).

@@ -1,6 +1,6 @@
 # parrot.interfaces.obsidian.parser
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interfaces/obsidian/parser.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/obsidian/parser.py)
 
 Obsidian-flavored markdown parsing into :class:`ObsidianNote` models.
 
@@ -17,21 +17,21 @@ Parsing is pure and synchronous — no I/O happens here.
 
 ## Alias `ObsidianCanvas`
 
-Re-exported from [`parrot.interfaces.obsidian.models.ObsidianCanvas`](ref:parrot.interfaces.obsidian.models).
+Re-exported from [`parrot.interfaces.obsidian.models.ObsidianCanvas`](API-Reference-parrot.interfaces.obsidian.models).
 
 ## Alias `ObsidianCanvasCard`
 
-Re-exported from [`parrot.interfaces.obsidian.models.ObsidianCanvasCard`](ref:parrot.interfaces.obsidian.models).
+Re-exported from [`parrot.interfaces.obsidian.models.ObsidianCanvasCard`](API-Reference-parrot.interfaces.obsidian.models).
 
 ## Attribute `ObsidianExtension`
 
 ## Alias `ObsidianLink`
 
-Re-exported from [`parrot.interfaces.obsidian.models.ObsidianLink`](ref:parrot.interfaces.obsidian.models).
+Re-exported from [`parrot.interfaces.obsidian.models.ObsidianLink`](API-Reference-parrot.interfaces.obsidian.models).
 
 ## Alias `ObsidianNote`
 
-Re-exported from [`parrot.interfaces.obsidian.models.ObsidianNote`](ref:parrot.interfaces.obsidian.models).
+Re-exported from [`parrot.interfaces.obsidian.models.ObsidianNote`](API-Reference-parrot.interfaces.obsidian.models).
 
 ## Class `ObsidianNoteParser`
 

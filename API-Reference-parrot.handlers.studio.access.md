@@ -1,6 +1,6 @@
 # parrot.handlers.studio.access
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/access.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/access.py)
 
 Agent Studio access service (FEAT-605 M2): one rule for every Studio record.
 
@@ -10,7 +10,7 @@ Type: `frozenset[str]`
 
 ## Alias `RequestScope`
 
-Re-exported from [`parrot.handlers.scope.RequestScope`](ref:parrot.handlers.scope).
+Re-exported from [`parrot.handlers.scope.RequestScope`](API-Reference-parrot.handlers.scope).
 
 ## Class `StudioAccess`
 
@@ -232,7 +232,7 @@ Fields:
 
 ## Alias `VisibilityLevel`
 
-Re-exported from [`parrot.handlers.scope.VisibilityLevel`](ref:parrot.handlers.scope).
+Re-exported from [`parrot.handlers.scope.VisibilityLevel`](API-Reference-parrot.handlers.scope).
 
 ## Function `bot_agent_ref`
 
@@ -263,11 +263,11 @@ Returns: `StudioToolScope`
 
 ## Alias `normalize_visibility`
 
-Re-exported from [`parrot.handlers.scope.normalize_visibility`](ref:parrot.handlers.scope).
+Re-exported from [`parrot.handlers.scope.normalize_visibility`](API-Reference-parrot.handlers.scope).
 
 ## Alias `scope_grants`
 
-Re-exported from [`parrot.handlers.scope.scope_grants`](ref:parrot.handlers.scope).
+Re-exported from [`parrot.handlers.scope.scope_grants`](API-Reference-parrot.handlers.scope).
 
 ## Function `studio_scope_kwargs`
 

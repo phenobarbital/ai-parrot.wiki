@@ -1,6 +1,6 @@
 # parrot.bots.flows.core.storage.backends.redis
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/flows/core/storage/backends/redis.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/flows/core/storage/backends/redis.py)
 
 RedisResultStorage — Redis backend for crew/flow execution results (FEAT-147).
 
@@ -8,11 +8,11 @@ One key per execution: ``{collection}:{crew_name}:{ts_ms}``, JSON value, optiona
 
 ## Alias `CREW_RESULT_STORAGE_REDIS_TTL`
 
-Re-exported from [`parrot.conf.CREW_RESULT_STORAGE_REDIS_TTL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.CREW_RESULT_STORAGE_REDIS_TTL`](API-Reference-parrot.conf).
 
 ## Alias `CREW_RESULT_STORAGE_REDIS_URL`
 
-Re-exported from [`parrot.conf.CREW_RESULT_STORAGE_REDIS_URL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.CREW_RESULT_STORAGE_REDIS_URL`](API-Reference-parrot.conf).
 
 ## Class `RedisResultStorage`
 
@@ -126,4 +126,4 @@ Returns: `int` — The number of matching documents, or ``0`` on error.
 
 ## Alias `ResultStorage`
 
-Re-exported from [`parrot.bots.flows.core.storage.backends.base.ResultStorage`](ref:parrot.bots.flows.core.storage.backends.base).
+Re-exported from [`parrot.bots.flows.core.storage.backends.base.ResultStorage`](API-Reference-parrot.bots.flows.core.storage.backends.base).

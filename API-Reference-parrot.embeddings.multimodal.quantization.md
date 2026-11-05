@@ -1,6 +1,6 @@
 # parrot.embeddings.multimodal.quantization
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/embeddings/multimodal/quantization.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/embeddings/multimodal/quantization.py)
 
 Quantization and Matryoshka post-processing utilities.
 
@@ -20,7 +20,7 @@ Type: `dict[QuantizationMode, str]`
 
 ## Alias `QuantizationMode`
 
-Re-exported from [`parrot.embeddings.multimodal.base.QuantizationMode`](ref:parrot.embeddings.multimodal.base).
+Re-exported from [`parrot.embeddings.multimodal.base.QuantizationMode`](API-Reference-parrot.embeddings.multimodal.base).
 
 ## Function `l2_normalize`
 

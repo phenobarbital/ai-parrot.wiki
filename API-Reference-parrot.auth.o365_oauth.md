@@ -1,6 +1,6 @@
 # parrot.auth.o365_oauth
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/auth/o365_oauth.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/o365_oauth.py)
 
 Office 365 (Microsoft Graph) OAuth 2.0 manager with PKCE.
 
@@ -16,15 +16,15 @@ when calling actual API endpoints.
 
 ## Alias `AbstractOAuth2Manager`
 
-Re-exported from [`parrot.auth.oauth2_base.AbstractOAuth2Manager`](ref:parrot.auth.oauth2_base).
+Re-exported from [`parrot.auth.oauth2_base.AbstractOAuth2Manager`](API-Reference-parrot.auth.oauth2_base).
 
 ## Alias `AbstractOAuth2TokenSet`
 
-Re-exported from [`parrot.auth.oauth2_base.AbstractOAuth2TokenSet`](ref:parrot.auth.oauth2_base).
+Re-exported from [`parrot.auth.oauth2_base.AbstractOAuth2TokenSet`](API-Reference-parrot.auth.oauth2_base).
 
 ## Alias `CredentialPersistenceError`
 
-Re-exported from [`parrot.auth.oauth2_base.CredentialPersistenceError`](ref:parrot.auth.oauth2_base).
+Re-exported from [`parrot.auth.oauth2_base.CredentialPersistenceError`](API-Reference-parrot.auth.oauth2_base).
 
 ## Attribute `DEFAULT_O365_SCOPES`
 
@@ -32,7 +32,7 @@ Type: `List[str]`
 
 ## Alias `InvalidGrantError`
 
-Re-exported from [`parrot.auth.oauth2_base.InvalidGrantError`](ref:parrot.auth.oauth2_base).
+Re-exported from [`parrot.auth.oauth2_base.InvalidGrantError`](API-Reference-parrot.auth.oauth2_base).
 
 ## Class `O365OAuthManager`
 
@@ -183,10 +183,10 @@ Attributes:
 
 ## Alias `Principal`
 
-Re-exported from [`parrot.auth.principal.Principal`](ref:parrot.auth.principal).
+Re-exported from [`parrot.auth.principal.Principal`](API-Reference-parrot.auth.principal).
 
 ## Alias `RefreshTransientError`
 
-Re-exported from [`parrot.auth.oauth2_base.RefreshTransientError`](ref:parrot.auth.oauth2_base).
+Re-exported from [`parrot.auth.oauth2_base.RefreshTransientError`](API-Reference-parrot.auth.oauth2_base).
 
 ## Attribute `logger`

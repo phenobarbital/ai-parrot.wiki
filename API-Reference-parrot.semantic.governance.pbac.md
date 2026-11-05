@@ -1,20 +1,20 @@
 # parrot.semantic.governance.pbac
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-semantic/src/parrot/semantic/governance/pbac.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-semantic/src/parrot/semantic/governance/pbac.py)
 
 Two-phase PBAC gate over DataPlanePolicyGuard — never reaches its fail-open branch.
 
 ## Alias `AuthorizationRequired`
 
-Re-exported from [`parrot.auth.exceptions.AuthorizationRequired`](ref:parrot.auth.exceptions).
+Re-exported from [`parrot.auth.exceptions.AuthorizationRequired`](API-Reference-parrot.auth.exceptions).
 
 ## Alias `DataPlanePolicyGuard`
 
-Re-exported from [`parrot.auth.DataPlanePolicyGuard`](ref:parrot.auth).
+Re-exported from [`parrot.auth.DataPlanePolicyGuard`](API-Reference-parrot.auth).
 
 ## Alias `LoadedModel`
 
-Re-exported from [`parrot.semantic.loader.LoadedModel`](ref:parrot.semantic.loader).
+Re-exported from [`parrot.semantic.loader.LoadedModel`](API-Reference-parrot.semantic.loader).
 
 ## Class `PbacGate`
 
@@ -61,15 +61,15 @@ mismatch, or policy denial.
 
 ## Alias `PermissionContext`
 
-Re-exported from [`parrot.auth.PermissionContext`](ref:parrot.auth).
+Re-exported from [`parrot.auth.PermissionContext`](API-Reference-parrot.auth).
 
 ## Alias `PhysicalResources`
 
-Re-exported from [`parrot.tools.dataset_manager.sources.resolver.PhysicalResources`](ref:parrot.tools.dataset_manager.sources.resolver).
+Re-exported from [`parrot.tools.dataset_manager.sources.resolver.PhysicalResources`](API-Reference-parrot.tools.dataset_manager.sources.resolver).
 
 ## Alias `SemanticAccessError`
 
-Re-exported from [`parrot.semantic.errors.SemanticAccessError`](ref:parrot.semantic.errors).
+Re-exported from [`parrot.semantic.errors.SemanticAccessError`](API-Reference-parrot.semantic.errors).
 
 ## Function `resources_from_ast`
 

@@ -1,6 +1,6 @@
 # parrot.memory.episodic.backends.faiss
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/memory/episodic/backends/faiss.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/memory/episodic/backends/faiss.py)
 
 FAISS backend for episodic memory storage (local development).
 
@@ -9,11 +9,11 @@ Namespace filters are applied post-search since FAISS has no SQL.
 
 ## Alias `EpisodeSearchResult`
 
-Re-exported from [`parrot.memory.episodic.models.EpisodeSearchResult`](ref:parrot.memory.episodic.models).
+Re-exported from [`parrot.memory.episodic.models.EpisodeSearchResult`](API-Reference-parrot.memory.episodic.models).
 
 ## Alias `EpisodicMemory`
 
-Re-exported from [`parrot.memory.episodic.models.EpisodicMemory`](ref:parrot.memory.episodic.models).
+Re-exported from [`parrot.memory.episodic.models.EpisodicMemory`](API-Reference-parrot.memory.episodic.models).
 
 ## Class `FAISSBackend`
 
@@ -155,4 +155,4 @@ Load FAISS index and episodes from disk.
 
 ## Alias `quiet_faiss_loader`
 
-Re-exported from [`parrot.utils.faiss_logging.quiet_faiss_loader`](ref:parrot.utils.faiss_logging).
+Re-exported from [`parrot.utils.faiss_logging.quiet_faiss_loader`](API-Reference-parrot.utils.faiss_logging).

@@ -1,6 +1,6 @@
 # parrot.security.groundedness.guardrail
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/security/groundedness/guardrail.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/security/groundedness/guardrail.py)
 
 ``GroundednessGuardrail`` — FLAG-only OUTPUT-stage plugin (FEAT-398 Module 3).
 
@@ -19,7 +19,7 @@ See ``sdd/specs/deterministic-groundedness-scoring.spec.md`` §3 Module 3
 
 ## Alias `EvidenceIndex`
 
-Re-exported from [`parrot.security.groundedness.evidence.EvidenceIndex`](ref:parrot.security.groundedness.evidence).
+Re-exported from [`parrot.security.groundedness.evidence.EvidenceIndex`](API-Reference-parrot.security.groundedness.evidence).
 
 ## Class `GroundednessGuardrail`
 
@@ -69,38 +69,38 @@ Returns: `GuardrailResult` — FLAG with the serialized ``GroundednessReport`` i
 
 ## Alias `GroundednessPolicy`
 
-Re-exported from [`parrot.security.groundedness.policy.GroundednessPolicy`](ref:parrot.security.groundedness.policy).
+Re-exported from [`parrot.security.groundedness.policy.GroundednessPolicy`](API-Reference-parrot.security.groundedness.policy).
 
 ## Alias `GroundednessReport`
 
-Re-exported from [`parrot.security.groundedness.policy.GroundednessReport`](ref:parrot.security.groundedness.policy).
+Re-exported from [`parrot.security.groundedness.policy.GroundednessReport`](API-Reference-parrot.security.groundedness.policy).
 
 ## Alias `GroundednessScorer`
 
-Re-exported from [`parrot.security.groundedness.scorer.GroundednessScorer`](ref:parrot.security.groundedness.scorer).
+Re-exported from [`parrot.security.groundedness.scorer.GroundednessScorer`](API-Reference-parrot.security.groundedness.scorer).
 
 ## Alias `Guardrail`
 
-Re-exported from [`parrot.bots.guardrails.Guardrail`](ref:parrot.bots.guardrails).
+Re-exported from [`parrot.bots.guardrails.Guardrail`](API-Reference-parrot.bots.guardrails).
 
 ## Alias `GuardrailAction`
 
-Re-exported from [`parrot.bots.guardrails.GuardrailAction`](ref:parrot.bots.guardrails).
+Re-exported from [`parrot.bots.guardrails.GuardrailAction`](API-Reference-parrot.bots.guardrails).
 
 ## Alias `GuardrailContext`
 
-Re-exported from [`parrot.bots.guardrails.GuardrailContext`](ref:parrot.bots.guardrails).
+Re-exported from [`parrot.bots.guardrails.GuardrailContext`](API-Reference-parrot.bots.guardrails).
 
 ## Alias `GuardrailResult`
 
-Re-exported from [`parrot.bots.guardrails.GuardrailResult`](ref:parrot.bots.guardrails).
+Re-exported from [`parrot.bots.guardrails.GuardrailResult`](API-Reference-parrot.bots.guardrails).
 
 ## Alias `GuardrailStage`
 
-Re-exported from [`parrot.bots.guardrails.GuardrailStage`](ref:parrot.bots.guardrails).
+Re-exported from [`parrot.bots.guardrails.GuardrailStage`](API-Reference-parrot.bots.guardrails).
 
 ## Alias `ToolCall`
 
-Re-exported from [`parrot.models.basic.ToolCall`](ref:parrot.models.basic).
+Re-exported from [`parrot.models.basic.ToolCall`](API-Reference-parrot.models.basic).
 
 ## Attribute `logger`

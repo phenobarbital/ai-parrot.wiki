@@ -1,6 +1,6 @@
 # parrot.clients.local.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-local/src/parrot/clients/local/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-local/src/parrot/clients/local/client.py)
 
 LocalLLM client for AI-Parrot.
 
@@ -10,15 +10,15 @@ Studio.
 
 ## Alias `CompletionUsage`
 
-Re-exported from [`parrot.models.CompletionUsage`](ref:parrot.models).
+Re-exported from [`parrot.models.CompletionUsage`](API-Reference-parrot.models).
 
 ## Alias `InvokeError`
 
-Re-exported from [`parrot.exceptions.InvokeError`](ref:parrot.exceptions).
+Re-exported from [`parrot.exceptions.InvokeError`](API-Reference-parrot.exceptions).
 
 ## Alias `InvokeResult`
 
-Re-exported from [`parrot.models.responses.InvokeResult`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.InvokeResult`](API-Reference-parrot.models.responses).
 
 ## Class `LocalLLMClient`
 
@@ -149,14 +149,14 @@ Raises:
 
 ## Alias `LocalLLMModel`
 
-Re-exported from [`parrot.clients.local.models.LocalLLMModel`](ref:parrot.clients.local.models).
+Re-exported from [`parrot.clients.local.models.LocalLLMModel`](API-Reference-parrot.clients.local.models).
 
 ## Alias `OpenAIBaseClient`
 
-Re-exported from [`parrot.clients.openai_base.OpenAIBaseClient`](ref:parrot.clients.openai_base).
+Re-exported from [`parrot.clients.openai_base.OpenAIBaseClient`](API-Reference-parrot.clients.openai_base).
 
 ## Alias `StructuredOutputConfig`
 
-Re-exported from [`parrot.models.StructuredOutputConfig`](ref:parrot.models).
+Re-exported from [`parrot.models.StructuredOutputConfig`](API-Reference-parrot.models).
 
 ## Attribute `logger`

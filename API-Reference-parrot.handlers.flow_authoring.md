@@ -1,6 +1,6 @@
 # parrot.handlers.flow_authoring
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/flow_authoring.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/flow_authoring.py)
 
 HTTP handler for natural-language workflow authoring.
 
@@ -24,7 +24,7 @@ visible to a poll served by any worker, not only the one running the job.
 
 ## Alias `AuthoringProgress`
 
-Re-exported from [`parrot.bots.flows.authoring.AuthoringProgress`](ref:parrot.bots.flows.authoring).
+Re-exported from [`parrot.bots.flows.authoring.AuthoringProgress`](API-Reference-parrot.bots.flows.authoring).
 
 ## Class `FlowAuthoringHandler`
 
@@ -76,24 +76,24 @@ Returns: `web.Response`
 
 ## Alias `FlowAuthoringOrchestrator`
 
-Re-exported from [`parrot.bots.flows.authoring.FlowAuthoringOrchestrator`](ref:parrot.bots.flows.authoring).
+Re-exported from [`parrot.bots.flows.authoring.FlowAuthoringOrchestrator`](API-Reference-parrot.bots.flows.authoring).
 
 ## Alias `FlowAuthoringRequest`
 
-Re-exported from [`parrot.bots.flows.authoring.FlowAuthoringRequest`](ref:parrot.bots.flows.authoring).
+Re-exported from [`parrot.bots.flows.authoring.FlowAuthoringRequest`](API-Reference-parrot.bots.flows.authoring).
 
 ## Alias `FlowAuthoringResult`
 
-Re-exported from [`parrot.bots.flows.authoring.FlowAuthoringResult`](ref:parrot.bots.flows.authoring).
+Re-exported from [`parrot.bots.flows.authoring.FlowAuthoringResult`](API-Reference-parrot.bots.flows.authoring).
 
 ## Alias `JobManager`
 
-Re-exported from [`parrot.handlers.jobs.JobManager`](ref:parrot.handlers.jobs).
+Re-exported from [`parrot.handlers.jobs.JobManager`](API-Reference-parrot.handlers.jobs).
 
 ## Alias `JobStatus`
 
-Re-exported from [`parrot.handlers.jobs.JobStatus`](ref:parrot.handlers.jobs).
+Re-exported from [`parrot.handlers.jobs.JobStatus`](API-Reference-parrot.handlers.jobs).
 
 ## Alias `build_catalog`
 
-Re-exported from [`parrot.bots.flows.authoring.build_catalog`](ref:parrot.bots.flows.authoring).
+Re-exported from [`parrot.bots.flows.authoring.build_catalog`](API-Reference-parrot.bots.flows.authoring).

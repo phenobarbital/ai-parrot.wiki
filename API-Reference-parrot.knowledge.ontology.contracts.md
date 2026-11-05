@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.contracts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/contracts.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/ontology/contracts.py)
 
 Backend-neutral ontology graph-store contracts (FEAT-540 M8).
 
@@ -312,15 +312,15 @@ Returns: `list[dict[str, Any]]`
 
 ## Alias `TenantContext`
 
-Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `TraversalPattern`
 
-Re-exported from [`parrot.knowledge.ontology.schema.TraversalPattern`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.TraversalPattern`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `UpsertResult`
 
-Re-exported from [`parrot.knowledge.ontology.graph_store.UpsertResult`](ref:parrot.knowledge.ontology.graph_store).
+Re-exported from [`parrot.knowledge.ontology.graph_store.UpsertResult`](API-Reference-parrot.knowledge.ontology.graph_store).
 
 ## Function `create_ontology_graph_store`
 

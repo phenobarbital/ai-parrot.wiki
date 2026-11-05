@@ -1,6 +1,6 @@
 # parrot.knowledge.retrieval.pin
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/retrieval/pin.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/retrieval/pin.py)
 
 `WorkspacePin` — the cross-repo unit of coherence (spec §3.4, TASK-2274).
 
@@ -12,7 +12,7 @@ out of scope here).
 
 ## Alias `CapabilityUnavailable`
 
-Re-exported from [`parrot.knowledge.graphindex.protocols.CapabilityUnavailable`](ref:parrot.knowledge.graphindex.protocols).
+Re-exported from [`parrot.knowledge.graphindex.protocols.CapabilityUnavailable`](API-Reference-parrot.knowledge.graphindex.protocols).
 
 ## Class `CoherenceReport`
 
@@ -47,19 +47,19 @@ Attributes:
 
 ## Alias `IndexPinMismatchError`
 
-Re-exported from [`parrot.knowledge.retrieval.exceptions.IndexPinMismatchError`](ref:parrot.knowledge.retrieval.exceptions).
+Re-exported from [`parrot.knowledge.retrieval.exceptions.IndexPinMismatchError`](API-Reference-parrot.knowledge.retrieval.exceptions).
 
 ## Alias `SourceCoherencePersistence`
 
-Re-exported from [`parrot.knowledge.graphindex.protocols.SourceCoherencePersistence`](ref:parrot.knowledge.graphindex.protocols).
+Re-exported from [`parrot.knowledge.graphindex.protocols.SourceCoherencePersistence`](API-Reference-parrot.knowledge.graphindex.protocols).
 
 ## Alias `StalePinError`
 
-Re-exported from [`parrot.knowledge.retrieval.exceptions.StalePinError`](ref:parrot.knowledge.retrieval.exceptions).
+Re-exported from [`parrot.knowledge.retrieval.exceptions.StalePinError`](API-Reference-parrot.knowledge.retrieval.exceptions).
 
 ## Alias `TenantContext`
 
-Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Class `WorkspacePin`
 

@@ -1,6 +1,6 @@
 # parrot.tools.working_memory.task_memory.service
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/working_memory/task_memory/service.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/working_memory/task_memory/service.py)
 
 The task-memory command service (FEAT-538).
 
@@ -34,11 +34,11 @@ one.
 
 ## Alias `CompletionValidationError`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.validators.CompletionValidationError`](ref:parrot.tools.working_memory.task_memory.validators).
+Re-exported from [`parrot.tools.working_memory.task_memory.validators.CompletionValidationError`](API-Reference-parrot.tools.working_memory.task_memory.validators).
 
 ## Alias `EvidenceMutated`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.validators.EvidenceMutated`](ref:parrot.tools.working_memory.task_memory.validators).
+Re-exported from [`parrot.tools.working_memory.task_memory.validators.EvidenceMutated`](API-Reference-parrot.tools.working_memory.task_memory.validators).
 
 ## Class `TaskMemoryService`
 

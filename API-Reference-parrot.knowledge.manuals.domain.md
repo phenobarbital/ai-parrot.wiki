@@ -1,6 +1,6 @@
 # parrot.knowledge.manuals.domain
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/manuals/domain.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/manuals/domain.py)
 
 Procedures ontology domain wiring (FEAT-601 M3).
 
@@ -21,7 +21,7 @@ Type: `tuple[str, ...]`
 
 ## Alias `OntologyParser`
 
-Re-exported from [`parrot.knowledge.ontology.parser.OntologyParser`](ref:parrot.knowledge.ontology.parser).
+Re-exported from [`parrot.knowledge.ontology.parser.OntologyParser`](API-Reference-parrot.knowledge.ontology.parser).
 
 ## Attribute `PROCEDURES_DOMAIN`
 
@@ -41,11 +41,11 @@ Type: `tuple[str, ...]`
 
 ## Alias `TenantContext`
 
-Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `TenantOntologyManager`
 
-Re-exported from [`parrot.knowledge.ontology.tenant.TenantOntologyManager`](ref:parrot.knowledge.ontology.tenant).
+Re-exported from [`parrot.knowledge.ontology.tenant.TenantOntologyManager`](API-Reference-parrot.knowledge.ontology.tenant).
 
 ## Function `default_tenant_manager`
 

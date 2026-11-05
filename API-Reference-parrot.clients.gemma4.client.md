@@ -1,6 +1,6 @@
 # parrot.clients.gemma4.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-gemma4/src/parrot/clients/gemma4/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-gemma4/src/parrot/clients/gemma4/client.py)
 
 Gemma4Client for ai-parrot framework.
 
@@ -9,19 +9,19 @@ AutoProcessor + AutoModelForMultimodalLM (processor-based architecture).
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.AIMessage`](ref:parrot.models).
+Re-exported from [`parrot.models.AIMessage`](API-Reference-parrot.models).
 
 ## Alias `AIMessageFactory`
 
-Re-exported from [`parrot.models.AIMessageFactory`](ref:parrot.models).
+Re-exported from [`parrot.models.AIMessageFactory`](API-Reference-parrot.models).
 
 ## Alias `AbstractClient`
 
-Re-exported from [`parrot.clients.base.AbstractClient`](ref:parrot.clients.base).
+Re-exported from [`parrot.clients.base.AbstractClient`](API-Reference-parrot.clients.base).
 
 ## Alias `CompletionUsage`
 
-Re-exported from [`parrot.models.CompletionUsage`](ref:parrot.models).
+Re-exported from [`parrot.models.CompletionUsage`](API-Reference-parrot.models).
 
 ## Class `Gemma4Client`
 
@@ -173,38 +173,38 @@ Clear model and processor from memory.
 
 ## Alias `Gemma4Model`
 
-Re-exported from [`parrot.clients.gemma4.models.Gemma4Model`](ref:parrot.clients.gemma4.models).
+Re-exported from [`parrot.clients.gemma4.models.Gemma4Model`](API-Reference-parrot.clients.gemma4.models).
 
 ## Alias `HistoryMessage`
 
-Re-exported from [`parrot.memory.render.HistoryMessage`](ref:parrot.memory.render).
+Re-exported from [`parrot.memory.render.HistoryMessage`](API-Reference-parrot.memory.render).
 
 ## Alias `InvokeResult`
 
-Re-exported from [`parrot.models.responses.InvokeResult`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.InvokeResult`](API-Reference-parrot.models.responses).
 
 ## Attribute `MAX_TOOL_ROUNDS`
 
 ## Alias `MessageResponse`
 
-Re-exported from [`parrot.clients.base.MessageResponse`](ref:parrot.clients.base).
+Re-exported from [`parrot.clients.base.MessageResponse`](API-Reference-parrot.clients.base).
 
 ## Alias `StructuredOutputConfig`
 
-Re-exported from [`parrot.models.StructuredOutputConfig`](ref:parrot.models).
+Re-exported from [`parrot.models.StructuredOutputConfig`](API-Reference-parrot.models).
 
 ## Alias `ToolCall`
 
-Re-exported from [`parrot.models.basic.ToolCall`](ref:parrot.models.basic).
+Re-exported from [`parrot.models.basic.ToolCall`](API-Reference-parrot.models.basic).
 
 ## Alias `ToolFormat`
 
-Re-exported from [`parrot.tools.manager.ToolFormat`](ref:parrot.tools.manager).
+Re-exported from [`parrot.tools.manager.ToolFormat`](API-Reference-parrot.tools.manager).
 
 ## Alias `current_session_id`
 
-Re-exported from [`parrot.observability.context.current_session_id`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_session_id`](API-Reference-parrot.observability.context).
 
 ## Alias `current_user_id`
 
-Re-exported from [`parrot.observability.context.current_user_id`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_user_id`](API-Reference-parrot.observability.context).

@@ -1,6 +1,6 @@
 # parrot_formdesigner.audio.events
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/audio/events.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/audio/events.py)
 
 Audio form protocol v2 events (FEAT-649).
 
@@ -213,7 +213,7 @@ Attributes:
 
 ## Alias `Phase`
 
-Re-exported from [`parrot_formdesigner.audio.models.Phase`](ref:parrot_formdesigner.audio.models).
+Re-exported from [`parrot_formdesigner.audio.models.Phase`](API-Reference-parrot_formdesigner.audio.models).
 
 ## Class `Ping`
 

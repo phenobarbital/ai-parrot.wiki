@@ -1,6 +1,6 @@
 # parrot.integrations.msteams.dialogs.presets.conversational
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/dialogs/presets/conversational.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msteams/dialogs/presets/conversational.py)
 
 Conversational Form Dialog - One prompt per field, text-based interaction.
 
@@ -13,7 +13,7 @@ Useful for:
 
 ## Alias `BaseFormDialog`
 
-Re-exported from [`parrot.integrations.msteams.dialogs.presets.base.BaseFormDialog`](ref:parrot.integrations.msteams.dialogs.presets.base).
+Re-exported from [`parrot.integrations.msteams.dialogs.presets.base.BaseFormDialog`](API-Reference-parrot.integrations.msteams.dialogs.presets.base).
 
 ## Class `ConversationalFormDialog`
 
@@ -76,20 +76,20 @@ Returns: `DialogTurnResult`
 
 ## Alias `FieldOption`
 
-Re-exported from [`parrot.forms.FieldOption`](ref:parrot.forms).
+Re-exported from `parrot.forms.FieldOption`.
 
 ## Alias `FieldType`
 
-Re-exported from [`parrot.forms.FieldType`](ref:parrot.forms).
+Re-exported from `parrot.forms.FieldType`.
 
 ## Alias `FormField`
 
-Re-exported from [`parrot.forms.FormField`](ref:parrot.forms).
+Re-exported from `parrot.forms.FormField`.
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot.forms.FormSchema`](ref:parrot.forms).
+Re-exported from `parrot.forms.FormSchema`.
 
 ## Alias `StyleSchema`
 
-Re-exported from [`parrot.forms.StyleSchema`](ref:parrot.forms).
+Re-exported from `parrot.forms.StyleSchema`.

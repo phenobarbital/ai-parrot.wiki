@@ -1,26 +1,26 @@
 # parrot.mcp.transports.stdio
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/mcp/transports/stdio.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/mcp/transports/stdio.py)
 
 ## Alias `LocalMCPServerBase`
 
-Re-exported from [`parrot.mcp.local_server.LocalMCPServerBase`](ref:parrot.mcp.local_server).
+Re-exported from [`parrot.mcp.local_server.LocalMCPServerBase`](API-Reference-parrot.mcp.local_server).
 
 ## Alias `LocalServerConfig`
 
-Re-exported from [`parrot.mcp.server_base.LocalServerConfig`](ref:parrot.mcp.server_base).
+Re-exported from [`parrot.mcp.server_base.LocalServerConfig`](API-Reference-parrot.mcp.server_base).
 
 ## Alias `MCPClientConfig`
 
-Re-exported from [`parrot.mcp.client.MCPClientConfig`](ref:parrot.mcp.client).
+Re-exported from [`parrot.mcp.client.MCPClientConfig`](API-Reference-parrot.mcp.client).
 
 ## Alias `MCPConnectionError`
 
-Re-exported from [`parrot.mcp.client.MCPConnectionError`](ref:parrot.mcp.client).
+Re-exported from [`parrot.mcp.client.MCPConnectionError`](API-Reference-parrot.mcp.client).
 
 ## Alias `MCPServerConfig`
 
-Re-exported from [`parrot.mcp.config.MCPServerConfig`](ref:parrot.mcp.config).
+Re-exported from [`parrot.mcp.config.MCPServerConfig`](API-Reference-parrot.mcp.config).
 
 ## Class `StdioMCPServer`
 
@@ -82,4 +82,4 @@ Disconnect stdio session.
 
 ## Alias `raise_for_jsonrpc_error`
 
-Re-exported from [`parrot.mcp.client.raise_for_jsonrpc_error`](ref:parrot.mcp.client).
+Re-exported from [`parrot.mcp.client.raise_for_jsonrpc_error`](API-Reference-parrot.mcp.client).

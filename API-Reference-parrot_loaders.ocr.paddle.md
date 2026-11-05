@@ -1,6 +1,6 @@
 # parrot_loaders.ocr.paddle
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-loaders/src/parrot_loaders/ocr/paddle.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-loaders/src/parrot_loaders/ocr/paddle.py)
 
 PaddleOCR Backend for ImageLoader.
 
@@ -13,7 +13,7 @@ instructions only when the backend is actually instantiated.
 
 ## Alias `OCRBlock`
 
-Re-exported from [`parrot_loaders.ocr.models.OCRBlock`](ref:parrot_loaders.ocr.models).
+Re-exported from [`parrot_loaders.ocr.models.OCRBlock`](API-Reference-parrot_loaders.ocr.models).
 
 ## Class `PaddleOCRBackend`
 

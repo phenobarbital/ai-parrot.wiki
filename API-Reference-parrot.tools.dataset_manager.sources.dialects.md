@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.sources.dialects
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/dialects.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/dialects.py)
 
 Driver–Dialect Map for FEAT-228 Data-Plane Authorization.
 

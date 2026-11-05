@@ -1,6 +1,6 @@
 # parrot.handlers.user_objects
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/user_objects.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/user_objects.py)
 
 UserObjectsHandler - Session-Scoped User Object Management
 ===========================================================
@@ -11,31 +11,31 @@ configuration logic.
 
 ## Alias `DatasetManager`
 
-Re-exported from [`parrot.tools.dataset_manager.DatasetManager`](ref:parrot.tools.dataset_manager).
+Re-exported from [`parrot.tools.dataset_manager.DatasetManager`](API-Reference-parrot.tools.dataset_manager).
 
 ## Alias `MCPServerConfig`
 
-Re-exported from [`parrot.mcp.integration.MCPServerConfig`](ref:parrot.mcp.integration).
+Re-exported from [`parrot.mcp.integration.MCPServerConfig`](API-Reference-parrot.mcp.integration).
 
 ## Alias `OAuth2ProviderRegistry`
 
-Re-exported from [`parrot.auth.oauth2.registry.OAuth2ProviderRegistry`](ref:parrot.auth.oauth2.registry).
+Re-exported from [`parrot.auth.oauth2.registry.OAuth2ProviderRegistry`](API-Reference-parrot.auth.oauth2.registry).
 
 ## Alias `OAuthCredentialResolver`
 
-Re-exported from [`parrot.auth.credentials.OAuthCredentialResolver`](ref:parrot.auth.credentials).
+Re-exported from [`parrot.auth.credentials.OAuthCredentialResolver`](API-Reference-parrot.auth.credentials).
 
 ## Alias `PandasAgent`
 
-Re-exported from [`parrot.bots.data.PandasAgent`](ref:parrot.bots.data).
+Re-exported from [`parrot.bots.data.PandasAgent`](API-Reference-parrot.bots.data).
 
 ## Alias `ToolConfig`
 
-Re-exported from [`parrot.models.ToolConfig`](ref:parrot.models).
+Re-exported from [`parrot.models.ToolConfig`](API-Reference-parrot.models).
 
 ## Alias `ToolManager`
 
-Re-exported from [`parrot.tools.manager.ToolManager`](ref:parrot.tools.manager).
+Re-exported from [`parrot.tools.manager.ToolManager`](API-Reference-parrot.tools.manager).
 
 ## Class `UserObjectsHandler`
 
@@ -113,4 +113,4 @@ Returns: `DatasetManager` — DatasetManager instance (either existing from sess
 
 ## Alias `list_users_integrations`
 
-Re-exported from [`parrot.auth.oauth2.persistence.list_users_integrations`](ref:parrot.auth.oauth2.persistence).
+Re-exported from [`parrot.auth.oauth2.persistence.list_users_integrations`](API-Reference-parrot.auth.oauth2.persistence).

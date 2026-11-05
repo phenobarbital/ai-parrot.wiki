@@ -1,6 +1,6 @@
 # parrot.embeddings.graphindex
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/embeddings/graphindex.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/embeddings/graphindex.py)
 
 GraphIndexEmbedder — framework-side Embedder adapter (FEAT-540 M2).
 
@@ -11,7 +11,7 @@ vectors are a backend capability (``EmbeddingPersistence``); use
 
 ## Alias `EmbeddingRegistry`
 
-Re-exported from [`parrot.embeddings.registry.EmbeddingRegistry`](ref:parrot.embeddings.registry).
+Re-exported from [`parrot.embeddings.registry.EmbeddingRegistry`](API-Reference-parrot.embeddings.registry).
 
 ## Class `GraphIndexEmbedder`
 
@@ -85,7 +85,7 @@ Returns: `dict[str, np.ndarray]` — Mapping of node_id to its float32 vector re
 
 ## Alias `UniversalNode`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Function `attach_hot_index`
 
@@ -106,4 +106,4 @@ Returns: `dict[str, Any]` — Dict with ``faiss_index`` and ``node_id_list``.
 
 ## Alias `quiet_faiss_loader`
 
-Re-exported from [`parrot.utils.faiss_logging.quiet_faiss_loader`](ref:parrot.utils.faiss_logging).
+Re-exported from [`parrot.utils.faiss_logging.quiet_faiss_loader`](API-Reference-parrot.utils.faiss_logging).

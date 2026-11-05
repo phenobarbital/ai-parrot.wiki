@@ -1,6 +1,6 @@
 # parrot.flows.dev_flow.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_flow/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_flow/models.py)
 
 Pydantic v2 contracts for the ``dev-flow`` topology (FEAT-412).
 
@@ -29,7 +29,7 @@ is imported from ``dev_loop.models`` — dev-flow reuses those wholesale.
 
 ## Alias `DevFlowModelPlan`
 
-Re-exported from [`parrot.flows.dev_flow.model_plan.DevFlowModelPlan`](ref:parrot.flows.dev_flow.model_plan).
+Re-exported from [`parrot.flows.dev_flow.model_plan.DevFlowModelPlan`](API-Reference-parrot.flows.dev_flow.model_plan).
 
 ## Class `DevRequestBrief`
 
@@ -87,11 +87,11 @@ Fields:
 
 ## Alias `ResearchPartnerPlan`
 
-Re-exported from [`parrot.flows.dev_flow.model_plan.ResearchPartnerPlan`](ref:parrot.flows.dev_flow.model_plan).
+Re-exported from [`parrot.flows.dev_flow.model_plan.ResearchPartnerPlan`](API-Reference-parrot.flows.dev_flow.model_plan).
 
 ## Alias `ReviewPairPlan`
 
-Re-exported from [`parrot.flows.dev_flow.model_plan.ReviewPairPlan`](ref:parrot.flows.dev_flow.model_plan).
+Re-exported from [`parrot.flows.dev_flow.model_plan.ReviewPairPlan`](API-Reference-parrot.flows.dev_flow.model_plan).
 
 ## Function `parse_dev_brief`
 
@@ -123,4 +123,4 @@ the resolved model.
 
 ## Alias `resolve_model_plan`
 
-Re-exported from [`parrot.flows.dev_flow.model_plan.resolve_model_plan`](ref:parrot.flows.dev_flow.model_plan).
+Re-exported from [`parrot.flows.dev_flow.model_plan.resolve_model_plan`](API-Reference-parrot.flows.dev_flow.model_plan).

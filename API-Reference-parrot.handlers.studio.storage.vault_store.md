@@ -1,6 +1,6 @@
 # parrot.handlers.studio.storage.vault_store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/storage/vault_store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/storage/vault_store.py)
 
 Vault credentials in Postgres (spec §2.10, M12). Same AAD as DocumentDB, so ciphertexts copy verbatim.
 
@@ -50,19 +50,19 @@ Hard-delete; absent is not an error.
 
 ## Alias `credential_context`
 
-Re-exported from [`parrot.security.credentials_utils.credential_context`](ref:parrot.security.credentials_utils).
+Re-exported from [`parrot.security.credentials_utils.credential_context`](API-Reference-parrot.security.credentials_utils).
 
 ## Alias `decrypt_credential`
 
-Re-exported from [`parrot.security.credentials_utils.decrypt_credential`](ref:parrot.security.credentials_utils).
+Re-exported from [`parrot.security.credentials_utils.decrypt_credential`](API-Reference-parrot.security.credentials_utils).
 
 ## Alias `encrypt_credential`
 
-Re-exported from [`parrot.security.credentials_utils.encrypt_credential`](ref:parrot.security.credentials_utils).
+Re-exported from [`parrot.security.credentials_utils.encrypt_credential`](API-Reference-parrot.security.credentials_utils).
 
 ## Alias `get_vault_keyring`
 
-Re-exported from [`parrot.security.vault_utils.get_vault_keyring`](ref:parrot.security.vault_utils).
+Re-exported from [`parrot.security.vault_utils.get_vault_keyring`](API-Reference-parrot.security.vault_utils).
 
 ## Function `get_vault_store`
 
@@ -100,4 +100,4 @@ Unregister ``store`` from core, but only while it is still the registered one.
 
 ## Alias `set_vault_credential_store`
 
-Re-exported from [`parrot.security.vault_utils.set_vault_credential_store`](ref:parrot.security.vault_utils).
+Re-exported from [`parrot.security.vault_utils.set_vault_credential_store`](API-Reference-parrot.security.vault_utils).

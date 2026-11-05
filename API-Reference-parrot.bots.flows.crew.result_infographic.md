@@ -1,6 +1,6 @@
 # parrot.bots.flows.crew.result_infographic
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/flows/crew/result_infographic.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/flows/crew/result_infographic.py)
 
 Deterministic Tab-Assembly Helper for AgentCrew Infographic (FEAT-308).
 
@@ -44,7 +44,7 @@ Codebase Contract corrections (verified against
 
 ## Alias `ExecutionMemory`
 
-Re-exported from [`parrot.bots.flows.core.storage.memory.ExecutionMemory`](ref:parrot.bots.flows.core.storage.memory).
+Re-exported from [`parrot.bots.flows.core.storage.memory.ExecutionMemory`](API-Reference-parrot.bots.flows.core.storage.memory).
 
 ## Function `build_deterministic_tabs`
 

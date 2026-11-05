@@ -1,12 +1,12 @@
 # parrot.setup.providers.openai
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/setup/providers/openai.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/setup/providers/openai.py)
 
 OpenAI provider wizard for parrot setup.
 
 ## Alias `BaseClientWizard`
 
-Re-exported from [`parrot.setup.wizard.BaseClientWizard`](ref:parrot.setup.wizard).
+Re-exported from [`parrot.setup.wizard.BaseClientWizard`](API-Reference-parrot.setup.wizard).
 
 ## Attribute `OPENAI_DEFAULT_BASE_URL`
 
@@ -36,4 +36,4 @@ Returns: `ProviderConfig` — ProviderConfig with ``OPENAI_API_KEY``, ``OPENAI_B
 
 ## Alias `ProviderConfig`
 
-Re-exported from [`parrot.setup.wizard.ProviderConfig`](ref:parrot.setup.wizard).
+Re-exported from [`parrot.setup.wizard.ProviderConfig`](API-Reference-parrot.setup.wizard).

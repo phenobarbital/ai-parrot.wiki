@@ -1,6 +1,6 @@
 # parrot.integrations.slack.commands.connection_commands
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/slack/commands/connection_commands.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/slack/commands/connection_commands.py)
 
 Provider-generic Slack connection commands (FEAT-777 M2).
 
@@ -28,19 +28,19 @@ Returns: `str`
 
 ## Alias `IntegrationsService`
 
-Re-exported from [`parrot.auth.oauth2.service.IntegrationsService`](ref:parrot.auth.oauth2.service).
+Re-exported from [`parrot.auth.oauth2.service.IntegrationsService`](API-Reference-parrot.auth.oauth2.service).
 
 ## Alias `OAuth2ProviderRegistry`
 
-Re-exported from [`parrot.auth.oauth2.registry.OAuth2ProviderRegistry`](ref:parrot.auth.oauth2.registry).
+Re-exported from [`parrot.auth.oauth2.registry.OAuth2ProviderRegistry`](API-Reference-parrot.auth.oauth2.registry).
 
 ## Alias `Principal`
 
-Re-exported from [`parrot.auth.principal.Principal`](ref:parrot.auth.principal).
+Re-exported from [`parrot.auth.principal.Principal`](API-Reference-parrot.auth.principal).
 
 ## Alias `SlackCommandRouter`
 
-Re-exported from [`parrot.integrations.slack.commands.SlackCommandRouter`](ref:parrot.integrations.slack.commands).
+Re-exported from [`parrot.integrations.slack.commands.SlackCommandRouter`](API-Reference-parrot.integrations.slack.commands).
 
 ## Function `connect_handler`
 
@@ -112,7 +112,7 @@ Register generic Slack connection commands and Jira aliases on ``router``.
 
 ## Alias `resolve_principal`
 
-Re-exported from [`parrot.auth.principal.resolve_principal`](ref:parrot.auth.principal).
+Re-exported from [`parrot.auth.principal.resolve_principal`](API-Reference-parrot.auth.principal).
 
 ## Function `status_handler`
 

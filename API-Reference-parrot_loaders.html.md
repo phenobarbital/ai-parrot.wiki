@@ -1,10 +1,10 @@
 # parrot_loaders.html
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-loaders/src/parrot_loaders/html.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-loaders/src/parrot_loaders/html.py)
 
 ## Alias `HTMLFile`
 
-Re-exported from [`parrot_loaders.files.html.HTMLFile`](ref:parrot_loaders.files.html).
+Re-exported from [`parrot_loaders.files.html.HTMLFile`](API-Reference-parrot_loaders.files.html).
 
 ## Class `HTMLLoader`
 

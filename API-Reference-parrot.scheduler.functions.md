@@ -1,10 +1,10 @@
 # parrot.scheduler.functions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/scheduler/functions/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/scheduler/functions/__init__.py)
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.responses.AIMessage`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AIMessage`](API-Reference-parrot.models.responses).
 
 ## Class `BaseSchedulerCallback`
 
@@ -67,7 +67,7 @@ Returns: `Dict[str, Any]`
 
 ## Alias `NotificationMixin`
 
-Re-exported from [`parrot.notifications.NotificationMixin`](ref:parrot.notifications).
+Re-exported from [`parrot.notifications.NotificationMixin`](API-Reference-parrot.notifications).
 
 ## Class `SaveDataCallback`
 

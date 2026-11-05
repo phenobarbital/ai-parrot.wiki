@@ -1,6 +1,6 @@
 # parrot_tools.scraping.session_manager
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/scraping/session_manager.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/scraping/session_manager.py)
 
 SessionManager — BrowserContext lifecycle per session label.
 
@@ -15,7 +15,7 @@ last :class:`FlowNode` referencing a session has completed
 
 ## Alias `FlowNode`
 
-Re-exported from [`parrot_tools.scraping.flow_models.FlowNode`](ref:parrot_tools.scraping.flow_models).
+Re-exported from [`parrot_tools.scraping.flow_models.FlowNode`](API-Reference-parrot_tools.scraping.flow_models).
 
 ## Class `SessionManager`
 

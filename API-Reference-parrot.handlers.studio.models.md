@@ -1,6 +1,6 @@
 # parrot.handlers.studio.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/models.py)
 
 Shared Pydantic request/response models for ``/api/v1/astudio/*``.
 
@@ -89,11 +89,11 @@ Fields:
 
 ## Alias `ReloadResult`
 
-Re-exported from [`parrot.manager.manager.ReloadResult`](ref:parrot.manager.manager).
+Re-exported from [`parrot.manager.manager.ReloadResult`](API-Reference-parrot.manager.manager).
 
 ## Alias `SkillCategory`
 
-Re-exported from [`parrot.skills.models.SkillCategory`](ref:parrot.skills.models).
+Re-exported from [`parrot.skills.models.SkillCategory`](API-Reference-parrot.skills.models).
 
 ## Class `SkillPublishRequest`
 

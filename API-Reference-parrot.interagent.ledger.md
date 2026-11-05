@@ -1,6 +1,6 @@
 # parrot.interagent.ledger
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interagent/ledger.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interagent/ledger.py)
 
 Served-ledger records for inter-agent capability decisions.
 
@@ -69,4 +69,4 @@ Returns: `bytes` — The UTF-8 canonical representation used for signing and ver
 
 ## Alias `SquawkErrorCode`
 
-Re-exported from [`parrot.interagent.errors.SquawkErrorCode`](ref:parrot.interagent.errors).
+Re-exported from [`parrot.interagent.errors.SquawkErrorCode`](API-Reference-parrot.interagent.errors).

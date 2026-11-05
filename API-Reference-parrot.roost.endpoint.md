@@ -1,96 +1,96 @@
 # parrot.roost.endpoint
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/roost/endpoint.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/roost/endpoint.py)
 
 RoostEndpoint — one per agent instance (FEAT-747 M11).
 
 ## Alias `AgentAddress`
 
-Re-exported from [`parrot.roost.messages.AgentAddress`](ref:parrot.roost.messages).
+Re-exported from [`parrot.roost.messages.AgentAddress`](API-Reference-parrot.roost.messages).
 
 ## Alias `AgentRegistry`
 
-Re-exported from [`parrot.registry.AgentRegistry`](ref:parrot.registry).
+Re-exported from [`parrot.registry.AgentRegistry`](API-Reference-parrot.registry).
 
 ## Alias `Award`
 
-Re-exported from [`parrot.roost.scoring.Award`](ref:parrot.roost.scoring).
+Re-exported from [`parrot.roost.scoring.Award`](API-Reference-parrot.roost.scoring).
 
 ## Alias `BidScorer`
 
-Re-exported from [`parrot.roost.scoring.BidScorer`](ref:parrot.roost.scoring).
+Re-exported from [`parrot.roost.scoring.BidScorer`](API-Reference-parrot.roost.scoring).
 
 ## Alias `Blackboard`
 
-Re-exported from [`parrot.roost.blackboard.Blackboard`](ref:parrot.roost.blackboard).
+Re-exported from [`parrot.roost.blackboard.Blackboard`](API-Reference-parrot.roost.blackboard).
 
 ## Alias `Carrier`
 
-Re-exported from [`parrot.roost.carriers.base.Carrier`](ref:parrot.roost.carriers.base).
+Re-exported from [`parrot.roost.carriers.base.Carrier`](API-Reference-parrot.roost.carriers.base).
 
 ## Alias `CarrierKind`
 
-Re-exported from [`parrot.roost.performatives.CarrierKind`](ref:parrot.roost.performatives).
+Re-exported from [`parrot.roost.performatives.CarrierKind`](API-Reference-parrot.roost.performatives).
 
 ## Alias `ConversationBudget`
 
-Re-exported from [`parrot.roost.protocols.ConversationBudget`](ref:parrot.roost.protocols).
+Re-exported from [`parrot.roost.protocols.ConversationBudget`](API-Reference-parrot.roost.protocols).
 
 ## Alias `Dispatch`
 
-Re-exported from [`parrot.roost.gating.Dispatch`](ref:parrot.roost.gating).
+Re-exported from [`parrot.roost.gating.Dispatch`](API-Reference-parrot.roost.gating).
 
 ## Alias `DispatchDecision`
 
-Re-exported from [`parrot.roost.gating.DispatchDecision`](ref:parrot.roost.gating).
+Re-exported from [`parrot.roost.gating.DispatchDecision`](API-Reference-parrot.roost.gating).
 
 ## Alias `FailureCode`
 
-Re-exported from [`parrot.roost.performatives.FailureCode`](ref:parrot.roost.performatives).
+Re-exported from [`parrot.roost.performatives.FailureCode`](API-Reference-parrot.roost.performatives).
 
 ## Alias `FailureInfo`
 
-Re-exported from [`parrot.roost.messages.FailureInfo`](ref:parrot.roost.messages).
+Re-exported from [`parrot.roost.messages.FailureInfo`](API-Reference-parrot.roost.messages).
 
 ## Alias `GatingDispatcher`
 
-Re-exported from [`parrot.roost.gating.GatingDispatcher`](ref:parrot.roost.gating).
+Re-exported from [`parrot.roost.gating.GatingDispatcher`](API-Reference-parrot.roost.gating).
 
 ## Alias `GrantDenied`
 
-Re-exported from [`parrot.roost.grant.GrantDenied`](ref:parrot.roost.grant).
+Re-exported from [`parrot.roost.grant.GrantDenied`](API-Reference-parrot.roost.grant).
 
 ## Alias `GrantPolicy`
 
-Re-exported from [`parrot.roost.grant.GrantPolicy`](ref:parrot.roost.grant).
+Re-exported from [`parrot.roost.grant.GrantPolicy`](API-Reference-parrot.roost.grant).
 
 ## Alias `Handler`
 
-Re-exported from [`parrot.roost.gating.Handler`](ref:parrot.roost.gating).
+Re-exported from [`parrot.roost.gating.Handler`](API-Reference-parrot.roost.gating).
 
 ## Alias `InterAgentGrant`
 
-Re-exported from [`parrot.roost.directory.InterAgentGrant`](ref:parrot.roost.directory).
+Re-exported from [`parrot.roost.directory.InterAgentGrant`](API-Reference-parrot.roost.directory).
 
 ## Alias `InteractionProtocol`
 
-Re-exported from [`parrot.roost.performatives.InteractionProtocol`](ref:parrot.roost.performatives).
+Re-exported from [`parrot.roost.performatives.InteractionProtocol`](API-Reference-parrot.roost.performatives).
 
 ## Alias `Performative`
 
-Re-exported from [`parrot.roost.performatives.Performative`](ref:parrot.roost.performatives).
+Re-exported from [`parrot.roost.performatives.Performative`](API-Reference-parrot.roost.performatives).
 
 ## Alias `ProtocolEngine`
 
-Re-exported from [`parrot.roost.protocols.ProtocolEngine`](ref:parrot.roost.protocols).
+Re-exported from [`parrot.roost.protocols.ProtocolEngine`](API-Reference-parrot.roost.protocols).
 
 ## Alias `RoostAgentConfig`
 
-Re-exported from [`parrot.roost.directory.RoostAgentConfig`](ref:parrot.roost.directory).
+Re-exported from [`parrot.roost.directory.RoostAgentConfig`](API-Reference-parrot.roost.directory).
 
 ## Alias `RoostAuditLedger`
 
-Re-exported from [`parrot.roost.audit.RoostAuditLedger`](ref:parrot.roost.audit).
+Re-exported from [`parrot.roost.audit.RoostAuditLedger`](API-Reference-parrot.roost.audit).
 
 ## Class `RoostEndpoint`
 
@@ -315,30 +315,30 @@ A request completed with a typed Roost failure.
 
 ## Alias `RoostMessage`
 
-Re-exported from [`parrot.roost.messages.RoostMessage`](ref:parrot.roost.messages).
+Re-exported from [`parrot.roost.messages.RoostMessage`](API-Reference-parrot.roost.messages).
 
 ## Alias `TerminalState`
 
-Re-exported from [`parrot.roost.protocols.TerminalState`](ref:parrot.roost.protocols).
+Re-exported from [`parrot.roost.protocols.TerminalState`](API-Reference-parrot.roost.protocols).
 
 ## Alias `ToolManager`
 
-Re-exported from [`parrot.tools.manager.ToolManager`](ref:parrot.tools.manager).
+Re-exported from [`parrot.tools.manager.ToolManager`](API-Reference-parrot.tools.manager).
 
 ## Alias `TraceContext`
 
-Re-exported from [`parrot.core.events.lifecycle.TraceContext`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.TraceContext`](API-Reference-parrot.core.events.lifecycle).
 
 ## Alias `Undeliverable`
 
-Re-exported from [`parrot.roost.carriers.base.Undeliverable`](ref:parrot.roost.carriers.base).
+Re-exported from [`parrot.roost.carriers.base.Undeliverable`](API-Reference-parrot.roost.carriers.base).
 
 ## Attribute `WakeCallback`
 
 ## Alias `WorkingMemoryToolkit`
 
-Re-exported from [`parrot.tools.working_memory.tool.WorkingMemoryToolkit`](ref:parrot.tools.working_memory.tool).
+Re-exported from [`parrot.tools.working_memory.tool.WorkingMemoryToolkit`](API-Reference-parrot.tools.working_memory.tool).
 
 ## Alias `squawk_bridge`
 
-Re-exported from [`parrot.roost.squawk_bridge`](ref:parrot.roost).
+Re-exported from [`parrot.roost.squawk_bridge`](API-Reference-parrot.roost).

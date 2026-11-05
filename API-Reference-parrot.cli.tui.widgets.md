@@ -1,6 +1,6 @@
 # parrot.cli.tui.widgets
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/cli/tui/widgets.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/cli/tui/widgets.py)
 
 Widgets for the ``parrot agent`` Textual workspace (spec §3 Module 11).
 
@@ -60,7 +60,7 @@ Map an event to the state text (waiting until the first delta — spec: distingu
 
 ## Alias `TextDelta`
 
-Re-exported from [`parrot.cli.events.TextDelta`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.TextDelta`](API-Reference-parrot.cli.events).
 
 ## Class `ToolActivity`
 
@@ -113,15 +113,15 @@ Models); never creates a row from this data (AC8: tool rows come only from ``Too
 
 ## Alias `ToolFailed`
 
-Re-exported from [`parrot.cli.events.ToolFailed`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.ToolFailed`](API-Reference-parrot.cli.events).
 
 ## Alias `ToolFinished`
 
-Re-exported from [`parrot.cli.events.ToolFinished`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.ToolFinished`](API-Reference-parrot.cli.events).
 
 ## Alias `ToolStarted`
 
-Re-exported from [`parrot.cli.events.ToolStarted`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.ToolStarted`](API-Reference-parrot.cli.events).
 
 ## Class `TranscriptView`
 
@@ -189,19 +189,19 @@ Keyboard page-up also disengages auto-follow (AC3).
 
 ## Alias `TurnCancelled`
 
-Re-exported from [`parrot.cli.events.TurnCancelled`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.TurnCancelled`](API-Reference-parrot.cli.events).
 
 ## Alias `TurnCompleted`
 
-Re-exported from [`parrot.cli.events.TurnCompleted`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.TurnCompleted`](API-Reference-parrot.cli.events).
 
 ## Alias `TurnEvent`
 
-Re-exported from [`parrot.cli.events.TurnEvent`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.TurnEvent`](API-Reference-parrot.cli.events).
 
 ## Alias `TurnFailed`
 
-Re-exported from [`parrot.cli.events.TurnFailed`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.TurnFailed`](API-Reference-parrot.cli.events).
 
 ## Class `TurnPanel`
 
@@ -228,6 +228,6 @@ Apply one event; each branch is idempotent for repeated terminal events.
 
 ## Alias `TurnStarted`
 
-Re-exported from [`parrot.cli.events.TurnStarted`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.TurnStarted`](API-Reference-parrot.cli.events).
 
 ## Attribute `logger`

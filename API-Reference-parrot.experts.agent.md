@@ -1,16 +1,16 @@
 # parrot.experts.agent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/experts/agent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/experts/agent.py)
 
 The runtime agent an expert bundle produces (FEAT-778 M3).
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](ref:parrot.tools.toolkit).
+Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.tools.toolkit).
 
 ## Alias `Agent`
 
-Re-exported from [`parrot.bots.agent.Agent`](ref:parrot.bots.agent).
+Re-exported from [`parrot.bots.agent.Agent`](API-Reference-parrot.bots.agent).
 
 ## Class `ExpertAgent`
 
@@ -77,36 +77,36 @@ tool list never contains ``spawn_sub_agent``.
 
 ## Alias `ExpertBundle`
 
-Re-exported from [`parrot.experts.models.ExpertBundle`](ref:parrot.experts.models).
+Re-exported from [`parrot.experts.models.ExpertBundle`](API-Reference-parrot.experts.models).
 
 ## Alias `IdentityMixin`
 
-Re-exported from [`parrot.bots.mixins.identity.IdentityMixin`](ref:parrot.bots.mixins.identity).
+Re-exported from [`parrot.bots.mixins.identity.IdentityMixin`](API-Reference-parrot.bots.mixins.identity).
 
 ## Alias `KnowledgeContext`
 
-Re-exported from [`parrot.experts.models.KnowledgeContext`](ref:parrot.experts.models).
+Re-exported from [`parrot.experts.models.KnowledgeContext`](API-Reference-parrot.experts.models).
 
 ## Alias `KnowledgeResolver`
 
-Re-exported from [`parrot.experts.knowledge.resolver.KnowledgeResolver`](ref:parrot.experts.knowledge.resolver).
+Re-exported from [`parrot.experts.knowledge.resolver.KnowledgeResolver`](API-Reference-parrot.experts.knowledge.resolver).
 
 ## Alias `ModelConfig`
 
-Re-exported from [`parrot.models.basic.ModelConfig`](ref:parrot.models.basic).
+Re-exported from [`parrot.models.basic.ModelConfig`](API-Reference-parrot.models.basic).
 
 ## Alias `SPAWN_TOOL_NAME`
 
-Re-exported from [`parrot.experts.models.SPAWN_TOOL_NAME`](ref:parrot.experts.models).
+Re-exported from [`parrot.experts.models.SPAWN_TOOL_NAME`](API-Reference-parrot.experts.models).
 
 ## Alias `install_layers`
 
-Re-exported from [`parrot.experts.knowledge.render.install_layers`](ref:parrot.experts.knowledge.render).
+Re-exported from [`parrot.experts.knowledge.render.install_layers`](API-Reference-parrot.experts.knowledge.render).
 
 ## Alias `resolve_component_api_key`
 
-Re-exported from [`parrot.llm_defaults.resolve_component_api_key`](ref:parrot.llm_defaults).
+Re-exported from [`parrot.llm_defaults.resolve_component_api_key`](API-Reference-parrot.llm_defaults).
 
 ## Alias `usage_component`
 
-Re-exported from [`parrot.observability.context.usage_component`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.usage_component`](API-Reference-parrot.observability.context).

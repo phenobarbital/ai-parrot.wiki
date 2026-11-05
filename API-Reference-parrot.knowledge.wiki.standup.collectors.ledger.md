@@ -1,20 +1,20 @@
 # parrot.knowledge.wiki.standup.collectors.ledger
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/standup/collectors/ledger.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/standup/collectors/ledger.py)
 
 Collect ledger items without making missing sources fatal.
 
 ## Alias `BriefItem`
 
-Re-exported from [`parrot.knowledge.wiki.standup.models.BriefItem`](ref:parrot.knowledge.wiki.standup.models).
+Re-exported from [`parrot.knowledge.wiki.standup.models.BriefItem`](API-Reference-parrot.knowledge.wiki.standup.models).
 
 ## Alias `CollectContext`
 
-Re-exported from [`parrot.knowledge.wiki.standup.collectors.CollectContext`](ref:parrot.knowledge.wiki.standup.collectors).
+Re-exported from [`parrot.knowledge.wiki.standup.collectors.CollectContext`](API-Reference-parrot.knowledge.wiki.standup.collectors).
 
 ## Alias `LedgerService`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.service.LedgerService`](ref:parrot.knowledge.wiki.ledger.service).
+Re-exported from [`parrot.knowledge.wiki.ledger.service.LedgerService`](API-Reference-parrot.knowledge.wiki.ledger.service).
 
 ## Function `collect`
 
@@ -30,4 +30,4 @@ Returns: `list[BriefItem]`
 
 ## Alias `find_shared_root`
 
-Re-exported from [`parrot.knowledge.wiki.project.find_shared_root`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.find_shared_root`](API-Reference-parrot.knowledge.wiki.project).

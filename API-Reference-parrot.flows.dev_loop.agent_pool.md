@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.agent_pool
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/agent_pool.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/agent_pool.py)
 
 Dev-agent pool: round-robin dispatch, retry, and aggregation (FEAT-323).
 
@@ -71,31 +71,31 @@ Raises:
 
 ## Alias `DevAgentPoolConfig`
 
-Re-exported from [`parrot.flows.dev_loop.models.DevAgentPoolConfig`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.DevAgentPoolConfig`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Alias `DevAgentSpec`
 
-Re-exported from [`parrot.flows.dev_loop.models.DevAgentSpec`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.DevAgentSpec`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Alias `DevLoopCodeDispatcher`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers.DevLoopCodeDispatcher`](ref:parrot.flows.dev_loop.dispatchers).
+Re-exported from [`parrot.flows.dev_loop.dispatchers.DevLoopCodeDispatcher`](API-Reference-parrot.flows.dev_loop.dispatchers).
 
 ## Alias `DevelopmentOutput`
 
-Re-exported from [`parrot.flows.dev_loop.models.DevelopmentOutput`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.DevelopmentOutput`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Alias `DispatchExecutionError`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers.DispatchExecutionError`](ref:parrot.flows.dev_loop.dispatchers).
+Re-exported from [`parrot.flows.dev_loop.dispatchers.DispatchExecutionError`](API-Reference-parrot.flows.dev_loop.dispatchers).
 
 ## Alias `DispatchLabels`
 
-Re-exported from [`parrot.flows.dev_loop.models.DispatchLabels`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.DispatchLabels`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Alias `DispatchOutputValidationError`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers.DispatchOutputValidationError`](ref:parrot.flows.dev_loop.dispatchers).
+Re-exported from [`parrot.flows.dev_loop.dispatchers.DispatchOutputValidationError`](API-Reference-parrot.flows.dev_loop.dispatchers).
 
 ## Attribute `INTERNAL_ERROR_PREFIX`
 
@@ -121,15 +121,15 @@ Fields:
 
 ## Alias `ResearchOutput`
 
-Re-exported from [`parrot.flows.dev_loop.models.ResearchOutput`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.ResearchOutput`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Alias `TaskRef`
 
-Re-exported from [`parrot.flows.dev_loop.task_scheduler.TaskRef`](ref:parrot.flows.dev_loop.task_scheduler).
+Re-exported from [`parrot.flows.dev_loop.task_scheduler.TaskRef`](API-Reference-parrot.flows.dev_loop.task_scheduler).
 
 ## Alias `TaskScopedBrief`
 
-Re-exported from [`parrot.flows.dev_loop.models.TaskScopedBrief`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.TaskScopedBrief`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Class `WaveResult`
 
@@ -151,7 +151,7 @@ Fields:
 
 ## Alias `WorkerSummary`
 
-Re-exported from [`parrot.flows.dev_loop.models.WorkerSummary`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.WorkerSummary`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Function `aggregate_outputs`
 

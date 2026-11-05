@@ -1,10 +1,10 @@
 # parrot.handlers.chat
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/chat.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/chat.py)
 
 ## Alias `AbstractBot`
 
-Re-exported from [`parrot.bots.abstract.AbstractBot`](ref:parrot.bots.abstract).
+Re-exported from [`parrot.bots.abstract.AbstractBot`](API-Reference-parrot.bots.abstract).
 
 ## Class `BotHandler`
 
@@ -38,7 +38,7 @@ Upload a file to a chatbot.
 
 ## Alias `BotModel`
 
-Re-exported from [`parrot.handlers.models.BotModel`](ref:parrot.handlers.models).
+Re-exported from [`parrot.handlers.models.BotModel`](API-Reference-parrot.handlers.models).
 
 ## Class `ChatHandler`
 
@@ -276,12 +276,12 @@ security:
 
 ## Alias `lazy_import`
 
-Re-exported from [`parrot._imports.lazy_import`](ref:parrot._imports).
+Re-exported from [`parrot._imports.lazy_import`](API-Reference-parrot._imports).
 
 ## Alias `resolve_request_tenant`
 
-Re-exported from [`parrot.handlers.scope.resolve_request_tenant`](ref:parrot.handlers.scope).
+Re-exported from [`parrot.handlers.scope.resolve_request_tenant`](API-Reference-parrot.handlers.scope).
 
 ## Alias `studio_scope_kwargs`
 
-Re-exported from [`parrot.handlers.studio.access.studio_scope_kwargs`](ref:parrot.handlers.studio.access).
+Re-exported from [`parrot.handlers.studio.access.studio_scope_kwargs`](API-Reference-parrot.handlers.studio.access).

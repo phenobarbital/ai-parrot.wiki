@@ -1,6 +1,6 @@
 # parrot_tools.pricestool
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/pricestool.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/pricestool.py)
 
 ## Class `ModelPriceInput`
 
@@ -88,7 +88,7 @@ Returns: `List[PriceOutput]`
 
 ## Alias `QueryToolkit`
 
-Re-exported from [`parrot_tools.querytoolkit.QueryToolkit`](ref:parrot_tools.querytoolkit).
+Re-exported from [`parrot_tools.querytoolkit.QueryToolkit`](API-Reference-parrot_tools.querytoolkit).
 
 ## Class `TotalPriceInput`
 

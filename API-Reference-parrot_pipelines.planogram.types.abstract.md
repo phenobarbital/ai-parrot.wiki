@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.types.abstract
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/types/abstract.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/types/abstract.py)
 
 Abstract base class for planogram type composables.
 
@@ -92,28 +92,28 @@ Returns: `Dict[str, Tuple[int, int, int]]` — Dict mapping color role to RGB tu
 
 ## Alias `ComparisonResult`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.ComparisonResult`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.ComparisonResult`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `CycleContext`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.CycleContext`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.CycleContext`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `IdentificationResult`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.IdentificationResult`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.IdentificationResult`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `LayoutProfile`
 
-Re-exported from [`parrot_pipelines.planogram.layout.LayoutProfile`](ref:parrot_pipelines.planogram.layout).
+Re-exported from [`parrot_pipelines.planogram.layout.LayoutProfile`](API-Reference-parrot_pipelines.planogram.layout).
 
 ## Alias `PerceptionResult`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.PerceptionResult`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.PerceptionResult`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `PlanogramCompliance`
 
-Re-exported from [`parrot_pipelines.planogram.plan.PlanogramCompliance`](ref:parrot_pipelines.planogram.plan).
+Re-exported from [`parrot_pipelines.planogram.plan.PlanogramCompliance`](API-Reference-parrot_pipelines.planogram.plan).
 
 ## Alias `PlanogramConfig`
 
-Re-exported from [`parrot_pipelines.planogram.models.PlanogramConfig`](ref:parrot_pipelines.planogram.models).
+Re-exported from `parrot_pipelines.planogram.models.PlanogramConfig`.

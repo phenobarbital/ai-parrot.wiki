@@ -1,6 +1,6 @@
 # parrot.interagent.bus_codec
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interagent/bus_codec.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interagent/bus_codec.py)
 
 Bytes-safe mapping of Squawk messages onto a JSON EventEnvelope.payload (Squawk-owned convention, spec §8 Q2).
 
@@ -45,28 +45,28 @@ Raises:
 
 ## Alias `CallMessage`
 
-Re-exported from [`parrot.interagent.messages.CallMessage`](ref:parrot.interagent.messages).
+Re-exported from [`parrot.interagent.messages.CallMessage`](API-Reference-parrot.interagent.messages).
 
 ## Alias `CancelMessage`
 
-Re-exported from [`parrot.interagent.messages.CancelMessage`](ref:parrot.interagent.messages).
+Re-exported from [`parrot.interagent.messages.CancelMessage`](API-Reference-parrot.interagent.messages).
 
 ## Attribute `MAX_BYTES_FIELD`
 
 ## Alias `ProgressMessage`
 
-Re-exported from [`parrot.interagent.messages.ProgressMessage`](ref:parrot.interagent.messages).
+Re-exported from [`parrot.interagent.messages.ProgressMessage`](API-Reference-parrot.interagent.messages).
 
 ## Alias `ResultMessage`
 
-Re-exported from [`parrot.interagent.messages.ResultMessage`](ref:parrot.interagent.messages).
+Re-exported from [`parrot.interagent.messages.ResultMessage`](API-Reference-parrot.interagent.messages).
 
 ## Alias `SquawkError`
 
-Re-exported from [`parrot.interagent.errors.SquawkError`](ref:parrot.interagent.errors).
+Re-exported from [`parrot.interagent.errors.SquawkError`](API-Reference-parrot.interagent.errors).
 
 ## Alias `SquawkErrorCode`
 
-Re-exported from [`parrot.interagent.errors.SquawkErrorCode`](ref:parrot.interagent.errors).
+Re-exported from [`parrot.interagent.errors.SquawkErrorCode`](API-Reference-parrot.interagent.errors).
 
 ## Attribute `VERSION`

@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.okf.migrate
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/pageindex/okf/migrate.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/okf/migrate.py)
 
 okf-migrate: Retrofit existing PageIndex trees with OKF fields.
 
@@ -32,11 +32,11 @@ Design notes (spec §3 Module 6, D3, D8, D10):
 
 ## Alias `ConceptType`
 
-Re-exported from [`parrot.knowledge.pageindex.okf.ontology.ConceptType`](ref:parrot.knowledge.pageindex.okf.ontology).
+Re-exported from [`parrot.knowledge.pageindex.okf.ontology.ConceptType`](API-Reference-parrot.knowledge.pageindex.okf.ontology).
 
 ## Alias `JSONTreeStore`
 
-Re-exported from [`parrot.knowledge.pageindex.store.JSONTreeStore`](ref:parrot.knowledge.pageindex.store).
+Re-exported from [`parrot.knowledge.pageindex.store.JSONTreeStore`](API-Reference-parrot.knowledge.pageindex.store).
 
 ## Class `MigrationReport`
 
@@ -56,23 +56,23 @@ Fields:
 
 ## Alias `NodeContentStore`
 
-Re-exported from [`parrot.knowledge.pageindex.content_store.NodeContentStore`](ref:parrot.knowledge.pageindex.content_store).
+Re-exported from [`parrot.knowledge.pageindex.content_store.NodeContentStore`](API-Reference-parrot.knowledge.pageindex.content_store).
 
 ## Alias `SourceProvenance`
 
-Re-exported from [`parrot.knowledge.pageindex.okf.ontology.SourceProvenance`](ref:parrot.knowledge.pageindex.okf.ontology).
+Re-exported from [`parrot.knowledge.pageindex.okf.ontology.SourceProvenance`](API-Reference-parrot.knowledge.pageindex.okf.ontology).
 
 ## Alias `assign_concept_ids`
 
-Re-exported from [`parrot.knowledge.pageindex.okf.concept_id.assign_concept_ids`](ref:parrot.knowledge.pageindex.okf.concept_id).
+Re-exported from [`parrot.knowledge.pageindex.okf.concept_id.assign_concept_ids`](API-Reference-parrot.knowledge.pageindex.okf.concept_id).
 
 ## Alias `flatten_concept_id_for_filename`
 
-Re-exported from [`parrot.knowledge.pageindex.okf.projection.flatten_concept_id_for_filename`](ref:parrot.knowledge.pageindex.okf.projection).
+Re-exported from [`parrot.knowledge.pageindex.okf.projection.flatten_concept_id_for_filename`](API-Reference-parrot.knowledge.pageindex.okf.projection).
 
 ## Alias `generate_index_md`
 
-Re-exported from [`parrot.knowledge.pageindex.okf.projection.generate_index_md`](ref:parrot.knowledge.pageindex.okf.projection).
+Re-exported from [`parrot.knowledge.pageindex.okf.projection.generate_index_md`](API-Reference-parrot.knowledge.pageindex.okf.projection).
 
 ## Attribute `logger`
 
@@ -103,12 +103,12 @@ Returns: `MigrationReport` — ``MigrationReport`` with migration statistics.
 
 ## Alias `parse_markdown_links`
 
-Re-exported from [`parrot.knowledge.pageindex.okf.graph.parse_markdown_links`](ref:parrot.knowledge.pageindex.okf.graph).
+Re-exported from [`parrot.knowledge.pageindex.okf.graph.parse_markdown_links`](API-Reference-parrot.knowledge.pageindex.okf.graph).
 
 ## Alias `project_sidecars`
 
-Re-exported from [`parrot.knowledge.pageindex.okf.projection.project_sidecars`](ref:parrot.knowledge.pageindex.okf.projection).
+Re-exported from [`parrot.knowledge.pageindex.okf.projection.project_sidecars`](API-Reference-parrot.knowledge.pageindex.okf.projection).
 
 ## Alias `structure_to_list`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.structure_to_list`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.structure_to_list`](API-Reference-parrot.knowledge.pageindex.utils).

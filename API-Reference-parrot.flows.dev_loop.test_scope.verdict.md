@@ -1,28 +1,28 @@
 # parrot.flows.dev_loop.test_scope.verdict
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/verdict.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/verdict.py)
 
 Validation verdict: the only test payload a coder seat sees (FEAT-709 M5). Stdlib only.
 
 ## Alias `BaselineVerdict`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.BaselineVerdict`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.BaselineVerdict`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Alias `EXCERPT_MAX_LINES`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.runners.base.EXCERPT_MAX_LINES`](ref:parrot.flows.dev_loop.test_scope.runners.base).
+Re-exported from [`parrot.flows.dev_loop.test_scope.runners.base.EXCERPT_MAX_LINES`](API-Reference-parrot.flows.dev_loop.test_scope.runners.base).
 
 ## Alias `Failure`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.Failure`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.Failure`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Alias `RunReport`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.RunReport`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.RunReport`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Alias `RunnerSummary`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.RunnerSummary`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.RunnerSummary`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Attribute `VERDICT_SCHEMA`
 
@@ -30,7 +30,7 @@ Type: `int`
 
 ## Alias `ValidationVerdict`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.ValidationVerdict`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.ValidationVerdict`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Function `build_verdict`
 

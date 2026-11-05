@@ -1,6 +1,6 @@
 # parrot.bots.prompts.agent_context
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/prompts/agent_context.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/prompts/agent_context.py)
 
 AgentContextLoader and AGENT_CONTEXT_LAYER for provider-agnostic prompt caching.
 
@@ -18,17 +18,17 @@ Usage pattern in AbstractBot (TASK-1220):
 
 ## Alias `AGENT_CONTEXT_DIR`
 
-Re-exported from [`parrot.conf.AGENT_CONTEXT_DIR`](ref:parrot.conf).
+Re-exported from [`parrot.conf.AGENT_CONTEXT_DIR`](API-Reference-parrot.conf).
 
 ## Attribute `AGENT_CONTEXT_LAYER`
 
 ## Alias `PromptLayer`
 
-Re-exported from [`parrot.bots.prompts.layers.PromptLayer`](ref:parrot.bots.prompts.layers).
+Re-exported from [`parrot.bots.prompts.layers.PromptLayer`](API-Reference-parrot.bots.prompts.layers).
 
 ## Alias `RenderPhase`
 
-Re-exported from [`parrot.bots.prompts.layers.RenderPhase`](ref:parrot.bots.prompts.layers).
+Re-exported from [`parrot.bots.prompts.layers.RenderPhase`](API-Reference-parrot.bots.prompts.layers).
 
 ## Function `load_agent_context`
 

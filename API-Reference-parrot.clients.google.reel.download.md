@@ -1,6 +1,6 @@
 # parrot.clients.google.reel.download
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-google/src/parrot/clients/google/reel/download.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-google/src/parrot/clients/google/reel/download.py)
 
 Bounded, origin-restricted media downloader for provider result URIs (FEAT-564, spec module M4).
 
@@ -22,7 +22,7 @@ Type: `FrozenSet[str]`
 
 ## Alias `DownloadFailure`
 
-Re-exported from [`parrot.clients.google.reel.errors.DownloadFailure`](ref:parrot.clients.google.reel.errors).
+Re-exported from [`parrot.clients.google.reel.errors.DownloadFailure`](API-Reference-parrot.clients.google.reel.errors).
 
 ## Class `ProviderMediaDownloader`
 

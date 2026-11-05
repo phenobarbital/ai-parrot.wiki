@@ -1,6 +1,6 @@
 # parrot.handlers.jobs.redis_store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/jobs/redis_store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/jobs/redis_store.py)
 
 Redis-backed persistence layer for Job objects.
 
@@ -23,11 +23,11 @@ TTL is applied to individual job hashes after they reach a terminal state
 
 ## Alias `Job`
 
-Re-exported from [`parrot.handlers.jobs.models.Job`](ref:parrot.handlers.jobs.models).
+Re-exported from [`parrot.handlers.jobs.models.Job`](API-Reference-parrot.handlers.jobs.models).
 
 ## Alias `JobStatus`
 
-Re-exported from [`parrot.handlers.jobs.models.JobStatus`](ref:parrot.handlers.jobs.models).
+Re-exported from [`parrot.handlers.jobs.models.JobStatus`](API-Reference-parrot.handlers.jobs.models).
 
 ## Class `RedisJobStore`
 

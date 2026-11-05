@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.ingest
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/pageindex/ingest.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/ingest.py)
 
 Two-Step Chain-of-Thought ingestion: raw content -> clean markdown.
 
@@ -15,19 +15,19 @@ ready for :func:`parrot.knowledge.pageindex.tree_ops.splice_subtree`.
 
 ## Alias `INGEST_STEP1_SYSTEM`
 
-Re-exported from [`parrot.knowledge.pageindex.prompts.INGEST_STEP1_SYSTEM`](ref:parrot.knowledge.pageindex.prompts).
+Re-exported from [`parrot.knowledge.pageindex.prompts.INGEST_STEP1_SYSTEM`](API-Reference-parrot.knowledge.pageindex.prompts).
 
 ## Alias `INGEST_STEP1_USER`
 
-Re-exported from [`parrot.knowledge.pageindex.prompts.INGEST_STEP1_USER`](ref:parrot.knowledge.pageindex.prompts).
+Re-exported from [`parrot.knowledge.pageindex.prompts.INGEST_STEP1_USER`](API-Reference-parrot.knowledge.pageindex.prompts).
 
 ## Alias `INGEST_STEP2_SYSTEM`
 
-Re-exported from [`parrot.knowledge.pageindex.prompts.INGEST_STEP2_SYSTEM`](ref:parrot.knowledge.pageindex.prompts).
+Re-exported from [`parrot.knowledge.pageindex.prompts.INGEST_STEP2_SYSTEM`](API-Reference-parrot.knowledge.pageindex.prompts).
 
 ## Alias `INGEST_STEP2_USER`
 
-Re-exported from [`parrot.knowledge.pageindex.prompts.INGEST_STEP2_USER`](ref:parrot.knowledge.pageindex.prompts).
+Re-exported from [`parrot.knowledge.pageindex.prompts.INGEST_STEP2_USER`](API-Reference-parrot.knowledge.pageindex.prompts).
 
 ## Class `IngestedMarkdown`
 
@@ -43,7 +43,7 @@ Fields:
 
 ## Alias `PageIndexLLMAdapter`
 
-Re-exported from [`parrot.knowledge.pageindex.llm_adapter.PageIndexLLMAdapter`](ref:parrot.knowledge.pageindex.llm_adapter).
+Re-exported from [`parrot.knowledge.pageindex.llm_adapter.PageIndexLLMAdapter`](API-Reference-parrot.knowledge.pageindex.llm_adapter).
 
 ## Class `TwoStepIngester`
 

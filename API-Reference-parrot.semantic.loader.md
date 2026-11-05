@@ -1,12 +1,12 @@
 # parrot.semantic.loader
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-semantic/src/parrot/semantic/loader.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-semantic/src/parrot/semantic/loader.py)
 
 Own-format and Ossie loader into the typed semantic graph.
 
 ## Alias `Dimension`
 
-Re-exported from [`parrot.semantic.model.Dimension`](ref:parrot.semantic.model).
+Re-exported from [`parrot.semantic.model.Dimension`](API-Reference-parrot.semantic.model).
 
 ## Class `LoadedModel`
 
@@ -28,15 +28,15 @@ Fields:
 
 ## Alias `Metric`
 
-Re-exported from [`parrot.semantic.model.Metric`](ref:parrot.semantic.model).
+Re-exported from [`parrot.semantic.model.Metric`](API-Reference-parrot.semantic.model).
 
 ## Alias `ModelMember`
 
-Re-exported from [`parrot.semantic.models.ModelMember`](ref:parrot.semantic.models).
+Re-exported from [`parrot.semantic.models.ModelMember`](API-Reference-parrot.semantic.models).
 
 ## Alias `ModelPolicy`
 
-Re-exported from [`parrot.semantic.policy.ModelPolicy`](ref:parrot.semantic.policy).
+Re-exported from [`parrot.semantic.policy.ModelPolicy`](API-Reference-parrot.semantic.policy).
 
 ## Class `PhysicalSchema`
 
@@ -62,7 +62,7 @@ Returns: `dict[str, Any]`
 
 ## Alias `SemanticModel`
 
-Re-exported from [`parrot.semantic.model.SemanticModel`](ref:parrot.semantic.model).
+Re-exported from [`parrot.semantic.model.SemanticModel`](API-Reference-parrot.semantic.model).
 
 ## Class `SemanticModelLoader`
 
@@ -91,20 +91,20 @@ Returns: `bool`
 
 ## Alias `SemanticPolicyError`
 
-Re-exported from [`parrot.semantic.errors.SemanticPolicyError`](ref:parrot.semantic.errors).
+Re-exported from [`parrot.semantic.errors.SemanticPolicyError`](API-Reference-parrot.semantic.errors).
 
 ## Alias `is_ossie_document`
 
-Re-exported from [`parrot.semantic.ossie.is_ossie_document`](ref:parrot.semantic.ossie).
+Re-exported from [`parrot.semantic.ossie.is_ossie_document`](API-Reference-parrot.semantic.ossie).
 
 ## Alias `load_policy`
 
-Re-exported from [`parrot.semantic.policy.load_policy`](ref:parrot.semantic.policy).
+Re-exported from [`parrot.semantic.policy.load_policy`](API-Reference-parrot.semantic.policy).
 
 ## Alias `validate_model_graph`
 
-Re-exported from [`parrot.semantic.model.validate_model_graph`](ref:parrot.semantic.model).
+Re-exported from [`parrot.semantic.model.validate_model_graph`](API-Reference-parrot.semantic.model).
 
 ## Alias `validate_ossie_document`
 
-Re-exported from [`parrot.semantic.ossie.validate_ossie_document`](ref:parrot.semantic.ossie).
+Re-exported from [`parrot.semantic.ossie.validate_ossie_document`](API-Reference-parrot.semantic.ossie).

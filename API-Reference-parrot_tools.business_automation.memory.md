@@ -1,6 +1,6 @@
 # parrot_tools.business_automation.memory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/business_automation/memory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/business_automation/memory.py)
 
 gestoria wiki plane + Obsidian mirror (FEAT-453, Module 10, Goal G8).
 
@@ -33,7 +33,7 @@ Type: `Path`
 
 ## Alias `LLMWikiToolkit`
 
-Re-exported from [`parrot_tools.wiki.LLMWikiToolkit`](ref:parrot_tools.wiki).
+Re-exported from [`parrot_tools.wiki.LLMWikiToolkit`](API-Reference-parrot_tools.wiki).
 
 ## Function `build_gestoria_wiki`
 

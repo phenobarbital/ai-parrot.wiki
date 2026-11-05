@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.languages.fingerprint
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/languages/fingerprint.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/languages/fingerprint.py)
 
 Extractor fingerprint: which tier + rule file produced a plane's symbols (FEAT-609 M2).
 
@@ -11,7 +11,7 @@ change in the extractor.
 
 ## Alias `BaseWikiStore`
 
-Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Class `ExtractorFingerprint`
 
@@ -28,7 +28,7 @@ Fields:
 
 ## Alias `all_scanners`
 
-Re-exported from [`parrot.knowledge.wiki.languages.all_scanners`](ref:parrot.knowledge.wiki.languages).
+Re-exported from [`parrot.knowledge.wiki.languages.all_scanners`](API-Reference-parrot.knowledge.wiki.languages).
 
 ## Function `changed_languages`
 

@@ -1,20 +1,20 @@
 # parrot_formdesigner.audio.normalize.temporal
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/audio/normalize/temporal.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/audio/normalize/temporal.py)
 
 DATE / TIME / DATETIME post-processors: spoken or written → ISO strings in the client's timezone (FEAT-653).
 
 ## Alias `NormalizeContext`
 
-Re-exported from [`parrot_formdesigner.audio.normalize.base.NormalizeContext`](ref:parrot_formdesigner.audio.normalize.base).
+Re-exported from [`parrot_formdesigner.audio.normalize.base.NormalizeContext`](API-Reference-parrot_formdesigner.audio.normalize.base).
 
 ## Alias `NormalizeResult`
 
-Re-exported from [`parrot_formdesigner.audio.normalize.base.NormalizeResult`](ref:parrot_formdesigner.audio.normalize.base).
+Re-exported from [`parrot_formdesigner.audio.normalize.base.NormalizeResult`](API-Reference-parrot_formdesigner.audio.normalize.base).
 
 ## Alias `SpokenLexicon`
 
-Re-exported from [`parrot_formdesigner.audio.narration.lexicon.SpokenLexicon`](ref:parrot_formdesigner.audio.narration.lexicon).
+Re-exported from [`parrot_formdesigner.audio.narration.lexicon.SpokenLexicon`](API-Reference-parrot_formdesigner.audio.narration.lexicon).
 
 ## Attribute `logger`
 
@@ -59,8 +59,8 @@ Returns: `NormalizeResult`
 
 ## Alias `parse_numbers`
 
-Re-exported from [`parrot_formdesigner.audio.normalize.numbers.parse_numbers`](ref:parrot_formdesigner.audio.normalize.numbers).
+Re-exported from [`parrot_formdesigner.audio.normalize.numbers.parse_numbers`](API-Reference-parrot_formdesigner.audio.normalize.numbers).
 
 ## Alias `tokenize`
 
-Re-exported from [`parrot_formdesigner.audio.normalize.numbers.tokenize`](ref:parrot_formdesigner.audio.normalize.numbers).
+Re-exported from [`parrot_formdesigner.audio.normalize.numbers.tokenize`](API-Reference-parrot_formdesigner.audio.normalize.numbers).

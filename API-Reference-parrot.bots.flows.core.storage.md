@@ -1,6 +1,6 @@
 # parrot.bots.flows.core.storage
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/flows/core/storage/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/flows/core/storage/__init__.py)
 
 Flow Primitives — Storage Sub-package.
 
@@ -9,24 +9,24 @@ Provides storage mixins and execution memory, migrated from
 
 ## Alias `CrewExecutionDocument`
 
-Re-exported from [`parrot.bots.flows.core.storage.document.CrewExecutionDocument`](ref:parrot.bots.flows.core.storage.document).
+Re-exported from [`parrot.bots.flows.core.storage.document.CrewExecutionDocument`](API-Reference-parrot.bots.flows.core.storage.document).
 
 ## Alias `ExecutionMemory`
 
-Re-exported from [`parrot.bots.flows.core.storage.memory.ExecutionMemory`](ref:parrot.bots.flows.core.storage.memory).
+Re-exported from [`parrot.bots.flows.core.storage.memory.ExecutionMemory`](API-Reference-parrot.bots.flows.core.storage.memory).
 
 ## Alias `PersistenceMixin`
 
-Re-exported from [`parrot.bots.flows.core.storage.persistence.PersistenceMixin`](ref:parrot.bots.flows.core.storage.persistence).
+Re-exported from [`parrot.bots.flows.core.storage.persistence.PersistenceMixin`](API-Reference-parrot.bots.flows.core.storage.persistence).
 
 ## Alias `SynthesisMixin`
 
-Re-exported from [`parrot.bots.flows.core.storage.synthesis.SynthesisMixin`](ref:parrot.bots.flows.core.storage.synthesis).
+Re-exported from [`parrot.bots.flows.core.storage.synthesis.SynthesisMixin`](API-Reference-parrot.bots.flows.core.storage.synthesis).
 
 ## Alias `VectorStoreMixin`
 
-Re-exported from [`parrot.bots.flows.core.storage.mixin.VectorStoreMixin`](ref:parrot.bots.flows.core.storage.mixin).
+Re-exported from [`parrot.bots.flows.core.storage.mixin.VectorStoreMixin`](API-Reference-parrot.bots.flows.core.storage.mixin).
 
 ## Alias `synthesize_results`
 
-Re-exported from [`parrot.bots.flows.core.storage.synthesis.synthesize_results`](ref:parrot.bots.flows.core.storage.synthesis).
+Re-exported from [`parrot.bots.flows.core.storage.synthesis.synthesize_results`](API-Reference-parrot.bots.flows.core.storage.synthesis).

@@ -1,6 +1,6 @@
 # parrot_tools.security.reports.generator
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/security/reports/generator.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/security/reports/generator.py)
 
 Report Generator for security scan results.
 
@@ -9,15 +9,15 @@ scan results using Jinja2 templates.
 
 ## Alias `ComplianceFramework`
 
-Re-exported from [`parrot_tools.security.models.ComplianceFramework`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.ComplianceFramework`](API-Reference-parrot_tools.security.models).
 
 ## Alias `ComplianceMapper`
 
-Re-exported from [`parrot_tools.security.reports.compliance_mapper.ComplianceMapper`](ref:parrot_tools.security.reports.compliance_mapper).
+Re-exported from [`parrot_tools.security.reports.compliance_mapper.ComplianceMapper`](API-Reference-parrot_tools.security.reports.compliance_mapper).
 
 ## Alias `ConsolidatedReport`
 
-Re-exported from [`parrot_tools.security.models.ConsolidatedReport`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.ConsolidatedReport`](API-Reference-parrot_tools.security.models).
 
 ## Class `ReportGenerator`
 
@@ -106,12 +106,12 @@ Returns: `str` — Path to the generated report file.
 
 ## Alias `ScanResult`
 
-Re-exported from [`parrot_tools.security.models.ScanResult`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.ScanResult`](API-Reference-parrot_tools.security.models).
 
 ## Alias `SecurityFinding`
 
-Re-exported from [`parrot_tools.security.models.SecurityFinding`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.SecurityFinding`](API-Reference-parrot_tools.security.models).
 
 ## Alias `SeverityLevel`
 
-Re-exported from [`parrot_tools.security.models.SeverityLevel`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.SeverityLevel`](API-Reference-parrot_tools.security.models).

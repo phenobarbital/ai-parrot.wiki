@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.crew.agent_card
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/crew/agent_card.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/telegram/crew/agent_card.py)
 
 AgentCard and AgentSkill models for TelegramCrewTransport.
 

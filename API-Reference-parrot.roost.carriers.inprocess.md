@@ -1,24 +1,24 @@
 # parrot.roost.carriers.inprocess
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/roost/carriers/inprocess.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/roost/carriers/inprocess.py)
 
 In-process carrier: one asyncio.Queue per address, payloads by reference (FEAT-747 M7, resolved U5).
 
 ## Alias `AgentAddress`
 
-Re-exported from [`parrot.roost.messages.AgentAddress`](ref:parrot.roost.messages).
+Re-exported from [`parrot.roost.messages.AgentAddress`](API-Reference-parrot.roost.messages).
 
 ## Alias `Carrier`
 
-Re-exported from [`parrot.roost.carriers.base.Carrier`](ref:parrot.roost.carriers.base).
+Re-exported from [`parrot.roost.carriers.base.Carrier`](API-Reference-parrot.roost.carriers.base).
 
 ## Alias `CarrierClosed`
 
-Re-exported from [`parrot.roost.carriers.base.CarrierClosed`](ref:parrot.roost.carriers.base).
+Re-exported from [`parrot.roost.carriers.base.CarrierClosed`](API-Reference-parrot.roost.carriers.base).
 
 ## Alias `CarrierKind`
 
-Re-exported from [`parrot.roost.performatives.CarrierKind`](ref:parrot.roost.performatives).
+Re-exported from [`parrot.roost.performatives.CarrierKind`](API-Reference-parrot.roost.performatives).
 
 ## Class `InProcessCarrier`
 
@@ -84,12 +84,12 @@ Returns: `int`
 
 ## Alias `Inbound`
 
-Re-exported from [`parrot.roost.carriers.base.Inbound`](ref:parrot.roost.carriers.base).
+Re-exported from [`parrot.roost.carriers.base.Inbound`](API-Reference-parrot.roost.carriers.base).
 
 ## Alias `RoostMessage`
 
-Re-exported from [`parrot.roost.messages.RoostMessage`](ref:parrot.roost.messages).
+Re-exported from [`parrot.roost.messages.RoostMessage`](API-Reference-parrot.roost.messages).
 
 ## Alias `Undeliverable`
 
-Re-exported from [`parrot.roost.carriers.base.Undeliverable`](ref:parrot.roost.carriers.base).
+Re-exported from [`parrot.roost.carriers.base.Undeliverable`](API-Reference-parrot.roost.carriers.base).

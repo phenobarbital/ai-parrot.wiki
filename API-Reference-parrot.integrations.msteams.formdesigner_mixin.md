@@ -1,12 +1,12 @@
 # parrot.integrations.msteams.formdesigner_mixin
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/formdesigner_mixin.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msteams/formdesigner_mixin.py)
 
 Teams FormDesigner mixin for serving Adaptive Card forms.
 
 ## Alias `PICKER_ACTION_KEY`
 
-Re-exported from [`parrot.integrations.msteams.formdesigner_cards.PICKER_ACTION_KEY`](ref:parrot.integrations.msteams.formdesigner_cards).
+Re-exported from [`parrot.integrations.msteams.formdesigner_cards.PICKER_ACTION_KEY`](API-Reference-parrot.integrations.msteams.formdesigner_cards).
 
 ## Class `TeamsFormDesignerMixin`
 

@@ -1,6 +1,6 @@
 # parrot.metrics.suggestions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/metrics/suggestions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/metrics/suggestions.py)
 
 Deterministic follow-up chips from the stashed MetricMatch (FEAT-756 G7, FEAT-752 provider).
 
@@ -31,20 +31,20 @@ Returns: `Sequence[Suggestion]`
 
 ## Alias `Suggestion`
 
-Re-exported from [`parrot.models.suggestions.Suggestion`](ref:parrot.models.suggestions).
+Re-exported from [`parrot.models.suggestions.Suggestion`](API-Reference-parrot.models.suggestions).
 
 ## Alias `SuggestionContext`
 
-Re-exported from [`parrot.bots.suggestions.protocol.SuggestionContext`](ref:parrot.bots.suggestions.protocol).
+Re-exported from [`parrot.bots.suggestions.protocol.SuggestionContext`](API-Reference-parrot.bots.suggestions.protocol).
 
 ## Alias `SuggestionKind`
 
-Re-exported from [`parrot.models.suggestions.SuggestionKind`](ref:parrot.models.suggestions).
+Re-exported from [`parrot.models.suggestions.SuggestionKind`](API-Reference-parrot.models.suggestions).
 
 ## Alias `SuggestionSource`
 
-Re-exported from [`parrot.models.suggestions.SuggestionSource`](ref:parrot.models.suggestions).
+Re-exported from [`parrot.models.suggestions.SuggestionSource`](API-Reference-parrot.models.suggestions).
 
 ## Alias `current_metric_match`
 
-Re-exported from [`parrot.metrics.context.current_metric_match`](ref:parrot.metrics.context).
+Re-exported from [`parrot.metrics.context.current_metric_match`](API-Reference-parrot.metrics.context).

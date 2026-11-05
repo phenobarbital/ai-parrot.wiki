@@ -1,6 +1,6 @@
 # parrot.human.channels.teams
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/human/channels/teams.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/human/channels/teams.py)
 
 Teams HITL Human Channel for AI-Parrot.
 
@@ -24,59 +24,59 @@ and ``sdd/specs/hitl-teams-channel.spec.md`` for the full spec.
 
 ## Alias `CancelCallback`
 
-Re-exported from [`parrot.human.channels.base.CancelCallback`](ref:parrot.human.channels.base).
+Re-exported from [`parrot.human.channels.base.CancelCallback`](API-Reference-parrot.human.channels.base).
 
 ## Alias `ChannelRegistry`
 
-Re-exported from [`parrot.human.channels.ChannelRegistry`](ref:parrot.human.channels).
+Re-exported from [`parrot.human.channels.ChannelRegistry`](API-Reference-parrot.human.channels).
 
 ## Alias `ConversationReferenceStore`
 
-Re-exported from [`parrot.integrations.msteams.proactive.ConversationReferenceStore`](ref:parrot.integrations.msteams.proactive).
+Re-exported from [`parrot.integrations.msteams.proactive.ConversationReferenceStore`](API-Reference-parrot.integrations.msteams.proactive).
 
 ## Alias `ESCALATE_OPTION_KEY`
 
-Re-exported from [`parrot.human.channels.base.ESCALATE_OPTION_KEY`](ref:parrot.human.channels.base).
+Re-exported from [`parrot.human.channels.base.ESCALATE_OPTION_KEY`](API-Reference-parrot.human.channels.base).
 
 ## Alias `GraphClient`
 
-Re-exported from [`parrot.integrations.msteams.graph.GraphClient`](ref:parrot.integrations.msteams.graph).
+Re-exported from [`parrot.integrations.msteams.graph.GraphClient`](API-Reference-parrot.integrations.msteams.graph).
 
 ## Alias `HumanChannel`
 
-Re-exported from [`parrot.human.channels.base.HumanChannel`](ref:parrot.human.channels.base).
+Re-exported from [`parrot.human.channels.base.HumanChannel`](API-Reference-parrot.human.channels.base).
 
 ## Alias `HumanInteraction`
 
-Re-exported from [`parrot.human.models.HumanInteraction`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.HumanInteraction`](API-Reference-parrot.human.models).
 
 ## Alias `HumanResponse`
 
-Re-exported from [`parrot.human.models.HumanResponse`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.HumanResponse`](API-Reference-parrot.human.models).
 
 ## Alias `InteractionType`
 
-Re-exported from [`parrot.human.models.InteractionType`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.InteractionType`](API-Reference-parrot.human.models).
 
 ## Alias `ProactiveDeliveryError`
 
-Re-exported from [`parrot.integrations.msteams.proactive.ProactiveDeliveryError`](ref:parrot.integrations.msteams.proactive).
+Re-exported from [`parrot.integrations.msteams.proactive.ProactiveDeliveryError`](API-Reference-parrot.integrations.msteams.proactive).
 
 ## Alias `ProactiveMessenger`
 
-Re-exported from [`parrot.integrations.msteams.proactive.ProactiveMessenger`](ref:parrot.integrations.msteams.proactive).
+Re-exported from [`parrot.integrations.msteams.proactive.ProactiveMessenger`](API-Reference-parrot.integrations.msteams.proactive).
 
 ## Alias `ResponseCallback`
 
-Re-exported from [`parrot.human.channels.base.ResponseCallback`](ref:parrot.human.channels.base).
+Re-exported from [`parrot.human.channels.base.ResponseCallback`](API-Reference-parrot.human.channels.base).
 
 ## Alias `SentActivityStore`
 
-Re-exported from [`parrot.integrations.msteams.proactive.SentActivityStore`](ref:parrot.integrations.msteams.proactive).
+Re-exported from [`parrot.integrations.msteams.proactive.SentActivityStore`](API-Reference-parrot.integrations.msteams.proactive).
 
 ## Alias `TeamsCardRenderer`
 
-Re-exported from [`parrot.integrations.msteams.hitl_cards.TeamsCardRenderer`](ref:parrot.integrations.msteams.hitl_cards).
+Re-exported from [`parrot.integrations.msteams.hitl_cards.TeamsCardRenderer`](API-Reference-parrot.integrations.msteams.hitl_cards).
 
 ## Class `TeamsHitlConfig`
 

@@ -1,6 +1,6 @@
 # parrot_tools.backstage.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/backstage/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/backstage/toolkit.py)
 
 BackstageCatalogToolkit — Read entries from a Backstage.io software catalog.
 
@@ -222,16 +222,16 @@ Returns: `dict[str, Any]` — Validation result — either success or list of va
 
 ## Alias `EntitiesQueryResponse`
 
-Re-exported from [`parrot_tools.backstage.models.EntitiesQueryResponse`](ref:parrot_tools.backstage.models).
+Re-exported from [`parrot_tools.backstage.models.EntitiesQueryResponse`](API-Reference-parrot_tools.backstage.models).
 
 ## Alias `Entity`
 
-Re-exported from [`parrot_tools.backstage.models.Entity`](ref:parrot_tools.backstage.models).
+Re-exported from [`parrot_tools.backstage.models.Entity`](API-Reference-parrot_tools.backstage.models).
 
 ## Alias `EntityFacetsResponse`
 
-Re-exported from [`parrot_tools.backstage.models.EntityFacetsResponse`](ref:parrot_tools.backstage.models).
+Re-exported from [`parrot_tools.backstage.models.EntityFacetsResponse`](API-Reference-parrot_tools.backstage.models).
 
 ## Alias `Location`
 
-Re-exported from [`parrot_tools.backstage.models.Location`](ref:parrot_tools.backstage.models).
+Re-exported from [`parrot_tools.backstage.models.Location`](API-Reference-parrot_tools.backstage.models).

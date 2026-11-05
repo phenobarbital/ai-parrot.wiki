@@ -1,6 +1,6 @@
 # parrot.interfaces.jira.parse
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interfaces/jira/parse.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/jira/parse.py)
 
 Pure raw-Jira-JSON → :class:`JiraIssue` projection (FEAT-454, M1).
 
@@ -13,31 +13,31 @@ never reach a :class:`JiraPerson` instance.
 
 ## Alias `JiraAttachmentRef`
 
-Re-exported from [`parrot.interfaces.jira.models.JiraAttachmentRef`](ref:parrot.interfaces.jira.models).
+Re-exported from [`parrot.interfaces.jira.models.JiraAttachmentRef`](API-Reference-parrot.interfaces.jira.models).
 
 ## Alias `JiraChangeEvent`
 
-Re-exported from [`parrot.interfaces.jira.models.JiraChangeEvent`](ref:parrot.interfaces.jira.models).
+Re-exported from [`parrot.interfaces.jira.models.JiraChangeEvent`](API-Reference-parrot.interfaces.jira.models).
 
 ## Alias `JiraIssue`
 
-Re-exported from [`parrot.interfaces.jira.models.JiraIssue`](ref:parrot.interfaces.jira.models).
+Re-exported from [`parrot.interfaces.jira.models.JiraIssue`](API-Reference-parrot.interfaces.jira.models).
 
 ## Alias `JiraIssueLink`
 
-Re-exported from [`parrot.interfaces.jira.models.JiraIssueLink`](ref:parrot.interfaces.jira.models).
+Re-exported from [`parrot.interfaces.jira.models.JiraIssueLink`](API-Reference-parrot.interfaces.jira.models).
 
 ## Alias `JiraIssueLinkKind`
 
-Re-exported from [`parrot.interfaces.jira.models.JiraIssueLinkKind`](ref:parrot.interfaces.jira.models).
+Re-exported from [`parrot.interfaces.jira.models.JiraIssueLinkKind`](API-Reference-parrot.interfaces.jira.models).
 
 ## Alias `JiraPerson`
 
-Re-exported from [`parrot.interfaces.jira.models.JiraPerson`](ref:parrot.interfaces.jira.models).
+Re-exported from [`parrot.interfaces.jira.models.JiraPerson`](API-Reference-parrot.interfaces.jira.models).
 
 ## Alias `JiraRemoteLink`
 
-Re-exported from [`parrot.interfaces.jira.models.JiraRemoteLink`](ref:parrot.interfaces.jira.models).
+Re-exported from [`parrot.interfaces.jira.models.JiraRemoteLink`](API-Reference-parrot.interfaces.jira.models).
 
 ## Attribute `logger`
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.claude_code.welcome
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/claude_code/welcome.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/claude_code/welcome.py)
 
 Post-install welcome renderer for ``parrot claude install`` (FEAT-799).
 
@@ -8,7 +8,7 @@ Post-install welcome renderer for ``parrot claude install`` (FEAT-799).
 
 ## Alias `DoctorCheck`
 
-Re-exported from [`parrot.self_.doctor.DoctorCheck`](ref:parrot.self_.doctor).
+Re-exported from [`parrot.self_.doctor.DoctorCheck`](API-Reference-parrot.self_.doctor).
 
 ## Attribute `SYSCTL_FIX`
 
@@ -30,7 +30,7 @@ Returns: `str` — Render-ready Markdown for the post-install welcome.
 
 ## Alias `check_bwrap_sandbox`
 
-Re-exported from [`parrot.self_.doctor.check_bwrap_sandbox`](ref:parrot.self_.doctor).
+Re-exported from [`parrot.self_.doctor.check_bwrap_sandbox`](API-Reference-parrot.self_.doctor).
 
 ## Function `current_sandbox_mode`
 

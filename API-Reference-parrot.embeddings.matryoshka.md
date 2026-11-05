@@ -1,6 +1,6 @@
 # parrot.embeddings.matryoshka
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/embeddings/matryoshka.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/embeddings/matryoshka.py)
 
 Matryoshka Representation Learning (MRL) truncation configuration.
 
@@ -31,11 +31,11 @@ Shape inside ``vector_store_config``::
 
 ## Alias `ConfigError`
 
-Re-exported from [`parrot.exceptions.ConfigError`](ref:parrot.exceptions).
+Re-exported from [`parrot.exceptions.ConfigError`](API-Reference-parrot.exceptions).
 
 ## Alias `EMBEDDING_MODELS`
 
-Re-exported from [`parrot.embeddings.catalog.EMBEDDING_MODELS`](ref:parrot.embeddings.catalog).
+Re-exported from [`parrot.embeddings.catalog.EMBEDDING_MODELS`](API-Reference-parrot.embeddings.catalog).
 
 ## Class `MatryoshkaConfig`
 

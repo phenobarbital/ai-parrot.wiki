@@ -1,6 +1,6 @@
 # parrot.handlers.scraping.info
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/scraping/info.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/scraping/info.py)
 
 ScrapingInfoHandler — GET-only reference metadata endpoints for the Scraping UI.
 
@@ -10,11 +10,11 @@ Svelte component in navigator-frontend-next for dynamic form rendering.
 
 ## Alias `ACTION_MAP`
 
-Re-exported from [`parrot.tools.scraping.models.ACTION_MAP`](ref:parrot.tools.scraping.models).
+Re-exported from `parrot.tools.scraping.models.ACTION_MAP`.
 
 ## Alias `DriverConfig`
 
-Re-exported from [`parrot.tools.scraping.toolkit_models.DriverConfig`](ref:parrot.tools.scraping.toolkit_models).
+Re-exported from `parrot.tools.scraping.toolkit_models.DriverConfig`.
 
 ## Class `ScrapingInfoHandler`
 

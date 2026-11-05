@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.workday.handlers.organization_single
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/organization_single.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/organization_single.py)
 
 Get_Organization operation handler.
 
@@ -73,10 +73,10 @@ Returns: `pd.DataFrame` — pandas DataFrame containing the organization data
 
 ## Alias `WorkdayTypeBase`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.base.WorkdayTypeBase`](ref:parrot_tools.interfaces.workday.handlers.base).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.base.WorkdayTypeBase`](API-Reference-parrot_tools.interfaces.workday.handlers.base).
 
 ## Attribute `logger`
 
 ## Alias `parse_organization_data`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.organization_parsers.parse_organization_data`](ref:parrot_tools.interfaces.workday.parsers.organization_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.organization_parsers.parse_organization_data`](API-Reference-parrot_tools.interfaces.workday.parsers.organization_parsers).

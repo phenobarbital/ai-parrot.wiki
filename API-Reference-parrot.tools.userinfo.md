@@ -1,6 +1,6 @@
 # parrot.tools.userinfo
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/userinfo.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/userinfo.py)
 
 UserinfoTool — exposes the session user's EmployeeProfile to the LLM (FEAT-406).
 
@@ -12,11 +12,11 @@ invariant). See `sdd/specs/pbac-guardrails.spec.md` §3 Module 5.
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Alias `UserInfoService`
 
-Re-exported from [`parrot.auth.userinfo.UserInfoService`](ref:parrot.auth.userinfo).
+Re-exported from [`parrot.auth.userinfo.UserInfoService`](API-Reference-parrot.auth.userinfo).
 
 ## Class `UserinfoTool`
 

@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.lint
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/lint.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/lint.py)
 
 Engine-owned per-task lint pass for coder branches.
 
@@ -20,11 +20,11 @@ Type: `float`
 
 ## Alias `LintConfig`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.LintConfig`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.LintConfig`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `LintReport`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.LintReport`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.LintReport`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Function `changed_line_ranges`
 
@@ -84,7 +84,7 @@ Returns: `Optional[str]` — The absolute executable path, or ``None`` when not 
 
 ## Alias `run_bounded`
 
-Re-exported from [`parrot.flows.dev_loop.procs.run_bounded`](ref:parrot.flows.dev_loop.procs).
+Re-exported from [`parrot.flows.dev_loop.procs.run_bounded`](API-Reference-parrot.flows.dev_loop.procs).
 
 ## Function `run_lint_pass`
 

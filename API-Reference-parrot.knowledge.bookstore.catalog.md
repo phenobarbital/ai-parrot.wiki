@@ -1,6 +1,6 @@
 # parrot.knowledge.bookstore.catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/bookstore/catalog.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/bookstore/catalog.py)
 
 SQLite + FTS5 catalog store for Bookstore cards.
 
@@ -28,15 +28,15 @@ Design notes (mirroring the repo's canonical SQLite planes):
 
 ## Alias `BookCard`
 
-Re-exported from [`parrot.knowledge.bookstore.models.BookCard`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.BookCard`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Alias `BookCommunity`
 
-Re-exported from [`parrot.knowledge.bookstore.models.BookCommunity`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.BookCommunity`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Alias `BookRelation`
 
-Re-exported from [`parrot.knowledge.bookstore.models.BookRelation`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.BookRelation`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Class `CatalogStore`
 
@@ -291,11 +291,11 @@ Write back a card's community assignment (Stage 3 persistence).
 
 ## Alias `RelationJudgement`
 
-Re-exported from [`parrot.knowledge.bookstore.models.RelationJudgement`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.RelationJudgement`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Alias `SYMMETRIC_RELS`
 
-Re-exported from [`parrot.knowledge.bookstore.models.SYMMETRIC_RELS`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.SYMMETRIC_RELS`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Attribute `logger`
 
@@ -367,4 +367,4 @@ Returns: `list[BookCard]`
 
 ## Alias `slugify`
 
-Re-exported from [`parrot.knowledge.bookstore.carding.slugify`](ref:parrot.knowledge.bookstore.carding).
+Re-exported from [`parrot.knowledge.bookstore.carding.slugify`](API-Reference-parrot.knowledge.bookstore.carding).

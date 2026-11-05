@@ -1,6 +1,6 @@
 # parrot.bots.flows.crew.tool_node
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/flows/crew/tool_node.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/flows/crew/tool_node.py)
 
 ToolNode — deterministic tool execution node for AgentCrew.
 
@@ -29,11 +29,11 @@ placeholder grammar (e.g. inline JSON) are left untouched.
 
 ## Alias `AgentTaskMachine`
 
-Re-exported from [`parrot.bots.flows.core.fsm.AgentTaskMachine`](ref:parrot.bots.flows.core.fsm).
+Re-exported from [`parrot.bots.flows.core.fsm.AgentTaskMachine`](API-Reference-parrot.bots.flows.core.fsm).
 
 ## Alias `Node`
 
-Re-exported from [`parrot.bots.flows.core.node.Node`](ref:parrot.bots.flows.core.node).
+Re-exported from [`parrot.bots.flows.core.node.Node`](API-Reference-parrot.bots.flows.core.node).
 
 ## Class `TemplateResolutionError`
 
@@ -169,7 +169,7 @@ The wrapped tool reported failure (``ToolResult.success == False``).
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot.tools.abstract.ToolResult`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.ToolResult`](API-Reference-parrot.tools.abstract).
 
 ## Function `extract_tool_output`
 

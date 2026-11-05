@@ -1,6 +1,6 @@
 # parrot.bots.voice
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/voice.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/voice.py)
 
 VoiceBot - Bot implementation with voice interaction capabilities.
 
@@ -9,57 +9,57 @@ models like Gemini Live API.
 
 ## Alias `A2AEnabledMixin`
 
-Re-exported from [`parrot.a2a.server.A2AEnabledMixin`](ref:parrot.a2a.server).
+Re-exported from [`parrot.a2a.server.A2AEnabledMixin`](API-Reference-parrot.a2a.server).
 
 ## Alias `AbstractClient`
 
-Re-exported from [`parrot.clients.base.AbstractClient`](ref:parrot.clients.base).
+Re-exported from [`parrot.clients.base.AbstractClient`](API-Reference-parrot.clients.base).
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.AbstractTool`](ref:parrot.tools).
+Re-exported from [`parrot.tools.AbstractTool`](API-Reference-parrot.tools).
 
 ## Attribute `BASIC_VOICE_PROMPT_TEMPLATE`
 
 ## Alias `BaseBot`
 
-Re-exported from [`parrot.bots.base.BaseBot`](ref:parrot.bots.base).
+Re-exported from [`parrot.bots.base.BaseBot`](API-Reference-parrot.bots.base).
 
 ## Alias `ConversationTurn`
 
-Re-exported from [`parrot.memory.ConversationTurn`](ref:parrot.memory).
+Re-exported from [`parrot.memory.ConversationTurn`](API-Reference-parrot.memory).
 
 ## Alias `LayerPriority`
 
-Re-exported from [`parrot.bots.prompts.layers.LayerPriority`](ref:parrot.bots.prompts.layers).
+Re-exported from [`parrot.bots.prompts.layers.LayerPriority`](API-Reference-parrot.bots.prompts.layers).
 
 ## Alias `LiveCompletionUsage`
 
-Re-exported from [`parrot.models.voice.LiveCompletionUsage`](ref:parrot.models.voice).
+Re-exported from [`parrot.models.voice.LiveCompletionUsage`](API-Reference-parrot.models.voice).
 
 ## Alias `LiveVoiceResponse`
 
-Re-exported from [`parrot.models.voice.LiveVoiceResponse`](ref:parrot.models.voice).
+Re-exported from [`parrot.models.voice.LiveVoiceResponse`](API-Reference-parrot.models.voice).
 
 ## Alias `MCPServerConfig`
 
-Re-exported from [`parrot.mcp.MCPServerConfig`](ref:parrot.mcp).
+Re-exported from [`parrot.mcp.MCPServerConfig`](API-Reference-parrot.mcp).
 
 ## Alias `PromptBuilder`
 
-Re-exported from [`parrot.bots.prompts.builder.PromptBuilder`](ref:parrot.bots.prompts.builder).
+Re-exported from [`parrot.bots.prompts.builder.PromptBuilder`](API-Reference-parrot.bots.prompts.builder).
 
 ## Alias `PromptLayer`
 
-Re-exported from [`parrot.bots.prompts.layers.PromptLayer`](ref:parrot.bots.prompts.layers).
+Re-exported from [`parrot.bots.prompts.layers.PromptLayer`](API-Reference-parrot.bots.prompts.layers).
 
 ## Alias `RenderPhase`
 
-Re-exported from [`parrot.bots.prompts.layers.RenderPhase`](ref:parrot.bots.prompts.layers).
+Re-exported from [`parrot.bots.prompts.layers.RenderPhase`](API-Reference-parrot.bots.prompts.layers).
 
 ## Alias `ToolDefinition`
 
-Re-exported from [`parrot.tools.manager.ToolDefinition`](ref:parrot.tools.manager).
+Re-exported from [`parrot.tools.manager.ToolDefinition`](API-Reference-parrot.tools.manager).
 
 ## Class `VoiceBot`
 
@@ -219,15 +219,15 @@ Close any resources if needed.
 
 ## Alias `VoiceCapable`
 
-Re-exported from [`parrot.clients.protocols.VoiceCapable`](ref:parrot.clients.protocols).
+Re-exported from [`parrot.clients.protocols.VoiceCapable`](API-Reference-parrot.clients.protocols).
 
 ## Alias `VoiceConfig`
 
-Re-exported from [`parrot.models.voice.VoiceConfig`](ref:parrot.models.voice).
+Re-exported from [`parrot.models.voice.VoiceConfig`](API-Reference-parrot.models.voice).
 
 ## Alias `VoiceStreamOptions`
 
-Re-exported from [`parrot.models.voice.VoiceStreamOptions`](ref:parrot.models.voice).
+Re-exported from [`parrot.models.voice.VoiceStreamOptions`](API-Reference-parrot.models.voice).
 
 ## Function `create_voice_bot`
 
@@ -248,15 +248,15 @@ Returns: `VoiceBot` — Configured VoiceBot
 
 ## Alias `current_memory_key_id`
 
-Re-exported from [`parrot.observability.context.current_memory_key_id`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_memory_key_id`](API-Reference-parrot.observability.context).
 
 ## Alias `current_session_id`
 
-Re-exported from [`parrot.observability.context.current_session_id`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_session_id`](API-Reference-parrot.observability.context).
 
 ## Alias `current_user_id`
 
-Re-exported from [`parrot.observability.context.current_user_id`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_user_id`](API-Reference-parrot.observability.context).
 
 ## Function `example`
 

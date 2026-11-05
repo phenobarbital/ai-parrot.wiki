@@ -1,20 +1,20 @@
 # parrot.interfaces.file.onedrive
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interfaces/file/onedrive.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/file/onedrive.py)
 
 OneDrive FileManager (FEAT-603).
 
 ## Alias `GraphDriveFileManager`
 
-Re-exported from [`parrot.interfaces.file.graph.GraphDriveFileManager`](ref:parrot.interfaces.file.graph).
+Re-exported from [`parrot.interfaces.file.graph.GraphDriveFileManager`](API-Reference-parrot.interfaces.file.graph).
 
 ## Alias `GraphFileManagerError`
 
-Re-exported from [`parrot.interfaces.file.graph.GraphFileManagerError`](ref:parrot.interfaces.file.graph).
+Re-exported from [`parrot.interfaces.file.graph.GraphFileManagerError`](API-Reference-parrot.interfaces.file.graph).
 
 ## Alias `OneDriveClient`
 
-Re-exported from [`parrot.interfaces.onedrive.OneDriveClient`](ref:parrot.interfaces.onedrive).
+Re-exported from [`parrot.interfaces.onedrive.OneDriveClient`](API-Reference-parrot.interfaces.onedrive).
 
 ## Class `OneDriveFileManager`
 

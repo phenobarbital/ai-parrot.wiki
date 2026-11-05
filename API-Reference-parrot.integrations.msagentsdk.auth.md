@@ -1,6 +1,6 @@
 # parrot.integrations.msagentsdk.auth
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msagentsdk/auth.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msagentsdk/auth.py)
 
 Per-user credential resolver for the Microsoft 365 Agents SDK integration.
 
@@ -27,7 +27,7 @@ module can be imported without the SDK installed.
 
 ## Alias `AuditLedger`
 
-Re-exported from [`parrot.security.audit_ledger.AuditLedger`](ref:parrot.security.audit_ledger).
+Re-exported from [`parrot.security.audit_ledger.AuditLedger`](API-Reference-parrot.security.audit_ledger).
 
 ## Class `BFTokenServiceResolver`
 
@@ -115,4 +115,4 @@ does not carry.
 
 ## Alias `CredentialResolver`
 
-Re-exported from [`parrot.auth.credentials.CredentialResolver`](ref:parrot.auth.credentials).
+Re-exported from [`parrot.auth.credentials.CredentialResolver`](API-Reference-parrot.auth.credentials).

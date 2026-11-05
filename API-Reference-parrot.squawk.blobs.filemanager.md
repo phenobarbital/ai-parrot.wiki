@@ -1,12 +1,12 @@
 # parrot.squawk.blobs.filemanager
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-squawk/src/parrot/squawk/blobs/filemanager.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-squawk/src/parrot/squawk/blobs/filemanager.py)
 
 Squawk blob storage over the duck-typed file manager used by artifact storage.
 
 ## Alias `BlobMeta`
 
-Re-exported from [`parrot.squawk.blobs.store.BlobMeta`](ref:parrot.squawk.blobs.store).
+Re-exported from [`parrot.squawk.blobs.store.BlobMeta`](API-Reference-parrot.squawk.blobs.store).
 
 ## Attribute `CHUNK`
 
@@ -149,32 +149,32 @@ Returns: `int` — Number of expired metadata records removed.
 
 ## Alias `HandleClaimError`
 
-Re-exported from [`parrot.interagent.HandleClaimError`](ref:parrot.interagent).
+Re-exported from [`parrot.interagent.HandleClaimError`](API-Reference-parrot.interagent).
 
 ## Alias `HandleOwner`
 
-Re-exported from [`parrot.interagent.HandleOwner`](ref:parrot.interagent).
+Re-exported from [`parrot.interagent.HandleOwner`](API-Reference-parrot.interagent).
 
 ## Alias `MediaType`
 
-Re-exported from [`parrot.interagent.MediaType`](ref:parrot.interagent).
+Re-exported from [`parrot.interagent.MediaType`](API-Reference-parrot.interagent).
 
 ## Alias `SquawkBlobStore`
 
-Re-exported from [`parrot.squawk.blobs.store.SquawkBlobStore`](ref:parrot.squawk.blobs.store).
+Re-exported from [`parrot.squawk.blobs.store.SquawkBlobStore`](API-Reference-parrot.squawk.blobs.store).
 
 ## Alias `SquawkError`
 
-Re-exported from [`parrot.interagent.SquawkError`](ref:parrot.interagent).
+Re-exported from [`parrot.interagent.SquawkError`](API-Reference-parrot.interagent).
 
 ## Alias `SquawkErrorCode`
 
-Re-exported from [`parrot.interagent.SquawkErrorCode`](ref:parrot.interagent).
+Re-exported from [`parrot.interagent.SquawkErrorCode`](API-Reference-parrot.interagent).
 
 ## Alias `owner_slug`
 
-Re-exported from [`parrot.squawk.blobs.store.owner_slug`](ref:parrot.squawk.blobs.store).
+Re-exported from [`parrot.squawk.blobs.store.owner_slug`](API-Reference-parrot.squawk.blobs.store).
 
 ## Alias `select_record`
 
-Re-exported from [`parrot.squawk.blobs.store.select_record`](ref:parrot.squawk.blobs.store).
+Re-exported from [`parrot.squawk.blobs.store.select_record`](API-Reference-parrot.squawk.blobs.store).

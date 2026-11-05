@@ -1,24 +1,24 @@
 # parrot.roost.audit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/roost/audit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/roost/audit.py)
 
 Roost audit ledger — one signed line per performative (FEAT-747 M10).
 
 ## Alias `AbstractKMSSigner`
 
-Re-exported from [`parrot.security.audit_ledger.AbstractKMSSigner`](ref:parrot.security.audit_ledger).
+Re-exported from [`parrot.security.audit_ledger.AbstractKMSSigner`](API-Reference-parrot.security.audit_ledger).
 
 ## Alias `InteractionProtocol`
 
-Re-exported from [`parrot.roost.performatives.InteractionProtocol`](ref:parrot.roost.performatives).
+Re-exported from [`parrot.roost.performatives.InteractionProtocol`](API-Reference-parrot.roost.performatives).
 
 ## Alias `LocalHMACSigner`
 
-Re-exported from [`parrot.security.audit_ledger.LocalHMACSigner`](ref:parrot.security.audit_ledger).
+Re-exported from [`parrot.security.audit_ledger.LocalHMACSigner`](API-Reference-parrot.security.audit_ledger).
 
 ## Alias `Performative`
 
-Re-exported from [`parrot.roost.performatives.Performative`](ref:parrot.roost.performatives).
+Re-exported from [`parrot.roost.performatives.Performative`](API-Reference-parrot.roost.performatives).
 
 ## Class `RoostAuditEntry`
 
@@ -104,6 +104,6 @@ Returns: `list[RoostAuditEntry]` — Matching entries in insertion order.
 
 ## Alias `RoostMessage`
 
-Re-exported from [`parrot.roost.messages.RoostMessage`](ref:parrot.roost.messages).
+Re-exported from [`parrot.roost.messages.RoostMessage`](API-Reference-parrot.roost.messages).
 
 ## Attribute `logger`

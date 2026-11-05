@@ -1,22 +1,22 @@
 # parrot.bots.agent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/agent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/agent.py)
 
 ## Alias `AGENTS_DIR`
 
-Re-exported from [`parrot.conf.AGENTS_DIR`](ref:parrot.conf).
+Re-exported from [`parrot.conf.AGENTS_DIR`](API-Reference-parrot.conf).
 
 ## Alias `AGENT_PROMPT`
 
-Re-exported from [`parrot.bots.prompts.AGENT_PROMPT`](ref:parrot.bots.prompts).
+Re-exported from [`parrot.bots.prompts.AGENT_PROMPT`](API-Reference-parrot.bots.prompts).
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.responses.AIMessage`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AIMessage`](API-Reference-parrot.models.responses).
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Class `Agent`
 
@@ -32,19 +32,19 @@ Returns: `List[AbstractTool]`
 
 ## Alias `AgentContext`
 
-Re-exported from [`parrot.tools.agent.AgentContext`](ref:parrot.tools.agent).
+Re-exported from [`parrot.tools.agent.AgentContext`](API-Reference-parrot.tools.agent).
 
 ## Alias `AgentResponse`
 
-Re-exported from [`parrot.models.responses.AgentResponse`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AgentResponse`](API-Reference-parrot.models.responses).
 
 ## Alias `AgentTool`
 
-Re-exported from [`parrot.tools.agent.AgentTool`](ref:parrot.tools.agent).
+Re-exported from [`parrot.tools.agent.AgentTool`](API-Reference-parrot.tools.agent).
 
 ## Alias `AnswerMemory`
 
-Re-exported from [`parrot.memory.AnswerMemory`](ref:parrot.memory).
+Re-exported from [`parrot.memory.AnswerMemory`](API-Reference-parrot.memory).
 
 ## Class `BasicAgent`
 
@@ -544,72 +544,72 @@ Returns: `AIMessage`
 
 ## Alias `Chatbot`
 
-Re-exported from [`parrot.bots.chatbot.Chatbot`](ref:parrot.bots.chatbot).
+Re-exported from [`parrot.bots.chatbot.Chatbot`](API-Reference-parrot.bots.chatbot).
 
 ## Alias `ConversationalScriptConfig`
 
-Re-exported from [`parrot.models.google.ConversationalScriptConfig`](ref:parrot.models.google).
+Re-exported from [`parrot.models.google.ConversationalScriptConfig`](API-Reference-parrot.models.google).
 
 ## Alias `FictionalSpeaker`
 
-Re-exported from [`parrot.models.google.FictionalSpeaker`](ref:parrot.models.google).
+Re-exported from [`parrot.models.google.FictionalSpeaker`](API-Reference-parrot.models.google).
 
 ## Alias `MCPServerConfig`
 
-Re-exported from [`parrot.mcp.MCPServerConfig`](ref:parrot.mcp).
+Re-exported from [`parrot.mcp.MCPServerConfig`](API-Reference-parrot.mcp).
 
 ## Alias `NotificationMixin`
 
-Re-exported from [`parrot.notifications.NotificationMixin`](ref:parrot.notifications).
+Re-exported from [`parrot.notifications.NotificationMixin`](API-Reference-parrot.notifications).
 
 ## Alias `PromptBuilder`
 
-Re-exported from [`parrot.bots.prompts.builder.PromptBuilder`](ref:parrot.bots.prompts.builder).
+Re-exported from [`parrot.bots.prompts.builder.PromptBuilder`](API-Reference-parrot.bots.prompts.builder).
 
 ## Alias `PythonPandasTool`
 
-Re-exported from [`parrot.tools.pythonpandas.PythonPandasTool`](ref:parrot.tools.pythonpandas).
+Re-exported from [`parrot.tools.pythonpandas.PythonPandasTool`](API-Reference-parrot.tools.pythonpandas).
 
 ## Alias `STATIC_DIR`
 
-Re-exported from [`parrot.conf.STATIC_DIR`](ref:parrot.conf).
+Re-exported from [`parrot.conf.STATIC_DIR`](API-Reference-parrot.conf).
 
 ## Alias `SessionFileStore`
 
-Re-exported from [`parrot.interfaces.file.session.SessionFileStore`](ref:parrot.interfaces.file.session).
+Re-exported from [`parrot.interfaces.file.session.SessionFileStore`](API-Reference-parrot.interfaces.file.session).
 
 ## Alias `SpeakerConfig`
 
-Re-exported from [`parrot.models.outputs.SpeakerConfig`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.SpeakerConfig`](API-Reference-parrot.models.outputs).
 
 ## Attribute `SpeechBackend`
 
 ## Alias `SpeechGenerationPrompt`
 
-Re-exported from [`parrot.models.outputs.SpeechGenerationPrompt`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.SpeechGenerationPrompt`](API-Reference-parrot.models.outputs).
 
 ## Attribute `SpeechMode`
 
 ## Alias `ToJsonTool`
 
-Re-exported from [`parrot.tools.json_tool.ToJsonTool`](ref:parrot.tools.json_tool).
+Re-exported from [`parrot.tools.json_tool.ToJsonTool`](API-Reference-parrot.tools.json_tool).
 
 ## Alias `create_api_key_mcp_server`
 
-Re-exported from [`parrot.mcp.create_api_key_mcp_server`](ref:parrot.mcp).
+Re-exported from [`parrot.mcp.create_api_key_mcp_server`](API-Reference-parrot.mcp).
 
 ## Alias `create_http_mcp_server`
 
-Re-exported from [`parrot.mcp.create_http_mcp_server`](ref:parrot.mcp).
+Re-exported from [`parrot.mcp.create_http_mcp_server`](API-Reference-parrot.mcp).
 
 ## Alias `create_local_mcp_server`
 
-Re-exported from [`parrot.mcp.create_local_mcp_server`](ref:parrot.mcp).
+Re-exported from [`parrot.mcp.create_local_mcp_server`](API-Reference-parrot.mcp).
 
 ## Alias `current_context`
 
-Re-exported from [`parrot.utils.helpers.current_context`](ref:parrot.utils.helpers).
+Re-exported from [`parrot.utils.helpers.current_context`](API-Reference-parrot.utils.helpers).
 
 ## Alias `markdown_to_plain`
 
-Re-exported from [`parrot.outputs.formats.text.markdown_to_plain`](ref:parrot.outputs.formats.text).
+Re-exported from [`parrot.outputs.formats.text.markdown_to_plain`](API-Reference-parrot.outputs.formats.text).

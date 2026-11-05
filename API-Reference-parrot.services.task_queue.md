@@ -1,12 +1,12 @@
 # parrot.services.task_queue
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/services/task_queue.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/services/task_queue.py)
 
 Priority task queue with optional Redis persistence.
 
 ## Alias `AgentTask`
 
-Re-exported from [`parrot.services.models.AgentTask`](ref:parrot.services.models).
+Re-exported from [`parrot.services.models.AgentTask`](API-Reference-parrot.services.models).
 
 ## Class `TaskQueue`
 

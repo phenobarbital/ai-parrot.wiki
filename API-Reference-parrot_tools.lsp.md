@@ -1,6 +1,6 @@
 # parrot_tools.lsp
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/lsp/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/lsp/__init__.py)
 
 Optional Python semantic evidence (LSP) research pilot — FEAT-580.
 
@@ -14,44 +14,44 @@ Importing this package never starts a process or spawns Pyright.
 
 ## Alias `EvidenceMeta`
 
-Re-exported from [`parrot_tools.lsp.models.EvidenceMeta`](ref:parrot_tools.lsp.models).
+Re-exported from [`parrot_tools.lsp.models.EvidenceMeta`](API-Reference-parrot_tools.lsp.models).
 
 ## Alias `LSPConfig`
 
-Re-exported from [`parrot_tools.lsp.models.LSPConfig`](ref:parrot_tools.lsp.models).
+Re-exported from [`parrot_tools.lsp.models.LSPConfig`](API-Reference-parrot_tools.lsp.models).
 
 ## Alias `LSPDiagnostic`
 
-Re-exported from [`parrot_tools.lsp.models.LSPDiagnostic`](ref:parrot_tools.lsp.models).
+Re-exported from [`parrot_tools.lsp.models.LSPDiagnostic`](API-Reference-parrot_tools.lsp.models).
 
 ## Alias `LSPFailure`
 
-Re-exported from [`parrot_tools.lsp.models.LSPFailure`](ref:parrot_tools.lsp.models).
+Re-exported from [`parrot_tools.lsp.models.LSPFailure`](API-Reference-parrot_tools.lsp.models).
 
 ## Alias `LSPLocation`
 
-Re-exported from [`parrot_tools.lsp.models.LSPLocation`](ref:parrot_tools.lsp.models).
+Re-exported from [`parrot_tools.lsp.models.LSPLocation`](API-Reference-parrot_tools.lsp.models).
 
 ## Alias `LSPResult`
 
-Re-exported from [`parrot_tools.lsp.models.LSPResult`](ref:parrot_tools.lsp.models).
+Re-exported from [`parrot_tools.lsp.models.LSPResult`](API-Reference-parrot_tools.lsp.models).
 
 ## Alias `LSP_ERROR_CODES`
 
-Re-exported from [`parrot_tools.lsp.models.LSP_ERROR_CODES`](ref:parrot_tools.lsp.models).
+Re-exported from [`parrot_tools.lsp.models.LSP_ERROR_CODES`](API-Reference-parrot_tools.lsp.models).
 
 ## Alias `OPERATOR_UNCONFIGURED_ENVIRONMENT_ID`
 
-Re-exported from [`parrot_tools.lsp.models.OPERATOR_UNCONFIGURED_ENVIRONMENT_ID`](ref:parrot_tools.lsp.models).
+Re-exported from [`parrot_tools.lsp.models.OPERATOR_UNCONFIGURED_ENVIRONMENT_ID`](API-Reference-parrot_tools.lsp.models).
 
 ## Alias `SourcePosition`
 
-Re-exported from [`parrot_tools.lsp.models.SourcePosition`](ref:parrot_tools.lsp.models).
+Re-exported from [`parrot_tools.lsp.models.SourcePosition`](API-Reference-parrot_tools.lsp.models).
 
 ## Alias `SourceRange`
 
-Re-exported from [`parrot_tools.lsp.models.SourceRange`](ref:parrot_tools.lsp.models).
+Re-exported from [`parrot_tools.lsp.models.SourceRange`](API-Reference-parrot_tools.lsp.models).
 
 ## Alias `SourceState`
 
-Re-exported from [`parrot_tools.lsp.models.SourceState`](ref:parrot_tools.lsp.models).
+Re-exported from [`parrot_tools.lsp.models.SourceState`](API-Reference-parrot_tools.lsp.models).

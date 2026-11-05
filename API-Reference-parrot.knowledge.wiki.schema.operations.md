@@ -1,12 +1,12 @@
 # parrot.knowledge.wiki.schema.operations
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/schema/operations.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/schema/operations.py)
 
 Framework-free schema-plane operations (FEAT-540 M3).
 
 ## Alias `OperationResult`
 
-Re-exported from [`parrot.knowledge.wiki.operations.OperationResult`](ref:parrot.knowledge.wiki.operations).
+Re-exported from [`parrot.knowledge.wiki.operations.OperationResult`](API-Reference-parrot.knowledge.wiki.operations).
 
 ## Class `SchemaLookupInput`
 

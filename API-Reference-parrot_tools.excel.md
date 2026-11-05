@@ -1,12 +1,12 @@
 # parrot_tools.excel
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/excel.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/excel.py)
 
 MS Excel Tool migrated to use AbstractDocumentTool framework.
 
 ## Alias `AbstractDocumentTool`
 
-Re-exported from [`parrot_tools.document.AbstractDocumentTool`](ref:parrot_tools.document).
+Re-exported from [`parrot_tools.document.AbstractDocumentTool`](API-Reference-parrot_tools.document).
 
 ## Class `DataFrameToExcelTool`
 
@@ -31,7 +31,7 @@ Returns: `str` — Path to the created file
 
 ## Alias `DocumentGenerationArgs`
 
-Re-exported from [`parrot_tools.document.DocumentGenerationArgs`](ref:parrot_tools.document).
+Re-exported from [`parrot_tools.document.DocumentGenerationArgs`](API-Reference-parrot_tools.document).
 
 ## Class `ExcelArgs`
 
@@ -135,4 +135,4 @@ Returns: `Dict[str, Any]`
 
 ## Alias `safe_template_name`
 
-Re-exported from [`parrot_tools._exports.safe_template_name`](ref:parrot_tools._exports).
+Re-exported from [`parrot_tools._exports.safe_template_name`](API-Reference-parrot_tools._exports).

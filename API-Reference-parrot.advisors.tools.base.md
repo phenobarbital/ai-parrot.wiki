@@ -1,16 +1,16 @@
 # parrot.advisors.tools.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-advisors/src/parrot/advisors/tools/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-advisors/src/parrot/advisors/tools/base.py)
 
 Base classes and utilities for Product Advisor Tools.
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Alias `AbstractToolArgsSchema`
 
-Re-exported from [`parrot.tools.abstract.AbstractToolArgsSchema`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractToolArgsSchema`](API-Reference-parrot.tools.abstract).
 
 ## Class `BaseAdvisorTool`
 
@@ -45,16 +45,16 @@ Attributes:
 
 ## Alias `ProductCatalog`
 
-Re-exported from [`parrot.advisors.catalog.ProductCatalog`](ref:parrot.advisors.catalog).
+Re-exported from [`parrot.advisors.catalog.ProductCatalog`](API-Reference-parrot.advisors.catalog).
 
 ## Alias `QuestionSet`
 
-Re-exported from [`parrot.advisors.questions.QuestionSet`](ref:parrot.advisors.questions).
+Re-exported from [`parrot.advisors.questions.QuestionSet`](API-Reference-parrot.advisors.questions).
 
 ## Alias `SelectionStateManager`
 
-Re-exported from [`parrot.advisors.manager.SelectionStateManager`](ref:parrot.advisors.manager).
+Re-exported from [`parrot.advisors.manager.SelectionStateManager`](API-Reference-parrot.advisors.manager).
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot.tools.abstract.ToolResult`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.ToolResult`](API-Reference-parrot.tools.abstract).

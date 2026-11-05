@@ -1,6 +1,6 @@
 # parrot.autonomous.transport.filesystem.hook
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/autonomous/transport/filesystem/hook.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/autonomous/transport/filesystem/hook.py)
 
 FilesystemHook — integration with AI-Parrot's autonomous hooks system.
 
@@ -33,8 +33,8 @@ Stop listening and shut down the transport.
 
 ## Alias `FilesystemTransport`
 
-Re-exported from [`parrot.autonomous.transport.filesystem.transport.FilesystemTransport`](ref:parrot.autonomous.transport.filesystem.transport).
+Re-exported from [`parrot.autonomous.transport.filesystem.transport.FilesystemTransport`](API-Reference-parrot.autonomous.transport.filesystem.transport).
 
 ## Alias `FilesystemTransportConfig`
 
-Re-exported from [`parrot.autonomous.transport.filesystem.config.FilesystemTransportConfig`](ref:parrot.autonomous.transport.filesystem.config).
+Re-exported from [`parrot.autonomous.transport.filesystem.config.FilesystemTransportConfig`](API-Reference-parrot.autonomous.transport.filesystem.config).

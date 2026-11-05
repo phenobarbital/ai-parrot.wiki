@@ -1,24 +1,24 @@
 # parrot.experts.knowledge.resolver
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/experts/knowledge/resolver.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/experts/knowledge/resolver.py)
 
 Deterministic, budgeted knowledge resolution for an expert (FEAT-778 M4).
 
 ## Alias `ExpertBundle`
 
-Re-exported from [`parrot.experts.models.ExpertBundle`](ref:parrot.experts.models).
+Re-exported from [`parrot.experts.models.ExpertBundle`](API-Reference-parrot.experts.models).
 
 ## Alias `KnowledgeContext`
 
-Re-exported from [`parrot.experts.models.KnowledgeContext`](ref:parrot.experts.models).
+Re-exported from [`parrot.experts.models.KnowledgeContext`](API-Reference-parrot.experts.models).
 
 ## Alias `KnowledgeLayer`
 
-Re-exported from [`parrot.experts.models.KnowledgeLayer`](ref:parrot.experts.models).
+Re-exported from [`parrot.experts.models.KnowledgeLayer`](API-Reference-parrot.experts.models).
 
 ## Alias `KnowledgeMode`
 
-Re-exported from [`parrot.experts.models.KnowledgeMode`](ref:parrot.experts.models).
+Re-exported from [`parrot.experts.models.KnowledgeMode`](API-Reference-parrot.experts.models).
 
 ## Class `KnowledgeResolver`
 
@@ -90,7 +90,7 @@ Drop the cached context after knowledge-base registration.
 
 ## Alias `KnowledgeSource`
 
-Re-exported from [`parrot.experts.knowledge.sources.base.KnowledgeSource`](ref:parrot.experts.knowledge.sources.base).
+Re-exported from [`parrot.experts.knowledge.sources.base.KnowledgeSource`](API-Reference-parrot.experts.knowledge.sources.base).
 
 ## Attribute `LAYER_ORDER`
 
@@ -102,20 +102,20 @@ Type: `Final[tuple[str, ...]]`
 
 ## Alias `TokenCounter`
 
-Re-exported from [`parrot.memory.compaction.tokens.TokenCounter`](ref:parrot.memory.compaction.tokens).
+Re-exported from [`parrot.memory.compaction.tokens.TokenCounter`](API-Reference-parrot.memory.compaction.tokens).
 
 ## Alias `get_default_counter`
 
-Re-exported from [`parrot.memory.compaction.tokens.get_default_counter`](ref:parrot.memory.compaction.tokens).
+Re-exported from [`parrot.memory.compaction.tokens.get_default_counter`](API-Reference-parrot.memory.compaction.tokens).
 
 ## Alias `knowledge_budget`
 
-Re-exported from [`parrot.experts.knowledge.budget.knowledge_budget`](ref:parrot.experts.knowledge.budget).
+Re-exported from [`parrot.experts.knowledge.budget.knowledge_budget`](API-Reference-parrot.experts.knowledge.budget).
 
 ## Alias `resolve_chain`
 
-Re-exported from [`parrot.experts.rules.resolve_chain`](ref:parrot.experts.rules).
+Re-exported from [`parrot.experts.rules.resolve_chain`](API-Reference-parrot.experts.rules).
 
 ## Alias `rules_to_layer`
 
-Re-exported from [`parrot.experts.rules.rules_to_layer`](ref:parrot.experts.rules).
+Re-exported from [`parrot.experts.rules.rules_to_layer`](API-Reference-parrot.experts.rules).

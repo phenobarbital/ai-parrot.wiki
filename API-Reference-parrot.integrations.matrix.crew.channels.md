@@ -1,6 +1,6 @@
 # parrot.integrations.matrix.crew.channels
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/channels.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/channels.py)
 
 Channel Manager for Matrix agent swarm channels (FEAT-463).
 
@@ -12,7 +12,7 @@ children.
 
 ## Alias `ChannelConfig`
 
-Re-exported from [`parrot.integrations.matrix.crew.config.ChannelConfig`](ref:parrot.integrations.matrix.crew.config).
+Re-exported from [`parrot.integrations.matrix.crew.config.ChannelConfig`](API-Reference-parrot.integrations.matrix.crew.config).
 
 ## Class `ChannelManager`
 
@@ -118,18 +118,18 @@ on the child room.
 
 ## Alias `ChannelStateContent`
 
-Re-exported from [`parrot.integrations.matrix.events.ChannelStateContent`](ref:parrot.integrations.matrix.events).
+Re-exported from [`parrot.integrations.matrix.events.ChannelStateContent`](API-Reference-parrot.integrations.matrix.events).
 
 ## Alias `MatrixAppService`
 
-Re-exported from [`parrot.integrations.matrix.appservice.MatrixAppService`](ref:parrot.integrations.matrix.appservice).
+Re-exported from [`parrot.integrations.matrix.appservice.MatrixAppService`](API-Reference-parrot.integrations.matrix.appservice).
 
 ## Alias `MatrixCrewConfig`
 
-Re-exported from [`parrot.integrations.matrix.crew.config.MatrixCrewConfig`](ref:parrot.integrations.matrix.crew.config).
+Re-exported from [`parrot.integrations.matrix.crew.config.MatrixCrewConfig`](API-Reference-parrot.integrations.matrix.crew.config).
 
 ## Alias `ParrotEventType`
 
-Re-exported from [`parrot.integrations.matrix.events.ParrotEventType`](ref:parrot.integrations.matrix.events).
+Re-exported from [`parrot.integrations.matrix.events.ParrotEventType`](API-Reference-parrot.integrations.matrix.events).
 
 ## Attribute `logger`

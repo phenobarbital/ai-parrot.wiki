@@ -1,6 +1,6 @@
 # parrot_tools.procedures.service
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/procedures/service.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/procedures/service.py)
 
 The single release path for procedure answers (FEAT-601 M10, U4).
 
@@ -50,25 +50,25 @@ Returns: `str`
 
 ## Alias `AssembledProcedure`
 
-Re-exported from [`parrot_tools.procedures.assembly.AssembledProcedure`](ref:parrot_tools.procedures.assembly).
+Re-exported from [`parrot_tools.procedures.assembly.AssembledProcedure`](API-Reference-parrot_tools.procedures.assembly).
 
 ## Alias `AuthorizationDenied`
 
-Re-exported from [`parrot_tools.procedures.retrieval.AuthorizationDenied`](ref:parrot_tools.procedures.retrieval).
+Re-exported from [`parrot_tools.procedures.retrieval.AuthorizationDenied`](API-Reference-parrot_tools.procedures.retrieval).
 
 ## Alias `Clarification`
 
-Re-exported from [`parrot_tools.procedures.retrieval.Clarification`](ref:parrot_tools.procedures.retrieval).
+Re-exported from [`parrot_tools.procedures.retrieval.Clarification`](API-Reference-parrot_tools.procedures.retrieval).
 
 ## Attribute `NOT_VERIFIED_LINE`
 
 ## Alias `ProcedureRetrieval`
 
-Re-exported from [`parrot_tools.procedures.retrieval.ProcedureRetrieval`](ref:parrot_tools.procedures.retrieval).
+Re-exported from [`parrot_tools.procedures.retrieval.ProcedureRetrieval`](API-Reference-parrot_tools.procedures.retrieval).
 
 ## Alias `ProcedureVerifier`
 
-Re-exported from [`parrot_tools.procedures.verifier.ProcedureVerifier`](ref:parrot_tools.procedures.verifier).
+Re-exported from [`parrot_tools.procedures.verifier.ProcedureVerifier`](API-Reference-parrot_tools.procedures.verifier).
 
 ## Class `ProceduresAnswerService`
 
@@ -117,11 +117,11 @@ Returns: `AsyncIterator[str]`
 
 ## Alias `RequestContext`
 
-Re-exported from [`parrot_tools.procedures.retrieval.RequestContext`](ref:parrot_tools.procedures.retrieval).
+Re-exported from [`parrot_tools.procedures.retrieval.RequestContext`](API-Reference-parrot_tools.procedures.retrieval).
 
 ## Alias `RetrievalResult`
 
-Re-exported from [`parrot_tools.procedures.retrieval.RetrievalResult`](ref:parrot_tools.procedures.retrieval).
+Re-exported from [`parrot_tools.procedures.retrieval.RetrievalResult`](API-Reference-parrot_tools.procedures.retrieval).
 
 ## Class `ServiceUnavailable`
 
@@ -129,6 +129,6 @@ A dependency the release path requires (the audit store) failed; nothing was rel
 
 ## Alias `assemble_procedure`
 
-Re-exported from [`parrot_tools.procedures.assembly.assemble_procedure`](ref:parrot_tools.procedures.assembly).
+Re-exported from [`parrot_tools.procedures.assembly.assemble_procedure`](API-Reference-parrot_tools.procedures.assembly).
 
 ## Attribute `logger`

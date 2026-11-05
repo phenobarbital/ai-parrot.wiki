@@ -1,12 +1,12 @@
 # parrot.roost.codec
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/roost/codec.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/roost/codec.py)
 
 Envelope codecs (FEAT-747 M9, resolved Q2). Sync, bytes-safe.
 
 ## Alias `AgentAddress`
 
-Re-exported from [`parrot.roost.messages.AgentAddress`](ref:parrot.roost.messages).
+Re-exported from [`parrot.roost.messages.AgentAddress`](API-Reference-parrot.roost.messages).
 
 ## Class `EnvelopeCodec`
 
@@ -44,7 +44,7 @@ Returns: `RoostMessage`
 
 ## Alias `FailureInfo`
 
-Re-exported from [`parrot.roost.messages.FailureInfo`](ref:parrot.roost.messages).
+Re-exported from [`parrot.roost.messages.FailureInfo`](API-Reference-parrot.roost.messages).
 
 ## Class `JsonEnvelopeCodec`
 
@@ -80,15 +80,15 @@ Returns: `RoostMessage`
 
 ## Alias `LocalEnvelope`
 
-Re-exported from [`parrot.roost.messages.LocalEnvelope`](ref:parrot.roost.messages).
+Re-exported from [`parrot.roost.messages.LocalEnvelope`](API-Reference-parrot.roost.messages).
 
 ## Alias `RoostMessage`
 
-Re-exported from [`parrot.roost.messages.RoostMessage`](ref:parrot.roost.messages).
+Re-exported from [`parrot.roost.messages.RoostMessage`](API-Reference-parrot.roost.messages).
 
 ## Alias `TraceContext`
 
-Re-exported from [`parrot.core.events.lifecycle.TraceContext`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.TraceContext`](API-Reference-parrot.core.events.lifecycle).
 
 ## Class `UnencodableContent`
 

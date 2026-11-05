@@ -1,6 +1,6 @@
 # parrot_tools.legal
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/legal/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/legal/__init__.py)
 
 Legal domain toolkit package.
 
@@ -17,4 +17,4 @@ on an optional core surface).
 
 ## Alias `OntologyLegalWikiStore`
 
-Re-exported from [`parrot_tools.legal.wiki_store.OntologyLegalWikiStore`](ref:parrot_tools.legal.wiki_store).
+Re-exported from [`parrot_tools.legal.wiki_store.OntologyLegalWikiStore`](API-Reference-parrot_tools.legal.wiki_store).

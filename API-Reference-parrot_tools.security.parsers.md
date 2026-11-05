@@ -1,6 +1,6 @@
 # parrot_tools.security.parsers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/security/parsers/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/security/parsers/__init__.py)
 
 Catalog-level scanner parser registry.
 
@@ -15,31 +15,31 @@ Usage::
 
 ## Alias `AggregatorParser`
 
-Re-exported from [`parrot_tools.security.parsers.aggregator.AggregatorParser`](ref:parrot_tools.security.parsers.aggregator).
+Re-exported from [`parrot_tools.security.parsers.aggregator.AggregatorParser`](API-Reference-parrot_tools.security.parsers.aggregator).
 
 ## Alias `CheckovParser`
 
-Re-exported from [`parrot_tools.security.parsers.checkov.CheckovParser`](ref:parrot_tools.security.parsers.checkov).
+Re-exported from [`parrot_tools.security.parsers.checkov.CheckovParser`](API-Reference-parrot_tools.security.parsers.checkov).
 
 ## Alias `CloudSploitParser`
 
-Re-exported from [`parrot_tools.security.parsers.cloudsploit.CloudSploitParser`](ref:parrot_tools.security.parsers.cloudsploit).
+Re-exported from [`parrot_tools.security.parsers.cloudsploit.CloudSploitParser`](API-Reference-parrot_tools.security.parsers.cloudsploit).
 
 ## Alias `ParsedReport`
 
-Re-exported from [`parrot_tools.security.parsers._types.ParsedReport`](ref:parrot_tools.security.parsers._types).
+Re-exported from [`parrot_tools.security.parsers._types.ParsedReport`](API-Reference-parrot_tools.security.parsers._types).
 
 ## Alias `ProwlerParser`
 
-Re-exported from [`parrot_tools.security.parsers.prowler.ProwlerParser`](ref:parrot_tools.security.parsers.prowler).
+Re-exported from [`parrot_tools.security.parsers.prowler.ProwlerParser`](API-Reference-parrot_tools.security.parsers.prowler).
 
 ## Alias `ReportParser`
 
-Re-exported from [`parrot_tools.security.parsers._types.ReportParser`](ref:parrot_tools.security.parsers._types).
+Re-exported from [`parrot_tools.security.parsers._types.ReportParser`](API-Reference-parrot_tools.security.parsers._types).
 
 ## Alias `TrivyParser`
 
-Re-exported from [`parrot_tools.security.parsers.trivy.TrivyParser`](ref:parrot_tools.security.parsers.trivy).
+Re-exported from [`parrot_tools.security.parsers.trivy.TrivyParser`](API-Reference-parrot_tools.security.parsers.trivy).
 
 ## Function `get_report_parser`
 

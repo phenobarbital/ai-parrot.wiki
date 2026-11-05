@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.dispatchers.nova
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/nova.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/nova.py)
 
 NovaCodeDispatcher — local coding-agent loop bound to bedrock-mantle.
 
@@ -33,39 +33,39 @@ kill, just reached via direct instantiation instead of inheritance.
 
 ## Alias `AbstractCodeReviewDispatcher`
 
-Re-exported from [`parrot.flows.dev_loop.code_review.AbstractCodeReviewDispatcher`](ref:parrot.flows.dev_loop.code_review).
+Re-exported from [`parrot.flows.dev_loop.code_review.AbstractCodeReviewDispatcher`](API-Reference-parrot.flows.dev_loop.code_review).
 
 ## Alias `AdversarialFinding`
 
-Re-exported from [`parrot.flows.dev_loop.models.AdversarialFinding`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.AdversarialFinding`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Alias `CodeReviewDispatcherFactory`
 
-Re-exported from [`parrot.flows.dev_loop.code_review.CodeReviewDispatcherFactory`](ref:parrot.flows.dev_loop.code_review).
+Re-exported from [`parrot.flows.dev_loop.code_review.CodeReviewDispatcherFactory`](API-Reference-parrot.flows.dev_loop.code_review).
 
 ## Alias `CodeReviewFinding`
 
-Re-exported from [`parrot.flows.dev_loop.models.CodeReviewFinding`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.CodeReviewFinding`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Alias `CodeReviewVerdict`
 
-Re-exported from [`parrot.flows.dev_loop.models.CodeReviewVerdict`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.CodeReviewVerdict`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Alias `DispatchExecutionError`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.DispatchExecutionError`](ref:parrot.flows.dev_loop.dispatchers._shared).
+Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.DispatchExecutionError`](API-Reference-parrot.flows.dev_loop.dispatchers._shared).
 
 ## Alias `DispatchLabels`
 
-Re-exported from [`parrot.flows.dev_loop.models.DispatchLabels`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.DispatchLabels`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Alias `LLMCodeDispatcher`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers.llm.LLMCodeDispatcher`](ref:parrot.flows.dev_loop.dispatchers.llm).
+Re-exported from [`parrot.flows.dev_loop.dispatchers.llm.LLMCodeDispatcher`](API-Reference-parrot.flows.dev_loop.dispatchers.llm).
 
 ## Alias `LLMFactory`
 
-Re-exported from [`parrot.clients.factory.LLMFactory`](ref:parrot.clients.factory).
+Re-exported from [`parrot.clients.factory.LLMFactory`](API-Reference-parrot.clients.factory).
 
 ## Class `NovaAdversarialReviewDispatcher`
 
@@ -137,15 +137,15 @@ Returns: `CodeReviewVerdict`
 
 ## Alias `NovaAdversarialReviewProfile`
 
-Re-exported from [`parrot.flows.dev_loop.models.NovaAdversarialReviewProfile`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.NovaAdversarialReviewProfile`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Alias `NovaClient`
 
-Re-exported from [`parrot.clients.amazon.nova.NovaClient`](ref:parrot.clients.amazon.nova).
+Re-exported from [`parrot.clients.amazon.nova.NovaClient`](API-Reference-parrot.clients.amazon.nova).
 
 ## Alias `NovaCodeDispatchProfile`
 
-Re-exported from [`parrot.flows.dev_loop.models.NovaCodeDispatchProfile`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.NovaCodeDispatchProfile`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Class `NovaCodeDispatcher`
 
@@ -185,23 +185,23 @@ Returns: `T`
 
 ## Alias `NovaMechanicalProfile`
 
-Re-exported from [`parrot.flows.dev_loop.models.NovaMechanicalProfile`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.NovaMechanicalProfile`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Alias `SessionHost`
 
-Re-exported from [`parrot.flows.dev_loop.session_state.SessionHost`](ref:parrot.flows.dev_loop.session_state).
+Re-exported from [`parrot.flows.dev_loop.session_state.SessionHost`](API-Reference-parrot.flows.dev_loop.session_state).
 
 ## Alias `T`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.T`](ref:parrot.flows.dev_loop.dispatchers._shared).
+Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.T`](API-Reference-parrot.flows.dev_loop.dispatchers._shared).
 
 ## Alias `conf`
 
-Re-exported from [`parrot.conf`](ref:parrot).
+Re-exported from [`parrot.conf`](API-Reference-parrot).
 
 ## Alias `effective_max_tokens`
 
-Re-exported from [`parrot.flows.dev_loop.models.nova.effective_max_tokens`](ref:parrot.flows.dev_loop.models.nova).
+Re-exported from [`parrot.flows.dev_loop.models.nova.effective_max_tokens`](API-Reference-parrot.flows.dev_loop.models.nova).
 
 ## Function `summarize_pr_changes`
 

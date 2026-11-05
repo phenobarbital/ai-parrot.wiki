@@ -1,6 +1,6 @@
 # parrot.autonomous.ledger
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/autonomous/ledger.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/autonomous/ledger.py)
 
 Typed Event Ledger for the autonomous harness.
 
@@ -302,7 +302,7 @@ actual persistence happens in the background ``_flush_loop``.
 
 ## Alias `LifecycleEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.LifecycleEvent`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.LifecycleEvent`](API-Reference-parrot.core.events.lifecycle).
 
 ## Class `PostgresLedgerBackend`
 
@@ -375,4 +375,4 @@ Returns: `list[IncompleteExecution]` — ``IncompleteExecution`` objects for eac
 
 ## Alias `get_global_registry`
 
-Re-exported from [`parrot.core.events.lifecycle.get_global_registry`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.get_global_registry`](API-Reference-parrot.core.events.lifecycle).

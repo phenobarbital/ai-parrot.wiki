@@ -1,6 +1,6 @@
 # parrot_tools.odoo
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/odoo/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/odoo/__init__.py)
 
 Odoo Toolkit for AI-Parrot.
 
@@ -11,32 +11,32 @@ compatibility.
 
 ## Alias `OdooAuthenticationError`
 
-Re-exported from [`parrot_tools.odoo.toolkit.OdooAuthenticationError`](ref:parrot_tools.odoo.toolkit).
+Re-exported from [`parrot_tools.odoo.toolkit.OdooAuthenticationError`](API-Reference-parrot_tools.odoo.toolkit).
 
 ## Alias `OdooConnectionError`
 
-Re-exported from [`parrot_tools.odoo.toolkit.OdooConnectionError`](ref:parrot_tools.odoo.toolkit).
+Re-exported from [`parrot_tools.odoo.toolkit.OdooConnectionError`](API-Reference-parrot_tools.odoo.toolkit).
 
 ## Alias `OdooError`
 
-Re-exported from [`parrot_tools.odoo.toolkit.OdooError`](ref:parrot_tools.odoo.toolkit).
+Re-exported from [`parrot_tools.odoo.toolkit.OdooError`](API-Reference-parrot_tools.odoo.toolkit).
 
 ## Alias `OdooHelpdeskToolkit`
 
-Re-exported from [`parrot_tools.odoo.helpdesk.OdooHelpdeskToolkit`](ref:parrot_tools.odoo.helpdesk).
+Re-exported from [`parrot_tools.odoo.helpdesk.OdooHelpdeskToolkit`](API-Reference-parrot_tools.odoo.helpdesk).
 
 ## Alias `OdooRPCError`
 
-Re-exported from [`parrot_tools.odoo.toolkit.OdooRPCError`](ref:parrot_tools.odoo.toolkit).
+Re-exported from [`parrot_tools.odoo.toolkit.OdooRPCError`](API-Reference-parrot_tools.odoo.toolkit).
 
 ## Alias `OdooShellUpgradeInput`
 
-Re-exported from [`parrot_tools.odoo.shell.OdooShellUpgradeInput`](ref:parrot_tools.odoo.shell).
+Re-exported from [`parrot_tools.odoo.shell.OdooShellUpgradeInput`](API-Reference-parrot_tools.odoo.shell).
 
 ## Alias `OdooToolkit`
 
-Re-exported from [`parrot_tools.odoo.toolkit.OdooToolkit`](ref:parrot_tools.odoo.toolkit).
+Re-exported from [`parrot_tools.odoo.toolkit.OdooToolkit`](API-Reference-parrot_tools.odoo.toolkit).
 
 ## Alias `ShellResult`
 
-Re-exported from [`parrot_tools.odoo.shell.ShellResult`](ref:parrot_tools.odoo.shell).
+Re-exported from [`parrot_tools.odoo.shell.ShellResult`](API-Reference-parrot_tools.odoo.shell).

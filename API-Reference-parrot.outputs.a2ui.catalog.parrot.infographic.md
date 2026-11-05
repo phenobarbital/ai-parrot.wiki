@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog.parrot.infographic
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/infographic.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/infographic.py)
 
 A2UI ``Infographic`` composite catalog component (Module 5, FEAT-470 TASK-2539).
 
@@ -17,19 +17,19 @@ per section); a single section lowers to a plain ``Column``.
 
 ## Alias `BasicNode`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.base.BasicNode`](ref:parrot.outputs.a2ui.catalog.base).
+Re-exported from [`parrot.outputs.a2ui.catalog.base.BasicNode`](API-Reference-parrot.outputs.a2ui.catalog.base).
 
 ## Alias `BasicTree`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.base.BasicTree`](ref:parrot.outputs.a2ui.catalog.base).
+Re-exported from [`parrot.outputs.a2ui.catalog.base.BasicTree`](API-Reference-parrot.outputs.a2ui.catalog.base).
 
 ## Alias `CatalogValidationError`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.base.CatalogValidationError`](ref:parrot.outputs.a2ui.catalog.base).
+Re-exported from [`parrot.outputs.a2ui.catalog.base.CatalogValidationError`](API-Reference-parrot.outputs.a2ui.catalog.base).
 
 ## Alias `Component`
 
-Re-exported from [`parrot.outputs.a2ui.models.Component`](ref:parrot.outputs.a2ui.models).
+Re-exported from [`parrot.outputs.a2ui.models.Component`](API-Reference-parrot.outputs.a2ui.models).
 
 ## Attribute `INFOGRAPHIC_INSTRUCTIONS`
 
@@ -56,12 +56,12 @@ Returns: `BasicTree`
 
 ## Alias `TabSpec`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.base.TabSpec`](ref:parrot.outputs.a2ui.catalog.base).
+Re-exported from [`parrot.outputs.a2ui.catalog.base.TabSpec`](API-Reference-parrot.outputs.a2ui.catalog.base).
 
 ## Alias `get_component`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.get_component`](ref:parrot.outputs.a2ui.catalog).
+Re-exported from [`parrot.outputs.a2ui.catalog.get_component`](API-Reference-parrot.outputs.a2ui.catalog).
 
 ## Alias `register_component`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.register_component`](ref:parrot.outputs.a2ui.catalog).
+Re-exported from [`parrot.outputs.a2ui.catalog.register_component`](API-Reference-parrot.outputs.a2ui.catalog).

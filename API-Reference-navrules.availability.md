@@ -1,6 +1,6 @@
 # navrules.availability
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/navrules/src/navrules/availability.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/navrules/src/navrules/availability.py)
 
 AvailabilityWindow: ambient/temporal applicability of a rule set.
 
@@ -56,7 +56,7 @@ Returns: `bool`
 
 ## Alias `Environment`
 
-Re-exported from [`navrules.environment.Environment`](ref:navrules.environment).
+Re-exported from [`navrules.environment.Environment`](API-Reference-navrules.environment).
 
 ## Function `parse_day_month`
 

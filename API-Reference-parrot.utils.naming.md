@@ -1,6 +1,6 @@
 # parrot.utils.naming
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/utils/naming.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/utils/naming.py)
 
 Name normalization utilities for bot/agent creation.
 

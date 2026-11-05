@@ -1,28 +1,28 @@
 # parrot.roost.carriers.shm
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/roost/carriers/shm.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/roost/carriers/shm.py)
 
 Same-host carrier: frames as Arrow IPC in shared memory (FEAT-747 M8).
 
 ## Alias `AgentAddress`
 
-Re-exported from [`parrot.roost.messages.AgentAddress`](ref:parrot.roost.messages).
+Re-exported from [`parrot.roost.messages.AgentAddress`](API-Reference-parrot.roost.messages).
 
 ## Alias `Carrier`
 
-Re-exported from [`parrot.roost.carriers.base.Carrier`](ref:parrot.roost.carriers.base).
+Re-exported from [`parrot.roost.carriers.base.Carrier`](API-Reference-parrot.roost.carriers.base).
 
 ## Alias `CarrierKind`
 
-Re-exported from [`parrot.roost.performatives.CarrierKind`](ref:parrot.roost.performatives).
+Re-exported from [`parrot.roost.performatives.CarrierKind`](API-Reference-parrot.roost.performatives).
 
 ## Alias `Inbound`
 
-Re-exported from [`parrot.roost.carriers.base.Inbound`](ref:parrot.roost.carriers.base).
+Re-exported from [`parrot.roost.carriers.base.Inbound`](API-Reference-parrot.roost.carriers.base).
 
 ## Alias `RoostMessage`
 
-Re-exported from [`parrot.roost.messages.RoostMessage`](ref:parrot.roost.messages).
+Re-exported from [`parrot.roost.messages.RoostMessage`](API-Reference-parrot.roost.messages).
 
 ## Class `SharedMemoryCarrier`
 
@@ -100,12 +100,12 @@ Fields:
 
 ## Alias `decode_dataframe_from_shm`
 
-Re-exported from [`parrot.tools.repl_worker.transport.decode_dataframe_from_shm`](ref:parrot.tools.repl_worker.transport).
+Re-exported from [`parrot.tools.repl_worker.transport.decode_dataframe_from_shm`](API-Reference-parrot.tools.repl_worker.transport).
 
 ## Alias `encode_dataframe`
 
-Re-exported from [`parrot.tools.repl_worker.transport.encode_dataframe`](ref:parrot.tools.repl_worker.transport).
+Re-exported from [`parrot.tools.repl_worker.transport.encode_dataframe`](API-Reference-parrot.tools.repl_worker.transport).
 
 ## Alias `unlink_shm`
 
-Re-exported from [`parrot.tools.repl_worker.transport.unlink_shm`](ref:parrot.tools.repl_worker.transport).
+Re-exported from [`parrot.tools.repl_worker.transport.unlink_shm`](API-Reference-parrot.tools.repl_worker.transport).

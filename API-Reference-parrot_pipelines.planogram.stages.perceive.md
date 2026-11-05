@@ -1,84 +1,84 @@
 # parrot_pipelines.planogram.stages.perceive
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/stages/perceive.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/stages/perceive.py)
 
 Stage 1: configured perception and the shared geometry tail reused by the fallback (FEAT-612).
 
 ## Alias `AnchorRule`
 
-Re-exported from [`parrot_pipelines.planogram.perception.slots.AnchorRule`](ref:parrot_pipelines.planogram.perception.slots).
+Re-exported from [`parrot_pipelines.planogram.perception.slots.AnchorRule`](API-Reference-parrot_pipelines.planogram.perception.slots).
 
 ## Alias `CycleContext`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.CycleContext`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.CycleContext`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `FixtureMembership`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.FixtureMembership`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.FixtureMembership`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `GENERIC_DETECTION_PROMPT`
 
-Re-exported from [`parrot_pipelines.planogram.identification.detector.GENERIC_DETECTION_PROMPT`](ref:parrot_pipelines.planogram.identification.detector).
+Re-exported from [`parrot_pipelines.planogram.identification.detector.GENERIC_DETECTION_PROMPT`](API-Reference-parrot_pipelines.planogram.identification.detector).
 
 ## Alias `LayoutProfile`
 
-Re-exported from [`parrot_pipelines.planogram.layout.LayoutProfile`](ref:parrot_pipelines.planogram.layout).
+Re-exported from [`parrot_pipelines.planogram.layout.LayoutProfile`](API-Reference-parrot_pipelines.planogram.layout).
 
 ## Alias `OUTSIDE_FIXTURE_EVIDENCE`
 
-Re-exported from [`parrot_pipelines.planogram.perception.bands.OUTSIDE_FIXTURE_EVIDENCE`](ref:parrot_pipelines.planogram.perception.bands).
+Re-exported from [`parrot_pipelines.planogram.perception.bands.OUTSIDE_FIXTURE_EVIDENCE`](API-Reference-parrot_pipelines.planogram.perception.bands).
 
 ## Alias `ObservationSource`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.ObservationSource`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.ObservationSource`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `PerceptionResult`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.PerceptionResult`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.PerceptionResult`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `SELECTOR_EVIDENCE_PREFIX`
 
-Re-exported from [`parrot_pipelines.planogram.perception.bands.SELECTOR_EVIDENCE_PREFIX`](ref:parrot_pipelines.planogram.perception.bands).
+Re-exported from [`parrot_pipelines.planogram.perception.bands.SELECTOR_EVIDENCE_PREFIX`](API-Reference-parrot_pipelines.planogram.perception.bands).
 
 ## Alias `Shape`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.Shape`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.Shape`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `ShapeCandidate`
 
-Re-exported from [`parrot_pipelines.planogram.perception.profiles.ShapeCandidate`](ref:parrot_pipelines.planogram.perception.profiles).
+Re-exported from [`parrot_pipelines.planogram.perception.profiles.ShapeCandidate`](API-Reference-parrot_pipelines.planogram.perception.profiles).
 
 ## Alias `ShapeKind`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.ShapeKind`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.ShapeKind`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `ShapeProfile`
 
-Re-exported from [`parrot_pipelines.planogram.perception.profiles.ShapeProfile`](ref:parrot_pipelines.planogram.perception.profiles).
+Re-exported from [`parrot_pipelines.planogram.perception.profiles.ShapeProfile`](API-Reference-parrot_pipelines.planogram.perception.profiles).
 
 ## Alias `ZoneSelector`
 
-Re-exported from [`parrot_pipelines.planogram.layout.ZoneSelector`](ref:parrot_pipelines.planogram.layout).
+Re-exported from [`parrot_pipelines.planogram.layout.ZoneSelector`](API-Reference-parrot_pipelines.planogram.layout).
 
 ## Alias `assign_bands`
 
-Re-exported from [`parrot_pipelines.planogram.perception.bands.assign_bands`](ref:parrot_pipelines.planogram.perception.bands).
+Re-exported from [`parrot_pipelines.planogram.perception.bands.assign_bands`](API-Reference-parrot_pipelines.planogram.perception.bands).
 
 ## Alias `assign_membership`
 
-Re-exported from [`parrot_pipelines.planogram.perception.membership.assign_membership`](ref:parrot_pipelines.planogram.perception.membership).
+Re-exported from [`parrot_pipelines.planogram.perception.membership.assign_membership`](API-Reference-parrot_pipelines.planogram.perception.membership).
 
 ## Alias `build_slots`
 
-Re-exported from [`parrot_pipelines.planogram.perception.slots.build_slots`](ref:parrot_pipelines.planogram.perception.slots).
+Re-exported from [`parrot_pipelines.planogram.perception.slots.build_slots`](API-Reference-parrot_pipelines.planogram.perception.slots).
 
 ## Alias `candidate_shape_id`
 
-Re-exported from [`parrot_pipelines.planogram.perception.slots.candidate_shape_id`](ref:parrot_pipelines.planogram.perception.slots).
+Re-exported from [`parrot_pipelines.planogram.perception.slots.candidate_shape_id`](API-Reference-parrot_pipelines.planogram.perception.slots).
 
 ## Alias `centre_bands`
 
-Re-exported from [`parrot_pipelines.planogram.perception.shelf_rows.centre_bands`](ref:parrot_pipelines.planogram.perception.shelf_rows).
+Re-exported from [`parrot_pipelines.planogram.perception.shelf_rows.centre_bands`](API-Reference-parrot_pipelines.planogram.perception.shelf_rows).
 
 ## Function `count_usable_targets`
 
@@ -95,23 +95,23 @@ Returns: `int`
 
 ## Alias `dedupe_anchors`
 
-Re-exported from [`parrot_pipelines.planogram.perception.shelf_rows.dedupe_anchors`](ref:parrot_pipelines.planogram.perception.shelf_rows).
+Re-exported from [`parrot_pipelines.planogram.perception.shelf_rows.dedupe_anchors`](API-Reference-parrot_pipelines.planogram.perception.shelf_rows).
 
 ## Alias `detect_shelf_edges`
 
-Re-exported from [`parrot_pipelines.planogram.perception.rows.detect_shelf_edges`](ref:parrot_pipelines.planogram.perception.rows).
+Re-exported from [`parrot_pipelines.planogram.perception.rows.detect_shelf_edges`](API-Reference-parrot_pipelines.planogram.perception.rows).
 
 ## Alias `fit_rows`
 
-Re-exported from [`parrot_pipelines.planogram.perception.shelf_rows.fit_rows`](ref:parrot_pipelines.planogram.perception.shelf_rows).
+Re-exported from [`parrot_pipelines.planogram.perception.shelf_rows.fit_rows`](API-Reference-parrot_pipelines.planogram.perception.shelf_rows).
 
 ## Alias `group_rows`
 
-Re-exported from [`parrot_pipelines.planogram.perception.rows.group_rows`](ref:parrot_pipelines.planogram.perception.rows).
+Re-exported from [`parrot_pipelines.planogram.perception.rows.group_rows`](API-Reference-parrot_pipelines.planogram.perception.rows).
 
 ## Alias `llm_detect_shapes`
 
-Re-exported from [`parrot_pipelines.planogram.identification.detector.llm_detect_shapes`](ref:parrot_pipelines.planogram.identification.detector).
+Re-exported from [`parrot_pipelines.planogram.identification.detector.llm_detect_shapes`](API-Reference-parrot_pipelines.planogram.identification.detector).
 
 ## Attribute `logger`
 
@@ -131,7 +131,7 @@ Returns: `PerceptionResult`
 
 ## Alias `propose_shapes`
 
-Re-exported from [`parrot_pipelines.planogram.perception.shapes.propose_shapes`](ref:parrot_pipelines.planogram.perception.shapes).
+Re-exported from [`parrot_pipelines.planogram.perception.shapes.propose_shapes`](API-Reference-parrot_pipelines.planogram.perception.shapes).
 
 ## Function `rebuild_geometry`
 
@@ -151,4 +151,4 @@ Returns: `PerceptionResult`
 
 ## Alias `usable_shapes`
 
-Re-exported from [`parrot_pipelines.planogram.perception.membership.usable_shapes`](ref:parrot_pipelines.planogram.perception.membership).
+Re-exported from [`parrot_pipelines.planogram.perception.membership.usable_shapes`](API-Reference-parrot_pipelines.planogram.perception.membership).

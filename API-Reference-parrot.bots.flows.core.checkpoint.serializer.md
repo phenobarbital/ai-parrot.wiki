@@ -1,6 +1,6 @@
 # parrot.bots.flows.core.checkpoint.serializer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/flows/core/checkpoint/serializer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/flows/core/checkpoint/serializer.py)
 
 FlowStateSerializer — type registry + ormsgpack (FEAT-399, TASK-2047).
 
@@ -11,7 +11,7 @@ raising. Never pickle (spec §2/§7).
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.responses.AIMessage`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AIMessage`](API-Reference-parrot.models.responses).
 
 ## Class `FlowStateSerializer`
 

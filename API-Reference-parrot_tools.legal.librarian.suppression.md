@@ -1,6 +1,6 @@
 # parrot_tools.legal.librarian.suppression
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/legal/librarian/suppression.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/legal/librarian/suppression.py)
 
 Append-only suppression log (FEAT-449 §3 M4).
 
@@ -37,4 +37,4 @@ Persist one suppression record.
 
 ## Alias `SuppressionRecord`
 
-Re-exported from [`parrot_tools.legal.librarian.models.SuppressionRecord`](ref:parrot_tools.legal.librarian.models).
+Re-exported from [`parrot_tools.legal.librarian.models.SuppressionRecord`](API-Reference-parrot_tools.legal.librarian.models).

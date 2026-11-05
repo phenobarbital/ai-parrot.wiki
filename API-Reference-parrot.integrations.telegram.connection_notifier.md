@@ -1,20 +1,20 @@
 # parrot.integrations.telegram.connection_notifier
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/connection_notifier.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/telegram/connection_notifier.py)
 
 Generic Telegram ChannelNotifier for connection events (FEAT-776 M7).
 
 ## Alias `ChannelNotifierRegistry`
 
-Re-exported from [`parrot.auth.oauth2.events.ChannelNotifierRegistry`](ref:parrot.auth.oauth2.events).
+Re-exported from [`parrot.auth.oauth2.events.ChannelNotifierRegistry`](API-Reference-parrot.auth.oauth2.events).
 
 ## Alias `ConnectionEvent`
 
-Re-exported from [`parrot.auth.oauth2.events.ConnectionEvent`](ref:parrot.auth.oauth2.events).
+Re-exported from [`parrot.auth.oauth2.events.ConnectionEvent`](API-Reference-parrot.auth.oauth2.events).
 
 ## Alias `OAuth2ProviderRegistry`
 
-Re-exported from [`parrot.auth.oauth2.registry.OAuth2ProviderRegistry`](ref:parrot.auth.oauth2.registry).
+Re-exported from [`parrot.auth.oauth2.registry.OAuth2ProviderRegistry`](API-Reference-parrot.auth.oauth2.registry).
 
 ## Attribute `SessionHook`
 

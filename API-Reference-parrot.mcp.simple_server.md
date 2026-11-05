@@ -1,30 +1,30 @@
 # parrot.mcp.simple_server
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/mcp/simple_server.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/mcp/simple_server.py)
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](ref:parrot.tools.toolkit).
+Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.tools.toolkit).
 
 ## Alias `AuthMethod`
 
-Re-exported from [`parrot.mcp.config.AuthMethod`](ref:parrot.mcp.config).
+Re-exported from [`parrot.mcp.config.AuthMethod`](API-Reference-parrot.mcp.config).
 
 ## Alias `HttpMCPServer`
 
-Re-exported from [`parrot.mcp.server.HttpMCPServer`](ref:parrot.mcp.server).
+Re-exported from [`parrot.mcp.server.HttpMCPServer`](API-Reference-parrot.mcp.server).
 
 ## Alias `MCPResource`
 
-Re-exported from [`parrot.mcp.resources.MCPResource`](ref:parrot.mcp.resources).
+Re-exported from [`parrot.mcp.resources.MCPResource`](API-Reference-parrot.mcp.resources).
 
 ## Alias `MCPServerConfig`
 
-Re-exported from [`parrot.mcp.server.MCPServerConfig`](ref:parrot.mcp.server).
+Re-exported from [`parrot.mcp.server.MCPServerConfig`](API-Reference-parrot.mcp.server).
 
 ## Class `SimpleMCPServer`
 
@@ -78,20 +78,20 @@ Start the server asynchronously (for embedding).
 
 ## Alias `SseMCPServer`
 
-Re-exported from [`parrot.mcp.server.SseMCPServer`](ref:parrot.mcp.server).
+Re-exported from [`parrot.mcp.server.SseMCPServer`](API-Reference-parrot.mcp.server).
 
 ## Alias `StdioMCPServer`
 
-Re-exported from [`parrot.mcp.transports.stdio.StdioMCPServer`](ref:parrot.mcp.transports.stdio).
+Re-exported from [`parrot.mcp.transports.stdio.StdioMCPServer`](API-Reference-parrot.mcp.transports.stdio).
 
 ## Alias `UnixMCPServer`
 
-Re-exported from [`parrot.mcp.transports.unix.UnixMCPServer`](ref:parrot.mcp.transports.unix).
+Re-exported from [`parrot.mcp.transports.unix.UnixMCPServer`](API-Reference-parrot.mcp.transports.unix).
 
 ## Alias `load_quic`
 
-Re-exported from [`parrot.mcp._quic.load_quic`](ref:parrot.mcp._quic).
+Re-exported from [`parrot.mcp._quic.load_quic`](API-Reference-parrot.mcp._quic).
 
 ## Alias `quic_attr`
 
-Re-exported from [`parrot.mcp._quic.quic_attr`](ref:parrot.mcp._quic).
+Re-exported from [`parrot.mcp._quic.quic_attr`](API-Reference-parrot.mcp._quic).

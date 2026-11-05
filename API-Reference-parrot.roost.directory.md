@@ -1,6 +1,6 @@
 # parrot.roost.directory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/roost/directory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/roost/directory.py)
 
 Roost capability-directory models (FEAT-747 M3). Imported by parrot.registry — keep it dependency-light.
 
@@ -23,7 +23,7 @@ Fields:
 
 ## Alias `CarrierKind`
 
-Re-exported from [`parrot.roost.performatives.CarrierKind`](ref:parrot.roost.performatives).
+Re-exported from [`parrot.roost.performatives.CarrierKind`](API-Reference-parrot.roost.performatives).
 
 ## Class `InterAgentGrant`
 

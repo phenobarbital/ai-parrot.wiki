@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.sources.rls
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/rls.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/rls.py)
 
 RLS Predicate Injection for FEAT-228 Data-Plane Authorization.
 
@@ -40,19 +40,19 @@ Usage::
 
 ## Alias `MongoSource`
 
-Re-exported from [`parrot.tools.dataset_manager.sources.mongo.MongoSource`](ref:parrot.tools.dataset_manager.sources.mongo).
+Re-exported from [`parrot.tools.dataset_manager.sources.mongo.MongoSource`](API-Reference-parrot.tools.dataset_manager.sources.mongo).
 
 ## Alias `QuerySlugSource`
 
-Re-exported from [`parrot.tools.dataset_manager.sources.query_slug.QuerySlugSource`](ref:parrot.tools.dataset_manager.sources.query_slug).
+Re-exported from [`parrot.tools.dataset_manager.sources.query_slug.QuerySlugSource`](API-Reference-parrot.tools.dataset_manager.sources.query_slug).
 
 ## Alias `RlsPredicate`
 
-Re-exported from [`parrot.auth.rls_registry.RlsPredicate`](ref:parrot.auth.rls_registry).
+Re-exported from [`parrot.auth.rls_registry.RlsPredicate`](API-Reference-parrot.auth.rls_registry).
 
 ## Alias `TableSource`
 
-Re-exported from [`parrot.tools.dataset_manager.sources.table.TableSource`](ref:parrot.tools.dataset_manager.sources.table).
+Re-exported from [`parrot.tools.dataset_manager.sources.table.TableSource`](API-Reference-parrot.tools.dataset_manager.sources.table).
 
 ## Function `inject_rls_mongo`
 

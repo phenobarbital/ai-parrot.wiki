@@ -1,28 +1,28 @@
 # parrot.knowledge.wiki.schema.producers.ddl
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/schema/producers/ddl.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/schema/producers/ddl.py)
 
 DDL producer — fold .sql files into TableRecords with sqlglot, no database needed (FEAT-600 M3).
 
 ## Alias `Completeness`
 
-Re-exported from [`parrot.knowledge.wiki.schema.table_metadata.Completeness`](ref:parrot.knowledge.wiki.schema.table_metadata).
+Re-exported from [`parrot.knowledge.wiki.schema.table_metadata.Completeness`](API-Reference-parrot.knowledge.wiki.schema.table_metadata).
 
 ## Alias `TableMetadata`
 
-Re-exported from [`parrot.knowledge.wiki.schema.table_metadata.TableMetadata`](ref:parrot.knowledge.wiki.schema.table_metadata).
+Re-exported from [`parrot.knowledge.wiki.schema.table_metadata.TableMetadata`](API-Reference-parrot.knowledge.wiki.schema.table_metadata).
 
 ## Alias `TableRecord`
 
-Re-exported from [`parrot.knowledge.wiki.schema.models.TableRecord`](ref:parrot.knowledge.wiki.schema.models).
+Re-exported from [`parrot.knowledge.wiki.schema.models.TableRecord`](API-Reference-parrot.knowledge.wiki.schema.models).
 
 ## Alias `content_hash`
 
-Re-exported from [`parrot.knowledge.wiki.schema.render.content_hash`](ref:parrot.knowledge.wiki.schema.render).
+Re-exported from [`parrot.knowledge.wiki.schema.render.content_hash`](API-Reference-parrot.knowledge.wiki.schema.render).
 
 ## Alias `file_concept_id`
 
-Re-exported from [`parrot.knowledge.wiki.repo_scan.file_concept_id`](ref:parrot.knowledge.wiki.repo_scan).
+Re-exported from [`parrot.knowledge.wiki.repo_scan.file_concept_id`](API-Reference-parrot.knowledge.wiki.repo_scan).
 
 ## Function `fold_ddl`
 

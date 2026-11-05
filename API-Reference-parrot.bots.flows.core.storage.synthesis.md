@@ -1,6 +1,6 @@
 # parrot.bots.flows.core.storage.synthesis
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/flows/core/storage/synthesis.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/flows/core/storage/synthesis.py)
 
 Flow Primitives — SynthesisMixin + synthesize_results util.
 
@@ -13,15 +13,15 @@ are used. Full migration to ``FlowResult`` will happen in Spec 2.
 
 ## Alias `CrewResult`
 
-Re-exported from [`parrot.models.crew.CrewResult`](ref:parrot.models.crew).
+Re-exported from [`parrot.models.crew.CrewResult`](API-Reference-parrot.models.crew).
 
 ## Alias `FlowContext`
 
-Re-exported from [`parrot.bots.flows.core.context.FlowContext`](ref:parrot.bots.flows.core.context).
+Re-exported from [`parrot.bots.flows.core.context.FlowContext`](API-Reference-parrot.bots.flows.core.context).
 
 ## Alias `FlowResult`
 
-Re-exported from [`parrot.bots.flows.core.result.FlowResult`](ref:parrot.bots.flows.core.result).
+Re-exported from [`parrot.bots.flows.core.result.FlowResult`](API-Reference-parrot.bots.flows.core.result).
 
 ## Attribute `SYNTHESIS_PROMPT`
 

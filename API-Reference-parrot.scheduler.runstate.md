@@ -1,12 +1,12 @@
 # parrot.scheduler.runstate
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/scheduler/runstate.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/scheduler/runstate.py)
 
 Run-state persistence for scheduled jobs (FEAT-644 spec §3 Module 2).
 
 ## Alias `FireContext`
 
-Re-exported from [`parrot.scheduler.models.FireContext`](ref:parrot.scheduler.models).
+Re-exported from [`parrot.scheduler.models.FireContext`](API-Reference-parrot.scheduler.models).
 
 ## Attribute `LAST_RESULT_MAX_CHARS`
 
@@ -266,7 +266,7 @@ Delete Redis state for a removed job.
 
 ## Alias `RunState`
 
-Re-exported from [`parrot.scheduler.models.RunState`](ref:parrot.scheduler.models).
+Re-exported from [`parrot.scheduler.models.RunState`](API-Reference-parrot.scheduler.models).
 
 ## Class `RunStateStore`
 
@@ -365,4 +365,4 @@ Returns: `Optional[str]`
 
 ## Alias `utcnow`
 
-Re-exported from [`parrot.scheduler.models.utcnow`](ref:parrot.scheduler.models).
+Re-exported from [`parrot.scheduler.models.utcnow`](API-Reference-parrot.scheduler.models).

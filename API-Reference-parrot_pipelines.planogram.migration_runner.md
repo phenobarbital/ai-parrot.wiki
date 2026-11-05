@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.migration_runner
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/migration_runner.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/migration_runner.py)
 
 Row-level migration runner for ``troc.planograms_configurations`` (FEAT-574, FEAT-612).
 
@@ -18,7 +18,7 @@ Work directory layout::
 
 ## Alias `MIGRATED_TYPES`
 
-Re-exported from [`parrot_pipelines.planogram.migration.MIGRATED_TYPES`](ref:parrot_pipelines.planogram.migration).
+Re-exported from [`parrot_pipelines.planogram.migration.MIGRATED_TYPES`](API-Reference-parrot_pipelines.planogram.migration).
 
 ## Attribute `TABLE`
 
@@ -52,17 +52,17 @@ Returns: `List[str]` — Open ``unresolved`` items plus the readiness problems t
 
 ## Alias `check_row`
 
-Re-exported from [`parrot_pipelines.planogram.migration.check_row`](ref:parrot_pipelines.planogram.migration).
+Re-exported from [`parrot_pipelines.planogram.migration.check_row`](API-Reference-parrot_pipelines.planogram.migration).
 
 ## Alias `convert_config`
 
-Re-exported from [`parrot_pipelines.planogram.migration.convert_config`](ref:parrot_pipelines.planogram.migration).
+Re-exported from [`parrot_pipelines.planogram.migration.convert_config`](API-Reference-parrot_pipelines.planogram.migration).
 
 ## Attribute `logger`
 
 ## Alias `preflight`
 
-Re-exported from [`parrot_pipelines.planogram.migration.preflight`](ref:parrot_pipelines.planogram.migration).
+Re-exported from [`parrot_pipelines.planogram.migration.preflight`](API-Reference-parrot_pipelines.planogram.migration).
 
 ## Function `render_update`
 

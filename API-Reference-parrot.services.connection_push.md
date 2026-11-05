@@ -1,6 +1,6 @@
 # parrot.services.connection_push
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/services/connection_push.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/services/connection_push.py)
 
 Per-principal Redis fan-out of connection events (FEAT-777 M1).
 
@@ -8,7 +8,7 @@ Per-principal Redis fan-out of connection events (FEAT-777 M1).
 
 ## Alias `ConnectionEvent`
 
-Re-exported from [`parrot.auth.oauth2.events.ConnectionEvent`](ref:parrot.auth.oauth2.events).
+Re-exported from [`parrot.auth.oauth2.events.ConnectionEvent`](API-Reference-parrot.auth.oauth2.events).
 
 ## Class `RedisConnectionPush`
 

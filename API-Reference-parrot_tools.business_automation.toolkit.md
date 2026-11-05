@@ -1,6 +1,6 @@
 # parrot_tools.business_automation.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/business_automation/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/business_automation/toolkit.py)
 
 BusinessAutomationToolkit — the generic, domain-neutral automation engine.
 
@@ -102,30 +102,30 @@ Returns: `Dict[str, Any]` — ``{"status": "started", "run_id": ..., "resumed": 
 
 ## Alias `BusinessOperation`
 
-Re-exported from [`parrot_tools.business_automation.models.BusinessOperation`](ref:parrot_tools.business_automation.models).
+Re-exported from [`parrot_tools.business_automation.models.BusinessOperation`](API-Reference-parrot_tools.business_automation.models).
 
 ## Alias `CredentialResolverFn`
 
-Re-exported from [`parrot_tools.scraping.session_actions.CredentialResolverFn`](ref:parrot_tools.scraping.session_actions).
+Re-exported from [`parrot_tools.scraping.session_actions.CredentialResolverFn`](API-Reference-parrot_tools.scraping.session_actions).
 
 ## Alias `FlowExecutor`
 
-Re-exported from [`parrot_tools.scraping.FlowExecutor`](ref:parrot_tools.scraping).
+Re-exported from [`parrot_tools.scraping.FlowExecutor`](API-Reference-parrot_tools.scraping).
 
 ## Alias `OperationKind`
 
-Re-exported from [`parrot_tools.business_automation.models.OperationKind`](ref:parrot_tools.business_automation.models).
+Re-exported from [`parrot_tools.business_automation.models.OperationKind`](API-Reference-parrot_tools.business_automation.models).
 
 ## Alias `PlanDirectoryStore`
 
-Re-exported from [`parrot_tools.business_automation.store.PlanDirectoryStore`](ref:parrot_tools.business_automation.store).
+Re-exported from [`parrot_tools.business_automation.store.PlanDirectoryStore`](API-Reference-parrot_tools.business_automation.store).
 
 ## Alias `ScrapingFlow`
 
-Re-exported from [`parrot_tools.scraping.ScrapingFlow`](ref:parrot_tools.scraping).
+Re-exported from [`parrot_tools.scraping.ScrapingFlow`](API-Reference-parrot_tools.scraping).
 
 ## Alias `TemplatePlan`
 
-Re-exported from [`parrot_tools.scraping.TemplatePlan`](ref:parrot_tools.scraping).
+Re-exported from [`parrot_tools.scraping.TemplatePlan`](API-Reference-parrot_tools.scraping).
 
 ## Attribute `logger`

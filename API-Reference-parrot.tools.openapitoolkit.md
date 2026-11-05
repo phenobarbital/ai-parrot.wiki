@@ -1,6 +1,6 @@
 # parrot.tools.openapitoolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/openapitoolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/openapitoolkit.py)
 
 OpenAPIToolkit - Dynamic toolkit that exposes OpenAPI services as tools.
 
@@ -15,11 +15,11 @@ allowing LLMs to interact with REST APIs without manual tool definition.
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](ref:parrot.tools.toolkit).
+Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.tools.toolkit).
 
 ## Alias `HTTPService`
 
-Re-exported from [`parrot.interfaces.http.HTTPService`](ref:parrot.interfaces.http).
+Re-exported from [`parrot.interfaces.http.HTTPService`](API-Reference-parrot.interfaces.http).
 
 ## Attribute `LoginHook`
 
@@ -91,4 +91,4 @@ Returns: `Dict[str, str]` — A detached copy of the current cookie jar.
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot.tools.abstract.ToolResult`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.ToolResult`](API-Reference-parrot.tools.abstract).

@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.mcp_server
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/mcp_server.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/mcp_server.py)
 
 WikiToolkit MCP server entry point (FEAT-403 Module 6).
 
@@ -12,15 +12,15 @@ Problem Statement for why the Bash-invoked CLI alone was not enough).
 
 ## Alias `OperationDescriptor`
 
-Re-exported from [`parrot.knowledge.wiki.transport.OperationDescriptor`](ref:parrot.knowledge.wiki.transport).
+Re-exported from [`parrot.knowledge.wiki.transport.OperationDescriptor`](API-Reference-parrot.knowledge.wiki.transport).
 
 ## Alias `WikiConfigError`
 
-Re-exported from [`parrot.knowledge.wiki.project.WikiConfigError`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.WikiConfigError`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `WikiOperationContext`
 
-Re-exported from [`parrot.knowledge.wiki.transport.WikiOperationContext`](ref:parrot.knowledge.wiki.transport).
+Re-exported from [`parrot.knowledge.wiki.transport.WikiOperationContext`](API-Reference-parrot.knowledge.wiki.transport).
 
 ## Class `WikiToolBundle`
 
@@ -83,7 +83,7 @@ Returns: `tuple[list[Any], list[Any]]` — ``(tools, vault_tools)``: the wiki/st
 
 ## Alias `build_operation_descriptors`
 
-Re-exported from [`parrot.knowledge.wiki.transport.build_operation_descriptors`](ref:parrot.knowledge.wiki.transport).
+Re-exported from [`parrot.knowledge.wiki.transport.build_operation_descriptors`](API-Reference-parrot.knowledge.wiki.transport).
 
 ## Function `build_wiki_tools`
 
@@ -139,15 +139,15 @@ Returns: `Any` — A framework or SDK MCP server with all mounted wiki operation
 
 ## Alias `create_wiki_store`
 
-Re-exported from [`parrot.knowledge.wiki.store.create_wiki_store`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.create_wiki_store`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `find_project_root`
 
-Re-exported from [`parrot.knowledge.wiki.project.find_project_root`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.find_project_root`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `load_effective_config`
 
-Re-exported from [`parrot.knowledge.wiki.project.load_effective_config`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.load_effective_config`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Function `main`
 
@@ -160,7 +160,7 @@ to stderr before anything else runs.
 
 ## Alias `sqlite_policy_from_config`
 
-Re-exported from [`parrot.knowledge.wiki.project.sqlite_policy_from_config`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.sqlite_policy_from_config`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Function `to_sdk_server`
 

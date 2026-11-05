@@ -1,22 +1,22 @@
 # parrot.embeddings.huggingface
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-embeddings/src/parrot/embeddings/huggingface.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-embeddings/src/parrot/embeddings/huggingface.py)
 
 ## Alias `EMBEDDING_MODELS`
 
-Re-exported from [`parrot.embeddings.catalog.EMBEDDING_MODELS`](ref:parrot.embeddings.catalog).
+Re-exported from [`parrot.embeddings.catalog.EMBEDDING_MODELS`](API-Reference-parrot.embeddings.catalog).
 
 ## Alias `EmbeddingModel`
 
-Re-exported from [`parrot.embeddings.base.EmbeddingModel`](ref:parrot.embeddings.base).
+Re-exported from [`parrot.embeddings.base.EmbeddingModel`](API-Reference-parrot.embeddings.base).
 
 ## Alias `HUGGINGFACE_EMBEDDING_CACHE_DIR`
 
-Re-exported from [`parrot.conf.HUGGINGFACE_EMBEDDING_CACHE_DIR`](ref:parrot.conf).
+Re-exported from [`parrot.conf.HUGGINGFACE_EMBEDDING_CACHE_DIR`](API-Reference-parrot.conf).
 
 ## Alias `MatryoshkaConfig`
 
-Re-exported from [`parrot.embeddings.matryoshka.MatryoshkaConfig`](ref:parrot.embeddings.matryoshka).
+Re-exported from [`parrot.embeddings.matryoshka.MatryoshkaConfig`](API-Reference-parrot.embeddings.matryoshka).
 
 ## Class `ModelType`
 
@@ -113,10 +113,10 @@ Returns: `np.ndarray`
 
 ## Alias `lazy_import`
 
-Re-exported from [`parrot._imports.lazy_import`](ref:parrot._imports).
+Re-exported from [`parrot._imports.lazy_import`](API-Reference-parrot._imports).
 
 ## Attribute `logger`
 
 ## Alias `validate_against_catalog`
 
-Re-exported from [`parrot.embeddings.matryoshka.validate_against_catalog`](ref:parrot.embeddings.matryoshka).
+Re-exported from [`parrot.embeddings.matryoshka.validate_against_catalog`](API-Reference-parrot.embeddings.matryoshka).

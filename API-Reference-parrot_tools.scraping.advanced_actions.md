@@ -1,6 +1,6 @@
 # parrot_tools.scraping.advanced_actions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/scraping/advanced_actions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/scraping/advanced_actions.py)
 
 Advanced action dispatch — Loop, Conditional, and template substitution.
 
@@ -25,21 +25,21 @@ The ``dispatch_step_fn`` callback signature mirrors
 
 ## Alias `AbstractDriver`
 
-Re-exported from [`parrot_tools.scraping.drivers.abstract.AbstractDriver`](ref:parrot_tools.scraping.drivers.abstract).
+Re-exported from [`parrot_tools.scraping.drivers.abstract.AbstractDriver`](API-Reference-parrot_tools.scraping.drivers.abstract).
 
 ## Alias `Conditional`
 
-Re-exported from [`parrot_tools.scraping.models.Conditional`](ref:parrot_tools.scraping.models).
+Re-exported from [`parrot_tools.scraping.models.Conditional`](API-Reference-parrot_tools.scraping.models).
 
 ## Attribute `DispatchStepFn`
 
 ## Alias `Loop`
 
-Re-exported from [`parrot_tools.scraping.models.Loop`](ref:parrot_tools.scraping.models).
+Re-exported from [`parrot_tools.scraping.models.Loop`](API-Reference-parrot_tools.scraping.models).
 
 ## Alias `ScrapingStep`
 
-Re-exported from [`parrot_tools.scraping.models.ScrapingStep`](ref:parrot_tools.scraping.models).
+Re-exported from [`parrot_tools.scraping.models.ScrapingStep`](API-Reference-parrot_tools.scraping.models).
 
 ## Function `exec_conditional`
 

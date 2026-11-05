@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.evidence
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/evidence.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/evidence.py)
 
 Durable execution evidence with atomic publication and confined reads.
 
@@ -46,7 +46,7 @@ whose filename hash does not match its own content.
 
 ## Alias `EvidenceRef`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.EvidenceRef`](ref:parrot.flows.dev_loop.sdd_coder.optimization_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.EvidenceRef`](API-Reference-parrot.flows.dev_loop.sdd_coder.optimization_models).
 
 ## Class `ExecutionEvidenceStore`
 
@@ -102,6 +102,6 @@ Type: `int`
 
 ## Alias `WorkflowEvent`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.WorkflowEvent`](ref:parrot.flows.dev_loop.sdd_coder.optimization_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.WorkflowEvent`](API-Reference-parrot.flows.dev_loop.sdd_coder.optimization_models).
 
 ## Attribute `logger`

@@ -1,6 +1,6 @@
 # parrot_tools.odoo.transport.detect
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/odoo/transport/detect.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/odoo/transport/detect.py)
 
 Auto-detect the best Odoo external API transport for a given server.
 
@@ -15,21 +15,21 @@ only for compatibility detection.
 
 ## Alias `AbstractOdooTransport`
 
-Re-exported from [`parrot_tools.odoo.transport.base.AbstractOdooTransport`](ref:parrot_tools.odoo.transport.base).
+Re-exported from [`parrot_tools.odoo.transport.base.AbstractOdooTransport`](API-Reference-parrot_tools.odoo.transport.base).
 
 ## Alias `Json2Transport`
 
-Re-exported from [`parrot_tools.odoo.transport.json2.Json2Transport`](ref:parrot_tools.odoo.transport.json2).
+Re-exported from [`parrot_tools.odoo.transport.json2.Json2Transport`](API-Reference-parrot_tools.odoo.transport.json2).
 
 ## Alias `JsonRpcTransport`
 
-Re-exported from [`parrot_tools.odoo.transport.jsonrpc.JsonRpcTransport`](ref:parrot_tools.odoo.transport.jsonrpc).
+Re-exported from [`parrot_tools.odoo.transport.jsonrpc.JsonRpcTransport`](API-Reference-parrot_tools.odoo.transport.jsonrpc).
 
 ## Attribute `Protocol`
 
 ## Alias `XmlRpcTransport`
 
-Re-exported from [`parrot_tools.odoo.transport.xmlrpc.XmlRpcTransport`](ref:parrot_tools.odoo.transport.xmlrpc).
+Re-exported from [`parrot_tools.odoo.transport.xmlrpc.XmlRpcTransport`](API-Reference-parrot_tools.odoo.transport.xmlrpc).
 
 ## Function `auto_detect_transport`
 

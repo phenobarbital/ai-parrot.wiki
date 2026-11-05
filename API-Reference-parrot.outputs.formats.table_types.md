@@ -1,6 +1,6 @@
 # parrot.outputs.formats.table_types
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/outputs/formats/table_types.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/outputs/formats/table_types.py)
 
 FEAT-218: Deterministic dtype→vocabulary map + canonical value serialization.
 
@@ -18,7 +18,7 @@ independently unit-testable.
 
 ## Alias `DatasetManager`
 
-Re-exported from [`parrot.tools.dataset_manager.tool.DatasetManager`](ref:parrot.tools.dataset_manager.tool).
+Re-exported from [`parrot.tools.dataset_manager.tool.DatasetManager`](API-Reference-parrot.tools.dataset_manager.tool).
 
 ## Function `base_column_types`
 

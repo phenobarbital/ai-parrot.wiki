@@ -1,6 +1,6 @@
 # parrot.semantic.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-semantic/src/parrot/semantic/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-semantic/src/parrot/semantic/models.py)
 
 Semantic query and result contracts.
 
@@ -194,7 +194,7 @@ Fields:
 
 ## Alias `SemanticValidationError`
 
-Re-exported from [`parrot.semantic.errors.SemanticValidationError`](ref:parrot.semantic.errors).
+Re-exported from [`parrot.semantic.errors.SemanticValidationError`](API-Reference-parrot.semantic.errors).
 
 ## Class `TimeDimension`
 

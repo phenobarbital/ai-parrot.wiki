@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.serve
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/serve.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/serve.py)
 
 `wikitoolkit serve` — configuration, static bearer gate and actor propagation (FEAT-569).
 
@@ -71,7 +71,7 @@ Returns: `web.StreamResponse`
 
 ## Alias `actor_scope`
 
-Re-exported from [`parrot.knowledge.wiki.actor.actor_scope`](ref:parrot.knowledge.wiki.actor).
+Re-exported from [`parrot.knowledge.wiki.actor.actor_scope`](API-Reference-parrot.knowledge.wiki.actor).
 
 ## Function `build_key_store`
 
@@ -99,7 +99,7 @@ Returns: `web.Application`
 
 ## Alias `load_effective_config`
 
-Re-exported from [`parrot.knowledge.wiki.project.load_effective_config`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.load_effective_config`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Attribute `logger`
 
@@ -117,4 +117,4 @@ Serve one process until SIGTERM or SIGINT, then clean up gracefully.
 
 ## Alias `validate_namespace_name`
 
-Re-exported from [`parrot.knowledge.wiki.project.validate_namespace_name`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.validate_namespace_name`](API-Reference-parrot.knowledge.wiki.project).

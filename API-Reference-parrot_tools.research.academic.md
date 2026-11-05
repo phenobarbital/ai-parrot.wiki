@@ -1,6 +1,6 @@
 # parrot_tools.research.academic
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/research/academic.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/research/academic.py)
 
 AcademicResearchToolkit — direct access to free academic-literature APIs
 (FEAT-426 Module 3: Crossref, PubMed, Semantic Scholar, arXiv;
@@ -138,12 +138,12 @@ Returns: `ResearchResult` — A `ResearchResult` with `result_type="papers"` con
 
 ## Alias `BaseResearchToolkit`
 
-Re-exported from [`parrot_tools.research.base.BaseResearchToolkit`](ref:parrot_tools.research.base).
+Re-exported from [`parrot_tools.research.base.BaseResearchToolkit`](API-Reference-parrot_tools.research.base).
 
 ## Alias `PaperResult`
 
-Re-exported from [`parrot_tools.research.models.PaperResult`](ref:parrot_tools.research.models).
+Re-exported from [`parrot_tools.research.models.PaperResult`](API-Reference-parrot_tools.research.models).
 
 ## Alias `ResearchResult`
 
-Re-exported from [`parrot_tools.research.models.ResearchResult`](ref:parrot_tools.research.models).
+Re-exported from [`parrot_tools.research.models.ResearchResult`](API-Reference-parrot_tools.research.models).

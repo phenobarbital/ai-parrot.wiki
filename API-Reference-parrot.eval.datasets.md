@@ -1,6 +1,6 @@
 # parrot.eval.datasets
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/eval/datasets.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/eval/datasets.py)
 
 Dataset loaders for the Generic Agent Evaluation Harness.
 
@@ -44,11 +44,11 @@ Raises:
 
 ## Alias `EvalDataset`
 
-Re-exported from [`parrot.eval.models.EvalDataset`](ref:parrot.eval.models).
+Re-exported from [`parrot.eval.models.EvalDataset`](API-Reference-parrot.eval.models).
 
 ## Alias `EvalTask`
 
-Re-exported from [`parrot.eval.models.EvalTask`](ref:parrot.eval.models).
+Re-exported from [`parrot.eval.models.EvalTask`](API-Reference-parrot.eval.models).
 
 ## Class `HFDatasetLoader`
 

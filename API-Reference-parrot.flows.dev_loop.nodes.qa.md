@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.nodes.qa
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/nodes/qa.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/nodes/qa.py)
 
 QANode — sdd-qa dispatch in plan mode + pluggable code-review gate.
 

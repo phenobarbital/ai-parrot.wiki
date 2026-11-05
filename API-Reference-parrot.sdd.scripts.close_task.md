@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.close_task
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/sdd/scripts/close_task.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/scripts/close_task.py)
 
 Deterministically close a single SDD task (Python port of ``scripts/sdd/close_task.sh``, FEAT-633).
 

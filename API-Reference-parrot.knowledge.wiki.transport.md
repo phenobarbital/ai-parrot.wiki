@@ -1,60 +1,60 @@
 # parrot.knowledge.wiki.transport
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/transport.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/transport.py)
 
 Transport-neutral wiki operation descriptors (FEAT-540 M5).
 
 ## Alias `BlastRadiusInput`
 
-Re-exported from [`parrot.knowledge.wiki.structural.operations.BlastRadiusInput`](ref:parrot.knowledge.wiki.structural.operations).
+Re-exported from [`parrot.knowledge.wiki.structural.operations.BlastRadiusInput`](API-Reference-parrot.knowledge.wiki.structural.operations).
 
 ## Alias `CodeOutlineInput`
 
-Re-exported from [`parrot.knowledge.wiki.structural.operations.CodeOutlineInput`](ref:parrot.knowledge.wiki.structural.operations).
+Re-exported from [`parrot.knowledge.wiki.structural.operations.CodeOutlineInput`](API-Reference-parrot.knowledge.wiki.structural.operations).
 
 ## Alias `DecisionGenerateInput`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.operations.DecisionGenerateInput`](ref:parrot.knowledge.wiki.decisions.operations).
+Re-exported from [`parrot.knowledge.wiki.decisions.operations.DecisionGenerateInput`](API-Reference-parrot.knowledge.wiki.decisions.operations).
 
 ## Alias `DecisionWhyInput`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.operations.DecisionWhyInput`](ref:parrot.knowledge.wiki.decisions.operations).
+Re-exported from [`parrot.knowledge.wiki.decisions.operations.DecisionWhyInput`](API-Reference-parrot.knowledge.wiki.decisions.operations).
 
 ## Alias `DecisionsForSymbolInput`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.operations.DecisionsForSymbolInput`](ref:parrot.knowledge.wiki.decisions.operations).
+Re-exported from [`parrot.knowledge.wiki.decisions.operations.DecisionsForSymbolInput`](API-Reference-parrot.knowledge.wiki.decisions.operations).
 
 ## Alias `IngestBatchInput`
 
-Re-exported from [`parrot.knowledge.wiki.operations.IngestBatchInput`](ref:parrot.knowledge.wiki.operations).
+Re-exported from [`parrot.knowledge.wiki.operations.IngestBatchInput`](API-Reference-parrot.knowledge.wiki.operations).
 
 ## Alias `LedgerClaimInput`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.operations.LedgerClaimInput`](ref:parrot.knowledge.wiki.ledger.operations).
+Re-exported from [`parrot.knowledge.wiki.ledger.operations.LedgerClaimInput`](API-Reference-parrot.knowledge.wiki.ledger.operations).
 
 ## Alias `LedgerCloseInput`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.operations.LedgerCloseInput`](ref:parrot.knowledge.wiki.ledger.operations).
+Re-exported from [`parrot.knowledge.wiki.ledger.operations.LedgerCloseInput`](API-Reference-parrot.knowledge.wiki.ledger.operations).
 
 ## Alias `LedgerContextInput`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.operations.LedgerContextInput`](ref:parrot.knowledge.wiki.ledger.operations).
+Re-exported from [`parrot.knowledge.wiki.ledger.operations.LedgerContextInput`](API-Reference-parrot.knowledge.wiki.ledger.operations).
 
 ## Alias `LedgerListInput`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.operations.LedgerListInput`](ref:parrot.knowledge.wiki.ledger.operations).
+Re-exported from [`parrot.knowledge.wiki.ledger.operations.LedgerListInput`](API-Reference-parrot.knowledge.wiki.ledger.operations).
 
 ## Alias `LedgerOpenInput`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.operations.LedgerOpenInput`](ref:parrot.knowledge.wiki.ledger.operations).
+Re-exported from [`parrot.knowledge.wiki.ledger.operations.LedgerOpenInput`](API-Reference-parrot.knowledge.wiki.ledger.operations).
 
 ## Alias `LedgerReadyInput`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.operations.LedgerReadyInput`](ref:parrot.knowledge.wiki.ledger.operations).
+Re-exported from [`parrot.knowledge.wiki.ledger.operations.LedgerReadyInput`](API-Reference-parrot.knowledge.wiki.ledger.operations).
 
 ## Alias `LedgerShowInput`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.operations.LedgerShowInput`](ref:parrot.knowledge.wiki.ledger.operations).
+Re-exported from [`parrot.knowledge.wiki.ledger.operations.LedgerShowInput`](API-Reference-parrot.knowledge.wiki.ledger.operations).
 
 ## Class `OperationDescriptor`
 
@@ -73,59 +73,59 @@ Fields:
 
 ## Alias `OperationResult`
 
-Re-exported from [`parrot.knowledge.wiki.operations.OperationResult`](ref:parrot.knowledge.wiki.operations).
+Re-exported from [`parrot.knowledge.wiki.operations.OperationResult`](API-Reference-parrot.knowledge.wiki.operations).
 
 ## Alias `PageHashesInput`
 
-Re-exported from [`parrot.knowledge.wiki.operations.PageHashesInput`](ref:parrot.knowledge.wiki.operations).
+Re-exported from [`parrot.knowledge.wiki.operations.PageHashesInput`](API-Reference-parrot.knowledge.wiki.operations).
 
 ## Alias `SchemaLookupInput`
 
-Re-exported from [`parrot.knowledge.wiki.schema.operations.SchemaLookupInput`](ref:parrot.knowledge.wiki.schema.operations).
+Re-exported from [`parrot.knowledge.wiki.schema.operations.SchemaLookupInput`](API-Reference-parrot.knowledge.wiki.schema.operations).
 
 ## Alias `SchemaNeighborsInput`
 
-Re-exported from [`parrot.knowledge.wiki.schema.operations.SchemaNeighborsInput`](ref:parrot.knowledge.wiki.schema.operations).
+Re-exported from [`parrot.knowledge.wiki.schema.operations.SchemaNeighborsInput`](API-Reference-parrot.knowledge.wiki.schema.operations).
 
 ## Alias `SchemaSearchInput`
 
-Re-exported from [`parrot.knowledge.wiki.schema.operations.SchemaSearchInput`](ref:parrot.knowledge.wiki.schema.operations).
+Re-exported from [`parrot.knowledge.wiki.schema.operations.SchemaSearchInput`](API-Reference-parrot.knowledge.wiki.schema.operations).
 
 ## Alias `SchemaSourcesInput`
 
-Re-exported from [`parrot.knowledge.wiki.schema.operations.SchemaSourcesInput`](ref:parrot.knowledge.wiki.schema.operations).
+Re-exported from [`parrot.knowledge.wiki.schema.operations.SchemaSourcesInput`](API-Reference-parrot.knowledge.wiki.schema.operations).
 
 ## Alias `SpecConsequencesInput`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.operations.SpecConsequencesInput`](ref:parrot.knowledge.wiki.decisions.operations).
+Re-exported from [`parrot.knowledge.wiki.decisions.operations.SpecConsequencesInput`](API-Reference-parrot.knowledge.wiki.decisions.operations).
 
 ## Alias `SymbolLookupInput`
 
-Re-exported from [`parrot.knowledge.wiki.structural.operations.SymbolLookupInput`](ref:parrot.knowledge.wiki.structural.operations).
+Re-exported from [`parrot.knowledge.wiki.structural.operations.SymbolLookupInput`](API-Reference-parrot.knowledge.wiki.structural.operations).
 
 ## Alias `SyncPagesInput`
 
-Re-exported from [`parrot.knowledge.wiki.operations.SyncPagesInput`](ref:parrot.knowledge.wiki.operations).
+Re-exported from [`parrot.knowledge.wiki.operations.SyncPagesInput`](API-Reference-parrot.knowledge.wiki.operations).
 
 ## Alias `USAGE_REPORT_DESCRIPTION`
 
-Re-exported from [`parrot.knowledge.wiki.usage_operations.USAGE_REPORT_DESCRIPTION`](ref:parrot.knowledge.wiki.usage_operations).
+Re-exported from [`parrot.knowledge.wiki.usage_operations.USAGE_REPORT_DESCRIPTION`](API-Reference-parrot.knowledge.wiki.usage_operations).
 
 ## Alias `UsageReportInput`
 
-Re-exported from [`parrot.knowledge.wiki.usage_operations.UsageReportInput`](ref:parrot.knowledge.wiki.usage_operations).
+Re-exported from [`parrot.knowledge.wiki.usage_operations.UsageReportInput`](API-Reference-parrot.knowledge.wiki.usage_operations).
 
 ## Alias `VaultIngestInput`
 
-Re-exported from [`parrot.knowledge.wiki.operations.VaultIngestInput`](ref:parrot.knowledge.wiki.operations).
+Re-exported from [`parrot.knowledge.wiki.operations.VaultIngestInput`](API-Reference-parrot.knowledge.wiki.operations).
 
 ## Alias `WikiLintInput`
 
-Re-exported from [`parrot.knowledge.wiki.operations.WikiLintInput`](ref:parrot.knowledge.wiki.operations).
+Re-exported from [`parrot.knowledge.wiki.operations.WikiLintInput`](API-Reference-parrot.knowledge.wiki.operations).
 
 ## Alias `WikiNoteInput`
 
-Re-exported from [`parrot.knowledge.wiki.operations.WikiNoteInput`](ref:parrot.knowledge.wiki.operations).
+Re-exported from [`parrot.knowledge.wiki.operations.WikiNoteInput`](API-Reference-parrot.knowledge.wiki.operations).
 
 ## Class `WikiOperationContext`
 
@@ -169,27 +169,27 @@ Attributes:
 
 ## Alias `WikiPageInput`
 
-Re-exported from [`parrot.knowledge.wiki.operations.WikiPageInput`](ref:parrot.knowledge.wiki.operations).
+Re-exported from [`parrot.knowledge.wiki.operations.WikiPageInput`](API-Reference-parrot.knowledge.wiki.operations).
 
 ## Alias `WikiQueryInput`
 
-Re-exported from [`parrot.knowledge.wiki.operations.WikiQueryInput`](ref:parrot.knowledge.wiki.operations).
+Re-exported from [`parrot.knowledge.wiki.operations.WikiQueryInput`](API-Reference-parrot.knowledge.wiki.operations).
 
 ## Alias `WikiRelatedInput`
 
-Re-exported from [`parrot.knowledge.wiki.operations.WikiRelatedInput`](ref:parrot.knowledge.wiki.operations).
+Re-exported from [`parrot.knowledge.wiki.operations.WikiRelatedInput`](API-Reference-parrot.knowledge.wiki.operations).
 
 ## Alias `WikiRememberInput`
 
-Re-exported from [`parrot.knowledge.wiki.operations.WikiRememberInput`](ref:parrot.knowledge.wiki.operations).
+Re-exported from [`parrot.knowledge.wiki.operations.WikiRememberInput`](API-Reference-parrot.knowledge.wiki.operations).
 
 ## Alias `WikiStandupInput`
 
-Re-exported from [`parrot.knowledge.wiki.operations.WikiStandupInput`](ref:parrot.knowledge.wiki.operations).
+Re-exported from [`parrot.knowledge.wiki.operations.WikiStandupInput`](API-Reference-parrot.knowledge.wiki.operations).
 
 ## Alias `WikiStatusInput`
 
-Re-exported from [`parrot.knowledge.wiki.operations.WikiStatusInput`](ref:parrot.knowledge.wiki.operations).
+Re-exported from [`parrot.knowledge.wiki.operations.WikiStatusInput`](API-Reference-parrot.knowledge.wiki.operations).
 
 ## Function `build_operation_descriptors`
 
@@ -224,131 +224,131 @@ Returns: `list[str]` — Names of the operations this configuration exposes.
 
 ## Alias `op_blast_radius`
 
-Re-exported from [`parrot.knowledge.wiki.structural.operations.op_blast_radius`](ref:parrot.knowledge.wiki.structural.operations).
+Re-exported from [`parrot.knowledge.wiki.structural.operations.op_blast_radius`](API-Reference-parrot.knowledge.wiki.structural.operations).
 
 ## Alias `op_code_outline`
 
-Re-exported from [`parrot.knowledge.wiki.structural.operations.op_code_outline`](ref:parrot.knowledge.wiki.structural.operations).
+Re-exported from [`parrot.knowledge.wiki.structural.operations.op_code_outline`](API-Reference-parrot.knowledge.wiki.structural.operations).
 
 ## Alias `op_decision_generate`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.operations.op_decision_generate`](ref:parrot.knowledge.wiki.decisions.operations).
+Re-exported from [`parrot.knowledge.wiki.decisions.operations.op_decision_generate`](API-Reference-parrot.knowledge.wiki.decisions.operations).
 
 ## Alias `op_decision_why`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.operations.op_decision_why`](ref:parrot.knowledge.wiki.decisions.operations).
+Re-exported from [`parrot.knowledge.wiki.decisions.operations.op_decision_why`](API-Reference-parrot.knowledge.wiki.decisions.operations).
 
 ## Alias `op_decisions_for_symbol`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.operations.op_decisions_for_symbol`](ref:parrot.knowledge.wiki.decisions.operations).
+Re-exported from [`parrot.knowledge.wiki.decisions.operations.op_decisions_for_symbol`](API-Reference-parrot.knowledge.wiki.decisions.operations).
 
 ## Alias `op_ingest_batch`
 
-Re-exported from [`parrot.knowledge.wiki.operations.op_ingest_batch`](ref:parrot.knowledge.wiki.operations).
+Re-exported from [`parrot.knowledge.wiki.operations.op_ingest_batch`](API-Reference-parrot.knowledge.wiki.operations).
 
 ## Alias `op_ledger_claim`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.operations.op_ledger_claim`](ref:parrot.knowledge.wiki.ledger.operations).
+Re-exported from [`parrot.knowledge.wiki.ledger.operations.op_ledger_claim`](API-Reference-parrot.knowledge.wiki.ledger.operations).
 
 ## Alias `op_ledger_close`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.operations.op_ledger_close`](ref:parrot.knowledge.wiki.ledger.operations).
+Re-exported from [`parrot.knowledge.wiki.ledger.operations.op_ledger_close`](API-Reference-parrot.knowledge.wiki.ledger.operations).
 
 ## Alias `op_ledger_context`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.operations.op_ledger_context`](ref:parrot.knowledge.wiki.ledger.operations).
+Re-exported from [`parrot.knowledge.wiki.ledger.operations.op_ledger_context`](API-Reference-parrot.knowledge.wiki.ledger.operations).
 
 ## Alias `op_ledger_list`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.operations.op_ledger_list`](ref:parrot.knowledge.wiki.ledger.operations).
+Re-exported from [`parrot.knowledge.wiki.ledger.operations.op_ledger_list`](API-Reference-parrot.knowledge.wiki.ledger.operations).
 
 ## Alias `op_ledger_open`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.operations.op_ledger_open`](ref:parrot.knowledge.wiki.ledger.operations).
+Re-exported from [`parrot.knowledge.wiki.ledger.operations.op_ledger_open`](API-Reference-parrot.knowledge.wiki.ledger.operations).
 
 ## Alias `op_ledger_ready`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.operations.op_ledger_ready`](ref:parrot.knowledge.wiki.ledger.operations).
+Re-exported from [`parrot.knowledge.wiki.ledger.operations.op_ledger_ready`](API-Reference-parrot.knowledge.wiki.ledger.operations).
 
 ## Alias `op_ledger_show`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.operations.op_ledger_show`](ref:parrot.knowledge.wiki.ledger.operations).
+Re-exported from [`parrot.knowledge.wiki.ledger.operations.op_ledger_show`](API-Reference-parrot.knowledge.wiki.ledger.operations).
 
 ## Alias `op_lint`
 
-Re-exported from [`parrot.knowledge.wiki.operations.op_lint`](ref:parrot.knowledge.wiki.operations).
+Re-exported from [`parrot.knowledge.wiki.operations.op_lint`](API-Reference-parrot.knowledge.wiki.operations).
 
 ## Alias `op_note`
 
-Re-exported from [`parrot.knowledge.wiki.operations.op_note`](ref:parrot.knowledge.wiki.operations).
+Re-exported from [`parrot.knowledge.wiki.operations.op_note`](API-Reference-parrot.knowledge.wiki.operations).
 
 ## Alias `op_page`
 
-Re-exported from [`parrot.knowledge.wiki.operations.op_page`](ref:parrot.knowledge.wiki.operations).
+Re-exported from [`parrot.knowledge.wiki.operations.op_page`](API-Reference-parrot.knowledge.wiki.operations).
 
 ## Alias `op_page_hashes`
 
-Re-exported from [`parrot.knowledge.wiki.operations.op_page_hashes`](ref:parrot.knowledge.wiki.operations).
+Re-exported from [`parrot.knowledge.wiki.operations.op_page_hashes`](API-Reference-parrot.knowledge.wiki.operations).
 
 ## Alias `op_query`
 
-Re-exported from [`parrot.knowledge.wiki.operations.op_query`](ref:parrot.knowledge.wiki.operations).
+Re-exported from [`parrot.knowledge.wiki.operations.op_query`](API-Reference-parrot.knowledge.wiki.operations).
 
 ## Alias `op_related`
 
-Re-exported from [`parrot.knowledge.wiki.operations.op_related`](ref:parrot.knowledge.wiki.operations).
+Re-exported from [`parrot.knowledge.wiki.operations.op_related`](API-Reference-parrot.knowledge.wiki.operations).
 
 ## Alias `op_remember`
 
-Re-exported from [`parrot.knowledge.wiki.operations.op_remember`](ref:parrot.knowledge.wiki.operations).
+Re-exported from [`parrot.knowledge.wiki.operations.op_remember`](API-Reference-parrot.knowledge.wiki.operations).
 
 ## Alias `op_schema_lookup`
 
-Re-exported from [`parrot.knowledge.wiki.schema.operations.op_schema_lookup`](ref:parrot.knowledge.wiki.schema.operations).
+Re-exported from [`parrot.knowledge.wiki.schema.operations.op_schema_lookup`](API-Reference-parrot.knowledge.wiki.schema.operations).
 
 ## Alias `op_schema_neighbors`
 
-Re-exported from [`parrot.knowledge.wiki.schema.operations.op_schema_neighbors`](ref:parrot.knowledge.wiki.schema.operations).
+Re-exported from [`parrot.knowledge.wiki.schema.operations.op_schema_neighbors`](API-Reference-parrot.knowledge.wiki.schema.operations).
 
 ## Alias `op_schema_search`
 
-Re-exported from [`parrot.knowledge.wiki.schema.operations.op_schema_search`](ref:parrot.knowledge.wiki.schema.operations).
+Re-exported from [`parrot.knowledge.wiki.schema.operations.op_schema_search`](API-Reference-parrot.knowledge.wiki.schema.operations).
 
 ## Alias `op_schema_sources`
 
-Re-exported from [`parrot.knowledge.wiki.schema.operations.op_schema_sources`](ref:parrot.knowledge.wiki.schema.operations).
+Re-exported from [`parrot.knowledge.wiki.schema.operations.op_schema_sources`](API-Reference-parrot.knowledge.wiki.schema.operations).
 
 ## Alias `op_spec_consequences`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.operations.op_spec_consequences`](ref:parrot.knowledge.wiki.decisions.operations).
+Re-exported from [`parrot.knowledge.wiki.decisions.operations.op_spec_consequences`](API-Reference-parrot.knowledge.wiki.decisions.operations).
 
 ## Alias `op_standup`
 
-Re-exported from [`parrot.knowledge.wiki.operations.op_standup`](ref:parrot.knowledge.wiki.operations).
+Re-exported from [`parrot.knowledge.wiki.operations.op_standup`](API-Reference-parrot.knowledge.wiki.operations).
 
 ## Alias `op_status`
 
-Re-exported from [`parrot.knowledge.wiki.operations.op_status`](ref:parrot.knowledge.wiki.operations).
+Re-exported from [`parrot.knowledge.wiki.operations.op_status`](API-Reference-parrot.knowledge.wiki.operations).
 
 ## Alias `op_symbol_lookup`
 
-Re-exported from [`parrot.knowledge.wiki.structural.operations.op_symbol_lookup`](ref:parrot.knowledge.wiki.structural.operations).
+Re-exported from [`parrot.knowledge.wiki.structural.operations.op_symbol_lookup`](API-Reference-parrot.knowledge.wiki.structural.operations).
 
 ## Alias `op_sync_pull`
 
-Re-exported from [`parrot.knowledge.wiki.operations.op_sync_pull`](ref:parrot.knowledge.wiki.operations).
+Re-exported from [`parrot.knowledge.wiki.operations.op_sync_pull`](API-Reference-parrot.knowledge.wiki.operations).
 
 ## Alias `op_sync_push`
 
-Re-exported from [`parrot.knowledge.wiki.operations.op_sync_push`](ref:parrot.knowledge.wiki.operations).
+Re-exported from [`parrot.knowledge.wiki.operations.op_sync_push`](API-Reference-parrot.knowledge.wiki.operations).
 
 ## Alias `op_usage_report`
 
-Re-exported from [`parrot.knowledge.wiki.usage_operations.op_usage_report`](ref:parrot.knowledge.wiki.usage_operations).
+Re-exported from [`parrot.knowledge.wiki.usage_operations.op_usage_report`](API-Reference-parrot.knowledge.wiki.usage_operations).
 
 ## Alias `op_vault_ingest`
 
-Re-exported from [`parrot.knowledge.wiki.operations.op_vault_ingest`](ref:parrot.knowledge.wiki.operations).
+Re-exported from [`parrot.knowledge.wiki.operations.op_vault_ingest`](API-Reference-parrot.knowledge.wiki.operations).
 
 ## Function `schema_fingerprint`
 

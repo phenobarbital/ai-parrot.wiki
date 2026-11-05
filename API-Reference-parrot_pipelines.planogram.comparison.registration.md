@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.comparison.registration
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/comparison/registration.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/comparison/registration.py)
 
 Deterministic per-image registration of observed slot rows against the slots definition (FEAT-574).
 
@@ -8,7 +8,7 @@ Pure functions: no I/O, no LLM. Same input, identical output.
 
 ## Alias `FacingDefinition`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.definition.FacingDefinition`](ref:parrot_pipelines.planogram.comparison.definition).
+Re-exported from [`parrot_pipelines.planogram.comparison.definition.FacingDefinition`](API-Reference-parrot_pipelines.planogram.comparison.definition).
 
 ## Attribute `GAP_END_DEFINITION`
 
@@ -18,7 +18,7 @@ Re-exported from [`parrot_pipelines.planogram.comparison.definition.FacingDefini
 
 ## Alias `Identification`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.Identification`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.Identification`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Class `ImageRegistration`
 
@@ -51,15 +51,15 @@ Fields:
 
 ## Alias `ShelfDefinition`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.definition.ShelfDefinition`](ref:parrot_pipelines.planogram.comparison.definition).
+Re-exported from [`parrot_pipelines.planogram.comparison.definition.ShelfDefinition`](API-Reference-parrot_pipelines.planogram.comparison.definition).
 
 ## Alias `Slot`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.Slot`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.Slot`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `SlotsDefinition`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.definition.SlotsDefinition`](ref:parrot_pipelines.planogram.comparison.definition).
+Re-exported from [`parrot_pipelines.planogram.comparison.definition.SlotsDefinition`](API-Reference-parrot_pipelines.planogram.comparison.definition).
 
 ## Attribute `logger`
 

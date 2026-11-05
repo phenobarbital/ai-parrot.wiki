@@ -1,6 +1,6 @@
 # parrot.integrations.matrix.appservice
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/matrix/appservice.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/matrix/appservice.py)
 
 Matrix Application Service for AI-Parrot.
 
@@ -327,8 +327,8 @@ wrapped in an adapter that drops ``room_id``/``sender``.
 
 ## Alias `MatrixAppServiceConfig`
 
-Re-exported from [`parrot.integrations.matrix.models.MatrixAppServiceConfig`](ref:parrot.integrations.matrix.models).
+Re-exported from [`parrot.integrations.matrix.models.MatrixAppServiceConfig`](API-Reference-parrot.integrations.matrix.models).
 
 ## Alias `ParrotEventType`
 
-Re-exported from [`parrot.integrations.matrix.events.ParrotEventType`](ref:parrot.integrations.matrix.events).
+Re-exported from [`parrot.integrations.matrix.events.ParrotEventType`](API-Reference-parrot.integrations.matrix.events).

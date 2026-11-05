@@ -1,40 +1,40 @@
 # parrot.integrations.matrix.roost.carrier
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/matrix/roost/carrier.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/matrix/roost/carrier.py)
 
 Matrix carrier for Roost (FEAT-747 M12). One carrier among four; body is mandatory.
 
 ## Alias `AgentAddress`
 
-Re-exported from [`parrot.roost.messages.AgentAddress`](ref:parrot.roost.messages).
+Re-exported from [`parrot.roost.messages.AgentAddress`](API-Reference-parrot.roost.messages).
 
 ## Alias `Carrier`
 
-Re-exported from [`parrot.roost.carriers.base.Carrier`](ref:parrot.roost.carriers.base).
+Re-exported from [`parrot.roost.carriers.base.Carrier`](API-Reference-parrot.roost.carriers.base).
 
 ## Alias `CarrierClosed`
 
-Re-exported from [`parrot.roost.carriers.base.CarrierClosed`](ref:parrot.roost.carriers.base).
+Re-exported from [`parrot.roost.carriers.base.CarrierClosed`](API-Reference-parrot.roost.carriers.base).
 
 ## Alias `CarrierKind`
 
-Re-exported from [`parrot.roost.performatives.CarrierKind`](ref:parrot.roost.performatives).
+Re-exported from [`parrot.roost.performatives.CarrierKind`](API-Reference-parrot.roost.performatives).
 
 ## Alias `FailureInfo`
 
-Re-exported from [`parrot.roost.messages.FailureInfo`](ref:parrot.roost.messages).
+Re-exported from [`parrot.roost.messages.FailureInfo`](API-Reference-parrot.roost.messages).
 
 ## Alias `Inbound`
 
-Re-exported from [`parrot.roost.carriers.base.Inbound`](ref:parrot.roost.carriers.base).
+Re-exported from [`parrot.roost.carriers.base.Inbound`](API-Reference-parrot.roost.carriers.base).
 
 ## Alias `InteractionProtocol`
 
-Re-exported from [`parrot.roost.performatives.InteractionProtocol`](ref:parrot.roost.performatives).
+Re-exported from [`parrot.roost.performatives.InteractionProtocol`](API-Reference-parrot.roost.performatives).
 
 ## Alias `LocalEnvelope`
 
-Re-exported from [`parrot.roost.messages.LocalEnvelope`](ref:parrot.roost.messages).
+Re-exported from [`parrot.roost.messages.LocalEnvelope`](API-Reference-parrot.roost.messages).
 
 ## Class `MatrixCarrier`
 
@@ -126,26 +126,26 @@ Returns: `RoostMessage`
 
 ## Alias `MatrixClientWrapper`
 
-Re-exported from [`parrot.integrations.matrix.client.MatrixClientWrapper`](ref:parrot.integrations.matrix.client).
+Re-exported from [`parrot.integrations.matrix.client.MatrixClientWrapper`](API-Reference-parrot.integrations.matrix.client).
 
 ## Alias `ParrotEventType`
 
-Re-exported from [`parrot.integrations.matrix.events.ParrotEventType`](ref:parrot.integrations.matrix.events).
+Re-exported from [`parrot.integrations.matrix.events.ParrotEventType`](API-Reference-parrot.integrations.matrix.events).
 
 ## Alias `Performative`
 
-Re-exported from [`parrot.roost.performatives.Performative`](ref:parrot.roost.performatives).
+Re-exported from [`parrot.roost.performatives.Performative`](API-Reference-parrot.roost.performatives).
 
 ## Alias `RoostEventContent`
 
-Re-exported from [`parrot.integrations.matrix.events.RoostEventContent`](ref:parrot.integrations.matrix.events).
+Re-exported from [`parrot.integrations.matrix.events.RoostEventContent`](API-Reference-parrot.integrations.matrix.events).
 
 ## Alias `RoostMessage`
 
-Re-exported from [`parrot.roost.messages.RoostMessage`](ref:parrot.roost.messages).
+Re-exported from [`parrot.roost.messages.RoostMessage`](API-Reference-parrot.roost.messages).
 
 ## Alias `TraceContext`
 
-Re-exported from [`parrot.core.events.lifecycle.TraceContext`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.TraceContext`](API-Reference-parrot.core.events.lifecycle).
 
 ## Attribute `logger`

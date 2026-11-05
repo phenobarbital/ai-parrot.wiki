@@ -1,16 +1,16 @@
 # parrot.interfaces.hierarchy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interfaces/hierarchy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/hierarchy.py)
 
 Utilities for managing the employee hierarchy stored in ArangoDB.
 
 ## Alias `CacheMixin`
 
-Re-exported from [`parrot.memory.cache.CacheMixin`](ref:parrot.memory.cache).
+Re-exported from [`parrot.memory.cache.CacheMixin`](API-Reference-parrot.memory.cache).
 
 ## Alias `EMPLOYEES_TABLE`
 
-Re-exported from [`parrot.conf.EMPLOYEES_TABLE`](ref:parrot.conf).
+Re-exported from [`parrot.conf.EMPLOYEES_TABLE`](API-Reference-parrot.conf).
 
 ## Class `Employee`
 
@@ -371,12 +371,12 @@ Returns: `Dict[str, Any]` — Dict with chain details
 
 ## Alias `cached_query`
 
-Re-exported from [`parrot.memory.cache.cached_query`](ref:parrot.memory.cache).
+Re-exported from [`parrot.memory.cache.cached_query`](API-Reference-parrot.memory.cache).
 
 ## Alias `default_dsn`
 
-Re-exported from [`parrot.conf.default_dsn`](ref:parrot.conf).
+Re-exported from [`parrot.conf.default_dsn`](API-Reference-parrot.conf).
 
 ## Alias `lazy_import`
 
-Re-exported from [`parrot._imports.lazy_import`](ref:parrot._imports).
+Re-exported from [`parrot._imports.lazy_import`](API-Reference-parrot._imports).

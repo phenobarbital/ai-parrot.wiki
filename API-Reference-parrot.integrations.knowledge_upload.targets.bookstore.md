@@ -1,6 +1,6 @@
 # parrot.integrations.knowledge_upload.targets.bookstore
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/knowledge_upload/targets/bookstore.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/knowledge_upload/targets/bookstore.py)
 
 Bookstore ingest target (``/ingest_book``).
 
@@ -43,24 +43,24 @@ Returns: `UploadOutcome`
 
 ## Alias `BookstoreTargetConfig`
 
-Re-exported from [`parrot.integrations.knowledge_upload.models.BookstoreTargetConfig`](ref:parrot.integrations.knowledge_upload.models).
+Re-exported from [`parrot.integrations.knowledge_upload.models.BookstoreTargetConfig`](API-Reference-parrot.integrations.knowledge_upload.models).
 
 ## Alias `IngestTarget`
 
-Re-exported from [`parrot.integrations.knowledge_upload.targets.base.IngestTarget`](ref:parrot.integrations.knowledge_upload.targets.base).
+Re-exported from [`parrot.integrations.knowledge_upload.targets.base.IngestTarget`](API-Reference-parrot.integrations.knowledge_upload.targets.base).
 
 ## Alias `UploadOutcome`
 
-Re-exported from [`parrot.integrations.knowledge_upload.models.UploadOutcome`](ref:parrot.integrations.knowledge_upload.models).
+Re-exported from [`parrot.integrations.knowledge_upload.models.UploadOutcome`](API-Reference-parrot.integrations.knowledge_upload.models).
 
 ## Alias `UploadRequest`
 
-Re-exported from [`parrot.integrations.knowledge_upload.models.UploadRequest`](ref:parrot.integrations.knowledge_upload.models).
+Re-exported from [`parrot.integrations.knowledge_upload.models.UploadRequest`](API-Reference-parrot.integrations.knowledge_upload.models).
 
 ## Alias `UploadStatus`
 
-Re-exported from [`parrot.integrations.knowledge_upload.models.UploadStatus`](ref:parrot.integrations.knowledge_upload.models).
+Re-exported from [`parrot.integrations.knowledge_upload.models.UploadStatus`](API-Reference-parrot.integrations.knowledge_upload.models).
 
 ## Alias `UploadTargetKind`
 
-Re-exported from [`parrot.integrations.knowledge_upload.models.UploadTargetKind`](ref:parrot.integrations.knowledge_upload.models).
+Re-exported from [`parrot.integrations.knowledge_upload.models.UploadTargetKind`](API-Reference-parrot.integrations.knowledge_upload.models).

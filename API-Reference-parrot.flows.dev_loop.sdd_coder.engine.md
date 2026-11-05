@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.engine
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/engine.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/engine.py)
 
 SddCoderEngine — stateless-by-design orchestration kernel (FEAT-549, spec §3 M4).
 
@@ -15,15 +15,15 @@ and filled in by TASK-3121 — the signatures below are final.
 
 ## Alias `AttemptContext`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.AttemptContext`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.AttemptContext`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Alias `AttemptRecord`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.AttemptRecord`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.AttemptRecord`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `AttemptTelemetry`
 
-Re-exported from [`parrot.flows.dev_loop.models.telemetry.AttemptTelemetry`](ref:parrot.flows.dev_loop.models.telemetry).
+Re-exported from [`parrot.flows.dev_loop.models.telemetry.AttemptTelemetry`](API-Reference-parrot.flows.dev_loop.models.telemetry).
 
 ## Class `AttemptTelemetryCollector`
 
@@ -100,35 +100,35 @@ Type: `float`
 
 ## Alias `BackgroundBudgetExceededError`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.background.BackgroundBudgetExceededError`](ref:parrot.flows.dev_loop.sdd_coder.background).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.background.BackgroundBudgetExceededError`](API-Reference-parrot.flows.dev_loop.sdd_coder.background).
 
 ## Alias `BackgroundConflictError`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.background.BackgroundConflictError`](ref:parrot.flows.dev_loop.sdd_coder.background).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.background.BackgroundConflictError`](API-Reference-parrot.flows.dev_loop.sdd_coder.background).
 
 ## Alias `BackgroundNotFoundError`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.background.BackgroundNotFoundError`](ref:parrot.flows.dev_loop.sdd_coder.background).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.background.BackgroundNotFoundError`](API-Reference-parrot.flows.dev_loop.sdd_coder.background).
 
 ## Alias `BackgroundRegistration`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.BackgroundRegistration`](ref:parrot.flows.dev_loop.sdd_coder.optimization_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.BackgroundRegistration`](API-Reference-parrot.flows.dev_loop.sdd_coder.optimization_models).
 
 ## Alias `BackgroundRegistry`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.background.BackgroundRegistry`](ref:parrot.flows.dev_loop.sdd_coder.background).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.background.BackgroundRegistry`](API-Reference-parrot.flows.dev_loop.sdd_coder.background).
 
 ## Alias `BackgroundStatus`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.BackgroundStatus`](ref:parrot.flows.dev_loop.sdd_coder.optimization_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.BackgroundStatus`](API-Reference-parrot.flows.dev_loop.sdd_coder.optimization_models).
 
 ## Alias `ChunkAssigner`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.roster.ChunkAssigner`](ref:parrot.flows.dev_loop.sdd_coder.roster).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.roster.ChunkAssigner`](API-Reference-parrot.flows.dev_loop.sdd_coder.roster).
 
 ## Alias `CleanupReport`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CleanupReport`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CleanupReport`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Class `CoderFailure`
 
@@ -142,115 +142,115 @@ Domain failure; `code` ∈ ERROR_CODES (toolkit maps it to CoderResult.error).
 
 ## Alias `CoderFeedback`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.coder_feedback.CoderFeedback`](ref:parrot.knowledge.wiki.ledger.coder_feedback).
+Re-exported from [`parrot.knowledge.wiki.ledger.coder_feedback.CoderFeedback`](API-Reference-parrot.knowledge.wiki.ledger.coder_feedback).
 
 ## Alias `CoderFeedbackReceipt`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.coder_feedback.CoderFeedbackReceipt`](ref:parrot.knowledge.wiki.ledger.coder_feedback).
+Re-exported from [`parrot.knowledge.wiki.ledger.coder_feedback.CoderFeedbackReceipt`](API-Reference-parrot.knowledge.wiki.ledger.coder_feedback).
 
 ## Alias `CoderFeedbackStore`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.coder_feedback.CoderFeedbackStore`](ref:parrot.knowledge.wiki.ledger.coder_feedback).
+Re-exported from [`parrot.knowledge.wiki.ledger.coder_feedback.CoderFeedbackStore`](API-Reference-parrot.knowledge.wiki.ledger.coder_feedback).
 
 ## Alias `CoderJob`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderJob`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderJob`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `CoderPlan`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderPlan`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderPlan`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `CoderReview`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.coder_reviews.CoderReview`](ref:parrot.knowledge.wiki.ledger.coder_reviews).
+Re-exported from [`parrot.knowledge.wiki.ledger.coder_reviews.CoderReview`](API-Reference-parrot.knowledge.wiki.ledger.coder_reviews).
 
 ## Alias `CoderReviewMeasurement`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.coder_reviews.CoderReviewMeasurement`](ref:parrot.knowledge.wiki.ledger.coder_reviews).
+Re-exported from [`parrot.knowledge.wiki.ledger.coder_reviews.CoderReviewMeasurement`](API-Reference-parrot.knowledge.wiki.ledger.coder_reviews).
 
 ## Alias `CoderReviewReport`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.coder_reviews.CoderReviewReport`](ref:parrot.knowledge.wiki.ledger.coder_reviews).
+Re-exported from [`parrot.knowledge.wiki.ledger.coder_reviews.CoderReviewReport`](API-Reference-parrot.knowledge.wiki.ledger.coder_reviews).
 
 ## Alias `CoderReviewStore`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.coder_reviews.CoderReviewStore`](ref:parrot.knowledge.wiki.ledger.coder_reviews).
+Re-exported from [`parrot.knowledge.wiki.ledger.coder_reviews.CoderReviewStore`](API-Reference-parrot.knowledge.wiki.ledger.coder_reviews).
 
 ## Alias `CoderSuspensionStore`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.coder_suspensions.CoderSuspensionStore`](ref:parrot.knowledge.wiki.ledger.coder_suspensions).
+Re-exported from [`parrot.knowledge.wiki.ledger.coder_suspensions.CoderSuspensionStore`](API-Reference-parrot.knowledge.wiki.ledger.coder_suspensions).
 
 ## Alias `CoderTelemetrySink`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.telemetry.CoderTelemetrySink`](ref:parrot.flows.dev_loop.sdd_coder.telemetry).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.telemetry.CoderTelemetrySink`](API-Reference-parrot.flows.dev_loop.sdd_coder.telemetry).
 
 ## Alias `ComplexityAssessment`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.ComplexityAssessment`](ref:parrot.flows.dev_loop.sdd_coder.complexity_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.ComplexityAssessment`](API-Reference-parrot.flows.dev_loop.sdd_coder.complexity_models).
 
 ## Alias `ComplexityBlock`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.ComplexityBlock`](ref:parrot.flows.dev_loop.sdd_coder.complexity_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.ComplexityBlock`](API-Reference-parrot.flows.dev_loop.sdd_coder.complexity_models).
 
 ## Alias `ComplexityContractError`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity.ComplexityContractError`](ref:parrot.flows.dev_loop.sdd_coder.complexity).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity.ComplexityContractError`](API-Reference-parrot.flows.dev_loop.sdd_coder.complexity).
 
 ## Alias `DEFAULT_LLM_TURNS_PER_FILE`
 
-Re-exported from [`parrot.flows.dev_loop.agent_builder.DEFAULT_LLM_TURNS_PER_FILE`](ref:parrot.flows.dev_loop.agent_builder).
+Re-exported from [`parrot.flows.dev_loop.agent_builder.DEFAULT_LLM_TURNS_PER_FILE`](API-Reference-parrot.flows.dev_loop.agent_builder).
 
 ## Alias `DevAgentSpec`
 
-Re-exported from [`parrot.flows.dev_loop.models.DevAgentSpec`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.DevAgentSpec`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Alias `DevelopmentOutput`
 
-Re-exported from [`parrot.flows.dev_loop.models.DevelopmentOutput`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.DevelopmentOutput`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Alias `DispatchCompleted`
 
-Re-exported from [`parrot.flows.dev_loop.session_state.DispatchCompleted`](ref:parrot.flows.dev_loop.session_state).
+Re-exported from [`parrot.flows.dev_loop.session_state.DispatchCompleted`](API-Reference-parrot.flows.dev_loop.session_state).
 
 ## Alias `DispatchLabels`
 
-Re-exported from [`parrot.flows.dev_loop.models.DispatchLabels`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.DispatchLabels`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Alias `ENV_LLM_TURNS_PER_FILE`
 
-Re-exported from [`parrot.flows.dev_loop.agent_builder.ENV_LLM_TURNS_PER_FILE`](ref:parrot.flows.dev_loop.agent_builder).
+Re-exported from [`parrot.flows.dev_loop.agent_builder.ENV_LLM_TURNS_PER_FILE`](API-Reference-parrot.flows.dev_loop.agent_builder).
 
 ## Alias `EventRegistry`
 
-Re-exported from [`parrot.core.events.lifecycle.EventRegistry`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.EventRegistry`](API-Reference-parrot.core.events.lifecycle).
 
 ## Alias `EvidenceConflictError`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.evidence.EvidenceConflictError`](ref:parrot.flows.dev_loop.sdd_coder.evidence).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.evidence.EvidenceConflictError`](API-Reference-parrot.flows.dev_loop.sdd_coder.evidence).
 
 ## Alias `EvidenceCorruptionError`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.evidence.EvidenceCorruptionError`](ref:parrot.flows.dev_loop.sdd_coder.evidence).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.evidence.EvidenceCorruptionError`](API-Reference-parrot.flows.dev_loop.sdd_coder.evidence).
 
 ## Alias `EvidenceRef`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.EvidenceRef`](ref:parrot.flows.dev_loop.sdd_coder.optimization_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.EvidenceRef`](API-Reference-parrot.flows.dev_loop.sdd_coder.optimization_models).
 
 ## Alias `ExecutionEvidenceStore`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.evidence.ExecutionEvidenceStore`](ref:parrot.flows.dev_loop.sdd_coder.evidence).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.evidence.ExecutionEvidenceStore`](API-Reference-parrot.flows.dev_loop.sdd_coder.evidence).
 
 ## Alias `ExecutionPool`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.pool.ExecutionPool`](ref:parrot.flows.dev_loop.sdd_coder.pool).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.pool.ExecutionPool`](API-Reference-parrot.flows.dev_loop.sdd_coder.pool).
 
 ## Alias `ExecutionPoolView`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.ExecutionPoolView`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.ExecutionPoolView`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `ExecutionSnapshot`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.ExecutionSnapshot`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.ExecutionSnapshot`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Attribute `GIT_TIMEOUT_S`
 
@@ -258,7 +258,7 @@ Type: `float`
 
 ## Alias `JobTable`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.jobs.JobTable`](ref:parrot.flows.dev_loop.sdd_coder.jobs).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.jobs.JobTable`](API-Reference-parrot.flows.dev_loop.sdd_coder.jobs).
 
 ## Attribute `MERGE_LOCK_TIMEOUT_S`
 
@@ -266,47 +266,47 @@ Type: `float`
 
 ## Alias `ModelKey`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.coder_suspensions.ModelKey`](ref:parrot.knowledge.wiki.ledger.coder_suspensions).
+Re-exported from [`parrot.knowledge.wiki.ledger.coder_suspensions.ModelKey`](API-Reference-parrot.knowledge.wiki.ledger.coder_suspensions).
 
 ## Alias `NativeObservation`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.NativeObservation`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.NativeObservation`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `NativePrep`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.NativePrep`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.NativePrep`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `OrphanBranch`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.OrphanBranch`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.OrphanBranch`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `OutcomeRow`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.telemetry.OutcomeRow`](ref:parrot.flows.dev_loop.sdd_coder.telemetry).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.telemetry.OutcomeRow`](API-Reference-parrot.flows.dev_loop.sdd_coder.telemetry).
 
 ## Alias `PlannedTask`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.PlannedTask`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.PlannedTask`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `ResearchOutput`
 
-Re-exported from [`parrot.flows.dev_loop.models.ResearchOutput`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.ResearchOutput`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Alias `RosterConfig`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.RosterConfig`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.RosterConfig`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `RosterProbe`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.roster.RosterProbe`](ref:parrot.flows.dev_loop.sdd_coder.roster).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.roster.RosterProbe`](API-Reference-parrot.flows.dev_loop.sdd_coder.roster).
 
 ## Alias `RosterSeat`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.RosterSeat`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.RosterSeat`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `SPEC_USAGE_SUBDIR`
 
-Re-exported from [`parrot.observability.recorders.spec_usage.SPEC_USAGE_SUBDIR`](ref:parrot.observability.recorders.spec_usage).
+Re-exported from [`parrot.observability.recorders.spec_usage.SPEC_USAGE_SUBDIR`](API-Reference-parrot.observability.recorders.spec_usage).
 
 ## Class `SddCoderEngine`
 
@@ -811,196 +811,196 @@ Returns: `CoderJob`
 
 ## Alias `SeatBusyError`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.pool.SeatBusyError`](ref:parrot.flows.dev_loop.sdd_coder.pool).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.pool.SeatBusyError`](API-Reference-parrot.flows.dev_loop.sdd_coder.pool).
 
 ## Alias `SeatProbeResult`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.SeatProbeResult`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.SeatProbeResult`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `SpecUsageRecorder`
 
-Re-exported from [`parrot.observability.recorders.spec_usage.SpecUsageRecorder`](ref:parrot.observability.recorders.spec_usage).
+Re-exported from [`parrot.observability.recorders.spec_usage.SpecUsageRecorder`](API-Reference-parrot.observability.recorders.spec_usage).
 
 ## Alias `SubWorktreeManager`
 
-Re-exported from [`parrot.flows.dev_loop.worktree_manager.SubWorktreeManager`](ref:parrot.flows.dev_loop.worktree_manager).
+Re-exported from [`parrot.flows.dev_loop.worktree_manager.SubWorktreeManager`](API-Reference-parrot.flows.dev_loop.worktree_manager).
 
 ## Alias `SubWorktreeMergeError`
 
-Re-exported from [`parrot.flows.dev_loop.worktree_manager.SubWorktreeMergeError`](ref:parrot.flows.dev_loop.worktree_manager).
+Re-exported from [`parrot.flows.dev_loop.worktree_manager.SubWorktreeMergeError`](API-Reference-parrot.flows.dev_loop.worktree_manager).
 
 ## Alias `SuspensionReason`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.coder_suspensions.SuspensionReason`](ref:parrot.knowledge.wiki.ledger.coder_suspensions).
+Re-exported from [`parrot.knowledge.wiki.ledger.coder_suspensions.SuspensionReason`](API-Reference-parrot.knowledge.wiki.ledger.coder_suspensions).
 
 ## Alias `SuspensionReceipt`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.coder_suspensions.SuspensionReceipt`](ref:parrot.knowledge.wiki.ledger.coder_suspensions).
+Re-exported from [`parrot.knowledge.wiki.ledger.coder_suspensions.SuspensionReceipt`](API-Reference-parrot.knowledge.wiki.ledger.coder_suspensions).
 
 ## Alias `SuspensionRecord`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.coder_suspensions.SuspensionRecord`](ref:parrot.knowledge.wiki.ledger.coder_suspensions).
+Re-exported from [`parrot.knowledge.wiki.ledger.coder_suspensions.SuspensionRecord`](API-Reference-parrot.knowledge.wiki.ledger.coder_suspensions).
 
 ## Alias `TaskResult`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.TaskResult`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.TaskResult`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `TaskScheduler`
 
-Re-exported from [`parrot.flows.dev_loop.task_scheduler.TaskScheduler`](ref:parrot.flows.dev_loop.task_scheduler).
+Re-exported from [`parrot.flows.dev_loop.task_scheduler.TaskScheduler`](API-Reference-parrot.flows.dev_loop.task_scheduler).
 
 ## Alias `TaskScopedBrief`
 
-Re-exported from [`parrot.flows.dev_loop.models.TaskScopedBrief`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.TaskScopedBrief`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Alias `UsageAttribution`
 
-Re-exported from [`parrot.observability.attribution.UsageAttribution`](ref:parrot.observability.attribution).
+Re-exported from [`parrot.observability.attribution.UsageAttribution`](API-Reference-parrot.observability.attribution).
 
 ## Alias `UsageRecordingSubscriber`
 
-Re-exported from [`parrot.observability.recorders.subscriber.UsageRecordingSubscriber`](ref:parrot.observability.recorders.subscriber).
+Re-exported from [`parrot.observability.recorders.subscriber.UsageRecordingSubscriber`](API-Reference-parrot.observability.recorders.subscriber).
 
 ## Alias `VERDICT_SCHEMA`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.verdict.VERDICT_SCHEMA`](ref:parrot.flows.dev_loop.test_scope.verdict).
+Re-exported from [`parrot.flows.dev_loop.test_scope.verdict.VERDICT_SCHEMA`](API-Reference-parrot.flows.dev_loop.test_scope.verdict).
 
 ## Alias `ValidationSupervisor`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.background.ValidationSupervisor`](ref:parrot.flows.dev_loop.sdd_coder.background).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.background.ValidationSupervisor`](API-Reference-parrot.flows.dev_loop.sdd_coder.background).
 
 ## Alias `ValidationVerdict`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.ValidationVerdict`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.ValidationVerdict`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Alias `ValidationVerdictModel`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.ValidationVerdictModel`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.ValidationVerdictModel`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `WorkflowEvent`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.WorkflowEvent`](ref:parrot.flows.dev_loop.sdd_coder.optimization_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.WorkflowEvent`](API-Reference-parrot.flows.dev_loop.sdd_coder.optimization_models).
 
 ## Alias `apply_effort_to_profile`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.effort.apply_effort_to_profile`](ref:parrot.flows.dev_loop.sdd_coder.effort).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.effort.apply_effort_to_profile`](API-Reference-parrot.flows.dev_loop.sdd_coder.effort).
 
 ## Alias `available_seats`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.roster.available_seats`](ref:parrot.flows.dev_loop.sdd_coder.roster).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.roster.available_seats`](API-Reference-parrot.flows.dev_loop.sdd_coder.roster).
 
 ## Alias `build_attempt_row`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.telemetry.build_attempt_row`](ref:parrot.flows.dev_loop.sdd_coder.telemetry).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.telemetry.build_attempt_row`](API-Reference-parrot.flows.dev_loop.sdd_coder.telemetry).
 
 ## Alias `build_dispatcher`
 
-Re-exported from [`parrot.flows.dev_loop.agent_builder.build_dispatcher`](ref:parrot.flows.dev_loop.agent_builder).
+Re-exported from [`parrot.flows.dev_loop.agent_builder.build_dispatcher`](API-Reference-parrot.flows.dev_loop.agent_builder).
 
 ## Alias `check_banned_imports`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.check_banned_imports`](ref:parrot.flows.dev_loop.sdd_coder.fidelity).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.check_banned_imports`](API-Reference-parrot.flows.dev_loop.sdd_coder.fidelity).
 
 ## Alias `check_fidelity`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.check_fidelity`](ref:parrot.flows.dev_loop.sdd_coder.fidelity).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.check_fidelity`](API-Reference-parrot.flows.dev_loop.sdd_coder.fidelity).
 
 ## Alias `collect_complexity`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_collectors.collect_complexity`](ref:parrot.flows.dev_loop.sdd_coder.complexity_collectors).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_collectors.collect_complexity`](API-Reference-parrot.flows.dev_loop.sdd_coder.complexity_collectors).
 
 ## Alias `conf`
 
-Re-exported from [`parrot.conf`](ref:parrot).
+Re-exported from [`parrot.conf`](API-Reference-parrot).
 
 ## Alias `effective_key`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.pool.effective_key`](ref:parrot.flows.dev_loop.sdd_coder.pool).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.pool.effective_key`](API-Reference-parrot.flows.dev_loop.sdd_coder.pool).
 
 ## Alias `eligible_seats`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.roster.eligible_seats`](ref:parrot.flows.dev_loop.sdd_coder.roster).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.roster.eligible_seats`](API-Reference-parrot.flows.dev_loop.sdd_coder.roster).
 
 ## Alias `estimate_tokens`
 
-Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `evaluate_complexity`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity.evaluate_complexity`](ref:parrot.flows.dev_loop.sdd_coder.complexity).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity.evaluate_complexity`](API-Reference-parrot.flows.dev_loop.sdd_coder.complexity).
 
 ## Alias `get_global_registry`
 
-Re-exported from [`parrot.core.events.lifecycle.get_global_registry`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.get_global_registry`](API-Reference-parrot.core.events.lifecycle).
 
 ## Alias `git_env`
 
-Re-exported from [`parrot.flows.dev_loop.procs.git_env`](ref:parrot.flows.dev_loop.procs).
+Re-exported from [`parrot.flows.dev_loop.procs.git_env`](API-Reference-parrot.flows.dev_loop.procs).
 
 ## Alias `is_protected_sdd_path`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.is_protected_sdd_path`](ref:parrot.flows.dev_loop.sdd_coder.fidelity).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.is_protected_sdd_path`](API-Reference-parrot.flows.dev_loop.sdd_coder.fidelity).
 
 ## Alias `iter_index_files`
 
-Re-exported from [`parrot.flows.dev_loop.task_scheduler.iter_index_files`](ref:parrot.flows.dev_loop.task_scheduler).
+Re-exported from [`parrot.flows.dev_loop.task_scheduler.iter_index_files`](API-Reference-parrot.flows.dev_loop.task_scheduler).
 
 ## Alias `load_registry`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.runners.registry.load_registry`](ref:parrot.flows.dev_loop.test_scope.runners.registry).
+Re-exported from [`parrot.flows.dev_loop.test_scope.runners.registry.load_registry`](API-Reference-parrot.flows.dev_loop.test_scope.runners.registry).
 
 ## Alias `parse_task_files`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.parse_task_files`](ref:parrot.flows.dev_loop.sdd_coder.fidelity).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.parse_task_files`](API-Reference-parrot.flows.dev_loop.sdd_coder.fidelity).
 
 ## Alias `read_spec_usage`
 
-Re-exported from [`parrot.observability.recorders.spec_usage.read_spec_usage`](ref:parrot.observability.recorders.spec_usage).
+Re-exported from [`parrot.observability.recorders.spec_usage.read_spec_usage`](API-Reference-parrot.observability.recorders.spec_usage).
 
 ## Alias `render_for_prompt`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.verdict.render_for_prompt`](ref:parrot.flows.dev_loop.test_scope.verdict).
+Re-exported from [`parrot.flows.dev_loop.test_scope.verdict.render_for_prompt`](API-Reference-parrot.flows.dev_loop.test_scope.verdict).
 
 ## Alias `resolve_durable_root`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.telemetry.resolve_durable_root`](ref:parrot.flows.dev_loop.sdd_coder.telemetry).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.telemetry.resolve_durable_root`](API-Reference-parrot.flows.dev_loop.sdd_coder.telemetry).
 
 ## Alias `resolve_native_effort`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.effort.resolve_native_effort`](ref:parrot.flows.dev_loop.sdd_coder.effort).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.effort.resolve_native_effort`](API-Reference-parrot.flows.dev_loop.sdd_coder.effort).
 
 ## Alias `resolve_seat_effort_with_source`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.effort.resolve_seat_effort_with_source`](ref:parrot.flows.dev_loop.sdd_coder.effort).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.effort.resolve_seat_effort_with_source`](API-Reference-parrot.flows.dev_loop.sdd_coder.effort).
 
 ## Alias `roster_fingerprint`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.pool.roster_fingerprint`](ref:parrot.flows.dev_loop.sdd_coder.pool).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.pool.roster_fingerprint`](API-Reference-parrot.flows.dev_loop.sdd_coder.pool).
 
 ## Alias `run_bounded`
 
-Re-exported from [`parrot.flows.dev_loop.procs.run_bounded`](ref:parrot.flows.dev_loop.procs).
+Re-exported from [`parrot.flows.dev_loop.procs.run_bounded`](API-Reference-parrot.flows.dev_loop.procs).
 
 ## Alias `run_lint_pass`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.lint.run_lint_pass`](ref:parrot.flows.dev_loop.sdd_coder.lint).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.lint.run_lint_pass`](API-Reference-parrot.flows.dev_loop.sdd_coder.lint).
 
 ## Alias `scaled_max_turns`
 
-Re-exported from [`parrot.flows.dev_loop.agent_builder.scaled_max_turns`](ref:parrot.flows.dev_loop.agent_builder).
+Re-exported from [`parrot.flows.dev_loop.agent_builder.scaled_max_turns`](API-Reference-parrot.flows.dev_loop.agent_builder).
 
 ## Alias `usage_attribution`
 
-Re-exported from [`parrot.observability.context.usage_attribution`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.usage_attribution`](API-Reference-parrot.observability.context).
 
 ## Alias `validate_complexity_snapshot`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_collectors.validate_complexity_snapshot`](ref:parrot.flows.dev_loop.sdd_coder.complexity_collectors).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_collectors.validate_complexity_snapshot`](API-Reference-parrot.flows.dev_loop.sdd_coder.complexity_collectors).
 
 ## Alias `verdict_to_json`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.verdict.verdict_to_json`](ref:parrot.flows.dev_loop.test_scope.verdict).
+Re-exported from [`parrot.flows.dev_loop.test_scope.verdict.verdict_to_json`](API-Reference-parrot.flows.dev_loop.test_scope.verdict).
 
 ## Alias `write_attempt_context`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.context.write_attempt_context`](ref:parrot.flows.dev_loop.test_scope.context).
+Re-exported from [`parrot.flows.dev_loop.test_scope.context.write_attempt_context`](API-Reference-parrot.flows.dev_loop.test_scope.context).

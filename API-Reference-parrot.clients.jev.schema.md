@@ -1,6 +1,6 @@
 # parrot.clients.jev.schema
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-jev/src/parrot/clients/jev/schema.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-jev/src/parrot/clients/jev/schema.py)
 
 Translate Pydantic output types into System One questions, and answers back.
 
@@ -40,45 +40,45 @@ Example::
 
 ## Alias `Choice`
 
-Re-exported from [`parrot.clients.jev.models.Choice`](ref:parrot.clients.jev.models).
+Re-exported from [`parrot.clients.jev.models.Choice`](API-Reference-parrot.clients.jev.models).
 
 ## Alias `ChoiceAnswer`
 
-Re-exported from [`parrot.clients.jev.models.ChoiceAnswer`](ref:parrot.clients.jev.models).
+Re-exported from [`parrot.clients.jev.models.ChoiceAnswer`](API-Reference-parrot.clients.jev.models).
 
 ## Alias `JevSchemaError`
 
-Re-exported from [`parrot.clients.jev.exceptions.JevSchemaError`](ref:parrot.clients.jev.exceptions).
+Re-exported from [`parrot.clients.jev.exceptions.JevSchemaError`](API-Reference-parrot.clients.jev.exceptions).
 
 ## Alias `Noul`
 
-Re-exported from [`parrot.clients.jev.models.Noul`](ref:parrot.clients.jev.models).
+Re-exported from [`parrot.clients.jev.models.Noul`](API-Reference-parrot.clients.jev.models).
 
 ## Alias `NoulAnswer`
 
-Re-exported from [`parrot.clients.jev.models.NoulAnswer`](ref:parrot.clients.jev.models).
+Re-exported from [`parrot.clients.jev.models.NoulAnswer`](API-Reference-parrot.clients.jev.models).
 
 ## Alias `NoulCriteria`
 
-Re-exported from [`parrot.clients.jev.models.NoulCriteria`](ref:parrot.clients.jev.models).
+Re-exported from [`parrot.clients.jev.models.NoulCriteria`](API-Reference-parrot.clients.jev.models).
 
 ## Attribute `QUESTION_EXTRA_KEY`
 
 ## Alias `Question`
 
-Re-exported from [`parrot.clients.jev.models.Question`](ref:parrot.clients.jev.models).
+Re-exported from [`parrot.clients.jev.models.Question`](API-Reference-parrot.clients.jev.models).
 
 ## Alias `Score`
 
-Re-exported from [`parrot.clients.jev.models.Score`](ref:parrot.clients.jev.models).
+Re-exported from [`parrot.clients.jev.models.Score`](API-Reference-parrot.clients.jev.models).
 
 ## Alias `ScoreAnswer`
 
-Re-exported from [`parrot.clients.jev.models.ScoreAnswer`](ref:parrot.clients.jev.models).
+Re-exported from [`parrot.clients.jev.models.ScoreAnswer`](API-Reference-parrot.clients.jev.models).
 
 ## Alias `SystemOneResponse`
 
-Re-exported from [`parrot.clients.jev.models.SystemOneResponse`](ref:parrot.clients.jev.models).
+Re-exported from [`parrot.clients.jev.models.SystemOneResponse`](API-Reference-parrot.clients.jev.models).
 
 ## Function `answers_to_type`
 
@@ -101,7 +101,7 @@ does not match the field's primitive, or validation fails.
 
 ## Alias `parse_question`
 
-Re-exported from [`parrot.clients.jev.models.parse_question`](ref:parrot.clients.jev.models).
+Re-exported from [`parrot.clients.jev.models.parse_question`](API-Reference-parrot.clients.jev.models).
 
 ## Function `question_for_field`
 

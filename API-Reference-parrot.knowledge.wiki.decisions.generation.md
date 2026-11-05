@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.decisions.generation
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/generation.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/generation.py)
 
 Bounded candidate generation (FEAT-578 Module 5).
 
@@ -11,59 +11,59 @@ it cannot invent a path, a status, an actor or a timestamp, because
 
 ## Alias `ADR_EVIDENCE_CHANGED`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_EVIDENCE_CHANGED`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_EVIDENCE_CHANGED`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `ADR_GENERATION_LIMIT`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_GENERATION_LIMIT`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_GENERATION_LIMIT`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `ADR_INVALID_ARGUMENT`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_INVALID_ARGUMENT`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_INVALID_ARGUMENT`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `ADR_MODEL_FAILED`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_MODEL_FAILED`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_MODEL_FAILED`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `ADR_MODEL_TIMEOUT`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_MODEL_TIMEOUT`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_MODEL_TIMEOUT`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `ADR_MODEL_UNCONFIGURED`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_MODEL_UNCONFIGURED`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_MODEL_UNCONFIGURED`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `AbstractClient`
 
-Re-exported from [`parrot.clients.AbstractClient`](ref:parrot.clients).
+Re-exported from [`parrot.clients.AbstractClient`](API-Reference-parrot.clients).
 
 ## Alias `CandidateBatch`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.CandidateBatch`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.CandidateBatch`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `CandidateDraft`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.CandidateDraft`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.CandidateDraft`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionConfig`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionConfig`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionConfig`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionDiagnostic`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionDiagnostic`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionDiagnostic`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionError`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionError`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionError`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `EvidenceRef`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.EvidenceRef`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.EvidenceRef`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `FRESHNESS_CURRENT`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.evidence.FRESHNESS_CURRENT`](ref:parrot.knowledge.wiki.decisions.evidence).
+Re-exported from [`parrot.knowledge.wiki.decisions.evidence.FRESHNESS_CURRENT`](API-Reference-parrot.knowledge.wiki.decisions.evidence).
 
 ## Attribute `PROMPT_VERSION`
 
@@ -94,7 +94,7 @@ trimmed first; target evidence is never silently dropped
 
 ## Alias `estimate_tokens`
 
-Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Function `generate_candidates`
 
@@ -176,4 +176,4 @@ Returns: `tuple[list[CandidateDraft], list[DecisionDiagnostic]]`
 
 ## Alias `verify_freshness`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.evidence.verify_freshness`](ref:parrot.knowledge.wiki.decisions.evidence).
+Re-exported from [`parrot.knowledge.wiki.decisions.evidence.verify_freshness`](API-Reference-parrot.knowledge.wiki.decisions.evidence).

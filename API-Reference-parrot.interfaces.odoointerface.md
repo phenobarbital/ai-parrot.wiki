@@ -1,6 +1,6 @@
 # parrot.interfaces.odoointerface
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interfaces/odoointerface.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/odoointerface.py)
 
 Odoo ERP interface via JSON-RPC 2.0.
 
@@ -36,27 +36,27 @@ Fields:
 
 ## Alias `ODOO_DATABASE`
 
-Re-exported from [`parrot.conf.ODOO_DATABASE`](ref:parrot.conf).
+Re-exported from [`parrot.conf.ODOO_DATABASE`](API-Reference-parrot.conf).
 
 ## Alias `ODOO_PASSWORD`
 
-Re-exported from [`parrot.conf.ODOO_PASSWORD`](ref:parrot.conf).
+Re-exported from [`parrot.conf.ODOO_PASSWORD`](API-Reference-parrot.conf).
 
 ## Alias `ODOO_TIMEOUT`
 
-Re-exported from [`parrot.conf.ODOO_TIMEOUT`](ref:parrot.conf).
+Re-exported from [`parrot.conf.ODOO_TIMEOUT`](API-Reference-parrot.conf).
 
 ## Alias `ODOO_URL`
 
-Re-exported from [`parrot.conf.ODOO_URL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.ODOO_URL`](API-Reference-parrot.conf).
 
 ## Alias `ODOO_USERNAME`
 
-Re-exported from [`parrot.conf.ODOO_USERNAME`](ref:parrot.conf).
+Re-exported from [`parrot.conf.ODOO_USERNAME`](API-Reference-parrot.conf).
 
 ## Alias `ODOO_VERIFY_SSL`
 
-Re-exported from [`parrot.conf.ODOO_VERIFY_SSL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.ODOO_VERIFY_SSL`](API-Reference-parrot.conf).
 
 ## Class `OdooAuthenticationError`
 

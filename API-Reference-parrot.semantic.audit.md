@@ -1,16 +1,16 @@
 # parrot.semantic.audit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-semantic/src/parrot/semantic/audit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-semantic/src/parrot/semantic/audit.py)
 
 Signed semantic audit ledger (spec §3 Module 8, §8 Q3/Q5).
 
 ## Alias `AbstractKMSSigner`
 
-Re-exported from [`parrot.security.AbstractKMSSigner`](ref:parrot.security).
+Re-exported from [`parrot.security.AbstractKMSSigner`](API-Reference-parrot.security).
 
 ## Alias `LocalHMACSigner`
 
-Re-exported from [`parrot.security.LocalHMACSigner`](ref:parrot.security).
+Re-exported from [`parrot.security.LocalHMACSigner`](API-Reference-parrot.security).
 
 ## Class `SemanticAuditEntry`
 
@@ -110,7 +110,7 @@ Returns: `bool` — True when the signature matches the canonical content.
 
 ## Alias `SemanticExecutionError`
 
-Re-exported from [`parrot.semantic.errors.SemanticExecutionError`](ref:parrot.semantic.errors).
+Re-exported from [`parrot.semantic.errors.SemanticExecutionError`](API-Reference-parrot.semantic.errors).
 
 ## Attribute `logger`
 

@@ -1,6 +1,6 @@
 # parrot.advisors.questions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-advisors/src/parrot/advisors/questions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-advisors/src/parrot/advisors/questions.py)
 
 Discriminant Question Generation for Product Selection.
 
@@ -146,7 +146,7 @@ Returns: `CatalogAnalysis`
 
 ## Alias `FeatureType`
 
-Re-exported from [`parrot.advisors.models.FeatureType`](ref:parrot.advisors.models).
+Re-exported from [`parrot.advisors.models.FeatureType`](API-Reference-parrot.advisors.models).
 
 ## Class `GeneratedQuestion`
 
@@ -169,7 +169,7 @@ Fields:
 
 ## Alias `ProductSpec`
 
-Re-exported from [`parrot.advisors.models.ProductSpec`](ref:parrot.advisors.models).
+Re-exported from [`parrot.advisors.models.ProductSpec`](API-Reference-parrot.advisors.models).
 
 ## Class `QuestionCategory`
 

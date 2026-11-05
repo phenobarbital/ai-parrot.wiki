@@ -1,6 +1,6 @@
 # parrot.knowledge.bookstore.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/bookstore/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/bookstore/toolkit.py)
 
 BookstoreToolkit — the read-only agent surface of the library.
 
@@ -22,11 +22,11 @@ the wrong shape for a stdio tool call, same reasoning that keeps
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](ref:parrot.tools.toolkit).
+Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.tools.toolkit).
 
 ## Alias `Bookstore`
 
-Re-exported from [`parrot.knowledge.bookstore.library.Bookstore`](ref:parrot.knowledge.bookstore.library).
+Re-exported from [`parrot.knowledge.bookstore.library.Bookstore`](API-Reference-parrot.knowledge.bookstore.library).
 
 ## Class `BookstoreToolkit`
 

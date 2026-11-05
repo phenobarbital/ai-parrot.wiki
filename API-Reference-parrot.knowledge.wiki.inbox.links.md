@@ -1,24 +1,24 @@
 # parrot.knowledge.wiki.inbox.links
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/inbox/links.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/inbox/links.py)
 
 Retrieve, select and reverify document relations.
 
 ## Alias `BaseWikiStore`
 
-Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `Claim`
 
-Re-exported from [`parrot.knowledge.wiki.review.Claim`](ref:parrot.knowledge.wiki.review).
+Re-exported from [`parrot.knowledge.wiki.review.Claim`](API-Reference-parrot.knowledge.wiki.review).
 
 ## Alias `LLMCaller`
 
-Re-exported from [`parrot.knowledge.graphindex.protocols.LLMCaller`](ref:parrot.knowledge.graphindex.protocols).
+Re-exported from [`parrot.knowledge.graphindex.protocols.LLMCaller`](API-Reference-parrot.knowledge.graphindex.protocols).
 
 ## Alias `LinkCandidate`
 
-Re-exported from [`parrot.knowledge.wiki.inbox.models.LinkCandidate`](ref:parrot.knowledge.wiki.inbox.models).
+Re-exported from [`parrot.knowledge.wiki.inbox.models.LinkCandidate`](API-Reference-parrot.knowledge.wiki.inbox.models).
 
 ## Class `LinkProposer`
 
@@ -75,20 +75,20 @@ Returns: `list[VerifiedLink]`
 
 ## Alias `LinkSelection`
 
-Re-exported from [`parrot.knowledge.wiki.inbox.models.LinkSelection`](ref:parrot.knowledge.wiki.inbox.models).
+Re-exported from [`parrot.knowledge.wiki.inbox.models.LinkSelection`](API-Reference-parrot.knowledge.wiki.inbox.models).
 
 ## Alias `RELATIONS`
 
-Re-exported from [`parrot.knowledge.wiki.inbox.models.RELATIONS`](ref:parrot.knowledge.wiki.inbox.models).
+Re-exported from [`parrot.knowledge.wiki.inbox.models.RELATIONS`](API-Reference-parrot.knowledge.wiki.inbox.models).
 
 ## Alias `ResolvedClassification`
 
-Re-exported from [`parrot.knowledge.wiki.inbox.models.ResolvedClassification`](ref:parrot.knowledge.wiki.inbox.models).
+Re-exported from [`parrot.knowledge.wiki.inbox.models.ResolvedClassification`](API-Reference-parrot.knowledge.wiki.inbox.models).
 
 ## Alias `VerifiedLink`
 
-Re-exported from [`parrot.knowledge.wiki.inbox.models.VerifiedLink`](ref:parrot.knowledge.wiki.inbox.models).
+Re-exported from [`parrot.knowledge.wiki.inbox.models.VerifiedLink`](API-Reference-parrot.knowledge.wiki.inbox.models).
 
 ## Alias `WikiCombinedSearch`
 
-Re-exported from [`parrot.knowledge.wiki.search.WikiCombinedSearch`](ref:parrot.knowledge.wiki.search).
+Re-exported from [`parrot.knowledge.wiki.search.WikiCombinedSearch`](API-Reference-parrot.knowledge.wiki.search).

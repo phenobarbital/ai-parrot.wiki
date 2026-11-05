@@ -1,6 +1,6 @@
 # parrot_tools.computer.agent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/computer/agent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/computer/agent.py)
 
 ComputerAgent — Agent subclass for vision-based browser automation (FEAT-227).
 
@@ -122,6 +122,6 @@ Returns: `bool` — True to proceed, False to abort. ``"auto"`` mode always retu
 
 ## Alias `ComputerInteractionToolkit`
 
-Re-exported from [`parrot_tools.computer.toolkit.ComputerInteractionToolkit`](ref:parrot_tools.computer.toolkit).
+Re-exported from [`parrot_tools.computer.toolkit.ComputerInteractionToolkit`](API-Reference-parrot_tools.computer.toolkit).
 
 ## Attribute `logger`

@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.sqlite_reader
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/graphindex/sqlite_reader.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/graphindex/sqlite_reader.py)
 
 SQLiteGraphReader — read side of the SQLite GraphIndex artefact (FEAT-240).
 

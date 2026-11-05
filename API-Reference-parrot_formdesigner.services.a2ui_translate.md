@@ -1,20 +1,20 @@
 # parrot_formdesigner.services.a2ui_translate
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/a2ui_translate.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/a2ui_translate.py)
 
 JSON Schema (legacy dialect) → A2UI createSurface by composition (FEAT-650, spec §3 M4).
 
 ## Alias `AbstractFormRenderer`
 
-Re-exported from [`parrot_formdesigner.renderers.base.AbstractFormRenderer`](ref:parrot_formdesigner.renderers.base).
+Re-exported from [`parrot_formdesigner.renderers.base.AbstractFormRenderer`](API-Reference-parrot_formdesigner.renderers.base).
 
 ## Alias `JsonSchemaExtractor`
 
-Re-exported from [`parrot_formdesigner.extractors.JsonSchemaExtractor`](ref:parrot_formdesigner.extractors).
+Re-exported from [`parrot_formdesigner.extractors.JsonSchemaExtractor`](API-Reference-parrot_formdesigner.extractors).
 
 ## Alias `RenderedForm`
 
-Re-exported from [`parrot_formdesigner.core.schema.RenderedForm`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.RenderedForm`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Attribute `logger`
 

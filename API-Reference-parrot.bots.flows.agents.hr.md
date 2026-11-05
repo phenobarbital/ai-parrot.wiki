@@ -1,6 +1,6 @@
 # parrot.bots.flows.agents.hr
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/flows/agents/hr.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/flows/agents/hr.py)
 
 HR-specific orchestrator and crew factories.
 
@@ -14,19 +14,19 @@ All class signatures are preserved; no API changes.
 
 ## Alias `AbstractStore`
 
-Re-exported from [`parrot.stores.abstract.AbstractStore`](ref:parrot.stores.abstract).
+Re-exported from [`parrot.stores.abstract.AbstractStore`](API-Reference-parrot.stores.abstract).
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Alias `AgentCrew`
 
-Re-exported from [`parrot.bots.flows.crew.AgentCrew`](ref:parrot.bots.flows.crew).
+Re-exported from [`parrot.bots.flows.crew.AgentCrew`](API-Reference-parrot.bots.flows.crew).
 
 ## Alias `BasicAgent`
 
-Re-exported from [`parrot.bots.agent.BasicAgent`](ref:parrot.bots.agent).
+Re-exported from [`parrot.bots.agent.BasicAgent`](API-Reference-parrot.bots.agent).
 
 ## Class `EmployeeDataAgent`
 
@@ -76,7 +76,7 @@ Returns: `AgentCrew` — Configured ``AgentCrew`` instance.
 
 ## Alias `OrchestratorAgent`
 
-Re-exported from [`parrot.bots.flows.agents.orchestrator.OrchestratorAgent`](ref:parrot.bots.flows.agents.orchestrator).
+Re-exported from [`parrot.bots.flows.agents.orchestrator.OrchestratorAgent`](API-Reference-parrot.bots.flows.agents.orchestrator).
 
 ## Class `RAGHRAgent`
 
@@ -94,4 +94,4 @@ documentation.
 
 ## Alias `ToolManager`
 
-Re-exported from [`parrot.tools.manager.ToolManager`](ref:parrot.tools.manager).
+Re-exported from [`parrot.tools.manager.ToolManager`](API-Reference-parrot.tools.manager).

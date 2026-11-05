@@ -1,6 +1,6 @@
 # parrot.tools.filemanager
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/filemanager.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/filemanager.py)
 
 FileManagerTool and FileManagerToolkit — tools for AI agents to interact with file systems.
 
@@ -13,23 +13,23 @@ Legacy API: ``FileManagerTool`` — single tool with an ``operation`` dispatch f
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Alias `AbstractToolArgsSchema`
 
-Re-exported from [`parrot.tools.abstract.AbstractToolArgsSchema`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractToolArgsSchema`](API-Reference-parrot.tools.abstract).
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](ref:parrot.tools.toolkit).
+Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.tools.toolkit).
 
 ## Alias `BatchItemResult`
 
-Re-exported from [`parrot.interfaces.file.batch.BatchItemResult`](ref:parrot.interfaces.file.batch).
+Re-exported from [`parrot.interfaces.file.batch.BatchItemResult`](API-Reference-parrot.interfaces.file.batch).
 
 ## Alias `BatchSummary`
 
-Re-exported from [`parrot.interfaces.file.batch.BatchSummary`](ref:parrot.interfaces.file.batch).
+Re-exported from [`parrot.interfaces.file.batch.BatchSummary`](API-Reference-parrot.interfaces.file.batch).
 
 ## Class `FileManagerFactory`
 
@@ -60,7 +60,7 @@ Raises:
 
 ## Alias `FileManagerInterface`
 
-Re-exported from [`parrot.interfaces.file.FileManagerInterface`](ref:parrot.interfaces.file).
+Re-exported from [`parrot.interfaces.file.FileManagerInterface`](API-Reference-parrot.interfaces.file).
 
 ## Class `FileManagerTool`
 
@@ -378,8 +378,8 @@ Returns: `Dict[str, Any]` — Same shape as ``batch_upload``.
 
 ## Alias `OUTPUT_DIR`
 
-Re-exported from [`parrot.conf.OUTPUT_DIR`](ref:parrot.conf).
+Re-exported from [`parrot.conf.OUTPUT_DIR`](API-Reference-parrot.conf).
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot.tools.abstract.ToolResult`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.ToolResult`](API-Reference-parrot.tools.abstract).

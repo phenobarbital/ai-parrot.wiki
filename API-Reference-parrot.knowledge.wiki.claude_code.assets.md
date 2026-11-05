@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.claude_code.assets
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/claude_code/assets.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/claude_code/assets.py)
 
 Managed file templates for the Claude Code wiki integration.
 
@@ -57,7 +57,7 @@ Type: `tuple[str, ...]`
 
 ## Alias `ToolkitSection`
 
-Re-exported from [`parrot.mcp.toolkit_config.ToolkitSection`](ref:parrot.mcp.toolkit_config).
+Re-exported from [`parrot.mcp.toolkit_config.ToolkitSection`](API-Reference-parrot.mcp.toolkit_config).
 
 ## Function `git_hook_block`
 
@@ -229,7 +229,7 @@ Returns: `str`
 
 ## Alias `script_path`
 
-Re-exported from [`parrot.launcher.script_path`](ref:parrot.launcher).
+Re-exported from [`parrot.launcher.script_path`](API-Reference-parrot.launcher).
 
 ## Function `toolkit_mcp_json_entry`
 

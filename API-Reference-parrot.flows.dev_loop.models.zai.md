@@ -1,12 +1,12 @@
 # parrot.flows.dev_loop.models.zai
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/models/zai.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/models/zai.py)
 
 Z.ai (GLM) dispatch profile for the dev-loop flow.
 
 ## Alias `LLMCodeDispatchProfile`
 
-Re-exported from [`parrot.flows.dev_loop.models.llm.LLMCodeDispatchProfile`](ref:parrot.flows.dev_loop.models.llm).
+Re-exported from [`parrot.flows.dev_loop.models.llm.LLMCodeDispatchProfile`](API-Reference-parrot.flows.dev_loop.models.llm).
 
 ## Class `ZaiCodeDispatchProfile`
 

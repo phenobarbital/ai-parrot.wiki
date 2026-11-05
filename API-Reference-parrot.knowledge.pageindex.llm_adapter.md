@@ -1,12 +1,12 @@
 # parrot.knowledge.pageindex.llm_adapter
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/pageindex/llm_adapter.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/llm_adapter.py)
 
 LLM adapter for PageIndex — wraps any AbstractClient for LLM-agnostic calls.
 
 ## Alias `AbstractClient`
 
-Re-exported from [`parrot.clients.base.AbstractClient`](ref:parrot.clients.base).
+Re-exported from [`parrot.clients.base.AbstractClient`](API-Reference-parrot.clients.base).
 
 ## Class `PageIndexLLMAdapter`
 
@@ -92,7 +92,7 @@ Returns: `Any`
 
 ## Alias `StructuredOutputConfig`
 
-Re-exported from [`parrot.models.outputs.StructuredOutputConfig`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.StructuredOutputConfig`](API-Reference-parrot.models.outputs).
 
 ## Function `extract_json`
 

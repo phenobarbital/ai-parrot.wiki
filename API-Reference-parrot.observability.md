@@ -1,6 +1,6 @@
 # parrot.observability
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/observability/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/observability/__init__.py)
 
 parrot.observability — OpenTelemetry + Cost Observability for AI-Parrot.
 
@@ -43,88 +43,88 @@ Per-run/seat attribution (FEAT-479):
 
 ## Alias `AbstractLogger`
 
-Re-exported from [`parrot.observability.recorders.AbstractLogger`](ref:parrot.observability.recorders).
+Re-exported from [`parrot.observability.recorders.AbstractLogger`](API-Reference-parrot.observability.recorders).
 
 ## Alias `ConfigurationError`
 
-Re-exported from [`parrot.observability.errors.ConfigurationError`](ref:parrot.observability.errors).
+Re-exported from [`parrot.observability.errors.ConfigurationError`](API-Reference-parrot.observability.errors).
 
 ## Alias `CostCalculator`
 
-Re-exported from [`parrot.observability.cost.calculator.CostCalculator`](ref:parrot.observability.cost.calculator).
+Re-exported from [`parrot.observability.cost.calculator.CostCalculator`](API-Reference-parrot.observability.cost.calculator).
 
 ## Alias `GenAIOpenTelemetrySubscriber`
 
-Re-exported from [`parrot.observability.subscribers.trace.GenAIOpenTelemetrySubscriber`](ref:parrot.observability.subscribers.trace).
+Re-exported from [`parrot.observability.subscribers.trace.GenAIOpenTelemetrySubscriber`](API-Reference-parrot.observability.subscribers.trace).
 
 ## Alias `LoggingUsageRecorder`
 
-Re-exported from [`parrot.observability.recorders.LoggingUsageRecorder`](ref:parrot.observability.recorders).
+Re-exported from [`parrot.observability.recorders.LoggingUsageRecorder`](API-Reference-parrot.observability.recorders).
 
 ## Alias `MetricsSubscriber`
 
-Re-exported from [`parrot.observability.subscribers.metrics.MetricsSubscriber`](ref:parrot.observability.subscribers.metrics).
+Re-exported from [`parrot.observability.subscribers.metrics.MetricsSubscriber`](API-Reference-parrot.observability.subscribers.metrics).
 
 ## Alias `ObservabilityConfig`
 
-Re-exported from [`parrot.observability.config.ObservabilityConfig`](ref:parrot.observability.config).
+Re-exported from [`parrot.observability.config.ObservabilityConfig`](API-Reference-parrot.observability.config).
 
 ## Alias `OpenLitUsageRecorder`
 
-Re-exported from [`parrot.observability.recorders.OpenLitUsageRecorder`](ref:parrot.observability.recorders).
+Re-exported from [`parrot.observability.recorders.OpenLitUsageRecorder`](API-Reference-parrot.observability.recorders).
 
 ## Alias `OtlpTarget`
 
-Re-exported from [`parrot.observability.config.OtlpTarget`](ref:parrot.observability.config).
+Re-exported from [`parrot.observability.config.OtlpTarget`](API-Reference-parrot.observability.config).
 
 ## Alias `ParrotTelemetryProvider`
 
-Re-exported from [`parrot.observability.provider.ParrotTelemetryProvider`](ref:parrot.observability.provider).
+Re-exported from [`parrot.observability.provider.ParrotTelemetryProvider`](API-Reference-parrot.observability.provider).
 
 ## Alias `UsageRecord`
 
-Re-exported from [`parrot.observability.recorders.UsageRecord`](ref:parrot.observability.recorders).
+Re-exported from [`parrot.observability.recorders.UsageRecord`](API-Reference-parrot.observability.recorders).
 
 ## Alias `UsageRecordingSubscriber`
 
-Re-exported from [`parrot.observability.recorders.UsageRecordingSubscriber`](ref:parrot.observability.recorders).
+Re-exported from [`parrot.observability.recorders.UsageRecordingSubscriber`](API-Reference-parrot.observability.recorders).
 
 ## Alias `agent_identity`
 
-Re-exported from [`parrot.observability.context.agent_identity`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.agent_identity`](API-Reference-parrot.observability.context).
 
 ## Alias `current_agent_name`
 
-Re-exported from [`parrot.observability.context.current_agent_name`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_agent_name`](API-Reference-parrot.observability.context).
 
 ## Alias `current_run_id`
 
-Re-exported from [`parrot.observability.context.current_run_id`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_run_id`](API-Reference-parrot.observability.context).
 
 ## Alias `current_seat`
 
-Re-exported from [`parrot.observability.context.current_seat`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_seat`](API-Reference-parrot.observability.context).
 
 ## Alias `ensure_observability_bootstrapped`
 
-Re-exported from [`parrot.observability.bootstrap.ensure_observability_bootstrapped`](ref:parrot.observability.bootstrap).
+Re-exported from [`parrot.observability.bootstrap.ensure_observability_bootstrapped`](API-Reference-parrot.observability.bootstrap).
 
 ## Alias `setup_telemetry`
 
-Re-exported from [`parrot.observability.setup.setup_telemetry`](ref:parrot.observability.setup).
+Re-exported from [`parrot.observability.setup.setup_telemetry`](API-Reference-parrot.observability.setup).
 
 ## Alias `shutdown_observability`
 
-Re-exported from [`parrot.observability.bootstrap.shutdown_observability`](ref:parrot.observability.bootstrap).
+Re-exported from [`parrot.observability.bootstrap.shutdown_observability`](API-Reference-parrot.observability.bootstrap).
 
 ## Alias `shutdown_telemetry`
 
-Re-exported from [`parrot.observability.setup.shutdown_telemetry`](ref:parrot.observability.setup).
+Re-exported from [`parrot.observability.setup.shutdown_telemetry`](API-Reference-parrot.observability.setup).
 
 ## Alias `shutdown_usage_recording`
 
-Re-exported from [`parrot.observability.bootstrap.shutdown_usage_recording`](ref:parrot.observability.bootstrap).
+Re-exported from [`parrot.observability.bootstrap.shutdown_usage_recording`](API-Reference-parrot.observability.bootstrap).
 
 ## Alias `usage_attribution`
 
-Re-exported from [`parrot.observability.context.usage_attribution`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.usage_attribution`](API-Reference-parrot.observability.context).

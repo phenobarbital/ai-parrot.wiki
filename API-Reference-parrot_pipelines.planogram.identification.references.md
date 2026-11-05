@@ -1,12 +1,12 @@
 # parrot_pipelines.planogram.identification.references
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/identification/references.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/identification/references.py)
 
 Per-run reference-image bank and expectation-free selection (FEAT-612, spec §2 Stage 2 / Module 3).
 
 ## Alias `CycleContext`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.CycleContext`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.CycleContext`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Attribute `LABEL_FORMAT`
 
@@ -14,19 +14,19 @@ Type: `str`
 
 ## Alias `OcrReading`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.OcrReading`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.OcrReading`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `ReferenceImage`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.ReferenceImage`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.ReferenceImage`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `ReferencePolicy`
 
-Re-exported from [`parrot_pipelines.planogram.layout.ReferencePolicy`](ref:parrot_pipelines.planogram.layout).
+Re-exported from [`parrot_pipelines.planogram.layout.ReferencePolicy`](API-Reference-parrot_pipelines.planogram.layout).
 
 ## Alias `encode_png`
 
-Re-exported from [`parrot_pipelines.planogram.identification.vision.encode_png`](ref:parrot_pipelines.planogram.identification.vision).
+Re-exported from [`parrot_pipelines.planogram.identification.vision.encode_png`](API-Reference-parrot_pipelines.planogram.identification.vision).
 
 ## Function `encode_reference_bytes`
 

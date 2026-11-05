@@ -1,6 +1,6 @@
 # parrot.clients.google.reel.assembly
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-google/src/parrot/clients/google/reel/assembly.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-google/src/parrot/clients/google/reel/assembly.py)
 
 Managed-process media assembly (FEAT-564, spec module M6).
 
@@ -34,7 +34,7 @@ Raised when the managed assembly process fails or its deadline elapses.
 
 ## Alias `TimelinePlan`
 
-Re-exported from [`parrot.clients.google.reel.timeline.TimelinePlan`](ref:parrot.clients.google.reel.timeline).
+Re-exported from [`parrot.clients.google.reel.timeline.TimelinePlan`](API-Reference-parrot.clients.google.reel.timeline).
 
 ## Function `assemble_reel`
 

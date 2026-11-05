@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.embedding_store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/pageindex/embedding_store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/embedding_store.py)
 
 Two-tier content-addressed embedding store for PageIndex trees.
 

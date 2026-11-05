@@ -1,6 +1,6 @@
 # parrot.bots.guardrails.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/guardrails/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/guardrails/base.py)
 
 Core data models and abstractions for the AI-Parrot guardrails infrastructure.
 

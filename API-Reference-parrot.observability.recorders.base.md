@@ -1,6 +1,6 @@
 # parrot.observability.recorders.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/observability/recorders/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/observability/recorders/base.py)
 
 AbstractLogger — the pluggable usage-recording interface.
 
@@ -55,8 +55,8 @@ flush on shutdown. Called by ``shutdown_usage_recording``.
 
 ## Alias `CapabilityCallRecord`
 
-Re-exported from [`parrot.observability.recorders.models.CapabilityCallRecord`](ref:parrot.observability.recorders.models).
+Re-exported from [`parrot.observability.recorders.models.CapabilityCallRecord`](API-Reference-parrot.observability.recorders.models).
 
 ## Alias `UsageRecord`
 
-Re-exported from [`parrot.observability.recorders.models.UsageRecord`](ref:parrot.observability.recorders.models).
+Re-exported from [`parrot.observability.recorders.models.UsageRecord`](API-Reference-parrot.observability.recorders.models).

@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.oauth2_callback
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/oauth2_callback.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/telegram/oauth2_callback.py)
 
 OAuth2 callback endpoint for Telegram WebApp authentication.
 

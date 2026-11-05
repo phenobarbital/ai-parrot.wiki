@@ -1,12 +1,12 @@
 # parrot.semantic.bootstrap
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-semantic/src/parrot/semantic/bootstrap.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-semantic/src/parrot/semantic/bootstrap.py)
 
 Trusted stdio-only semantic toolkit bootstrap; never an HTTP identity fallback.
 
 ## Alias `DataPlanePolicyGuard`
 
-Re-exported from [`parrot.auth.DataPlanePolicyGuard`](ref:parrot.auth).
+Re-exported from [`parrot.auth.DataPlanePolicyGuard`](API-Reference-parrot.auth).
 
 ## Class `LocalSemanticLayerToolkit`
 
@@ -32,27 +32,27 @@ Bind the immutable local operator identity around one tool call.
 
 ## Alias `PermissionContext`
 
-Re-exported from [`parrot.auth.PermissionContext`](ref:parrot.auth).
+Re-exported from [`parrot.auth.PermissionContext`](API-Reference-parrot.auth).
 
 ## Alias `RlsRegistry`
 
-Re-exported from [`parrot.auth.RlsRegistry`](ref:parrot.auth).
+Re-exported from [`parrot.auth.RlsRegistry`](API-Reference-parrot.auth).
 
 ## Alias `SemanticAccessError`
 
-Re-exported from [`parrot.semantic.errors.SemanticAccessError`](ref:parrot.semantic.errors).
+Re-exported from [`parrot.semantic.errors.SemanticAccessError`](API-Reference-parrot.semantic.errors).
 
 ## Alias `SemanticLayerToolkit`
 
-Re-exported from [`parrot.semantic.toolkit.SemanticLayerToolkit`](ref:parrot.semantic.toolkit).
+Re-exported from [`parrot.semantic.toolkit.SemanticLayerToolkit`](API-Reference-parrot.semantic.toolkit).
 
 ## Alias `SemanticPolicyError`
 
-Re-exported from [`parrot.semantic.errors.SemanticPolicyError`](ref:parrot.semantic.errors).
+Re-exported from [`parrot.semantic.errors.SemanticPolicyError`](API-Reference-parrot.semantic.errors).
 
 ## Alias `SemanticRequestIdentity`
 
-Re-exported from [`parrot.semantic.context.SemanticRequestIdentity`](ref:parrot.semantic.context).
+Re-exported from [`parrot.semantic.context.SemanticRequestIdentity`](API-Reference-parrot.semantic.context).
 
 ## Class `StaticSubject`
 
@@ -69,20 +69,20 @@ Fields:
 
 ## Alias `ToolkitTool`
 
-Re-exported from [`parrot.tools.toolkit.ToolkitTool`](ref:parrot.tools.toolkit).
+Re-exported from [`parrot.tools.toolkit.ToolkitTool`](API-Reference-parrot.tools.toolkit).
 
 ## Alias `UserSession`
 
-Re-exported from [`parrot.auth.UserSession`](ref:parrot.auth).
+Re-exported from [`parrot.auth.UserSession`](API-Reference-parrot.auth).
 
 ## Alias `bind_semantic_context`
 
-Re-exported from [`parrot.semantic.context.bind_semantic_context`](ref:parrot.semantic.context).
+Re-exported from [`parrot.semantic.context.bind_semantic_context`](API-Reference-parrot.semantic.context).
 
 ## Alias `current_identity`
 
-Re-exported from [`parrot.semantic.context.current_identity`](ref:parrot.semantic.context).
+Re-exported from [`parrot.semantic.context.current_identity`](API-Reference-parrot.semantic.context).
 
 ## Alias `current_pctx`
 
-Re-exported from [`parrot.semantic.context.current_pctx`](ref:parrot.semantic.context).
+Re-exported from [`parrot.semantic.context.current_pctx`](API-Reference-parrot.semantic.context).

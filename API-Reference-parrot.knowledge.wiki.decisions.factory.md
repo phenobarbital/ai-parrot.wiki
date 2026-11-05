@@ -1,26 +1,26 @@
 # parrot.knowledge.wiki.decisions.factory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/factory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/factory.py)
 
 Framework-free namespace-aware service factory for the decision plane.
 
 ## Alias `ADR_INVALID_ARGUMENT`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_INVALID_ARGUMENT`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_INVALID_ARGUMENT`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionError`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionError`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionError`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionService`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.service.DecisionService`](ref:parrot.knowledge.wiki.decisions.service).
+Re-exported from [`parrot.knowledge.wiki.decisions.service.DecisionService`](API-Reference-parrot.knowledge.wiki.decisions.service).
 
 ## Attribute `ServiceFactory`
 
 ## Alias `StructuralService`
 
-Re-exported from [`parrot.knowledge.wiki.structural.service.StructuralService`](ref:parrot.knowledge.wiki.structural.service).
+Re-exported from [`parrot.knowledge.wiki.structural.service.StructuralService`](API-Reference-parrot.knowledge.wiki.structural.service).
 
 ## Function `make_decision_service_factory`
 

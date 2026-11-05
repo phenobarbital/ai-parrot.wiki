@@ -1,6 +1,6 @@
 # parrot.tools.compression
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/compression/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/compression/__init__.py)
 
 Tool-result compression pipeline (FEAT-380).
 
@@ -14,68 +14,68 @@ This package deliberately has NO dependency on ``parrot.tools.manager`` or
 
 ## Alias `BudgetRouter`
 
-Re-exported from [`parrot.tools.compression.budget.BudgetRouter`](ref:parrot.tools.compression.budget).
+Re-exported from [`parrot.tools.compression.budget.BudgetRouter`](API-Reference-parrot.tools.compression.budget).
 
 ## Alias `CompressionOutcome`
 
-Re-exported from [`parrot.tools.compression.protocol.CompressionOutcome`](ref:parrot.tools.compression.protocol).
+Re-exported from [`parrot.tools.compression.protocol.CompressionOutcome`](API-Reference-parrot.tools.compression.protocol).
 
 ## Alias `CompressionReport`
 
-Re-exported from [`parrot.tools.compression.report.CompressionReport`](ref:parrot.tools.compression.report).
+Re-exported from [`parrot.tools.compression.report.CompressionReport`](API-Reference-parrot.tools.compression.report).
 
 ## Alias `CompressionStage`
 
-Re-exported from [`parrot.tools.compression.stage.CompressionStage`](ref:parrot.tools.compression.stage).
+Re-exported from [`parrot.tools.compression.stage.CompressionStage`](API-Reference-parrot.tools.compression.stage).
 
 ## Alias `CompressionSummary`
 
-Re-exported from [`parrot.tools.compression.report.CompressionSummary`](ref:parrot.tools.compression.report).
+Re-exported from [`parrot.tools.compression.report.CompressionSummary`](API-Reference-parrot.tools.compression.report).
 
 ## Alias `CompressorConfig`
 
-Re-exported from [`parrot.tools.compression.config.CompressorConfig`](ref:parrot.tools.compression.config).
+Re-exported from [`parrot.tools.compression.config.CompressorConfig`](API-Reference-parrot.tools.compression.config).
 
 ## Alias `CompressorEntry`
 
-Re-exported from [`parrot.tools.compression.config.CompressorEntry`](ref:parrot.tools.compression.config).
+Re-exported from [`parrot.tools.compression.config.CompressorEntry`](API-Reference-parrot.tools.compression.config).
 
 ## Alias `CompressorRegistry`
 
-Re-exported from [`parrot.tools.compression.registry.CompressorRegistry`](ref:parrot.tools.compression.registry).
+Re-exported from [`parrot.tools.compression.registry.CompressorRegistry`](API-Reference-parrot.tools.compression.registry).
 
 ## Alias `FilterLevel`
 
-Re-exported from [`parrot.tools.compression.levels.FilterLevel`](ref:parrot.tools.compression.levels).
+Re-exported from [`parrot.tools.compression.levels.FilterLevel`](API-Reference-parrot.tools.compression.levels).
 
 ## Alias `ResultCompressor`
 
-Re-exported from [`parrot.tools.compression.protocol.ResultCompressor`](ref:parrot.tools.compression.protocol).
+Re-exported from [`parrot.tools.compression.protocol.ResultCompressor`](API-Reference-parrot.tools.compression.protocol).
 
 ## Alias `Route`
 
-Re-exported from [`parrot.tools.compression.budget.Route`](ref:parrot.tools.compression.budget).
+Re-exported from [`parrot.tools.compression.budget.Route`](API-Reference-parrot.tools.compression.budget).
 
 ## Alias `SessionSavings`
 
-Re-exported from [`parrot.tools.compression.report.SessionSavings`](ref:parrot.tools.compression.report).
+Re-exported from [`parrot.tools.compression.report.SessionSavings`](API-Reference-parrot.tools.compression.report).
 
 ## Alias `ToolSavings`
 
-Re-exported from [`parrot.tools.compression.report.ToolSavings`](ref:parrot.tools.compression.report).
+Re-exported from [`parrot.tools.compression.report.ToolSavings`](API-Reference-parrot.tools.compression.report).
 
 ## Alias `cap`
 
-Re-exported from [`parrot.tools.compression.levels.cap`](ref:parrot.tools.compression.levels).
+Re-exported from [`parrot.tools.compression.levels.cap`](API-Reference-parrot.tools.compression.levels).
 
 ## Alias `get_codec`
 
-Re-exported from [`parrot.tools.compression.protocol.get_codec`](ref:parrot.tools.compression.protocol).
+Re-exported from [`parrot.tools.compression.protocol.get_codec`](API-Reference-parrot.tools.compression.protocol).
 
 ## Alias `known_codecs`
 
-Re-exported from [`parrot.tools.compression.protocol.known_codecs`](ref:parrot.tools.compression.protocol).
+Re-exported from [`parrot.tools.compression.protocol.known_codecs`](API-Reference-parrot.tools.compression.protocol).
 
 ## Alias `register_codec`
 
-Re-exported from [`parrot.tools.compression.protocol.register_codec`](ref:parrot.tools.compression.protocol).
+Re-exported from [`parrot.tools.compression.protocol.register_codec`](API-Reference-parrot.tools.compression.protocol).

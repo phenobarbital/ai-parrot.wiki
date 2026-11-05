@@ -1,6 +1,6 @@
 # parrot_formdesigner.renderers.html5
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/renderers/html5.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/renderers/html5.py)
 
 HTML5 form renderer for FormSchema.
 
@@ -9,47 +9,47 @@ Output is a form fragment (not a full page) ready to be embedded in a web applic
 
 ## Alias `AbstractFormRenderer`
 
-Re-exported from [`parrot_formdesigner.renderers.base.AbstractFormRenderer`](ref:parrot_formdesigner.renderers.base).
+Re-exported from [`parrot_formdesigner.renderers.base.AbstractFormRenderer`](API-Reference-parrot_formdesigner.renderers.base).
 
 ## Alias `AudioFieldRenderer`
 
-Re-exported from [`parrot_formdesigner.renderers.fields.audio.AudioFieldRenderer`](ref:parrot_formdesigner.renderers.fields.audio).
+Re-exported from [`parrot_formdesigner.renderers.fields.audio.AudioFieldRenderer`](API-Reference-parrot_formdesigner.renderers.fields.audio).
 
 ## Alias `DependencyRule`
 
-Re-exported from [`parrot_formdesigner.core.constraints.DependencyRule`](ref:parrot_formdesigner.core.constraints).
+Re-exported from [`parrot_formdesigner.core.constraints.DependencyRule`](API-Reference-parrot_formdesigner.core.constraints).
 
 ## Alias `FallbackRenderer`
 
-Re-exported from [`parrot_formdesigner.renderers.base.FallbackRenderer`](ref:parrot_formdesigner.renderers.base).
+Re-exported from [`parrot_formdesigner.renderers.base.FallbackRenderer`](API-Reference-parrot_formdesigner.renderers.base).
 
 ## Alias `FieldOption`
 
-Re-exported from [`parrot_formdesigner.core.options.FieldOption`](ref:parrot_formdesigner.core.options).
+Re-exported from [`parrot_formdesigner.core.options.FieldOption`](API-Reference-parrot_formdesigner.core.options).
 
 ## Alias `FieldRenderer`
 
-Re-exported from [`parrot_formdesigner.renderers.base.FieldRenderer`](ref:parrot_formdesigner.renderers.base).
+Re-exported from [`parrot_formdesigner.renderers.base.FieldRenderer`](API-Reference-parrot_formdesigner.renderers.base).
 
 ## Alias `FieldType`
 
-Re-exported from [`parrot_formdesigner.core.types.FieldType`](ref:parrot_formdesigner.core.types).
+Re-exported from [`parrot_formdesigner.core.types.FieldType`](API-Reference-parrot_formdesigner.core.types).
 
 ## Alias `FormEventsConfig`
 
-Re-exported from [`parrot_formdesigner.core.events.FormEventsConfig`](ref:parrot_formdesigner.core.events).
+Re-exported from [`parrot_formdesigner.core.events.FormEventsConfig`](API-Reference-parrot_formdesigner.core.events).
 
 ## Alias `FormField`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormField`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormField`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSubsection`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSubsection`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSubsection`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Class `HTML5Renderer`
 
@@ -88,26 +88,26 @@ Returns: `RenderedForm` — RenderedForm with HTML string as content and content
 
 ## Alias `LocalizedString`
 
-Re-exported from [`parrot_formdesigner.core.types.LocalizedString`](ref:parrot_formdesigner.core.types).
+Re-exported from [`parrot_formdesigner.core.types.LocalizedString`](API-Reference-parrot_formdesigner.core.types).
 
 ## Alias `RenderWarning`
 
-Re-exported from [`parrot_formdesigner.core.schema.RenderWarning`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.RenderWarning`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `RenderedForm`
 
-Re-exported from [`parrot_formdesigner.core.schema.RenderedForm`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.RenderedForm`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `SnippetBundle`
 
-Re-exported from [`parrot_formdesigner.core.snippets.SnippetBundle`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.SnippetBundle`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Alias `StyleSchema`
 
-Re-exported from [`parrot_formdesigner.core.style.StyleSchema`](ref:parrot_formdesigner.core.style).
+Re-exported from [`parrot_formdesigner.core.style.StyleSchema`](API-Reference-parrot_formdesigner.core.style).
 
 ## Attribute `logger`
 
 ## Alias `render_worker_boot_block`
 
-Re-exported from [`parrot_formdesigner.renderers.worker_bridge.render_worker_boot_block`](ref:parrot_formdesigner.renderers.worker_bridge).
+Re-exported from [`parrot_formdesigner.renderers.worker_bridge.render_worker_boot_block`](API-Reference-parrot_formdesigner.renderers.worker_bridge).

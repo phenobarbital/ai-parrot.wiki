@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.crew.crew_wrapper
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/crew/crew_wrapper.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/telegram/crew/crew_wrapper.py)
 
 CrewAgentWrapper — per-agent message handler for crew context.
 
@@ -13,19 +13,19 @@ Uses composition (NOT inheritance) from TelegramAgentWrapper.
 
 ## Alias `AbstractBot`
 
-Re-exported from [`parrot.bots.abstract.AbstractBot`](ref:parrot.bots.abstract).
+Re-exported from [`parrot.bots.abstract.AbstractBot`](API-Reference-parrot.bots.abstract).
 
 ## Alias `AgentCard`
 
-Re-exported from [`parrot.integrations.telegram.crew.agent_card.AgentCard`](ref:parrot.integrations.telegram.crew.agent_card).
+Re-exported from [`parrot.integrations.telegram.crew.agent_card.AgentCard`](API-Reference-parrot.integrations.telegram.crew.agent_card).
 
 ## Alias `BotMentionedFilter`
 
-Re-exported from [`parrot.integrations.telegram.filters.BotMentionedFilter`](ref:parrot.integrations.telegram.filters).
+Re-exported from [`parrot.integrations.telegram.filters.BotMentionedFilter`](API-Reference-parrot.integrations.telegram.filters).
 
 ## Alias `CoordinatorBot`
 
-Re-exported from [`parrot.integrations.telegram.crew.coordinator.CoordinatorBot`](ref:parrot.integrations.telegram.crew.coordinator).
+Re-exported from [`parrot.integrations.telegram.crew.coordinator.CoordinatorBot`](API-Reference-parrot.integrations.telegram.crew.coordinator).
 
 ## Class `CrewAgentWrapper`
 
@@ -52,42 +52,42 @@ Responsibilities:
 
 ## Alias `DataPayload`
 
-Re-exported from [`parrot.integrations.telegram.crew.payload.DataPayload`](ref:parrot.integrations.telegram.crew.payload).
+Re-exported from [`parrot.integrations.telegram.crew.payload.DataPayload`](API-Reference-parrot.integrations.telegram.crew.payload).
 
 ## Alias `MediaDownloadRefused`
 
-Re-exported from [`parrot.integrations.media_download.MediaDownloadRefused`](ref:parrot.integrations.media_download).
+Re-exported from [`parrot.integrations.media_download.MediaDownloadRefused`](API-Reference-parrot.integrations.media_download).
 
 ## Alias `OutputMode`
 
-Re-exported from [`parrot.models.outputs.OutputMode`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
 ## Alias `ParsedResponse`
 
-Re-exported from [`parrot.integrations.parser.ParsedResponse`](ref:parrot.integrations.parser).
+Re-exported from [`parrot.integrations.parser.ParsedResponse`](API-Reference-parrot.integrations.parser).
 
 ## Alias `allowed_media_hosts`
 
-Re-exported from [`parrot.integrations.media_download.allowed_media_hosts`](ref:parrot.integrations.media_download).
+Re-exported from [`parrot.integrations.media_download.allowed_media_hosts`](API-Reference-parrot.integrations.media_download).
 
 ## Alias `extract_query_from_mention`
 
-Re-exported from [`parrot.integrations.telegram.utils.extract_query_from_mention`](ref:parrot.integrations.telegram.utils).
+Re-exported from [`parrot.integrations.telegram.utils.extract_query_from_mention`](API-Reference-parrot.integrations.telegram.utils).
 
 ## Alias `format_reply`
 
-Re-exported from [`parrot.integrations.telegram.crew.mention.format_reply`](ref:parrot.integrations.telegram.crew.mention).
+Re-exported from [`parrot.integrations.telegram.crew.mention.format_reply`](API-Reference-parrot.integrations.telegram.crew.mention).
 
 ## Attribute `logger`
 
 ## Alias `mention_from_username`
 
-Re-exported from [`parrot.integrations.telegram.crew.mention.mention_from_username`](ref:parrot.integrations.telegram.crew.mention).
+Re-exported from [`parrot.integrations.telegram.crew.mention.mention_from_username`](API-Reference-parrot.integrations.telegram.crew.mention).
 
 ## Alias `parse_response`
 
-Re-exported from [`parrot.integrations.parser.parse_response`](ref:parrot.integrations.parser).
+Re-exported from [`parrot.integrations.parser.parse_response`](API-Reference-parrot.integrations.parser).
 
 ## Alias `temp_download`
 
-Re-exported from [`parrot.integrations.media_download.temp_download`](ref:parrot.integrations.media_download).
+Re-exported from [`parrot.integrations.media_download.temp_download`](API-Reference-parrot.integrations.media_download).

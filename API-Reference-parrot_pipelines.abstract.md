@@ -1,6 +1,6 @@
 # parrot_pipelines.abstract
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/abstract.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/abstract.py)
 
 ## Class `AbstractPipeline`
 
@@ -48,12 +48,12 @@ Returns: `Dict[str, Any]` — Dictionary with results of the pipeline execution
 
 ## Alias `ResolvedBackend`
 
-Re-exported from [`parrot_pipelines.planogram.backend.ResolvedBackend`](ref:parrot_pipelines.planogram.backend).
+Re-exported from [`parrot_pipelines.planogram.backend.ResolvedBackend`](API-Reference-parrot_pipelines.planogram.backend).
 
 ## Alias `UNSET`
 
-Re-exported from [`parrot_pipelines.planogram.backend.UNSET`](ref:parrot_pipelines.planogram.backend).
+Re-exported from [`parrot_pipelines.planogram.backend.UNSET`](API-Reference-parrot_pipelines.planogram.backend).
 
 ## Alias `resolve_backend`
 
-Re-exported from [`parrot_pipelines.planogram.backend.resolve_backend`](ref:parrot_pipelines.planogram.backend).
+Re-exported from [`parrot_pipelines.planogram.backend.resolve_backend`](API-Reference-parrot_pipelines.planogram.backend).

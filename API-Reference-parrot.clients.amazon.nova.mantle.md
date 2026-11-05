@@ -1,6 +1,6 @@
 # parrot.clients.amazon.nova.mantle
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/nova/mantle.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/nova/mantle.py)
 
 Amazon Bedrock Mantle client for AI-Parrot (FEAT-407; rebased FEAT-438).
 
@@ -24,31 +24,31 @@ which use the boto/Converse API code path instead of the OpenAI SDK.
 
 ## Alias `AWS_NOVA_API_KEY`
 
-Re-exported from [`parrot.conf.AWS_NOVA_API_KEY`](ref:parrot.conf).
+Re-exported from [`parrot.conf.AWS_NOVA_API_KEY`](API-Reference-parrot.conf).
 
 ## Alias `AWS_NOVA_REGION`
 
-Re-exported from [`parrot.conf.AWS_NOVA_REGION`](ref:parrot.conf).
+Re-exported from [`parrot.conf.AWS_NOVA_REGION`](API-Reference-parrot.conf).
 
 ## Alias `AWS_REGION_NAME`
 
-Re-exported from [`parrot.conf.AWS_REGION_NAME`](ref:parrot.conf).
+Re-exported from [`parrot.conf.AWS_REGION_NAME`](API-Reference-parrot.conf).
 
 ## Alias `AmazonModel`
 
-Re-exported from [`parrot.clients.amazon.models.AmazonModel`](ref:parrot.clients.amazon.models).
+Re-exported from [`parrot.clients.amazon.models.AmazonModel`](API-Reference-parrot.clients.amazon.models).
 
 ## Alias `BEDROCK_AWS_REGION`
 
-Re-exported from [`parrot.conf.BEDROCK_AWS_REGION`](ref:parrot.conf).
+Re-exported from [`parrot.conf.BEDROCK_AWS_REGION`](API-Reference-parrot.conf).
 
 ## Alias `BEDROCK_MANTLE_API_KEY`
 
-Re-exported from [`parrot.conf.BEDROCK_MANTLE_API_KEY`](ref:parrot.conf).
+Re-exported from [`parrot.conf.BEDROCK_MANTLE_API_KEY`](API-Reference-parrot.conf).
 
 ## Alias `BEDROCK_MANTLE_BASE_URL`
 
-Re-exported from [`parrot.conf.BEDROCK_MANTLE_BASE_URL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.BEDROCK_MANTLE_BASE_URL`](API-Reference-parrot.conf).
 
 ## Class `BedrockMantleClient`
 
@@ -110,4 +110,4 @@ Attributes:
 
 ## Alias `OpenAIBaseClient`
 
-Re-exported from [`parrot.clients.openai_base.OpenAIBaseClient`](ref:parrot.clients.openai_base).
+Re-exported from [`parrot.clients.openai_base.OpenAIBaseClient`](API-Reference-parrot.clients.openai_base).

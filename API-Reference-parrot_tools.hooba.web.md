@@ -1,12 +1,12 @@
 # parrot_tools.hooba.web
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/hooba/web.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/hooba/web.py)
 
 Playwright fallback for Hooba over a PRIVATE action catalog (FEAT-602 M7, U1).
 
 ## Alias `CredentialResolverFn`
 
-Re-exported from [`parrot_tools.scraping.session_actions.CredentialResolverFn`](ref:parrot_tools.scraping.session_actions).
+Re-exported from [`parrot_tools.scraping.session_actions.CredentialResolverFn`](API-Reference-parrot_tools.scraping.session_actions).
 
 ## Attribute `DEFAULT_SECTIONS`
 
@@ -71,7 +71,7 @@ Close the browser if it was started.
 
 ## Alias `WebBrowsingToolkit`
 
-Re-exported from [`parrot_tools.browsing.WebBrowsingToolkit`](ref:parrot_tools.browsing).
+Re-exported from [`parrot_tools.browsing.WebBrowsingToolkit`](API-Reference-parrot_tools.browsing).
 
 ## Attribute `logger`
 

@@ -1,32 +1,32 @@
 # parrot.integrations.msagentsdk.agent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msagentsdk/agent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msagentsdk/agent.py)
 
 Bridge between ai-parrot AbstractBot and the Microsoft 365 Agents SDK protocol.
 
 ## Alias `AbstractBot`
 
-Re-exported from [`parrot.bots.abstract.AbstractBot`](ref:parrot.bots.abstract).
+Re-exported from [`parrot.bots.abstract.AbstractBot`](API-Reference-parrot.bots.abstract).
 
 ## Alias `BFTokenServiceResolver`
 
-Re-exported from [`parrot.integrations.msagentsdk.auth.BFTokenServiceResolver`](ref:parrot.integrations.msagentsdk.auth).
+Re-exported from [`parrot.integrations.msagentsdk.auth.BFTokenServiceResolver`](API-Reference-parrot.integrations.msagentsdk.auth).
 
 ## Alias `CanonicalIdentityMapper`
 
-Re-exported from [`parrot.auth.identity.CanonicalIdentityMapper`](ref:parrot.auth.identity).
+Re-exported from [`parrot.auth.identity.CanonicalIdentityMapper`](API-Reference-parrot.auth.identity).
 
 ## Alias `CredentialBroker`
 
-Re-exported from [`parrot.auth.broker.CredentialBroker`](ref:parrot.auth.broker).
+Re-exported from [`parrot.auth.broker.CredentialBroker`](API-Reference-parrot.auth.broker).
 
 ## Alias `DEFAULT_ADAPTIVE_CARD_VERSION`
 
-Re-exported from [`parrot.outputs.cards.spec.DEFAULT_ADAPTIVE_CARD_VERSION`](ref:parrot.outputs.cards.spec).
+Re-exported from [`parrot.outputs.cards.spec.DEFAULT_ADAPTIVE_CARD_VERSION`](API-Reference-parrot.outputs.cards.spec).
 
 ## Alias `MsaConversationRefStore`
 
-Re-exported from [`parrot.integrations.msagentsdk.resume.MsaConversationRefStore`](ref:parrot.integrations.msagentsdk.resume).
+Re-exported from [`parrot.integrations.msagentsdk.resume.MsaConversationRefStore`](API-Reference-parrot.integrations.msagentsdk.resume).
 
 ## Class `ParrotM365Agent`
 
@@ -107,19 +107,19 @@ Returns: `bool` — ``True`` if a suspended interaction was found and resume was
 
 ## Alias `SemanticUIResult`
 
-Re-exported from [`parrot.integrations.msagentsdk.semantic.SemanticUIResult`](ref:parrot.integrations.msagentsdk.semantic).
+Re-exported from [`parrot.integrations.msagentsdk.semantic.SemanticUIResult`](API-Reference-parrot.integrations.msagentsdk.semantic).
 
 ## Alias `SuspendedExecutionStore`
 
-Re-exported from [`parrot.human.suspended_store.SuspendedExecutionStore`](ref:parrot.human.suspended_store).
+Re-exported from [`parrot.human.suspended_store.SuspendedExecutionStore`](API-Reference-parrot.human.suspended_store).
 
 ## Alias `UserContext`
 
-Re-exported from [`parrot.auth.context.UserContext`](ref:parrot.auth.context).
+Re-exported from [`parrot.auth.context.UserContext`](API-Reference-parrot.auth.context).
 
 ## Alias `cards`
 
-Re-exported from [`parrot.integrations.msagentsdk.cards`](ref:parrot.integrations.msagentsdk).
+Re-exported from [`parrot.integrations.msagentsdk.cards`](API-Reference-parrot.integrations.msagentsdk).
 
 ## Function `render_reply_text`
 

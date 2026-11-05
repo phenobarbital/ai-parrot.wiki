@@ -1,6 +1,6 @@
 # parrot.knowledge.bookstore.wiki_export
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/bookstore/wiki_export.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/bookstore/wiki_export.py)
 
 ``bookstore export-wiki`` — project the book graph into a wikitoolkit plane.
 
@@ -20,37 +20,37 @@ on every export.
 
 ## Alias `BookCard`
 
-Re-exported from [`parrot.knowledge.bookstore.models.BookCard`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.BookCard`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Alias `BookRelation`
 
-Re-exported from [`parrot.knowledge.bookstore.models.BookRelation`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.BookRelation`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Alias `BookstoreError`
 
-Re-exported from [`parrot.knowledge.bookstore.library.BookstoreError`](ref:parrot.knowledge.bookstore.library).
+Re-exported from [`parrot.knowledge.bookstore.library.BookstoreError`](API-Reference-parrot.knowledge.bookstore.library).
 
 ## Alias `CommunitiesResult`
 
-Re-exported from [`parrot.knowledge.graphindex.communities.CommunitiesResult`](ref:parrot.knowledge.graphindex.communities).
+Re-exported from [`parrot.knowledge.graphindex.communities.CommunitiesResult`](API-Reference-parrot.knowledge.graphindex.communities).
 
 ## Attribute `DEFAULT_WIKI_NAME`
 
 ## Alias `GraphAssembler`
 
-Re-exported from [`parrot.knowledge.graphindex.assemble.GraphAssembler`](ref:parrot.knowledge.graphindex.assemble).
+Re-exported from [`parrot.knowledge.graphindex.assemble.GraphAssembler`](API-Reference-parrot.knowledge.graphindex.assemble).
 
 ## Alias `InterCommunityGraph`
 
-Re-exported from [`parrot.knowledge.graphindex.inter_community.InterCommunityGraph`](ref:parrot.knowledge.graphindex.inter_community).
+Re-exported from [`parrot.knowledge.graphindex.inter_community.InterCommunityGraph`](API-Reference-parrot.knowledge.graphindex.inter_community).
 
 ## Alias `LibraryLocation`
 
-Re-exported from [`parrot.knowledge.bookstore.config.LibraryLocation`](ref:parrot.knowledge.bookstore.config).
+Re-exported from [`parrot.knowledge.bookstore.config.LibraryLocation`](API-Reference-parrot.knowledge.bookstore.config).
 
 ## Alias `WikiPageRecord`
 
-Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Function `card_to_page`
 

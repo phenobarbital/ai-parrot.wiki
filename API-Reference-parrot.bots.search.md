@@ -1,16 +1,16 @@
 # parrot.bots.search
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/search.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/search.py)
 
 WebSearchAgent implementation for the ai-parrot framework.
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.responses.AIMessage`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AIMessage`](API-Reference-parrot.models.responses).
 
 ## Alias `BasicAgent`
 
-Re-exported from [`parrot.bots.agent.BasicAgent`](ref:parrot.bots.agent).
+Re-exported from [`parrot.bots.agent.BasicAgent`](API-Reference-parrot.bots.agent).
 
 ## Attribute `DEFAULT_COMPETITOR_TRANSFORM_PROMPT`
 
@@ -20,11 +20,11 @@ Re-exported from [`parrot.bots.agent.BasicAgent`](ref:parrot.bots.agent).
 
 ## Alias `PromptMiddleware`
 
-Re-exported from [`parrot.bots.middleware.PromptMiddleware`](ref:parrot.bots.middleware).
+Re-exported from [`parrot.bots.middleware.PromptMiddleware`](API-Reference-parrot.bots.middleware).
 
 ## Alias `PromptPipeline`
 
-Re-exported from [`parrot.bots.middleware.PromptPipeline`](ref:parrot.bots.middleware).
+Re-exported from [`parrot.bots.middleware.PromptPipeline`](API-Reference-parrot.bots.middleware).
 
 ## Class `WebSearchAgent`
 

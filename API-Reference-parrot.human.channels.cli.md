@@ -1,6 +1,6 @@
 # parrot.human.channels.cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/human/channels/cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/human/channels/cli.py)
 
 CLI Human Channel for AI-Parrot HITL.
 
@@ -173,16 +173,16 @@ Returns: `bool`
 
 ## Alias `HumanChannel`
 
-Re-exported from [`parrot.human.channels.base.HumanChannel`](ref:parrot.human.channels.base).
+Re-exported from [`parrot.human.channels.base.HumanChannel`](API-Reference-parrot.human.channels.base).
 
 ## Alias `HumanInteraction`
 
-Re-exported from [`parrot.human.models.HumanInteraction`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.HumanInteraction`](API-Reference-parrot.human.models).
 
 ## Alias `HumanResponse`
 
-Re-exported from [`parrot.human.models.HumanResponse`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.HumanResponse`](API-Reference-parrot.human.models).
 
 ## Alias `InteractionType`
 
-Re-exported from [`parrot.human.models.InteractionType`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.InteractionType`](API-Reference-parrot.human.models).

@@ -1,6 +1,6 @@
 # parrot.handlers.llm
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/llm.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/llm.py)
 
 LLMClient Handler - HTTP Interface for LLM Clients
 ==================================================
@@ -9,7 +9,7 @@ Supports configuration via LLMFactory and dynamic ToolManager creation.
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.responses.AIMessage`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AIMessage`](API-Reference-parrot.models.responses).
 
 ## Class `LLMClient`
 
@@ -38,18 +38,18 @@ POST handler for client interaction.
 
 ## Alias `LLMFactory`
 
-Re-exported from [`parrot.clients.factory.LLMFactory`](ref:parrot.clients.factory).
+Re-exported from [`parrot.clients.factory.LLMFactory`](API-Reference-parrot.clients.factory).
 
 ## Alias `OutputMode`
 
-Re-exported from [`parrot.outputs.OutputMode`](ref:parrot.outputs).
+Re-exported from [`parrot.outputs.OutputMode`](API-Reference-parrot.outputs).
 
 ## Alias `SUPPORTED_CLIENTS`
 
-Re-exported from [`parrot.clients.factory.SUPPORTED_CLIENTS`](ref:parrot.clients.factory).
+Re-exported from [`parrot.clients.factory.SUPPORTED_CLIENTS`](API-Reference-parrot.clients.factory).
 
 ## Alias `ToolManager`
 
-Re-exported from [`parrot.tools.manager.ToolManager`](ref:parrot.tools.manager).
+Re-exported from [`parrot.tools.manager.ToolManager`](API-Reference-parrot.tools.manager).
 
 ## Attribute `logger`

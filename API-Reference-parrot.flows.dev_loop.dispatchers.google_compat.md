@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.dispatchers.google_compat
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/google_compat.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/google_compat.py)
 
 GoogleCompatCodeDispatcher — LLMCodeDispatcher over Gemini's OpenAI-compatible endpoint (FEAT-549).
 
@@ -20,12 +20,12 @@ Gemini seat for the sdd_coder kernel and the dev-loop pool.
 
 ## Alias `LLMCodeDispatchProfile`
 
-Re-exported from [`parrot.flows.dev_loop.models.llm.LLMCodeDispatchProfile`](ref:parrot.flows.dev_loop.models.llm).
+Re-exported from [`parrot.flows.dev_loop.models.llm.LLMCodeDispatchProfile`](API-Reference-parrot.flows.dev_loop.models.llm).
 
 ## Alias `LLMCodeDispatcher`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers.llm.LLMCodeDispatcher`](ref:parrot.flows.dev_loop.dispatchers.llm).
+Re-exported from [`parrot.flows.dev_loop.dispatchers.llm.LLMCodeDispatcher`](API-Reference-parrot.flows.dev_loop.dispatchers.llm).
 
 ## Alias `LLMFactory`
 
-Re-exported from [`parrot.clients.factory.LLMFactory`](ref:parrot.clients.factory).
+Re-exported from [`parrot.clients.factory.LLMFactory`](API-Reference-parrot.clients.factory).

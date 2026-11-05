@@ -1,6 +1,6 @@
 # parrot_tools.scraping.driver_context
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/scraping/driver_context.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/scraping/driver_context.py)
 
 Driver Context Manager — manages browser driver lifecycle.
 
@@ -10,11 +10,11 @@ and an async context manager ``driver_context()`` that handles session-based
 
 ## Alias `AbstractDriver`
 
-Re-exported from [`parrot_tools.scraping.drivers.abstract.AbstractDriver`](ref:parrot_tools.scraping.drivers.abstract).
+Re-exported from [`parrot_tools.scraping.drivers.abstract.AbstractDriver`](API-Reference-parrot_tools.scraping.drivers.abstract).
 
 ## Alias `DriverConfig`
 
-Re-exported from [`parrot_tools.scraping.toolkit_models.DriverConfig`](ref:parrot_tools.scraping.toolkit_models).
+Re-exported from [`parrot_tools.scraping.toolkit_models.DriverConfig`](API-Reference-parrot_tools.scraping.toolkit_models).
 
 ## Class `DriverRegistry`
 
@@ -94,4 +94,4 @@ Returns: `AsyncIterator[Any]`
 
 ## Alias `resolve_browser_binary`
 
-Re-exported from [`parrot_tools.scraping.toolkit_models.resolve_browser_binary`](ref:parrot_tools.scraping.toolkit_models).
+Re-exported from [`parrot_tools.scraping.toolkit_models.resolve_browser_binary`](API-Reference-parrot_tools.scraping.toolkit_models).

@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.worktree_manager
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/worktree_manager.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/worktree_manager.py)
 
 Sub-worktree lifecycle for the dev-agent pool's 'isolated' mode (FEAT-323).
 
@@ -147,18 +147,18 @@ Attributes:
 
 ## Alias `git_env`
 
-Re-exported from [`parrot.flows.dev_loop.procs.git_env`](ref:parrot.flows.dev_loop.procs).
+Re-exported from [`parrot.flows.dev_loop.procs.git_env`](API-Reference-parrot.flows.dev_loop.procs).
 
 ## Attribute `logger`
 
 ## Alias `main_checkout_root`
 
-Re-exported from [`parrot.flows.dev_loop.native_artifacts.main_checkout_root`](ref:parrot.flows.dev_loop.native_artifacts).
+Re-exported from [`parrot.flows.dev_loop.native_artifacts.main_checkout_root`](API-Reference-parrot.flows.dev_loop.native_artifacts).
 
 ## Alias `run_bounded`
 
-Re-exported from [`parrot.flows.dev_loop.procs.run_bounded`](ref:parrot.flows.dev_loop.procs).
+Re-exported from [`parrot.flows.dev_loop.procs.run_bounded`](API-Reference-parrot.flows.dev_loop.procs).
 
 ## Alias `sync_native_artifacts`
 
-Re-exported from [`parrot.flows.dev_loop.native_artifacts.sync_native_artifacts`](ref:parrot.flows.dev_loop.native_artifacts).
+Re-exported from [`parrot.flows.dev_loop.native_artifacts.sync_native_artifacts`](API-Reference-parrot.flows.dev_loop.native_artifacts).

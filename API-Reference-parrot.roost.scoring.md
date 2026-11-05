@@ -1,6 +1,6 @@
 # parrot.roost.scoring
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/roost/scoring.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/roost/scoring.py)
 
 Contract Net bid scoring (FEAT-747 M2). Pure, deterministic, no I/O.
 

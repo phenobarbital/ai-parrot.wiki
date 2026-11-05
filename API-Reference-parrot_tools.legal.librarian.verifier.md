@@ -1,6 +1,6 @@
 # parrot_tools.legal.librarian.verifier
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/legal/librarian/verifier.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/legal/librarian/verifier.py)
 
 Deterministic span existence gate (FEAT-449 §3 M4, R2/R4).
 
@@ -20,35 +20,35 @@ gate by construction.
 
 ## Alias `ConflictNote`
 
-Re-exported from [`parrot_tools.legal.librarian.models.ConflictNote`](ref:parrot_tools.legal.librarian.models).
+Re-exported from [`parrot_tools.legal.librarian.models.ConflictNote`](API-Reference-parrot_tools.legal.librarian.models).
 
 ## Alias `DraftAnswer`
 
-Re-exported from [`parrot_tools.legal.librarian.models.DraftAnswer`](ref:parrot_tools.legal.librarian.models).
+Re-exported from [`parrot_tools.legal.librarian.models.DraftAnswer`](API-Reference-parrot_tools.legal.librarian.models).
 
 ## Alias `DraftSpan`
 
-Re-exported from [`parrot_tools.legal.librarian.models.DraftSpan`](ref:parrot_tools.legal.librarian.models).
+Re-exported from [`parrot_tools.legal.librarian.models.DraftSpan`](API-Reference-parrot_tools.legal.librarian.models).
 
 ## Alias `HASH_NORM_VERSION`
 
-Re-exported from [`parrot_tools.legal.boe.hashing.HASH_NORM_VERSION`](ref:parrot_tools.legal.boe.hashing).
+Re-exported from [`parrot_tools.legal.boe.hashing.HASH_NORM_VERSION`](API-Reference-parrot_tools.legal.boe.hashing).
 
 ## Alias `LegalAnswer`
 
-Re-exported from [`parrot_tools.legal.librarian.models.LegalAnswer`](ref:parrot_tools.legal.librarian.models).
+Re-exported from [`parrot_tools.legal.librarian.models.LegalAnswer`](API-Reference-parrot_tools.legal.librarian.models).
 
 ## Alias `PayloadEntry`
 
-Re-exported from [`parrot_tools.legal.librarian.models.PayloadEntry`](ref:parrot_tools.legal.librarian.models).
+Re-exported from [`parrot_tools.legal.librarian.models.PayloadEntry`](API-Reference-parrot_tools.legal.librarian.models).
 
 ## Alias `ReadingNote`
 
-Re-exported from [`parrot_tools.legal.librarian.models.ReadingNote`](ref:parrot_tools.legal.librarian.models).
+Re-exported from [`parrot_tools.legal.librarian.models.ReadingNote`](API-Reference-parrot_tools.legal.librarian.models).
 
 ## Alias `SpanRef`
 
-Re-exported from [`parrot_tools.legal.librarian.models.SpanRef`](ref:parrot_tools.legal.librarian.models).
+Re-exported from [`parrot_tools.legal.librarian.models.SpanRef`](API-Reference-parrot_tools.legal.librarian.models).
 
 ## Class `SpanVerifier`
 
@@ -102,12 +102,12 @@ Returns: `tuple[LegalAnswer, list[SuppressionRecord]]` — A tuple of the sealed
 
 ## Alias `SuppressionRecord`
 
-Re-exported from [`parrot_tools.legal.librarian.models.SuppressionRecord`](ref:parrot_tools.legal.librarian.models).
+Re-exported from [`parrot_tools.legal.librarian.models.SuppressionRecord`](API-Reference-parrot_tools.legal.librarian.models).
 
 ## Alias `seal_hash`
 
-Re-exported from [`parrot_tools.legal.boe.hashing.seal_hash`](ref:parrot_tools.legal.boe.hashing).
+Re-exported from [`parrot_tools.legal.boe.hashing.seal_hash`](API-Reference-parrot_tools.legal.boe.hashing).
 
 ## Alias `span_key`
 
-Re-exported from [`parrot_tools.legal.librarian.models.span_key`](ref:parrot_tools.legal.librarian.models).
+Re-exported from [`parrot_tools.legal.librarian.models.span_key`](API-Reference-parrot_tools.legal.librarian.models).

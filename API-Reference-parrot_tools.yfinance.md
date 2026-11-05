@@ -1,28 +1,28 @@
 # parrot_tools.yfinance
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/yfinance.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/yfinance.py)
 
 YFinance tool for retrieving market data via Yahoo Finance.
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot_tools.abstract.AbstractTool`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.AbstractTool`.
 
 ## Alias `AbstractToolArgsSchema`
 
-Re-exported from [`parrot_tools.abstract.AbstractToolArgsSchema`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.AbstractToolArgsSchema`.
 
 ## Alias `DEFAULT_TOOL_CACHE_TTL`
 
-Re-exported from [`parrot_tools.cache.DEFAULT_TOOL_CACHE_TTL`](ref:parrot_tools.cache).
+Re-exported from [`parrot_tools.cache.DEFAULT_TOOL_CACHE_TTL`](API-Reference-parrot_tools.cache).
 
 ## Alias `ToolCache`
 
-Re-exported from [`parrot_tools.cache.ToolCache`](ref:parrot_tools.cache).
+Re-exported from [`parrot_tools.cache.ToolCache`](API-Reference-parrot_tools.cache).
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot_tools.abstract.ToolResult`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.ToolResult`.
 
 ## Class `YFinanceArgs`
 

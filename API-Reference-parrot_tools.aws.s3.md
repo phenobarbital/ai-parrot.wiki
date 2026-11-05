@@ -1,6 +1,6 @@
 # parrot_tools.aws.s3
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/aws/s3.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/aws/s3.py)
 
 AWS S3 Toolkit for AI-Parrot.
 
@@ -8,7 +8,7 @@ Provides inspection and security analysis of S3 buckets.
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot_tools.toolkit.AbstractToolkit`](ref:parrot_tools.toolkit).
+Re-exported from `parrot_tools.toolkit.AbstractToolkit`.
 
 ## Class `AnalyzeBucketSecurityInput`
 
@@ -96,4 +96,4 @@ Returns: `Dict[str, Any]`
 
 ## Alias `tool_schema`
 
-Re-exported from [`parrot_tools.decorators.tool_schema`](ref:parrot_tools.decorators).
+Re-exported from `parrot_tools.decorators.tool_schema`.

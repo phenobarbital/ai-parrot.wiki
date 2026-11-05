@@ -1,12 +1,12 @@
 # parrot.integrations.telegram.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/telegram/models.py)
 
 Data models for Telegram bot configuration.
 
 ## Alias `KnowledgeUploadConfig`
 
-Re-exported from [`parrot.integrations.knowledge_upload.models.KnowledgeUploadConfig`](ref:parrot.integrations.knowledge_upload.models).
+Re-exported from [`parrot.integrations.knowledge_upload.models.KnowledgeUploadConfig`](API-Reference-parrot.integrations.knowledge_upload.models).
 
 ## Class `PostAuthAction`
 
@@ -193,6 +193,6 @@ Returns: `List[str]` — List of error message strings (empty when config is val
 
 ## Alias `VoiceTranscriberConfig`
 
-Re-exported from [`parrot.voice.transcriber.VoiceTranscriberConfig`](ref:parrot.voice.transcriber).
+Re-exported from [`parrot.voice.transcriber.VoiceTranscriberConfig`](API-Reference-parrot.voice.transcriber).
 
 ## Attribute `logger`

@@ -1,6 +1,6 @@
 # parrot_tools.navigator
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/navigator/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/navigator/__init__.py)
 
 Navigator Toolkit for AI-Parrot.
 
@@ -14,4 +14,4 @@ Uses PageIndex (vectorless, LLM-driven RAG) for widget documentation:
 
 ## Alias `NavigatorToolkit`
 
-Re-exported from [`parrot_tools.navigator.toolkit.NavigatorToolkit`](ref:parrot_tools.navigator.toolkit).
+Re-exported from [`parrot_tools.navigator.toolkit.NavigatorToolkit`](API-Reference-parrot_tools.navigator.toolkit).

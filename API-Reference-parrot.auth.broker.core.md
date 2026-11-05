@@ -1,16 +1,16 @@
 # parrot.auth.broker.core
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/auth/broker/core.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/broker/core.py)
 
 The surface-agnostic :class:`CredentialBroker` (FEAT-264).
 
 ## Alias `AuditLedger`
 
-Re-exported from [`parrot.security.audit_ledger.AuditLedger`](ref:parrot.security.audit_ledger).
+Re-exported from [`parrot.security.audit_ledger.AuditLedger`](API-Reference-parrot.security.audit_ledger).
 
 ## Alias `CanonicalIdentityMapper`
 
-Re-exported from [`parrot.auth.identity.CanonicalIdentityMapper`](ref:parrot.auth.identity).
+Re-exported from [`parrot.auth.identity.CanonicalIdentityMapper`](API-Reference-parrot.auth.identity).
 
 ## Class `CredentialBroker`
 
@@ -110,22 +110,22 @@ depending on any domain-specific base class.
 
 ## Alias `CredentialResolver`
 
-Re-exported from [`parrot.auth.credentials.CredentialResolver`](ref:parrot.auth.credentials).
+Re-exported from [`parrot.auth.credentials.CredentialResolver`](API-Reference-parrot.auth.credentials).
 
 ## Alias `CredentialResolverFactory`
 
-Re-exported from [`parrot.auth.broker.factory.CredentialResolverFactory`](ref:parrot.auth.broker.factory).
+Re-exported from [`parrot.auth.broker.factory.CredentialResolverFactory`](API-Reference-parrot.auth.broker.factory).
 
 ## Alias `NeedsAuth`
 
-Re-exported from [`parrot.auth.credentials.NeedsAuth`](ref:parrot.auth.credentials).
+Re-exported from [`parrot.auth.credentials.NeedsAuth`](API-Reference-parrot.auth.credentials).
 
 ## Alias `ProviderCredentialConfig`
 
-Re-exported from [`parrot.auth.credentials.ProviderCredentialConfig`](ref:parrot.auth.credentials).
+Re-exported from [`parrot.auth.credentials.ProviderCredentialConfig`](API-Reference-parrot.auth.credentials).
 
 ## Alias `ResolvedCredential`
 
-Re-exported from [`parrot.auth.credentials.ResolvedCredential`](ref:parrot.auth.credentials).
+Re-exported from [`parrot.auth.credentials.ResolvedCredential`](API-Reference-parrot.auth.credentials).
 
 ## Attribute `logger`

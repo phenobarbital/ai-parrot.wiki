@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.options_loader
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/options_loader.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/options_loader.py)
 
 OptionsLoader service for dynamic field option fetching.
 
@@ -15,11 +15,11 @@ Pattern mirrors ``SubmissionForwarder`` for session lifecycle.
 
 ## Alias `AuthContext`
 
-Re-exported from [`parrot_formdesigner.services.auth_context.AuthContext`](ref:parrot_formdesigner.services.auth_context).
+Re-exported from [`parrot_formdesigner.services.auth_context.AuthContext`](API-Reference-parrot_formdesigner.services.auth_context).
 
 ## Alias `FieldOption`
 
-Re-exported from [`parrot_formdesigner.core.options.FieldOption`](ref:parrot_formdesigner.core.options).
+Re-exported from [`parrot_formdesigner.core.options.FieldOption`](API-Reference-parrot_formdesigner.core.options).
 
 ## Class `OptionsLoader`
 
@@ -84,6 +84,6 @@ Clear all cached option lists.
 
 ## Alias `OptionsSource`
 
-Re-exported from [`parrot_formdesigner.core.options.OptionsSource`](ref:parrot_formdesigner.core.options).
+Re-exported from [`parrot_formdesigner.core.options.OptionsSource`](API-Reference-parrot_formdesigner.core.options).
 
 ## Attribute `logger`

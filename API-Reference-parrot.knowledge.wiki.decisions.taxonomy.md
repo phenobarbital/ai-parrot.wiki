@@ -1,16 +1,16 @@
 # parrot.knowledge.wiki.decisions.taxonomy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/taxonomy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/taxonomy.py)
 
 Curated subsystem taxonomy for the decision ``about`` axis (FEAT-784 Module 3).
 
 ## Alias `DecisionError`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionError`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionError`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `KNOWN_PROJECTS`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.sdd_meta.KNOWN_PROJECTS`](ref:parrot.knowledge.wiki.ledger.sdd_meta).
+Re-exported from [`parrot.knowledge.wiki.ledger.sdd_meta.KNOWN_PROJECTS`](API-Reference-parrot.knowledge.wiki.ledger.sdd_meta).
 
 ## Class `Subsystem`
 
@@ -28,7 +28,7 @@ Attributes:
 
 ## Alias `TAXONOMY_INVALID`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.TAXONOMY_INVALID`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.TAXONOMY_INVALID`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Class `Taxonomy`
 
@@ -118,6 +118,6 @@ Returns: `str`
 
 ## Alias `WikiPageRecord`
 
-Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Attribute `logger`

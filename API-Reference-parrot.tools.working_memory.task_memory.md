@@ -1,6 +1,6 @@
 # parrot.tools.working_memory.task_memory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/working_memory/task_memory/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/working_memory/task_memory/__init__.py)
 
 Recoverable task memory for :class:`WorkingMemoryToolkit` (FEAT-538).
 
@@ -44,248 +44,248 @@ by the components that need them.
 
 ## Alias `Actor`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.Actor`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.Actor`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `AddConstraint`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.AddConstraint`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.AddConstraint`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `AddStep`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.AddStep`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.AddStep`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `ArtifactAvailability`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.ArtifactAvailability`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.ArtifactAvailability`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `ArtifactDescriptor`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.ArtifactDescriptor`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.ArtifactDescriptor`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `ArtifactKind`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.ArtifactKind`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.ArtifactKind`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `ArtifactPayload`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.ArtifactPayload`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.ArtifactPayload`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `Attribution`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.Attribution`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.Attribution`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `CallOutcome`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.CallOutcome`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.CallOutcome`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `CompletionMode`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.CompletionMode`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.CompletionMode`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `CompletionPolicy`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.CompletionPolicy`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.CompletionPolicy`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `CompletionSource`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.CompletionSource`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.CompletionSource`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `Constraint`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.Constraint`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.Constraint`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `CursorError`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.CursorError`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.CursorError`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `DEFAULT_REDACTED_KEYS`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.config.DEFAULT_REDACTED_KEYS`](ref:parrot.tools.working_memory.task_memory.config).
+Re-exported from [`parrot.tools.working_memory.task_memory.config.DEFAULT_REDACTED_KEYS`](API-Reference-parrot.tools.working_memory.task_memory.config).
 
 ## Alias `DeactivateConstraint`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.DeactivateConstraint`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.DeactivateConstraint`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `Decision`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.Decision`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.Decision`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `DecisionPayload`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.DecisionPayload`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.DecisionPayload`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `DegradedPayload`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.DegradedPayload`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.DegradedPayload`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `EventType`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.EventType`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.EventType`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `EvidenceRef`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.EvidenceRef`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.EvidenceRef`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `InitialStepSpec`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.InitialStepSpec`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.InitialStepSpec`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `InvocationRecord`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.InvocationRecord`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.InvocationRecord`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `JournalEvent`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.JournalEvent`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.JournalEvent`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `LimitExceeded`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.LimitExceeded`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.LimitExceeded`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `Limits`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.Limits`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.Limits`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `MIB`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.config.MIB`](ref:parrot.tools.working_memory.task_memory.config).
+Re-exported from [`parrot.tools.working_memory.task_memory.config.MIB`](API-Reference-parrot.tools.working_memory.task_memory.config).
 
 ## Alias `PlanChange`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.PlanChange`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.PlanChange`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `PlanChanges`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.PlanChanges`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.PlanChanges`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `PlanConstraintSpec`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.PlanConstraintSpec`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.PlanConstraintSpec`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `PlanStepPatch`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.PlanStepPatch`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.PlanStepPatch`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `PlanStepSpec`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.PlanStepSpec`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.PlanStepSpec`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `PlanUpdatePayload`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.PlanUpdatePayload`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.PlanUpdatePayload`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `PlanValidationError`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.PlanValidationError`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.PlanValidationError`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `ReducerError`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.ReducerError`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.ReducerError`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `ReplBinding`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.ReplBinding`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.ReplBinding`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `ResumeHint`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.ResumeHint`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.ResumeHint`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `ResumeHintPayload`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.ResumeHintPayload`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.ResumeHintPayload`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `RetentionPayload`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.RetentionPayload`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.RetentionPayload`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `RevisionConflict`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.RevisionConflict`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.RevisionConflict`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `SCHEMA_VERSION`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.SCHEMA_VERSION`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.SCHEMA_VERSION`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `ScopeViolation`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.ScopeViolation`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.ScopeViolation`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `SetPlanComplete`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.SetPlanComplete`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.SetPlanComplete`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `StepPayload`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.StepPayload`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.StepPayload`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `StepStatus`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.StepStatus`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.StepStatus`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `SupersedeStep`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.SupersedeStep`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.SupersedeStep`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `TaskContext`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.TaskContext`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.TaskContext`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `TaskLifecyclePayload`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.TaskLifecyclePayload`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.TaskLifecyclePayload`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `TaskMemoryConfig`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.config.TaskMemoryConfig`](ref:parrot.tools.working_memory.task_memory.config).
+Re-exported from [`parrot.tools.working_memory.task_memory.config.TaskMemoryConfig`](API-Reference-parrot.tools.working_memory.task_memory.config).
 
 ## Alias `TaskMemoryError`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.TaskMemoryError`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.TaskMemoryError`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `TaskMemoryUnavailable`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.TaskMemoryUnavailable`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.TaskMemoryUnavailable`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `TaskScope`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.TaskScope`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.TaskScope`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `TaskState`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.TaskState`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.TaskState`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `TaskStatus`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.TaskStatus`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.TaskStatus`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `TaskStep`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.TaskStep`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.TaskStep`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `ToolCallPayload`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.ToolCallPayload`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.ToolCallPayload`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `UnknownValidatorError`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.UnknownValidatorError`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.UnknownValidatorError`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `UpdateConstraint`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.UpdateConstraint`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.UpdateConstraint`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `UpdateStep`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.UpdateStep`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.UpdateStep`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `new_id`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.new_id`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.new_id`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `serialized_bytes`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.serialized_bytes`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.serialized_bytes`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `utc_now`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.utc_now`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.utc_now`](API-Reference-parrot.tools.working_memory.task_memory.models).

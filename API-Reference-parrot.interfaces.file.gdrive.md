@@ -1,22 +1,22 @@
 # parrot.interfaces.file.gdrive
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interfaces/file/gdrive.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/file/gdrive.py)
 
 FileManagerInterface over Google Drive v3 (My Drive folders and shared drives) — FEAT-608.
 
 ## Alias `BatchItemResult`
 
-Re-exported from [`parrot.interfaces.file.batch.BatchItemResult`](ref:parrot.interfaces.file.batch).
+Re-exported from [`parrot.interfaces.file.batch.BatchItemResult`](API-Reference-parrot.interfaces.file.batch).
 
 ## Alias `BatchSummary`
 
-Re-exported from [`parrot.interfaces.file.batch.BatchSummary`](ref:parrot.interfaces.file.batch).
+Re-exported from [`parrot.interfaces.file.batch.BatchSummary`](API-Reference-parrot.interfaces.file.batch).
 
 ## Attribute `ConflictBehavior`
 
 ## Alias `DriveEntry`
 
-Re-exported from [`parrot.interfaces.file.entries.DriveEntry`](ref:parrot.interfaces.file.entries).
+Re-exported from [`parrot.interfaces.file.entries.DriveEntry`](API-Reference-parrot.interfaces.file.entries).
 
 ## Class `GoogleDriveFileManager`
 

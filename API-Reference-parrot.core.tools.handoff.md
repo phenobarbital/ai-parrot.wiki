@@ -1,6 +1,6 @@
 # parrot.core.tools.handoff
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/core/tools/handoff.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/core/tools/handoff.py)
 
 Handoff Tool implementation for Parrot Core.
 
@@ -11,11 +11,11 @@ Handoff Tool implementation for Parrot Core.
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Alias `AbstractToolArgsSchema`
 
-Re-exported from [`parrot.tools.abstract.AbstractToolArgsSchema`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractToolArgsSchema`](API-Reference-parrot.tools.abstract).
 
 ## Class `HandoffTool`
 
@@ -64,4 +64,4 @@ Attributes:
 
 ## Alias `HumanInteractionInterrupt`
 
-Re-exported from [`parrot.core.exceptions.HumanInteractionInterrupt`](ref:parrot.core.exceptions).
+Re-exported from [`parrot.core.exceptions.HumanInteractionInterrupt`](API-Reference-parrot.core.exceptions).

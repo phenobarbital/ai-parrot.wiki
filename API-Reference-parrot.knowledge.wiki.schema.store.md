@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.schema.store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/schema/store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/schema/store.py)
 
 SchemaStore — SQLiteWikiStore specialisation for schema.db with columns.
 
@@ -8,15 +8,15 @@ SchemaStore — SQLiteWikiStore specialisation for schema.db with columns.
 
 ## Alias `ColumnRecord`
 
-Re-exported from [`parrot.knowledge.wiki.schema.models.ColumnRecord`](ref:parrot.knowledge.wiki.schema.models).
+Re-exported from [`parrot.knowledge.wiki.schema.models.ColumnRecord`](API-Reference-parrot.knowledge.wiki.schema.models).
 
 ## Alias `SQLitePragmaPolicy`
 
-Re-exported from [`parrot.knowledge.wiki.store.SQLitePragmaPolicy`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.SQLitePragmaPolicy`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `SQLiteWikiStore`
 
-Re-exported from [`parrot.knowledge.wiki.store.SQLiteWikiStore`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.SQLiteWikiStore`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Class `SchemaStore`
 
@@ -104,4 +104,4 @@ Returns: `Literal['created', 'updated', 'unchanged']` — ``"unchanged"`` when a
 
 ## Alias `WikiPageRecord`
 
-Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](API-Reference-parrot.knowledge.wiki.store).

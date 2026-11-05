@@ -1,6 +1,6 @@
 # parrot.integrations.msteams.voice.faster_whisper_backend
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/voice/faster_whisper_backend.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msteams/voice/faster_whisper_backend.py)
 
 Faster Whisper Backend — backward compatibility re-export.
 
@@ -9,4 +9,4 @@ This module re-exports for backward compatibility.
 
 ## Alias `FasterWhisperBackend`
 
-Re-exported from [`parrot.voice.transcriber.faster_whisper_backend.FasterWhisperBackend`](ref:parrot.voice.transcriber.faster_whisper_backend).
+Re-exported from [`parrot.voice.transcriber.faster_whisper_backend.FasterWhisperBackend`](API-Reference-parrot.voice.transcriber.faster_whisper_backend).

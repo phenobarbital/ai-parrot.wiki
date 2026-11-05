@@ -1,6 +1,6 @@
 # parrot.tools.compression.budget
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/compression/budget.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/compression/budget.py)
 
 Latency budget router + per-codec circuit breaker (G7, G9).
 
@@ -169,7 +169,7 @@ Returns: `float | None`
 
 ## Alias `FilterLevel`
 
-Re-exported from [`parrot.tools.compression.levels.FilterLevel`](ref:parrot.tools.compression.levels).
+Re-exported from [`parrot.tools.compression.levels.FilterLevel`](API-Reference-parrot.tools.compression.levels).
 
 ## Class `Route`
 
@@ -226,6 +226,6 @@ Returns: `bool` — ``True`` if ``parrot_codec`` is importable, ``False`` otherw
 
 ## Alias `lazy_import`
 
-Re-exported from [`parrot._imports.lazy_import`](ref:parrot._imports).
+Re-exported from [`parrot._imports.lazy_import`](API-Reference-parrot._imports).
 
 ## Attribute `logger`

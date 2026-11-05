@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.a2ui_export
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/a2ui_export.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/a2ui_export.py)
 
 Bulk export of forms as A2UI surfaces / JSON Schema (FEAT-650, spec §3 M3).
 
@@ -48,7 +48,7 @@ Returns: `AsyncIterator[ExportedSurface]`
 
 ## Alias `AbstractFormRenderer`
 
-Re-exported from [`parrot_formdesigner.renderers.base.AbstractFormRenderer`](ref:parrot_formdesigner.renderers.base).
+Re-exported from [`parrot_formdesigner.renderers.base.AbstractFormRenderer`](API-Reference-parrot_formdesigner.renderers.base).
 
 ## Class `ExportedSurface`
 
@@ -68,10 +68,10 @@ Fields:
 
 ## Alias `FormRegistry`
 
-Re-exported from [`parrot_formdesigner.services.registry.FormRegistry`](ref:parrot_formdesigner.services.registry).
+Re-exported from [`parrot_formdesigner.services.registry.FormRegistry`](API-Reference-parrot_formdesigner.services.registry).
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Attribute `logger`

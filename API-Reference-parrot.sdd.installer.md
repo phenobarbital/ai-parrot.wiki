@@ -1,6 +1,6 @@
 # parrot.sdd.installer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/sdd/installer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/installer.py)
 
 Deploy the packaged SDD flow (``parrot/sdd/_assets/``) into a repository (FEAT-633 M6, rev 0.2).
 
@@ -17,7 +17,7 @@ never touched again.
 
 ## Alias `EXTERNAL_TOOL_RE`
 
-Re-exported from [`parrot.sdd.audit.EXTERNAL_TOOL_RE`](ref:parrot.sdd.audit).
+Re-exported from [`parrot.sdd.audit.EXTERNAL_TOOL_RE`](API-Reference-parrot.sdd.audit).
 
 ## Attribute `FileState`
 
@@ -65,7 +65,7 @@ Type: `tuple[str, ...]`
 
 ## Alias `SddConfig`
 
-Re-exported from [`parrot.sdd.config.SddConfig`](ref:parrot.sdd.config).
+Re-exported from [`parrot.sdd.config.SddConfig`](API-Reference-parrot.sdd.config).
 
 ## Function `classify_entry`
 
@@ -176,11 +176,11 @@ Returns: `dict[str, Any]`
 
 ## Alias `managed_launcher_on_path`
 
-Re-exported from [`parrot.launcher.managed_launcher_on_path`](ref:parrot.launcher).
+Re-exported from [`parrot.launcher.managed_launcher_on_path`](API-Reference-parrot.launcher).
 
 ## Alias `missing_tools`
 
-Re-exported from [`parrot.sdd.audit.missing_tools`](ref:parrot.sdd.audit).
+Re-exported from [`parrot.sdd.audit.missing_tools`](API-Reference-parrot.sdd.audit).
 
 ## Function `plan_install`
 
@@ -247,11 +247,11 @@ Returns: `list[str]`
 
 ## Alias `scan_paths`
 
-Re-exported from [`parrot.sdd.audit.scan_paths`](ref:parrot.sdd.audit).
+Re-exported from [`parrot.sdd.audit.scan_paths`](API-Reference-parrot.sdd.audit).
 
 ## Alias `script_path`
 
-Re-exported from [`parrot.launcher.script_path`](ref:parrot.launcher).
+Re-exported from [`parrot.launcher.script_path`](API-Reference-parrot.launcher).
 
 ## Function `sdd_status`
 

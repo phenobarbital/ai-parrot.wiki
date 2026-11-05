@@ -1,20 +1,20 @@
 # parrot_tools.procedures.cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/procedures/cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/procedures/cli.py)
 
 ``parrot manuals`` — operator commands for the procedures plane (FEAT-601 M13).
 
 ## Alias `AuthorizationDenied`
 
-Re-exported from [`parrot_tools.procedures.retrieval.AuthorizationDenied`](ref:parrot_tools.procedures.retrieval).
+Re-exported from [`parrot_tools.procedures.retrieval.AuthorizationDenied`](API-Reference-parrot_tools.procedures.retrieval).
 
 ## Alias `ProcedureRetrieval`
 
-Re-exported from [`parrot_tools.procedures.retrieval.ProcedureRetrieval`](ref:parrot_tools.procedures.retrieval).
+Re-exported from [`parrot_tools.procedures.retrieval.ProcedureRetrieval`](API-Reference-parrot_tools.procedures.retrieval).
 
 ## Alias `RequestContext`
 
-Re-exported from [`parrot_tools.procedures.retrieval.RequestContext`](ref:parrot_tools.procedures.retrieval).
+Re-exported from [`parrot_tools.procedures.retrieval.RequestContext`](API-Reference-parrot_tools.procedures.retrieval).
 
 ## Function `add`
 

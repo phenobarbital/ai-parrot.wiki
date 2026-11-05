@@ -1,10 +1,10 @@
 # parrot.outputs.formats.table
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/outputs/formats/table.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/outputs/formats/table.py)
 
 ## Alias `BaseRenderer`
 
-Re-exported from [`parrot.outputs.formats.base.BaseRenderer`](ref:parrot.outputs.formats.base).
+Re-exported from [`parrot.outputs.formats.base.BaseRenderer`](API-Reference-parrot.outputs.formats.base).
 
 ## Attribute `GRIDJS_SYSTEM_PROMPT`
 
@@ -12,7 +12,7 @@ Re-exported from [`parrot.outputs.formats.base.BaseRenderer`](ref:parrot.outputs
 
 ## Alias `OutputMode`
 
-Re-exported from [`parrot.models.outputs.OutputMode`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
 ## Attribute `RICH_AVAILABLE`
 
@@ -39,4 +39,4 @@ Returns: `Tuple[Any, Optional[Any]]` — Tuple[Any, Optional[Any]]: (raw_data_df
 
 ## Alias `register_renderer`
 
-Re-exported from [`parrot.outputs.formats.register_renderer`](ref:parrot.outputs.formats).
+Re-exported from [`parrot.outputs.formats.register_renderer`](API-Reference-parrot.outputs.formats).

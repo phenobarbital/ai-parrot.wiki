@@ -1,6 +1,6 @@
 # parrot.embeddings.processor
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/embeddings/processor.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/embeddings/processor.py)
 
 ## Class `LateChunkingProcessor`
 
@@ -29,4 +29,4 @@ Returns: `Tuple[List[np.ndarray], List[Dict[str, Any]]]`
 
 ## Alias `SentenceTransformerModel`
 
-Re-exported from [`parrot.embeddings.huggingface.SentenceTransformerModel`](ref:parrot.embeddings.huggingface).
+Re-exported from [`parrot.embeddings.huggingface.SentenceTransformerModel`](API-Reference-parrot.embeddings.huggingface).

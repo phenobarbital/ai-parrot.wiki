@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui_renderers.pdf
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-visualizations/src/parrot/outputs/a2ui_renderers/pdf.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-visualizations/src/parrot/outputs/a2ui_renderers/pdf.py)
 
 PDF renderer (Module 5, satellite) — SPK-1 backend = weasyprint.
 
@@ -15,7 +15,7 @@ JS, no ``exec``. No playwright path is shipped (SPK-1 did not require a per-clas
 
 ## Alias `CreateSurface`
 
-Re-exported from [`parrot.outputs.a2ui.models.CreateSurface`](ref:parrot.outputs.a2ui.models).
+Re-exported from [`parrot.outputs.a2ui.models.CreateSurface`](API-Reference-parrot.outputs.a2ui.models).
 
 ## Class `PDFRenderer`
 
@@ -55,19 +55,19 @@ Returns: `RenderedArtifact`
 
 ## Alias `RenderedArtifact`
 
-Re-exported from [`parrot.outputs.a2ui.artifacts.RenderedArtifact`](ref:parrot.outputs.a2ui.artifacts).
+Re-exported from [`parrot.outputs.a2ui.artifacts.RenderedArtifact`](API-Reference-parrot.outputs.a2ui.artifacts).
 
 ## Alias `RendererCapabilities`
 
-Re-exported from [`parrot.outputs.a2ui.renderers.RendererCapabilities`](ref:parrot.outputs.a2ui.renderers).
+Re-exported from [`parrot.outputs.a2ui.renderers.RendererCapabilities`](API-Reference-parrot.outputs.a2ui.renderers).
 
 ## Alias `SSRHTMLRenderer`
 
-Re-exported from [`parrot.outputs.a2ui_renderers.ssr_html.SSRHTMLRenderer`](ref:parrot.outputs.a2ui_renderers.ssr_html).
+Re-exported from [`parrot.outputs.a2ui_renderers.ssr_html.SSRHTMLRenderer`](API-Reference-parrot.outputs.a2ui_renderers.ssr_html).
 
 ## Alias `bake_envelope`
 
-Re-exported from [`parrot.outputs.a2ui.baking.bake_envelope`](ref:parrot.outputs.a2ui.baking).
+Re-exported from [`parrot.outputs.a2ui.baking.bake_envelope`](API-Reference-parrot.outputs.a2ui.baking).
 
 ## Attribute `logger`
 
@@ -77,4 +77,4 @@ Re-exported from `parrot`.
 
 ## Alias `register_a2ui_renderer`
 
-Re-exported from [`parrot.outputs.a2ui.renderers.register_a2ui_renderer`](ref:parrot.outputs.a2ui.renderers).
+Re-exported from [`parrot.outputs.a2ui.renderers.register_a2ui_renderer`](API-Reference-parrot.outputs.a2ui.renderers).

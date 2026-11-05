@@ -1,12 +1,12 @@
 # parrot.roost.grant
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/roost/grant.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/roost/grant.py)
 
 Caller-side inter-agent grant (FEAT-747 M4). Configuration, never model-visible.
 
 ## Alias `CapabilityMatch`
 
-Re-exported from [`parrot.roost.directory.CapabilityMatch`](ref:parrot.roost.directory).
+Re-exported from [`parrot.roost.directory.CapabilityMatch`](API-Reference-parrot.roost.directory).
 
 ## Class `GrantDenied`
 
@@ -61,10 +61,10 @@ Returns: `list[CapabilityMatch]`
 
 ## Alias `InterAgentGrant`
 
-Re-exported from [`parrot.roost.directory.InterAgentGrant`](ref:parrot.roost.directory).
+Re-exported from [`parrot.roost.directory.InterAgentGrant`](API-Reference-parrot.roost.directory).
 
 ## Alias `RoostAgentConfig`
 
-Re-exported from [`parrot.roost.directory.RoostAgentConfig`](ref:parrot.roost.directory).
+Re-exported from [`parrot.roost.directory.RoostAgentConfig`](API-Reference-parrot.roost.directory).
 
 ## Attribute `logger`

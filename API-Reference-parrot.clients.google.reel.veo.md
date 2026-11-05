@@ -1,6 +1,6 @@
 # parrot.clients.google.reel.veo
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-google/src/parrot/clients/google/reel/veo.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-google/src/parrot/clients/google/reel/veo.py)
 
 Bounded Veo clip adapter (FEAT-564, spec module M3).
 
@@ -14,37 +14,37 @@ on the raised error for reconciliation.
 
 ## Alias `DownloadFailure`
 
-Re-exported from [`parrot.clients.google.reel.errors.DownloadFailure`](ref:parrot.clients.google.reel.errors).
+Re-exported from [`parrot.clients.google.reel.errors.DownloadFailure`](API-Reference-parrot.clients.google.reel.errors).
 
 ## Alias `FilteredOutputError`
 
-Re-exported from [`parrot.clients.google.reel.errors.FilteredOutputError`](ref:parrot.clients.google.reel.errors).
+Re-exported from [`parrot.clients.google.reel.errors.FilteredOutputError`](API-Reference-parrot.clients.google.reel.errors).
 
 ## Alias `GeneratedReelClip`
 
-Re-exported from [`parrot.clients.google.reel.clip.GeneratedReelClip`](ref:parrot.clients.google.reel.clip).
+Re-exported from [`parrot.clients.google.reel.clip.GeneratedReelClip`](API-Reference-parrot.clients.google.reel.clip).
 
 ## Alias `GoogleGenAIClient`
 
-Re-exported from [`parrot.clients.google.client.GoogleGenAIClient`](ref:parrot.clients.google.client).
+Re-exported from [`parrot.clients.google.client.GoogleGenAIClient`](API-Reference-parrot.clients.google.client).
 
 ## Attribute `MOVIEPY_AVAILABLE`
 
 ## Alias `MediaValidationFailure`
 
-Re-exported from [`parrot.clients.google.reel.errors.MediaValidationFailure`](ref:parrot.clients.google.reel.errors).
+Re-exported from [`parrot.clients.google.reel.errors.MediaValidationFailure`](API-Reference-parrot.clients.google.reel.errors).
 
 ## Alias `OperationFailure`
 
-Re-exported from [`parrot.clients.google.reel.errors.OperationFailure`](ref:parrot.clients.google.reel.errors).
+Re-exported from [`parrot.clients.google.reel.errors.OperationFailure`](API-Reference-parrot.clients.google.reel.errors).
 
 ## Alias `ReelError`
 
-Re-exported from [`parrot.clients.google.reel.errors.ReelError`](ref:parrot.clients.google.reel.errors).
+Re-exported from [`parrot.clients.google.reel.errors.ReelError`](API-Reference-parrot.clients.google.reel.errors).
 
 ## Alias `ReelErrorCode`
 
-Re-exported from [`parrot.clients.google.reel.errors.ReelErrorCode`](ref:parrot.clients.google.reel.errors).
+Re-exported from [`parrot.clients.google.reel.errors.ReelErrorCode`](API-Reference-parrot.clients.google.reel.errors).
 
 ## Class `VeoClipAdapter`
 
@@ -84,12 +84,12 @@ the provider operation id attached once one was issued.
 
 ## Alias `VideoModelProfile`
 
-Re-exported from [`parrot.clients.google.reel.profiles.VideoModelProfile`](ref:parrot.clients.google.reel.profiles).
+Re-exported from [`parrot.clients.google.reel.profiles.VideoModelProfile`](API-Reference-parrot.clients.google.reel.profiles).
 
 ## Alias `classify_provider_error`
 
-Re-exported from [`parrot.clients.google.reel.errors.classify_provider_error`](ref:parrot.clients.google.reel.errors).
+Re-exported from [`parrot.clients.google.reel.errors.classify_provider_error`](API-Reference-parrot.clients.google.reel.errors).
 
 ## Alias `select_generation_duration`
 
-Re-exported from [`parrot.clients.google.reel.profiles.select_generation_duration`](ref:parrot.clients.google.reel.profiles).
+Re-exported from [`parrot.clients.google.reel.profiles.select_generation_duration`](API-Reference-parrot.clients.google.reel.profiles).

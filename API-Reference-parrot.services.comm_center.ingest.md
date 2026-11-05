@@ -1,6 +1,6 @@
 # parrot.services.comm_center.ingest
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/services/comm_center/ingest.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/services/comm_center/ingest.py)
 
 Recipient ingestion — normalize the three CommCenter transports.
 
@@ -33,7 +33,7 @@ Raised when the parsed row count exceeds :data:`MAX_RECIPIENTS`.
 
 ## Alias `RecipientIn`
 
-Re-exported from [`parrot.services.comm_center.models.RecipientIn`](ref:parrot.services.comm_center.models).
+Re-exported from [`parrot.services.comm_center.models.RecipientIn`](API-Reference-parrot.services.comm_center.models).
 
 ## Function `ingest_recipients`
 

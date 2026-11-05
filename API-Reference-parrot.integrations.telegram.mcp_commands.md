@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.mcp_commands
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/mcp_commands.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/telegram/mcp_commands.py)
 
 Telegram commands for per-user HTTP MCP server management.
 
@@ -40,33 +40,33 @@ rehydration is skipped.
 
 ## Alias `AuthCredential`
 
-Re-exported from [`parrot.mcp.client.AuthCredential`](ref:parrot.mcp.client).
+Re-exported from [`parrot.mcp.client.AuthCredential`](API-Reference-parrot.mcp.client).
 
 ## Alias `AuthScheme`
 
-Re-exported from [`parrot.mcp.client.AuthScheme`](ref:parrot.mcp.client).
+Re-exported from [`parrot.mcp.client.AuthScheme`](API-Reference-parrot.mcp.client).
 
 ## Alias `MCPClientConfig`
 
-Re-exported from [`parrot.mcp.client.MCPClientConfig`](ref:parrot.mcp.client).
+Re-exported from [`parrot.mcp.client.MCPClientConfig`](API-Reference-parrot.mcp.client).
 
 ## Alias `TelegramMCPPersistenceService`
 
-Re-exported from [`parrot.integrations.telegram.mcp_persistence.TelegramMCPPersistenceService`](ref:parrot.integrations.telegram.mcp_persistence).
+Re-exported from [`parrot.integrations.telegram.mcp_persistence.TelegramMCPPersistenceService`](API-Reference-parrot.integrations.telegram.mcp_persistence).
 
 ## Alias `TelegramMCPPublicParams`
 
-Re-exported from [`parrot.integrations.telegram.mcp_persistence.TelegramMCPPublicParams`](ref:parrot.integrations.telegram.mcp_persistence).
+Re-exported from [`parrot.integrations.telegram.mcp_persistence.TelegramMCPPublicParams`](API-Reference-parrot.integrations.telegram.mcp_persistence).
 
 ## Alias `ToolManager`
 
-Re-exported from [`parrot.tools.manager.ToolManager`](ref:parrot.tools.manager).
+Re-exported from [`parrot.tools.manager.ToolManager`](API-Reference-parrot.tools.manager).
 
 ## Attribute `ToolManagerResolver`
 
 ## Alias `UserTelegramMCPConfig`
 
-Re-exported from [`parrot.integrations.telegram.mcp_persistence.UserTelegramMCPConfig`](ref:parrot.integrations.telegram.mcp_persistence).
+Re-exported from [`parrot.integrations.telegram.mcp_persistence.UserTelegramMCPConfig`](API-Reference-parrot.integrations.telegram.mcp_persistence).
 
 ## Function `add_mcp_handler`
 
@@ -89,11 +89,11 @@ On failure at step 3, steps 1 and 2 are rolled back.
 
 ## Alias `delete_vault_credential`
 
-Re-exported from [`parrot.handlers.vault_utils.delete_vault_credential`](ref:parrot.handlers.vault_utils).
+Re-exported from [`parrot.handlers.vault_utils.delete_vault_credential`](API-Reference-parrot.handlers.vault_utils).
 
 ## Alias `documentdb_enabled`
 
-Re-exported from [`parrot.integrations.telegram.mcp_persistence.documentdb_enabled`](ref:parrot.integrations.telegram.mcp_persistence).
+Re-exported from [`parrot.integrations.telegram.mcp_persistence.documentdb_enabled`](API-Reference-parrot.integrations.telegram.mcp_persistence).
 
 ## Function `list_mcp_handler`
 
@@ -152,8 +152,8 @@ Handle ``/remove_mcp <name>``.
 
 ## Alias `retrieve_vault_credential`
 
-Re-exported from [`parrot.handlers.vault_utils.retrieve_vault_credential`](ref:parrot.handlers.vault_utils).
+Re-exported from [`parrot.handlers.vault_utils.retrieve_vault_credential`](API-Reference-parrot.handlers.vault_utils).
 
 ## Alias `store_vault_credential`
 
-Re-exported from [`parrot.handlers.vault_utils.store_vault_credential`](ref:parrot.handlers.vault_utils).
+Re-exported from [`parrot.handlers.vault_utils.store_vault_credential`](API-Reference-parrot.handlers.vault_utils).

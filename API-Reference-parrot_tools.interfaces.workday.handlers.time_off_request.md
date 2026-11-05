@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.workday.handlers.time_off_request
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/time_off_request.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/time_off_request.py)
 
 RequestTimeOffType — handler for Request_Time_Off.
 
@@ -55,4 +55,4 @@ Returns: `pd.DataFrame` — DataFrame with columns: submitted, event_id, error.
 
 ## Alias `WorkdayWriteTypeBase`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.base.WorkdayWriteTypeBase`](ref:parrot_tools.interfaces.workday.handlers.base).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.base.WorkdayWriteTypeBase`](API-Reference-parrot_tools.interfaces.workday.handlers.base).

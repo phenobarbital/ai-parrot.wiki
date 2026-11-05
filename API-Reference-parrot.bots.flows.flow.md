@@ -1,6 +1,6 @@
 # parrot.bots.flows.flow
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/flows/flow/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/flows/flow/__init__.py)
 
 parrot.bots.flows.flow -- AgentsFlow sub-package.
 
@@ -21,84 +21,84 @@ InteractiveDecisionNode from nodes.py is available as:
 
 ## Alias `AgentsFlow`
 
-Re-exported from [`parrot.bots.flows.flow.flow.AgentsFlow`](ref:parrot.bots.flows.flow.flow).
+Re-exported from [`parrot.bots.flows.flow.flow.AgentsFlow`](API-Reference-parrot.bots.flows.flow.flow).
 
 ## Alias `ApprovalDecision`
 
-Re-exported from [`parrot.bots.flows.flow.nodes.ApprovalDecision`](ref:parrot.bots.flows.flow.nodes).
+Re-exported from [`parrot.bots.flows.flow.nodes.ApprovalDecision`](API-Reference-parrot.bots.flows.flow.nodes).
 
 ## Alias `BinaryDecision`
 
-Re-exported from [`parrot.bots.flows.flow.nodes.BinaryDecision`](ref:parrot.bots.flows.flow.nodes).
+Re-exported from [`parrot.bots.flows.flow.nodes.BinaryDecision`](API-Reference-parrot.bots.flows.flow.nodes).
 
 ## Alias `CompletionEvent`
 
-Re-exported from [`parrot.bots.flows.flow.flow.CompletionEvent`](ref:parrot.bots.flows.flow.flow).
+Re-exported from [`parrot.bots.flows.flow.flow.CompletionEvent`](API-Reference-parrot.bots.flows.flow.flow).
 
 ## Alias `DecisionFlowNode`
 
-Re-exported from [`parrot.bots.flows.flow.nodes.DecisionFlowNode`](ref:parrot.bots.flows.flow.nodes).
+Re-exported from [`parrot.bots.flows.flow.nodes.DecisionFlowNode`](API-Reference-parrot.bots.flows.flow.nodes).
 
 ## Alias `DecisionMode`
 
-Re-exported from [`parrot.bots.flows.flow.nodes.DecisionMode`](ref:parrot.bots.flows.flow.nodes).
+Re-exported from [`parrot.bots.flows.flow.nodes.DecisionMode`](API-Reference-parrot.bots.flows.flow.nodes).
 
 ## Alias `DecisionNode`
 
-Re-exported from [`parrot.bots.flows.flow.flow.DecisionNode`](ref:parrot.bots.flows.flow.flow).
+Re-exported from [`parrot.bots.flows.flow.flow.DecisionNode`](API-Reference-parrot.bots.flows.flow.flow).
 
 ## Alias `DecisionNodeConfig`
 
-Re-exported from [`parrot.bots.flows.flow.nodes.DecisionNodeConfig`](ref:parrot.bots.flows.flow.nodes).
+Re-exported from [`parrot.bots.flows.flow.nodes.DecisionNodeConfig`](API-Reference-parrot.bots.flows.flow.nodes).
 
 ## Alias `DecisionResult`
 
-Re-exported from [`parrot.bots.flows.flow.nodes.DecisionResult`](ref:parrot.bots.flows.flow.nodes).
+Re-exported from [`parrot.bots.flows.flow.nodes.DecisionResult`](API-Reference-parrot.bots.flows.flow.nodes).
 
 ## Alias `DecisionType`
 
-Re-exported from [`parrot.bots.flows.flow.nodes.DecisionType`](ref:parrot.bots.flows.flow.nodes).
+Re-exported from [`parrot.bots.flows.flow.nodes.DecisionType`](API-Reference-parrot.bots.flows.flow.nodes).
 
 ## Alias `EDGE_CONDITIONS`
 
-Re-exported from [`parrot.bots.flows.flow.flow.EDGE_CONDITIONS`](ref:parrot.bots.flows.flow.flow).
+Re-exported from [`parrot.bots.flows.flow.flow.EDGE_CONDITIONS`](API-Reference-parrot.bots.flows.flow.flow).
 
 ## Alias `EscalationPolicy`
 
-Re-exported from [`parrot.bots.flows.flow.nodes.EscalationPolicy`](ref:parrot.bots.flows.flow.nodes).
+Re-exported from [`parrot.bots.flows.flow.nodes.EscalationPolicy`](API-Reference-parrot.bots.flows.flow.nodes).
 
 ## Alias `FlowEdge`
 
-Re-exported from [`parrot.bots.flows.flow.flow.FlowEdge`](ref:parrot.bots.flows.flow.flow).
+Re-exported from [`parrot.bots.flows.flow.flow.FlowEdge`](API-Reference-parrot.bots.flows.flow.flow).
 
 ## Alias `FlowLifecycleAdapter`
 
-Re-exported from [`parrot.bots.flows.flow.telemetry.FlowLifecycleAdapter`](ref:parrot.bots.flows.flow.telemetry).
+Re-exported from [`parrot.bots.flows.flow.telemetry.FlowLifecycleAdapter`](API-Reference-parrot.bots.flows.flow.telemetry).
 
 ## Alias `InteractiveDecisionFlowNode`
 
-Re-exported from [`parrot.bots.flows.flow.flow.InteractiveDecisionFlowNode`](ref:parrot.bots.flows.flow.flow).
+Re-exported from [`parrot.bots.flows.flow.flow.InteractiveDecisionFlowNode`](API-Reference-parrot.bots.flows.flow.flow).
 
 ## Alias `InteractiveDecisionNode`
 
-Re-exported from [`parrot.bots.flows.flow.flow.InteractiveDecisionNode`](ref:parrot.bots.flows.flow.flow).
+Re-exported from [`parrot.bots.flows.flow.flow.InteractiveDecisionNode`](API-Reference-parrot.bots.flows.flow.flow).
 
 ## Alias `MultiChoiceDecision`
 
-Re-exported from [`parrot.bots.flows.flow.nodes.MultiChoiceDecision`](ref:parrot.bots.flows.flow.nodes).
+Re-exported from [`parrot.bots.flows.flow.nodes.MultiChoiceDecision`](API-Reference-parrot.bots.flows.flow.nodes).
 
 ## Alias `NODE_REGISTRY`
 
-Re-exported from [`parrot.bots.flows.flow.flow.NODE_REGISTRY`](ref:parrot.bots.flows.flow.flow).
+Re-exported from [`parrot.bots.flows.flow.flow.NODE_REGISTRY`](API-Reference-parrot.bots.flows.flow.flow).
 
 ## Alias `SynthesisNode`
 
-Re-exported from [`parrot.bots.flows.flow.flow.SynthesisNode`](ref:parrot.bots.flows.flow.flow).
+Re-exported from [`parrot.bots.flows.flow.flow.SynthesisNode`](API-Reference-parrot.bots.flows.flow.flow).
 
 ## Alias `VoteWeight`
 
-Re-exported from [`parrot.bots.flows.flow.nodes.VoteWeight`](ref:parrot.bots.flows.flow.nodes).
+Re-exported from [`parrot.bots.flows.flow.nodes.VoteWeight`](API-Reference-parrot.bots.flows.flow.nodes).
 
 ## Alias `register_node`
 
-Re-exported from [`parrot.bots.flows.flow.flow.register_node`](ref:parrot.bots.flows.flow.flow).
+Re-exported from [`parrot.bots.flows.flow.flow.register_node`](API-Reference-parrot.bots.flows.flow.flow).

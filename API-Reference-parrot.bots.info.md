@@ -1,6 +1,6 @@
 # parrot.bots.info
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/info.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/info.py)
 
 InfoAgent — infographic-capable agent with sandboxed Python execution.
 
@@ -29,11 +29,11 @@ Usage::
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Alias `Agent`
 
-Re-exported from [`parrot.bots.agent.Agent`](ref:parrot.bots.agent).
+Re-exported from [`parrot.bots.agent.Agent`](API-Reference-parrot.bots.agent).
 
 ## Class `InfoAgent`
 
@@ -73,12 +73,12 @@ Returns: `List[AbstractTool]`
 
 ## Alias `InfographicAuthoringMixin`
 
-Re-exported from [`parrot.bots.mixins.infographic_authoring.InfographicAuthoringMixin`](ref:parrot.bots.mixins.infographic_authoring).
+Re-exported from [`parrot.bots.mixins.infographic_authoring.InfographicAuthoringMixin`](API-Reference-parrot.bots.mixins.infographic_authoring).
 
 ## Alias `NarrativeMixin`
 
-Re-exported from [`parrot.bots.mixins.narrative.NarrativeMixin`](ref:parrot.bots.mixins.narrative).
+Re-exported from [`parrot.bots.mixins.narrative.NarrativeMixin`](API-Reference-parrot.bots.mixins.narrative).
 
 ## Alias `PythonREPLTool`
 
-Re-exported from [`parrot.tools.pythonrepl.PythonREPLTool`](ref:parrot.tools.pythonrepl).
+Re-exported from [`parrot.tools.pythonrepl.PythonREPLTool`](API-Reference-parrot.tools.pythonrepl).

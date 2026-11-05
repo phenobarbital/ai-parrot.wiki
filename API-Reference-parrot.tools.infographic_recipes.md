@@ -1,6 +1,6 @@
 # parrot.tools.infographic_recipes
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/infographic_recipes/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/infographic_recipes/__init__.py)
 
 ``parrot.tools.infographic_recipes`` — RecipeRunner (FEAT-324, Module 5).
 
@@ -14,24 +14,24 @@ transformers without importing the agent that ships them.
 
 ## Alias `FreezeProvenanceError`
 
-Re-exported from [`parrot.tools.infographic_recipes.freeze.FreezeProvenanceError`](ref:parrot.tools.infographic_recipes.freeze).
+Re-exported from [`parrot.tools.infographic_recipes.freeze.FreezeProvenanceError`](API-Reference-parrot.tools.infographic_recipes.freeze).
 
 ## Alias `FreezeValidationError`
 
-Re-exported from [`parrot.tools.infographic_recipes.freeze.FreezeValidationError`](ref:parrot.tools.infographic_recipes.freeze).
+Re-exported from [`parrot.tools.infographic_recipes.freeze.FreezeValidationError`](API-Reference-parrot.tools.infographic_recipes.freeze).
 
 ## Alias `RecipeRunException`
 
-Re-exported from [`parrot.tools.infographic_recipes.runner.RecipeRunException`](ref:parrot.tools.infographic_recipes.runner).
+Re-exported from [`parrot.tools.infographic_recipes.runner.RecipeRunException`](API-Reference-parrot.tools.infographic_recipes.runner).
 
 ## Alias `RecipeRunner`
 
-Re-exported from [`parrot.tools.infographic_recipes.runner.RecipeRunner`](ref:parrot.tools.infographic_recipes.runner).
+Re-exported from [`parrot.tools.infographic_recipes.runner.RecipeRunner`](API-Reference-parrot.tools.infographic_recipes.runner).
 
 ## Alias `freeze_session_envelope`
 
-Re-exported from [`parrot.tools.infographic_recipes.freeze.freeze_session_envelope`](ref:parrot.tools.infographic_recipes.freeze).
+Re-exported from [`parrot.tools.infographic_recipes.freeze.freeze_session_envelope`](API-Reference-parrot.tools.infographic_recipes.freeze).
 
 ## Alias `load_transformer_module`
 
-Re-exported from [`parrot.tools.infographic_recipes.loader.load_transformer_module`](ref:parrot.tools.infographic_recipes.loader).
+Re-exported from [`parrot.tools.infographic_recipes.loader.load_transformer_module`](API-Reference-parrot.tools.infographic_recipes.loader).

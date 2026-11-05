@@ -1,6 +1,6 @@
 # parrot.semantic.cache
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-semantic/src/parrot/semantic/cache.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-semantic/src/parrot/semantic/cache.py)
 
 LRU of pre-governance CompiledQuery objects only (AC8).
 
@@ -46,4 +46,4 @@ Returns: `int`
 
 ## Alias `CompiledQuery`
 
-Re-exported from [`parrot.semantic.models.CompiledQuery`](ref:parrot.semantic.models).
+Re-exported from [`parrot.semantic.models.CompiledQuery`](API-Reference-parrot.semantic.models).

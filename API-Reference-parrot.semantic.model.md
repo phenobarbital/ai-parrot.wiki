@@ -1,6 +1,6 @@
 # parrot.semantic.model
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-semantic/src/parrot/semantic/model.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-semantic/src/parrot/semantic/model.py)
 
 Frozen, clean-room semantic graph built from public format definitions.
 
@@ -29,11 +29,11 @@ Validate the time-grain contract.
 
 ## Alias `FilterGroup`
 
-Re-exported from [`parrot.semantic.models.FilterGroup`](ref:parrot.semantic.models).
+Re-exported from [`parrot.semantic.models.FilterGroup`](API-Reference-parrot.semantic.models).
 
 ## Alias `Grain`
 
-Re-exported from [`parrot.semantic.models.Grain`](ref:parrot.semantic.models).
+Re-exported from [`parrot.semantic.models.Grain`](API-Reference-parrot.semantic.models).
 
 ## Class `Metric`
 
@@ -120,7 +120,7 @@ Returns: `str`
 
 ## Alias `SemanticPolicyError`
 
-Re-exported from [`parrot.semantic.errors.SemanticPolicyError`](ref:parrot.semantic.errors).
+Re-exported from [`parrot.semantic.errors.SemanticPolicyError`](API-Reference-parrot.semantic.errors).
 
 ## Function `validate_model_graph`
 

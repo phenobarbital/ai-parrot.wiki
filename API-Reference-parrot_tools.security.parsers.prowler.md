@@ -1,6 +1,6 @@
 # parrot_tools.security.parsers.prowler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/security/parsers/prowler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/security/parsers/prowler.py)
 
 Catalog-level Prowler JSON parser.
 
@@ -9,7 +9,7 @@ catalog's ``ParsedReport``.
 
 ## Alias `ParsedReport`
 
-Re-exported from [`parrot_tools.security.parsers._types.ParsedReport`](ref:parrot_tools.security.parsers._types).
+Re-exported from [`parrot_tools.security.parsers._types.ParsedReport`](API-Reference-parrot_tools.security.parsers._types).
 
 ## Class `ProwlerParser`
 
@@ -54,12 +54,12 @@ Raises:
 
 ## Alias `load_bytes`
 
-Re-exported from [`parrot_tools.security.parsers._types.load_bytes`](ref:parrot_tools.security.parsers._types).
+Re-exported from [`parrot_tools.security.parsers._types.load_bytes`](API-Reference-parrot_tools.security.parsers._types).
 
 ## Alias `sort_findings`
 
-Re-exported from [`parrot_tools.security.parsers._types.sort_findings`](ref:parrot_tools.security.parsers._types).
+Re-exported from [`parrot_tools.security.parsers._types.sort_findings`](API-Reference-parrot_tools.security.parsers._types).
 
 ## Alias `validate_section`
 
-Re-exported from [`parrot_tools.security.parsers._types.validate_section`](ref:parrot_tools.security.parsers._types).
+Re-exported from [`parrot_tools.security.parsers._types.validate_section`](API-Reference-parrot_tools.security.parsers._types).

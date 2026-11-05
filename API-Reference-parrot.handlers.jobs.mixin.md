@@ -1,6 +1,6 @@
 # parrot.handlers.jobs.mixin
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/jobs/mixin.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/jobs/mixin.py)
 
 JobManagerMixin: A mixin class to add asynchronous job execution capabilities to views.
 
@@ -67,7 +67,7 @@ Returns: `Dict[str, Dict[str, Any]]` — Dictionary mapping method names to conf
 
 ## Alias `JobManager`
 
-Re-exported from [`parrot.handlers.jobs.job.JobManager`](ref:parrot.handlers.jobs.job).
+Re-exported from [`parrot.handlers.jobs.job.JobManager`](API-Reference-parrot.handlers.jobs.job).
 
 ## Class `JobManagerMixin`
 

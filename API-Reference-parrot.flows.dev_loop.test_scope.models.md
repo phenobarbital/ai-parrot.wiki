@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/models.py)
 
 Pydantic boundary models for the test-scope kernel (FEAT-563). The ONLY kernel module importing pydantic.
 
@@ -37,7 +37,7 @@ Fields:
 
 ## Alias `ScopePlan`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.ScopePlan`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.ScopePlan`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Class `ScopePlanModel`
 

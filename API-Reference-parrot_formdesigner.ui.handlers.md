@@ -1,6 +1,6 @@
 # parrot_formdesigner.ui.handlers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/ui/handlers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/ui/handlers.py)
 
 HTML page handlers for parrot-formdesigner.
 
@@ -83,48 +83,48 @@ Returns: `web.Response` — HTML page showing success or re-rendered form with e
 
 ## Alias `FormRegistry`
 
-Re-exported from [`parrot_formdesigner.services.registry.FormRegistry`](ref:parrot_formdesigner.services.registry).
+Re-exported from [`parrot_formdesigner.services.registry.FormRegistry`](API-Reference-parrot_formdesigner.services.registry).
 
 ## Alias `FormValidator`
 
-Re-exported from [`parrot_formdesigner.services.validators.FormValidator`](ref:parrot_formdesigner.services.validators).
+Re-exported from [`parrot_formdesigner.services.validators.FormValidator`](API-Reference-parrot_formdesigner.services.validators).
 
 ## Alias `HTML5Renderer`
 
-Re-exported from [`parrot_formdesigner.renderers.html5.HTML5Renderer`](ref:parrot_formdesigner.renderers.html5).
+Re-exported from [`parrot_formdesigner.renderers.html5.HTML5Renderer`](API-Reference-parrot_formdesigner.renderers.html5).
 
 ## Alias `JsonSchemaRenderer`
 
-Re-exported from [`parrot_formdesigner.renderers.jsonschema.JsonSchemaRenderer`](ref:parrot_formdesigner.renderers.jsonschema).
+Re-exported from [`parrot_formdesigner.renderers.jsonschema.JsonSchemaRenderer`](API-Reference-parrot_formdesigner.renderers.jsonschema).
 
 ## Alias `LayoutType`
 
-Re-exported from [`parrot_formdesigner.core.style.LayoutType`](ref:parrot_formdesigner.core.style).
+Re-exported from [`parrot_formdesigner.core.style.LayoutType`](API-Reference-parrot_formdesigner.core.style).
 
 ## Alias `StyleSchema`
 
-Re-exported from [`parrot_formdesigner.core.style.StyleSchema`](ref:parrot_formdesigner.core.style).
+Re-exported from [`parrot_formdesigner.core.style.StyleSchema`](API-Reference-parrot_formdesigner.core.style).
 
 ## Alias `error_page`
 
-Re-exported from [`parrot_formdesigner.ui.templates.error_page`](ref:parrot_formdesigner.ui.templates).
+Re-exported from [`parrot_formdesigner.ui.templates.error_page`](API-Reference-parrot_formdesigner.ui.templates).
 
 ## Alias `form_page`
 
-Re-exported from [`parrot_formdesigner.ui.templates.form_page`](ref:parrot_formdesigner.ui.templates).
+Re-exported from [`parrot_formdesigner.ui.templates.form_page`](API-Reference-parrot_formdesigner.ui.templates).
 
 ## Alias `gallery_page`
 
-Re-exported from [`parrot_formdesigner.ui.templates.gallery_page`](ref:parrot_formdesigner.ui.templates).
+Re-exported from [`parrot_formdesigner.ui.templates.gallery_page`](API-Reference-parrot_formdesigner.ui.templates).
 
 ## Alias `index_page`
 
-Re-exported from [`parrot_formdesigner.ui.templates.index_page`](ref:parrot_formdesigner.ui.templates).
+Re-exported from [`parrot_formdesigner.ui.templates.index_page`](API-Reference-parrot_formdesigner.ui.templates).
 
 ## Alias `page_shell`
 
-Re-exported from [`parrot_formdesigner.ui.templates.page_shell`](ref:parrot_formdesigner.ui.templates).
+Re-exported from [`parrot_formdesigner.ui.templates.page_shell`](API-Reference-parrot_formdesigner.ui.templates).
 
 ## Alias `schema_page`
 
-Re-exported from [`parrot_formdesigner.ui.templates.schema_page`](ref:parrot_formdesigner.ui.templates).
+Re-exported from [`parrot_formdesigner.ui.templates.schema_page`](API-Reference-parrot_formdesigner.ui.templates).

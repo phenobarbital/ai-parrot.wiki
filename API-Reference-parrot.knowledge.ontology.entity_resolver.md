@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.entity_resolver
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/entity_resolver.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/ontology/entity_resolver.py)
 
 Entity extraction and resolution for the ontology pipeline (FEAT-158).
 
@@ -42,7 +42,7 @@ Attributes:
 
 ## Alias `EntityExtractionRule`
 
-Re-exported from [`parrot.knowledge.ontology.schema.EntityExtractionRule`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.EntityExtractionRule`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Class `EntityNotFoundError`
 
@@ -110,16 +110,16 @@ is ``True``.
 
 ## Alias `MergedOntology`
 
-Re-exported from [`parrot.knowledge.ontology.schema.MergedOntology`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.MergedOntology`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `OntologyTraversalStore`
 
-Re-exported from [`parrot.knowledge.ontology.contracts.OntologyTraversalStore`](ref:parrot.knowledge.ontology.contracts).
+Re-exported from [`parrot.knowledge.ontology.contracts.OntologyTraversalStore`](API-Reference-parrot.knowledge.ontology.contracts).
 
 ## Alias `TenantContext`
 
-Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `TraversalPattern`
 
-Re-exported from [`parrot.knowledge.ontology.schema.TraversalPattern`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.TraversalPattern`](API-Reference-parrot.knowledge.ontology.schema).

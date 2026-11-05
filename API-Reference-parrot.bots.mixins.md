@@ -1,6 +1,6 @@
 # parrot.bots.mixins
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/mixins/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/mixins/__init__.py)
 
 Bot mixins package for AI-Parrot.
 
@@ -19,20 +19,20 @@ into every agent that merely uses ``IdentityMixin`` or ``IntentRouterMixin``.
 
 ## Alias `IdentityMixin`
 
-Re-exported from [`parrot.bots.mixins.identity.IdentityMixin`](ref:parrot.bots.mixins.identity).
+Re-exported from [`parrot.bots.mixins.identity.IdentityMixin`](API-Reference-parrot.bots.mixins.identity).
 
 ## Alias `IntentRouterMixin`
 
-Re-exported from [`parrot.bots.mixins.intent_router.IntentRouterMixin`](ref:parrot.bots.mixins.intent_router).
+Re-exported from [`parrot.bots.mixins.intent_router.IntentRouterMixin`](API-Reference-parrot.bots.mixins.intent_router).
 
 ## Alias `MetricRoutingMixin`
 
-Re-exported from [`parrot.bots.mixins.metric_routing.MetricRoutingMixin`](ref:parrot.bots.mixins.metric_routing).
+Re-exported from [`parrot.bots.mixins.metric_routing.MetricRoutingMixin`](API-Reference-parrot.bots.mixins.metric_routing).
 
 ## Alias `ModelSwitchMode`
 
-Re-exported from [`parrot.bots.mixins.model_switching.ModelSwitchMode`](ref:parrot.bots.mixins.model_switching).
+Re-exported from [`parrot.bots.mixins.model_switching.ModelSwitchMode`](API-Reference-parrot.bots.mixins.model_switching).
 
 ## Alias `ModelSwitchingMixin`
 
-Re-exported from [`parrot.bots.mixins.model_switching.ModelSwitchingMixin`](ref:parrot.bots.mixins.model_switching).
+Re-exported from [`parrot.bots.mixins.model_switching.ModelSwitchingMixin`](API-Reference-parrot.bots.mixins.model_switching).

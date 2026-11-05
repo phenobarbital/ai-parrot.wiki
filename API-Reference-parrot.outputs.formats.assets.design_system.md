@@ -1,6 +1,6 @@
 # parrot.outputs.formats.assets.design_system
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-visualizations/src/parrot/outputs/formats/assets/design_system/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-visualizations/src/parrot/outputs/formats/assets/design_system/__init__.py)
 
 Backend HTML design system — token composer (FEAT-493).
 
@@ -24,7 +24,7 @@ changes at runtime.
 
 ## Alias `CreateSurface`
 
-Re-exported from [`parrot.outputs.a2ui.models.CreateSurface`](ref:parrot.outputs.a2ui.models).
+Re-exported from [`parrot.outputs.a2ui.models.CreateSurface`](API-Reference-parrot.outputs.a2ui.models).
 
 ## Class `DesignSystem`
 
@@ -84,10 +84,10 @@ Returns: `tuple[str, str]` — A ``(theme_name, layout_name)`` pair. An unknown 
 
 ## Alias `ThemeConfig`
 
-Re-exported from [`parrot.models.infographic.ThemeConfig`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.ThemeConfig`](API-Reference-parrot.models.infographic).
 
 ## Attribute `logger`
 
 ## Alias `theme_registry`
 
-Re-exported from [`parrot.models.infographic.theme_registry`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.theme_registry`](API-Reference-parrot.models.infographic).

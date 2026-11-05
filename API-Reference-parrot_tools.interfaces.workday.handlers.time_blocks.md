@@ -1,10 +1,10 @@
 # parrot_tools.interfaces.workday.handlers.time_blocks
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/time_blocks.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/time_blocks.py)
 
 ## Alias `TimeBlock`
 
-Re-exported from [`parrot_tools.interfaces.workday.models.TimeBlock`](ref:parrot_tools.interfaces.workday.models).
+Re-exported from [`parrot_tools.interfaces.workday.models.TimeBlock`](API-Reference-parrot_tools.interfaces.workday.models).
 
 ## Class `TimeBlockType`
 
@@ -66,12 +66,12 @@ Returns: `pd.DataFrame`
 
 ## Alias `WorkdayTypeBase`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.base.WorkdayTypeBase`](ref:parrot_tools.interfaces.workday.handlers.base).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.base.WorkdayTypeBase`](API-Reference-parrot_tools.interfaces.workday.handlers.base).
 
 ## Alias `parse_time_block_data`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.parse_time_block_data`](ref:parrot_tools.interfaces.workday.parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.parse_time_block_data`](API-Reference-parrot_tools.interfaces.workday.parsers).
 
 ## Alias `safe_serialize`
 
-Re-exported from [`parrot_tools.interfaces.workday.utils.safe_serialize`](ref:parrot_tools.interfaces.workday.utils).
+Re-exported from [`parrot_tools.interfaces.workday.utils.safe_serialize`](API-Reference-parrot_tools.interfaces.workday.utils).

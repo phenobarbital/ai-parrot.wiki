@@ -1,6 +1,6 @@
 # parrot.integrations.mcp.fireflies_a2a
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/mcp/fireflies_a2a.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/mcp/fireflies_a2a.py)
 
 Fireflies.ai MCP credential adapter for the A2A per-user credential bridge.
 
@@ -36,7 +36,7 @@ Usage::
 
 ## Alias `CredentialResolver`
 
-Re-exported from [`parrot.auth.credentials.CredentialResolver`](ref:parrot.auth.credentials).
+Re-exported from [`parrot.auth.credentials.CredentialResolver`](API-Reference-parrot.auth.credentials).
 
 ## Attribute `FIREFLIES_API_KEY_FIELD`
 

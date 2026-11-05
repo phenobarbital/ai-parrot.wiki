@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.dispatchers._shared
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/_shared.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/_shared.py)
 
 Shared exceptions, protocol, and session-host dual-publish shim for the
 dev-loop code-agent dispatchers (FEAT-129/322).
@@ -35,7 +35,7 @@ Returns: `T`
 
 ## Alias `DispatchEvent`
 
-Re-exported from [`parrot.flows.dev_loop.models.DispatchEvent`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.DispatchEvent`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Class `DispatchExecutionError`
 
@@ -47,7 +47,7 @@ misconfiguration errors caught before SDK invocation (e.g.
 
 ## Alias `DispatchLabels`
 
-Re-exported from [`parrot.flows.dev_loop.models.DispatchLabels`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.DispatchLabels`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Class `DispatchOutputValidationError`
 
@@ -68,7 +68,7 @@ Attributes:
 
 ## Alias `SessionHost`
 
-Re-exported from [`parrot.flows.dev_loop.session_state.SessionHost`](ref:parrot.flows.dev_loop.session_state).
+Re-exported from [`parrot.flows.dev_loop.session_state.SessionHost`](API-Reference-parrot.flows.dev_loop.session_state).
 
 ## Attribute `T`
 
@@ -78,7 +78,7 @@ Re-exported from [`parrot.flows.dev_loop.session_state.SessionHost`](ref:parrot.
 
 ## Alias `action_from_dispatch_event`
 
-Re-exported from [`parrot.flows.dev_loop.session_state.action_from_dispatch_event`](ref:parrot.flows.dev_loop.session_state).
+Re-exported from [`parrot.flows.dev_loop.session_state.action_from_dispatch_event`](API-Reference-parrot.flows.dev_loop.session_state).
 
 ## Function `bind_labels`
 
@@ -98,7 +98,7 @@ Returns: `'contextvars.Token'` — A ``contextvars.Token`` to pass to ``_DISPATC
 
 ## Alias `classify_delta_content`
 
-Re-exported from [`parrot.flows.dev_loop.session_state.classify_delta_content`](ref:parrot.flows.dev_loop.session_state).
+Re-exported from [`parrot.flows.dev_loop.session_state.classify_delta_content`](API-Reference-parrot.flows.dev_loop.session_state).
 
 ## Function `current_labels`
 

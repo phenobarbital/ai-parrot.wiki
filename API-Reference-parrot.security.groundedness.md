@@ -1,6 +1,6 @@
 # parrot.security.groundedness
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/security/groundedness/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/security/groundedness/__init__.py)
 
 Deterministic groundedness scoring (FEAT-398, detection-only).
 
@@ -18,36 +18,36 @@ wires the scorer into the unified guardrails infrastructure, FEAT-396).
 
 ## Alias `Atom`
 
-Re-exported from [`parrot.security.groundedness.models.Atom`](ref:parrot.security.groundedness.models).
+Re-exported from [`parrot.security.groundedness.models.Atom`](API-Reference-parrot.security.groundedness.models).
 
 ## Alias `AtomKind`
 
-Re-exported from [`parrot.security.groundedness.models.AtomKind`](ref:parrot.security.groundedness.models).
+Re-exported from [`parrot.security.groundedness.models.AtomKind`](API-Reference-parrot.security.groundedness.models).
 
 ## Alias `AtomVerdict`
 
-Re-exported from [`parrot.security.groundedness.policy.AtomVerdict`](ref:parrot.security.groundedness.policy).
+Re-exported from [`parrot.security.groundedness.policy.AtomVerdict`](API-Reference-parrot.security.groundedness.policy).
 
 ## Alias `EvidenceIndex`
 
-Re-exported from [`parrot.security.groundedness.evidence.EvidenceIndex`](ref:parrot.security.groundedness.evidence).
+Re-exported from [`parrot.security.groundedness.evidence.EvidenceIndex`](API-Reference-parrot.security.groundedness.evidence).
 
 ## Alias `GroundednessGuardrail`
 
-Re-exported from [`parrot.security.groundedness.guardrail.GroundednessGuardrail`](ref:parrot.security.groundedness.guardrail).
+Re-exported from [`parrot.security.groundedness.guardrail.GroundednessGuardrail`](API-Reference-parrot.security.groundedness.guardrail).
 
 ## Alias `GroundednessPolicy`
 
-Re-exported from [`parrot.security.groundedness.policy.GroundednessPolicy`](ref:parrot.security.groundedness.policy).
+Re-exported from [`parrot.security.groundedness.policy.GroundednessPolicy`](API-Reference-parrot.security.groundedness.policy).
 
 ## Alias `GroundednessReport`
 
-Re-exported from [`parrot.security.groundedness.policy.GroundednessReport`](ref:parrot.security.groundedness.policy).
+Re-exported from [`parrot.security.groundedness.policy.GroundednessReport`](API-Reference-parrot.security.groundedness.policy).
 
 ## Alias `GroundednessScorer`
 
-Re-exported from [`parrot.security.groundedness.scorer.GroundednessScorer`](ref:parrot.security.groundedness.scorer).
+Re-exported from [`parrot.security.groundedness.scorer.GroundednessScorer`](API-Reference-parrot.security.groundedness.scorer).
 
 ## Alias `extract_atoms`
 
-Re-exported from [`parrot.security.groundedness.extractors.extract_atoms`](ref:parrot.security.groundedness.extractors).
+Re-exported from [`parrot.security.groundedness.extractors.extract_atoms`](API-Reference-parrot.security.groundedness.extractors).

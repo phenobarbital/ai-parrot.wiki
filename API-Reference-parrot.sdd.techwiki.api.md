@@ -1,6 +1,6 @@
 # parrot.sdd.techwiki.api
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/sdd/techwiki/api.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/techwiki/api.py)
 
 API reference generator — static analysis via griffe, one Markdown page per module.
 
@@ -30,7 +30,7 @@ Fields:
 
 ## Alias `TechwikiConfig`
 
-Re-exported from [`parrot.sdd.techwiki.config.TechwikiConfig`](ref:parrot.sdd.techwiki.config).
+Re-exported from [`parrot.sdd.techwiki.config.TechwikiConfig`](API-Reference-parrot.sdd.techwiki.config).
 
 ## Function `generate`
 
@@ -82,9 +82,14 @@ Returns: `'list[griffe.Module]'` — The loaded root modules in configuration or
 
 ## Function `render_module`
 
-Render one module page, returning ``None`` when it has no public members.
+Render one module page, returning ``None`` when the module documents nothing.
 
-`render_module(mod: 'griffe.Module', *, template: 'jinja2.Template', source_url: str | None, release: str | None, root: Path | None = None) -> RenderedPage | None`
+A module with public members renders those members. A package with none of its own — a namespace
+whose public names are re-exported lazily (``__getattr__``) or simply live in its submodules —
+renders an index page listing its declared ``__all__`` and its child module pages instead of
+disappearing, so re-exports elsewhere can link it.
+
+`render_module(mod: 'griffe.Module', *, template: 'jinja2.Template', source_url: str | None, release: str | None, root: Path | None = None, section: str = 'API Reference') -> RenderedPage | None`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -93,5 +98,6 @@ Render one module page, returning ``None`` when it has no public members.
 | `source_url` | `str \| None` |  | Base URL for source links. |
 | `release` | `str \| None` |  | Release tag for source links. |
 | `root` | `Path \| None` | `None` | Repository root used to build repository-relative source links. |
+| `section` | `str` | `'API Reference'` | Wiki section the page belongs to (``TechwikiConfig.reference_section``). |
 
-Returns: `RenderedPage | None` — A rendered page, or ``None`` for modules with no public members.
+Returns: `RenderedPage | None` — A rendered page, or ``None`` for a module with neither public members nor a child module page. The page title is the bare module name: it becomes part of the wiki page name, which must stay free of ``:`` and the other characters ``actions/upload-artifact`` rejects.

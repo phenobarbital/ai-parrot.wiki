@@ -1,6 +1,6 @@
 # parrot.handlers.infographic_render
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/infographic_render.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/infographic_render.py)
 
 Request/response models and dataset decoding for the deterministic
 infographic render endpoint (FEAT-327, Module 2).

@@ -1,6 +1,6 @@
 # parrot.cli.agent_repl
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/cli/agent_repl.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/cli/agent_repl.py)
 
 Click command entry point for the AI-Parrot agent REPL.
 
@@ -16,55 +16,55 @@ The function name must be ``agent`` to match the LazyGroup key:
 
 ## Alias `AgentLoadError`
 
-Re-exported from [`parrot.cli.loaders.AgentLoadError`](ref:parrot.cli.loaders).
+Re-exported from [`parrot.cli.loaders.AgentLoadError`](API-Reference-parrot.cli.loaders).
 
 ## Alias `AgentREPL`
 
-Re-exported from [`parrot.cli.repl.AgentREPL`](ref:parrot.cli.repl).
+Re-exported from [`parrot.cli.repl.AgentREPL`](API-Reference-parrot.cli.repl).
 
 ## Alias `CliPrincipalResolver`
 
-Re-exported from [`parrot.cli.principal.CliPrincipalResolver`](ref:parrot.cli.principal).
+Re-exported from [`parrot.cli.principal.CliPrincipalResolver`](API-Reference-parrot.cli.principal).
 
 ## Alias `LoginFileError`
 
-Re-exported from [`parrot.cli.login.LoginFileError`](ref:parrot.cli.login).
+Re-exported from [`parrot.cli.login.LoginFileError`](API-Reference-parrot.cli.login).
 
 ## Alias `LoginStore`
 
-Re-exported from [`parrot.cli.login.LoginStore`](ref:parrot.cli.login).
+Re-exported from [`parrot.cli.login.LoginStore`](API-Reference-parrot.cli.login).
 
 ## Alias `REPLConfig`
 
-Re-exported from [`parrot.cli.repl.REPLConfig`](ref:parrot.cli.repl).
+Re-exported from [`parrot.cli.repl.REPLConfig`](API-Reference-parrot.cli.repl).
 
 ## Alias `ResponseRenderer`
 
-Re-exported from [`parrot.cli.renderer.ResponseRenderer`](ref:parrot.cli.renderer).
+Re-exported from [`parrot.cli.renderer.ResponseRenderer`](API-Reference-parrot.cli.renderer).
 
 ## Alias `ServerAgentProxy`
 
-Re-exported from [`parrot.cli.loaders.ServerAgentProxy`](ref:parrot.cli.loaders).
+Re-exported from [`parrot.cli.loaders.ServerAgentProxy`](API-Reference-parrot.cli.loaders).
 
 ## Alias `ServerConnectionsClient`
 
-Re-exported from [`parrot.auth.oauth2.remote_client.ServerConnectionsClient`](ref:parrot.auth.oauth2.remote_client).
+Re-exported from [`parrot.auth.oauth2.remote_client.ServerConnectionsClient`](API-Reference-parrot.auth.oauth2.remote_client).
 
 ## Alias `StandaloneAgentLoader`
 
-Re-exported from [`parrot.cli.loaders.StandaloneAgentLoader`](ref:parrot.cli.loaders).
+Re-exported from [`parrot.cli.loaders.StandaloneAgentLoader`](API-Reference-parrot.cli.loaders).
 
 ## Alias `TurnRunner`
 
-Re-exported from [`parrot.cli.session.TurnRunner`](ref:parrot.cli.session).
+Re-exported from [`parrot.cli.session.TurnRunner`](API-Reference-parrot.cli.session).
 
 ## Alias `UIMode`
 
-Re-exported from [`parrot.cli.modes.UIMode`](ref:parrot.cli.modes).
+Re-exported from [`parrot.cli.modes.UIMode`](API-Reference-parrot.cli.modes).
 
 ## Alias `UIModeError`
 
-Re-exported from [`parrot.cli.modes.UIModeError`](ref:parrot.cli.modes).
+Re-exported from [`parrot.cli.modes.UIModeError`](API-Reference-parrot.cli.modes).
 
 ## Function `agent`
 
@@ -91,36 +91,36 @@ Supports both standalone mode (default) and server-proxy mode
 
 ## Alias `build_cli_broker`
 
-Re-exported from [`parrot.auth.oauth2.local_cache.build_cli_broker`](ref:parrot.auth.oauth2.local_cache).
+Re-exported from [`parrot.auth.oauth2.local_cache.build_cli_broker`](API-Reference-parrot.auth.oauth2.local_cache).
 
 ## Alias `build_cli_permission_context`
 
-Re-exported from [`parrot.cli.principal.build_cli_permission_context`](ref:parrot.cli.principal).
+Re-exported from [`parrot.cli.principal.build_cli_permission_context`](API-Reference-parrot.cli.principal).
 
 ## Attribute `console`
 
 ## Alias `get_console`
 
-Re-exported from [`parrot.cli.console.get_console`](ref:parrot.cli.console).
+Re-exported from [`parrot.cli.console.get_console`](API-Reference-parrot.cli.console).
 
 ## Alias `history_path`
 
-Re-exported from [`parrot.cli.modes.history_path`](ref:parrot.cli.modes).
+Re-exported from [`parrot.cli.modes.history_path`](API-Reference-parrot.cli.modes).
 
 ## Alias `is_insecure_remote_http`
 
-Re-exported from [`parrot.cli.login.is_insecure_remote_http`](ref:parrot.cli.login).
+Re-exported from [`parrot.cli.login.is_insecure_remote_http`](API-Reference-parrot.cli.login).
 
 ## Alias `is_interactive`
 
-Re-exported from [`parrot.cli.modes.is_interactive`](ref:parrot.cli.modes).
+Re-exported from [`parrot.cli.modes.is_interactive`](API-Reference-parrot.cli.modes).
 
 ## Alias `load_session_pointer`
 
-Re-exported from [`parrot.cli.modes.load_session_pointer`](ref:parrot.cli.modes).
+Re-exported from [`parrot.cli.modes.load_session_pointer`](API-Reference-parrot.cli.modes).
 
 ## Attribute `logger`
 
 ## Alias `resolve_ui_mode`
 
-Re-exported from [`parrot.cli.modes.resolve_ui_mode`](ref:parrot.cli.modes).
+Re-exported from [`parrot.cli.modes.resolve_ui_mode`](API-Reference-parrot.cli.modes).

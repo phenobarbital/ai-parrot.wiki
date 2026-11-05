@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.meta_ontology
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/graphindex/meta_ontology.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/graphindex/meta_ontology.py)
 
 Universal meta-ontology for GraphIndex.
 
@@ -31,7 +31,7 @@ Type: `dict[str, str]`
 
 ## Alias `DiscoveryConfig`
 
-Re-exported from [`parrot.knowledge.ontology.schema.DiscoveryConfig`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.DiscoveryConfig`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Attribute `EDGE_KIND_TO_COLLECTION`
 
@@ -39,7 +39,7 @@ Type: `dict[str, str]`
 
 ## Alias `EntityDef`
 
-Re-exported from [`parrot.knowledge.ontology.schema.EntityDef`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.EntityDef`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Attribute `KIND_TO_COLLECTION`
 
@@ -47,19 +47,19 @@ Type: `dict[str, str]`
 
 ## Alias `MergedOntology`
 
-Re-exported from [`parrot.knowledge.ontology.schema.MergedOntology`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.MergedOntology`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `PropertyDef`
 
-Re-exported from [`parrot.knowledge.ontology.schema.PropertyDef`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.PropertyDef`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `RelationDef`
 
-Re-exported from [`parrot.knowledge.ontology.schema.RelationDef`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.RelationDef`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `TraversalPattern`
 
-Re-exported from [`parrot.knowledge.ontology.schema.TraversalPattern`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.TraversalPattern`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Function `build_graphindex_ontology`
 

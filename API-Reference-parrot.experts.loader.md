@@ -1,6 +1,6 @@
 # parrot.experts.loader
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/experts/loader.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/experts/loader.py)
 
 Discover and parse expert bundles (FEAT-778 M2).
 
@@ -14,19 +14,19 @@ Type: `Final[str]`
 
 ## Alias `ExpertBundle`
 
-Re-exported from [`parrot.experts.models.ExpertBundle`](ref:parrot.experts.models).
+Re-exported from [`parrot.experts.models.ExpertBundle`](API-Reference-parrot.experts.models).
 
 ## Alias `ExpertBundleError`
 
-Re-exported from [`parrot.experts.models.ExpertBundleError`](ref:parrot.experts.models).
+Re-exported from [`parrot.experts.models.ExpertBundleError`](API-Reference-parrot.experts.models).
 
 ## Alias `ExpertManifest`
 
-Re-exported from [`parrot.experts.models.ExpertManifest`](ref:parrot.experts.models).
+Re-exported from [`parrot.experts.models.ExpertManifest`](API-Reference-parrot.experts.models).
 
 ## Alias `IDENTITY_FILES`
 
-Re-exported from [`parrot.bots.prompts.identity.IDENTITY_FILES`](ref:parrot.bots.prompts.identity).
+Re-exported from [`parrot.bots.prompts.identity.IDENTITY_FILES`](API-Reference-parrot.bots.prompts.identity).
 
 ## Attribute `MANIFEST_FILENAME`
 
@@ -48,7 +48,7 @@ Returns: `tuple[list[ExpertBundle], list[dict[str, Any]]]` — A tuple of parsed
 
 ## Alias `load_identity`
 
-Re-exported from [`parrot.bots.prompts.identity.load_identity`](ref:parrot.bots.prompts.identity).
+Re-exported from [`parrot.bots.prompts.identity.load_identity`](API-Reference-parrot.bots.prompts.identity).
 
 ## Function `parse_expert_bundle`
 
@@ -70,4 +70,4 @@ Raises:
 
 ## Alias `parse_rules`
 
-Re-exported from [`parrot.experts.rules.parse_rules`](ref:parrot.experts.rules).
+Re-exported from [`parrot.experts.rules.parse_rules`](API-Reference-parrot.experts.rules).

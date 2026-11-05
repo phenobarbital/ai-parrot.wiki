@@ -1,20 +1,20 @@
 # parrot.flows.dev_loop.test_scope.planner
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/planner.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/planner.py)
 
 Group selected targets into one pytest invocation per distribution (FEAT-563 M1).
 
 ## Alias `AGENT_FLAGS`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.policy.AGENT_FLAGS`](ref:parrot.flows.dev_loop.test_scope.policy).
+Re-exported from [`parrot.flows.dev_loop.test_scope.policy.AGENT_FLAGS`](API-Reference-parrot.flows.dev_loop.test_scope.policy).
 
 ## Alias `CoreHit`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.CoreHit`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.CoreHit`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Alias `Invocation`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.Invocation`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.Invocation`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Attribute `OVERRIDE_MARKER_EXPRESSION`
 
@@ -26,27 +26,27 @@ Type: `tuple[str, ...]`
 
 ## Alias `RunnerRegistry`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.runners.registry.RunnerRegistry`](ref:parrot.flows.dev_loop.test_scope.runners.registry).
+Re-exported from [`parrot.flows.dev_loop.test_scope.runners.registry.RunnerRegistry`](API-Reference-parrot.flows.dev_loop.test_scope.runners.registry).
 
 ## Alias `ScopePlan`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.ScopePlan`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.ScopePlan`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Alias `ScopePolicy`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.policy.ScopePolicy`](ref:parrot.flows.dev_loop.test_scope.policy).
+Re-exported from [`parrot.flows.dev_loop.test_scope.policy.ScopePolicy`](API-Reference-parrot.flows.dev_loop.test_scope.policy).
 
 ## Alias `TIERS`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.policy.TIERS`](ref:parrot.flows.dev_loop.test_scope.policy).
+Re-exported from [`parrot.flows.dev_loop.test_scope.policy.TIERS`](API-Reference-parrot.flows.dev_loop.test_scope.policy).
 
 ## Alias `TestContract`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.TestContract`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.TestContract`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Alias `TestTarget`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.TestTarget`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.TestTarget`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Function `build_plan`
 
@@ -78,7 +78,7 @@ Raises:
 
 ## Alias `load_registry`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.runners.registry.load_registry`](ref:parrot.flows.dev_loop.test_scope.runners.registry).
+Re-exported from [`parrot.flows.dev_loop.test_scope.runners.registry.load_registry`](API-Reference-parrot.flows.dev_loop.test_scope.runners.registry).
 
 ## Function `marker_expression_for`
 
@@ -96,4 +96,4 @@ Returns: `str`
 
 ## Alias `prune_nested`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.mirror.prune_nested`](ref:parrot.flows.dev_loop.test_scope.mirror).
+Re-exported from [`parrot.flows.dev_loop.test_scope.mirror.prune_nested`](API-Reference-parrot.flows.dev_loop.test_scope.mirror).

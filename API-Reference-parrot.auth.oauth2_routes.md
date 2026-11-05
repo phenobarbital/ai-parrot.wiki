@@ -1,6 +1,6 @@
 # parrot.auth.oauth2_routes
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/auth/oauth2_routes.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/oauth2_routes.py)
 
 Generic OAuth 2.0 callback routes for AI-Parrot.
 
@@ -29,15 +29,15 @@ compatibility alias for the generic Jira callback handler.
 
 ## Alias `CredentialPersistenceError`
 
-Re-exported from [`parrot.auth.oauth2_base.CredentialPersistenceError`](ref:parrot.auth.oauth2_base).
+Re-exported from [`parrot.auth.oauth2_base.CredentialPersistenceError`](API-Reference-parrot.auth.oauth2_base).
 
 ## Alias `IntegrationsService`
 
-Re-exported from [`parrot.auth.oauth2.service.IntegrationsService`](ref:parrot.auth.oauth2.service).
+Re-exported from [`parrot.auth.oauth2.service.IntegrationsService`](API-Reference-parrot.auth.oauth2.service).
 
 ## Alias `WEB_OAUTH_ALLOWED_ORIGINS`
 
-Re-exported from [`parrot.conf.WEB_OAUTH_ALLOWED_ORIGINS`](ref:parrot.conf).
+Re-exported from [`parrot.conf.WEB_OAUTH_ALLOWED_ORIGINS`](API-Reference-parrot.conf).
 
 ## Function `handle_mcp_oauth2_callback`
 
@@ -60,7 +60,7 @@ Returns: `web.Response` — HTML response with success or error message.
 
 ## Alias `is_pending`
 
-Re-exported from [`parrot.mcp.oauth2_state.is_pending`](ref:parrot.mcp.oauth2_state).
+Re-exported from [`parrot.mcp.oauth2_state.is_pending`](API-Reference-parrot.mcp.oauth2_state).
 
 ## Attribute `logger`
 
@@ -102,7 +102,7 @@ from the ``ai-parrot-server`` satellite.
 
 ## Alias `resolve_pending_callback`
 
-Re-exported from [`parrot.mcp.oauth2_state.resolve_pending_callback`](ref:parrot.mcp.oauth2_state).
+Re-exported from [`parrot.mcp.oauth2_state.resolve_pending_callback`](API-Reference-parrot.mcp.oauth2_state).
 
 ## Function `setup_mcp_oauth2_callback`
 

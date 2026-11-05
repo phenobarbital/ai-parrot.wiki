@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.models.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/models/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/models/base.py)
 
 Pydantic v2 contracts for the dev-loop orchestration flow (FEAT-129).
 
@@ -39,11 +39,11 @@ Attributes:
 
 ## Alias `ChangeSet`
 
-Re-exported from [`parrot.flows.dev_loop.session_state.ChangeSet`](ref:parrot.flows.dev_loop.session_state).
+Re-exported from [`parrot.flows.dev_loop.session_state.ChangeSet`](API-Reference-parrot.flows.dev_loop.session_state).
 
 ## Alias `ChangedFile`
 
-Re-exported from [`parrot.flows.dev_loop.session_state.ChangedFile`](ref:parrot.flows.dev_loop.session_state).
+Re-exported from [`parrot.flows.dev_loop.session_state.ChangedFile`](API-Reference-parrot.flows.dev_loop.session_state).
 
 ## Class `CodeReviewFinding`
 
@@ -468,7 +468,7 @@ Fields:
 
 ## Alias `SeatUsageSummary`
 
-Re-exported from [`parrot.flows.dev_loop.session_state.SeatUsageSummary`](ref:parrot.flows.dev_loop.session_state).
+Re-exported from [`parrot.flows.dev_loop.session_state.SeatUsageSummary`](API-Reference-parrot.flows.dev_loop.session_state).
 
 ## Class `ShellCriterion`
 

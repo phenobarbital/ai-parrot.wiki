@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.extractors.loader
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/graphindex/extractors/loader.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/graphindex/extractors/loader.py)
 
 Loader-based extractor for GraphIndex.
 
@@ -26,15 +26,15 @@ Flat content (transcripts, plain text) always produces a single
 
 ## Alias `EbookSection`
 
-Re-exported from [`parrot.loaders.ebook.EbookSection`](ref:parrot.loaders.ebook).
+Re-exported from [`parrot.loaders.ebook.EbookSection`](API-Reference-parrot.loaders.ebook).
 
 ## Alias `EdgeKind`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.EdgeKind`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.EdgeKind`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `GraphDocument`
 
-Re-exported from [`parrot.knowledge.graphindex.models.GraphDocument`](ref:parrot.knowledge.graphindex.models).
+Re-exported from [`parrot.knowledge.graphindex.models.GraphDocument`](API-Reference-parrot.knowledge.graphindex.models).
 
 ## Attribute `HIERARCHICAL_LOADERS`
 
@@ -71,7 +71,7 @@ Returns: `tuple[list[UniversalNode], list[UniversalEdge]]` — Tuple of ``(nodes
 
 ## Alias `NodeKind`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.NodeKind`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.NodeKind`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Attribute `PLAIN_TEXT_EXTENSIONS`
 
@@ -79,7 +79,7 @@ Type: `set[str]`
 
 ## Alias `PageIndexToolkit`
 
-Re-exported from [`parrot.knowledge.pageindex.toolkit.PageIndexToolkit`](ref:parrot.knowledge.pageindex.toolkit).
+Re-exported from [`parrot.knowledge.pageindex.toolkit.PageIndexToolkit`](API-Reference-parrot.knowledge.pageindex.toolkit).
 
 ## Class `PlainTextLoader`
 
@@ -103,10 +103,10 @@ It is listed in :data:`HIERARCHICAL_LOADERS` so Markdown headings become
 
 ## Alias `UniversalEdge`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.UniversalEdge`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.UniversalEdge`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `UniversalNode`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Attribute `logger`

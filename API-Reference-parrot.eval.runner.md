@@ -1,6 +1,6 @@
 # parrot.eval.runner
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/eval/runner.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/eval/runner.py)
 
 EvalRunner + EvalReport for the Generic Agent Evaluation Harness.
 
@@ -18,15 +18,15 @@ FEAT-217 — Module 9.
 
 ## Alias `AbstractEvaluator`
 
-Re-exported from [`parrot.eval.evaluators.base.AbstractEvaluator`](ref:parrot.eval.evaluators.base).
+Re-exported from [`parrot.eval.evaluators.base.AbstractEvaluator`](API-Reference-parrot.eval.evaluators.base).
 
 ## Alias `AgentFactory`
 
-Re-exported from [`parrot.eval.sandbox.base.AgentFactory`](ref:parrot.eval.sandbox.base).
+Re-exported from [`parrot.eval.sandbox.base.AgentFactory`](API-Reference-parrot.eval.sandbox.base).
 
 ## Alias `EvalDataset`
 
-Re-exported from [`parrot.eval.models.EvalDataset`](ref:parrot.eval.models).
+Re-exported from [`parrot.eval.models.EvalDataset`](API-Reference-parrot.eval.models).
 
 ## Class `EvalReport`
 
@@ -55,7 +55,7 @@ Fields:
 
 ## Alias `EvalResult`
 
-Re-exported from [`parrot.eval.models.EvalResult`](ref:parrot.eval.models).
+Re-exported from [`parrot.eval.models.EvalResult`](API-Reference-parrot.eval.models).
 
 ## Class `EvalRunConfig`
 
@@ -101,30 +101,30 @@ Returns: `EvalReport` — ``EvalReport`` with all results, aggregated metrics, a
 
 ## Alias `EvalTask`
 
-Re-exported from [`parrot.eval.models.EvalTask`](ref:parrot.eval.models).
+Re-exported from [`parrot.eval.models.EvalTask`](API-Reference-parrot.eval.models).
 
 ## Alias `EventRegistry`
 
-Re-exported from [`parrot.core.events.lifecycle.EventRegistry`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.EventRegistry`](API-Reference-parrot.core.events.lifecycle).
 
 ## Alias `RolloutStrategy`
 
-Re-exported from [`parrot.eval.rollout.RolloutStrategy`](ref:parrot.eval.rollout).
+Re-exported from [`parrot.eval.rollout.RolloutStrategy`](API-Reference-parrot.eval.rollout).
 
 ## Alias `Sandbox`
 
-Re-exported from [`parrot.eval.sandbox.base.Sandbox`](ref:parrot.eval.sandbox.base).
+Re-exported from [`parrot.eval.sandbox.base.Sandbox`](API-Reference-parrot.eval.sandbox.base).
 
 ## Alias `SandboxProvider`
 
-Re-exported from [`parrot.eval.sandbox.base.SandboxProvider`](ref:parrot.eval.sandbox.base).
+Re-exported from [`parrot.eval.sandbox.base.SandboxProvider`](API-Reference-parrot.eval.sandbox.base).
 
 ## Alias `SandboxSpec`
 
-Re-exported from [`parrot.eval.sandbox.base.SandboxSpec`](ref:parrot.eval.sandbox.base).
+Re-exported from [`parrot.eval.sandbox.base.SandboxSpec`](API-Reference-parrot.eval.sandbox.base).
 
 ## Alias `Trajectory`
 
-Re-exported from [`parrot.eval.models.Trajectory`](ref:parrot.eval.models).
+Re-exported from [`parrot.eval.models.Trajectory`](API-Reference-parrot.eval.models).
 
 ## Attribute `logger`

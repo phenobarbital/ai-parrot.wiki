@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.tool
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/dataset_manager/tool.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/dataset_manager/tool.py)
 
 DatasetManager: A Toolkit and Data Catalog for PandasAgent.
 
@@ -13,19 +13,19 @@ Provides:
 
 ## Alias `AbstractPermissionResolver`
 
-Re-exported from [`parrot.auth.resolver.AbstractPermissionResolver`](ref:parrot.auth.resolver).
+Re-exported from [`parrot.auth.resolver.AbstractPermissionResolver`](API-Reference-parrot.auth.resolver).
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](ref:parrot.tools.toolkit).
+Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.tools.toolkit).
 
 ## Alias `DataPlanePolicyGuard`
 
-Re-exported from [`parrot.auth.dataplane_guard.DataPlanePolicyGuard`](ref:parrot.auth.dataplane_guard).
+Re-exported from [`parrot.auth.dataplane_guard.DataPlanePolicyGuard`](API-Reference-parrot.auth.dataplane_guard).
 
 ## Alias `DataSource`
 
-Re-exported from [`parrot.tools.dataset_manager.sources.base.DataSource`](ref:parrot.tools.dataset_manager.sources.base).
+Re-exported from [`parrot.tools.dataset_manager.sources.base.DataSource`](API-Reference-parrot.tools.dataset_manager.sources.base).
 
 ## Class `DatasetEntry`
 
@@ -1496,19 +1496,19 @@ in this ``DatasetManager`` instance OR lacks a spatial profile.
 
 ## Alias `DatasetManagerConfig`
 
-Re-exported from [`parrot.tools.dataset_manager.config.DatasetManagerConfig`](ref:parrot.tools.dataset_manager.config).
+Re-exported from [`parrot.tools.dataset_manager.config.DatasetManagerConfig`](API-Reference-parrot.tools.dataset_manager.config).
 
 ## Alias `DatasetPolicyGuard`
 
-Re-exported from [`parrot.auth.dataset_guard.DatasetPolicyGuard`](ref:parrot.auth.dataset_guard).
+Re-exported from [`parrot.auth.dataset_guard.DatasetPolicyGuard`](API-Reference-parrot.auth.dataset_guard).
 
 ## Alias `DatasourceSpec`
 
-Re-exported from [`parrot.tools.dataset_manager.config.DatasourceSpec`](ref:parrot.tools.dataset_manager.config).
+Re-exported from [`parrot.tools.dataset_manager.config.DatasourceSpec`](API-Reference-parrot.tools.dataset_manager.config).
 
 ## Alias `FileDatasource`
 
-Re-exported from [`parrot.tools.dataset_manager.config.FileDatasource`](ref:parrot.tools.dataset_manager.config).
+Re-exported from [`parrot.tools.dataset_manager.config.FileDatasource`](API-Reference-parrot.tools.dataset_manager.config).
 
 ## Class `FileEntry`
 
@@ -1541,34 +1541,34 @@ Fields:
 
 ## Alias `FilterDefinition`
 
-Re-exported from [`parrot.tools.dataset_manager.filtering.contracts.FilterDefinition`](ref:parrot.tools.dataset_manager.filtering.contracts).
+Re-exported from [`parrot.tools.dataset_manager.filtering.contracts.FilterDefinition`](API-Reference-parrot.tools.dataset_manager.filtering.contracts).
 
 ## Alias `FilterResult`
 
-Re-exported from [`parrot.tools.dataset_manager.filtering.contracts.FilterResult`](ref:parrot.tools.dataset_manager.filtering.contracts).
+Re-exported from [`parrot.tools.dataset_manager.filtering.contracts.FilterResult`](API-Reference-parrot.tools.dataset_manager.filtering.contracts).
 
 ## Alias `PermissionContext`
 
-Re-exported from [`parrot.auth.permission.PermissionContext`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.PermissionContext`](API-Reference-parrot.auth.permission).
 
 ## Alias `REDIS_DATASET_URL`
 
-Re-exported from [`parrot.conf.REDIS_DATASET_URL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.REDIS_DATASET_URL`](API-Reference-parrot.conf).
 
 ## Alias `SpatialFilterSpec`
 
-Re-exported from [`parrot.tools.dataset_manager.spatial.contracts.SpatialFilterSpec`](ref:parrot.tools.dataset_manager.spatial.contracts).
+Re-exported from [`parrot.tools.dataset_manager.spatial.contracts.SpatialFilterSpec`](API-Reference-parrot.tools.dataset_manager.spatial.contracts).
 
 ## Alias `SpatialLayerResult`
 
-Re-exported from [`parrot.tools.dataset_manager.spatial.contracts.SpatialLayerResult`](ref:parrot.tools.dataset_manager.spatial.contracts).
+Re-exported from [`parrot.tools.dataset_manager.spatial.contracts.SpatialLayerResult`](API-Reference-parrot.tools.dataset_manager.spatial.contracts).
 
 ## Alias `SpatialResult`
 
-Re-exported from [`parrot.tools.dataset_manager.spatial.contracts.SpatialResult`](ref:parrot.tools.dataset_manager.spatial.contracts).
+Re-exported from [`parrot.tools.dataset_manager.spatial.contracts.SpatialResult`](API-Reference-parrot.tools.dataset_manager.spatial.contracts).
 
 ## Alias `lazy_import`
 
-Re-exported from [`parrot._imports.lazy_import`](ref:parrot._imports).
+Re-exported from [`parrot._imports.lazy_import`](API-Reference-parrot._imports).
 
 ## Attribute `logger`

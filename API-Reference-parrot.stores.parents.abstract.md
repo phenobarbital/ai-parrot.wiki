@@ -1,6 +1,6 @@
 # parrot.stores.parents.abstract
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/stores/parents/abstract.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/stores/parents/abstract.py)
 
 Abstract base class for parent document searchers.
 
@@ -59,4 +59,4 @@ Returns: `bool` — True if the backend is reachable, False otherwise.
 
 ## Alias `Document`
 
-Re-exported from [`parrot.stores.models.Document`](ref:parrot.stores.models).
+Re-exported from [`parrot.stores.models.Document`](API-Reference-parrot.stores.models).

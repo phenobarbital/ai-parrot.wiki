@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.mcp_persistence
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/mcp_persistence.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/telegram/mcp_persistence.py)
 
 Telegram MCP Persistence Service — DocumentDB CRUD for /add_mcp configs.
 
@@ -30,7 +30,7 @@ Usage::
 
 ## Alias `DocumentDb`
 
-Re-exported from [`parrot.interfaces.documentdb.DocumentDb`](ref:parrot.interfaces.documentdb).
+Re-exported from [`parrot.interfaces.documentdb.DocumentDb`](API-Reference-parrot.interfaces.documentdb).
 
 ## Class `TelegramMCPPersistenceService`
 
@@ -161,4 +161,4 @@ Returns: `bool` — ``True`` when ``parrot.conf.USE_DOCUMENTDB`` is enabled.
 
 ## Alias `parrot_conf`
 
-Re-exported from [`parrot.conf`](ref:parrot).
+Re-exported from [`parrot.conf`](API-Reference-parrot).

@@ -1,6 +1,6 @@
 # parrot.mcp.server
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/mcp/server.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/mcp/server.py)
 
 MCP Server Implementation - Expose AI-Parrot Tools via MCP Protocol
 =================================================================
@@ -9,11 +9,11 @@ as MCP tools that can be consumed by any MCP client.
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Alias `HttpMCPServer`
 
-Re-exported from [`parrot.mcp.transports.http.HttpMCPServer`](ref:parrot.mcp.transports.http).
+Re-exported from [`parrot.mcp.transports.http.HttpMCPServer`](API-Reference-parrot.mcp.transports.http).
 
 ## Class `MCPServer`
 
@@ -58,23 +58,23 @@ Start the server.
 
 ## Alias `MCPServerConfig`
 
-Re-exported from [`parrot.mcp.config.MCPServerConfig`](ref:parrot.mcp.config).
+Re-exported from [`parrot.mcp.config.MCPServerConfig`](API-Reference-parrot.mcp.config).
 
 ## Alias `SseMCPServer`
 
-Re-exported from [`parrot.mcp.transports.sse.SseMCPServer`](ref:parrot.mcp.transports.sse).
+Re-exported from [`parrot.mcp.transports.sse.SseMCPServer`](API-Reference-parrot.mcp.transports.sse).
 
 ## Alias `StdioMCPServer`
 
-Re-exported from [`parrot.mcp.transports.stdio.StdioMCPServer`](ref:parrot.mcp.transports.stdio).
+Re-exported from [`parrot.mcp.transports.stdio.StdioMCPServer`](API-Reference-parrot.mcp.transports.stdio).
 
 ## Alias `StreamableHttpMCPServer`
 
-Re-exported from [`parrot.mcp.transports.streamable_http.StreamableHttpMCPServer`](ref:parrot.mcp.transports.streamable_http).
+Re-exported from [`parrot.mcp.transports.streamable_http.StreamableHttpMCPServer`](API-Reference-parrot.mcp.transports.streamable_http).
 
 ## Alias `UnixMCPServer`
 
-Re-exported from [`parrot.mcp.transports.unix.UnixMCPServer`](ref:parrot.mcp.transports.unix).
+Re-exported from [`parrot.mcp.transports.unix.UnixMCPServer`](API-Reference-parrot.mcp.transports.unix).
 
 ## Function `create_http_mcp_server`
 
@@ -164,4 +164,4 @@ Main CLI entry point.
 
 ## Alias `quic_attr`
 
-Re-exported from [`parrot.mcp._quic.quic_attr`](ref:parrot.mcp._quic).
+Re-exported from [`parrot.mcp._quic.quic_attr`](API-Reference-parrot.mcp._quic).

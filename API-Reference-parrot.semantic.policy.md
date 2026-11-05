@@ -1,12 +1,12 @@
 # parrot.semantic.policy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-semantic/src/parrot/semantic/policy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-semantic/src/parrot/semantic/policy.py)
 
 Model policy side-file: grants, masks, RLS, and saved queries.
 
 ## Alias `Limits`
 
-Re-exported from [`parrot.semantic.models.Limits`](ref:parrot.semantic.models).
+Re-exported from [`parrot.semantic.models.Limits`](API-Reference-parrot.semantic.models).
 
 ## Class `MaskRule`
 
@@ -22,7 +22,7 @@ Fields:
 
 ## Alias `ModelMember`
 
-Re-exported from [`parrot.semantic.models.ModelMember`](ref:parrot.semantic.models).
+Re-exported from [`parrot.semantic.models.ModelMember`](API-Reference-parrot.semantic.models).
 
 ## Class `ModelPolicy`
 
@@ -93,7 +93,7 @@ Returns: `MaskRule | None`
 
 ## Alias `RlsRule`
 
-Re-exported from [`parrot.auth.RlsRule`](ref:parrot.auth).
+Re-exported from [`parrot.auth.RlsRule`](API-Reference-parrot.auth).
 
 ## Class `RoleGrant`
 
@@ -123,11 +123,11 @@ Fields:
 
 ## Alias `SemanticPolicyError`
 
-Re-exported from [`parrot.semantic.errors.SemanticPolicyError`](ref:parrot.semantic.errors).
+Re-exported from [`parrot.semantic.errors.SemanticPolicyError`](API-Reference-parrot.semantic.errors).
 
 ## Alias `SemanticQuery`
 
-Re-exported from [`parrot.semantic.models.SemanticQuery`](ref:parrot.semantic.models).
+Re-exported from [`parrot.semantic.models.SemanticQuery`](API-Reference-parrot.semantic.models).
 
 ## Function `load_policy`
 

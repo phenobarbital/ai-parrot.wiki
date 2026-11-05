@@ -1,6 +1,6 @@
 # parrot_tools.security.secrets_iac_toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/security/secrets_iac_toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/security/secrets_iac_toolkit.py)
 
 Secrets and Infrastructure as Code Security Toolkit.
 
@@ -9,27 +9,27 @@ and secrets detection. All public async methods automatically become agent tools
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot_tools.toolkit.AbstractToolkit`](ref:parrot_tools.toolkit).
+Re-exported from `parrot_tools.toolkit.AbstractToolkit`.
 
 ## Alias `CheckovConfig`
 
-Re-exported from [`parrot_tools.security.checkov.config.CheckovConfig`](ref:parrot_tools.security.checkov.config).
+Re-exported from [`parrot_tools.security.checkov.config.CheckovConfig`](API-Reference-parrot_tools.security.checkov.config).
 
 ## Alias `CheckovExecutor`
 
-Re-exported from [`parrot_tools.security.checkov.executor.CheckovExecutor`](ref:parrot_tools.security.checkov.executor).
+Re-exported from [`parrot_tools.security.checkov.executor.CheckovExecutor`](API-Reference-parrot_tools.security.checkov.executor).
 
 ## Alias `CheckovParser`
 
-Re-exported from [`parrot_tools.security.checkov.parser.CheckovParser`](ref:parrot_tools.security.checkov.parser).
+Re-exported from [`parrot_tools.security.checkov.parser.CheckovParser`](API-Reference-parrot_tools.security.checkov.parser).
 
 ## Alias `ComparisonDelta`
 
-Re-exported from [`parrot_tools.security.models.ComparisonDelta`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.ComparisonDelta`](API-Reference-parrot_tools.security.models).
 
 ## Alias `ScanResult`
 
-Re-exported from [`parrot_tools.security.models.ScanResult`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.ScanResult`](API-Reference-parrot_tools.security.models).
 
 ## Class `SecretsIaCToolkit`
 
@@ -305,8 +305,8 @@ Raises:
 
 ## Alias `SecurityFinding`
 
-Re-exported from [`parrot_tools.security.models.SecurityFinding`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.SecurityFinding`](API-Reference-parrot_tools.security.models).
 
 ## Alias `SeverityLevel`
 
-Re-exported from [`parrot_tools.security.models.SeverityLevel`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.SeverityLevel`](API-Reference-parrot_tools.security.models).

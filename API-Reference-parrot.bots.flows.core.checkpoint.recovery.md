@@ -1,6 +1,6 @@
 # parrot.bots.flows.core.checkpoint.recovery
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/flows/core/checkpoint/recovery.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/flows/core/checkpoint/recovery.py)
 
 FlowRecoveryService — graceful-shutdown suspend + dump (FEAT-399, TASK-2054).
 
@@ -15,11 +15,11 @@ suspends on shutdown; it never scans for or relaunches suspended flows.
 
 ## Alias `AgentsFlow`
 
-Re-exported from [`parrot.bots.flows.flow.flow.AgentsFlow`](ref:parrot.bots.flows.flow.flow).
+Re-exported from [`parrot.bots.flows.flow.flow.AgentsFlow`](API-Reference-parrot.bots.flows.flow.flow).
 
 ## Alias `FLOW_CHECKPOINT_SHUTDOWN_DEADLINE`
 
-Re-exported from [`parrot.conf.FLOW_CHECKPOINT_SHUTDOWN_DEADLINE`](ref:parrot.conf).
+Re-exported from [`parrot.conf.FLOW_CHECKPOINT_SHUTDOWN_DEADLINE`](API-Reference-parrot.conf).
 
 ## Class `FlowRecoveryService`
 

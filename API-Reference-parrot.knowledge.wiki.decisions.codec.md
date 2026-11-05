@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.decisions.codec
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/codec.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/codec.py)
 
 Reversible ``DecisionRecord`` <-> wiki page mapping (FEAT-578 Module 1).
 
@@ -17,27 +17,27 @@ for humans and for the generic wiki search surface — never a source of truth.
 
 ## Alias `ADR_CATEGORY`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_CATEGORY`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_CATEGORY`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `ADR_INVALID_ID`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_INVALID_ID`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_INVALID_ID`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `ADR_RECORD_TOO_LARGE`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_RECORD_TOO_LARGE`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_RECORD_TOO_LARGE`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `ADR_SCHEMA_UNSUPPORTED`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_SCHEMA_UNSUPPORTED`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_SCHEMA_UNSUPPORTED`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionError`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionError`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionError`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionRecord`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionRecord`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionRecord`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Attribute `ENVELOPE_MARKER`
 
@@ -45,11 +45,11 @@ Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionRecord`](ref:p
 
 ## Alias `MAX_RECORD_BYTES`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.MAX_RECORD_BYTES`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.MAX_RECORD_BYTES`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `WikiPageRecord`
 
-Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Function `candidate_decision_id`
 
@@ -147,7 +147,7 @@ Returns: `str`
 
 ## Alias `estimate_tokens`
 
-Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Function `normalize_rel_path`
 

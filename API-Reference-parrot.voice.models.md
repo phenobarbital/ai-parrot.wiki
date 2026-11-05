@@ -1,6 +1,6 @@
 # parrot.voice.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/voice/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/voice/models.py)
 
 Voice Module Data Models
 
@@ -112,7 +112,7 @@ Returns: `Dict[str, Any]`
 
 ## Alias `VoiceProvider`
 
-Re-exported from [`parrot.models.voice.VoiceProvider`](ref:parrot.models.voice).
+Re-exported from [`parrot.models.voice.VoiceProvider`](API-Reference-parrot.models.voice).
 
 ## Class `VoiceResponse`
 

@@ -1,6 +1,6 @@
 # parrot.storage.chat
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/storage/chat.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/storage/chat.py)
 
 Unified hot+cold chat storage.
 
@@ -11,7 +11,7 @@ FEAT-103: Migrated from DocumentDB to DynamoDB.
 
 ## Alias `ChatMessage`
 
-Re-exported from [`parrot.storage.models.ChatMessage`](ref:parrot.storage.models).
+Re-exported from [`parrot.storage.models.ChatMessage`](API-Reference-parrot.storage.models).
 
 ## Class `ChatStorage`
 
@@ -199,16 +199,16 @@ Returns: `List[Dict[str, str]]` — List of {role, content} dicts ready for the 
 
 ## Alias `MessageRole`
 
-Re-exported from [`parrot.storage.models.MessageRole`](ref:parrot.storage.models).
+Re-exported from [`parrot.storage.models.MessageRole`](API-Reference-parrot.storage.models).
 
 ## Alias `Source`
 
-Re-exported from [`parrot.storage.models.Source`](ref:parrot.storage.models).
+Re-exported from [`parrot.storage.models.Source`](API-Reference-parrot.storage.models).
 
 ## Alias `ToolCall`
 
-Re-exported from [`parrot.storage.models.ToolCall`](ref:parrot.storage.models).
+Re-exported from [`parrot.storage.models.ToolCall`](API-Reference-parrot.storage.models).
 
 ## Alias `render_history`
 
-Re-exported from [`parrot.memory.render.render_history`](ref:parrot.memory.render).
+Re-exported from [`parrot.memory.render.render_history`](API-Reference-parrot.memory.render).

@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.rule_evaluator
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/rule_evaluator.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/rule_evaluator.py)
 
 Authoritative server-side rule evaluator for FormSchema conditional sections.
 
@@ -27,31 +27,31 @@ Design notes (spec §8):
 
 ## Alias `ConditionOperator`
 
-Re-exported from [`parrot_formdesigner.core.constraints.ConditionOperator`](ref:parrot_formdesigner.core.constraints).
+Re-exported from [`parrot_formdesigner.core.constraints.ConditionOperator`](API-Reference-parrot_formdesigner.core.constraints).
 
 ## Alias `DependencyOperation`
 
-Re-exported from [`parrot_formdesigner.core.constraints.DependencyOperation`](ref:parrot_formdesigner.core.constraints).
+Re-exported from [`parrot_formdesigner.core.constraints.DependencyOperation`](API-Reference-parrot_formdesigner.core.constraints).
 
 ## Alias `DependencyRule`
 
-Re-exported from [`parrot_formdesigner.core.constraints.DependencyRule`](ref:parrot_formdesigner.core.constraints).
+Re-exported from [`parrot_formdesigner.core.constraints.DependencyRule`](API-Reference-parrot_formdesigner.core.constraints).
 
 ## Alias `FieldCondition`
 
-Re-exported from [`parrot_formdesigner.core.constraints.FieldCondition`](ref:parrot_formdesigner.core.constraints).
+Re-exported from [`parrot_formdesigner.core.constraints.FieldCondition`](API-Reference-parrot_formdesigner.core.constraints).
 
 ## Alias `FormField`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormField`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormField`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `PostDependency`
 
-Re-exported from [`parrot_formdesigner.core.constraints.PostDependency`](ref:parrot_formdesigner.core.constraints).
+Re-exported from [`parrot_formdesigner.core.constraints.PostDependency`](API-Reference-parrot_formdesigner.core.constraints).
 
 ## Class `RuleEvaluator`
 
@@ -103,14 +103,14 @@ Fields:
 
 ## Alias `find_field_by_uid`
 
-Re-exported from [`parrot_formdesigner.core.resolution.find_field_by_uid`](ref:parrot_formdesigner.core.resolution).
+Re-exported from [`parrot_formdesigner.core.resolution.find_field_by_uid`](API-Reference-parrot_formdesigner.core.resolution).
 
 ## Attribute `logger`
 
 ## Alias `resolve_answer`
 
-Re-exported from [`parrot_formdesigner.core.resolution.resolve_answer`](ref:parrot_formdesigner.core.resolution).
+Re-exported from [`parrot_formdesigner.core.resolution.resolve_answer`](API-Reference-parrot_formdesigner.core.resolution).
 
 ## Alias `walk_fields`
 
-Re-exported from [`parrot_formdesigner.core.schema.walk_fields`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.walk_fields`](API-Reference-parrot_formdesigner.core.schema).

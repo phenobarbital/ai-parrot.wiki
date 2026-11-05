@@ -1,10 +1,10 @@
 # parrot_tools.interfaces.workday.parsers.location_parsers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/parsers/location_parsers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/parsers/location_parsers.py)
 
 ## Alias `ensure_list`
 
-Re-exported from [`parrot_tools.interfaces.workday.utils.ensure_list`](ref:parrot_tools.interfaces.workday.utils).
+Re-exported from [`parrot_tools.interfaces.workday.utils.ensure_list`](API-Reference-parrot_tools.interfaces.workday.utils).
 
 ## Function `parse_location_data`
 

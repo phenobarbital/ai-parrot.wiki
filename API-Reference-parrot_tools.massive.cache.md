@@ -1,6 +1,6 @@
 # parrot_tools.massive.cache
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/massive/cache.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/massive/cache.py)
 
 Cache layer for MassiveToolkit with per-endpoint TTLs.
 
@@ -13,7 +13,7 @@ Different endpoints have different data freshness requirements:
 
 ## Alias `DEFAULT_TOOL_CACHE_TTL`
 
-Re-exported from [`parrot_tools.cache.DEFAULT_TOOL_CACHE_TTL`](ref:parrot_tools.cache).
+Re-exported from [`parrot_tools.cache.DEFAULT_TOOL_CACHE_TTL`](API-Reference-parrot_tools.cache).
 
 ## Class `MassiveCache`
 
@@ -103,4 +103,4 @@ Close the underlying cache connection.
 
 ## Alias `ToolCache`
 
-Re-exported from [`parrot_tools.cache.ToolCache`](ref:parrot_tools.cache).
+Re-exported from [`parrot_tools.cache.ToolCache`](API-Reference-parrot_tools.cache).

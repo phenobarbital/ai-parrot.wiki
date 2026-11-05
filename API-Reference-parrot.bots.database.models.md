@@ -1,10 +1,10 @@
 # parrot.bots.database.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/database/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/database/models.py)
 
 ## Alias `Completeness`
 
-Re-exported from [`parrot.knowledge.wiki.schema.table_metadata.Completeness`](ref:parrot.knowledge.wiki.schema.table_metadata).
+Re-exported from [`parrot.knowledge.wiki.schema.table_metadata.Completeness`](API-Reference-parrot.knowledge.wiki.schema.table_metadata).
 
 ## Class `DatabaseResponse`
 
@@ -94,7 +94,7 @@ Type: `Dict[QueryIntent, OutputComponent]`
 
 ## Alias `MetadataSource`
 
-Re-exported from [`parrot.knowledge.wiki.schema.table_metadata.MetadataSource`](ref:parrot.knowledge.wiki.schema.table_metadata).
+Re-exported from [`parrot.knowledge.wiki.schema.table_metadata.MetadataSource`](API-Reference-parrot.knowledge.wiki.schema.table_metadata).
 
 ## Class `OutputComponent`
 
@@ -106,7 +106,7 @@ Defines the desired format of the response.
 
 ## Alias `PandasTable`
 
-Re-exported from [`parrot.models.tables.PandasTable`](ref:parrot.models.tables).
+Re-exported from [`parrot.models.tables.PandasTable`](API-Reference-parrot.models.tables).
 
 ## Class `QueryDataset`
 
@@ -265,7 +265,7 @@ Returns: `Dict[str, 'TableMetadata']`
 
 ## Alias `TableMetadata`
 
-Re-exported from [`parrot.knowledge.wiki.schema.table_metadata.TableMetadata`](ref:parrot.knowledge.wiki.schema.table_metadata).
+Re-exported from [`parrot.knowledge.wiki.schema.table_metadata.TableMetadata`](API-Reference-parrot.knowledge.wiki.schema.table_metadata).
 
 ## Class `UserRole`
 

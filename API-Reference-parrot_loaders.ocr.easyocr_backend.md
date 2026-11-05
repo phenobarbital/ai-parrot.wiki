@@ -1,6 +1,6 @@
 # parrot_loaders.ocr.easyocr_backend
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-loaders/src/parrot_loaders/ocr/easyocr_backend.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-loaders/src/parrot_loaders/ocr/easyocr_backend.py)
 
 EasyOCR backend for parrot_loaders.
 
@@ -41,4 +41,4 @@ Returns: `List[OCRBlock]` — A list of :class:`OCRBlock` instances, one per Eas
 
 ## Alias `OCRBlock`
 
-Re-exported from [`parrot_loaders.ocr.models.OCRBlock`](ref:parrot_loaders.ocr.models).
+Re-exported from [`parrot_loaders.ocr.models.OCRBlock`](API-Reference-parrot_loaders.ocr.models).

@@ -1,6 +1,6 @@
 # parrot.sdd.techwiki.bundle
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/sdd/techwiki/bundle.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/techwiki/bundle.py)
 
 Bundle authored, decision, and generated pages for the technical wiki.
 
@@ -15,6 +15,7 @@ One page in the assembled wiki bundle.
 | `title` | `str` |  |  |
 | `name` | `str` |  |  |
 | `body` | `str` |  |  |
+| `module` | `str \| None` | `None` |  |
 
 Fields:
 
@@ -25,6 +26,7 @@ Fields:
 | `title` | `str` |  |  |
 | `name` | `str` |  |  |
 | `body` | `str` |  |  |
+| `module` | `str \| None` | `None` |  |
 
 ## Class `BundleReport`
 
@@ -40,6 +42,7 @@ Summary and validation outcome for a bundle assembly.
 | `skipped_modules` | `list[dict[str, Any]]` | `list()` |  |
 | `collisions` | `list[dict[str, str]]` | `list()` |  |
 | `dangling` | `list[dict[str, str]]` | `list()` |  |
+| `unlinked` | `list[dict[str, str]]` | `list()` |  |
 
 Fields:
 
@@ -53,10 +56,11 @@ Fields:
 | `skipped_modules` | `list[dict[str, Any]]` | `field(default_factory=list)` |  |
 | `collisions` | `list[dict[str, str]]` | `field(default_factory=list)` |  |
 | `dangling` | `list[dict[str, str]]` | `field(default_factory=list)` |  |
+| `unlinked` | `list[dict[str, str]]` | `field(default_factory=list)` |  |
 
 ### Method `BundleReport.ok`
 
-Return whether the bundle has neither collisions nor dangling links.
+Return whether the bundle has neither collisions nor dangling links (unlinked rows do not count).
 
 `ok() -> bool`
 
@@ -64,11 +68,15 @@ Returns: `bool`
 
 ## Alias `PageNameError`
 
-Re-exported from [`parrot.sdd.techwiki.naming.PageNameError`](ref:parrot.sdd.techwiki.naming).
+Re-exported from [`parrot.sdd.techwiki.naming.PageNameError`](API-Reference-parrot.sdd.techwiki.naming).
 
 ## Alias `TechwikiConfig`
 
-Re-exported from [`parrot.sdd.techwiki.config.TechwikiConfig`](ref:parrot.sdd.techwiki.config).
+Re-exported from [`parrot.sdd.techwiki.config.TechwikiConfig`](API-Reference-parrot.sdd.techwiki.config).
+
+## Alias `UNLINK`
+
+Re-exported from [`parrot.sdd.techwiki.naming.UNLINK`](API-Reference-parrot.sdd.techwiki.naming).
 
 ## Function `assemble`
 
@@ -114,13 +122,21 @@ Returns: `list[BundlePage]` — Authored pages in configured section order, foll
 
 ## Attribute `logger`
 
+## Alias `page_href`
+
+Re-exported from [`parrot.sdd.techwiki.naming.page_href`](API-Reference-parrot.sdd.techwiki.naming).
+
+## Alias `page_link`
+
+Re-exported from [`parrot.sdd.techwiki.naming.page_link`](API-Reference-parrot.sdd.techwiki.naming).
+
 ## Alias `page_name`
 
-Re-exported from [`parrot.sdd.techwiki.naming.page_name`](ref:parrot.sdd.techwiki.naming).
+Re-exported from [`parrot.sdd.techwiki.naming.page_name`](API-Reference-parrot.sdd.techwiki.naming).
 
 ## Alias `page_title`
 
-Re-exported from [`parrot.sdd.techwiki.naming.page_title`](ref:parrot.sdd.techwiki.naming).
+Re-exported from [`parrot.sdd.techwiki.naming.page_title`](API-Reference-parrot.sdd.techwiki.naming).
 
 ## Function `report_payload`
 
@@ -136,7 +152,7 @@ Returns: `dict[str, Any]` — A dict whose first key is ``skipped_modules``; rem
 
 ## Alias `rewrite_links`
 
-Re-exported from [`parrot.sdd.techwiki.naming.rewrite_links`](ref:parrot.sdd.techwiki.naming).
+Re-exported from [`parrot.sdd.techwiki.naming.rewrite_links`](API-Reference-parrot.sdd.techwiki.naming).
 
 ## Function `write_bundle`
 
@@ -157,6 +173,11 @@ directory (CI does) or sync with deletion.
 ## Function `write_navigation`
 
 Write only the Home and Sidebar navigation files.
+
+Both list every authored and decision page as a plain Markdown link (never ``[[Page]]``, which GitHub
+cannot render by the hundreds in a wiki this size). For the reference section they link only the index
+page (``module is None``), since the thousands of module pages belong on the index; Home also shows the
+full page count of every section.
 
 `write_navigation(pages: list[BundlePage], report: BundleReport, cfg: TechwikiConfig, out: Path) -> None`
 

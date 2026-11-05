@@ -1,12 +1,12 @@
 # parrot.knowledge.manuals.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/manuals/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/manuals/models.py)
 
 Typed manual/procedure models — the data plane of FEAT-601 (spec §2, §3 M2).
 
 ## Alias `AnswerProvenance`
 
-Re-exported from [`parrot.knowledge.common.provenance.AnswerProvenance`](ref:parrot.knowledge.common.provenance).
+Re-exported from [`parrot.knowledge.common.provenance.AnswerProvenance`](API-Reference-parrot.knowledge.common.provenance).
 
 ## Class `Applicability`
 
@@ -77,15 +77,15 @@ Fields:
 
 ## Alias `Evidence`
 
-Re-exported from [`parrot.knowledge.common.provenance.Evidence`](ref:parrot.knowledge.common.provenance).
+Re-exported from [`parrot.knowledge.common.provenance.Evidence`](API-Reference-parrot.knowledge.common.provenance).
 
 ## Alias `Extracted`
 
-Re-exported from [`parrot.knowledge.common.provenance.Extracted`](ref:parrot.knowledge.common.provenance).
+Re-exported from [`parrot.knowledge.common.provenance.Extracted`](API-Reference-parrot.knowledge.common.provenance).
 
 ## Alias `FieldProvenance`
 
-Re-exported from [`parrot.knowledge.common.provenance.FieldProvenance`](ref:parrot.knowledge.common.provenance).
+Re-exported from [`parrot.knowledge.common.provenance.FieldProvenance`](API-Reference-parrot.knowledge.common.provenance).
 
 ## Class `Hazard`
 
@@ -115,7 +115,7 @@ Fields:
 
 ## Alias `MAX_QUOTE_CHARS`
 
-Re-exported from [`parrot.knowledge.common.provenance.MAX_QUOTE_CHARS`](ref:parrot.knowledge.common.provenance).
+Re-exported from [`parrot.knowledge.common.provenance.MAX_QUOTE_CHARS`](API-Reference-parrot.knowledge.common.provenance).
 
 ## Class `ManualCard`
 
@@ -447,7 +447,7 @@ Fields:
 
 ## Alias `TocEntry`
 
-Re-exported from [`parrot.knowledge.bookstore.models.TocEntry`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.TocEntry`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Class `ToolRef`
 
@@ -463,7 +463,7 @@ Fields:
 
 ## Alias `VerificationState`
 
-Re-exported from [`parrot.knowledge.common.provenance.VerificationState`](ref:parrot.knowledge.common.provenance).
+Re-exported from [`parrot.knowledge.common.provenance.VerificationState`](API-Reference-parrot.knowledge.common.provenance).
 
 ## Function `applies`
 

@@ -1,6 +1,6 @@
 # parrot.bots.guardrails.events
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/guardrails/events.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/guardrails/events.py)
 
 Guardrail telemetry lifecycle event (FEAT-396).
 
@@ -45,4 +45,4 @@ Fields:
 
 ## Alias `LifecycleEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.LifecycleEvent`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.LifecycleEvent`](API-Reference-parrot.core.events.lifecycle).

@@ -1,6 +1,6 @@
 # parrot.bots.prompts.presets
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/prompts/presets.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/prompts/presets.py)
 
 Preset registry for common PromptBuilder configurations.
 
@@ -11,11 +11,11 @@ See spec: sdd/specs/composable-prompt-layer.spec.md (Section 3.4)
 
 ## Alias `CAPABILITIES_LAYER`
 
-Re-exported from [`parrot.bots.prompts.domain_layers.CAPABILITIES_LAYER`](ref:parrot.bots.prompts.domain_layers).
+Re-exported from [`parrot.bots.prompts.domain_layers.CAPABILITIES_LAYER`](API-Reference-parrot.bots.prompts.domain_layers).
 
 ## Alias `PromptBuilder`
 
-Re-exported from [`parrot.bots.prompts.builder.PromptBuilder`](ref:parrot.bots.prompts.builder).
+Re-exported from [`parrot.bots.prompts.builder.PromptBuilder`](API-Reference-parrot.bots.prompts.builder).
 
 ## Function `get_preset`
 

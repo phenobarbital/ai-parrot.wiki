@@ -1,6 +1,6 @@
 # parrot.observability.recorders.prometheus_recorder
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/observability/recorders/prometheus_recorder.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/observability/recorders/prometheus_recorder.py)
 
 PrometheusUsageRecorder — pull-based metrics backend (described, lazy-loaded).
 
@@ -18,7 +18,7 @@ and ``model``. NEVER ``trace_id``/``user_id``/``session_id``/prompt content.
 
 ## Alias `AbstractLogger`
 
-Re-exported from [`parrot.observability.recorders.base.AbstractLogger`](ref:parrot.observability.recorders.base).
+Re-exported from [`parrot.observability.recorders.base.AbstractLogger`](API-Reference-parrot.observability.recorders.base).
 
 ## Class `PrometheusUsageRecorder`
 
@@ -42,6 +42,6 @@ Update Prometheus instruments from *record* (no network in hot path).
 
 ## Alias `UsageRecord`
 
-Re-exported from [`parrot.observability.recorders.models.UsageRecord`](ref:parrot.observability.recorders.models).
+Re-exported from [`parrot.observability.recorders.models.UsageRecord`](API-Reference-parrot.observability.recorders.models).
 
 ## Attribute `logger`

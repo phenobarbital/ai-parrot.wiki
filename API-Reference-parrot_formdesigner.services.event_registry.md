@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.event_registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/event_registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/event_registry.py)
 
 Tenant-scoped form lifecycle event handler registry (FEAT-188).
 
@@ -44,7 +44,7 @@ Plus the async-only guard added inside the decorator.
 
 ## Alias `EventResolution`
 
-Re-exported from [`parrot_formdesigner.core.events.EventResolution`](ref:parrot_formdesigner.core.events).
+Re-exported from [`parrot_formdesigner.core.events.EventResolution`](API-Reference-parrot_formdesigner.core.events).
 
 ## Attribute `FormEventHandler`
 

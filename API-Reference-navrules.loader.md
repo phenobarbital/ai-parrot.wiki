@@ -1,6 +1,6 @@
 # navrules.loader
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/navrules/src/navrules/loader.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/navrules/src/navrules/loader.py)
 
 RuleLoader: turn JSON-friendly specs into rule instances.
 
@@ -17,7 +17,7 @@ the rule list), malformed specs raise :class:`RuleLoadError`.
 
 ## Alias `AbstractRule`
 
-Re-exported from [`navrules.abstract.AbstractRule`](ref:navrules.abstract).
+Re-exported from [`navrules.abstract.AbstractRule`](API-Reference-navrules.abstract).
 
 ## Class `RuleLoadError`
 

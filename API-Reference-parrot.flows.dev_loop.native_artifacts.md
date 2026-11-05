@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.native_artifacts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/native_artifacts.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/native_artifacts.py)
 
 Native build artifacts a worktree cannot carry, because they are gitignored (FEAT-722).
 

@@ -1,6 +1,6 @@
 # parrot.integrations.liveavatar.avatar_ws
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/avatar_ws.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/avatar_ws.py)
 
 Avatar audio bridge — WebSocket PCM push (FEAT-242 Phase A — Module 2).
 
@@ -40,7 +40,7 @@ fallback triggers: "send timeout") rather than as an unknown error.
 
 ## Alias `AvatarSessionHandle`
 
-Re-exported from [`parrot.integrations.liveavatar.models.AvatarSessionHandle`](ref:parrot.integrations.liveavatar.models).
+Re-exported from [`parrot.integrations.liveavatar.models.AvatarSessionHandle`](API-Reference-parrot.integrations.liveavatar.models).
 
 ## Class `AvatarWebSocket`
 

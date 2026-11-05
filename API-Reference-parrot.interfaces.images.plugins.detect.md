@@ -1,10 +1,10 @@
 # parrot.interfaces.images.plugins.detect
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interfaces/images/plugins/detect.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/images/plugins/detect.py)
 
 ## Alias `ClassifyBase`
 
-Re-exported from [`parrot.interfaces.images.plugins.classifybase.ClassifyBase`](ref:parrot.interfaces.images.plugins.classifybase).
+Re-exported from [`parrot.interfaces.images.plugins.classifybase.ClassifyBase`](API-Reference-parrot.interfaces.images.plugins.classifybase).
 
 ## Attribute `DEFAULT_PROMPT`
 

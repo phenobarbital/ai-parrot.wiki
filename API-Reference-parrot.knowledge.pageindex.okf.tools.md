@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.okf.tools
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/pageindex/okf/tools.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/okf/tools.py)
 
 Named read tools for OKF knowledge-layer retrieval and traversal.
 
@@ -30,19 +30,19 @@ Design notes (spec §2.5, §3 Module 7):
 
 ## Alias `ConceptType`
 
-Re-exported from [`parrot.knowledge.pageindex.okf.ontology.ConceptType`](ref:parrot.knowledge.pageindex.okf.ontology).
+Re-exported from [`parrot.knowledge.pageindex.okf.ontology.ConceptType`](API-Reference-parrot.knowledge.pageindex.okf.ontology).
 
 ## Alias `JSONTreeStore`
 
-Re-exported from [`parrot.knowledge.pageindex.store.JSONTreeStore`](ref:parrot.knowledge.pageindex.store).
+Re-exported from [`parrot.knowledge.pageindex.store.JSONTreeStore`](API-Reference-parrot.knowledge.pageindex.store).
 
 ## Alias `KnowledgeGraph`
 
-Re-exported from [`parrot.knowledge.pageindex.okf.graph.KnowledgeGraph`](ref:parrot.knowledge.pageindex.okf.graph).
+Re-exported from [`parrot.knowledge.pageindex.okf.graph.KnowledgeGraph`](API-Reference-parrot.knowledge.pageindex.okf.graph).
 
 ## Alias `NodeContentStore`
 
-Re-exported from [`parrot.knowledge.pageindex.content_store.NodeContentStore`](ref:parrot.knowledge.pageindex.content_store).
+Re-exported from [`parrot.knowledge.pageindex.content_store.NodeContentStore`](API-Reference-parrot.knowledge.pageindex.content_store).
 
 ## Class `OKFToolkit`
 
@@ -223,12 +223,12 @@ during construction (``store=`` argument required).
 
 ## Alias `flatten_concept_id_for_filename`
 
-Re-exported from [`parrot.knowledge.pageindex.okf.projection.flatten_concept_id_for_filename`](ref:parrot.knowledge.pageindex.okf.projection).
+Re-exported from [`parrot.knowledge.pageindex.okf.projection.flatten_concept_id_for_filename`](API-Reference-parrot.knowledge.pageindex.okf.projection).
 
 ## Alias `structure_to_list`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.structure_to_list`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.structure_to_list`](API-Reference-parrot.knowledge.pageindex.utils).
 
 ## Alias `tool`
 
-Re-exported from [`parrot.tools.tool`](ref:parrot.tools).
+Re-exported from [`parrot.tools.tool`](API-Reference-parrot.tools).

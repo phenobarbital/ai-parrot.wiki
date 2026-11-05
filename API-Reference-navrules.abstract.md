@@ -1,6 +1,6 @@
 # navrules.abstract
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/navrules/src/navrules/abstract.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/navrules/src/navrules/abstract.py)
 
 Rule base classes: the two-phase fits/evaluate contract.
 
@@ -206,20 +206,20 @@ Returns: `bool`
 
 ## Alias `ConditionSet`
 
-Re-exported from [`navrules.conditions.ConditionSet`](ref:navrules.conditions).
+Re-exported from [`navrules.conditions.ConditionSet`](API-Reference-navrules.conditions).
 
 ## Alias `Environment`
 
-Re-exported from [`navrules.environment.Environment`](ref:navrules.environment).
+Re-exported from [`navrules.environment.Environment`](API-Reference-navrules.environment).
 
 ## Alias `EvalContext`
 
-Re-exported from [`navrules.context.EvalContext`](ref:navrules.context).
+Re-exported from [`navrules.context.EvalContext`](API-Reference-navrules.context).
 
 ## Alias `OperatorRegistry`
 
-Re-exported from [`navrules.operators.OperatorRegistry`](ref:navrules.operators).
+Re-exported from [`navrules.operators.OperatorRegistry`](API-Reference-navrules.operators).
 
 ## Alias `make_resolver`
 
-Re-exported from [`navrules.conditions.make_resolver`](ref:navrules.conditions).
+Re-exported from [`navrules.conditions.make_resolver`](API-Reference-navrules.conditions).

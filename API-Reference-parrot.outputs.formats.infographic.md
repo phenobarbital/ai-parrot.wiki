@@ -1,6 +1,6 @@
 # parrot.outputs.formats.infographic
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-visualizations/src/parrot/outputs/formats/infographic.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-visualizations/src/parrot/outputs/formats/infographic.py)
 
 Infographic Renderer for AI-Parrot.
 
@@ -10,7 +10,7 @@ and serializes it; the frontend handles all visual rendering.
 
 ## Alias `BaseRenderer`
 
-Re-exported from [`parrot.outputs.formats.base.BaseRenderer`](ref:parrot.outputs.formats.base).
+Re-exported from [`parrot.outputs.formats.base.BaseRenderer`](API-Reference-parrot.outputs.formats.base).
 
 ## Attribute `INFOGRAPHIC_SYSTEM_PROMPT`
 
@@ -37,11 +37,11 @@ Returns: `Tuple[str, Optional[Any]]` — Tuple[str, Any]: (json_string, wrapped_
 
 ## Alias `InfographicResponse`
 
-Re-exported from [`parrot.models.infographic.InfographicResponse`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.InfographicResponse`](API-Reference-parrot.models.infographic).
 
 ## Alias `OutputMode`
 
-Re-exported from [`parrot.models.outputs.OutputMode`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
 ## Function `extract_infographic_data`
 
@@ -65,4 +65,4 @@ Returns: `dict` — Dict representation of the InfographicResponse.
 
 ## Alias `register_renderer`
 
-Re-exported from [`parrot.outputs.formats.register_renderer`](ref:parrot.outputs.formats).
+Re-exported from [`parrot.outputs.formats.register_renderer`](API-Reference-parrot.outputs.formats).

@@ -1,6 +1,6 @@
 # parrot.bots.mixins.intent_router
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/mixins/intent_router.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/mixins/intent_router.py)
 
 IntentRouterMixin — pre-RAG query routing for AI-Parrot bots.
 
@@ -26,23 +26,23 @@ FREE_LLM.
 
 ## Alias `CapabilityRegistry`
 
-Re-exported from [`parrot.registry.capabilities.registry.CapabilityRegistry`](ref:parrot.registry.capabilities.registry).
+Re-exported from [`parrot.registry.capabilities.registry.CapabilityRegistry`](API-Reference-parrot.registry.capabilities.registry).
 
 ## Alias `ContextEnvelope`
 
-Re-exported from [`parrot.knowledge.ontology.schema.ContextEnvelope`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.ContextEnvelope`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `EmbeddingIntentRouter`
 
-Re-exported from [`parrot.registry.routing.embedding_router.EmbeddingIntentRouter`](ref:parrot.registry.routing.embedding_router).
+Re-exported from [`parrot.registry.routing.embedding_router.EmbeddingIntentRouter`](API-Reference-parrot.registry.routing.embedding_router).
 
 ## Alias `EnrichedContext`
 
-Re-exported from [`parrot.knowledge.ontology.schema.EnrichedContext`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.EnrichedContext`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `IntentRouterConfig`
 
-Re-exported from [`parrot.registry.capabilities.models.IntentRouterConfig`](ref:parrot.registry.capabilities.models).
+Re-exported from [`parrot.registry.capabilities.models.IntentRouterConfig`](API-Reference-parrot.registry.capabilities.models).
 
 ## Class `IntentRouterMixin`
 
@@ -105,52 +105,52 @@ Returns: `Any` — AIMessage from the base conversation method.
 
 ## Alias `OutputMode`
 
-Re-exported from [`parrot.models.outputs.OutputMode`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
 ## Alias `OutputShape`
 
-Re-exported from [`parrot.registry.routing.route_labels.OutputShape`](ref:parrot.registry.routing.route_labels).
+Re-exported from [`parrot.registry.routing.route_labels.OutputShape`](API-Reference-parrot.registry.routing.route_labels).
 
 ## Alias `RouteScore`
 
-Re-exported from [`parrot.registry.routing.embedding_router.RouteScore`](ref:parrot.registry.routing.embedding_router).
+Re-exported from [`parrot.registry.routing.embedding_router.RouteScore`](API-Reference-parrot.registry.routing.embedding_router).
 
 ## Alias `RouterCandidate`
 
-Re-exported from [`parrot.registry.capabilities.models.RouterCandidate`](ref:parrot.registry.capabilities.models).
+Re-exported from [`parrot.registry.capabilities.models.RouterCandidate`](API-Reference-parrot.registry.capabilities.models).
 
 ## Alias `RoutingDecision`
 
-Re-exported from [`parrot.registry.capabilities.models.RoutingDecision`](ref:parrot.registry.capabilities.models).
+Re-exported from [`parrot.registry.capabilities.models.RoutingDecision`](API-Reference-parrot.registry.capabilities.models).
 
 ## Alias `RoutingTrace`
 
-Re-exported from [`parrot.registry.capabilities.models.RoutingTrace`](ref:parrot.registry.capabilities.models).
+Re-exported from [`parrot.registry.capabilities.models.RoutingTrace`](API-Reference-parrot.registry.capabilities.models).
 
 ## Alias `RoutingType`
 
-Re-exported from [`parrot.registry.capabilities.models.RoutingType`](ref:parrot.registry.capabilities.models).
+Re-exported from [`parrot.registry.capabilities.models.RoutingType`](API-Reference-parrot.registry.capabilities.models).
 
 ## Alias `TraceEntry`
 
-Re-exported from [`parrot.registry.capabilities.models.TraceEntry`](ref:parrot.registry.capabilities.models).
+Re-exported from [`parrot.registry.capabilities.models.TraceEntry`](API-Reference-parrot.registry.capabilities.models).
 
 ## Alias `current_skill_tenant`
 
-Re-exported from [`parrot.skills.tenancy.current_skill_tenant`](ref:parrot.skills.tenancy).
+Re-exported from [`parrot.skills.tenancy.current_skill_tenant`](API-Reference-parrot.skills.tenancy).
 
 ## Alias `extract_json_from_response`
 
-Re-exported from [`parrot.registry.routing.llm_helper.extract_json_from_response`](ref:parrot.registry.routing.llm_helper).
+Re-exported from [`parrot.registry.routing.llm_helper.extract_json_from_response`](API-Reference-parrot.registry.routing.llm_helper).
 
 ## Alias `is_inline_component`
 
-Re-exported from [`parrot.registry.routing.route_labels.is_inline_component`](ref:parrot.registry.routing.route_labels).
+Re-exported from [`parrot.registry.routing.route_labels.is_inline_component`](API-Reference-parrot.registry.routing.route_labels).
 
 ## Alias `parse_route_label`
 
-Re-exported from [`parrot.registry.routing.route_labels.parse_route_label`](ref:parrot.registry.routing.route_labels).
+Re-exported from [`parrot.registry.routing.route_labels.parse_route_label`](API-Reference-parrot.registry.routing.route_labels).
 
 ## Alias `set_output_shape`
 
-Re-exported from [`parrot.registry.routing.route_labels.set_output_shape`](ref:parrot.registry.routing.route_labels).
+Re-exported from [`parrot.registry.routing.route_labels.set_output_shape`](API-Reference-parrot.registry.routing.route_labels).

@@ -1,18 +1,18 @@
 # parrot.experts.bootstrap
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/experts/bootstrap.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/experts/bootstrap.py)
 
 Load domain experts into an AgentRegistry from any host (FEAT-778 M14).
 
 ## Alias `AGENTS_DIR`
 
-Re-exported from [`parrot.conf.AGENTS_DIR`](ref:parrot.conf).
+Re-exported from [`parrot.conf.AGENTS_DIR`](API-Reference-parrot.conf).
 
 ## Attribute `EXPERTS_WIKI_DIRNAME`
 
 ## Alias `ExpertRegistry`
 
-Re-exported from [`parrot.experts.registry.ExpertRegistry`](ref:parrot.experts.registry).
+Re-exported from [`parrot.experts.registry.ExpertRegistry`](API-Reference-parrot.experts.registry).
 
 ## Function `load_experts`
 

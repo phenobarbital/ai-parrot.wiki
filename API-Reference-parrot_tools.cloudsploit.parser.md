@@ -1,16 +1,16 @@
 # parrot_tools.cloudsploit.parser
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/cloudsploit/parser.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/cloudsploit/parser.py)
 
 Parses CloudSploit JSON output into typed ScanResult objects.
 
 ## Alias `ScanFinding`
 
-Re-exported from [`parrot_tools.cloudsploit.models.ScanFinding`](ref:parrot_tools.cloudsploit.models).
+Re-exported from [`parrot_tools.cloudsploit.models.ScanFinding`](API-Reference-parrot_tools.cloudsploit.models).
 
 ## Alias `ScanResult`
 
-Re-exported from [`parrot_tools.cloudsploit.models.ScanResult`](ref:parrot_tools.cloudsploit.models).
+Re-exported from [`parrot_tools.cloudsploit.models.ScanResult`](API-Reference-parrot_tools.cloudsploit.models).
 
 ## Class `ScanResultParser`
 
@@ -95,8 +95,8 @@ Returns: `ScanResult` — Deserialized ScanResult.
 
 ## Alias `ScanSummary`
 
-Re-exported from [`parrot_tools.cloudsploit.models.ScanSummary`](ref:parrot_tools.cloudsploit.models).
+Re-exported from [`parrot_tools.cloudsploit.models.ScanSummary`](API-Reference-parrot_tools.cloudsploit.models).
 
 ## Alias `SeverityLevel`
 
-Re-exported from [`parrot_tools.cloudsploit.models.SeverityLevel`](ref:parrot_tools.cloudsploit.models).
+Re-exported from [`parrot_tools.cloudsploit.models.SeverityLevel`](API-Reference-parrot_tools.cloudsploit.models).

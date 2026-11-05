@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.google.bookstore
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/google/bookstore.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/google/bookstore.py)
 
 Managed Bookstore PageIndex MCP and skill installation for Google Antigravity.
 
@@ -8,7 +8,7 @@ Managed Bookstore PageIndex MCP and skill installation for Google Antigravity.
 
 ## Alias `BOOKSTORE_SKILL`
 
-Re-exported from [`parrot.knowledge.wiki.google.bookstore_assets.BOOKSTORE_SKILL`](ref:parrot.knowledge.wiki.google.bookstore_assets).
+Re-exported from [`parrot.knowledge.wiki.google.bookstore_assets.BOOKSTORE_SKILL`](API-Reference-parrot.knowledge.wiki.google.bookstore_assets).
 
 ## Attribute `BOOKSTORE_SKIPPED`
 
@@ -16,7 +16,7 @@ Re-exported from [`parrot.knowledge.wiki.google.bookstore_assets.BOOKSTORE_SKILL
 
 ## Alias `assets`
 
-Re-exported from [`parrot.knowledge.wiki.google.assets`](ref:parrot.knowledge.wiki.google).
+Re-exported from [`parrot.knowledge.wiki.google.assets`](API-Reference-parrot.knowledge.wiki.google).
 
 ## Function `bookstore_status`
 
@@ -47,7 +47,7 @@ Returns: `list[str]`
 
 ## Alias `resolve_locations`
 
-Re-exported from [`parrot.knowledge.bookstore.config.resolve_locations`](ref:parrot.knowledge.bookstore.config).
+Re-exported from [`parrot.knowledge.bookstore.config.resolve_locations`](API-Reference-parrot.knowledge.bookstore.config).
 
 ## Function `uninstall_bookstore`
 

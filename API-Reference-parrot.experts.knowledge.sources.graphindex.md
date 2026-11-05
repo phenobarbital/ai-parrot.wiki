@@ -1,12 +1,12 @@
 # parrot.experts.knowledge.sources.graphindex
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/experts/knowledge/sources/graphindex.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/experts/knowledge/sources/graphindex.py)
 
 GraphIndex (L2) retrieval handle for an expert (FEAT-778 M5).
 
 ## Alias `ExpertBundle`
 
-Re-exported from [`parrot.experts.models.ExpertBundle`](ref:parrot.experts.models).
+Re-exported from [`parrot.experts.models.ExpertBundle`](API-Reference-parrot.experts.models).
 
 ## Class `GraphIndexSource`
 
@@ -29,24 +29,24 @@ Returns: `list[KnowledgeLayer]`
 
 ## Alias `KnowledgeLayer`
 
-Re-exported from [`parrot.experts.models.KnowledgeLayer`](ref:parrot.experts.models).
+Re-exported from [`parrot.experts.models.KnowledgeLayer`](API-Reference-parrot.experts.models).
 
 ## Alias `KnowledgeMode`
 
-Re-exported from [`parrot.experts.models.KnowledgeMode`](ref:parrot.experts.models).
+Re-exported from [`parrot.experts.models.KnowledgeMode`](API-Reference-parrot.experts.models).
 
 ## Alias `KnowledgeSourceKind`
 
-Re-exported from [`parrot.experts.models.KnowledgeSourceKind`](ref:parrot.experts.models).
+Re-exported from [`parrot.experts.models.KnowledgeSourceKind`](API-Reference-parrot.experts.models).
 
 ## Alias `KnowledgeSourceSpec`
 
-Re-exported from [`parrot.experts.models.KnowledgeSourceSpec`](ref:parrot.experts.models).
+Re-exported from [`parrot.experts.models.KnowledgeSourceSpec`](API-Reference-parrot.experts.models).
 
 ## Alias `TokenCounter`
 
-Re-exported from [`parrot.memory.compaction.tokens.TokenCounter`](ref:parrot.memory.compaction.tokens).
+Re-exported from [`parrot.memory.compaction.tokens.TokenCounter`](API-Reference-parrot.memory.compaction.tokens).
 
 ## Alias `sha256_revision`
 
-Re-exported from [`parrot.experts.knowledge.budget.sha256_revision`](ref:parrot.experts.knowledge.budget).
+Re-exported from [`parrot.experts.knowledge.budget.sha256_revision`](API-Reference-parrot.experts.knowledge.budget).

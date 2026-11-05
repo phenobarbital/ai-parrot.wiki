@@ -1,6 +1,6 @@
 # parrot_tools.graphindex.flowtask
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/graphindex/flowtask.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/graphindex/flowtask.py)
 
 Flowtask component wrapper for the GraphIndex pipeline.
 

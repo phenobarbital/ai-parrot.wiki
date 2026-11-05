@@ -1,6 +1,6 @@
 # parrot.human.channels.web
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/human/channels/web.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/human/channels/web.py)
 
 WebHumanChannel — delivers HITL interactions over WebSocket.
 
@@ -16,27 +16,27 @@ contract) but does not invoke it itself.
 
 ## Alias `ESCALATE_OPTION_KEY`
 
-Re-exported from [`parrot.human.channels.base.ESCALATE_OPTION_KEY`](ref:parrot.human.channels.base).
+Re-exported from [`parrot.human.channels.base.ESCALATE_OPTION_KEY`](API-Reference-parrot.human.channels.base).
 
 ## Alias `HumanChannel`
 
-Re-exported from [`parrot.human.channels.base.HumanChannel`](ref:parrot.human.channels.base).
+Re-exported from [`parrot.human.channels.base.HumanChannel`](API-Reference-parrot.human.channels.base).
 
 ## Alias `HumanInteraction`
 
-Re-exported from [`parrot.human.models.HumanInteraction`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.HumanInteraction`](API-Reference-parrot.human.models).
 
 ## Alias `HumanResponse`
 
-Re-exported from [`parrot.human.models.HumanResponse`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.HumanResponse`](API-Reference-parrot.human.models).
 
 ## Alias `InteractionType`
 
-Re-exported from [`parrot.human.models.InteractionType`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.InteractionType`](API-Reference-parrot.human.models).
 
 ## Alias `UserSocketManager`
 
-Re-exported from [`parrot.handlers.user.UserSocketManager`](ref:parrot.handlers.user).
+Re-exported from [`parrot.handlers.user.UserSocketManager`](API-Reference-parrot.handlers.user).
 
 ## Class `WebHumanChannel`
 

@@ -1,32 +1,32 @@
 # parrot.handlers.studio.toolkit_config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/toolkit_config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/toolkit_config.py)
 
 Agent Studio agent-level tooling endpoints (FEAT-593).
 
 ## Alias `AgentMcpServersPutRequest`
 
-Re-exported from [`parrot.handlers.studio.models.AgentMcpServersPutRequest`](ref:parrot.handlers.studio.models).
+Re-exported from [`parrot.handlers.studio.models.AgentMcpServersPutRequest`](API-Reference-parrot.handlers.studio.models).
 
 ## Alias `AgentMcpServersResponse`
 
-Re-exported from [`parrot.handlers.studio.models.AgentMcpServersResponse`](ref:parrot.handlers.studio.models).
+Re-exported from [`parrot.handlers.studio.models.AgentMcpServersResponse`](API-Reference-parrot.handlers.studio.models).
 
 ## Alias `AgentToolingStore`
 
-Re-exported from [`parrot.handlers.studio.tooling_store.AgentToolingStore`](ref:parrot.handlers.studio.tooling_store).
+Re-exported from [`parrot.handlers.studio.tooling_store.AgentToolingStore`](API-Reference-parrot.handlers.studio.tooling_store).
 
 ## Alias `AgentToolkitsResponse`
 
-Re-exported from [`parrot.handlers.studio.models.AgentToolkitsResponse`](ref:parrot.handlers.studio.models).
+Re-exported from [`parrot.handlers.studio.models.AgentToolkitsResponse`](API-Reference-parrot.handlers.studio.models).
 
 ## Alias `STUDIO_TOOLKIT_PARAM_HOOK`
 
-Re-exported from [`parrot.tools.host_hooks.STUDIO_TOOLKIT_PARAM_HOOK`](ref:parrot.tools.host_hooks).
+Re-exported from [`parrot.tools.host_hooks.STUDIO_TOOLKIT_PARAM_HOOK`](API-Reference-parrot.tools.host_hooks).
 
 ## Alias `ServerManagedParamsRejected`
 
-Re-exported from [`parrot.handlers.studio.tooling_store.ServerManagedParamsRejected`](ref:parrot.handlers.studio.tooling_store).
+Re-exported from [`parrot.handlers.studio.tooling_store.ServerManagedParamsRejected`](API-Reference-parrot.handlers.studio.tooling_store).
 
 ## Class `StudioAgentMcpServersHandler`
 
@@ -68,15 +68,15 @@ Delete one agent-level toolkit specification.
 
 ## Alias `StudioBaseView`
 
-Re-exported from [`parrot.handlers.studio._base.StudioBaseView`](ref:parrot.handlers.studio._base).
+Re-exported from [`parrot.handlers.studio._base.StudioBaseView`](API-Reference-parrot.handlers.studio._base).
 
 ## Alias `StudioError`
 
-Re-exported from [`parrot.handlers.studio.models.StudioError`](ref:parrot.handlers.studio.models).
+Re-exported from [`parrot.handlers.studio.models.StudioError`](API-Reference-parrot.handlers.studio.models).
 
 ## Alias `StudioTenantRequired`
 
-Re-exported from [`parrot.handlers.studio.access.StudioTenantRequired`](ref:parrot.handlers.studio.access).
+Re-exported from [`parrot.handlers.studio.access.StudioTenantRequired`](API-Reference-parrot.handlers.studio.access).
 
 ## Class `StudioToolkitOptionsHandler`
 
@@ -90,48 +90,48 @@ Return dynamic options without accepting request-provided configuration.
 
 ## Alias `StudioValidationError`
 
-Re-exported from [`parrot.handlers.studio.storage.services._common.StudioValidationError`](ref:parrot.handlers.studio.storage.services._common).
+Re-exported from [`parrot.handlers.studio.storage.services._common.StudioValidationError`](API-Reference-parrot.handlers.studio.storage.services._common).
 
 ## Alias `TenantToolingRefused`
 
-Re-exported from [`parrot.tools.tooling_policy.TenantToolingRefused`](ref:parrot.tools.tooling_policy).
+Re-exported from [`parrot.tools.tooling_policy.TenantToolingRefused`](API-Reference-parrot.tools.tooling_policy).
 
 ## Alias `ToolingSubject`
 
-Re-exported from [`parrot.tools.tooling_policy.ToolingSubject`](ref:parrot.tools.tooling_policy).
+Re-exported from [`parrot.tools.tooling_policy.ToolingSubject`](API-Reference-parrot.tools.tooling_policy).
 
 ## Alias `ToolkitConfigPutRequest`
 
-Re-exported from [`parrot.handlers.studio.models.ToolkitConfigPutRequest`](ref:parrot.handlers.studio.models).
+Re-exported from [`parrot.handlers.studio.models.ToolkitConfigPutRequest`](API-Reference-parrot.handlers.studio.models).
 
 ## Alias `ToolkitOptionsResponse`
 
-Re-exported from [`parrot.handlers.studio.models.ToolkitOptionsResponse`](ref:parrot.handlers.studio.models).
+Re-exported from [`parrot.handlers.studio.models.ToolkitOptionsResponse`](API-Reference-parrot.handlers.studio.models).
 
 ## Alias `ToolkitPersistResponse`
 
-Re-exported from [`parrot.handlers.studio.models.ToolkitPersistResponse`](ref:parrot.handlers.studio.models).
+Re-exported from [`parrot.handlers.studio.models.ToolkitPersistResponse`](API-Reference-parrot.handlers.studio.models).
 
 ## Alias `apply_exclude_tools`
 
-Re-exported from [`parrot.tools.host_hooks.apply_exclude_tools`](ref:parrot.tools.host_hooks).
+Re-exported from [`parrot.tools.host_hooks.apply_exclude_tools`](API-Reference-parrot.tools.host_hooks).
 
 ## Alias `hydrate_params`
 
-Re-exported from [`parrot.tools.spec.hydrate_params`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.hydrate_params`](API-Reference-parrot.tools.spec).
 
 ## Alias `mask_mcp`
 
-Re-exported from [`parrot.tools.spec.mask_mcp`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.mask_mcp`](API-Reference-parrot.tools.spec).
 
 ## Alias `mask_spec`
 
-Re-exported from [`parrot.tools.spec.mask_spec`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.mask_spec`](API-Reference-parrot.tools.spec).
 
 ## Alias `run_toolkit_param_hook`
 
-Re-exported from [`parrot.tools.host_hooks.run_toolkit_param_hook`](ref:parrot.tools.host_hooks).
+Re-exported from [`parrot.tools.host_hooks.run_toolkit_param_hook`](API-Reference-parrot.tools.host_hooks).
 
 ## Alias `split_exclude_tools`
 
-Re-exported from [`parrot.tools.host_hooks.split_exclude_tools`](ref:parrot.tools.host_hooks).
+Re-exported from [`parrot.tools.host_hooks.split_exclude_tools`](API-Reference-parrot.tools.host_hooks).

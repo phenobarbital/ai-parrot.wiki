@@ -1,46 +1,46 @@
 # parrot.clients.google.generation
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-google/src/parrot/clients/google/generation.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-google/src/parrot/clients/google/generation.py)
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.AIMessage`](ref:parrot.models).
+Re-exported from [`parrot.models.AIMessage`](API-Reference-parrot.models).
 
 ## Alias `AIMessageFactory`
 
-Re-exported from [`parrot.models.AIMessageFactory`](ref:parrot.models).
+Re-exported from [`parrot.models.AIMessageFactory`](API-Reference-parrot.models).
 
 ## Alias `ALL_VOICE_PROFILES`
 
-Re-exported from [`parrot.models.google.ALL_VOICE_PROFILES`](ref:parrot.models.google).
+Re-exported from [`parrot.models.google.ALL_VOICE_PROFILES`](API-Reference-parrot.models.google).
 
 ## Alias `AspectRatio`
 
-Re-exported from [`parrot.models.google.AspectRatio`](ref:parrot.models.google).
+Re-exported from [`parrot.models.google.AspectRatio`](API-Reference-parrot.models.google).
 
 ## Alias `CompletionUsage`
 
-Re-exported from [`parrot.models.CompletionUsage`](ref:parrot.models).
+Re-exported from [`parrot.models.CompletionUsage`](API-Reference-parrot.models).
 
 ## Alias `ConversationalScriptConfig`
 
-Re-exported from [`parrot.models.google.ConversationalScriptConfig`](ref:parrot.models.google).
+Re-exported from [`parrot.models.google.ConversationalScriptConfig`](API-Reference-parrot.models.google).
 
 ## Alias `FictionalSpeaker`
 
-Re-exported from [`parrot.models.google.FictionalSpeaker`](ref:parrot.models.google).
+Re-exported from [`parrot.models.google.FictionalSpeaker`](API-Reference-parrot.models.google).
 
 ## Alias `FileManagerFactory`
 
-Re-exported from [`parrot.tools.filemanager.FileManagerFactory`](ref:parrot.tools.filemanager).
+Re-exported from [`parrot.tools.filemanager.FileManagerFactory`](API-Reference-parrot.tools.filemanager).
 
 ## Alias `FileManagerInterface`
 
-Re-exported from [`parrot.interfaces.file.FileManagerInterface`](ref:parrot.interfaces.file).
+Re-exported from [`parrot.interfaces.file.FileManagerInterface`](API-Reference-parrot.interfaces.file).
 
 ## Alias `GeneratedReelClip`
 
-Re-exported from [`parrot.clients.google.reel.clip.GeneratedReelClip`](ref:parrot.clients.google.reel.clip).
+Re-exported from [`parrot.clients.google.reel.clip.GeneratedReelClip`](API-Reference-parrot.clients.google.reel.clip).
 
 ## Class `GoogleGeneration`
 
@@ -407,82 +407,82 @@ Returns: `List[Union[AIMessage, Exception]]`
 
 ## Alias `GoogleModel`
 
-Re-exported from [`parrot.clients.google.models.GoogleModel`](ref:parrot.clients.google.models).
+Re-exported from [`parrot.clients.google.models.GoogleModel`](API-Reference-parrot.clients.google.models).
 
 ## Alias `HistoryMessage`
 
-Re-exported from [`parrot.memory.render.HistoryMessage`](ref:parrot.memory.render).
+Re-exported from [`parrot.memory.render.HistoryMessage`](API-Reference-parrot.memory.render).
 
 ## Alias `ImageGenerationPrompt`
 
-Re-exported from [`parrot.models.ImageGenerationPrompt`](ref:parrot.models).
+Re-exported from [`parrot.models.ImageGenerationPrompt`](API-Reference-parrot.models).
 
 ## Alias `ImageResolution`
 
-Re-exported from [`parrot.models.google.ImageResolution`](ref:parrot.models.google).
+Re-exported from [`parrot.models.google.ImageResolution`](API-Reference-parrot.models.google).
 
 ## Alias `LyriaModel`
 
-Re-exported from [`parrot.models.google.LyriaModel`](ref:parrot.models.google).
+Re-exported from [`parrot.models.google.LyriaModel`](API-Reference-parrot.models.google).
 
 ## Attribute `MOVIEPY_AVAILABLE`
 
 ## Alias `MusicGenre`
 
-Re-exported from [`parrot.models.google.MusicGenre`](ref:parrot.models.google).
+Re-exported from [`parrot.models.google.MusicGenre`](API-Reference-parrot.models.google).
 
 ## Alias `MusicMood`
 
-Re-exported from [`parrot.models.google.MusicMood`](ref:parrot.models.google).
+Re-exported from [`parrot.models.google.MusicMood`](API-Reference-parrot.models.google).
 
 ## Alias `ReelArtifact`
 
-Re-exported from [`parrot.models.google.ReelArtifact`](ref:parrot.models.google).
+Re-exported from [`parrot.models.google.ReelArtifact`](API-Reference-parrot.models.google).
 
 ## Alias `ReelError`
 
-Re-exported from [`parrot.clients.google.reel.errors.ReelError`](ref:parrot.clients.google.reel.errors).
+Re-exported from [`parrot.clients.google.reel.errors.ReelError`](API-Reference-parrot.clients.google.reel.errors).
 
 ## Alias `ReelResult`
 
-Re-exported from [`parrot.models.google.ReelResult`](ref:parrot.models.google).
+Re-exported from [`parrot.models.google.ReelResult`](API-Reference-parrot.models.google).
 
 ## Alias `ReelSceneResult`
 
-Re-exported from [`parrot.models.google.ReelSceneResult`](ref:parrot.models.google).
+Re-exported from [`parrot.models.google.ReelSceneResult`](API-Reference-parrot.models.google).
 
 ## Alias `SpeakerConfig`
 
-Re-exported from [`parrot.models.SpeakerConfig`](ref:parrot.models).
+Re-exported from [`parrot.models.SpeakerConfig`](API-Reference-parrot.models).
 
 ## Alias `SpeechGenerationError`
 
-Re-exported from [`parrot.exceptions.SpeechGenerationError`](ref:parrot.exceptions).
+Re-exported from [`parrot.exceptions.SpeechGenerationError`](API-Reference-parrot.exceptions).
 
 ## Alias `SpeechGenerationPrompt`
 
-Re-exported from [`parrot.models.SpeechGenerationPrompt`](ref:parrot.models).
+Re-exported from [`parrot.models.SpeechGenerationPrompt`](API-Reference-parrot.models).
 
 ## Alias `TTSVoice`
 
-Re-exported from [`parrot.models.google.TTSVoice`](ref:parrot.models.google).
+Re-exported from [`parrot.models.google.TTSVoice`](API-Reference-parrot.models.google).
 
 ## Alias `VideoGenInput`
 
-Re-exported from [`parrot.models.VideoGenInput`](ref:parrot.models).
+Re-exported from [`parrot.models.VideoGenInput`](API-Reference-parrot.models).
 
 ## Alias `VideoGenerationPrompt`
 
-Re-exported from [`parrot.models.VideoGenerationPrompt`](ref:parrot.models).
+Re-exported from [`parrot.models.VideoGenerationPrompt`](API-Reference-parrot.models).
 
 ## Alias `VideoReelRequest`
 
-Re-exported from [`parrot.models.google.VideoReelRequest`](ref:parrot.models.google).
+Re-exported from [`parrot.models.google.VideoReelRequest`](API-Reference-parrot.models.google).
 
 ## Alias `VideoReelScene`
 
-Re-exported from [`parrot.models.google.VideoReelScene`](ref:parrot.models.google).
+Re-exported from [`parrot.models.google.VideoReelScene`](API-Reference-parrot.models.google).
 
 ## Alias `VideoResolution`
 
-Re-exported from [`parrot.models.VideoResolution`](ref:parrot.models).
+Re-exported from [`parrot.models.VideoResolution`](API-Reference-parrot.models).

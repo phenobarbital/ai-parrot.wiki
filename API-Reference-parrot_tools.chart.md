@@ -1,6 +1,6 @@
 # parrot_tools.chart
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/chart.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/chart.py)
 
 Chart Generation Tool for AI-Parrot Agents.
 
@@ -15,7 +15,7 @@ Supports multiple backends:
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot_tools.abstract.AbstractTool`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.AbstractTool`.
 
 ## Class `ChartFormat`
 
@@ -95,7 +95,7 @@ Supported chart types.
 
 ## Alias `ExportsToStoreMixin`
 
-Re-exported from [`parrot_tools._exports.ExportsToStoreMixin`](ref:parrot_tools._exports).
+Re-exported from [`parrot_tools._exports.ExportsToStoreMixin`](API-Reference-parrot_tools._exports).
 
 ## Class `GenerateChartInput`
 
@@ -126,7 +126,7 @@ Parse data if it's a JSON string.
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot_tools.abstract.ToolResult`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.ToolResult`.
 
 ## Function `generate_chart`
 
@@ -145,4 +145,4 @@ Returns: `Path` — Path to the generated chart image
 
 ## Alias `tool_schema`
 
-Re-exported from [`parrot_tools.decorators.tool_schema`](ref:parrot_tools.decorators).
+Re-exported from `parrot_tools.decorators.tool_schema`.

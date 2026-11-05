@@ -1,20 +1,20 @@
 # parrot.knowledge.wiki.decisions.approvals
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/approvals.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/approvals.py)
 
 Approval manifest and git-commit trust adapter (FEAT-784 Module 3).
 
 ## Alias `APPROVAL_LOCAL_BASE`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.APPROVAL_LOCAL_BASE`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.APPROVAL_LOCAL_BASE`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `APPROVAL_MANIFEST_INVALID`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.APPROVAL_MANIFEST_INVALID`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.APPROVAL_MANIFEST_INVALID`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `APPROVAL_UNVERIFIED`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.APPROVAL_UNVERIFIED`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.APPROVAL_UNVERIFIED`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Class `ApprovalAdapter`
 
@@ -94,19 +94,19 @@ Returns: `str`
 
 ## Alias `DECISIONS_HEADING`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.spec_entries.DECISIONS_HEADING`](ref:parrot.knowledge.wiki.decisions.spec_entries).
+Re-exported from [`parrot.knowledge.wiki.decisions.spec_entries.DECISIONS_HEADING`](API-Reference-parrot.knowledge.wiki.decisions.spec_entries).
 
 ## Alias `DecisionDiagnostic`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionDiagnostic`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionDiagnostic`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionError`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionError`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionError`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionRef`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionRef`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionRef`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Class `GitCommitApprovalAdapter`
 
@@ -132,12 +132,12 @@ Returns: `tuple[bool, list[DecisionDiagnostic]]`
 
 ## Alias `SEED_HEADING`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.spec_entries.SEED_HEADING`](ref:parrot.knowledge.wiki.decisions.spec_entries).
+Re-exported from [`parrot.knowledge.wiki.decisions.spec_entries.SEED_HEADING`](API-Reference-parrot.knowledge.wiki.decisions.spec_entries).
 
 ## Alias `canonical_block_bytes`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.spec_entries.canonical_block_bytes`](ref:parrot.knowledge.wiki.decisions.spec_entries).
+Re-exported from [`parrot.knowledge.wiki.decisions.spec_entries.canonical_block_bytes`](API-Reference-parrot.knowledge.wiki.decisions.spec_entries).
 
 ## Alias `parse_spec_decisions`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.spec_entries.parse_spec_decisions`](ref:parrot.knowledge.wiki.decisions.spec_entries).
+Re-exported from [`parrot.knowledge.wiki.decisions.spec_entries.parse_spec_decisions`](API-Reference-parrot.knowledge.wiki.decisions.spec_entries).

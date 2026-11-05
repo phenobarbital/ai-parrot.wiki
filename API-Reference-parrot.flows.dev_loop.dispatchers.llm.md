@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.dispatchers.llm
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/llm.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/llm.py)
 
 LLMCodeDispatcher — local coding-agent loop for OpenAI-compatible clients.
 
@@ -14,51 +14,51 @@ loop, Redis event streaming, cwd-safety guard, and output validation.
 
 ## Alias `AttemptTelemetry`
 
-Re-exported from [`parrot.flows.dev_loop.models.telemetry.AttemptTelemetry`](ref:parrot.flows.dev_loop.models.telemetry).
+Re-exported from [`parrot.flows.dev_loop.models.telemetry.AttemptTelemetry`](API-Reference-parrot.flows.dev_loop.models.telemetry).
 
 ## Alias `BudgetRegistryFull`
 
-Re-exported from [`parrot.core.exceptions.BudgetRegistryFull`](ref:parrot.core.exceptions).
+Re-exported from [`parrot.core.exceptions.BudgetRegistryFull`](API-Reference-parrot.core.exceptions).
 
 ## Alias `CONVENTIONS_PREAMBLE`
 
-Re-exported from [`parrot.flows.dev_loop._subagent_defs.CONVENTIONS_PREAMBLE`](ref:parrot.flows.dev_loop._subagent_defs).
+Re-exported from [`parrot.flows.dev_loop._subagent_defs.CONVENTIONS_PREAMBLE`](API-Reference-parrot.flows.dev_loop._subagent_defs).
 
 ## Alias `ClaudeCodeDispatcher`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers.claude.ClaudeCodeDispatcher`](ref:parrot.flows.dev_loop.dispatchers.claude).
+Re-exported from [`parrot.flows.dev_loop.dispatchers.claude.ClaudeCodeDispatcher`](API-Reference-parrot.flows.dev_loop.dispatchers.claude).
 
 ## Alias `CompletionUsage`
 
-Re-exported from [`parrot.models.basic.CompletionUsage`](ref:parrot.models.basic).
+Re-exported from [`parrot.models.basic.CompletionUsage`](API-Reference-parrot.models.basic).
 
 ## Alias `DispatchEvent`
 
-Re-exported from [`parrot.flows.dev_loop.models.DispatchEvent`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.DispatchEvent`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Alias `DispatchExecutionError`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.DispatchExecutionError`](ref:parrot.flows.dev_loop.dispatchers._shared).
+Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.DispatchExecutionError`](API-Reference-parrot.flows.dev_loop.dispatchers._shared).
 
 ## Alias `DispatchLabels`
 
-Re-exported from [`parrot.flows.dev_loop.models.DispatchLabels`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.DispatchLabels`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Alias `DispatchOutputValidationError`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.DispatchOutputValidationError`](ref:parrot.flows.dev_loop.dispatchers._shared).
+Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.DispatchOutputValidationError`](API-Reference-parrot.flows.dev_loop.dispatchers._shared).
 
 ## Alias `EventRegistry`
 
-Re-exported from [`parrot.core.events.lifecycle.EventRegistry`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.EventRegistry`](API-Reference-parrot.core.events.lifecycle).
 
 ## Alias `GuardOutcome`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.guard.GuardOutcome`](ref:parrot.flows.dev_loop.test_scope.guard).
+Re-exported from [`parrot.flows.dev_loop.test_scope.guard.GuardOutcome`](API-Reference-parrot.flows.dev_loop.test_scope.guard).
 
 ## Alias `LLMCodeDispatchProfile`
 
-Re-exported from [`parrot.flows.dev_loop.models.LLMCodeDispatchProfile`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.LLMCodeDispatchProfile`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Class `LLMCodeDispatcher`
 
@@ -131,27 +131,27 @@ Returns: `T`
 
 ## Alias `LLMFactory`
 
-Re-exported from [`parrot.clients.factory.LLMFactory`](ref:parrot.clients.factory).
+Re-exported from [`parrot.clients.factory.LLMFactory`](API-Reference-parrot.clients.factory).
 
 ## Alias `MAX_TURN_SERIES`
 
-Re-exported from [`parrot.flows.dev_loop.models.telemetry.MAX_TURN_SERIES`](ref:parrot.flows.dev_loop.models.telemetry).
+Re-exported from [`parrot.flows.dev_loop.models.telemetry.MAX_TURN_SERIES`](API-Reference-parrot.flows.dev_loop.models.telemetry).
 
 ## Alias `SessionHost`
 
-Re-exported from [`parrot.flows.dev_loop.session_state.SessionHost`](ref:parrot.flows.dev_loop.session_state).
+Re-exported from [`parrot.flows.dev_loop.session_state.SessionHost`](API-Reference-parrot.flows.dev_loop.session_state).
 
 ## Alias `T`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.T`](ref:parrot.flows.dev_loop.dispatchers._shared).
+Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.T`](API-Reference-parrot.flows.dev_loop.dispatchers._shared).
 
 ## Alias `TokenBudgetPolicy`
 
-Re-exported from [`parrot.models.token_budget.TokenBudgetPolicy`](ref:parrot.models.token_budget).
+Re-exported from [`parrot.models.token_budget.TokenBudgetPolicy`](API-Reference-parrot.models.token_budget).
 
 ## Alias `TurnUsage`
 
-Re-exported from [`parrot.flows.dev_loop.models.telemetry.TurnUsage`](ref:parrot.flows.dev_loop.models.telemetry).
+Re-exported from [`parrot.flows.dev_loop.models.telemetry.TurnUsage`](API-Reference-parrot.flows.dev_loop.models.telemetry).
 
 ## Class `ValidationCapability`
 
@@ -174,44 +174,44 @@ Returns: `Dict[str, Any]`
 
 ## Alias `bind_labels`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.bind_labels`](ref:parrot.flows.dev_loop.dispatchers._shared).
+Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.bind_labels`](API-Reference-parrot.flows.dev_loop.dispatchers._shared).
 
 ## Alias `command_policy_error`
 
-Re-exported from [`parrot.flows.dev_loop.worktree_environment.command_policy_error`](ref:parrot.flows.dev_loop.worktree_environment).
+Re-exported from `parrot.flows.dev_loop.worktree_environment.command_policy_error`.
 
 ## Alias `conf`
 
-Re-exported from [`parrot.conf`](ref:parrot).
+Re-exported from [`parrot.conf`](API-Reference-parrot).
 
 ## Alias `get_default_registry`
 
-Re-exported from [`parrot.clients.budget_scope.get_default_registry`](ref:parrot.clients.budget_scope).
+Re-exported from [`parrot.clients.budget_scope.get_default_registry`](API-Reference-parrot.clients.budget_scope).
 
 ## Alias `guard_argv`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.guard.guard_argv`](ref:parrot.flows.dev_loop.test_scope.guard).
+Re-exported from [`parrot.flows.dev_loop.test_scope.guard.guard_argv`](API-Reference-parrot.flows.dev_loop.test_scope.guard).
 
 ## Alias `load_project_conventions`
 
-Re-exported from [`parrot.flows.dev_loop._subagent_defs.load_project_conventions`](ref:parrot.flows.dev_loop._subagent_defs).
+Re-exported from [`parrot.flows.dev_loop._subagent_defs.load_project_conventions`](API-Reference-parrot.flows.dev_loop._subagent_defs).
 
 ## Alias `load_subagent_definition`
 
-Re-exported from [`parrot.flows.dev_loop._subagent_defs.load_subagent_definition`](ref:parrot.flows.dev_loop._subagent_defs).
+Re-exported from [`parrot.flows.dev_loop._subagent_defs.load_subagent_definition`](API-Reference-parrot.flows.dev_loop._subagent_defs).
 
 ## Alias `normalize_payload`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.normalize_payload`](ref:parrot.flows.dev_loop.dispatchers._shared).
+Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.normalize_payload`](API-Reference-parrot.flows.dev_loop.dispatchers._shared).
 
 ## Alias `protected_argv`
 
-Re-exported from [`parrot.flows.dev_loop.worktree_environment.protected_argv`](ref:parrot.flows.dev_loop.worktree_environment).
+Re-exported from `parrot.flows.dev_loop.worktree_environment.protected_argv`.
 
 ## Alias `usage_attribution`
 
-Re-exported from [`parrot.observability.context.usage_attribution`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.usage_attribution`](API-Reference-parrot.observability.context).
 
 ## Alias `validate_write_path`
 
-Re-exported from [`parrot.flows.dev_loop.worktree_environment.validate_write_path`](ref:parrot.flows.dev_loop.worktree_environment).
+Re-exported from `parrot.flows.dev_loop.worktree_environment.validate_write_path`.

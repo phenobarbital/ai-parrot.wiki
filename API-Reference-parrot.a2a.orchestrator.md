@@ -1,6 +1,6 @@
 # parrot.a2a.orchestrator
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/a2a/orchestrator.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/a2a/orchestrator.py)
 
 A2A Hybrid Orchestrator - Combines rule-based routing with LLM-driven orchestration.
 
@@ -10,11 +10,11 @@ for complex scenarios requiring reasoning about which agents to use.
 
 ## Alias `A2AClient`
 
-Re-exported from [`parrot.a2a.client.A2AClient`](ref:parrot.a2a.client).
+Re-exported from [`parrot.a2a.client.A2AClient`](API-Reference-parrot.a2a.client).
 
 ## Alias `A2AMeshDiscovery`
 
-Re-exported from [`parrot.a2a.mesh.A2AMeshDiscovery`](ref:parrot.a2a.mesh).
+Re-exported from [`parrot.a2a.mesh.A2AMeshDiscovery`](API-Reference-parrot.a2a.mesh).
 
 ## Class `A2AOrchestrator`
 
@@ -210,11 +210,11 @@ Returns: `Dict[str, Any]`
 
 ## Alias `A2AProxyRouter`
 
-Re-exported from [`parrot.a2a.router.A2AProxyRouter`](ref:parrot.a2a.router).
+Re-exported from [`parrot.a2a.router.A2AProxyRouter`](API-Reference-parrot.a2a.router).
 
 ## Alias `AbstractClient`
 
-Re-exported from [`parrot.clients.base.AbstractClient`](ref:parrot.clients.base).
+Re-exported from [`parrot.clients.base.AbstractClient`](API-Reference-parrot.clients.base).
 
 ## Class `AgentExecutionResult`
 
@@ -366,12 +366,12 @@ Returns: `Dict[str, Any]`
 
 ## Alias `RegisteredAgent`
 
-Re-exported from [`parrot.a2a.mesh.RegisteredAgent`](ref:parrot.a2a.mesh).
+Re-exported from [`parrot.a2a.mesh.RegisteredAgent`](API-Reference-parrot.a2a.mesh).
 
 ## Alias `Task`
 
-Re-exported from [`parrot.a2a.models.Task`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.Task`](API-Reference-parrot.a2a.models).
 
 ## Alias `TaskState`
 
-Re-exported from [`parrot.a2a.models.TaskState`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.TaskState`](API-Reference-parrot.a2a.models).

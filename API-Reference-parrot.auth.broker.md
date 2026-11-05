@@ -1,6 +1,6 @@
 # parrot.auth.broker
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/auth/broker/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/broker/__init__.py)
 
 Surface-agnostic CredentialBroker and CredentialResolverFactory (FEAT-264).
 
@@ -29,12 +29,12 @@ Design principles
 
 ## Alias `CredentialBroker`
 
-Re-exported from [`parrot.auth.broker.core.CredentialBroker`](ref:parrot.auth.broker.core).
+Re-exported from [`parrot.auth.broker.core.CredentialBroker`](API-Reference-parrot.auth.broker.core).
 
 ## Alias `CredentialBrokerConfigError`
 
-Re-exported from [`parrot.auth.broker.core.CredentialBrokerConfigError`](ref:parrot.auth.broker.core).
+Re-exported from [`parrot.auth.broker.core.CredentialBrokerConfigError`](API-Reference-parrot.auth.broker.core).
 
 ## Alias `CredentialResolverFactory`
 
-Re-exported from [`parrot.auth.broker.factory.CredentialResolverFactory`](ref:parrot.auth.broker.factory).
+Re-exported from [`parrot.auth.broker.factory.CredentialResolverFactory`](API-Reference-parrot.auth.broker.factory).

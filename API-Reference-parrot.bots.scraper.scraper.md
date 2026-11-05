@@ -1,6 +1,6 @@
 # parrot.bots.scraper.scraper
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/scraper/scraper.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/scraper/scraper.py)
 
 ScrapingAgent for AI-Parrot
 LLM-powered agent that makes intelligent decisions about web scraping
@@ -8,23 +8,23 @@ Updated to better integrate with current WebScrapingTool architecture
 
 ## Alias `AMAZON_TEMPLATE`
 
-Re-exported from [`parrot.bots.scraper.templates.AMAZON_TEMPLATE`](ref:parrot.bots.scraper.templates).
+Re-exported from [`parrot.bots.scraper.templates.AMAZON_TEMPLATE`](API-Reference-parrot.bots.scraper.templates).
 
 ## Alias `BESTBUY_TEMPLATE`
 
-Re-exported from [`parrot.bots.scraper.templates.BESTBUY_TEMPLATE`](ref:parrot.bots.scraper.templates).
+Re-exported from [`parrot.bots.scraper.templates.BESTBUY_TEMPLATE`](API-Reference-parrot.bots.scraper.templates).
 
 ## Alias `BaseBot`
 
-Re-exported from [`parrot.bots.base.BaseBot`](ref:parrot.bots.base).
+Re-exported from [`parrot.bots.base.BaseBot`](API-Reference-parrot.bots.base).
 
 ## Alias `Document`
 
-Re-exported from [`parrot.stores.models.Document`](ref:parrot.stores.models).
+Re-exported from [`parrot.stores.models.Document`](API-Reference-parrot.stores.models).
 
 ## Alias `EBAY_TEMPLATE`
 
-Re-exported from [`parrot.bots.scraper.templates.EBAY_TEMPLATE`](ref:parrot.bots.scraper.templates).
+Re-exported from [`parrot.bots.scraper.templates.EBAY_TEMPLATE`](API-Reference-parrot.bots.scraper.templates).
 
 ## Class `ScrapingAgent`
 
@@ -173,4 +173,4 @@ Raises:
 
 ## Alias `ScrapingPlanSchema`
 
-Re-exported from [`parrot.bots.scraper.models.ScrapingPlanSchema`](ref:parrot.bots.scraper.models).
+Re-exported from [`parrot.bots.scraper.models.ScrapingPlanSchema`](API-Reference-parrot.bots.scraper.models).

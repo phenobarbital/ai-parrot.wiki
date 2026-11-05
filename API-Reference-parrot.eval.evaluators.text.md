@@ -1,6 +1,6 @@
 # parrot.eval.evaluators.text
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/eval/evaluators/text.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/eval/evaluators/text.py)
 
 Deterministic reference-based text metrics (FEAT-652, Module 2).
 
@@ -33,7 +33,7 @@ Returns: `MetricScore`
 
 ## Alias `EvalTask`
 
-Re-exported from [`parrot.eval.models.EvalTask`](ref:parrot.eval.models).
+Re-exported from [`parrot.eval.models.EvalTask`](API-Reference-parrot.eval.models).
 
 ## Class `ExactMatch`
 
@@ -60,15 +60,15 @@ Returns: `MetricScore`
 
 ## Alias `Metric`
 
-Re-exported from [`parrot.eval.evaluators.base.Metric`](ref:parrot.eval.evaluators.base).
+Re-exported from [`parrot.eval.evaluators.base.Metric`](API-Reference-parrot.eval.evaluators.base).
 
 ## Alias `MetricScore`
 
-Re-exported from [`parrot.eval.models.MetricScore`](ref:parrot.eval.models).
+Re-exported from [`parrot.eval.models.MetricScore`](API-Reference-parrot.eval.models).
 
 ## Alias `Sandbox`
 
-Re-exported from [`parrot.eval.sandbox.base.Sandbox`](ref:parrot.eval.sandbox.base).
+Re-exported from [`parrot.eval.sandbox.base.Sandbox`](API-Reference-parrot.eval.sandbox.base).
 
 ## Class `TokenF1`
 
@@ -94,7 +94,7 @@ Returns: `MetricScore`
 
 ## Alias `Trajectory`
 
-Re-exported from [`parrot.eval.models.Trajectory`](ref:parrot.eval.models).
+Re-exported from [`parrot.eval.models.Trajectory`](API-Reference-parrot.eval.models).
 
 ## Function `normalize_text`
 
@@ -112,4 +112,4 @@ Returns: `str`
 
 ## Alias `register_metric`
 
-Re-exported from [`parrot.eval.registry.register_metric`](ref:parrot.eval.registry).
+Re-exported from [`parrot.eval.registry.register_metric`](API-Reference-parrot.eval.registry).

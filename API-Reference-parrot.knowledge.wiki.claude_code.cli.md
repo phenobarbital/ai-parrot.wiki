@@ -1,16 +1,16 @@
 # parrot.knowledge.wiki.claude_code.cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/claude_code/cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/claude_code/cli.py)
 
 ``parrot claude`` — install the LLM Wiki as Claude Code infrastructure.
 
 ## Alias `LinkedWorktreeError`
 
-Re-exported from [`parrot.launcher.LinkedWorktreeError`](ref:parrot.launcher).
+Re-exported from [`parrot.launcher.LinkedWorktreeError`](API-Reference-parrot.launcher).
 
 ## Alias `WikiConfigError`
 
-Re-exported from [`parrot.knowledge.wiki.project.WikiConfigError`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.WikiConfigError`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Function `claude`
 
@@ -61,29 +61,29 @@ A post-install wizard can configure the SDD sandbox mode.
 
 ## Alias `install_claude_integration`
 
-Re-exported from [`parrot.knowledge.wiki.claude_code.installer.install_claude_integration`](ref:parrot.knowledge.wiki.claude_code.installer).
+Re-exported from [`parrot.knowledge.wiki.claude_code.installer.install_claude_integration`](API-Reference-parrot.knowledge.wiki.claude_code.installer).
 
 ## Alias `install_root`
 
-Re-exported from [`parrot.launcher.install_root`](ref:parrot.launcher).
+Re-exported from [`parrot.launcher.install_root`](API-Reference-parrot.launcher).
 
 ## Alias `integration_status`
 
-Re-exported from [`parrot.knowledge.wiki.claude_code.installer.integration_status`](ref:parrot.knowledge.wiki.claude_code.installer).
+Re-exported from [`parrot.knowledge.wiki.claude_code.installer.integration_status`](API-Reference-parrot.knowledge.wiki.claude_code.installer).
 
 ## Alias `load_effective_config`
 
-Re-exported from [`parrot.knowledge.wiki.project.load_effective_config`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.load_effective_config`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Attribute `path_option`
 
 ## Alias `require_primary_checkout`
 
-Re-exported from [`parrot.launcher.require_primary_checkout`](ref:parrot.launcher).
+Re-exported from [`parrot.launcher.require_primary_checkout`](API-Reference-parrot.launcher).
 
 ## Alias `shared_state_root`
 
-Re-exported from [`parrot.launcher.shared_state_root`](ref:parrot.launcher).
+Re-exported from [`parrot.launcher.shared_state_root`](API-Reference-parrot.launcher).
 
 ## Function `status`
 
@@ -108,4 +108,4 @@ Remove the Claude Code integration (keeps the wiki plane).
 
 ## Alias `uninstall_claude_integration`
 
-Re-exported from [`parrot.knowledge.wiki.claude_code.installer.uninstall_claude_integration`](ref:parrot.knowledge.wiki.claude_code.installer).
+Re-exported from [`parrot.knowledge.wiki.claude_code.installer.uninstall_claude_integration`](API-Reference-parrot.knowledge.wiki.claude_code.installer).

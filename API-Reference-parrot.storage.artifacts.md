@@ -1,6 +1,6 @@
 # parrot.storage.artifacts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/storage/artifacts.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/storage/artifacts.py)
 
 High-level artifact CRUD operations.
 
@@ -14,7 +14,7 @@ See wiki/stores/storage-backends.md for backend configuration.
 
 ## Alias `Artifact`
 
-Re-exported from [`parrot.storage.models.Artifact`](ref:parrot.storage.models).
+Re-exported from [`parrot.storage.models.Artifact`](API-Reference-parrot.storage.models).
 
 ## Class `ArtifactStore`
 
@@ -186,23 +186,23 @@ Returns: `bool`
 
 ## Alias `ArtifactSummary`
 
-Re-exported from [`parrot.storage.models.ArtifactSummary`](ref:parrot.storage.models).
+Re-exported from [`parrot.storage.models.ArtifactSummary`](API-Reference-parrot.storage.models).
 
 ## Alias `ArtifactType`
 
-Re-exported from [`parrot.storage.models.ArtifactType`](ref:parrot.storage.models).
+Re-exported from [`parrot.storage.models.ArtifactType`](API-Reference-parrot.storage.models).
 
 ## Alias `ConversationBackend`
 
-Re-exported from [`parrot.storage.backends.base.ConversationBackend`](ref:parrot.storage.backends.base).
+Re-exported from [`parrot.storage.backends.base.ConversationBackend`](API-Reference-parrot.storage.backends.base).
 
 ## Alias `DEFAULT_URL_BASE`
 
-Re-exported from [`parrot.storage.exports.DEFAULT_URL_BASE`](ref:parrot.storage.exports).
+Re-exported from [`parrot.storage.exports.DEFAULT_URL_BASE`](API-Reference-parrot.storage.exports).
 
 ## Alias `EXPORT_PREFIX`
 
-Re-exported from [`parrot.storage.exports.EXPORT_PREFIX`](ref:parrot.storage.exports).
+Re-exported from [`parrot.storage.exports.EXPORT_PREFIX`](API-Reference-parrot.storage.exports).
 
 ## Class `ExportFile`
 
@@ -224,40 +224,40 @@ Fields:
 
 ## Alias `ExportRef`
 
-Re-exported from [`parrot.storage.exports.ExportRef`](ref:parrot.storage.exports).
+Re-exported from [`parrot.storage.exports.ExportRef`](API-Reference-parrot.storage.exports).
 
 ## Alias `ExportTooLarge`
 
-Re-exported from [`parrot.storage.exports.ExportTooLarge`](ref:parrot.storage.exports).
+Re-exported from [`parrot.storage.exports.ExportTooLarge`](API-Reference-parrot.storage.exports).
 
 ## Alias `InvalidExportKey`
 
-Re-exported from [`parrot.storage.exports.InvalidExportKey`](ref:parrot.storage.exports).
+Re-exported from [`parrot.storage.exports.InvalidExportKey`](API-Reference-parrot.storage.exports).
 
 ## Alias `OverflowStore`
 
-Re-exported from [`parrot.storage.overflow.OverflowStore`](ref:parrot.storage.overflow).
+Re-exported from [`parrot.storage.overflow.OverflowStore`](API-Reference-parrot.storage.overflow).
 
 ## Alias `build_export_key`
 
-Re-exported from [`parrot.storage.exports.build_export_key`](ref:parrot.storage.exports).
+Re-exported from [`parrot.storage.exports.build_export_key`](API-Reference-parrot.storage.exports).
 
 ## Alias `guess_content_type`
 
-Re-exported from [`parrot.storage.exports.guess_content_type`](ref:parrot.storage.exports).
+Re-exported from [`parrot.storage.exports.guess_content_type`](API-Reference-parrot.storage.exports).
 
 ## Alias `max_bytes`
 
-Re-exported from [`parrot.storage.exports.max_bytes`](ref:parrot.storage.exports).
+Re-exported from [`parrot.storage.exports.max_bytes`](API-Reference-parrot.storage.exports).
 
 ## Alias `parse_export_key`
 
-Re-exported from [`parrot.storage.exports.parse_export_key`](ref:parrot.storage.exports).
+Re-exported from [`parrot.storage.exports.parse_export_key`](API-Reference-parrot.storage.exports).
 
 ## Alias `partition_segment`
 
-Re-exported from [`parrot.storage.exports.partition_segment`](ref:parrot.storage.exports).
+Re-exported from [`parrot.storage.exports.partition_segment`](API-Reference-parrot.storage.exports).
 
 ## Alias `ttl_seconds`
 
-Re-exported from [`parrot.storage.exports.ttl_seconds`](ref:parrot.storage.exports).
+Re-exported from [`parrot.storage.exports.ttl_seconds`](API-Reference-parrot.storage.exports).

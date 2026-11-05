@@ -1,6 +1,6 @@
 # parrot.observability.exporters
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/observability/exporters.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/observability/exporters.py)
 
 OTLP exporter factory helpers.
 
@@ -17,11 +17,11 @@ Spec §3 Module 7.
 
 ## Alias `ObservabilityConfig`
 
-Re-exported from [`parrot.observability.config.ObservabilityConfig`](ref:parrot.observability.config).
+Re-exported from [`parrot.observability.config.ObservabilityConfig`](API-Reference-parrot.observability.config).
 
 ## Alias `OtlpTarget`
 
-Re-exported from [`parrot.observability.config.OtlpTarget`](ref:parrot.observability.config).
+Re-exported from [`parrot.observability.config.OtlpTarget`](API-Reference-parrot.observability.config).
 
 ## Function `make_metric_exporter`
 

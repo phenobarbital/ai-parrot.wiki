@@ -1,16 +1,16 @@
 # parrot_formdesigner.core.voice
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/core/voice.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/core/voice.py)
 
 Voice-mode configuration models and helpers (FEAT-649).
 
 ## Alias `AudioSessionConfig`
 
-Re-exported from [`parrot_formdesigner.audio.models.AudioSessionConfig`](ref:parrot_formdesigner.audio.models).
+Re-exported from [`parrot_formdesigner.audio.models.AudioSessionConfig`](API-Reference-parrot_formdesigner.audio.models).
 
 ## Alias `FieldType`
 
-Re-exported from [`parrot_formdesigner.core.types.FieldType`](ref:parrot_formdesigner.core.types).
+Re-exported from [`parrot_formdesigner.core.types.FieldType`](API-Reference-parrot_formdesigner.core.types).
 
 ## Class `FieldVoiceMeta`
 
@@ -35,11 +35,11 @@ Fields:
 
 ## Alias `FormField`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormField`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormField`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Class `HandsFreeConfig`
 

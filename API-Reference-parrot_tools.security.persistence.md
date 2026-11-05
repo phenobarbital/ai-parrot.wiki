@@ -1,6 +1,6 @@
 # parrot_tools.security.persistence
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/security/persistence.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/security/persistence.py)
 
 ReportPersistenceMixin — catalog write-side mixin for producer toolkits.
 
@@ -48,7 +48,7 @@ Attributes:
 
 ## Alias `get_report_parser`
 
-Re-exported from [`parrot_tools.security.parsers.get_report_parser`](ref:parrot_tools.security.parsers).
+Re-exported from [`parrot_tools.security.parsers.get_report_parser`](API-Reference-parrot_tools.security.parsers).
 
 ## Function `pop_persistence_kwargs`
 

@@ -1,6 +1,6 @@
 # parrot_tools.scraping.drivers.page_driver
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/scraping/drivers/page_driver.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/scraping/drivers/page_driver.py)
 
 PageDriver — a lightweight AbstractDriver over a single Playwright Page.
 
@@ -14,7 +14,7 @@ context — ``start()`` is a no-op and ``quit()`` closes only the wrapped page
 
 ## Alias `AbstractDriver`
 
-Re-exported from [`parrot_tools.scraping.drivers.abstract.AbstractDriver`](ref:parrot_tools.scraping.drivers.abstract).
+Re-exported from [`parrot_tools.scraping.drivers.abstract.AbstractDriver`](API-Reference-parrot_tools.scraping.drivers.abstract).
 
 ## Class `PageDriver`
 

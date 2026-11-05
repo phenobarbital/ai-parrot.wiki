@@ -1,6 +1,6 @@
 # parrot_tools.docker.config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/docker/config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/docker/config.py)
 
 Docker executor configuration.
 
@@ -9,7 +9,7 @@ container management, compose operations, and resource limits.
 
 ## Alias `BaseExecutorConfig`
 
-Re-exported from [`parrot_tools.security.base_executor.BaseExecutorConfig`](ref:parrot_tools.security.base_executor).
+Re-exported from [`parrot_tools.security.base_executor.BaseExecutorConfig`](API-Reference-parrot_tools.security.base_executor).
 
 ## Class `DockerConfig`
 

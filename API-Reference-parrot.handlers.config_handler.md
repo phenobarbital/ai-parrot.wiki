@@ -1,6 +1,6 @@
 # parrot.handlers.config_handler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/config_handler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/config_handler.py)
 
 REST API Handler for BotConfig Management.
 
@@ -9,11 +9,11 @@ via the AgentRegistry and BotConfigStorage (Redis).
 
 ## Alias `AgentRegistry`
 
-Re-exported from [`parrot.registry.AgentRegistry`](ref:parrot.registry).
+Re-exported from [`parrot.registry.AgentRegistry`](API-Reference-parrot.registry).
 
 ## Alias `BotConfig`
 
-Re-exported from [`parrot.registry.BotConfig`](ref:parrot.registry).
+Re-exported from [`parrot.registry.BotConfig`](API-Reference-parrot.registry).
 
 ## Class `BotConfigHandler`
 
@@ -85,8 +85,8 @@ Returns: `web.Response`
 
 ## Alias `BotConfigStorage`
 
-Re-exported from [`parrot.registry.BotConfigStorage`](ref:parrot.registry).
+Re-exported from [`parrot.registry.BotConfigStorage`](API-Reference-parrot.registry).
 
 ## Alias `BotMetadata`
 
-Re-exported from [`parrot.registry.BotMetadata`](ref:parrot.registry).
+Re-exported from [`parrot.registry.BotMetadata`](API-Reference-parrot.registry).

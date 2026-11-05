@@ -1,20 +1,20 @@
 # parrot_formdesigner.audio.narration.engine
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/audio/narration/engine.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/audio/narration/engine.py)
 
 Deterministic narration for audio forms (FEAT-649, Module 3).
 
 ## Alias `AudioQuestion`
 
-Re-exported from [`parrot_formdesigner.audio.models.AudioQuestion`](ref:parrot_formdesigner.audio.models).
+Re-exported from [`parrot_formdesigner.audio.models.AudioQuestion`](API-Reference-parrot_formdesigner.audio.models).
 
 ## Alias `FieldType`
 
-Re-exported from [`parrot_formdesigner.core.types.FieldType`](ref:parrot_formdesigner.core.types).
+Re-exported from [`parrot_formdesigner.core.types.FieldType`](API-Reference-parrot_formdesigner.core.types).
 
 ## Alias `FieldVoiceMeta`
 
-Re-exported from [`parrot_formdesigner.core.voice.FieldVoiceMeta`](ref:parrot_formdesigner.core.voice).
+Re-exported from [`parrot_formdesigner.core.voice.FieldVoiceMeta`](API-Reference-parrot_formdesigner.core.voice).
 
 ## Attribute `NARRATION_KEYS`
 
@@ -22,7 +22,7 @@ Type: `frozenset[str]`
 
 ## Alias `NarrationPlan`
 
-Re-exported from [`parrot_formdesigner.audio.models.NarrationPlan`](ref:parrot_formdesigner.audio.models).
+Re-exported from [`parrot_formdesigner.audio.models.NarrationPlan`](API-Reference-parrot_formdesigner.audio.models).
 
 ## Class `Narrator`
 
@@ -83,19 +83,19 @@ Returns: `NarrationPlan`
 
 ## Alias `ReviewItemData`
 
-Re-exported from [`parrot_formdesigner.audio.models.ReviewItemData`](ref:parrot_formdesigner.audio.models).
+Re-exported from [`parrot_formdesigner.audio.models.ReviewItemData`](API-Reference-parrot_formdesigner.audio.models).
 
 ## Alias `VoiceFormConfig`
 
-Re-exported from [`parrot_formdesigner.core.voice.VoiceFormConfig`](ref:parrot_formdesigner.core.voice).
+Re-exported from [`parrot_formdesigner.core.voice.VoiceFormConfig`](API-Reference-parrot_formdesigner.core.voice).
 
 ## Alias `locale_chain`
 
-Re-exported from [`parrot_formdesigner.audio.narration.lexicon.locale_chain`](ref:parrot_formdesigner.audio.narration.lexicon).
+Re-exported from [`parrot_formdesigner.audio.narration.lexicon.locale_chain`](API-Reference-parrot_formdesigner.audio.narration.lexicon).
 
 ## Alias `locale_document_path`
 
-Re-exported from [`parrot_formdesigner.audio.narration.lexicon.locale_document_path`](ref:parrot_formdesigner.audio.narration.lexicon).
+Re-exported from [`parrot_formdesigner.audio.narration.lexicon.locale_document_path`](API-Reference-parrot_formdesigner.audio.narration.lexicon).
 
 ## Function `render_author_prompt`
 

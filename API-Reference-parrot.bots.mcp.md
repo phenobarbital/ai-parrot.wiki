@@ -1,6 +1,6 @@
 # parrot.bots.mcp
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/mcp.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/mcp.py)
 
 Simplified MCPAgent for backward compatibility.
 
@@ -10,7 +10,7 @@ existing code that uses MCPAgent.
 
 ## Alias `BasicAgent`
 
-Re-exported from [`parrot.bots.agent.BasicAgent`](ref:parrot.bots.agent).
+Re-exported from [`parrot.bots.agent.BasicAgent`](API-Reference-parrot.bots.agent).
 
 ## Class `MCPAgent`
 

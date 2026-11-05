@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.languages.rust
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/languages/rust.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/languages/rust.py)
 
 Rust plugin for the wiki repo scanner.
 
@@ -19,11 +19,11 @@ root.
 
 ## Alias `LanguageOutline`
 
-Re-exported from [`parrot.knowledge.wiki.languages.base.LanguageOutline`](ref:parrot.knowledge.wiki.languages.base).
+Re-exported from [`parrot.knowledge.wiki.languages.base.LanguageOutline`](API-Reference-parrot.knowledge.wiki.languages.base).
 
 ## Alias `LanguageScanner`
 
-Re-exported from [`parrot.knowledge.wiki.languages.base.LanguageScanner`](ref:parrot.knowledge.wiki.languages.base).
+Re-exported from [`parrot.knowledge.wiki.languages.base.LanguageScanner`](API-Reference-parrot.knowledge.wiki.languages.base).
 
 ## Class `RustScanner`
 
@@ -83,18 +83,18 @@ Returns: `str | None` — The resolved rel path, or ``None`` when unresolved.
 
 ## Alias `astgrep`
 
-Re-exported from [`parrot.knowledge.wiki.languages.astgrep`](ref:parrot.knowledge.wiki.languages).
+Re-exported from [`parrot.knowledge.wiki.languages.astgrep`](API-Reference-parrot.knowledge.wiki.languages).
 
 ## Attribute `logger`
 
 ## Alias `render_outline`
 
-Re-exported from [`parrot.knowledge.wiki.languages.render.render_outline`](ref:parrot.knowledge.wiki.languages.render).
+Re-exported from [`parrot.knowledge.wiki.languages.render.render_outline`](API-Reference-parrot.knowledge.wiki.languages.render).
 
 ## Alias `structural_enabled`
 
-Re-exported from [`parrot.knowledge.wiki.languages.render.structural_enabled`](ref:parrot.knowledge.wiki.languages.render).
+Re-exported from [`parrot.knowledge.wiki.languages.render.structural_enabled`](API-Reference-parrot.knowledge.wiki.languages.render).
 
 ## Alias `treesitter`
 
-Re-exported from [`parrot.knowledge.wiki.languages.treesitter`](ref:parrot.knowledge.wiki.languages).
+Re-exported from [`parrot.knowledge.wiki.languages.treesitter`](API-Reference-parrot.knowledge.wiki.languages).

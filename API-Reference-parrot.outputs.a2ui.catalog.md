@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/__init__.py)
 
 A2UI component catalog — public decorator, lookup, and envelope validation.
 
@@ -29,43 +29,43 @@ Python registry.
 
 ## Alias `BasicNode`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.base.BasicNode`](ref:parrot.outputs.a2ui.catalog.base).
+Re-exported from [`parrot.outputs.a2ui.catalog.base.BasicNode`](API-Reference-parrot.outputs.a2ui.catalog.base).
 
 ## Alias `BasicTree`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.base.BasicTree`](ref:parrot.outputs.a2ui.catalog.base).
+Re-exported from [`parrot.outputs.a2ui.catalog.base.BasicTree`](API-Reference-parrot.outputs.a2ui.catalog.base).
 
 ## Alias `CatalogError`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.base.CatalogError`](ref:parrot.outputs.a2ui.catalog.base).
+Re-exported from [`parrot.outputs.a2ui.catalog.base.CatalogError`](API-Reference-parrot.outputs.a2ui.catalog.base).
 
 ## Alias `CatalogValidationError`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.base.CatalogValidationError`](ref:parrot.outputs.a2ui.catalog.base).
+Re-exported from [`parrot.outputs.a2ui.catalog.base.CatalogValidationError`](API-Reference-parrot.outputs.a2ui.catalog.base).
 
 ## Alias `ComponentContractError`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.base.ComponentContractError`](ref:parrot.outputs.a2ui.catalog.base).
+Re-exported from [`parrot.outputs.a2ui.catalog.base.ComponentContractError`](API-Reference-parrot.outputs.a2ui.catalog.base).
 
 ## Alias `ComponentDefinition`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.base.ComponentDefinition`](ref:parrot.outputs.a2ui.catalog.base).
+Re-exported from [`parrot.outputs.a2ui.catalog.base.ComponentDefinition`](API-Reference-parrot.outputs.a2ui.catalog.base).
 
 ## Alias `DEFAULT_CATALOG_ID`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.base.DEFAULT_CATALOG_ID`](ref:parrot.outputs.a2ui.catalog.base).
+Re-exported from [`parrot.outputs.a2ui.catalog.base.DEFAULT_CATALOG_ID`](API-Reference-parrot.outputs.a2ui.catalog.base).
 
 ## Alias `FunctionDefinition`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.base.FunctionDefinition`](ref:parrot.outputs.a2ui.catalog.base).
+Re-exported from [`parrot.outputs.a2ui.catalog.base.FunctionDefinition`](API-Reference-parrot.outputs.a2ui.catalog.base).
 
 ## Alias `ProducerOrigin`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.base.ProducerOrigin`](ref:parrot.outputs.a2ui.catalog.base).
+Re-exported from [`parrot.outputs.a2ui.catalog.base.ProducerOrigin`](API-Reference-parrot.outputs.a2ui.catalog.base).
 
 ## Alias `RegisteredComponent`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.base.RegisteredComponent`](ref:parrot.outputs.a2ui.catalog.base).
+Re-exported from [`parrot.outputs.a2ui.catalog.base.RegisteredComponent`](API-Reference-parrot.outputs.a2ui.catalog.base).
 
 ## Function `catalog_header_instructions`
 

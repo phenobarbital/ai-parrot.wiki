@@ -1,6 +1,6 @@
 # parrot.clients.anthropic.claude_agent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-anthropic/src/parrot/clients/anthropic/claude_agent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-anthropic/src/parrot/clients/anthropic/claude_agent.py)
 
 ClaudeAgentClient — dispatch tasks to Claude Code agents via the agent SDK.
 
@@ -40,15 +40,15 @@ Highlights:
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.AIMessage`](ref:parrot.models).
+Re-exported from [`parrot.models.AIMessage`](API-Reference-parrot.models).
 
 ## Alias `AIMessageFactory`
 
-Re-exported from [`parrot.models.AIMessageFactory`](ref:parrot.models).
+Re-exported from [`parrot.models.AIMessageFactory`](API-Reference-parrot.models).
 
 ## Alias `AbstractClient`
 
-Re-exported from [`parrot.clients.base.AbstractClient`](ref:parrot.clients.base).
+Re-exported from [`parrot.clients.base.AbstractClient`](API-Reference-parrot.clients.base).
 
 ## Attribute `AgentsMapping`
 
@@ -390,24 +390,24 @@ Fields:
 
 ## Alias `ClaudeModel`
 
-Re-exported from [`parrot.clients.anthropic.models.ClaudeModel`](ref:parrot.clients.anthropic.models).
+Re-exported from [`parrot.clients.anthropic.models.ClaudeModel`](API-Reference-parrot.clients.anthropic.models).
 
 ## Alias `HistoryMessage`
 
-Re-exported from [`parrot.memory.render.HistoryMessage`](ref:parrot.memory.render).
+Re-exported from [`parrot.memory.render.HistoryMessage`](API-Reference-parrot.memory.render).
 
 ## Alias `InvokeError`
 
-Re-exported from [`parrot.exceptions.InvokeError`](ref:parrot.exceptions).
+Re-exported from [`parrot.exceptions.InvokeError`](API-Reference-parrot.exceptions).
 
 ## Alias `InvokeResult`
 
-Re-exported from [`parrot.models.responses.InvokeResult`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.InvokeResult`](API-Reference-parrot.models.responses).
 
 ## Alias `current_session_id`
 
-Re-exported from [`parrot.observability.context.current_session_id`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_session_id`](API-Reference-parrot.observability.context).
 
 ## Alias `current_user_id`
 
-Re-exported from [`parrot.observability.context.current_user_id`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_user_id`](API-Reference-parrot.observability.context).

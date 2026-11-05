@@ -1,24 +1,24 @@
 # parrot_formdesigner.audio.recordings
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/audio/recordings.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/audio/recordings.py)
 
 Blob persistence for spoken-answer recordings (FEAT-649, Module 6).
 
 ## Alias `AbstractBlobStorage`
 
-Re-exported from [`parrot_formdesigner.services.blob_storage.AbstractBlobStorage`](ref:parrot_formdesigner.services.blob_storage).
+Re-exported from [`parrot_formdesigner.services.blob_storage.AbstractBlobStorage`](API-Reference-parrot_formdesigner.services.blob_storage).
 
 ## Alias `BlobMetadata`
 
-Re-exported from [`parrot_formdesigner.services.blob_storage.BlobMetadata`](ref:parrot_formdesigner.services.blob_storage).
+Re-exported from [`parrot_formdesigner.services.blob_storage.BlobMetadata`](API-Reference-parrot_formdesigner.services.blob_storage).
 
 ## Alias `FormField`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormField`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormField`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Function `delete_recording`
 

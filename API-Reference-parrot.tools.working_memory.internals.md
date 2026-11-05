@@ -1,6 +1,6 @@
 # parrot.tools.working_memory.internals
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/working_memory/internals.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/working_memory/internals.py)
 
 Internal engine classes for WorkingMemoryToolkit.
 
@@ -33,27 +33,27 @@ and must keep working.
 
 ## Alias `AggFunc`
 
-Re-exported from [`parrot.tools.working_memory.models.AggFunc`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.AggFunc`](API-Reference-parrot.tools.working_memory.models).
 
 ## Alias `ArtifactAvailability`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.ArtifactAvailability`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.ArtifactAvailability`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `ArtifactDescriptor`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.ArtifactDescriptor`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.ArtifactDescriptor`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `ArtifactKind`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.ArtifactKind`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.ArtifactKind`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `ArtifactStore`
 
-Re-exported from [`parrot.interfaces.artifact_store.ArtifactStore`](ref:parrot.interfaces.artifact_store).
+Re-exported from [`parrot.interfaces.artifact_store.ArtifactStore`](API-Reference-parrot.interfaces.artifact_store).
 
 ## Alias `Attribution`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.Attribution`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.Attribution`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Class `CatalogEntry`
 
@@ -140,11 +140,11 @@ scope to attribute the write to.
 
 ## Alias `EntryType`
 
-Re-exported from [`parrot.tools.working_memory.models.EntryType`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.EntryType`](API-Reference-parrot.tools.working_memory.models).
 
 ## Alias `FilterSpec`
 
-Re-exported from [`parrot.tools.working_memory.models.FilterSpec`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.FilterSpec`](API-Reference-parrot.tools.working_memory.models).
 
 ## Class `GenericEntry`
 
@@ -220,7 +220,7 @@ Returns: `dict` — A dict with entry metadata and type-specific preview fields.
 
 ## Alias `JoinHow`
 
-Re-exported from [`parrot.tools.working_memory.models.JoinHow`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.JoinHow`](API-Reference-parrot.tools.working_memory.models).
 
 ## Class `OperationExecutor`
 
@@ -244,11 +244,11 @@ Returns: `pd.DataFrame`
 
 ## Alias `OperationSpecInput`
 
-Re-exported from [`parrot.tools.working_memory.models.OperationSpecInput`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.OperationSpecInput`](API-Reference-parrot.tools.working_memory.models).
 
 ## Alias `ReplBinding`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.ReplBinding`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.ReplBinding`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Class `ShapeLimit`
 
@@ -285,7 +285,7 @@ to use instead.
 
 ## Alias `TaskScope`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.TaskScope`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.TaskScope`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Class `VersionMetadata`
 

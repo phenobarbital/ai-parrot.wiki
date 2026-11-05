@@ -1,6 +1,6 @@
 # parrot.bots.prompts.identity
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/prompts/identity.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/prompts/identity.py)
 
 File-based identity loader (FEAT-321 — PromptBuilder Identity Capability).
 
@@ -69,4 +69,4 @@ Returns: `IdentityFields` — class:`IdentityFields` instance with non-empty fie
 
 ## Alias `read_text_cached`
 
-Re-exported from [`parrot.bots.prompts.agent_context.read_text_cached`](ref:parrot.bots.prompts.agent_context).
+Re-exported from [`parrot.bots.prompts.agent_context.read_text_cached`](API-Reference-parrot.bots.prompts.agent_context).

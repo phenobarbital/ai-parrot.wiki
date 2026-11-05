@@ -1,12 +1,12 @@
 # parrot.integrations.telegram.post_auth_connection
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/post_auth_connection.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/telegram/post_auth_connection.py)
 
 Generic secondary-authorization provider for the staged Telegram /login (FEAT-776 M9).
 
 ## Alias `ConnectionEvent`
 
-Re-exported from [`parrot.auth.oauth2.events.ConnectionEvent`](ref:parrot.auth.oauth2.events).
+Re-exported from [`parrot.auth.oauth2.events.ConnectionEvent`](API-Reference-parrot.auth.oauth2.events).
 
 ## Class `ConnectionPostAuthProvider`
 
@@ -49,11 +49,11 @@ Returns: `bool`
 
 ## Alias `IntegrationsService`
 
-Re-exported from [`parrot.auth.oauth2.service.IntegrationsService`](ref:parrot.auth.oauth2.service).
+Re-exported from [`parrot.auth.oauth2.service.IntegrationsService`](API-Reference-parrot.auth.oauth2.service).
 
 ## Alias `OAuth2ProviderRegistry`
 
-Re-exported from [`parrot.auth.oauth2.registry.OAuth2ProviderRegistry`](ref:parrot.auth.oauth2.registry).
+Re-exported from [`parrot.auth.oauth2.registry.OAuth2ProviderRegistry`](API-Reference-parrot.auth.oauth2.registry).
 
 ## Class `PendingLoginAttempt`
 
@@ -215,16 +215,16 @@ Fail required actions or settle optional actions, then finalize if appropriate.
 
 ## Alias `PermissionContext`
 
-Re-exported from [`parrot.auth.permission.PermissionContext`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.PermissionContext`](API-Reference-parrot.auth.permission).
 
 ## Alias `PostAuthAction`
 
-Re-exported from [`parrot.integrations.telegram.models.PostAuthAction`](ref:parrot.integrations.telegram.models).
+Re-exported from [`parrot.integrations.telegram.models.PostAuthAction`](API-Reference-parrot.integrations.telegram.models).
 
 ## Alias `Principal`
 
-Re-exported from [`parrot.auth.principal.Principal`](ref:parrot.auth.principal).
+Re-exported from [`parrot.auth.principal.Principal`](API-Reference-parrot.auth.principal).
 
 ## Alias `SessionHook`
 
-Re-exported from [`parrot.integrations.telegram.connection_notifier.SessionHook`](ref:parrot.integrations.telegram.connection_notifier).
+Re-exported from [`parrot.integrations.telegram.connection_notifier.SessionHook`](API-Reference-parrot.integrations.telegram.connection_notifier).

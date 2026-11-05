@@ -1,6 +1,6 @@
 # parrot.manager.manager
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/manager/manager.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/manager/manager.py)
 
 Chatbot Manager.
 
@@ -8,35 +8,35 @@ Tool for instanciate, managing and interacting with Chatbot through APIs.
 
 ## Alias `A2UIHandler`
 
-Re-exported from [`parrot.handlers.a2ui.A2UIHandler`](ref:parrot.handlers.a2ui).
+Re-exported from [`parrot.handlers.a2ui.A2UIHandler`](API-Reference-parrot.handlers.a2ui).
 
 ## Alias `AbstractBot`
 
-Re-exported from [`parrot.bots.abstract.AbstractBot`](ref:parrot.bots.abstract).
+Re-exported from [`parrot.bots.abstract.AbstractBot`](API-Reference-parrot.bots.abstract).
 
 ## Alias `AgentAccessDenied`
 
-Re-exported from [`parrot.auth.agent_guard.AgentAccessDenied`](ref:parrot.auth.agent_guard).
+Re-exported from [`parrot.auth.agent_guard.AgentAccessDenied`](API-Reference-parrot.auth.agent_guard).
 
 ## Alias `AgentCrew`
 
-Re-exported from [`parrot.bots.flows.crew.AgentCrew`](ref:parrot.bots.flows.crew).
+Re-exported from [`parrot.bots.flows.crew.AgentCrew`](API-Reference-parrot.bots.flows.crew).
 
 ## Alias `AgentFactoryHandler`
 
-Re-exported from [`parrot.handlers.agents.factory.AgentFactoryHandler`](ref:parrot.handlers.agents.factory).
+Re-exported from [`parrot.handlers.agents.factory.AgentFactoryHandler`](API-Reference-parrot.handlers.agents.factory).
 
 ## Alias `AgentKnowledgeHandler`
 
-Re-exported from [`parrot.handlers.knowledge.AgentKnowledgeHandler`](ref:parrot.handlers.knowledge).
+Re-exported from [`parrot.handlers.knowledge.AgentKnowledgeHandler`](API-Reference-parrot.handlers.knowledge).
 
 ## Alias `AgentMCPMount`
 
-Re-exported from [`parrot.mcp.agent_mount.AgentMCPMount`](ref:parrot.mcp.agent_mount).
+Re-exported from [`parrot.mcp.agent_mount.AgentMCPMount`](API-Reference-parrot.mcp.agent_mount).
 
 ## Alias `AgentMCPMountConfig`
 
-Re-exported from [`parrot.mcp.config.AgentMCPMountConfig`](ref:parrot.mcp.config).
+Re-exported from [`parrot.mcp.config.AgentMCPMountConfig`](API-Reference-parrot.mcp.config).
 
 ## Class `AgentNotFoundError`
 
@@ -48,7 +48,7 @@ HTTP 404.
 
 ## Alias `AgentRegistry`
 
-Re-exported from [`parrot.registry.AgentRegistry`](ref:parrot.registry).
+Re-exported from [`parrot.registry.AgentRegistry`](API-Reference-parrot.registry).
 
 ## Class `AgentReloadError`
 
@@ -61,43 +61,43 @@ untouched — callers (e.g. FEAT-467 TASK-2512) map this to HTTP 422.
 
 ## Alias `AgentTalk`
 
-Re-exported from [`parrot.handlers.agent.AgentTalk`](ref:parrot.handlers.agent).
+Re-exported from [`parrot.handlers.agent.AgentTalk`](API-Reference-parrot.handlers.agent).
 
 ## Alias `ArtifactStore`
 
-Re-exported from [`parrot.storage.ArtifactStore`](ref:parrot.storage).
+Re-exported from [`parrot.storage.ArtifactStore`](API-Reference-parrot.storage).
 
 ## Alias `AuditSink`
 
-Re-exported from [`parrot.mcp.principal_guard.AuditSink`](ref:parrot.mcp.principal_guard).
+Re-exported from [`parrot.mcp.principal_guard.AuditSink`](API-Reference-parrot.mcp.principal_guard).
 
 ## Alias `BOT_CLEANUP_TIMEOUT`
 
-Re-exported from [`parrot.conf.BOT_CLEANUP_TIMEOUT`](ref:parrot.conf).
+Re-exported from [`parrot.conf.BOT_CLEANUP_TIMEOUT`](API-Reference-parrot.conf).
 
 ## Alias `BasicAgent`
 
-Re-exported from [`parrot.bots.agent.BasicAgent`](ref:parrot.bots.agent).
+Re-exported from [`parrot.bots.agent.BasicAgent`](API-Reference-parrot.bots.agent).
 
 ## Alias `BasicBot`
 
-Re-exported from [`parrot.bots.basic.BasicBot`](ref:parrot.bots.basic).
+Re-exported from [`parrot.bots.basic.BasicBot`](API-Reference-parrot.bots.basic).
 
 ## Alias `BotConfigHandler`
 
-Re-exported from [`parrot.handlers.config_handler.BotConfigHandler`](ref:parrot.handlers.config_handler).
+Re-exported from [`parrot.handlers.config_handler.BotConfigHandler`](API-Reference-parrot.handlers.config_handler).
 
 ## Alias `BotConfigStorage`
 
-Re-exported from [`parrot.registry.BotConfigStorage`](ref:parrot.registry).
+Re-exported from [`parrot.registry.BotConfigStorage`](API-Reference-parrot.registry).
 
 ## Alias `BotConfigTestHandler`
 
-Re-exported from [`parrot.handlers.testing_handler.BotConfigTestHandler`](ref:parrot.handlers.testing_handler).
+Re-exported from [`parrot.handlers.testing_handler.BotConfigTestHandler`](API-Reference-parrot.handlers.testing_handler).
 
 ## Alias `BotHandler`
 
-Re-exported from [`parrot.handlers.chat.BotHandler`](ref:parrot.handlers.chat).
+Re-exported from [`parrot.handlers.chat.BotHandler`](API-Reference-parrot.handlers.chat).
 
 ## Class `BotManager`
 
@@ -633,195 +633,195 @@ Returns: `Dict[str, Any]` — Dictionary with crew statistics
 
 ## Alias `BotModel`
 
-Re-exported from [`parrot.handlers.models.BotModel`](ref:parrot.handlers.models).
+Re-exported from [`parrot.handlers.models.BotModel`](API-Reference-parrot.handlers.models).
 
 ## Alias `ChannelLinksHandler`
 
-Re-exported from [`parrot.handlers.channel_links.ChannelLinksHandler`](ref:parrot.handlers.channel_links).
+Re-exported from [`parrot.handlers.channel_links.ChannelLinksHandler`](API-Reference-parrot.handlers.channel_links).
 
 ## Alias `ChatHandler`
 
-Re-exported from [`parrot.handlers.chat.ChatHandler`](ref:parrot.handlers.chat).
+Re-exported from [`parrot.handlers.chat.ChatHandler`](API-Reference-parrot.handlers.chat).
 
 ## Alias `ChatInteractionHandler`
 
-Re-exported from [`parrot.handlers.chat_interaction.ChatInteractionHandler`](ref:parrot.handlers.chat_interaction).
+Re-exported from [`parrot.handlers.chat_interaction.ChatInteractionHandler`](API-Reference-parrot.handlers.chat_interaction).
 
 ## Alias `ChatStorage`
 
-Re-exported from [`parrot.storage.ChatStorage`](ref:parrot.storage).
+Re-exported from [`parrot.storage.ChatStorage`](API-Reference-parrot.storage).
 
 ## Alias `Chatbot`
 
-Re-exported from [`parrot.bots.chatbot.Chatbot`](ref:parrot.bots.chatbot).
+Re-exported from [`parrot.bots.chatbot.Chatbot`](API-Reference-parrot.bots.chatbot).
 
 ## Alias `ChatbotHandler`
 
-Re-exported from [`parrot.handlers.ChatbotHandler`](ref:parrot.handlers).
+Re-exported from [`parrot.handlers.ChatbotHandler`](API-Reference-parrot.handlers).
 
 ## Alias `CommCenterHandler`
 
-Re-exported from [`parrot.handlers.comm_center.CommCenterHandler`](ref:parrot.handlers.comm_center).
+Re-exported from [`parrot.handlers.comm_center.CommCenterHandler`](API-Reference-parrot.handlers.comm_center).
 
 ## Alias `ConfigError`
 
-Re-exported from [`parrot.exceptions.ConfigError`](ref:parrot.exceptions).
+Re-exported from [`parrot.exceptions.ConfigError`](API-Reference-parrot.exceptions).
 
 ## Alias `ConnectionEventsHandler`
 
-Re-exported from [`parrot.handlers.connection_events.ConnectionEventsHandler`](ref:parrot.handlers.connection_events).
+Re-exported from [`parrot.handlers.connection_events.ConnectionEventsHandler`](API-Reference-parrot.handlers.connection_events).
 
 ## Alias `ConnectionsHandler`
 
-Re-exported from [`parrot.handlers.connections.ConnectionsHandler`](ref:parrot.handlers.connections).
+Re-exported from [`parrot.handlers.connections.ConnectionsHandler`](API-Reference-parrot.handlers.connections).
 
 ## Alias `CrewDefinition`
 
-Re-exported from [`parrot.models.crew_definition.CrewDefinition`](ref:parrot.models.crew_definition).
+Re-exported from [`parrot.models.crew_definition.CrewDefinition`](API-Reference-parrot.models.crew_definition).
 
 ## Alias `CrewExecutionHandler`
 
-Re-exported from [`parrot.handlers.crew.execution_handler.CrewExecutionHandler`](ref:parrot.handlers.crew.execution_handler).
+Re-exported from [`parrot.handlers.crew.execution_handler.CrewExecutionHandler`](API-Reference-parrot.handlers.crew.execution_handler).
 
 ## Alias `CrewExecutionHistoryHandler`
 
-Re-exported from [`parrot.handlers.crew.execution_history_handler.CrewExecutionHistoryHandler`](ref:parrot.handlers.crew.execution_history_handler).
+Re-exported from [`parrot.handlers.crew.execution_history_handler.CrewExecutionHistoryHandler`](API-Reference-parrot.handlers.crew.execution_history_handler).
 
 ## Alias `CrewHandler`
 
-Re-exported from [`parrot.handlers.crew.handler.CrewHandler`](ref:parrot.handlers.crew.handler).
+Re-exported from [`parrot.handlers.crew.handler.CrewHandler`](API-Reference-parrot.handlers.crew.handler).
 
 ## Alias `CrewRedis`
 
-Re-exported from [`parrot.handlers.crew.redis_persistence.CrewRedis`](ref:parrot.handlers.crew.redis_persistence).
+Re-exported from [`parrot.handlers.crew.redis_persistence.CrewRedis`](API-Reference-parrot.handlers.crew.redis_persistence).
 
 ## Alias `CrewSpecialNodeCatalogHandler`
 
-Re-exported from [`parrot.handlers.crew.special_nodes.CrewSpecialNodeCatalogHandler`](ref:parrot.handlers.crew.special_nodes).
+Re-exported from [`parrot.handlers.crew.special_nodes.CrewSpecialNodeCatalogHandler`](API-Reference-parrot.handlers.crew.special_nodes).
 
 ## Alias `CrewToolCatalogHandler`
 
-Re-exported from [`parrot.handlers.crew.tool_catalog.CrewToolCatalogHandler`](ref:parrot.handlers.crew.tool_catalog).
+Re-exported from [`parrot.handlers.crew.tool_catalog.CrewToolCatalogHandler`](API-Reference-parrot.handlers.crew.tool_catalog).
 
 ## Alias `DashboardHandler`
 
-Re-exported from [`parrot.handlers.dashboard_handler.DashboardHandler`](ref:parrot.handlers.dashboard_handler).
+Re-exported from [`parrot.handlers.dashboard_handler.DashboardHandler`](API-Reference-parrot.handlers.dashboard_handler).
 
 ## Alias `DashboardTabHandler`
 
-Re-exported from [`parrot.handlers.dashboard_handler.DashboardTabHandler`](ref:parrot.handlers.dashboard_handler).
+Re-exported from [`parrot.handlers.dashboard_handler.DashboardTabHandler`](API-Reference-parrot.handlers.dashboard_handler).
 
 ## Alias `DataAnalystHandler`
 
-Re-exported from [`parrot.handlers.agents.data.DataAnalystHandler`](ref:parrot.handlers.agents.data).
+Re-exported from [`parrot.handlers.agents.data.DataAnalystHandler`](API-Reference-parrot.handlers.agents.data).
 
 ## Alias `DatabaseDriversHandler`
 
-Re-exported from [`parrot.handlers.database.DatabaseDriversHandler`](ref:parrot.handlers.database).
+Re-exported from [`parrot.handlers.database.DatabaseDriversHandler`](API-Reference-parrot.handlers.database).
 
 ## Alias `DatabaseFormatsHandler`
 
-Re-exported from [`parrot.handlers.database.DatabaseFormatsHandler`](ref:parrot.handlers.database).
+Re-exported from [`parrot.handlers.database.DatabaseFormatsHandler`](API-Reference-parrot.handlers.database).
 
 ## Alias `DatabaseIntentsHandler`
 
-Re-exported from [`parrot.handlers.database.DatabaseIntentsHandler`](ref:parrot.handlers.database).
+Re-exported from [`parrot.handlers.database.DatabaseIntentsHandler`](API-Reference-parrot.handlers.database).
 
 ## Alias `DatabaseRolesHandler`
 
-Re-exported from [`parrot.handlers.database.DatabaseRolesHandler`](ref:parrot.handlers.database).
+Re-exported from [`parrot.handlers.database.DatabaseRolesHandler`](API-Reference-parrot.handlers.database).
 
 ## Alias `DatabaseSchemasHandler`
 
-Re-exported from [`parrot.handlers.database.DatabaseSchemasHandler`](ref:parrot.handlers.database).
+Re-exported from [`parrot.handlers.database.DatabaseSchemasHandler`](API-Reference-parrot.handlers.database).
 
 ## Alias `DatasetManagerHandler`
 
-Re-exported from [`parrot.handlers.datasets.DatasetManagerHandler`](ref:parrot.handlers.datasets).
+Re-exported from [`parrot.handlers.datasets.DatasetManagerHandler`](API-Reference-parrot.handlers.datasets).
 
 ## Alias `ENABLE_CREWS`
 
-Re-exported from [`parrot.conf.ENABLE_CREWS`](ref:parrot.conf).
+Re-exported from [`parrot.conf.ENABLE_CREWS`](API-Reference-parrot.conf).
 
 ## Alias `ENABLE_DASHBOARDS`
 
-Re-exported from [`parrot.conf.ENABLE_DASHBOARDS`](ref:parrot.conf).
+Re-exported from [`parrot.conf.ENABLE_DASHBOARDS`](API-Reference-parrot.conf).
 
 ## Alias `ENABLE_DATABASE_BOTS`
 
-Re-exported from [`parrot.conf.ENABLE_DATABASE_BOTS`](ref:parrot.conf).
+Re-exported from [`parrot.conf.ENABLE_DATABASE_BOTS`](API-Reference-parrot.conf).
 
 ## Alias `ENABLE_REGISTRY_BOTS`
 
-Re-exported from [`parrot.conf.ENABLE_REGISTRY_BOTS`](ref:parrot.conf).
+Re-exported from [`parrot.conf.ENABLE_REGISTRY_BOTS`](API-Reference-parrot.conf).
 
 ## Alias `ENABLE_STRUCTURED_OUTPUT_TRANSPORT`
 
-Re-exported from [`parrot.conf.ENABLE_STRUCTURED_OUTPUT_TRANSPORT`](ref:parrot.conf).
+Re-exported from [`parrot.conf.ENABLE_STRUCTURED_OUTPUT_TRANSPORT`](API-Reference-parrot.conf).
 
 ## Alias `ENABLE_SWAGGER`
 
-Re-exported from [`parrot.conf.ENABLE_SWAGGER`](ref:parrot.conf).
+Re-exported from [`parrot.conf.ENABLE_SWAGGER`](API-Reference-parrot.conf).
 
 ## Alias `EphemeralUserAgentHandler`
 
-Re-exported from [`parrot.handlers.agents.ephemeral.EphemeralUserAgentHandler`](ref:parrot.handlers.agents.ephemeral).
+Re-exported from [`parrot.handlers.agents.ephemeral.EphemeralUserAgentHandler`](API-Reference-parrot.handlers.agents.ephemeral).
 
 ## Alias `FlowCheckpointHandler`
 
-Re-exported from [`parrot.handlers.flows.checkpoints.FlowCheckpointHandler`](ref:parrot.handlers.flows.checkpoints).
+Re-exported from [`parrot.handlers.flows.checkpoints.FlowCheckpointHandler`](API-Reference-parrot.handlers.flows.checkpoints).
 
 ## Alias `HITLResponseHandler`
 
-Re-exported from [`parrot.handlers.web_hitl.HITLResponseHandler`](ref:parrot.handlers.web_hitl).
+Re-exported from [`parrot.handlers.web_hitl.HITLResponseHandler`](API-Reference-parrot.handlers.web_hitl).
 
 ## Alias `InfographicTalk`
 
-Re-exported from [`parrot.handlers.infographic.InfographicTalk`](ref:parrot.handlers.infographic).
+Re-exported from [`parrot.handlers.infographic.InfographicTalk`](API-Reference-parrot.handlers.infographic).
 
 ## Alias `IntegrationBotManager`
 
-Re-exported from [`parrot.integrations.IntegrationBotManager`](ref:parrot.integrations).
+Re-exported from [`parrot.integrations.IntegrationBotManager`](API-Reference-parrot.integrations).
 
 ## Alias `IntegrationsHandler`
 
-Re-exported from [`parrot.handlers.integrations.IntegrationsHandler`](ref:parrot.handlers.integrations).
+Re-exported from [`parrot.handlers.integrations.IntegrationsHandler`](API-Reference-parrot.handlers.integrations).
 
 ## Alias `MCPServerConfig`
 
-Re-exported from [`parrot.mcp.config.MCPServerConfig`](ref:parrot.mcp.config).
+Re-exported from [`parrot.mcp.config.MCPServerConfig`](API-Reference-parrot.mcp.config).
 
 ## Alias `MetricDefinitionsHandler`
 
-Re-exported from [`parrot.handlers.metric_definitions.MetricDefinitionsHandler`](ref:parrot.handlers.metric_definitions).
+Re-exported from [`parrot.handlers.metric_definitions.MetricDefinitionsHandler`](API-Reference-parrot.handlers.metric_definitions).
 
 ## Alias `PARROT_PBAC_POLICY_DIR`
 
-Re-exported from [`parrot.conf.PARROT_PBAC_POLICY_DIR`](ref:parrot.conf).
+Re-exported from [`parrot.conf.PARROT_PBAC_POLICY_DIR`](API-Reference-parrot.conf).
 
 ## Alias `PBACResolver`
 
-Re-exported from [`parrot.mcp.principal_guard.PBACResolver`](ref:parrot.mcp.principal_guard).
+Re-exported from [`parrot.mcp.principal_guard.PBACResolver`](API-Reference-parrot.mcp.principal_guard).
 
 ## Alias `ParrotError`
 
-Re-exported from [`parrot.exceptions.ParrotError`](ref:parrot.exceptions).
+Re-exported from [`parrot.exceptions.ParrotError`](API-Reference-parrot.exceptions).
 
 ## Alias `PrintPDFHandler`
 
-Re-exported from [`parrot.handlers.print_pdf.PrintPDFHandler`](ref:parrot.handlers.print_pdf).
+Re-exported from [`parrot.handlers.print_pdf.PrintPDFHandler`](API-Reference-parrot.handlers.print_pdf).
 
 ## Alias `PromptTunerHandler`
 
-Re-exported from [`parrot.handlers.prompt.PromptTunerHandler`](ref:parrot.handlers.prompt).
+Re-exported from [`parrot.handlers.prompt.PromptTunerHandler`](API-Reference-parrot.handlers.prompt).
 
 ## Alias `REDIS_URL`
 
-Re-exported from [`parrot.conf.REDIS_URL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.REDIS_URL`](API-Reference-parrot.conf).
 
 ## Alias `RecipeHandler`
 
-Re-exported from [`parrot.handlers.infographic_recipes.RecipeHandler`](ref:parrot.handlers.infographic_recipes).
+Re-exported from [`parrot.handlers.infographic_recipes.RecipeHandler`](API-Reference-parrot.handlers.infographic_recipes).
 
 ## Class `ReloadResult`
 
@@ -838,47 +838,47 @@ Fields:
 
 ## Alias `StreamHandler`
 
-Re-exported from [`parrot.handlers.stream.StreamHandler`](ref:parrot.handlers.stream).
+Re-exported from [`parrot.handlers.stream.StreamHandler`](API-Reference-parrot.handlers.stream).
 
 ## Alias `StudioAgentKey`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioAgentKey`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioAgentKey`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioAgentRuntime`
 
-Re-exported from [`parrot.manager.studio_runtime.StudioAgentRuntime`](ref:parrot.manager.studio_runtime).
+Re-exported from [`parrot.manager.studio_runtime.StudioAgentRuntime`](API-Reference-parrot.manager.studio_runtime).
 
 ## Alias `ToolCatalogHandler`
 
-Re-exported from [`parrot.handlers.tools_catalog.ToolCatalogHandler`](ref:parrot.handlers.tools_catalog).
+Re-exported from [`parrot.handlers.tools_catalog.ToolCatalogHandler`](API-Reference-parrot.handlers.tools_catalog).
 
 ## Alias `ToolList`
 
-Re-exported from [`parrot.handlers.bots.ToolList`](ref:parrot.handlers.bots).
+Re-exported from [`parrot.handlers.bots.ToolList`](API-Reference-parrot.handlers.bots).
 
 ## Alias `UISurfacesHandler`
 
-Re-exported from [`parrot.handlers.ui_surfaces.UISurfacesHandler`](ref:parrot.handlers.ui_surfaces).
+Re-exported from [`parrot.handlers.ui_surfaces.UISurfacesHandler`](API-Reference-parrot.handlers.ui_surfaces).
 
 ## Alias `UserAgentHandler`
 
-Re-exported from [`parrot.handlers.agents.users.UserAgentHandler`](ref:parrot.handlers.agents.users).
+Re-exported from [`parrot.handlers.agents.users.UserAgentHandler`](API-Reference-parrot.handlers.agents.users).
 
 ## Alias `UserBotModel`
 
-Re-exported from [`parrot.handlers.models.UserBotModel`](ref:parrot.handlers.models).
+Re-exported from [`parrot.handlers.models.UserBotModel`](API-Reference-parrot.handlers.models).
 
 ## Alias `agent_registry`
 
-Re-exported from [`parrot.registry.agent_registry`](ref:parrot.registry).
+Re-exported from [`parrot.registry.agent_registry`](API-Reference-parrot.registry).
 
 ## Alias `build_conversation_backend`
 
-Re-exported from [`parrot.storage.build_conversation_backend`](ref:parrot.storage).
+Re-exported from [`parrot.storage.build_conversation_backend`](API-Reference-parrot.storage).
 
 ## Alias `build_overflow_store`
 
-Re-exported from [`parrot.storage.build_overflow_store`](ref:parrot.storage).
+Re-exported from [`parrot.storage.build_overflow_store`](API-Reference-parrot.storage).
 
 ## Function `cleanup_bot_instance`
 
@@ -897,56 +897,56 @@ Returns: `bool` — ``True`` when the cleanup completed, ``False`` on timeout or
 
 ## Alias `create_parent_searcher`
 
-Re-exported from [`parrot.stores.parents.factory.create_parent_searcher`](ref:parrot.stores.parents.factory).
+Re-exported from [`parrot.stores.parents.factory.create_parent_searcher`](API-Reference-parrot.stores.parents.factory).
 
 ## Alias `create_reranker`
 
-Re-exported from [`parrot.rerankers.factory.create_reranker`](ref:parrot.rerankers.factory).
+Re-exported from [`parrot.rerankers.factory.create_reranker`](API-Reference-parrot.rerankers.factory).
 
 ## Alias `enforce_agent_access`
 
-Re-exported from [`parrot.auth.agent_guard.enforce_agent_access`](ref:parrot.auth.agent_guard).
+Re-exported from [`parrot.auth.agent_guard.enforce_agent_access`](API-Reference-parrot.auth.agent_guard).
 
 ## Alias `get_crew_google_api_key`
 
-Re-exported from [`parrot.bots.flows.crew.credentials.get_crew_google_api_key`](ref:parrot.bots.flows.crew.credentials).
+Re-exported from [`parrot.bots.flows.crew.credentials.get_crew_google_api_key`](API-Reference-parrot.bots.flows.crew.credentials).
 
 ## Alias `get_recovery_service`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.recovery.get_recovery_service`](ref:parrot.bots.flows.core.checkpoint.recovery).
+Re-exported from [`parrot.bots.flows.core.checkpoint.recovery.get_recovery_service`](API-Reference-parrot.bots.flows.core.checkpoint.recovery).
 
 ## Alias `has_installed_resolver`
 
-Re-exported from [`parrot.handlers.scope.has_installed_resolver`](ref:parrot.handlers.scope).
+Re-exported from [`parrot.handlers.scope.has_installed_resolver`](API-Reference-parrot.handlers.scope).
 
 ## Alias `setup_admin_ui`
 
-Re-exported from [`parrot.server.ui.setup_admin_ui`](ref:parrot.server.ui).
+Re-exported from [`parrot.server.ui.setup_admin_ui`](API-Reference-parrot.server.ui).
 
 ## Alias `setup_credentials_routes`
 
-Re-exported from [`parrot.handlers.credentials.setup_credentials_routes`](ref:parrot.handlers.credentials).
+Re-exported from [`parrot.handlers.credentials.setup_credentials_routes`](API-Reference-parrot.handlers.credentials).
 
 ## Alias `setup_dataplane_guard`
 
-Re-exported from [`parrot.auth.pbac.setup_dataplane_guard`](ref:parrot.auth.pbac).
+Re-exported from [`parrot.auth.pbac.setup_dataplane_guard`](API-Reference-parrot.auth.pbac).
 
 ## Alias `setup_mcp_helper_routes`
 
-Re-exported from [`parrot.handlers.mcp_helper.setup_mcp_helper_routes`](ref:parrot.handlers.mcp_helper).
+Re-exported from [`parrot.handlers.mcp_helper.setup_mcp_helper_routes`](API-Reference-parrot.handlers.mcp_helper).
 
 ## Alias `setup_studio_routes`
 
-Re-exported from [`parrot.handlers.studio.setup_studio_routes`](ref:parrot.handlers.studio).
+Re-exported from [`parrot.handlers.studio.setup_studio_routes`](API-Reference-parrot.handlers.studio).
 
 ## Alias `setup_swagger`
 
-Re-exported from [`parrot.openapi.config.setup_swagger`](ref:parrot.openapi.config).
+Re-exported from [`parrot.openapi.config.setup_swagger`](API-Reference-parrot.openapi.config).
 
 ## Alias `setup_thales_routes`
 
-Re-exported from [`parrot.handlers.thales.setup_thales_routes`](ref:parrot.handlers.thales).
+Re-exported from [`parrot.handlers.thales.setup_thales_routes`](API-Reference-parrot.handlers.thales).
 
 ## Alias `setup_web_hitl`
 
-Re-exported from [`parrot.handlers.web_hitl.setup_web_hitl`](ref:parrot.handlers.web_hitl).
+Re-exported from [`parrot.handlers.web_hitl.setup_web_hitl`](API-Reference-parrot.handlers.web_hitl).

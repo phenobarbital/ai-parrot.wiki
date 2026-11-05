@@ -1,6 +1,6 @@
 # parrot.integrations.matrix.crew.coordinator
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/coordinator.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/coordinator.py)
 
 Matrix crew coordinator bot — manages pinned status board.
 
@@ -11,7 +11,7 @@ configurable rate limit.
 
 ## Alias `MatrixAgentCard`
 
-Re-exported from [`parrot.integrations.matrix.crew.registry.MatrixAgentCard`](ref:parrot.integrations.matrix.crew.registry).
+Re-exported from [`parrot.integrations.matrix.crew.registry.MatrixAgentCard`](API-Reference-parrot.integrations.matrix.crew.registry).
 
 ## Class `MatrixCoordinator`
 
@@ -116,4 +116,4 @@ Returns: `str` — Multi-line text describing every active tunnel.
 
 ## Alias `MatrixCrewRegistry`
 
-Re-exported from [`parrot.integrations.matrix.crew.registry.MatrixCrewRegistry`](ref:parrot.integrations.matrix.crew.registry).
+Re-exported from [`parrot.integrations.matrix.crew.registry.MatrixCrewRegistry`](API-Reference-parrot.integrations.matrix.crew.registry).

@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.metadata_sources
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/metadata_sources.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/metadata_sources.py)
 
 Built-in resolvers for ``FormMetadataField`` sources.
 
@@ -21,12 +21,12 @@ Type: `dict[str, BuiltinResolver]`
 
 ## Alias `FormMetadataField`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormMetadataField`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormMetadataField`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSubmission`
 
-Re-exported from [`parrot_formdesigner.services.submissions.FormSubmission`](ref:parrot_formdesigner.services.submissions).
+Re-exported from [`parrot_formdesigner.services.submissions.FormSubmission`](API-Reference-parrot_formdesigner.services.submissions).

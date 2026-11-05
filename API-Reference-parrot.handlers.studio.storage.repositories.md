@@ -1,6 +1,6 @@
 # parrot.handlers.studio.storage.repositories
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/storage/repositories.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/storage/repositories.py)
 
 Agent Studio repositories (spec §2.5/§2.5a). Raw parametrised SQL over the host asyncdb pool.
 
@@ -8,15 +8,15 @@ Agent Studio repositories (spec §2.5/§2.5a). Raw parametrised SQL over the hos
 
 ## Alias `StudioAgentDefinition`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioAgentDefinition`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioAgentDefinition`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioAgentHead`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioAgentHead`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioAgentHead`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioAgentRecord`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioAgentRecord`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioAgentRecord`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Class `StudioAgentRepository`
 
@@ -174,15 +174,15 @@ Returns: `StudioAgentSnapshot | None`
 
 ## Alias `StudioAgentSnapshot`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioAgentSnapshot`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioAgentSnapshot`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioAssetInput`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioAssetInput`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioAssetInput`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioAssetRecord`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioAssetRecord`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioAssetRecord`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Class `StudioAssetRepository`
 
@@ -279,19 +279,19 @@ Replace every asset of the agent with exactly ``assets`` (atomic within the call
 
 ## Alias `StudioDraftRepository`
 
-Re-exported from [`parrot.handlers.studio.storage.draft_repository.StudioDraftRepository`](ref:parrot.handlers.studio.storage.draft_repository).
+Re-exported from [`parrot.handlers.studio.storage.draft_repository.StudioDraftRepository`](API-Reference-parrot.handlers.studio.storage.draft_repository).
 
 ## Alias `StudioNameConflict`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioNameConflict`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioNameConflict`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioNotFound`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioNotFound`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioNotFound`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioPartition`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioPartition`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioPartition`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Class `StudioRepositories`
 
@@ -319,15 +319,15 @@ Fields:
 
 ## Alias `StudioSkillCatalogRepository`
 
-Re-exported from [`parrot.handlers.studio.storage.catalog_repository.StudioSkillCatalogRepository`](ref:parrot.handlers.studio.storage.catalog_repository).
+Re-exported from [`parrot.handlers.studio.storage.catalog_repository.StudioSkillCatalogRepository`](API-Reference-parrot.handlers.studio.storage.catalog_repository).
 
 ## Alias `StudioStorageError`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioStorageError`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioStorageError`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioToolingRecord`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioToolingRecord`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioToolingRecord`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Class `StudioToolingRepository`
 
@@ -378,7 +378,7 @@ Replace every tooling row with exactly the given ones; ``position`` is the list 
 
 ## Alias `StudioWriteGuard`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioWriteGuard`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioWriteGuard`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Function `build_studio_repositories`
 

@@ -1,10 +1,10 @@
 # parrot.outputs.formats.map
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-visualizations/src/parrot/outputs/formats/map.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-visualizations/src/parrot/outputs/formats/map.py)
 
 ## Alias `BaseChart`
 
-Re-exported from [`parrot.outputs.formats.chart.BaseChart`](ref:parrot.outputs.formats.chart).
+Re-exported from [`parrot.outputs.formats.chart.BaseChart`](API-Reference-parrot.outputs.formats.chart).
 
 ## Attribute `FOLIUM_DATA_PROMPT`
 
@@ -89,8 +89,8 @@ Returns: `Tuple[Any, Optional[Any]]`
 
 ## Alias `OutputMode`
 
-Re-exported from [`parrot.models.outputs.OutputMode`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
 ## Alias `register_renderer`
 
-Re-exported from [`parrot.outputs.formats.register_renderer`](ref:parrot.outputs.formats).
+Re-exported from [`parrot.outputs.formats.register_renderer`](API-Reference-parrot.outputs.formats).

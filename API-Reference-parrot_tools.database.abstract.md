@@ -1,6 +1,6 @@
 # parrot_tools.database.abstract
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/database/abstract.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/database/abstract.py)
 
 ## Class `AbstractSchemaManagerTool`
 
@@ -116,15 +116,15 @@ Returns: `List[str]`
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot_tools.abstract.AbstractTool`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.AbstractTool`.
 
 ## Alias `AbstractToolArgsSchema`
 
-Re-exported from [`parrot_tools.abstract.AbstractToolArgsSchema`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.AbstractToolArgsSchema`.
 
 ## Alias `SchemaMetadataCache`
 
-Re-exported from [`parrot_tools.database.cache.SchemaMetadataCache`](ref:parrot_tools.database.cache).
+Re-exported from [`parrot_tools.database.cache.SchemaMetadataCache`](API-Reference-parrot_tools.database.cache).
 
 ## Class `SchemaSearchArgs`
 
@@ -142,8 +142,8 @@ Attributes:
 
 ## Alias `TableMetadata`
 
-Re-exported from [`parrot_tools.database.models.TableMetadata`](ref:parrot_tools.database.models).
+Re-exported from [`parrot_tools.database.models.TableMetadata`](API-Reference-parrot_tools.database.models).
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot_tools.abstract.ToolResult`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.ToolResult`.

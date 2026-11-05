@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.impact
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/impact.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/impact.py)
 
 Import-impact selector and core detector (FEAT-563, spec Module 2).
 
@@ -10,7 +10,7 @@ and feature tiers (core detection by transitive source fan-in).
 
 ## Alias `CoreHit`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.CoreHit`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.CoreHit`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Attribute `INDEX_CACHE_PREFIX`
 
@@ -62,7 +62,7 @@ Returns: `'ImportIndex'`
 
 ## Alias `ScopePolicy`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.policy.ScopePolicy`](ref:parrot.flows.dev_loop.test_scope.policy).
+Re-exported from [`parrot.flows.dev_loop.test_scope.policy.ScopePolicy`](API-Reference-parrot.flows.dev_loop.test_scope.policy).
 
 ## Function `detect_core`
 
@@ -80,7 +80,7 @@ Returns: `list[CoreHit]`
 
 ## Alias `distribution_of`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.mirror.distribution_of`](ref:parrot.flows.dev_loop.test_scope.mirror).
+Re-exported from [`parrot.flows.dev_loop.test_scope.mirror.distribution_of`](API-Reference-parrot.flows.dev_loop.test_scope.mirror).
 
 ## Function `impacted_tests`
 

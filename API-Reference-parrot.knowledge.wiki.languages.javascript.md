@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.languages.javascript
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/languages/javascript.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/languages/javascript.py)
 
 JavaScript/TypeScript plugin for the wiki repo scanner.
 
@@ -119,46 +119,46 @@ Fields:
 
 ## Alias `LanguageOutline`
 
-Re-exported from [`parrot.knowledge.wiki.languages.base.LanguageOutline`](ref:parrot.knowledge.wiki.languages.base).
+Re-exported from [`parrot.knowledge.wiki.languages.base.LanguageOutline`](API-Reference-parrot.knowledge.wiki.languages.base).
 
 ## Alias `LanguageScanner`
 
-Re-exported from [`parrot.knowledge.wiki.languages.base.LanguageScanner`](ref:parrot.knowledge.wiki.languages.base).
+Re-exported from [`parrot.knowledge.wiki.languages.base.LanguageScanner`](API-Reference-parrot.knowledge.wiki.languages.base).
 
 ## Alias `StructuralOutline`
 
-Re-exported from [`parrot.knowledge.wiki.symbols.StructuralOutline`](ref:parrot.knowledge.wiki.symbols).
+Re-exported from [`parrot.knowledge.wiki.symbols.StructuralOutline`](API-Reference-parrot.knowledge.wiki.symbols).
 
 ## Alias `SymbolKind`
 
-Re-exported from [`parrot.knowledge.wiki.symbols.SymbolKind`](ref:parrot.knowledge.wiki.symbols).
+Re-exported from [`parrot.knowledge.wiki.symbols.SymbolKind`](API-Reference-parrot.knowledge.wiki.symbols).
 
 ## Alias `SymbolRecord`
 
-Re-exported from [`parrot.knowledge.wiki.symbols.SymbolRecord`](ref:parrot.knowledge.wiki.symbols).
+Re-exported from [`parrot.knowledge.wiki.symbols.SymbolRecord`](API-Reference-parrot.knowledge.wiki.symbols).
 
 ## Alias `SymbolRef`
 
-Re-exported from [`parrot.knowledge.wiki.symbols.SymbolRef`](ref:parrot.knowledge.wiki.symbols).
+Re-exported from [`parrot.knowledge.wiki.symbols.SymbolRef`](API-Reference-parrot.knowledge.wiki.symbols).
 
 ## Alias `astgrep`
 
-Re-exported from [`parrot.knowledge.wiki.languages.astgrep`](ref:parrot.knowledge.wiki.languages).
+Re-exported from [`parrot.knowledge.wiki.languages.astgrep`](API-Reference-parrot.knowledge.wiki.languages).
 
 ## Attribute `logger`
 
 ## Alias `render_outline`
 
-Re-exported from [`parrot.knowledge.wiki.languages.render.render_outline`](ref:parrot.knowledge.wiki.languages.render).
+Re-exported from [`parrot.knowledge.wiki.languages.render.render_outline`](API-Reference-parrot.knowledge.wiki.languages.render).
 
 ## Alias `sha1_of_text`
 
-Re-exported from [`parrot.knowledge.wiki.symbols.sha1_of_text`](ref:parrot.knowledge.wiki.symbols).
+Re-exported from [`parrot.knowledge.wiki.symbols.sha1_of_text`](API-Reference-parrot.knowledge.wiki.symbols).
 
 ## Alias `structural_enabled`
 
-Re-exported from [`parrot.knowledge.wiki.languages.render.structural_enabled`](ref:parrot.knowledge.wiki.languages.render).
+Re-exported from [`parrot.knowledge.wiki.languages.render.structural_enabled`](API-Reference-parrot.knowledge.wiki.languages.render).
 
 ## Alias `treesitter`
 
-Re-exported from [`parrot.knowledge.wiki.languages.treesitter`](ref:parrot.knowledge.wiki.languages).
+Re-exported from [`parrot.knowledge.wiki.languages.treesitter`](API-Reference-parrot.knowledge.wiki.languages).

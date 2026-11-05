@@ -1,6 +1,6 @@
 # parrot_formdesigner.controls.builtin
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/controls/builtin.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/controls/builtin.py)
 
 Built-in form-control seed.
 
@@ -17,16 +17,16 @@ request hits ``GET /api/v1/form-controls``.
 
 ## Alias `FieldType`
 
-Re-exported from [`parrot_formdesigner.core.types.FieldType`](ref:parrot_formdesigner.core.types).
+Re-exported from [`parrot_formdesigner.core.types.FieldType`](API-Reference-parrot_formdesigner.core.types).
 
 ## Alias `get_form_field_schema_snippets`
 
-Re-exported from [`parrot_formdesigner.tools.field_helpers.get_form_field_schema_snippets`](ref:parrot_formdesigner.tools.field_helpers).
+Re-exported from [`parrot_formdesigner.tools.field_helpers.get_form_field_schema_snippets`](API-Reference-parrot_formdesigner.tools.field_helpers).
 
 ## Alias `register_field_control`
 
-Re-exported from [`parrot_formdesigner.controls.registry.register_field_control`](ref:parrot_formdesigner.controls.registry).
+Re-exported from [`parrot_formdesigner.controls.registry.register_field_control`](API-Reference-parrot_formdesigner.controls.registry).
 
 ## Alias `type_level_value_shape`
 
-Re-exported from [`parrot_formdesigner.renderers.jsonschema.type_level_value_shape`](ref:parrot_formdesigner.renderers.jsonschema).
+Re-exported from [`parrot_formdesigner.renderers.jsonschema.type_level_value_shape`](API-Reference-parrot_formdesigner.renderers.jsonschema).

@@ -1,6 +1,6 @@
 # parrot_tools.massive.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/massive/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/massive/toolkit.py)
 
 MassiveToolkit — Premium market data enrichment from Massive.com (ex-Polygon.io).
 
@@ -12,51 +12,51 @@ Provides institutional-grade data not available from free APIs:
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot_tools.toolkit.AbstractToolkit`](ref:parrot_tools.toolkit).
+Re-exported from `parrot_tools.toolkit.AbstractToolkit`.
 
 ## Alias `AnalystAction`
 
-Re-exported from [`parrot_tools.massive.models.AnalystAction`](ref:parrot_tools.massive.models).
+Re-exported from [`parrot_tools.massive.models.AnalystAction`](API-Reference-parrot_tools.massive.models).
 
 ## Alias `AnalystRatingsDerived`
 
-Re-exported from [`parrot_tools.massive.models.AnalystRatingsDerived`](ref:parrot_tools.massive.models).
+Re-exported from [`parrot_tools.massive.models.AnalystRatingsDerived`](API-Reference-parrot_tools.massive.models).
 
 ## Alias `AnalystRatingsOutput`
 
-Re-exported from [`parrot_tools.massive.models.AnalystRatingsOutput`](ref:parrot_tools.massive.models).
+Re-exported from [`parrot_tools.massive.models.AnalystRatingsOutput`](API-Reference-parrot_tools.massive.models).
 
 ## Alias `ConsensusRating`
 
-Re-exported from [`parrot_tools.massive.models.ConsensusRating`](ref:parrot_tools.massive.models).
+Re-exported from [`parrot_tools.massive.models.ConsensusRating`](API-Reference-parrot_tools.massive.models).
 
 ## Alias `EarningsDerived`
 
-Re-exported from [`parrot_tools.massive.models.EarningsDerived`](ref:parrot_tools.massive.models).
+Re-exported from [`parrot_tools.massive.models.EarningsDerived`](API-Reference-parrot_tools.massive.models).
 
 ## Alias `EarningsOutput`
 
-Re-exported from [`parrot_tools.massive.models.EarningsOutput`](ref:parrot_tools.massive.models).
+Re-exported from [`parrot_tools.massive.models.EarningsOutput`](API-Reference-parrot_tools.massive.models).
 
 ## Alias `EarningsRecord`
 
-Re-exported from [`parrot_tools.massive.models.EarningsRecord`](ref:parrot_tools.massive.models).
+Re-exported from [`parrot_tools.massive.models.EarningsRecord`](API-Reference-parrot_tools.massive.models).
 
 ## Alias `GreeksData`
 
-Re-exported from [`parrot_tools.massive.models.GreeksData`](ref:parrot_tools.massive.models).
+Re-exported from [`parrot_tools.massive.models.GreeksData`](API-Reference-parrot_tools.massive.models).
 
 ## Alias `MassiveAPIError`
 
-Re-exported from [`parrot_tools.massive.client.MassiveAPIError`](ref:parrot_tools.massive.client).
+Re-exported from [`parrot_tools.massive.client.MassiveAPIError`](API-Reference-parrot_tools.massive.client).
 
 ## Alias `MassiveCache`
 
-Re-exported from [`parrot_tools.massive.cache.MassiveCache`](ref:parrot_tools.massive.cache).
+Re-exported from [`parrot_tools.massive.cache.MassiveCache`](API-Reference-parrot_tools.massive.cache).
 
 ## Alias `MassiveClient`
 
-Re-exported from [`parrot_tools.massive.client.MassiveClient`](ref:parrot_tools.massive.client).
+Re-exported from [`parrot_tools.massive.client.MassiveClient`](API-Reference-parrot_tools.massive.client).
 
 ## Class `MassiveToolkit`
 
@@ -205,32 +205,32 @@ Returns: `dict[str, dict]` — Dict keyed by symbol with enrichment results.
 
 ## Alias `OptionsChainOutput`
 
-Re-exported from [`parrot_tools.massive.models.OptionsChainOutput`](ref:parrot_tools.massive.models).
+Re-exported from [`parrot_tools.massive.models.OptionsChainOutput`](API-Reference-parrot_tools.massive.models).
 
 ## Alias `OptionsContract`
 
-Re-exported from [`parrot_tools.massive.models.OptionsContract`](ref:parrot_tools.massive.models).
+Re-exported from [`parrot_tools.massive.models.OptionsContract`](API-Reference-parrot_tools.massive.models).
 
 ## Alias `ShortInterestDerived`
 
-Re-exported from [`parrot_tools.massive.models.ShortInterestDerived`](ref:parrot_tools.massive.models).
+Re-exported from [`parrot_tools.massive.models.ShortInterestDerived`](API-Reference-parrot_tools.massive.models).
 
 ## Alias `ShortInterestOutput`
 
-Re-exported from [`parrot_tools.massive.models.ShortInterestOutput`](ref:parrot_tools.massive.models).
+Re-exported from [`parrot_tools.massive.models.ShortInterestOutput`](API-Reference-parrot_tools.massive.models).
 
 ## Alias `ShortInterestRecord`
 
-Re-exported from [`parrot_tools.massive.models.ShortInterestRecord`](ref:parrot_tools.massive.models).
+Re-exported from [`parrot_tools.massive.models.ShortInterestRecord`](API-Reference-parrot_tools.massive.models).
 
 ## Alias `ShortVolumeDerived`
 
-Re-exported from [`parrot_tools.massive.models.ShortVolumeDerived`](ref:parrot_tools.massive.models).
+Re-exported from [`parrot_tools.massive.models.ShortVolumeDerived`](API-Reference-parrot_tools.massive.models).
 
 ## Alias `ShortVolumeOutput`
 
-Re-exported from [`parrot_tools.massive.models.ShortVolumeOutput`](ref:parrot_tools.massive.models).
+Re-exported from [`parrot_tools.massive.models.ShortVolumeOutput`](API-Reference-parrot_tools.massive.models).
 
 ## Alias `ShortVolumeRecord`
 
-Re-exported from [`parrot_tools.massive.models.ShortVolumeRecord`](ref:parrot_tools.massive.models).
+Re-exported from [`parrot_tools.massive.models.ShortVolumeRecord`](API-Reference-parrot_tools.massive.models).

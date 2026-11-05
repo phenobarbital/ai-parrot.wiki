@@ -1,6 +1,6 @@
 # parrot.bots.factory.contracts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/factory/contracts.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/factory/contracts.py)
 
 Pydantic contracts for the Agent Factory subsystem.
 
@@ -18,7 +18,7 @@ it directly to avoid drift.
 
 ## Alias `BotConfig`
 
-Re-exported from [`parrot.registry.registry.BotConfig`](ref:parrot.registry.registry).
+Re-exported from [`parrot.registry.registry.BotConfig`](API-Reference-parrot.registry.registry).
 
 ## Class `BuilderOutput`
 

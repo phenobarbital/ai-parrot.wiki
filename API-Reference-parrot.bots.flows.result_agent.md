@@ -1,6 +1,6 @@
 # parrot.bots.flows.result_agent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/flows/result_agent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/flows/result_agent.py)
 
 ResultAgent — Registered Agent for Crew Infographic Rendering (FEAT-308).
 
@@ -42,23 +42,23 @@ implementations on 2026-07-14):
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Alias `Agent`
 
-Re-exported from [`parrot.bots.agent.Agent`](ref:parrot.bots.agent).
+Re-exported from [`parrot.bots.agent.Agent`](API-Reference-parrot.bots.agent).
 
 ## Alias `ArtifactStore`
 
-Re-exported from [`parrot.storage.artifacts.ArtifactStore`](ref:parrot.storage.artifacts).
+Re-exported from [`parrot.storage.artifacts.ArtifactStore`](API-Reference-parrot.storage.artifacts).
 
 ## Alias `InfographicRenderResult`
 
-Re-exported from [`parrot.tools.infographic_toolkit.InfographicRenderResult`](ref:parrot.tools.infographic_toolkit).
+Re-exported from [`parrot.tools.infographic_toolkit.InfographicRenderResult`](API-Reference-parrot.tools.infographic_toolkit).
 
 ## Alias `InfographicToolkit`
 
-Re-exported from [`parrot.tools.infographic_toolkit.InfographicToolkit`](ref:parrot.tools.infographic_toolkit).
+Re-exported from [`parrot.tools.infographic_toolkit.InfographicToolkit`](API-Reference-parrot.tools.infographic_toolkit).
 
 ## Class `ResultAgent`
 
@@ -103,8 +103,8 @@ Returns: `InfographicRenderResult` — The rendered ``InfographicRenderResult``.
 
 ## Alias `merge_tab1_blocks`
 
-Re-exported from [`parrot.bots.flows.crew.result_infographic.merge_tab1_blocks`](ref:parrot.bots.flows.crew.result_infographic).
+Re-exported from [`parrot.bots.flows.crew.result_infographic.merge_tab1_blocks`](API-Reference-parrot.bots.flows.crew.result_infographic).
 
 ## Alias `register_agent`
 
-Re-exported from [`parrot.registry.register_agent`](ref:parrot.registry).
+Re-exported from [`parrot.registry.register_agent`](API-Reference-parrot.registry).

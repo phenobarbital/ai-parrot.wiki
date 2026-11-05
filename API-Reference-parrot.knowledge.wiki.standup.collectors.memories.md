@@ -1,16 +1,16 @@
 # parrot.knowledge.wiki.standup.collectors.memories
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/standup/collectors/memories.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/standup/collectors/memories.py)
 
 Collect memories items without making missing sources fatal.
 
 ## Alias `BriefItem`
 
-Re-exported from [`parrot.knowledge.wiki.standup.models.BriefItem`](ref:parrot.knowledge.wiki.standup.models).
+Re-exported from [`parrot.knowledge.wiki.standup.models.BriefItem`](API-Reference-parrot.knowledge.wiki.standup.models).
 
 ## Alias `CollectContext`
 
-Re-exported from [`parrot.knowledge.wiki.standup.collectors.CollectContext`](ref:parrot.knowledge.wiki.standup.collectors).
+Re-exported from [`parrot.knowledge.wiki.standup.collectors.CollectContext`](API-Reference-parrot.knowledge.wiki.standup.collectors).
 
 ## Function `collect`
 

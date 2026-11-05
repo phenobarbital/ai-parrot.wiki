@@ -1,6 +1,6 @@
 # parrot.mcp.portability
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/mcp/portability.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/mcp/portability.py)
 
 Shared command-form decision for installer emitters.
 
@@ -30,7 +30,7 @@ Fields:
 
 ## Alias `managed_launcher_on_path`
 
-Re-exported from [`parrot.launcher.managed_launcher_on_path`](ref:parrot.launcher).
+Re-exported from [`parrot.launcher.managed_launcher_on_path`](API-Reference-parrot.launcher).
 
 ## Function `resolve_portable_mode`
 

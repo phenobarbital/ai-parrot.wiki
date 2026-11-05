@@ -1,6 +1,6 @@
 # parrot.bots.studio.agent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/studio/agent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/studio/agent.py)
 
 AgentStudioAgent — the AgentStudio meta-agent (FEAT-467 TASK-2521).
 
@@ -13,7 +13,7 @@ HITL-gated tools.
 
 ## Alias `Agent`
 
-Re-exported from [`parrot.bots.agent.Agent`](ref:parrot.bots.agent).
+Re-exported from [`parrot.bots.agent.Agent`](API-Reference-parrot.bots.agent).
 
 ## Class `AgentStudioAgent`
 
@@ -44,12 +44,12 @@ Returns: `list`
 
 ## Alias `STUDIO_AGENT_MODEL`
 
-Re-exported from [`parrot.conf.STUDIO_AGENT_MODEL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.STUDIO_AGENT_MODEL`](API-Reference-parrot.conf).
 
 ## Alias `SkillRegistryMixin`
 
-Re-exported from [`parrot.skills.mixin.SkillRegistryMixin`](ref:parrot.skills.mixin).
+Re-exported from [`parrot.skills.mixin.SkillRegistryMixin`](API-Reference-parrot.skills.mixin).
 
 ## Alias `build_studio_tools`
 
-Re-exported from [`parrot.bots.studio.tools.build_studio_tools`](ref:parrot.bots.studio.tools).
+Re-exported from [`parrot.bots.studio.tools.build_studio_tools`](API-Reference-parrot.bots.studio.tools).

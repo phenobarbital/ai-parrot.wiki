@@ -1,6 +1,6 @@
 # parrot_tools.retail.bby
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/retail/bby.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/retail/bby.py)
 
 BestBuy API Toolkit - Unified toolkit for BestBuy operations.
 
@@ -11,7 +11,7 @@ Provides methods for:
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot_tools.toolkit.AbstractToolkit`](ref:parrot_tools.toolkit).
+Re-exported from `parrot_tools.toolkit.AbstractToolkit`.
 
 ## Attribute `BESTBUY_API_KEY`
 
@@ -139,4 +139,4 @@ Fields:
 
 ## Alias `tool_schema`
 
-Re-exported from [`parrot_tools.decorators.tool_schema`](ref:parrot_tools.decorators).
+Re-exported from `parrot_tools.decorators.tool_schema`.

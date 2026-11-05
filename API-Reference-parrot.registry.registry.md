@@ -1,6 +1,6 @@
 # parrot.registry.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/registry/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/registry/registry.py)
 
 Agent Auto-Registration System for AI-Parrot.
 
@@ -9,15 +9,15 @@ and registering agents from the agents/ directory.
 
 ## Alias `AGENTS_DIR`
 
-Re-exported from [`parrot.conf.AGENTS_DIR`](ref:parrot.conf).
+Re-exported from [`parrot.conf.AGENTS_DIR`](API-Reference-parrot.conf).
 
 ## Alias `AbstractBot`
 
-Re-exported from [`parrot.bots.abstract.AbstractBot`](ref:parrot.bots.abstract).
+Re-exported from [`parrot.bots.abstract.AbstractBot`](API-Reference-parrot.bots.abstract).
 
 ## Alias `AgentAccessDenied`
 
-Re-exported from [`parrot.auth.agent_guard.AgentAccessDenied`](ref:parrot.auth.agent_guard).
+Re-exported from [`parrot.auth.agent_guard.AgentAccessDenied`](API-Reference-parrot.auth.agent_guard).
 
 ## Class `AgentFactory`
 
@@ -29,7 +29,7 @@ Where an agent runs: in-process, behind the A2A client, or behind a Squawk endpo
 
 ## Alias `AgentMCPServerSpec`
 
-Re-exported from [`parrot.tools.spec.AgentMCPServerSpec`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.AgentMCPServerSpec`](API-Reference-parrot.tools.spec).
 
 ## Class `AgentRegistry`
 
@@ -625,27 +625,27 @@ Returns: `AbstractBot`
 
 ## Alias `CapabilityMatch`
 
-Re-exported from [`parrot.roost.directory.CapabilityMatch`](ref:parrot.roost.directory).
+Re-exported from [`parrot.roost.directory.CapabilityMatch`](API-Reference-parrot.roost.directory).
 
 ## Alias `CapabilityRegistry`
 
-Re-exported from [`parrot.registry.capabilities.registry.CapabilityRegistry`](ref:parrot.registry.capabilities.registry).
+Re-exported from [`parrot.registry.capabilities.registry.CapabilityRegistry`](API-Reference-parrot.registry.capabilities.registry).
 
 ## Alias `Locality`
 
-Re-exported from [`parrot.roost.directory.Locality`](ref:parrot.roost.directory).
+Re-exported from [`parrot.roost.directory.Locality`](API-Reference-parrot.roost.directory).
 
 ## Alias `MCPServerConfig`
 
-Re-exported from [`parrot.mcp.MCPServerConfig`](ref:parrot.mcp).
+Re-exported from [`parrot.mcp.MCPServerConfig`](API-Reference-parrot.mcp).
 
 ## Alias `ModelConfig`
 
-Re-exported from [`parrot.models.basic.ModelConfig`](ref:parrot.models.basic).
+Re-exported from [`parrot.models.basic.ModelConfig`](API-Reference-parrot.models.basic).
 
 ## Alias `PolicyRuleConfig`
 
-Re-exported from [`parrot.auth.models.PolicyRuleConfig`](ref:parrot.auth.models).
+Re-exported from [`parrot.auth.models.PolicyRuleConfig`](API-Reference-parrot.auth.models).
 
 ## Class `PromptConfig`
 
@@ -669,38 +669,38 @@ get_instance() on a remote-kind registry entry; resolve it through the protocol 
 
 ## Alias `RoostAgentConfig`
 
-Re-exported from [`parrot.roost.directory.RoostAgentConfig`](ref:parrot.roost.directory).
+Re-exported from [`parrot.roost.directory.RoostAgentConfig`](API-Reference-parrot.roost.directory).
 
 ## Alias `StoreConfig`
 
-Re-exported from [`parrot.models.stores.StoreConfig`](ref:parrot.models.stores).
+Re-exported from [`parrot.models.stores.StoreConfig`](API-Reference-parrot.models.stores).
 
 ## Alias `ToolConfig`
 
-Re-exported from [`parrot.models.basic.ToolConfig`](ref:parrot.models.basic).
+Re-exported from [`parrot.models.basic.ToolConfig`](API-Reference-parrot.models.basic).
 
 ## Alias `ToolkitSpec`
 
-Re-exported from [`parrot.tools.spec.ToolkitSpec`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.ToolkitSpec`](API-Reference-parrot.tools.spec).
 
 ## Alias `enforce_agent_access`
 
-Re-exported from [`parrot.auth.agent_guard.enforce_agent_access`](ref:parrot.auth.agent_guard).
+Re-exported from [`parrot.auth.agent_guard.enforce_agent_access`](API-Reference-parrot.auth.agent_guard).
 
 ## Alias `locality_of`
 
-Re-exported from [`parrot.roost.directory.locality_of`](ref:parrot.roost.directory).
+Re-exported from [`parrot.roost.directory.locality_of`](API-Reference-parrot.roost.directory).
 
 ## Alias `normalize_tooling`
 
-Re-exported from [`parrot.tools.spec.normalize_tooling`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.normalize_tooling`](API-Reference-parrot.tools.spec).
 
 ## Alias `rank`
 
-Re-exported from [`parrot.roost.directory.rank`](ref:parrot.roost.directory).
+Re-exported from [`parrot.roost.directory.rank`](API-Reference-parrot.roost.directory).
 
 ## Attribute `yaml`
 
 ## Alias `yaml_rs`
 
-Re-exported from [`parrot.yaml_rs`](ref:parrot).
+Re-exported from [`parrot.yaml_rs`](API-Reference-parrot).

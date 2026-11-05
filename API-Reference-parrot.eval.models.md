@@ -1,6 +1,6 @@
 # parrot.eval.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/eval/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/eval/models.py)
 
 Pydantic v2 data models for the Generic Agent Evaluation Harness.
 
@@ -69,7 +69,7 @@ Fields:
 
 ## Alias `SandboxSpec`
 
-Re-exported from [`parrot.eval.sandbox.base.SandboxSpec`](ref:parrot.eval.sandbox.base).
+Re-exported from [`parrot.eval.sandbox.base.SandboxSpec`](API-Reference-parrot.eval.sandbox.base).
 
 ## Class `TokenUsage`
 

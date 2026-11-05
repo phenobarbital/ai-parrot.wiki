@@ -1,6 +1,6 @@
 # parrot.rerankers.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/rerankers/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/rerankers/models.py)
 
 Pydantic data models for the reranker subsystem.
 
@@ -45,4 +45,4 @@ Fields:
 
 ## Alias `SearchResult`
 
-Re-exported from [`parrot.models.stores.SearchResult`](ref:parrot.models.stores).
+Re-exported from [`parrot.models.stores.SearchResult`](API-Reference-parrot.models.stores).

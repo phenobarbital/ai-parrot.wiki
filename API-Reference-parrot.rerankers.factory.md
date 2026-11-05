@@ -1,6 +1,6 @@
 # parrot.rerankers.factory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/rerankers/factory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/rerankers/factory.py)
 
 Factory for creating AbstractReranker instances from a config dict.
 
@@ -22,15 +22,15 @@ Usage::
 
 ## Alias `AbstractClient`
 
-Re-exported from [`parrot.clients.abstract_client.AbstractClient`](ref:parrot.clients.abstract_client).
+Re-exported from `parrot.clients.abstract_client.AbstractClient`.
 
 ## Alias `AbstractReranker`
 
-Re-exported from [`parrot.rerankers.abstract.AbstractReranker`](ref:parrot.rerankers.abstract).
+Re-exported from [`parrot.rerankers.abstract.AbstractReranker`](API-Reference-parrot.rerankers.abstract).
 
 ## Alias `ConfigError`
 
-Re-exported from [`parrot.exceptions.ConfigError`](ref:parrot.exceptions).
+Re-exported from [`parrot.exceptions.ConfigError`](API-Reference-parrot.exceptions).
 
 ## Attribute `RERANKER_TYPES`
 

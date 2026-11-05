@@ -1,6 +1,6 @@
 # parrot.clients.budget
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/clients/budget.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/clients/budget.py)
 
 Question token budget ledger and public feature entry point (FEAT-550, spec §2.2/§2.3/§3 M1).
 
@@ -8,67 +8,67 @@ Question token budget ledger and public feature entry point (FEAT-550, spec §2.
 
 ## Alias `BudgetAccountingError`
 
-Re-exported from [`parrot.core.exceptions.BudgetAccountingError`](ref:parrot.core.exceptions).
+Re-exported from [`parrot.core.exceptions.BudgetAccountingError`](API-Reference-parrot.core.exceptions).
 
 ## Alias `BudgetError`
 
-Re-exported from [`parrot.core.exceptions.BudgetError`](ref:parrot.core.exceptions).
+Re-exported from [`parrot.core.exceptions.BudgetError`](API-Reference-parrot.core.exceptions).
 
 ## Alias `BudgetExhausted`
 
-Re-exported from [`parrot.core.exceptions.BudgetExhausted`](ref:parrot.core.exceptions).
+Re-exported from [`parrot.core.exceptions.BudgetExhausted`](API-Reference-parrot.core.exceptions).
 
 ## Alias `BudgetMode`
 
-Re-exported from [`parrot.models.token_budget.BudgetMode`](ref:parrot.models.token_budget).
+Re-exported from [`parrot.models.token_budget.BudgetMode`](API-Reference-parrot.models.token_budget).
 
 ## Alias `BudgetRegistryFull`
 
-Re-exported from [`parrot.core.exceptions.BudgetRegistryFull`](ref:parrot.core.exceptions).
+Re-exported from [`parrot.core.exceptions.BudgetRegistryFull`](API-Reference-parrot.core.exceptions).
 
 ## Alias `BudgetReport`
 
-Re-exported from [`parrot.models.token_budget.BudgetReport`](ref:parrot.models.token_budget).
+Re-exported from [`parrot.models.token_budget.BudgetReport`](API-Reference-parrot.models.token_budget).
 
 ## Alias `BudgetReservation`
 
-Re-exported from [`parrot.models.token_budget.BudgetReservation`](ref:parrot.models.token_budget).
+Re-exported from [`parrot.models.token_budget.BudgetReservation`](API-Reference-parrot.models.token_budget).
 
 ## Alias `BudgetResumeConflict`
 
-Re-exported from [`parrot.core.exceptions.BudgetResumeConflict`](ref:parrot.core.exceptions).
+Re-exported from [`parrot.core.exceptions.BudgetResumeConflict`](API-Reference-parrot.core.exceptions).
 
 ## Alias `BudgetScopeConflict`
 
-Re-exported from [`parrot.core.exceptions.BudgetScopeConflict`](ref:parrot.core.exceptions).
+Re-exported from [`parrot.core.exceptions.BudgetScopeConflict`](API-Reference-parrot.core.exceptions).
 
 ## Alias `BudgetSnapshot`
 
-Re-exported from [`parrot.models.token_budget.BudgetSnapshot`](ref:parrot.models.token_budget).
+Re-exported from [`parrot.models.token_budget.BudgetSnapshot`](API-Reference-parrot.models.token_budget).
 
 ## Alias `BudgetSnapshotInvalid`
 
-Re-exported from [`parrot.core.exceptions.BudgetSnapshotInvalid`](ref:parrot.core.exceptions).
+Re-exported from [`parrot.core.exceptions.BudgetSnapshotInvalid`](API-Reference-parrot.core.exceptions).
 
 ## Alias `BudgetStateMissing`
 
-Re-exported from [`parrot.core.exceptions.BudgetStateMissing`](ref:parrot.core.exceptions).
+Re-exported from [`parrot.core.exceptions.BudgetStateMissing`](API-Reference-parrot.core.exceptions).
 
 ## Alias `BudgetUnsupported`
 
-Re-exported from [`parrot.core.exceptions.BudgetUnsupported`](ref:parrot.core.exceptions).
+Re-exported from [`parrot.core.exceptions.BudgetUnsupported`](API-Reference-parrot.core.exceptions).
 
 ## Alias `BudgetUsage`
 
-Re-exported from [`parrot.models.token_budget.BudgetUsage`](ref:parrot.models.token_budget).
+Re-exported from [`parrot.models.token_budget.BudgetUsage`](API-Reference-parrot.models.token_budget).
 
 ## Alias `EstimateQuality`
 
-Re-exported from [`parrot.models.token_budget.EstimateQuality`](ref:parrot.models.token_budget).
+Re-exported from [`parrot.models.token_budget.EstimateQuality`](API-Reference-parrot.models.token_budget).
 
 ## Alias `OperationState`
 
-Re-exported from [`parrot.models.token_budget.OperationState`](ref:parrot.models.token_budget).
+Re-exported from [`parrot.models.token_budget.OperationState`](API-Reference-parrot.models.token_budget).
 
 ## Class `QuestionBudget`
 
@@ -203,12 +203,12 @@ Seed a fresh ledger from a trusted snapshot (registry-only; spec §2.6).
 
 ## Alias `ReservationPhase`
 
-Re-exported from [`parrot.models.token_budget.ReservationPhase`](ref:parrot.models.token_budget).
+Re-exported from [`parrot.models.token_budget.ReservationPhase`](API-Reference-parrot.models.token_budget).
 
 ## Alias `TokenBudgetPolicy`
 
-Re-exported from [`parrot.models.token_budget.TokenBudgetPolicy`](ref:parrot.models.token_budget).
+Re-exported from [`parrot.models.token_budget.TokenBudgetPolicy`](API-Reference-parrot.models.token_budget).
 
 ## Alias `TokenEstimate`
 
-Re-exported from [`parrot.models.token_budget.TokenEstimate`](ref:parrot.models.token_budget).
+Re-exported from [`parrot.models.token_budget.TokenEstimate`](API-Reference-parrot.models.token_budget).

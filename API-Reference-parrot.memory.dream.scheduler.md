@@ -1,6 +1,6 @@
 # parrot.memory.dream.scheduler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/memory/dream/scheduler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/memory/dream/scheduler.py)
 
 DreamScheduler — in-process periodic execution with catch-up (FEAT-390).
 
@@ -12,15 +12,15 @@ failure backoff when a cycle aborts.
 
 ## Alias `DreamConfig`
 
-Re-exported from [`parrot.memory.dream.models.DreamConfig`](ref:parrot.memory.dream.models).
+Re-exported from [`parrot.memory.dream.models.DreamConfig`](API-Reference-parrot.memory.dream.models).
 
 ## Alias `DreamCycleReport`
 
-Re-exported from [`parrot.memory.dream.models.DreamCycleReport`](ref:parrot.memory.dream.models).
+Re-exported from [`parrot.memory.dream.models.DreamCycleReport`](API-Reference-parrot.memory.dream.models).
 
 ## Alias `DreamCycleRunner`
 
-Re-exported from [`parrot.memory.dream.runner.DreamCycleRunner`](ref:parrot.memory.dream.runner).
+Re-exported from [`parrot.memory.dream.runner.DreamCycleRunner`](API-Reference-parrot.memory.dream.runner).
 
 ## Class `DreamScheduler`
 
@@ -75,14 +75,14 @@ Returns: `DreamCycleReport` — The cycle's report (or an aborted stub report if
 
 ## Alias `DreamState`
 
-Re-exported from [`parrot.memory.dream.models.DreamState`](ref:parrot.memory.dream.models).
+Re-exported from [`parrot.memory.dream.models.DreamState`](API-Reference-parrot.memory.dream.models).
 
 ## Alias `load_state`
 
-Re-exported from [`parrot.memory.dream.models.load_state`](ref:parrot.memory.dream.models).
+Re-exported from [`parrot.memory.dream.models.load_state`](API-Reference-parrot.memory.dream.models).
 
 ## Attribute `logger`
 
 ## Alias `save_state`
 
-Re-exported from [`parrot.memory.dream.models.save_state`](ref:parrot.memory.dream.models).
+Re-exported from [`parrot.memory.dream.models.save_state`](API-Reference-parrot.memory.dream.models).

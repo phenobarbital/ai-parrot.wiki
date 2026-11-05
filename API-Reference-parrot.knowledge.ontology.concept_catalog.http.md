@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.concept_catalog.http
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/concept_catalog/http.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/ontology/concept_catalog/http.py)
 
 Concept Catalog HTTP Routes (FEAT-159 TASK-1092).
 
@@ -22,19 +22,19 @@ Error mapping:
 
 ## Alias `ConceptCatalogService`
 
-Re-exported from [`parrot.knowledge.ontology.concept_catalog.service.ConceptCatalogService`](ref:parrot.knowledge.ontology.concept_catalog.service).
+Re-exported from [`parrot.knowledge.ontology.concept_catalog.service.ConceptCatalogService`](API-Reference-parrot.knowledge.ontology.concept_catalog.service).
 
 ## Alias `CycleError`
 
-Re-exported from [`parrot.knowledge.ontology.exceptions.CycleError`](ref:parrot.knowledge.ontology.exceptions).
+Re-exported from [`parrot.knowledge.ontology.exceptions.CycleError`](API-Reference-parrot.knowledge.ontology.exceptions).
 
 ## Alias `InvalidTransitionError`
 
-Re-exported from [`parrot.knowledge.ontology.exceptions.InvalidTransitionError`](ref:parrot.knowledge.ontology.exceptions).
+Re-exported from [`parrot.knowledge.ontology.exceptions.InvalidTransitionError`](API-Reference-parrot.knowledge.ontology.exceptions).
 
 ## Alias `SynonymConflictError`
 
-Re-exported from [`parrot.knowledge.ontology.exceptions.SynonymConflictError`](ref:parrot.knowledge.ontology.exceptions).
+Re-exported from [`parrot.knowledge.ontology.exceptions.SynonymConflictError`](API-Reference-parrot.knowledge.ontology.exceptions).
 
 ## Function `approve_concept`
 

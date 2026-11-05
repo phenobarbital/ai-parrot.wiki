@@ -1,6 +1,6 @@
 # parrot_formdesigner.api.routes
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/api/routes.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/api/routes.py)
 
 Route registration for the JSON REST surface of parrot-formdesigner.
 
@@ -34,101 +34,101 @@ exactly as before this feature existed.
 
 ## Alias `AbstractBlobStorage`
 
-Re-exported from [`parrot_formdesigner.services.blob_storage.AbstractBlobStorage`](ref:parrot_formdesigner.services.blob_storage).
+Re-exported from [`parrot_formdesigner.services.blob_storage.AbstractBlobStorage`](API-Reference-parrot_formdesigner.services.blob_storage).
 
 ## Alias `AbstractFormRenderer`
 
-Re-exported from [`parrot_formdesigner.renderers.base.AbstractFormRenderer`](ref:parrot_formdesigner.renderers.base).
+Re-exported from [`parrot_formdesigner.renderers.base.AbstractFormRenderer`](API-Reference-parrot_formdesigner.renderers.base).
 
 ## Alias `FormAPIHandler`
 
-Re-exported from [`parrot_formdesigner.api.handlers.FormAPIHandler`](ref:parrot_formdesigner.api.handlers).
+Re-exported from [`parrot_formdesigner.api.handlers.FormAPIHandler`](API-Reference-parrot_formdesigner.api.handlers).
 
 ## Alias `FormRegistry`
 
-Re-exported from [`parrot_formdesigner.services.registry.FormRegistry`](ref:parrot_formdesigner.services.registry).
+Re-exported from [`parrot_formdesigner.services.registry.FormRegistry`](API-Reference-parrot_formdesigner.services.registry).
 
 ## Alias `FormSubmissionStorage`
 
-Re-exported from [`parrot_formdesigner.services.submissions.FormSubmissionStorage`](ref:parrot_formdesigner.services.submissions).
+Re-exported from [`parrot_formdesigner.services.submissions.FormSubmissionStorage`](API-Reference-parrot_formdesigner.services.submissions).
 
 ## Alias `LLMQuota`
 
-Re-exported from [`parrot_formdesigner.services.llm_quota.LLMQuota`](ref:parrot_formdesigner.services.llm_quota).
+Re-exported from [`parrot_formdesigner.services.llm_quota.LLMQuota`](API-Reference-parrot_formdesigner.services.llm_quota).
 
 ## Alias `OrgGraphService`
 
-Re-exported from [`parrot_formdesigner.services.org_graph.OrgGraphService`](ref:parrot_formdesigner.services.org_graph).
+Re-exported from [`parrot_formdesigner.services.org_graph.OrgGraphService`](API-Reference-parrot_formdesigner.services.org_graph).
 
 ## Alias `PartialSaveStore`
 
-Re-exported from [`parrot_formdesigner.services.partial_saves.PartialSaveStore`](ref:parrot_formdesigner.services.partial_saves).
+Re-exported from [`parrot_formdesigner.services.partial_saves.PartialSaveStore`](API-Reference-parrot_formdesigner.services.partial_saves).
 
 ## Alias `PendingUploadStore`
 
-Re-exported from [`parrot_formdesigner.services.pending_uploads.PendingUploadStore`](ref:parrot_formdesigner.services.pending_uploads).
+Re-exported from [`parrot_formdesigner.services.pending_uploads.PendingUploadStore`](API-Reference-parrot_formdesigner.services.pending_uploads).
 
 ## Alias `ProjectService`
 
-Re-exported from [`parrot_formdesigner.services.project_service.ProjectService`](ref:parrot_formdesigner.services.project_service).
+Re-exported from [`parrot_formdesigner.services.project_service.ProjectService`](API-Reference-parrot_formdesigner.services.project_service).
 
 ## Alias `RBACService`
 
-Re-exported from [`parrot_formdesigner.services.rbac.RBACService`](ref:parrot_formdesigner.services.rbac).
+Re-exported from [`parrot_formdesigner.services.rbac.RBACService`](API-Reference-parrot_formdesigner.services.rbac).
 
 ## Alias `RestFieldResolver`
 
-Re-exported from [`parrot_formdesigner.services.rest_field_resolver.RestFieldResolver`](ref:parrot_formdesigner.services.rest_field_resolver).
+Re-exported from [`parrot_formdesigner.services.rest_field_resolver.RestFieldResolver`](API-Reference-parrot_formdesigner.services.rest_field_resolver).
 
 ## Alias `SinkAliasRegistry`
 
-Re-exported from [`parrot_formdesigner.services.sink_aliases.SinkAliasRegistry`](ref:parrot_formdesigner.services.sink_aliases).
+Re-exported from [`parrot_formdesigner.services.sink_aliases.SinkAliasRegistry`](API-Reference-parrot_formdesigner.services.sink_aliases).
 
 ## Alias `SinkFactory`
 
-Re-exported from [`parrot_formdesigner.services.sinks.factory.SinkFactory`](ref:parrot_formdesigner.services.sinks.factory).
+Re-exported from [`parrot_formdesigner.services.sinks.factory.SinkFactory`](API-Reference-parrot_formdesigner.services.sinks.factory).
 
 ## Alias `SubmissionForwarder`
 
-Re-exported from [`parrot_formdesigner.services.forwarder.SubmissionForwarder`](ref:parrot_formdesigner.services.forwarder).
+Re-exported from [`parrot_formdesigner.services.forwarder.SubmissionForwarder`](API-Reference-parrot_formdesigner.services.forwarder).
 
 ## Alias `SubmittedCallback`
 
-Re-exported from [`parrot_formdesigner.api.submission_events.SubmittedCallback`](ref:parrot_formdesigner.api.submission_events).
+Re-exported from [`parrot_formdesigner.api.submission_events.SubmittedCallback`](API-Reference-parrot_formdesigner.api.submission_events).
 
 ## Alias `VenueService`
 
-Re-exported from [`parrot_formdesigner.services.venue_service.VenueService`](ref:parrot_formdesigner.services.venue_service).
+Re-exported from [`parrot_formdesigner.services.venue_service.VenueService`](API-Reference-parrot_formdesigner.services.venue_service).
 
 ## Alias `WorkdayIdentitySyncAdapter`
 
-Re-exported from [`parrot_formdesigner.services.workday_sync.WorkdayIdentitySyncAdapter`](ref:parrot_formdesigner.services.workday_sync).
+Re-exported from [`parrot_formdesigner.services.workday_sync.WorkdayIdentitySyncAdapter`](API-Reference-parrot_formdesigner.services.workday_sync).
 
 ## Alias `controls_module`
 
-Re-exported from [`parrot_formdesigner.api.controls`](ref:parrot_formdesigner.api).
+Re-exported from [`parrot_formdesigner.api.controls`](API-Reference-parrot_formdesigner.api).
 
 ## Alias `file_upload_module`
 
-Re-exported from [`parrot_formdesigner.api.file_upload`](ref:parrot_formdesigner.api).
+Re-exported from [`parrot_formdesigner.api.file_upload`](API-Reference-parrot_formdesigner.api).
 
 ## Attribute `logger`
 
 ## Alias `operations_module`
 
-Re-exported from [`parrot_formdesigner.api.operations`](ref:parrot_formdesigner.api).
+Re-exported from [`parrot_formdesigner.api.operations`](API-Reference-parrot_formdesigner.api).
 
 ## Alias `public_form_paths`
 
-Re-exported from [`parrot_formdesigner.services.public_forms.public_form_paths`](ref:parrot_formdesigner.services.public_forms).
+Re-exported from [`parrot_formdesigner.services.public_forms.public_form_paths`](API-Reference-parrot_formdesigner.services.public_forms).
 
 ## Alias `render_module`
 
-Re-exported from [`parrot_formdesigner.api.render`](ref:parrot_formdesigner.api).
+Re-exported from [`parrot_formdesigner.api.render`](API-Reference-parrot_formdesigner.api).
 
 ## Alias `requires_tenant`
 
-Re-exported from [`parrot_formdesigner.api.tenant.requires_tenant`](ref:parrot_formdesigner.api.tenant).
+Re-exported from [`parrot_formdesigner.api.tenant.requires_tenant`](API-Reference-parrot_formdesigner.api.tenant).
 
 ## Function `setup_form_api`
 
@@ -171,4 +171,4 @@ Every route is wrapped with navigator-auth's ``is_authenticated`` +
 
 ## Alias `uploads_module`
 
-Re-exported from [`parrot_formdesigner.api.uploads`](ref:parrot_formdesigner.api).
+Re-exported from [`parrot_formdesigner.api.uploads`](API-Reference-parrot_formdesigner.api).

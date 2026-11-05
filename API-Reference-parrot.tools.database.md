@@ -1,6 +1,6 @@
 # parrot.tools.database
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/database.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/database.py)
 
 Deprecated alias — use ``parrot.tools.databasequery`` instead.
 
@@ -21,30 +21,30 @@ This shim will be removed in a future major release.
 
 ## Alias `AbstractDatabaseSource`
 
-Re-exported from [`parrot.tools.databasequery.AbstractDatabaseSource`](ref:parrot.tools.databasequery).
+Re-exported from [`parrot.tools.databasequery.AbstractDatabaseSource`](API-Reference-parrot.tools.databasequery).
 
 ## Alias `ColumnMeta`
 
-Re-exported from [`parrot.tools.databasequery.ColumnMeta`](ref:parrot.tools.databasequery).
+Re-exported from [`parrot.tools.databasequery.ColumnMeta`](API-Reference-parrot.tools.databasequery).
 
 ## Attribute `DatabaseToolkit`
 
 ## Alias `MetadataResult`
 
-Re-exported from [`parrot.tools.databasequery.MetadataResult`](ref:parrot.tools.databasequery).
+Re-exported from [`parrot.tools.databasequery.MetadataResult`](API-Reference-parrot.tools.databasequery).
 
 ## Alias `QueryResult`
 
-Re-exported from [`parrot.tools.databasequery.QueryResult`](ref:parrot.tools.databasequery).
+Re-exported from [`parrot.tools.databasequery.QueryResult`](API-Reference-parrot.tools.databasequery).
 
 ## Alias `RowResult`
 
-Re-exported from [`parrot.tools.databasequery.RowResult`](ref:parrot.tools.databasequery).
+Re-exported from [`parrot.tools.databasequery.RowResult`](API-Reference-parrot.tools.databasequery).
 
 ## Alias `TableMeta`
 
-Re-exported from [`parrot.tools.databasequery.TableMeta`](ref:parrot.tools.databasequery).
+Re-exported from [`parrot.tools.databasequery.TableMeta`](API-Reference-parrot.tools.databasequery).
 
 ## Alias `ValidationResult`
 
-Re-exported from [`parrot.tools.databasequery.ValidationResult`](ref:parrot.tools.databasequery).
+Re-exported from [`parrot.tools.databasequery.ValidationResult`](API-Reference-parrot.tools.databasequery).

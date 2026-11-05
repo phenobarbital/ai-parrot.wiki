@@ -1,6 +1,6 @@
 # parrot_tools.hooba.openapi
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/hooba/openapi.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/hooba/openapi.py)
 
 Generated Hooba API tools: cookie-authenticated, account-scoped, drafts only (FEAT-602 M4).
 
@@ -14,7 +14,7 @@ Type: `frozenset[tuple[str, str]]`
 
 ## Alias `HoobaLoginHook`
 
-Re-exported from [`parrot_tools.hooba.credentials.HoobaLoginHook`](ref:parrot_tools.hooba.credentials).
+Re-exported from [`parrot_tools.hooba.credentials.HoobaLoginHook`](API-Reference-parrot_tools.hooba.credentials).
 
 ## Class `HoobaOpenAPIToolkit`
 
@@ -39,7 +39,7 @@ Returns: `Dict[str, OperationKind]`
 
 ## Alias `HoobaSettings`
 
-Re-exported from [`parrot_tools.hooba.settings.HoobaSettings`](ref:parrot_tools.hooba.settings).
+Re-exported from [`parrot_tools.hooba.settings.HoobaSettings`](API-Reference-parrot_tools.hooba.settings).
 
 ## Attribute `LEGAL_EFFECT_PATTERNS`
 
@@ -49,7 +49,7 @@ Type: `tuple[str, ...]`
 
 ## Alias `OperationKind`
 
-Re-exported from [`parrot_tools.business_automation.models.OperationKind`](ref:parrot_tools.business_automation.models).
+Re-exported from [`parrot_tools.business_automation.models.OperationKind`](API-Reference-parrot_tools.business_automation.models).
 
 ## Attribute `READ_PATH_BLOCKLIST`
 
@@ -83,4 +83,4 @@ Returns: `bool`
 
 ## Alias `load_pinned_spec`
 
-Re-exported from [`parrot_tools.hooba.spec.load_pinned_spec`](ref:parrot_tools.hooba.spec).
+Re-exported from [`parrot_tools.hooba.spec.load_pinned_spec`](API-Reference-parrot_tools.hooba.spec).

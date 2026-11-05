@@ -1,6 +1,6 @@
 # parrot.integrations.msteams.connections
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/connections.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msteams/connections.py)
 
 Teams connections (FEAT-775): principal source, permission context, notifier and cards.
 
@@ -10,15 +10,15 @@ TASK-5066 owns the principal/context part; TASK-5067 appends the notifier, TASK-
 
 ## Alias `ConnectionEvent`
 
-Re-exported from [`parrot.auth.oauth2.events.ConnectionEvent`](ref:parrot.auth.oauth2.events).
+Re-exported from [`parrot.auth.oauth2.events.ConnectionEvent`](API-Reference-parrot.auth.oauth2.events).
 
 ## Alias `DEFAULT_ADAPTIVE_CARD_VERSION`
 
-Re-exported from [`parrot.outputs.cards.spec.DEFAULT_ADAPTIVE_CARD_VERSION`](ref:parrot.outputs.cards.spec).
+Re-exported from [`parrot.outputs.cards.spec.DEFAULT_ADAPTIVE_CARD_VERSION`](API-Reference-parrot.outputs.cards.spec).
 
 ## Alias `IntegrationDescriptor`
 
-Re-exported from [`parrot.auth.oauth2.models.IntegrationDescriptor`](ref:parrot.auth.oauth2.models).
+Re-exported from [`parrot.auth.oauth2.models.IntegrationDescriptor`](API-Reference-parrot.auth.oauth2.models).
 
 ## Attribute `MSTEAMS_CHANNEL`
 
@@ -120,23 +120,23 @@ Returns: `Optional[Principal]`
 
 ## Alias `MSTeamsSessionStore`
 
-Re-exported from [`parrot.integrations.msteams.auth.MSTeamsSessionStore`](ref:parrot.integrations.msteams.auth).
+Re-exported from [`parrot.integrations.msteams.auth.MSTeamsSessionStore`](API-Reference-parrot.integrations.msteams.auth).
 
 ## Alias `MSTeamsUserSession`
 
-Re-exported from [`parrot.integrations.msteams.auth.MSTeamsUserSession`](ref:parrot.integrations.msteams.auth).
+Re-exported from [`parrot.integrations.msteams.auth.MSTeamsUserSession`](API-Reference-parrot.integrations.msteams.auth).
 
 ## Alias `OAuth2ProviderRegistry`
 
-Re-exported from [`parrot.auth.oauth2.registry.OAuth2ProviderRegistry`](ref:parrot.auth.oauth2.registry).
+Re-exported from [`parrot.auth.oauth2.registry.OAuth2ProviderRegistry`](API-Reference-parrot.auth.oauth2.registry).
 
 ## Alias `PermissionContext`
 
-Re-exported from [`parrot.auth.permission.PermissionContext`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.PermissionContext`](API-Reference-parrot.auth.permission).
 
 ## Alias `Principal`
 
-Re-exported from [`parrot.auth.principal.Principal`](ref:parrot.auth.principal).
+Re-exported from [`parrot.auth.principal.Principal`](API-Reference-parrot.auth.principal).
 
 ## Class `TeamsConnectState`
 
@@ -166,7 +166,7 @@ Returns: `PermissionContext`
 
 ## Alias `build_principal_context`
 
-Re-exported from [`parrot.auth.permission.build_principal_context`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.build_principal_context`](API-Reference-parrot.auth.permission).
 
 ## Function `connect_card`
 

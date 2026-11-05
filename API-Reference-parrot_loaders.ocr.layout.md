@@ -1,6 +1,6 @@
 # parrot_loaders.ocr.layout
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-loaders/src/parrot_loaders/ocr/layout.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-loaders/src/parrot_loaders/ocr/layout.py)
 
 Heuristic layout analyzer for parrot_loaders.
 
@@ -45,15 +45,15 @@ Returns: `LayoutResult` — class:`LayoutResult` containing grouped lines, detec
 
 ## Alias `LayoutLine`
 
-Re-exported from [`parrot_loaders.ocr.models.LayoutLine`](ref:parrot_loaders.ocr.models).
+Re-exported from [`parrot_loaders.ocr.models.LayoutLine`](API-Reference-parrot_loaders.ocr.models).
 
 ## Alias `LayoutResult`
 
-Re-exported from [`parrot_loaders.ocr.models.LayoutResult`](ref:parrot_loaders.ocr.models).
+Re-exported from [`parrot_loaders.ocr.models.LayoutResult`](API-Reference-parrot_loaders.ocr.models).
 
 ## Alias `OCRBlock`
 
-Re-exported from [`parrot_loaders.ocr.models.OCRBlock`](ref:parrot_loaders.ocr.models).
+Re-exported from [`parrot_loaders.ocr.models.OCRBlock`](API-Reference-parrot_loaders.ocr.models).
 
 ## Function `render_markdown`
 

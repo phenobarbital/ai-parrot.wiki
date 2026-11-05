@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.metadata_enricher
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/metadata_enricher.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/metadata_enricher.py)
 
 Before-save submission metadata enrichment.
 
@@ -15,35 +15,35 @@ so it is trivial to unit-test against stubbed requests.
 
 ## Alias `AuthContext`
 
-Re-exported from [`parrot_formdesigner.services.auth_context.AuthContext`](ref:parrot_formdesigner.services.auth_context).
+Re-exported from [`parrot_formdesigner.services.auth_context.AuthContext`](API-Reference-parrot_formdesigner.services.auth_context).
 
 ## Alias `BUILTIN_METADATA_SOURCES`
 
-Re-exported from [`parrot_formdesigner.services.metadata_sources.BUILTIN_METADATA_SOURCES`](ref:parrot_formdesigner.services.metadata_sources).
+Re-exported from [`parrot_formdesigner.services.metadata_sources.BUILTIN_METADATA_SOURCES`](API-Reference-parrot_formdesigner.services.metadata_sources).
 
 ## Alias `CORE_METADATA_COLUMNS`
 
-Re-exported from [`parrot_formdesigner.services.submissions.CORE_METADATA_COLUMNS`](ref:parrot_formdesigner.services.submissions).
+Re-exported from [`parrot_formdesigner.services.submissions.CORE_METADATA_COLUMNS`](API-Reference-parrot_formdesigner.services.submissions).
 
 ## Alias `FormMetadataField`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormMetadataField`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormMetadataField`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSubmission`
 
-Re-exported from [`parrot_formdesigner.services.submissions.FormSubmission`](ref:parrot_formdesigner.services.submissions).
+Re-exported from [`parrot_formdesigner.services.submissions.FormSubmission`](API-Reference-parrot_formdesigner.services.submissions).
 
 ## Alias `MetadataCallbackInput`
 
-Re-exported from [`parrot_formdesigner.services.metadata_callbacks.MetadataCallbackInput`](ref:parrot_formdesigner.services.metadata_callbacks).
+Re-exported from [`parrot_formdesigner.services.metadata_callbacks.MetadataCallbackInput`](API-Reference-parrot_formdesigner.services.metadata_callbacks).
 
 ## Alias `MetadataCallbackOutput`
 
-Re-exported from [`parrot_formdesigner.services.metadata_callbacks.MetadataCallbackOutput`](ref:parrot_formdesigner.services.metadata_callbacks).
+Re-exported from [`parrot_formdesigner.services.metadata_callbacks.MetadataCallbackOutput`](API-Reference-parrot_formdesigner.services.metadata_callbacks).
 
 ## Class `MetadataResolutionError`
 
@@ -82,6 +82,6 @@ with an existing answer in ``answers``.
 
 ## Alias `get_form_callback`
 
-Re-exported from [`parrot_formdesigner.services.callback_registry.get_form_callback`](ref:parrot_formdesigner.services.callback_registry).
+Re-exported from [`parrot_formdesigner.services.callback_registry.get_form_callback`](API-Reference-parrot_formdesigner.services.callback_registry).
 
 ## Attribute `logger`

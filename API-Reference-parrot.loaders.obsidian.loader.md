@@ -1,6 +1,6 @@
 # parrot.loaders.obsidian.loader
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/loaders/obsidian/loader.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/loaders/obsidian/loader.py)
 
 ObsidianVaultLoader — Phase-1 raw vault ingest into PageIndex (FEAT-392).
 
@@ -18,27 +18,27 @@ Two entry points:
 
 ## Alias `AbstractLoader`
 
-Re-exported from [`parrot.loaders.abstract.AbstractLoader`](ref:parrot.loaders.abstract).
+Re-exported from [`parrot.loaders.abstract.AbstractLoader`](API-Reference-parrot.loaders.abstract).
 
 ## Alias `CANVAS_SUFFIX`
 
-Re-exported from [`parrot.interfaces.obsidian.CANVAS_SUFFIX`](ref:parrot.interfaces.obsidian).
+Re-exported from [`parrot.interfaces.obsidian.CANVAS_SUFFIX`](API-Reference-parrot.interfaces.obsidian).
 
 ## Alias `Document`
 
-Re-exported from [`parrot.stores.models.Document`](ref:parrot.stores.models).
+Re-exported from [`parrot.stores.models.Document`](API-Reference-parrot.stores.models).
 
 ## Alias `LocalVaultBackend`
 
-Re-exported from [`parrot.interfaces.obsidian.LocalVaultBackend`](ref:parrot.interfaces.obsidian).
+Re-exported from [`parrot.interfaces.obsidian.LocalVaultBackend`](API-Reference-parrot.interfaces.obsidian).
 
 ## Alias `NOTE_SUFFIX`
 
-Re-exported from [`parrot.interfaces.obsidian.NOTE_SUFFIX`](ref:parrot.interfaces.obsidian).
+Re-exported from [`parrot.interfaces.obsidian.NOTE_SUFFIX`](API-Reference-parrot.interfaces.obsidian).
 
 ## Alias `ObsidianCanvas`
 
-Re-exported from [`parrot.interfaces.obsidian.ObsidianCanvas`](ref:parrot.interfaces.obsidian).
+Re-exported from [`parrot.interfaces.obsidian.ObsidianCanvas`](API-Reference-parrot.interfaces.obsidian).
 
 ## Class `ObsidianLoader`
 
@@ -62,11 +62,11 @@ Attributes:
 
 ## Alias `ObsidianNote`
 
-Re-exported from [`parrot.interfaces.obsidian.ObsidianNote`](ref:parrot.interfaces.obsidian).
+Re-exported from [`parrot.interfaces.obsidian.ObsidianNote`](API-Reference-parrot.interfaces.obsidian).
 
 ## Alias `ObsidianVaultInterface`
 
-Re-exported from [`parrot.interfaces.obsidian.ObsidianVaultInterface`](ref:parrot.interfaces.obsidian).
+Re-exported from [`parrot.interfaces.obsidian.ObsidianVaultInterface`](API-Reference-parrot.interfaces.obsidian).
 
 ## Class `ObsidianVaultLoader`
 
@@ -127,14 +127,14 @@ Raises:
 
 ## Alias `VaultIndex`
 
-Re-exported from [`parrot.interfaces.obsidian.VaultIndex`](ref:parrot.interfaces.obsidian).
+Re-exported from [`parrot.interfaces.obsidian.VaultIndex`](API-Reference-parrot.interfaces.obsidian).
 
 ## Alias `VaultIngestConfig`
 
-Re-exported from [`parrot.interfaces.obsidian.VaultIngestConfig`](ref:parrot.interfaces.obsidian).
+Re-exported from [`parrot.interfaces.obsidian.VaultIngestConfig`](API-Reference-parrot.interfaces.obsidian).
 
 ## Alias `VaultIngestReport`
 
-Re-exported from [`parrot.interfaces.obsidian.VaultIngestReport`](ref:parrot.interfaces.obsidian).
+Re-exported from [`parrot.interfaces.obsidian.VaultIngestReport`](API-Reference-parrot.interfaces.obsidian).
 
 ## Attribute `logger`

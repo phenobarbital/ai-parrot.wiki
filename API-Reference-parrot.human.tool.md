@@ -1,28 +1,28 @@
 # parrot.human.tool
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/human/tool.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/human/tool.py)
 
 HumanTool — an AbstractTool that asks a human for input.
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Alias `AbstractToolArgsSchema`
 
-Re-exported from [`parrot.tools.abstract.AbstractToolArgsSchema`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractToolArgsSchema`](API-Reference-parrot.tools.abstract).
 
 ## Alias `ChoiceOption`
 
-Re-exported from [`parrot.human.models.ChoiceOption`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.ChoiceOption`](API-Reference-parrot.human.models).
 
 ## Alias `HumanInteraction`
 
-Re-exported from [`parrot.human.models.HumanInteraction`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.HumanInteraction`](API-Reference-parrot.human.models).
 
 ## Alias `HumanInteractionInterrupt`
 
-Re-exported from [`parrot.core.exceptions.HumanInteractionInterrupt`](ref:parrot.core.exceptions).
+Re-exported from [`parrot.core.exceptions.HumanInteractionInterrupt`](API-Reference-parrot.core.exceptions).
 
 ## Class `HumanTool`
 
@@ -77,20 +77,20 @@ Attributes:
 
 ## Alias `InteractionResult`
 
-Re-exported from [`parrot.human.models.InteractionResult`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.InteractionResult`](API-Reference-parrot.human.models).
 
 ## Alias `InteractionStatus`
 
-Re-exported from [`parrot.human.models.InteractionStatus`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.InteractionStatus`](API-Reference-parrot.human.models).
 
 ## Alias `InteractionType`
 
-Re-exported from [`parrot.human.models.InteractionType`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.InteractionType`](API-Reference-parrot.human.models).
 
 ## Alias `Severity`
 
-Re-exported from [`parrot.human.models.Severity`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.Severity`](API-Reference-parrot.human.models).
 
 ## Alias `WaitStrategy`
 
-Re-exported from [`parrot.human.models.WaitStrategy`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.WaitStrategy`](API-Reference-parrot.human.models).

@@ -1,6 +1,6 @@
 # parrot.bots.studio.tools.catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/studio/tools/catalog.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/studio/tools/catalog.py)
 
 Shared skills catalog tool (TASK-2515) and its database-mode path.
 
@@ -22,4 +22,4 @@ Returns: `dict` — The published catalog entry, serialized.
 
 ## Alias `tool`
 
-Re-exported from [`parrot.tools.tool`](ref:parrot.tools).
+Re-exported from [`parrot.tools.tool`](API-Reference-parrot.tools).

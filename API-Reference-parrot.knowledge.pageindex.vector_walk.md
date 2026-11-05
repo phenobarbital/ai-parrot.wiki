@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.vector_walk
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/pageindex/vector_walk.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/vector_walk.py)
 
 Embedding-guided beam walk over a PageIndex tree (Phase B of FEAT-237).
 
@@ -49,7 +49,7 @@ Returns: `list[tuple[str, float]]` — List of ``(node_id, score)`` tuples sorte
 
 ## Alias `NodeEmbeddingStore`
 
-Re-exported from [`parrot.knowledge.pageindex.embedding_store.NodeEmbeddingStore`](ref:parrot.knowledge.pageindex.embedding_store).
+Re-exported from [`parrot.knowledge.pageindex.embedding_store.NodeEmbeddingStore`](API-Reference-parrot.knowledge.pageindex.embedding_store).
 
 ## Function `embedding_tree_walk`
 

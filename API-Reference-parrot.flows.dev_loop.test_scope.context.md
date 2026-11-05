@@ -1,12 +1,12 @@
 # parrot.flows.dev_loop.test_scope.context
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/context.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/context.py)
 
 Attempt context and escalation ledger stored in the per-worktree git dir (FEAT-563 M3).
 
 ## Alias `AttemptContext`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.AttemptContext`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.AttemptContext`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Attribute `CONTEXT_FILENAME`
 
@@ -14,7 +14,7 @@ Type: `str`
 
 ## Alias `CoreHit`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.CoreHit`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.CoreHit`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Attribute `LEDGER_FILENAME`
 
@@ -22,7 +22,7 @@ Type: `str`
 
 ## Alias `LedgerEntry`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.LedgerEntry`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.LedgerEntry`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Function `pending_escalations`
 

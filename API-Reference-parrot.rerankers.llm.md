@@ -1,6 +1,6 @@
 # parrot.rerankers.llm
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-embeddings/src/parrot/rerankers/llm.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-embeddings/src/parrot/rerankers/llm.py)
 
 LLM-based debug reranker implementation.
 
@@ -20,11 +20,11 @@ Throughput characteristics:
 
 ## Alias `AbstractClient`
 
-Re-exported from [`parrot.clients.base.AbstractClient`](ref:parrot.clients.base).
+Re-exported from [`parrot.clients.base.AbstractClient`](API-Reference-parrot.clients.base).
 
 ## Alias `AbstractReranker`
 
-Re-exported from [`parrot.rerankers.abstract.AbstractReranker`](ref:parrot.rerankers.abstract).
+Re-exported from [`parrot.rerankers.abstract.AbstractReranker`](API-Reference-parrot.rerankers.abstract).
 
 ## Class `LLMReranker`
 
@@ -62,8 +62,8 @@ Returns: `list[RerankedDocument]` — ``RerankedDocument`` list sorted by descen
 
 ## Alias `RerankedDocument`
 
-Re-exported from [`parrot.rerankers.models.RerankedDocument`](ref:parrot.rerankers.models).
+Re-exported from [`parrot.rerankers.models.RerankedDocument`](API-Reference-parrot.rerankers.models).
 
 ## Alias `SearchResult`
 
-Re-exported from [`parrot.models.stores.SearchResult`](ref:parrot.models.stores).
+Re-exported from [`parrot.models.stores.SearchResult`](API-Reference-parrot.models.stores).

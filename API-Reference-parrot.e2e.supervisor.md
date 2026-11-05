@@ -1,6 +1,6 @@
 # parrot.e2e.supervisor
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/e2e/supervisor.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/e2e/supervisor.py)
 
 Own target subprocesses and bounded readiness/teardown (FEAT-581, M3).
 

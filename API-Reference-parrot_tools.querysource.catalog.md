@@ -1,12 +1,12 @@
 # parrot_tools.querysource.catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/querysource/catalog.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/querysource/catalog.py)
 
 Slug catalog over public.queries with explicit tenant checks (spec §3 M4).
 
 ## Alias `InvalidConditionsError`
 
-Re-exported from [`parrot_tools.querysource.errors.InvalidConditionsError`](ref:parrot_tools.querysource.errors).
+Re-exported from [`parrot_tools.querysource.errors.InvalidConditionsError`](API-Reference-parrot_tools.querysource.errors).
 
 ## Class `NormalizedPipeline`
 
@@ -34,11 +34,11 @@ Fields:
 
 ## Alias `QuerysourceToolkitError`
 
-Re-exported from [`parrot_tools.querysource.errors.QuerysourceToolkitError`](ref:parrot_tools.querysource.errors).
+Re-exported from [`parrot_tools.querysource.errors.QuerysourceToolkitError`](API-Reference-parrot_tools.querysource.errors).
 
 ## Alias `SavedSlug`
 
-Re-exported from [`parrot_tools.querysource.models.SavedSlug`](ref:parrot_tools.querysource.models).
+Re-exported from [`parrot_tools.querysource.models.SavedSlug`](API-Reference-parrot_tools.querysource.models).
 
 ## Class `SlugCatalog`
 
@@ -132,7 +132,7 @@ Returns: `SavedSlug`
 
 ## Alias `SlugNotFoundError`
 
-Re-exported from [`parrot_tools.querysource.errors.SlugNotFoundError`](ref:parrot_tools.querysource.errors).
+Re-exported from [`parrot_tools.querysource.errors.SlugNotFoundError`](API-Reference-parrot_tools.querysource.errors).
 
 ## Class `SlugRecord`
 
@@ -195,7 +195,7 @@ Returns: `'SlugRecord'`
 
 ## Alias `TenantDeniedError`
 
-Re-exported from [`parrot_tools.querysource.errors.TenantDeniedError`](ref:parrot_tools.querysource.errors).
+Re-exported from [`parrot_tools.querysource.errors.TenantDeniedError`](API-Reference-parrot_tools.querysource.errors).
 
 ## Class `TenantGuard`
 

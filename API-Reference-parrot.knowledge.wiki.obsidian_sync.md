@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.obsidian_sync
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/obsidian_sync.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/obsidian_sync.py)
 
 Obsidian sync — mirror LLM Wiki planes into an Obsidian vault (one-way).
 
@@ -33,13 +33,13 @@ engine behind ``ObsidianToolkit`` — never raw file I/O.
 
 ## Alias `BaseWikiStore`
 
-Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Attribute `LOCAL_PLANE`
 
 ## Alias `ObsidianSyncConfig`
 
-Re-exported from [`parrot.knowledge.wiki.project.ObsidianSyncConfig`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.ObsidianSyncConfig`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Class `ObsidianSyncError`
 
@@ -77,19 +77,19 @@ Fields:
 
 ## Alias `WikiBookkeeper`
 
-Re-exported from [`parrot.knowledge.wiki.bookkeeper.WikiBookkeeper`](ref:parrot.knowledge.wiki.bookkeeper).
+Re-exported from [`parrot.knowledge.wiki.bookkeeper.WikiBookkeeper`](API-Reference-parrot.knowledge.wiki.bookkeeper).
 
 ## Alias `WikiProjectConfig`
 
-Re-exported from [`parrot.knowledge.wiki.project.WikiProjectConfig`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.WikiProjectConfig`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `category_dir`
 
-Re-exported from [`parrot.knowledge.wiki.export.category_dir`](ref:parrot.knowledge.wiki.export).
+Re-exported from [`parrot.knowledge.wiki.export.category_dir`](API-Reference-parrot.knowledge.wiki.export).
 
 ## Alias `flatten_concept_id_for_filename`
 
-Re-exported from [`parrot.knowledge.okf.utils.flatten_concept_id_for_filename`](ref:parrot.knowledge.okf.utils).
+Re-exported from [`parrot.knowledge.okf.utils.flatten_concept_id_for_filename`](API-Reference-parrot.knowledge.okf.utils).
 
 ## Function `folder_for_category`
 
@@ -111,17 +111,17 @@ Returns: `str`
 
 ## Alias `load_effective_config`
 
-Re-exported from [`parrot.knowledge.wiki.project.load_effective_config`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.load_effective_config`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `load_global_registry`
 
-Re-exported from [`parrot.knowledge.wiki.project.load_global_registry`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.load_global_registry`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Attribute `logger`
 
 ## Alias `merge_namespaces`
 
-Re-exported from [`parrot.knowledge.wiki.project.merge_namespaces`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.merge_namespaces`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Function `note_relpath`
 
@@ -181,11 +181,11 @@ Returns: `str` — The full note text (frontmatter + body + related section).
 
 ## Alias `resolve_namespaces`
 
-Re-exported from [`parrot.knowledge.wiki.federation.resolve_namespaces`](ref:parrot.knowledge.wiki.federation).
+Re-exported from [`parrot.knowledge.wiki.federation.resolve_namespaces`](API-Reference-parrot.knowledge.wiki.federation).
 
 ## Alias `resolve_vault_dir`
 
-Re-exported from [`parrot.knowledge.wiki.project.resolve_vault_dir`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.resolve_vault_dir`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Function `sync_obsidian`
 

@@ -1,6 +1,6 @@
 # parrot_formdesigner.ui.routes
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/ui/routes.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/ui/routes.py)
 
 Route registration for the HTML / Telegram UI surface of parrot-formdesigner.
 
@@ -15,21 +15,21 @@ Public API:
 
 ## Alias `FormPageHandler`
 
-Re-exported from [`parrot_formdesigner.ui.handlers.FormPageHandler`](ref:parrot_formdesigner.ui.handlers).
+Re-exported from [`parrot_formdesigner.ui.handlers.FormPageHandler`](API-Reference-parrot_formdesigner.ui.handlers).
 
 ## Alias `FormRegistry`
 
-Re-exported from [`parrot_formdesigner.services.registry.FormRegistry`](ref:parrot_formdesigner.services.registry).
+Re-exported from [`parrot_formdesigner.services.registry.FormRegistry`](API-Reference-parrot_formdesigner.services.registry).
 
 ## Alias `TelegramWebAppHandler`
 
-Re-exported from [`parrot_formdesigner.ui.telegram.TelegramWebAppHandler`](ref:parrot_formdesigner.ui.telegram).
+Re-exported from [`parrot_formdesigner.ui.telegram.TelegramWebAppHandler`](API-Reference-parrot_formdesigner.ui.telegram).
 
 ## Attribute `logger`
 
 ## Alias `requires_tenant`
 
-Re-exported from [`parrot_formdesigner.core.tenant.requires_tenant`](ref:parrot_formdesigner.core.tenant).
+Re-exported from [`parrot_formdesigner.core.tenant.requires_tenant`](API-Reference-parrot_formdesigner.core.tenant).
 
 ## Function `setup_form_ui`
 

@@ -1,6 +1,6 @@
 # parrot.bots.flows.core.checkpoint.store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/flows/core/checkpoint/store/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/flows/core/checkpoint/store/__init__.py)
 
 CheckpointStore backends for AgentsFlow state checkpointing (FEAT-399).
 
@@ -15,16 +15,16 @@ actually connects with that driver name (see `store/durable.py`'s
 
 ## Alias `CheckpointStore`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.store.base.CheckpointStore`](ref:parrot.bots.flows.core.checkpoint.store.base).
+Re-exported from [`parrot.bots.flows.core.checkpoint.store.base.CheckpointStore`](API-Reference-parrot.bots.flows.core.checkpoint.store.base).
 
 ## Alias `DurableCheckpointStore`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.store.durable.DurableCheckpointStore`](ref:parrot.bots.flows.core.checkpoint.store.durable).
+Re-exported from [`parrot.bots.flows.core.checkpoint.store.durable.DurableCheckpointStore`](API-Reference-parrot.bots.flows.core.checkpoint.store.durable).
 
 ## Alias `RedisCheckpointStore`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.store.redis.RedisCheckpointStore`](ref:parrot.bots.flows.core.checkpoint.store.redis).
+Re-exported from [`parrot.bots.flows.core.checkpoint.store.redis.RedisCheckpointStore`](API-Reference-parrot.bots.flows.core.checkpoint.store.redis).
 
 ## Alias `get_checkpoint_store`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.store.factory.get_checkpoint_store`](ref:parrot.bots.flows.core.checkpoint.store.factory).
+Re-exported from [`parrot.bots.flows.core.checkpoint.store.factory.get_checkpoint_store`](API-Reference-parrot.bots.flows.core.checkpoint.store.factory).

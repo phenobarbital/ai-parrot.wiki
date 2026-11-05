@@ -1,6 +1,6 @@
 # parrot.stores.lancedb
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-embeddings/src/parrot/stores/lancedb.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-embeddings/src/parrot/stores/lancedb.py)
 
 LanceDB backend: lifecycle, collection setup and compatibility normalization.
 
@@ -10,19 +10,19 @@ stays importable without ``ai-parrot-embeddings[lancedb]``.
 
 ## Alias `AbstractStore`
 
-Re-exported from [`parrot.stores.AbstractStore`](ref:parrot.stores).
+Re-exported from [`parrot.stores.AbstractStore`](API-Reference-parrot.stores).
 
 ## Alias `CollectionManifest`
 
-Re-exported from [`parrot.stores.lancedb_models.CollectionManifest`](ref:parrot.stores.lancedb_models).
+Re-exported from [`parrot.stores.lancedb_models.CollectionManifest`](API-Reference-parrot.stores.lancedb_models).
 
 ## Alias `LanceDBConfig`
 
-Re-exported from [`parrot.stores.lancedb_models.LanceDBConfig`](ref:parrot.stores.lancedb_models).
+Re-exported from [`parrot.stores.lancedb_models.LanceDBConfig`](API-Reference-parrot.stores.lancedb_models).
 
 ## Alias `LanceDBHybridHit`
 
-Re-exported from [`parrot.stores.lancedb_models.LanceDBHybridHit`](ref:parrot.stores.lancedb_models).
+Re-exported from [`parrot.stores.lancedb_models.LanceDBHybridHit`](API-Reference-parrot.stores.lancedb_models).
 
 ## Class `LanceDBStore`
 
@@ -269,48 +269,48 @@ Returns: `list`
 
 ## Alias `MutationCoordinator`
 
-Re-exported from [`parrot.stores.lancedb_concurrency.MutationCoordinator`](ref:parrot.stores.lancedb_concurrency).
+Re-exported from [`parrot.stores.lancedb_concurrency.MutationCoordinator`](API-Reference-parrot.stores.lancedb_concurrency).
 
 ## Alias `RESERVED_METADATA_KEY`
 
-Re-exported from [`parrot.stores.lancedb_models.RESERVED_METADATA_KEY`](ref:parrot.stores.lancedb_models).
+Re-exported from [`parrot.stores.lancedb_models.RESERVED_METADATA_KEY`](API-Reference-parrot.stores.lancedb_models).
 
 ## Alias `STANDARD_BOOL_FIELDS`
 
-Re-exported from [`parrot.stores.lancedb_models.STANDARD_BOOL_FIELDS`](ref:parrot.stores.lancedb_models).
+Re-exported from [`parrot.stores.lancedb_models.STANDARD_BOOL_FIELDS`](API-Reference-parrot.stores.lancedb_models).
 
 ## Alias `STANDARD_STRING_FIELDS`
 
-Re-exported from [`parrot.stores.lancedb_models.STANDARD_STRING_FIELDS`](ref:parrot.stores.lancedb_models).
+Re-exported from [`parrot.stores.lancedb_models.STANDARD_STRING_FIELDS`](API-Reference-parrot.stores.lancedb_models).
 
 ## Alias `SearchResult`
 
-Re-exported from [`parrot.models.stores.SearchResult`](ref:parrot.models.stores).
+Re-exported from [`parrot.models.stores.SearchResult`](API-Reference-parrot.models.stores).
 
 ## Alias `build_arrow_schema`
 
-Re-exported from [`parrot.stores.lancedb_models.build_arrow_schema`](ref:parrot.stores.lancedb_models).
+Re-exported from [`parrot.stores.lancedb_models.build_arrow_schema`](API-Reference-parrot.stores.lancedb_models).
 
 ## Alias `combine`
 
-Re-exported from [`parrot.stores.lancedb_filters.combine`](ref:parrot.stores.lancedb_filters).
+Re-exported from [`parrot.stores.lancedb_filters.combine`](API-Reference-parrot.stores.lancedb_filters).
 
 ## Alias `compile_metadata_filter`
 
-Re-exported from [`parrot.stores.lancedb_filters.compile_metadata_filter`](ref:parrot.stores.lancedb_filters).
+Re-exported from [`parrot.stores.lancedb_filters.compile_metadata_filter`](API-Reference-parrot.stores.lancedb_filters).
 
 ## Alias `embedding_fingerprint`
 
-Re-exported from [`parrot.stores.lancedb_models.embedding_fingerprint`](ref:parrot.stores.lancedb_models).
+Re-exported from [`parrot.stores.lancedb_models.embedding_fingerprint`](API-Reference-parrot.stores.lancedb_models).
 
 ## Alias `namespaced_id`
 
-Re-exported from [`parrot.stores.lancedb_models.namespaced_id`](ref:parrot.stores.lancedb_models).
+Re-exported from [`parrot.stores.lancedb_models.namespaced_id`](API-Reference-parrot.stores.lancedb_models).
 
 ## Alias `parent_exclusion_clause`
 
-Re-exported from [`parrot.stores.lancedb_filters.parent_exclusion_clause`](ref:parrot.stores.lancedb_filters).
+Re-exported from [`parrot.stores.lancedb_filters.parent_exclusion_clause`](API-Reference-parrot.stores.lancedb_filters).
 
 ## Alias `record_id_for`
 
-Re-exported from [`parrot.stores.lancedb_models.record_id_for`](ref:parrot.stores.lancedb_models).
+Re-exported from [`parrot.stores.lancedb_models.record_id_for`](API-Reference-parrot.stores.lancedb_models).

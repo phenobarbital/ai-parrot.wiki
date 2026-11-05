@@ -1,6 +1,6 @@
 # parrot.services.identity_principal
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/services/identity_principal.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/services/identity_principal.py)
 
 Resolve channel identities to Navigator principals (FEAT-773 M8).
 
@@ -27,4 +27,4 @@ Returns: `Optional[Principal]`
 
 ## Alias `Principal`
 
-Re-exported from [`parrot.auth.principal.Principal`](ref:parrot.auth.principal).
+Re-exported from [`parrot.auth.principal.Principal`](API-Reference-parrot.auth.principal).

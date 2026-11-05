@@ -1,6 +1,6 @@
 # parrot.skills.tenancy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/skills/tenancy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/skills/tenancy.py)
 
 Per-tenant skill primitives (FEAT-707).
 
@@ -28,11 +28,11 @@ Type: `Final[str]`
 
 ## Alias `SkillDefinition`
 
-Re-exported from [`parrot.skills.models.SkillDefinition`](ref:parrot.skills.models).
+Re-exported from [`parrot.skills.models.SkillDefinition`](API-Reference-parrot.skills.models).
 
 ## Alias `SkillFileRegistry`
 
-Re-exported from [`parrot.skills.file_registry.SkillFileRegistry`](ref:parrot.skills.file_registry).
+Re-exported from [`parrot.skills.file_registry.SkillFileRegistry`](API-Reference-parrot.skills.file_registry).
 
 ## Class `SkillView`
 
@@ -162,7 +162,7 @@ Returns: `Optional[str]`
 
 ## Alias `current_tenant`
 
-Re-exported from [`parrot.observability.context.current_tenant`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_tenant`](API-Reference-parrot.observability.context).
 
 ## Function `current_turn_skill`
 
@@ -222,7 +222,7 @@ Undo a prior :func:`bind_skill_tenant` call.
 
 ## Alias `secure_path`
 
-Re-exported from [`parrot.utils.paths.secure_path`](ref:parrot.utils.paths).
+Re-exported from [`parrot.utils.paths.secure_path`](API-Reference-parrot.utils.paths).
 
 ## Function `set_active_skill`
 
@@ -253,7 +253,7 @@ Raises:
 
 ## Alias `validate_path_segment`
 
-Re-exported from [`parrot.utils.paths.validate_path_segment`](ref:parrot.utils.paths).
+Re-exported from [`parrot.utils.paths.validate_path_segment`](API-Reference-parrot.utils.paths).
 
 ## Function `validate_tenant_id`
 

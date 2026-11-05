@@ -1,6 +1,6 @@
 # parrot.tools.executors
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/executors/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/executors/__init__.py)
 
 Remote tool executors for AI-Parrot.
 
@@ -29,24 +29,24 @@ Public API:
 
 ## Alias `AbstractToolExecutor`
 
-Re-exported from [`parrot.tools.executors.abstract.AbstractToolExecutor`](ref:parrot.tools.executors.abstract).
+Re-exported from [`parrot.tools.executors.abstract.AbstractToolExecutor`](API-Reference-parrot.tools.executors.abstract).
 
 ## Alias `LocalToolExecutor`
 
-Re-exported from [`parrot.tools.executors.local.LocalToolExecutor`](ref:parrot.tools.executors.local).
+Re-exported from [`parrot.tools.executors.local.LocalToolExecutor`](API-Reference-parrot.tools.executors.local).
 
 ## Alias `ToolExecutionEnvelope`
 
-Re-exported from [`parrot.tools.executors.abstract.ToolExecutionEnvelope`](ref:parrot.tools.executors.abstract).
+Re-exported from [`parrot.tools.executors.abstract.ToolExecutionEnvelope`](API-Reference-parrot.tools.executors.abstract).
 
 ## Alias `build_envelope_from_tool`
 
-Re-exported from [`parrot.tools.executors.abstract.build_envelope_from_tool`](ref:parrot.tools.executors.abstract).
+Re-exported from [`parrot.tools.executors.abstract.build_envelope_from_tool`](API-Reference-parrot.tools.executors.abstract).
 
 ## Alias `project_permission_context`
 
-Re-exported from [`parrot.tools.executors.abstract.project_permission_context`](ref:parrot.tools.executors.abstract).
+Re-exported from [`parrot.tools.executors.abstract.project_permission_context`](API-Reference-parrot.tools.executors.abstract).
 
 ## Alias `project_trace_context`
 
-Re-exported from [`parrot.tools.executors.abstract.project_trace_context`](ref:parrot.tools.executors.abstract).
+Re-exported from [`parrot.tools.executors.abstract.project_trace_context`](API-Reference-parrot.tools.executors.abstract).

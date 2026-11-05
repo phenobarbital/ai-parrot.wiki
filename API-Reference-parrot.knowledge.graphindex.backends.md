@@ -1,12 +1,12 @@
 # parrot.knowledge.graphindex.backends
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/graphindex/backends.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/graphindex/backends.py)
 
 GraphIndex persistence backend registry — the only composition root (FEAT-540 M7).
 
 ## Alias `CommitReceipt`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.CommitReceipt`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.CommitReceipt`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Class `GraphBackendSpec`
 
@@ -25,7 +25,7 @@ Fields:
 
 ## Alias `GraphPersistence`
 
-Re-exported from [`parrot.knowledge.graphindex.protocols.GraphPersistence`](ref:parrot.knowledge.graphindex.protocols).
+Re-exported from [`parrot.knowledge.graphindex.protocols.GraphPersistence`](API-Reference-parrot.knowledge.graphindex.protocols).
 
 ## Class `NullPersistence`
 
@@ -180,7 +180,7 @@ Raises:
 
 ## Alias `lazy_import`
 
-Re-exported from [`parrot._imports.lazy_import`](ref:parrot._imports).
+Re-exported from [`parrot._imports.lazy_import`](API-Reference-parrot._imports).
 
 ## Attribute `logger`
 

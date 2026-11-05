@@ -1,6 +1,6 @@
 # parrot_formdesigner.renderers.telegram.renderer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/renderers/telegram/renderer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/renderers/telegram/renderer.py)
 
 Telegram form renderer.
 
@@ -9,59 +9,59 @@ or a WebApp URL, returned as a TelegramFormPayload inside RenderedForm.
 
 ## Alias `AbstractFormRenderer`
 
-Re-exported from [`parrot_formdesigner.renderers.base.AbstractFormRenderer`](ref:parrot_formdesigner.renderers.base).
+Re-exported from [`parrot_formdesigner.renderers.base.AbstractFormRenderer`](API-Reference-parrot_formdesigner.renderers.base).
 
 ## Alias `FallbackRenderer`
 
-Re-exported from [`parrot_formdesigner.renderers.base.FallbackRenderer`](ref:parrot_formdesigner.renderers.base).
+Re-exported from [`parrot_formdesigner.renderers.base.FallbackRenderer`](API-Reference-parrot_formdesigner.renderers.base).
 
 ## Alias `FieldOption`
 
-Re-exported from [`parrot_formdesigner.core.options.FieldOption`](ref:parrot_formdesigner.core.options).
+Re-exported from [`parrot_formdesigner.core.options.FieldOption`](API-Reference-parrot_formdesigner.core.options).
 
 ## Alias `FieldRenderer`
 
-Re-exported from [`parrot_formdesigner.renderers.base.FieldRenderer`](ref:parrot_formdesigner.renderers.base).
+Re-exported from [`parrot_formdesigner.renderers.base.FieldRenderer`](API-Reference-parrot_formdesigner.renderers.base).
 
 ## Alias `FieldType`
 
-Re-exported from [`parrot_formdesigner.core.types.FieldType`](ref:parrot_formdesigner.core.types).
+Re-exported from [`parrot_formdesigner.core.types.FieldType`](API-Reference-parrot_formdesigner.core.types).
 
 ## Alias `FormField`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormField`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormField`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormFieldCallback`
 
-Re-exported from [`parrot_formdesigner.renderers.telegram.models.FormFieldCallback`](ref:parrot_formdesigner.renderers.telegram.models).
+Re-exported from [`parrot_formdesigner.renderers.telegram.models.FormFieldCallback`](API-Reference-parrot_formdesigner.renderers.telegram.models).
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `LocalizedString`
 
-Re-exported from [`parrot_formdesigner.core.types.LocalizedString`](ref:parrot_formdesigner.core.types).
+Re-exported from [`parrot_formdesigner.core.types.LocalizedString`](API-Reference-parrot_formdesigner.core.types).
 
 ## Alias `RenderedForm`
 
-Re-exported from [`parrot_formdesigner.core.schema.RenderedForm`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.RenderedForm`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `StyleSchema`
 
-Re-exported from [`parrot_formdesigner.core.style.StyleSchema`](ref:parrot_formdesigner.core.style).
+Re-exported from [`parrot_formdesigner.core.style.StyleSchema`](API-Reference-parrot_formdesigner.core.style).
 
 ## Alias `TelegramFormPayload`
 
-Re-exported from [`parrot_formdesigner.renderers.telegram.models.TelegramFormPayload`](ref:parrot_formdesigner.renderers.telegram.models).
+Re-exported from [`parrot_formdesigner.renderers.telegram.models.TelegramFormPayload`](API-Reference-parrot_formdesigner.renderers.telegram.models).
 
 ## Alias `TelegramFormStep`
 
-Re-exported from [`parrot_formdesigner.renderers.telegram.models.TelegramFormStep`](ref:parrot_formdesigner.renderers.telegram.models).
+Re-exported from [`parrot_formdesigner.renderers.telegram.models.TelegramFormStep`](API-Reference-parrot_formdesigner.renderers.telegram.models).
 
 ## Alias `TelegramRenderMode`
 
-Re-exported from [`parrot_formdesigner.renderers.telegram.models.TelegramRenderMode`](ref:parrot_formdesigner.renderers.telegram.models).
+Re-exported from [`parrot_formdesigner.renderers.telegram.models.TelegramRenderMode`](API-Reference-parrot_formdesigner.renderers.telegram.models).
 
 ## Class `TelegramRenderer`
 

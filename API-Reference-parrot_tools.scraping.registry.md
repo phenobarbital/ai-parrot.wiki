@@ -1,6 +1,6 @@
 # parrot_tools.scraping.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/scraping/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/scraping/registry.py)
 
 PlanRegistry — Async, disk-backed index mapping URLs to saved plan files.
 
@@ -13,7 +13,7 @@ shared registry logic lives in ``base_registry.py``.
 
 ## Alias `BasePlanRegistry`
 
-Re-exported from [`parrot_tools.scraping.base_registry.BasePlanRegistry`](ref:parrot_tools.scraping.base_registry).
+Re-exported from [`parrot_tools.scraping.base_registry.BasePlanRegistry`](API-Reference-parrot_tools.scraping.base_registry).
 
 ## Class `PlanRegistry`
 
@@ -43,8 +43,8 @@ Overrides the base implementation to use ``plan.created_at`` and
 
 ## Alias `PlanRegistryEntry`
 
-Re-exported from [`parrot_tools.scraping.plan.PlanRegistryEntry`](ref:parrot_tools.scraping.plan).
+Re-exported from [`parrot_tools.scraping.plan.PlanRegistryEntry`](API-Reference-parrot_tools.scraping.plan).
 
 ## Alias `ScrapingPlan`
 
-Re-exported from [`parrot_tools.scraping.plan.ScrapingPlan`](ref:parrot_tools.scraping.plan).
+Re-exported from [`parrot_tools.scraping.plan.ScrapingPlan`](API-Reference-parrot_tools.scraping.plan).

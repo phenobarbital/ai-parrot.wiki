@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/config.py)
 
 Dev-loop configuration helpers (FEAT-253).
 
@@ -15,7 +15,7 @@ any other consumer that needs to turn string env-var entries into
 
 ## Alias `RepoSpec`
 
-Re-exported from [`parrot.flows.dev_loop.models.RepoSpec`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.RepoSpec`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Function `parse_repo_specs`
 

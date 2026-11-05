@@ -1,12 +1,12 @@
 # parrot_tools.cloudsploit.comparator
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/cloudsploit/comparator.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/cloudsploit/comparator.py)
 
 Scan comparator for diffing two CloudSploit scan results.
 
 ## Alias `ComparisonReport`
 
-Re-exported from [`parrot_tools.cloudsploit.models.ComparisonReport`](ref:parrot_tools.cloudsploit.models).
+Re-exported from [`parrot_tools.cloudsploit.models.ComparisonReport`](API-Reference-parrot_tools.cloudsploit.models).
 
 ## Class `ScanComparator`
 
@@ -27,8 +27,8 @@ Returns: `ComparisonReport` — ComparisonReport with new, resolved, unchanged, 
 
 ## Alias `ScanFinding`
 
-Re-exported from [`parrot_tools.cloudsploit.models.ScanFinding`](ref:parrot_tools.cloudsploit.models).
+Re-exported from [`parrot_tools.cloudsploit.models.ScanFinding`](API-Reference-parrot_tools.cloudsploit.models).
 
 ## Alias `ScanResult`
 
-Re-exported from [`parrot_tools.cloudsploit.models.ScanResult`](ref:parrot_tools.cloudsploit.models).
+Re-exported from [`parrot_tools.cloudsploit.models.ScanResult`](API-Reference-parrot_tools.cloudsploit.models).

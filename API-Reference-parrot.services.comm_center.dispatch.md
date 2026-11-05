@@ -1,6 +1,6 @@
 # parrot.services.comm_center.dispatch
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/services/comm_center/dispatch.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/services/comm_center/dispatch.py)
 
 Fan-out, status state machine, aggregation and retry (spec §3 Module 6).
 
@@ -22,15 +22,15 @@ installed.
 
 ## Alias `NotificationBatchRecipient`
 
-Re-exported from [`parrot.handlers.models.NotificationBatchRecipient`](ref:parrot.handlers.models).
+Re-exported from [`parrot.handlers.models.NotificationBatchRecipient`](API-Reference-parrot.handlers.models).
 
 ## Alias `PARROT_SCHEMA`
 
-Re-exported from [`parrot.conf.PARROT_SCHEMA`](ref:parrot.conf).
+Re-exported from [`parrot.conf.PARROT_SCHEMA`](API-Reference-parrot.conf).
 
 ## Alias `RecipientIn`
 
-Re-exported from [`parrot.services.comm_center.models.RecipientIn`](ref:parrot.services.comm_center.models).
+Re-exported from [`parrot.services.comm_center.models.RecipientIn`](API-Reference-parrot.services.comm_center.models).
 
 ## Function `aggregate_batch_status`
 
@@ -50,11 +50,11 @@ Returns: `dict` — ``{"batch_id", "total", "by_status", "rows"}`` — ``rows`` 
 
 ## Alias `build_wire_payload`
 
-Re-exported from [`parrot.services.comm_center.render.build_wire_payload`](ref:parrot.services.comm_center.render).
+Re-exported from [`parrot.services.comm_center.render.build_wire_payload`](API-Reference-parrot.services.comm_center.render).
 
 ## Alias `default_dsn`
 
-Re-exported from [`parrot.conf.default_dsn`](ref:parrot.conf).
+Re-exported from [`parrot.conf.default_dsn`](API-Reference-parrot.conf).
 
 ## Function `fan_out`
 

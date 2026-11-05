@@ -1,12 +1,12 @@
 # parrot.knowledge.ontology.refresh
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/refresh.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/ontology/refresh.py)
 
 CRON-triggered refresh pipeline for ontology graph delta sync.
 
 ## Alias `ArangoOntologyGraphStore`
 
-Re-exported from [`parrot.knowledge.ontology.graph_store.ArangoOntologyGraphStore`](ref:parrot.knowledge.ontology.graph_store).
+Re-exported from [`parrot.knowledge.ontology.graph_store.ArangoOntologyGraphStore`](API-Reference-parrot.knowledge.ontology.graph_store).
 
 ## Class `DiffResult`
 
@@ -22,11 +22,11 @@ Fields:
 
 ## Alias `DiscoveryStats`
 
-Re-exported from [`parrot.knowledge.ontology.discovery.DiscoveryStats`](ref:parrot.knowledge.ontology.discovery).
+Re-exported from [`parrot.knowledge.ontology.discovery.DiscoveryStats`](API-Reference-parrot.knowledge.ontology.discovery).
 
 ## Alias `OntologyCache`
 
-Re-exported from [`parrot.knowledge.ontology.cache.OntologyCache`](ref:parrot.knowledge.ontology.cache).
+Re-exported from [`parrot.knowledge.ontology.cache.OntologyCache`](API-Reference-parrot.knowledge.ontology.cache).
 
 ## Class `OntologyRefreshPipeline`
 
@@ -74,14 +74,14 @@ Fields:
 
 ## Alias `RelationDiscovery`
 
-Re-exported from [`parrot.knowledge.ontology.discovery.RelationDiscovery`](ref:parrot.knowledge.ontology.discovery).
+Re-exported from [`parrot.knowledge.ontology.discovery.RelationDiscovery`](API-Reference-parrot.knowledge.ontology.discovery).
 
 ## Alias `TenantOntologyManager`
 
-Re-exported from [`parrot.knowledge.ontology.tenant.TenantOntologyManager`](ref:parrot.knowledge.ontology.tenant).
+Re-exported from [`parrot.knowledge.ontology.tenant.TenantOntologyManager`](API-Reference-parrot.knowledge.ontology.tenant).
 
 ## Alias `UpsertResult`
 
-Re-exported from [`parrot.knowledge.ontology.graph_store.UpsertResult`](ref:parrot.knowledge.ontology.graph_store).
+Re-exported from [`parrot.knowledge.ontology.graph_store.UpsertResult`](API-Reference-parrot.knowledge.ontology.graph_store).
 
 ## Attribute `logger`

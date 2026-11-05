@@ -1,6 +1,6 @@
 # parrot_tools.scraping.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/scraping/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/scraping/toolkit.py)
 
 WebScrapingToolkit — AbstractToolkit-based entry point for scraping.
 
@@ -9,15 +9,15 @@ for agents and chatbots via ``AbstractToolkit``.
 
 ## Alias `AbstractDriver`
 
-Re-exported from [`parrot_tools.scraping.drivers.abstract.AbstractDriver`](ref:parrot_tools.scraping.drivers.abstract).
+Re-exported from [`parrot_tools.scraping.drivers.abstract.AbstractDriver`](API-Reference-parrot_tools.scraping.drivers.abstract).
 
 ## Alias `DriverConfig`
 
-Re-exported from [`parrot_tools.scraping.toolkit_models.DriverConfig`](ref:parrot_tools.scraping.toolkit_models).
+Re-exported from [`parrot_tools.scraping.toolkit_models.DriverConfig`](API-Reference-parrot_tools.scraping.toolkit_models).
 
 ## Alias `DriverRegistry`
 
-Re-exported from [`parrot_tools.scraping.driver_context.DriverRegistry`](ref:parrot_tools.scraping.driver_context).
+Re-exported from [`parrot_tools.scraping.driver_context.DriverRegistry`](API-Reference-parrot_tools.scraping.driver_context).
 
 ## Class `ExtractionScore`
 
@@ -45,37 +45,37 @@ Returns: `str`
 
 ## Alias `PageSnapshot`
 
-Re-exported from [`parrot_tools.scraping.page_snapshot.PageSnapshot`](ref:parrot_tools.scraping.page_snapshot).
+Re-exported from [`parrot_tools.scraping.page_snapshot.PageSnapshot`](API-Reference-parrot_tools.scraping.page_snapshot).
 
 ## Alias `PathConfinementError`
 
-Re-exported from [`parrot_tools.scraping.confine.PathConfinementError`](ref:parrot_tools.scraping.confine).
+Re-exported from [`parrot_tools.scraping.confine.PathConfinementError`](API-Reference-parrot_tools.scraping.confine).
 
 ## Alias `PlanGenerator`
 
-Re-exported from [`parrot_tools.scraping.plan_generator.PlanGenerator`](ref:parrot_tools.scraping.plan_generator).
+Re-exported from [`parrot_tools.scraping.plan_generator.PlanGenerator`](API-Reference-parrot_tools.scraping.plan_generator).
 
 ## Alias `PlanRegistry`
 
-Re-exported from [`parrot_tools.scraping.registry.PlanRegistry`](ref:parrot_tools.scraping.registry).
+Re-exported from [`parrot_tools.scraping.registry.PlanRegistry`](API-Reference-parrot_tools.scraping.registry).
 
 ## Alias `PlanSaveResult`
 
-Re-exported from [`parrot_tools.scraping.toolkit_models.PlanSaveResult`](ref:parrot_tools.scraping.toolkit_models).
+Re-exported from [`parrot_tools.scraping.toolkit_models.PlanSaveResult`](API-Reference-parrot_tools.scraping.toolkit_models).
 
 ## Alias `PlanSummary`
 
-Re-exported from [`parrot_tools.scraping.toolkit_models.PlanSummary`](ref:parrot_tools.scraping.toolkit_models).
+Re-exported from [`parrot_tools.scraping.toolkit_models.PlanSummary`](API-Reference-parrot_tools.scraping.toolkit_models).
 
 ## Attribute `REFINEMENT_TRIGGER_SCORE`
 
 ## Alias `ScrapingPlan`
 
-Re-exported from [`parrot_tools.scraping.plan.ScrapingPlan`](ref:parrot_tools.scraping.plan).
+Re-exported from [`parrot_tools.scraping.plan.ScrapingPlan`](API-Reference-parrot_tools.scraping.plan).
 
 ## Alias `ScrapingResult`
 
-Re-exported from [`parrot_tools.scraping.models.ScrapingResult`](ref:parrot_tools.scraping.models).
+Re-exported from [`parrot_tools.scraping.models.ScrapingResult`](API-Reference-parrot_tools.scraping.models).
 
 ## Class `WebScrapingToolkit`
 
@@ -278,30 +278,30 @@ Raises:
 
 ## Alias `confine_to_files_root`
 
-Re-exported from [`parrot_tools.scraping.confine.confine_to_files_root`](ref:parrot_tools.scraping.confine).
+Re-exported from [`parrot_tools.scraping.confine.confine_to_files_root`](API-Reference-parrot_tools.scraping.confine).
 
 ## Alias `driver_context`
 
-Re-exported from [`parrot_tools.scraping.driver_context.driver_context`](ref:parrot_tools.scraping.driver_context).
+Re-exported from [`parrot_tools.scraping.driver_context.driver_context`](API-Reference-parrot_tools.scraping.driver_context).
 
 ## Alias `execute_plan_steps`
 
-Re-exported from [`parrot_tools.scraping.executor.execute_plan_steps`](ref:parrot_tools.scraping.executor).
+Re-exported from [`parrot_tools.scraping.executor.execute_plan_steps`](API-Reference-parrot_tools.scraping.executor).
 
 ## Alias `is_within`
 
-Re-exported from [`parrot_tools.scraping.plan_io.is_within`](ref:parrot_tools.scraping.plan_io).
+Re-exported from [`parrot_tools.scraping.plan_io.is_within`](API-Reference-parrot_tools.scraping.plan_io).
 
 ## Alias `load_plan_from_disk`
 
-Re-exported from [`parrot_tools.scraping.plan_io.load_plan_from_disk`](ref:parrot_tools.scraping.plan_io).
+Re-exported from [`parrot_tools.scraping.plan_io.load_plan_from_disk`](API-Reference-parrot_tools.scraping.plan_io).
 
 ## Attribute `logger`
 
 ## Alias `save_plan_to_disk`
 
-Re-exported from [`parrot_tools.scraping.plan_io.save_plan_to_disk`](ref:parrot_tools.scraping.plan_io).
+Re-exported from [`parrot_tools.scraping.plan_io.save_plan_to_disk`](API-Reference-parrot_tools.scraping.plan_io).
 
 ## Alias `snapshot_from_driver`
 
-Re-exported from [`parrot_tools.scraping.page_snapshot.snapshot_from_driver`](ref:parrot_tools.scraping.page_snapshot).
+Re-exported from [`parrot_tools.scraping.page_snapshot.snapshot_from_driver`](API-Reference-parrot_tools.scraping.page_snapshot).

@@ -1,6 +1,6 @@
 # parrot.knowledge.retrieval.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/retrieval/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/retrieval/models.py)
 
 Node identity primitives for the GraphIndex Retrieval Layer.
 
@@ -53,11 +53,11 @@ Fields:
 
 ## Alias `DigestScope`
 
-Re-exported from [`parrot.knowledge.retrieval.digest.DigestScope`](ref:parrot.knowledge.retrieval.digest).
+Re-exported from [`parrot.knowledge.retrieval.digest.DigestScope`](API-Reference-parrot.knowledge.retrieval.digest).
 
 ## Alias `EdgeKind`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.EdgeKind`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.EdgeKind`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Class `EdgeRef`
 
@@ -119,7 +119,7 @@ Attributes:
 
 ## Alias `NodeKind`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.NodeKind`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.NodeKind`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Class `NodeRef`
 

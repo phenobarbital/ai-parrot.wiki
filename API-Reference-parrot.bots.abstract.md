@@ -1,12 +1,12 @@
 # parrot.bots.abstract
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/abstract.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/abstract.py)
 
 Abstract Bot interface.
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.AIMessage`](ref:parrot.models).
+Re-exported from [`parrot.models.AIMessage`](API-Reference-parrot.models).
 
 ## Class `AbstractBot`
 
@@ -1074,340 +1074,340 @@ Clean up agent resources including KB connections.
 
 ## Alias `AbstractClient`
 
-Re-exported from [`parrot.clients.base.AbstractClient`](ref:parrot.clients.base).
+Re-exported from [`parrot.clients.base.AbstractClient`](API-Reference-parrot.clients.base).
 
 ## Alias `AbstractKnowledgeBase`
 
-Re-exported from [`parrot.stores.kb.AbstractKnowledgeBase`](ref:parrot.stores.kb).
+Re-exported from [`parrot.stores.kb.AbstractKnowledgeBase`](API-Reference-parrot.stores.kb).
 
 ## Alias `AbstractReranker`
 
-Re-exported from [`parrot.rerankers.abstract.AbstractReranker`](ref:parrot.rerankers.abstract).
+Re-exported from [`parrot.rerankers.abstract.AbstractReranker`](API-Reference-parrot.rerankers.abstract).
 
 ## Alias `AbstractStore`
 
-Re-exported from [`parrot.stores.AbstractStore`](ref:parrot.stores).
+Re-exported from [`parrot.stores.AbstractStore`](API-Reference-parrot.stores).
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.AbstractTool`](ref:parrot.tools).
+Re-exported from [`parrot.tools.AbstractTool`](API-Reference-parrot.tools).
 
 ## Alias `AgentConfiguredEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.AgentConfiguredEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.AgentConfiguredEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `AgentInitializedEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.AgentInitializedEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.AgentInitializedEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `AgentStatus`
 
-Re-exported from [`parrot.models.status.AgentStatus`](ref:parrot.models.status).
+Re-exported from [`parrot.models.status.AgentStatus`](API-Reference-parrot.models.status).
 
 ## Alias `AgentStatusChangedEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.AgentStatusChangedEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.AgentStatusChangedEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `BASIC_SYSTEM_PROMPT`
 
-Re-exported from [`parrot.bots.prompts.BASIC_SYSTEM_PROMPT`](ref:parrot.bots.prompts).
+Re-exported from [`parrot.bots.prompts.BASIC_SYSTEM_PROMPT`](API-Reference-parrot.bots.prompts).
 
 ## Alias `BudgetExhausted`
 
-Re-exported from [`parrot.core.exceptions.BudgetExhausted`](ref:parrot.core.exceptions).
+Re-exported from [`parrot.core.exceptions.BudgetExhausted`](API-Reference-parrot.core.exceptions).
 
 ## Alias `CompactionCommit`
 
-Re-exported from [`parrot.memory.compaction.models.CompactionCommit`](ref:parrot.memory.compaction.models).
+Re-exported from [`parrot.memory.compaction.models.CompactionCommit`](API-Reference-parrot.memory.compaction.models).
 
 ## Alias `CompactionResult`
 
-Re-exported from [`parrot.memory.compaction.models.CompactionResult`](ref:parrot.memory.compaction.models).
+Re-exported from [`parrot.memory.compaction.models.CompactionResult`](API-Reference-parrot.memory.compaction.models).
 
 ## Alias `ConfigError`
 
-Re-exported from [`parrot.exceptions.ConfigError`](ref:parrot.exceptions).
+Re-exported from [`parrot.exceptions.ConfigError`](API-Reference-parrot.exceptions).
 
 ## Alias `ContextBudget`
 
-Re-exported from [`parrot.memory.compaction.models.ContextBudget`](ref:parrot.memory.compaction.models).
+Re-exported from [`parrot.memory.compaction.models.ContextBudget`](API-Reference-parrot.memory.compaction.models).
 
 ## Alias `ConversationHistory`
 
-Re-exported from [`parrot.memory.ConversationHistory`](ref:parrot.memory).
+Re-exported from [`parrot.memory.ConversationHistory`](API-Reference-parrot.memory).
 
 ## Alias `ConversationMemory`
 
-Re-exported from [`parrot.memory.ConversationMemory`](ref:parrot.memory).
+Re-exported from [`parrot.memory.ConversationMemory`](API-Reference-parrot.memory).
 
 ## Alias `ConversationTurn`
 
-Re-exported from [`parrot.memory.ConversationTurn`](ref:parrot.memory).
+Re-exported from [`parrot.memory.ConversationTurn`](API-Reference-parrot.memory).
 
 ## Alias `DBInterface`
 
-Re-exported from [`parrot.interfaces.database.DBInterface`](ref:parrot.interfaces.database).
+Re-exported from [`parrot.interfaces.database.DBInterface`](API-Reference-parrot.interfaces.database).
 
 ## Alias `DEFAULT_BACKHISTORY`
 
-Re-exported from [`parrot.bots.prompts.DEFAULT_BACKHISTORY`](ref:parrot.bots.prompts).
+Re-exported from [`parrot.bots.prompts.DEFAULT_BACKHISTORY`](API-Reference-parrot.bots.prompts).
 
 ## Alias `DEFAULT_CAPABILITIES`
 
-Re-exported from [`parrot.bots.prompts.DEFAULT_CAPABILITIES`](ref:parrot.bots.prompts).
+Re-exported from [`parrot.bots.prompts.DEFAULT_CAPABILITIES`](API-Reference-parrot.bots.prompts).
 
 ## Alias `DEFAULT_GOAL`
 
-Re-exported from [`parrot.bots.prompts.DEFAULT_GOAL`](ref:parrot.bots.prompts).
+Re-exported from [`parrot.bots.prompts.DEFAULT_GOAL`](API-Reference-parrot.bots.prompts).
 
 ## Alias `DEFAULT_RATIONALE`
 
-Re-exported from [`parrot.bots.prompts.DEFAULT_RATIONALE`](ref:parrot.bots.prompts).
+Re-exported from [`parrot.bots.prompts.DEFAULT_RATIONALE`](API-Reference-parrot.bots.prompts).
 
 ## Alias `DEFAULT_ROLE`
 
-Re-exported from [`parrot.bots.prompts.DEFAULT_ROLE`](ref:parrot.bots.prompts).
+Re-exported from [`parrot.bots.prompts.DEFAULT_ROLE`](API-Reference-parrot.bots.prompts).
 
 ## Alias `EMBEDDING_DEFAULT_MODEL`
 
-Re-exported from [`parrot.conf.EMBEDDING_DEFAULT_MODEL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.EMBEDDING_DEFAULT_MODEL`](API-Reference-parrot.conf).
 
 ## Alias `EventEmitterMixin`
 
-Re-exported from [`parrot.core.events.lifecycle.EventEmitterMixin`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.EventEmitterMixin`](API-Reference-parrot.core.events.lifecycle).
 
 ## Alias `FALLBACK_WINDOW`
 
-Re-exported from [`parrot.memory.compaction.models.FALLBACK_WINDOW`](ref:parrot.memory.compaction.models).
+Re-exported from [`parrot.memory.compaction.models.FALLBACK_WINDOW`](API-Reference-parrot.memory.compaction.models).
 
 ## Alias `FileConversationMemory`
 
-Re-exported from [`parrot.memory.FileConversationMemory`](ref:parrot.memory).
+Re-exported from [`parrot.memory.FileConversationMemory`](API-Reference-parrot.memory).
 
 ## Alias `Guardrail`
 
-Re-exported from [`parrot.bots.guardrails.base.Guardrail`](ref:parrot.bots.guardrails.base).
+Re-exported from [`parrot.bots.guardrails.base.Guardrail`](API-Reference-parrot.bots.guardrails.base).
 
 ## Alias `GuardrailActionEvent`
 
-Re-exported from [`parrot.bots.guardrails.events.GuardrailActionEvent`](ref:parrot.bots.guardrails.events).
+Re-exported from [`parrot.bots.guardrails.events.GuardrailActionEvent`](API-Reference-parrot.bots.guardrails.events).
 
 ## Alias `GuardrailContext`
 
-Re-exported from [`parrot.bots.guardrails.base.GuardrailContext`](ref:parrot.bots.guardrails.base).
+Re-exported from [`parrot.bots.guardrails.base.GuardrailContext`](API-Reference-parrot.bots.guardrails.base).
 
 ## Alias `GuardrailPipeline`
 
-Re-exported from [`parrot.bots.guardrails.pipeline.GuardrailPipeline`](ref:parrot.bots.guardrails.pipeline).
+Re-exported from [`parrot.bots.guardrails.pipeline.GuardrailPipeline`](API-Reference-parrot.bots.guardrails.pipeline).
 
 ## Alias `GuardrailStage`
 
-Re-exported from [`parrot.bots.guardrails.base.GuardrailStage`](ref:parrot.bots.guardrails.base).
+Re-exported from [`parrot.bots.guardrails.base.GuardrailStage`](API-Reference-parrot.bots.guardrails.base).
 
 ## Alias `GuardrailTelemetryEntry`
 
-Re-exported from [`parrot.bots.guardrails.pipeline.GuardrailTelemetryEntry`](ref:parrot.bots.guardrails.pipeline).
+Re-exported from [`parrot.bots.guardrails.pipeline.GuardrailTelemetryEntry`](API-Reference-parrot.bots.guardrails.pipeline).
 
 ## Alias `HistoryMessage`
 
-Re-exported from [`parrot.memory.HistoryMessage`](ref:parrot.memory).
+Re-exported from [`parrot.memory.HistoryMessage`](API-Reference-parrot.memory).
 
 ## Alias `InMemoryConversation`
 
-Re-exported from [`parrot.memory.InMemoryConversation`](ref:parrot.memory).
+Re-exported from [`parrot.memory.InMemoryConversation`](API-Reference-parrot.memory).
 
 ## Alias `KBSelector`
 
-Re-exported from [`parrot.bots.kb.KBSelector`](ref:parrot.bots.kb).
+Re-exported from [`parrot.bots.kb.KBSelector`](API-Reference-parrot.bots.kb).
 
 ## Alias `KB_DEFAULT_MODEL`
 
-Re-exported from [`parrot.conf.KB_DEFAULT_MODEL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.KB_DEFAULT_MODEL`](API-Reference-parrot.conf).
 
 ## Alias `LLMConfig`
 
-Re-exported from [`parrot.clients.models.LLMConfig`](ref:parrot.clients.models).
+Re-exported from [`parrot.clients.models.LLMConfig`](API-Reference-parrot.clients.models).
 
 ## Alias `LLM_PRESETS`
 
-Re-exported from [`parrot.clients.base.LLM_PRESETS`](ref:parrot.clients.base).
+Re-exported from [`parrot.clients.base.LLM_PRESETS`](API-Reference-parrot.clients.base).
 
 ## Alias `LegacyPipelineGuardrail`
 
-Re-exported from [`parrot.bots.guardrails.builtin.legacy_pipeline.LegacyPipelineGuardrail`](ref:parrot.bots.guardrails.builtin.legacy_pipeline).
+Re-exported from [`parrot.bots.guardrails.builtin.legacy_pipeline.LegacyPipelineGuardrail`](API-Reference-parrot.bots.guardrails.builtin.legacy_pipeline).
 
 ## Alias `LocalKBMixin`
 
-Re-exported from [`parrot.bots.stores.LocalKBMixin`](ref:parrot.bots.stores).
+Re-exported from [`parrot.bots.stores.LocalKBMixin`](API-Reference-parrot.bots.stores).
 
 ## Alias `MCPEnabledMixin`
 
-Re-exported from [`parrot.mcp.MCPEnabledMixin`](ref:parrot.mcp).
+Re-exported from [`parrot.mcp.MCPEnabledMixin`](API-Reference-parrot.mcp).
 
 ## Alias `MessageAddedEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.MessageAddedEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.MessageAddedEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `MultiSearch`
 
-Re-exported from [`parrot.models.MultiSearch`](ref:parrot.models).
+Re-exported from [`parrot.models.MultiSearch`](API-Reference-parrot.models).
 
 ## Alias `OutputFormatter`
 
-Re-exported from [`parrot.outputs.OutputFormatter`](ref:parrot.outputs).
+Re-exported from [`parrot.outputs.OutputFormatter`](API-Reference-parrot.outputs).
 
 ## Alias `OutputMode`
 
-Re-exported from [`parrot.models.outputs.OutputMode`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
 ## Alias `PipelineOutcome`
 
-Re-exported from [`parrot.bots.guardrails.pipeline.PipelineOutcome`](ref:parrot.bots.guardrails.pipeline).
+Re-exported from [`parrot.bots.guardrails.pipeline.PipelineOutcome`](API-Reference-parrot.bots.guardrails.pipeline).
 
 ## Alias `PromptBuilder`
 
-Re-exported from [`parrot.bots.prompts.builder.PromptBuilder`](ref:parrot.bots.prompts.builder).
+Re-exported from [`parrot.bots.prompts.builder.PromptBuilder`](API-Reference-parrot.bots.prompts.builder).
 
 ## Alias `PromptInjectionException`
 
-Re-exported from [`parrot.security.PromptInjectionException`](ref:parrot.security).
+Re-exported from [`parrot.security.PromptInjectionException`](API-Reference-parrot.security).
 
 ## Alias `PromptPipeline`
 
-Re-exported from [`parrot.bots.middleware.PromptPipeline`](ref:parrot.bots.middleware).
+Re-exported from [`parrot.bots.middleware.PromptPipeline`](API-Reference-parrot.bots.middleware).
 
 ## Alias `READ_OMITTED_CONTENT_DESCRIPTION`
 
-Re-exported from [`parrot.memory.compaction.recover.READ_OMITTED_CONTENT_DESCRIPTION`](ref:parrot.memory.compaction.recover).
+Re-exported from [`parrot.memory.compaction.recover.READ_OMITTED_CONTENT_DESCRIPTION`](API-Reference-parrot.memory.compaction.recover).
 
 ## Alias `READ_OMITTED_CONTENT_NAME`
 
-Re-exported from [`parrot.memory.compaction.recover.READ_OMITTED_CONTENT_NAME`](ref:parrot.memory.compaction.recover).
+Re-exported from [`parrot.memory.compaction.recover.READ_OMITTED_CONTENT_NAME`](API-Reference-parrot.memory.compaction.recover).
 
 ## Alias `READ_OMITTED_CONTENT_SCHEMA`
 
-Re-exported from [`parrot.memory.compaction.recover.READ_OMITTED_CONTENT_SCHEMA`](ref:parrot.memory.compaction.recover).
+Re-exported from [`parrot.memory.compaction.recover.READ_OMITTED_CONTENT_SCHEMA`](API-Reference-parrot.memory.compaction.recover).
 
 ## Alias `RedisConversation`
 
-Re-exported from [`parrot.memory.RedisConversation`](ref:parrot.memory).
+Re-exported from [`parrot.memory.RedisConversation`](API-Reference-parrot.memory).
 
 ## Alias `RequestContext`
 
-Re-exported from [`parrot.utils.helpers.RequestContext`](ref:parrot.utils.helpers).
+Re-exported from [`parrot.utils.helpers.RequestContext`](API-Reference-parrot.utils.helpers).
 
 ## Alias `SecurityEventLogger`
 
-Re-exported from [`parrot.security.SecurityEventLogger`](ref:parrot.security).
+Re-exported from [`parrot.security.SecurityEventLogger`](API-Reference-parrot.security).
 
 ## Alias `SourceDocument`
 
-Re-exported from [`parrot.models.SourceDocument`](ref:parrot.models).
+Re-exported from [`parrot.models.SourceDocument`](API-Reference-parrot.models).
 
 ## Alias `Stage2CompactionNeededEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.Stage2CompactionNeededEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.Stage2CompactionNeededEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `StoreConfig`
 
-Re-exported from [`parrot.models.stores.StoreConfig`](ref:parrot.models.stores).
+Re-exported from [`parrot.models.stores.StoreConfig`](API-Reference-parrot.models.stores).
 
 ## Alias `StoreRouter`
 
-Re-exported from [`parrot.registry.routing.StoreRouter`](ref:parrot.registry.routing).
+Re-exported from [`parrot.registry.routing.StoreRouter`](API-Reference-parrot.registry.routing).
 
 ## Alias `StoreRouterConfig`
 
-Re-exported from [`parrot.registry.routing.StoreRouterConfig`](ref:parrot.registry.routing).
+Re-exported from [`parrot.registry.routing.StoreRouterConfig`](API-Reference-parrot.registry.routing).
 
 ## Alias `StreamingGuardrail`
 
-Re-exported from [`parrot.bots.guardrails.streaming.StreamingGuardrail`](ref:parrot.bots.guardrails.streaming).
+Re-exported from [`parrot.bots.guardrails.streaming.StreamingGuardrail`](API-Reference-parrot.bots.guardrails.streaming).
 
 ## Alias `StructuredOutputConfig`
 
-Re-exported from [`parrot.models.StructuredOutputConfig`](ref:parrot.models).
+Re-exported from [`parrot.models.StructuredOutputConfig`](API-Reference-parrot.models).
 
 ## Alias `SuggestionEngine`
 
-Re-exported from [`parrot.bots.suggestions.SuggestionEngine`](ref:parrot.bots.suggestions).
+Re-exported from [`parrot.bots.suggestions.SuggestionEngine`](API-Reference-parrot.bots.suggestions).
 
 ## Alias `SuggestionProvider`
 
-Re-exported from [`parrot.bots.suggestions.SuggestionProvider`](ref:parrot.bots.suggestions).
+Re-exported from [`parrot.bots.suggestions.SuggestionProvider`](API-Reference-parrot.bots.suggestions).
 
 ## Alias `ToolDefinition`
 
-Re-exported from [`parrot.tools.manager.ToolDefinition`](ref:parrot.tools.manager).
+Re-exported from [`parrot.tools.manager.ToolDefinition`](API-Reference-parrot.tools.manager).
 
 ## Alias `ToolInterface`
 
-Re-exported from [`parrot.interfaces.ToolInterface`](ref:parrot.interfaces).
+Re-exported from [`parrot.interfaces.ToolInterface`](API-Reference-parrot.interfaces).
 
 ## Alias `ToolInvocation`
 
-Re-exported from [`parrot.memory.compaction.models.ToolInvocation`](ref:parrot.memory.compaction.models).
+Re-exported from [`parrot.memory.compaction.models.ToolInvocation`](API-Reference-parrot.memory.compaction.models).
 
 ## Alias `ToolManager`
 
-Re-exported from [`parrot.tools.manager.ToolManager`](ref:parrot.tools.manager).
+Re-exported from [`parrot.tools.manager.ToolManager`](API-Reference-parrot.tools.manager).
 
 ## Alias `ToolManagerReadyEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.ToolManagerReadyEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.ToolManagerReadyEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `TraceContext`
 
-Re-exported from [`parrot.core.events.lifecycle.TraceContext`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.TraceContext`](API-Reference-parrot.core.events.lifecycle).
 
 ## Alias `UserContext`
 
-Re-exported from [`parrot.auth.context.UserContext`](ref:parrot.auth.context).
+Re-exported from [`parrot.auth.context.UserContext`](API-Reference-parrot.auth.context).
 
 ## Alias `VectorInterface`
 
-Re-exported from [`parrot.interfaces.VectorInterface`](ref:parrot.interfaces).
+Re-exported from [`parrot.interfaces.VectorInterface`](API-Reference-parrot.interfaces).
 
 ## Alias `bind_read_omitted_content`
 
-Re-exported from [`parrot.memory.compaction.recover.bind_read_omitted_content`](ref:parrot.memory.compaction.recover).
+Re-exported from [`parrot.memory.compaction.recover.bind_read_omitted_content`](API-Reference-parrot.memory.compaction.recover).
 
 ## Alias `build_default_budget`
 
-Re-exported from [`parrot.memory.compaction.budget.build_default_budget`](ref:parrot.memory.compaction.budget).
+Re-exported from [`parrot.memory.compaction.budget.build_default_budget`](API-Reference-parrot.memory.compaction.budget).
 
 ## Alias `build_pipelines_from_config`
 
-Re-exported from [`parrot.bots.guardrails.config.build_pipelines_from_config`](ref:parrot.bots.guardrails.config).
+Re-exported from [`parrot.bots.guardrails.config.build_pipelines_from_config`](API-Reference-parrot.bots.guardrails.config).
 
 ## Alias `compact_history`
 
-Re-exported from [`parrot.memory.compaction.compact.compact_history`](ref:parrot.memory.compaction.compact).
+Re-exported from [`parrot.memory.compaction.compact.compact_history`](API-Reference-parrot.memory.compaction.compact).
 
 ## Alias `compaction_disabled_by_env`
 
-Re-exported from [`parrot.memory.compaction.budget.compaction_disabled_by_env`](ref:parrot.memory.compaction.budget).
+Re-exported from [`parrot.memory.compaction.budget.compaction_disabled_by_env`](API-Reference-parrot.memory.compaction.budget).
 
 ## Alias `current_context`
 
-Re-exported from [`parrot.utils.helpers.current_context`](ref:parrot.utils.helpers).
+Re-exported from [`parrot.utils.helpers.current_context`](API-Reference-parrot.utils.helpers).
 
 ## Alias `dynamic_values`
 
-Re-exported from [`parrot.bots.dynamic_values.dynamic_values`](ref:parrot.bots.dynamic_values).
+Re-exported from [`parrot.bots.dynamic_values.dynamic_values`](API-Reference-parrot.bots.dynamic_values).
 
 ## Alias `get_default_counter`
 
-Re-exported from [`parrot.memory.compaction.tokens.get_default_counter`](ref:parrot.memory.compaction.tokens).
+Re-exported from [`parrot.memory.compaction.tokens.get_default_counter`](API-Reference-parrot.memory.compaction.tokens).
 
 ## Alias `get_model_recommendations`
 
-Re-exported from [`parrot.embeddings.get_model_recommendations`](ref:parrot.embeddings).
+Re-exported from [`parrot.embeddings.get_model_recommendations`](API-Reference-parrot.embeddings).
 
 ## Alias `render_history`
 
-Re-exported from [`parrot.memory.render_history`](ref:parrot.memory).
+Re-exported from [`parrot.memory.render_history`](API-Reference-parrot.memory).
 
 ## Alias `resolve_window`
 
-Re-exported from [`parrot.memory.compaction.budget.resolve_window`](ref:parrot.memory.compaction.budget).
+Re-exported from [`parrot.memory.compaction.budget.resolve_window`](API-Reference-parrot.memory.compaction.budget).

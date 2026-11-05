@@ -1,6 +1,6 @@
 # parrot.memory.unified.mixin
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/memory/unified/mixin.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/memory/unified/mixin.py)
 
 LongTermMemoryMixin — opt-in unified long-term memory for any bot/agent.
 
@@ -11,11 +11,11 @@ Wires UnifiedMemoryManager into the agent lifecycle:
 
 ## Alias `BrainStore`
 
-Re-exported from [`parrot.memory.dream.BrainStore`](ref:parrot.memory.dream).
+Re-exported from [`parrot.memory.dream.BrainStore`](API-Reference-parrot.memory.dream).
 
 ## Alias `DreamScheduler`
 
-Re-exported from [`parrot.memory.dream.DreamScheduler`](ref:parrot.memory.dream).
+Re-exported from [`parrot.memory.dream.DreamScheduler`](API-Reference-parrot.memory.dream).
 
 ## Class `LongTermMemoryMixin`
 
@@ -89,14 +89,14 @@ Returns: `str` — Formatted multi-section string ready for system prompt inject
 
 ## Alias `MemoryConfig`
 
-Re-exported from [`parrot.memory.unified.models.MemoryConfig`](ref:parrot.memory.unified.models).
+Re-exported from [`parrot.memory.unified.models.MemoryConfig`](API-Reference-parrot.memory.unified.models).
 
 ## Alias `MemoryNamespace`
 
-Re-exported from [`parrot.memory.episodic.models.MemoryNamespace`](ref:parrot.memory.episodic.models).
+Re-exported from [`parrot.memory.episodic.models.MemoryNamespace`](API-Reference-parrot.memory.episodic.models).
 
 ## Alias `UnifiedMemoryManager`
 
-Re-exported from [`parrot.memory.unified.manager.UnifiedMemoryManager`](ref:parrot.memory.unified.manager).
+Re-exported from [`parrot.memory.unified.manager.UnifiedMemoryManager`](API-Reference-parrot.memory.unified.manager).
 
 ## Attribute `logger`

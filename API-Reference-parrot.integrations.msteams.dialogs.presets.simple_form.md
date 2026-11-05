@@ -1,16 +1,16 @@
 # parrot.integrations.msteams.dialogs.presets.simple_form
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/dialogs/presets/simple_form.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msteams/dialogs/presets/simple_form.py)
 
 Simple Form Dialog - Single Adaptive Card with all fields.
 
 ## Alias `BaseFormDialog`
 
-Re-exported from [`parrot.integrations.msteams.dialogs.presets.base.BaseFormDialog`](ref:parrot.integrations.msteams.dialogs.presets.base).
+Re-exported from [`parrot.integrations.msteams.dialogs.presets.base.BaseFormDialog`](API-Reference-parrot.integrations.msteams.dialogs.presets.base).
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot.forms.FormSchema`](ref:parrot.forms).
+Re-exported from `parrot.forms.FormSchema`.
 
 ## Class `SimpleFormDialog`
 
@@ -59,4 +59,4 @@ Returns: `DialogTurnResult`
 
 ## Alias `StyleSchema`
 
-Re-exported from [`parrot.forms.StyleSchema`](ref:parrot.forms).
+Re-exported from `parrot.forms.StyleSchema`.

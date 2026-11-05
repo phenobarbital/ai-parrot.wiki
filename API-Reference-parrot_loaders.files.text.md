@@ -1,10 +1,10 @@
 # parrot_loaders.files.text
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-loaders/src/parrot_loaders/files/text.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-loaders/src/parrot_loaders/files/text.py)
 
 ## Alias `FilePlugin`
 
-Re-exported from [`parrot_loaders.files.abstract.FilePlugin`](ref:parrot_loaders.files.abstract).
+Re-exported from [`parrot_loaders.files.abstract.FilePlugin`](API-Reference-parrot_loaders.files.abstract).
 
 ## Class `TextFile`
 

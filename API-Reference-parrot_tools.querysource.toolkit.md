@@ -1,6 +1,6 @@
 # parrot_tools.querysource.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/querysource/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/querysource/toolkit.py)
 
 QuerysourceToolkit — tenant-scoped QuerySource tools for agents (spec FEAT-558 §3 M5/M6).
 
@@ -10,55 +10,55 @@ qs_build_linked_surface, qs_build_linked_dashboard, qs_list_components, qs_valid
 
 ## Alias `ComponentDoc`
 
-Re-exported from [`parrot_tools.querysource.models.ComponentDoc`](ref:parrot_tools.querysource.models).
+Re-exported from [`parrot_tools.querysource.models.ComponentDoc`](API-Reference-parrot_tools.querysource.models).
 
 ## Alias `DIALECT_REFERENCE`
 
-Re-exported from [`parrot_tools.querysource.dialect.DIALECT_REFERENCE`](ref:parrot_tools.querysource.dialect).
+Re-exported from [`parrot_tools.querysource.dialect.DIALECT_REFERENCE`](API-Reference-parrot_tools.querysource.dialect).
 
 ## Alias `DashboardSource`
 
-Re-exported from [`parrot_tools.querysource.models.DashboardSource`](ref:parrot_tools.querysource.models).
+Re-exported from [`parrot_tools.querysource.models.DashboardSource`](API-Reference-parrot_tools.querysource.models).
 
 ## Alias `DashboardWidget`
 
-Re-exported from [`parrot_tools.querysource.models.DashboardWidget`](ref:parrot_tools.querysource.models).
+Re-exported from [`parrot_tools.querysource.models.DashboardWidget`](API-Reference-parrot_tools.querysource.models).
 
 ## Alias `DialectReference`
 
-Re-exported from [`parrot_tools.querysource.models.DialectReference`](ref:parrot_tools.querysource.models).
+Re-exported from [`parrot_tools.querysource.models.DialectReference`](API-Reference-parrot_tools.querysource.models).
 
 ## Alias `ExecutionResult`
 
-Re-exported from [`parrot_tools.querysource.models.ExecutionResult`](ref:parrot_tools.querysource.models).
+Re-exported from [`parrot_tools.querysource.models.ExecutionResult`](API-Reference-parrot_tools.querysource.models).
 
 ## Alias `FilterValue`
 
-Re-exported from [`parrot_tools.querysource.models.FilterValue`](ref:parrot_tools.querysource.models).
+Re-exported from [`parrot_tools.querysource.models.FilterValue`](API-Reference-parrot_tools.querysource.models).
 
 ## Alias `InvalidConditionsError`
 
-Re-exported from [`parrot_tools.querysource.errors.InvalidConditionsError`](ref:parrot_tools.querysource.errors).
+Re-exported from [`parrot_tools.querysource.errors.InvalidConditionsError`](API-Reference-parrot_tools.querysource.errors).
 
 ## Alias `MultiQueryResult`
 
-Re-exported from [`parrot_tools.querysource.models.MultiQueryResult`](ref:parrot_tools.querysource.models).
+Re-exported from [`parrot_tools.querysource.models.MultiQueryResult`](API-Reference-parrot_tools.querysource.models).
 
 ## Alias `NormalizedPipeline`
 
-Re-exported from [`parrot_tools.querysource.catalog.NormalizedPipeline`](ref:parrot_tools.querysource.catalog).
+Re-exported from [`parrot_tools.querysource.catalog.NormalizedPipeline`](API-Reference-parrot_tools.querysource.catalog).
 
 ## Alias `PipelineIssue`
 
-Re-exported from [`parrot_tools.querysource.models.PipelineIssue`](ref:parrot_tools.querysource.models).
+Re-exported from [`parrot_tools.querysource.models.PipelineIssue`](API-Reference-parrot_tools.querysource.models).
 
 ## Alias `PipelineValidation`
 
-Re-exported from [`parrot_tools.querysource.models.PipelineValidation`](ref:parrot_tools.querysource.models).
+Re-exported from [`parrot_tools.querysource.models.PipelineValidation`](API-Reference-parrot_tools.querysource.models).
 
 ## Alias `PlaceholderInfo`
 
-Re-exported from [`parrot_tools.querysource.models.PlaceholderInfo`](ref:parrot_tools.querysource.models).
+Re-exported from [`parrot_tools.querysource.models.PlaceholderInfo`](API-Reference-parrot_tools.querysource.models).
 
 ## Class `QuerysourceToolkit`
 
@@ -302,84 +302,84 @@ Returns: `SavedSlug`
 
 ## Alias `QuerysourceToolkitConfig`
 
-Re-exported from [`parrot_tools.querysource.config.QuerysourceToolkitConfig`](ref:parrot_tools.querysource.config).
+Re-exported from [`parrot_tools.querysource.config.QuerysourceToolkitConfig`](API-Reference-parrot_tools.querysource.config).
 
 ## Alias `QuerysourceToolkitError`
 
-Re-exported from [`parrot_tools.querysource.errors.QuerysourceToolkitError`](ref:parrot_tools.querysource.errors).
+Re-exported from [`parrot_tools.querysource.errors.QuerysourceToolkitError`](API-Reference-parrot_tools.querysource.errors).
 
 ## Alias `RawSqlForbiddenError`
 
-Re-exported from [`parrot_tools.querysource.errors.RawSqlForbiddenError`](ref:parrot_tools.querysource.errors).
+Re-exported from [`parrot_tools.querysource.errors.RawSqlForbiddenError`](API-Reference-parrot_tools.querysource.errors).
 
 ## Alias `SavedSlug`
 
-Re-exported from [`parrot_tools.querysource.models.SavedSlug`](ref:parrot_tools.querysource.models).
+Re-exported from [`parrot_tools.querysource.models.SavedSlug`](API-Reference-parrot_tools.querysource.models).
 
 ## Alias `SlugCatalog`
 
-Re-exported from [`parrot_tools.querysource.catalog.SlugCatalog`](ref:parrot_tools.querysource.catalog).
+Re-exported from [`parrot_tools.querysource.catalog.SlugCatalog`](API-Reference-parrot_tools.querysource.catalog).
 
 ## Alias `SlugDetail`
 
-Re-exported from [`parrot_tools.querysource.models.SlugDetail`](ref:parrot_tools.querysource.models).
+Re-exported from [`parrot_tools.querysource.models.SlugDetail`](API-Reference-parrot_tools.querysource.models).
 
 ## Alias `SlugNotFoundError`
 
-Re-exported from [`parrot_tools.querysource.errors.SlugNotFoundError`](ref:parrot_tools.querysource.errors).
+Re-exported from [`parrot_tools.querysource.errors.SlugNotFoundError`](API-Reference-parrot_tools.querysource.errors).
 
 ## Alias `SlugRecord`
 
-Re-exported from [`parrot_tools.querysource.catalog.SlugRecord`](ref:parrot_tools.querysource.catalog).
+Re-exported from [`parrot_tools.querysource.catalog.SlugRecord`](API-Reference-parrot_tools.querysource.catalog).
 
 ## Alias `SlugSummary`
 
-Re-exported from [`parrot_tools.querysource.models.SlugSummary`](ref:parrot_tools.querysource.models).
+Re-exported from [`parrot_tools.querysource.models.SlugSummary`](API-Reference-parrot_tools.querysource.models).
 
 ## Alias `TenantDeniedError`
 
-Re-exported from [`parrot_tools.querysource.errors.TenantDeniedError`](ref:parrot_tools.querysource.errors).
+Re-exported from [`parrot_tools.querysource.errors.TenantDeniedError`](API-Reference-parrot_tools.querysource.errors).
 
 ## Alias `TenantGuard`
 
-Re-exported from [`parrot_tools.querysource.catalog.TenantGuard`](ref:parrot_tools.querysource.catalog).
+Re-exported from [`parrot_tools.querysource.catalog.TenantGuard`](API-Reference-parrot_tools.querysource.catalog).
 
 ## Alias `WriteDisabledError`
 
-Re-exported from [`parrot_tools.querysource.errors.WriteDisabledError`](ref:parrot_tools.querysource.errors).
+Re-exported from [`parrot_tools.querysource.errors.WriteDisabledError`](API-Reference-parrot_tools.querysource.errors).
 
 ## Alias `build_conditions`
 
-Re-exported from [`parrot_tools.querysource.dialect.build_conditions`](ref:parrot_tools.querysource.dialect).
+Re-exported from [`parrot_tools.querysource.dialect.build_conditions`](API-Reference-parrot_tools.querysource.dialect).
 
 ## Alias `check_version_compatibility`
 
-Re-exported from [`parrot_tools.querysource.dialect.check_version_compatibility`](ref:parrot_tools.querysource.dialect).
+Re-exported from [`parrot_tools.querysource.dialect.check_version_compatibility`](API-Reference-parrot_tools.querysource.dialect).
 
 ## Alias `frame_to_result`
 
-Re-exported from [`parrot_tools.querysource.results.frame_to_result`](ref:parrot_tools.querysource.results).
+Re-exported from [`parrot_tools.querysource.results.frame_to_result`](API-Reference-parrot_tools.querysource.results).
 
 ## Alias `load_variables`
 
-Re-exported from [`parrot_tools.querysource.dialect.load_variables`](ref:parrot_tools.querysource.dialect).
+Re-exported from [`parrot_tools.querysource.dialect.load_variables`](API-Reference-parrot_tools.querysource.dialect).
 
 ## Alias `multi_to_result`
 
-Re-exported from [`parrot_tools.querysource.results.multi_to_result`](ref:parrot_tools.querysource.results).
+Re-exported from [`parrot_tools.querysource.results.multi_to_result`](API-Reference-parrot_tools.querysource.results).
 
 ## Alias `normalize_pipeline`
 
-Re-exported from [`parrot_tools.querysource.catalog.normalize_pipeline`](ref:parrot_tools.querysource.catalog).
+Re-exported from [`parrot_tools.querysource.catalog.normalize_pipeline`](API-Reference-parrot_tools.querysource.catalog).
 
 ## Alias `reject_variable_values`
 
-Re-exported from [`parrot_tools.querysource.dialect.reject_variable_values`](ref:parrot_tools.querysource.dialect).
+Re-exported from [`parrot_tools.querysource.dialect.reject_variable_values`](API-Reference-parrot_tools.querysource.dialect).
 
 ## Alias `validate_filter`
 
-Re-exported from [`parrot_tools.querysource.dialect.validate_filter`](ref:parrot_tools.querysource.dialect).
+Re-exported from [`parrot_tools.querysource.dialect.validate_filter`](API-Reference-parrot_tools.querysource.dialect).
 
 ## Alias `validate_placeholders`
 
-Re-exported from [`parrot_tools.querysource.dialect.validate_placeholders`](ref:parrot_tools.querysource.dialect).
+Re-exported from [`parrot_tools.querysource.dialect.validate_placeholders`](API-Reference-parrot_tools.querysource.dialect).

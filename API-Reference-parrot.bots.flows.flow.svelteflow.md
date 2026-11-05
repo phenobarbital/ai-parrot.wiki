@@ -1,6 +1,6 @@
 # parrot.bots.flows.flow.svelteflow
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/flows/flow/svelteflow.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/flows/flow/svelteflow.py)
 
 SvelteFlow Adapter — bidirectional conversion for visual flow builders.
 
@@ -27,23 +27,23 @@ edge.predicate     edge.data.predicate
 
 ## Alias `ActionDefinition`
 
-Re-exported from [`parrot.bots.flows.flow.definition.ActionDefinition`](ref:parrot.bots.flows.flow.definition).
+Re-exported from [`parrot.bots.flows.flow.definition.ActionDefinition`](API-Reference-parrot.bots.flows.flow.definition).
 
 ## Alias `EdgeDefinition`
 
-Re-exported from [`parrot.bots.flows.flow.definition.EdgeDefinition`](ref:parrot.bots.flows.flow.definition).
+Re-exported from [`parrot.bots.flows.flow.definition.EdgeDefinition`](API-Reference-parrot.bots.flows.flow.definition).
 
 ## Alias `FlowDefinition`
 
-Re-exported from [`parrot.bots.flows.flow.definition.FlowDefinition`](ref:parrot.bots.flows.flow.definition).
+Re-exported from [`parrot.bots.flows.flow.definition.FlowDefinition`](API-Reference-parrot.bots.flows.flow.definition).
 
 ## Alias `NodeDefinition`
 
-Re-exported from [`parrot.bots.flows.flow.definition.NodeDefinition`](ref:parrot.bots.flows.flow.definition).
+Re-exported from [`parrot.bots.flows.flow.definition.NodeDefinition`](API-Reference-parrot.bots.flows.flow.definition).
 
 ## Alias `NodePosition`
 
-Re-exported from [`parrot.bots.flows.flow.definition.NodePosition`](ref:parrot.bots.flows.flow.definition).
+Re-exported from [`parrot.bots.flows.flow.definition.NodePosition`](API-Reference-parrot.bots.flows.flow.definition).
 
 ## Function `from_svelteflow`
 

@@ -1,6 +1,6 @@
 # parrot.e2e.targets
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/e2e/targets/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/e2e/targets/__init__.py)
 
 Lazy, fixed target adapter registry (FEAT-581, M4).
 
@@ -29,7 +29,7 @@ surface, resolving the M3/M4 cycle spec §3 calls out.
 
 ## Alias `LaunchSpec`
 
-Re-exported from [`parrot.e2e.targets.base.LaunchSpec`](ref:parrot.e2e.targets.base).
+Re-exported from [`parrot.e2e.targets.base.LaunchSpec`](API-Reference-parrot.e2e.targets.base).
 
 ## Attribute `TARGET_KINDS`
 
@@ -37,7 +37,7 @@ Type: `frozenset[str]`
 
 ## Alias `TargetAdapter`
 
-Re-exported from [`parrot.e2e.targets.base.TargetAdapter`](ref:parrot.e2e.targets.base).
+Re-exported from [`parrot.e2e.targets.base.TargetAdapter`](API-Reference-parrot.e2e.targets.base).
 
 ## Function `get_target_adapter`
 

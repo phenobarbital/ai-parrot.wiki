@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.federation
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/federation.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/federation.py)
 
 Multi-wiki federation for the LLM Wiki (FEAT-450).
 
@@ -33,11 +33,11 @@ Three rules shape the design:
 
 ## Alias `AttrsUnsupportedError`
 
-Re-exported from [`parrot.knowledge.wiki.store.AttrsUnsupportedError`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.AttrsUnsupportedError`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `BaseWikiStore`
 
-Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Attribute `DEFAULT_ARANGO_TIMEOUT`
 
@@ -544,11 +544,11 @@ Fields:
 
 ## Alias `SQLitePragmaPolicy`
 
-Re-exported from [`parrot.knowledge.wiki.store.SQLitePragmaPolicy`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.SQLitePragmaPolicy`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `SQLiteWikiStore`
 
-Re-exported from [`parrot.knowledge.wiki.store.SQLiteWikiStore`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.SQLiteWikiStore`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Class `StalePlaneError`
 
@@ -561,33 +561,33 @@ that into an actionable skip.
 
 ## Alias `WikiNamespaceConfig`
 
-Re-exported from [`parrot.knowledge.wiki.project.WikiNamespaceConfig`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.WikiNamespaceConfig`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `WikiPageRecord`
 
-Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `WikiProjectConfig`
 
-Re-exported from [`parrot.knowledge.wiki.project.WikiProjectConfig`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.WikiProjectConfig`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `create_wiki_store`
 
-Re-exported from [`parrot.knowledge.wiki.store.create_wiki_store`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.create_wiki_store`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `load_effective_config`
 
-Re-exported from [`parrot.knowledge.wiki.project.load_effective_config`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.load_effective_config`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `load_global_registry`
 
-Re-exported from [`parrot.knowledge.wiki.project.load_global_registry`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.load_global_registry`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Attribute `logger`
 
 ## Alias `merge_namespaces`
 
-Re-exported from [`parrot.knowledge.wiki.project.merge_namespaces`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.merge_namespaces`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Function `normalize_scores`
 
@@ -637,15 +637,15 @@ Raises:
 
 ## Alias `qualify_id`
 
-Re-exported from [`parrot.knowledge.wiki.context.qualify_id`](ref:parrot.knowledge.wiki.context).
+Re-exported from [`parrot.knowledge.wiki.context.qualify_id`](API-Reference-parrot.knowledge.wiki.context).
 
 ## Alias `resolve_arango_params`
 
-Re-exported from [`parrot.knowledge.wiki.project.resolve_arango_params`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.resolve_arango_params`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `resolve_entry_base`
 
-Re-exported from [`parrot.knowledge.wiki.project.resolve_entry_base`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.resolve_entry_base`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Function `resolve_namespaces`
 
@@ -671,8 +671,8 @@ Returns: `tuple[list[NamespaceHandle], list[NamespaceSkip]]` — ``(handles, ski
 
 ## Alias `split_namespaced_id`
 
-Re-exported from [`parrot.knowledge.wiki.context.split_namespaced_id`](ref:parrot.knowledge.wiki.context).
+Re-exported from [`parrot.knowledge.wiki.context.split_namespaced_id`](API-Reference-parrot.knowledge.wiki.context).
 
 ## Alias `wiki_store`
 
-Re-exported from [`parrot.knowledge.wiki.store`](ref:parrot.knowledge.wiki).
+Re-exported from [`parrot.knowledge.wiki.store`](API-Reference-parrot.knowledge.wiki).

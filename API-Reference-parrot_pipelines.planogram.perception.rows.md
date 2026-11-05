@@ -1,12 +1,12 @@
 # parrot_pipelines.planogram.perception.rows
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/perception/rows.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/perception/rows.py)
 
 Row and shelf-edge structure from proposed shapes (FEAT-574). Pure and picklable.
 
 ## Alias `ShapeCandidate`
 
-Re-exported from [`parrot_pipelines.planogram.perception.profiles.ShapeCandidate`](ref:parrot_pipelines.planogram.perception.profiles).
+Re-exported from [`parrot_pipelines.planogram.perception.profiles.ShapeCandidate`](API-Reference-parrot_pipelines.planogram.perception.profiles).
 
 ## Function `detect_shelf_edges`
 

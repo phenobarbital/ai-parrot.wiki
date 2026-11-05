@@ -1,6 +1,6 @@
 # parrot.handlers.studio.validation
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/validation.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/validation.py)
 
 Static validator for Studio draft agents (FEAT-467 TASK-2513).
 
@@ -12,7 +12,7 @@ must run BEFORE any import — the gate IS the security boundary).
 
 ## Alias `DraftValidationReport`
 
-Re-exported from [`parrot.handlers.studio.models.DraftValidationReport`](ref:parrot.handlers.studio.models).
+Re-exported from [`parrot.handlers.studio.models.DraftValidationReport`](API-Reference-parrot.handlers.studio.models).
 
 ## Attribute `KNOWN_BOT_BASE_NAMES`
 

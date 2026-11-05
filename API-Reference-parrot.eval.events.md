@@ -1,6 +1,6 @@
 # parrot.eval.events
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/eval/events.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/eval/events.py)
 
 Eval lifecycle events for the Generic Agent Evaluation Harness.
 
@@ -129,4 +129,4 @@ Fields:
 
 ## Alias `LifecycleEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.LifecycleEvent`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.LifecycleEvent`](API-Reference-parrot.core.events.lifecycle).

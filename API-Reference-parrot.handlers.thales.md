@@ -1,6 +1,6 @@
 # parrot.handlers.thales
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/thales.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/thales.py)
 
 HTTP handler for the "Thales" research flow (FEAT-425 Module 6).
 
@@ -97,11 +97,11 @@ Returns: `web.Response` — 200 with ``{"run_id", "artifacts": [ArtifactRef, ...
 
 ## Alias `ThalesConfig`
 
-Re-exported from [`parrot.flows.thales.models.ThalesConfig`](ref:parrot.flows.thales.models).
+Re-exported from [`parrot.flows.thales.models.ThalesConfig`](API-Reference-parrot.flows.thales.models).
 
 ## Alias `ThalesResult`
 
-Re-exported from [`parrot.flows.thales.models.ThalesResult`](ref:parrot.flows.thales.models).
+Re-exported from [`parrot.flows.thales.models.ThalesResult`](API-Reference-parrot.flows.thales.models).
 
 ## Class `ThalesRunHandler`
 
@@ -121,7 +121,7 @@ Returns: `web.Response` — 202 ``{"run_id": ...}`` on success. 400 when ``thesi
 
 ## Alias `ThalesRunner`
 
-Re-exported from [`parrot.flows.thales.ThalesRunner`](ref:parrot.flows.thales).
+Re-exported from [`parrot.flows.thales.ThalesRunner`](API-Reference-parrot.flows.thales).
 
 ## Class `ThalesStatusHandler`
 

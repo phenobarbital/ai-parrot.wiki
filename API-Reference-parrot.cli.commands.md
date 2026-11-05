@@ -1,6 +1,6 @@
 # parrot.cli.commands
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/cli/commands.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/cli/commands.py)
 
 Slash command dispatcher and built-in commands for the AI-Parrot agent REPL.
 
@@ -71,7 +71,7 @@ Returns: `Dict[str, Any]` — Dictionary with ``query``, ``response``, and ``tim
 
 ## Alias `REPLConfig`
 
-Re-exported from [`parrot.cli.repl.REPLConfig`](ref:parrot.cli.repl).
+Re-exported from [`parrot.cli.repl.REPLConfig`](API-Reference-parrot.cli.repl).
 
 ## Class `RendererProtocol`
 
@@ -195,8 +195,8 @@ Returns: `List[str]` — List of strings like ``["/tools", "/info", ...]``.
 
 ## Alias `TurnRunner`
 
-Re-exported from [`parrot.cli.session.TurnRunner`](ref:parrot.cli.session).
+Re-exported from [`parrot.cli.session.TurnRunner`](API-Reference-parrot.cli.session).
 
 ## Alias `load_session_pointer`
 
-Re-exported from [`parrot.cli.modes.load_session_pointer`](ref:parrot.cli.modes).
+Re-exported from [`parrot.cli.modes.load_session_pointer`](API-Reference-parrot.cli.modes).

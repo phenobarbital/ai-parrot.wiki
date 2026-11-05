@@ -1,6 +1,6 @@
 # parrot_tools.multistoresearch.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/multistoresearch/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/multistoresearch/toolkit.py)
 
 ``MultiStoreSearchToolkit`` — multi-origin retrieval toolkit (FEAT-379).
 
@@ -121,4 +121,4 @@ Returns: `Any`
 
 ## Alias `SearchOrigin`
 
-Re-exported from [`parrot_tools.multistoresearch.origins.base.SearchOrigin`](ref:parrot_tools.multistoresearch.origins.base).
+Re-exported from [`parrot_tools.multistoresearch.origins.base.SearchOrigin`](API-Reference-parrot_tools.multistoresearch.origins.base).

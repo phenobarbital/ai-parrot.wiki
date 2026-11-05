@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.venue_service
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/venue_service.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/venue_service.py)
 
 VenueService — CRUD sobre ``fieldsync.sites`` / ``fieldsync.locations``.
 
@@ -250,4 +250,4 @@ Returns: `list[Location]` — List of ``Location`` instances (empty if none matc
 
 ## Alias `is_unique_violation`
 
-Re-exported from [`parrot_formdesigner.services._db_utils.is_unique_violation`](ref:parrot_formdesigner.services._db_utils).
+Re-exported from [`parrot_formdesigner.services._db_utils.is_unique_violation`](API-Reference-parrot_formdesigner.services._db_utils).

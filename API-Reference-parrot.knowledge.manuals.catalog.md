@@ -1,6 +1,6 @@
 # parrot.knowledge.manuals.catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/manuals/catalog.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/manuals/catalog.py)
 
 Authoritative, tenant-bound manual catalog protocol (FEAT-601 M4).
 
@@ -51,7 +51,7 @@ The source sha256 or URI already belongs to another manual.
 
 ## Alias `EquipmentRef`
 
-Re-exported from [`parrot.knowledge.manuals.models.EquipmentRef`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.EquipmentRef`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Attribute `IDENTIFIER_RE`
 
@@ -59,7 +59,7 @@ Re-exported from [`parrot.knowledge.manuals.models.EquipmentRef`](ref:parrot.kno
 
 ## Alias `ManualCard`
 
-Re-exported from [`parrot.knowledge.manuals.models.ManualCard`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.ManualCard`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Class `ManualCatalogStore`
 
@@ -292,11 +292,11 @@ Returns: `list[EquipmentRef]`
 
 ## Alias `ManualVersion`
 
-Re-exported from [`parrot.knowledge.manuals.models.ManualVersion`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.ManualVersion`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Alias `ProcedureAnswerKind`
 
-Re-exported from [`parrot.knowledge.manuals.models.ProcedureAnswerKind`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.ProcedureAnswerKind`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Class `PublicationRecord`
 
@@ -386,7 +386,7 @@ Attributes:
 
 ## Alias `VerificationState`
 
-Re-exported from [`parrot.knowledge.common.provenance.VerificationState`](ref:parrot.knowledge.common.provenance).
+Re-exported from [`parrot.knowledge.common.provenance.VerificationState`](API-Reference-parrot.knowledge.common.provenance).
 
 ## Attribute `logger`
 

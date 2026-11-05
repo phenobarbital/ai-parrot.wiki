@@ -1,6 +1,6 @@
 # parrot.clients.moonshot.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-moonshot/src/parrot/clients/moonshot/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-moonshot/src/parrot/clients/moonshot/client.py)
 
 Moonshot (Kimi) client for AI-Parrot.
 
@@ -43,11 +43,11 @@ and K-series models now work through it instead of raising.
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.AIMessage`](ref:parrot.models).
+Re-exported from [`parrot.models.AIMessage`](API-Reference-parrot.models).
 
 ## Alias `K_SERIES_MODELS`
 
-Re-exported from [`parrot.clients.moonshot.models.K_SERIES_MODELS`](ref:parrot.clients.moonshot.models).
+Re-exported from [`parrot.clients.moonshot.models.K_SERIES_MODELS`](API-Reference-parrot.clients.moonshot.models).
 
 ## Class `MoonshotClient`
 
@@ -149,16 +149,16 @@ Returns: `AsyncIterator[Union[str, AIMessage]]`
 
 ## Alias `MoonshotModel`
 
-Re-exported from [`parrot.clients.moonshot.models.MoonshotModel`](ref:parrot.clients.moonshot.models).
+Re-exported from [`parrot.clients.moonshot.models.MoonshotModel`](API-Reference-parrot.clients.moonshot.models).
 
 ## Alias `OpenAIBaseClient`
 
-Re-exported from [`parrot.clients.openai_base.OpenAIBaseClient`](ref:parrot.clients.openai_base).
+Re-exported from [`parrot.clients.openai_base.OpenAIBaseClient`](API-Reference-parrot.clients.openai_base).
 
 ## Alias `REASONING_EFFORT_MODELS`
 
-Re-exported from [`parrot.clients.moonshot.models.REASONING_EFFORT_MODELS`](ref:parrot.clients.moonshot.models).
+Re-exported from [`parrot.clients.moonshot.models.REASONING_EFFORT_MODELS`](API-Reference-parrot.clients.moonshot.models).
 
 ## Alias `THINKING_DICT_MODELS`
 
-Re-exported from [`parrot.clients.moonshot.models.THINKING_DICT_MODELS`](ref:parrot.clients.moonshot.models).
+Re-exported from [`parrot.clients.moonshot.models.THINKING_DICT_MODELS`](API-Reference-parrot.clients.moonshot.models).

@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.authorization
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/authorization.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/ontology/authorization.py)
 
 Intent-level authorization checker for the ontology pipeline (FEAT-158).
 
@@ -72,20 +72,20 @@ Returns: `tuple[bool, str | None]` — ``(True, None)`` if access is granted. ``
 
 ## Alias `AuthorizationRule`
 
-Re-exported from [`parrot.knowledge.ontology.schema.AuthorizationRule`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.AuthorizationRule`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `AuthorizationSpec`
 
-Re-exported from [`parrot.knowledge.ontology.schema.AuthorizationSpec`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.AuthorizationSpec`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `MergedOntology`
 
-Re-exported from [`parrot.knowledge.ontology.schema.MergedOntology`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.MergedOntology`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `OntologyTraversalStore`
 
-Re-exported from [`parrot.knowledge.ontology.contracts.OntologyTraversalStore`](ref:parrot.knowledge.ontology.contracts).
+Re-exported from [`parrot.knowledge.ontology.contracts.OntologyTraversalStore`](API-Reference-parrot.knowledge.ontology.contracts).
 
 ## Alias `TenantContext`
 
-Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](API-Reference-parrot.knowledge.ontology.schema).

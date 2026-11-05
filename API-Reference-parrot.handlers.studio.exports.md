@@ -1,6 +1,6 @@
 # parrot.handlers.studio.exports
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/exports.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/exports.py)
 
 ``GET {prefix}/exports/{export_tenant}/{agent}/{export_id}/{filename}`` — download of a Studio export (PA-12).
 
@@ -10,15 +10,15 @@ another tenant, an unknown or expired export, a crafted key (``..``, separators)
 
 ## Alias `InvalidExportKey`
 
-Re-exported from [`parrot.storage.exports.InvalidExportKey`](ref:parrot.storage.exports).
+Re-exported from [`parrot.storage.exports.InvalidExportKey`](API-Reference-parrot.storage.exports).
 
 ## Alias `StudioBaseView`
 
-Re-exported from [`parrot.handlers.studio._base.StudioBaseView`](ref:parrot.handlers.studio._base).
+Re-exported from [`parrot.handlers.studio._base.StudioBaseView`](API-Reference-parrot.handlers.studio._base).
 
 ## Alias `StudioError`
 
-Re-exported from [`parrot.handlers.studio.models.StudioError`](ref:parrot.handlers.studio.models).
+Re-exported from [`parrot.handlers.studio.models.StudioError`](API-Reference-parrot.handlers.studio.models).
 
 ## Class `StudioExportDownloadHandler`
 
@@ -30,12 +30,12 @@ Authorises the caller's tenant against the export's partition, then serves the f
 
 ## Alias `StudioTenantRequired`
 
-Re-exported from [`parrot.handlers.studio.access.StudioTenantRequired`](ref:parrot.handlers.studio.access).
+Re-exported from [`parrot.handlers.studio.access.StudioTenantRequired`](API-Reference-parrot.handlers.studio.access).
 
 ## Alias `parse_export_key`
 
-Re-exported from [`parrot.storage.exports.parse_export_key`](ref:parrot.storage.exports).
+Re-exported from [`parrot.storage.exports.parse_export_key`](API-Reference-parrot.storage.exports).
 
 ## Alias `safe_filename`
 
-Re-exported from [`parrot.storage.exports.safe_filename`](ref:parrot.storage.exports).
+Re-exported from [`parrot.storage.exports.safe_filename`](API-Reference-parrot.storage.exports).

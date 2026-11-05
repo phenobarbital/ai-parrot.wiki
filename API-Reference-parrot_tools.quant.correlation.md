@@ -1,6 +1,6 @@
 # parrot_tools.quant.correlation
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/quant/correlation.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/quant/correlation.py)
 
 Correlation Engine for QuantToolkit.
 
@@ -14,7 +14,7 @@ Correlating prices gives spurious correlations due to random walk behavior.
 
 ## Alias `CorrelationInput`
 
-Re-exported from [`parrot_tools.quant.models.CorrelationInput`](ref:parrot_tools.quant.models).
+Re-exported from [`parrot_tools.quant.models.CorrelationInput`](API-Reference-parrot_tools.quant.models).
 
 ## Function `compute_correlation_from_input`
 

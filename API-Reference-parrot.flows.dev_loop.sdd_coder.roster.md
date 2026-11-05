@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.roster
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/roster.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/roster.py)
 
 Roster probe + distinct-seat chunk assigner (spec §3 M2; G2, G6, G8).
 
@@ -67,27 +67,27 @@ Returns: `Optional[RosterSeat]`
 
 ## Alias `ComplexityAssessment`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.ComplexityAssessment`](ref:parrot.flows.dev_loop.sdd_coder.complexity_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.ComplexityAssessment`](API-Reference-parrot.flows.dev_loop.sdd_coder.complexity_models).
 
 ## Alias `ComplexityPolicy`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.ComplexityPolicy`](ref:parrot.flows.dev_loop.sdd_coder.complexity_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.ComplexityPolicy`](API-Reference-parrot.flows.dev_loop.sdd_coder.complexity_models).
 
 ## Alias `ModelKey`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.coder_suspensions.ModelKey`](ref:parrot.knowledge.wiki.ledger.coder_suspensions).
+Re-exported from [`parrot.knowledge.wiki.ledger.coder_suspensions.ModelKey`](API-Reference-parrot.knowledge.wiki.ledger.coder_suspensions).
 
 ## Alias `PlanChunk`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.PlanChunk`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.PlanChunk`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `PlannedTask`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.PlannedTask`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.PlannedTask`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `RosterConfig`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.RosterConfig`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.RosterConfig`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Class `RosterProbe`
 
@@ -115,17 +115,17 @@ Returns: `List[SeatProbeResult]`
 
 ## Alias `RosterSeat`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.RosterSeat`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.RosterSeat`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `SeatProbeResult`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.SeatProbeResult`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.SeatProbeResult`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Attribute `SmokeFn`
 
 ## Alias `TaskRef`
 
-Re-exported from [`parrot.flows.dev_loop.task_scheduler.TaskRef`](ref:parrot.flows.dev_loop.task_scheduler).
+Re-exported from [`parrot.flows.dev_loop.task_scheduler.TaskRef`](API-Reference-parrot.flows.dev_loop.task_scheduler).
 
 ## Function `available_seats`
 
@@ -142,7 +142,7 @@ Returns: `List[RosterSeat]`
 
 ## Alias `conf`
 
-Re-exported from [`parrot.conf`](ref:parrot).
+Re-exported from [`parrot.conf`](API-Reference-parrot).
 
 ## Function `eligible_seats`
 

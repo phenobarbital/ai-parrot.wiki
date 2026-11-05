@@ -1,12 +1,12 @@
 # parrot.experts.rules
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/experts/rules.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/experts/rules.py)
 
 Governance rules: strict ALWAYS/NEVER grammar and the additive org→team→project→expert chain (FEAT-778 M8).
 
 ## Alias `ExpertBundle`
 
-Re-exported from [`parrot.experts.models.ExpertBundle`](ref:parrot.experts.models).
+Re-exported from [`parrot.experts.models.ExpertBundle`](API-Reference-parrot.experts.models).
 
 ## Attribute `GOVERNANCE_DIRNAME`
 
@@ -14,11 +14,11 @@ Type: `Final[str]`
 
 ## Alias `KnowledgeLayer`
 
-Re-exported from [`parrot.experts.models.KnowledgeLayer`](ref:parrot.experts.models).
+Re-exported from [`parrot.experts.models.KnowledgeLayer`](API-Reference-parrot.experts.models).
 
 ## Alias `KnowledgeMode`
 
-Re-exported from [`parrot.experts.models.KnowledgeMode`](ref:parrot.experts.models).
+Re-exported from [`parrot.experts.models.KnowledgeMode`](API-Reference-parrot.experts.models).
 
 ## Attribute `RULE_LAYERS`
 
@@ -26,19 +26,19 @@ Type: `Final[tuple[str, ...]]`
 
 ## Alias `RuleSet`
 
-Re-exported from [`parrot.experts.models.RuleSet`](ref:parrot.experts.models).
+Re-exported from [`parrot.experts.models.RuleSet`](API-Reference-parrot.experts.models).
 
 ## Alias `RuleSyntaxError`
 
-Re-exported from [`parrot.experts.models.RuleSyntaxError`](ref:parrot.experts.models).
+Re-exported from [`parrot.experts.models.RuleSyntaxError`](API-Reference-parrot.experts.models).
 
 ## Alias `TokenCounter`
 
-Re-exported from [`parrot.memory.compaction.tokens.TokenCounter`](ref:parrot.memory.compaction.tokens).
+Re-exported from [`parrot.memory.compaction.tokens.TokenCounter`](API-Reference-parrot.memory.compaction.tokens).
 
 ## Alias `get_default_counter`
 
-Re-exported from [`parrot.memory.compaction.tokens.get_default_counter`](ref:parrot.memory.compaction.tokens).
+Re-exported from [`parrot.memory.compaction.tokens.get_default_counter`](API-Reference-parrot.memory.compaction.tokens).
 
 ## Function `parse_rules`
 

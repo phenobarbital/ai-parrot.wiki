@@ -1,6 +1,6 @@
 # parrot.integrations.whatsapp.wrapper
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/whatsapp/wrapper.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/whatsapp/wrapper.py)
 
 WhatsApp Agent Wrapper.
 
@@ -16,23 +16,23 @@ Supports:
 
 ## Alias `AbstractBot`
 
-Re-exported from [`parrot.bots.abstract.AbstractBot`](ref:parrot.bots.abstract).
+Re-exported from [`parrot.bots.abstract.AbstractBot`](API-Reference-parrot.bots.abstract).
 
 ## Alias `MediaDownloadRefused`
 
-Re-exported from [`parrot.integrations.media_download.MediaDownloadRefused`](ref:parrot.integrations.media_download).
+Re-exported from [`parrot.integrations.media_download.MediaDownloadRefused`](API-Reference-parrot.integrations.media_download).
 
 ## Alias `OutputMode`
 
-Re-exported from [`parrot.models.outputs.OutputMode`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
 ## Alias `ParsedResponse`
 
-Re-exported from [`parrot.integrations.parser.ParsedResponse`](ref:parrot.integrations.parser).
+Re-exported from [`parrot.integrations.parser.ParsedResponse`](API-Reference-parrot.integrations.parser).
 
 ## Alias `WhatsAppAgentConfig`
 
-Re-exported from [`parrot.integrations.whatsapp.models.WhatsAppAgentConfig`](ref:parrot.integrations.whatsapp.models).
+Re-exported from [`parrot.integrations.whatsapp.models.WhatsAppAgentConfig`](API-Reference-parrot.integrations.whatsapp.models).
 
 ## Class `WhatsAppAgentWrapper`
 
@@ -71,28 +71,28 @@ Clear a user's conversation session.
 
 ## Alias `WhatsAppUserSession`
 
-Re-exported from [`parrot.integrations.whatsapp.handler.WhatsAppUserSession`](ref:parrot.integrations.whatsapp.handler).
+Re-exported from [`parrot.integrations.whatsapp.handler.WhatsAppUserSession`](API-Reference-parrot.integrations.whatsapp.handler).
 
 ## Alias `allowed_media_hosts`
 
-Re-exported from [`parrot.integrations.media_download.allowed_media_hosts`](ref:parrot.integrations.media_download).
+Re-exported from [`parrot.integrations.media_download.allowed_media_hosts`](API-Reference-parrot.integrations.media_download).
 
 ## Alias `convert_markdown_to_whatsapp`
 
-Re-exported from [`parrot.integrations.whatsapp.utils.convert_markdown_to_whatsapp`](ref:parrot.integrations.whatsapp.utils).
+Re-exported from [`parrot.integrations.whatsapp.utils.convert_markdown_to_whatsapp`](API-Reference-parrot.integrations.whatsapp.utils).
 
 ## Alias `parse_response`
 
-Re-exported from [`parrot.integrations.parser.parse_response`](ref:parrot.integrations.parser).
+Re-exported from [`parrot.integrations.parser.parse_response`](API-Reference-parrot.integrations.parser).
 
 ## Alias `sanitize_phone_number`
 
-Re-exported from [`parrot.integrations.whatsapp.utils.sanitize_phone_number`](ref:parrot.integrations.whatsapp.utils).
+Re-exported from [`parrot.integrations.whatsapp.utils.sanitize_phone_number`](API-Reference-parrot.integrations.whatsapp.utils).
 
 ## Alias `split_message`
 
-Re-exported from [`parrot.integrations.whatsapp.utils.split_message`](ref:parrot.integrations.whatsapp.utils).
+Re-exported from [`parrot.integrations.whatsapp.utils.split_message`](API-Reference-parrot.integrations.whatsapp.utils).
 
 ## Alias `temp_download`
 
-Re-exported from [`parrot.integrations.media_download.temp_download`](ref:parrot.integrations.media_download).
+Re-exported from [`parrot.integrations.media_download.temp_download`](API-Reference-parrot.integrations.media_download).

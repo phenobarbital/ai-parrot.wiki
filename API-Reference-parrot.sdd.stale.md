@@ -1,6 +1,6 @@
 # parrot.sdd.stale
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/sdd/stale.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/stale.py)
 
 Stale SDD files: hand-copied, retired or no-longer-shipped files left in a repository (FEAT-795 M1).
 
@@ -8,7 +8,7 @@ Read-only: computes the stale set and the source-checkout guard; never writes or
 
 ## Alias `RECEIPT_PATH`
 
-Re-exported from [`parrot.sdd.installer.RECEIPT_PATH`](ref:parrot.sdd.installer).
+Re-exported from [`parrot.sdd.installer.RECEIPT_PATH`](API-Reference-parrot.sdd.installer).
 
 ## Attribute `RECEIPT_ROOTS`
 
@@ -26,7 +26,7 @@ Type: `tuple[tuple[str, tuple[str, ...]], ...]`
 
 ## Alias `SUPPORTED_HOSTS`
 
-Re-exported from [`parrot.sdd.installer.SUPPORTED_HOSTS`](ref:parrot.sdd.installer).
+Re-exported from [`parrot.sdd.installer.SUPPORTED_HOSTS`](API-Reference-parrot.sdd.installer).
 
 ## Class `StaleEntry`
 
@@ -102,10 +102,10 @@ Returns: `bool`
 
 ## Alias `load_manifest`
 
-Re-exported from [`parrot.sdd.installer.load_manifest`](ref:parrot.sdd.installer).
+Re-exported from [`parrot.sdd.installer.load_manifest`](API-Reference-parrot.sdd.installer).
 
 ## Alias `load_receipt`
 
-Re-exported from [`parrot.sdd.installer.load_receipt`](ref:parrot.sdd.installer).
+Re-exported from [`parrot.sdd.installer.load_receipt`](API-Reference-parrot.sdd.installer).
 
 ## Attribute `logger`

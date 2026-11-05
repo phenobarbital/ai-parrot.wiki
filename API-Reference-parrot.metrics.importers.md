@@ -1,24 +1,24 @@
 # parrot.metrics.importers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/metrics/importers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/metrics/importers.py)
 
 Flex ``kpi-table.md`` → recipe-sourced ``MetricDefinition`` importer (FEAT-756 M2).
 
 ## Alias `ChartShape`
 
-Re-exported from [`parrot.metrics.models.ChartShape`](ref:parrot.metrics.models).
+Re-exported from [`parrot.metrics.models.ChartShape`](API-Reference-parrot.metrics.models).
 
 ## Alias `DataTableShape`
 
-Re-exported from [`parrot.metrics.models.DataTableShape`](ref:parrot.metrics.models).
+Re-exported from [`parrot.metrics.models.DataTableShape`](API-Reference-parrot.metrics.models).
 
 ## Alias `DimensionSpec`
 
-Re-exported from [`parrot.metrics.models.DimensionSpec`](ref:parrot.metrics.models).
+Re-exported from [`parrot.metrics.models.DimensionSpec`](API-Reference-parrot.metrics.models).
 
 ## Alias `KPICardShape`
 
-Re-exported from [`parrot.metrics.models.KPICardShape`](ref:parrot.metrics.models).
+Re-exported from [`parrot.metrics.models.KPICardShape`](API-Reference-parrot.metrics.models).
 
 ## Attribute `KPI_TABLE_HEADER`
 
@@ -39,23 +39,23 @@ Fields:
 
 ## Alias `MapShape`
 
-Re-exported from [`parrot.metrics.models.MapShape`](ref:parrot.metrics.models).
+Re-exported from [`parrot.metrics.models.MapShape`](API-Reference-parrot.metrics.models).
 
 ## Alias `MetricDefinition`
 
-Re-exported from [`parrot.metrics.models.MetricDefinition`](ref:parrot.metrics.models).
+Re-exported from [`parrot.metrics.models.MetricDefinition`](API-Reference-parrot.metrics.models).
 
 ## Alias `PeriodBinding`
 
-Re-exported from [`parrot.metrics.models.PeriodBinding`](ref:parrot.metrics.models).
+Re-exported from [`parrot.metrics.models.PeriodBinding`](API-Reference-parrot.metrics.models).
 
 ## Alias `RecipeSource`
 
-Re-exported from [`parrot.metrics.models.RecipeSource`](ref:parrot.metrics.models).
+Re-exported from [`parrot.metrics.models.RecipeSource`](API-Reference-parrot.metrics.models).
 
 ## Alias `TimeSpec`
 
-Re-exported from [`parrot.metrics.models.TimeSpec`](ref:parrot.metrics.models).
+Re-exported from [`parrot.metrics.models.TimeSpec`](API-Reference-parrot.metrics.models).
 
 ## Function `import_kpi_table`
 

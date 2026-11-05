@@ -1,6 +1,6 @@
 # parrot.cli.loaders
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/cli/loaders.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/cli/loaders.py)
 
 Agent loading strategies for the AI-Parrot CLI REPL.
 
@@ -13,7 +13,7 @@ Provides two loading strategies:
 
 ## Alias `AbstractBot`
 
-Re-exported from [`parrot.bots.abstract.AbstractBot`](ref:parrot.bots.abstract).
+Re-exported from [`parrot.bots.abstract.AbstractBot`](API-Reference-parrot.bots.abstract).
 
 ## Class `AgentLoadError`
 
@@ -34,19 +34,19 @@ Attributes:
 
 ## Alias `BackendCapabilities`
 
-Re-exported from [`parrot.cli.events.BackendCapabilities`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.BackendCapabilities`](API-Reference-parrot.cli.events).
 
 ## Alias `BotMetadata`
 
-Re-exported from [`parrot.registry.registry.BotMetadata`](ref:parrot.registry.registry).
+Re-exported from [`parrot.registry.registry.BotMetadata`](API-Reference-parrot.registry.registry).
 
 ## Alias `LoginExpired`
 
-Re-exported from [`parrot.cli.login.LoginExpired`](ref:parrot.cli.login).
+Re-exported from [`parrot.cli.login.LoginExpired`](API-Reference-parrot.cli.login).
 
 ## Alias `LoginStore`
 
-Re-exported from [`parrot.cli.login.LoginStore`](ref:parrot.cli.login).
+Re-exported from [`parrot.cli.login.LoginStore`](API-Reference-parrot.cli.login).
 
 ## Class `ServerAgentProxy`
 
@@ -180,24 +180,24 @@ Raises:
 
 ## Alias `ToolFailed`
 
-Re-exported from [`parrot.cli.events.ToolFailed`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.ToolFailed`](API-Reference-parrot.cli.events).
 
 ## Alias `ToolFinished`
 
-Re-exported from [`parrot.cli.events.ToolFinished`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.ToolFinished`](API-Reference-parrot.cli.events).
 
 ## Alias `ToolStarted`
 
-Re-exported from [`parrot.cli.events.ToolStarted`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.ToolStarted`](API-Reference-parrot.cli.events).
 
 ## Alias `agent_registry`
 
-Re-exported from [`parrot.registry.agent_registry`](ref:parrot.registry).
+Re-exported from [`parrot.registry.agent_registry`](API-Reference-parrot.registry).
 
 ## Alias `refresh_login`
 
-Re-exported from [`parrot.cli.login.refresh_login`](ref:parrot.cli.login).
+Re-exported from [`parrot.cli.login.refresh_login`](API-Reference-parrot.cli.login).
 
 ## Alias `restore_stdin_blocking`
 
-Re-exported from [`parrot.utils.tty.restore_stdin_blocking`](ref:parrot.utils.tty).
+Re-exported from [`parrot.utils.tty.restore_stdin_blocking`](API-Reference-parrot.utils.tty).

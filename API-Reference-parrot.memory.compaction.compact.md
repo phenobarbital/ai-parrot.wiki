@@ -1,6 +1,6 @@
 # parrot.memory.compaction.compact
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/memory/compaction/compact.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/memory/compaction/compact.py)
 
 ``compact_history`` — the pure three-tier retention pre-pass (FEAT-525).
 
@@ -15,43 +15,43 @@ mutates its inputs.
 
 ## Alias `CompactionResult`
 
-Re-exported from [`parrot.memory.compaction.models.CompactionResult`](ref:parrot.memory.compaction.models).
+Re-exported from [`parrot.memory.compaction.models.CompactionResult`](API-Reference-parrot.memory.compaction.models).
 
 ## Alias `ContextBudget`
 
-Re-exported from [`parrot.memory.compaction.models.ContextBudget`](ref:parrot.memory.compaction.models).
+Re-exported from [`parrot.memory.compaction.models.ContextBudget`](API-Reference-parrot.memory.compaction.models).
 
 ## Alias `ConversationHistory`
 
-Re-exported from [`parrot.memory.abstract.ConversationHistory`](ref:parrot.memory.abstract).
+Re-exported from [`parrot.memory.abstract.ConversationHistory`](API-Reference-parrot.memory.abstract).
 
 ## Alias `ConversationTurn`
 
-Re-exported from [`parrot.memory.abstract.ConversationTurn`](ref:parrot.memory.abstract).
+Re-exported from [`parrot.memory.abstract.ConversationTurn`](API-Reference-parrot.memory.abstract).
 
 ## Alias `Limit`
 
-Re-exported from [`parrot.memory.compaction.models.Limit`](ref:parrot.memory.compaction.models).
+Re-exported from [`parrot.memory.compaction.models.Limit`](API-Reference-parrot.memory.compaction.models).
 
 ## Alias `Omission`
 
-Re-exported from [`parrot.memory.compaction.models.Omission`](ref:parrot.memory.compaction.models).
+Re-exported from [`parrot.memory.compaction.models.Omission`](API-Reference-parrot.memory.compaction.models).
 
 ## Alias `PrunePolicy`
 
-Re-exported from [`parrot.memory.compaction.policies.PrunePolicy`](ref:parrot.memory.compaction.policies).
+Re-exported from [`parrot.memory.compaction.policies.PrunePolicy`](API-Reference-parrot.memory.compaction.policies).
 
 ## Alias `TokenCounter`
 
-Re-exported from [`parrot.memory.compaction.tokens.TokenCounter`](ref:parrot.memory.compaction.tokens).
+Re-exported from [`parrot.memory.compaction.tokens.TokenCounter`](API-Reference-parrot.memory.compaction.tokens).
 
 ## Alias `TurnState`
 
-Re-exported from [`parrot.memory.compaction.models.TurnState`](ref:parrot.memory.compaction.models).
+Re-exported from [`parrot.memory.compaction.models.TurnState`](API-Reference-parrot.memory.compaction.models).
 
 ## Alias `TurnView`
 
-Re-exported from [`parrot.memory.compaction.models.TurnView`](ref:parrot.memory.compaction.models).
+Re-exported from [`parrot.memory.compaction.models.TurnView`](API-Reference-parrot.memory.compaction.models).
 
 ## Function `compact_history`
 
@@ -96,27 +96,27 @@ Returns: `CompactionResult` — class:`CompactionResult` with ``views`` ordered 
 
 ## Alias `count_turn`
 
-Re-exported from [`parrot.memory.compaction.tokens.count_turn`](ref:parrot.memory.compaction.tokens).
+Re-exported from [`parrot.memory.compaction.tokens.count_turn`](API-Reference-parrot.memory.compaction.tokens).
 
 ## Alias `format_invocation_line`
 
-Re-exported from [`parrot.memory.compaction.policies.format_invocation_line`](ref:parrot.memory.compaction.policies).
+Re-exported from [`parrot.memory.compaction.policies.format_invocation_line`](API-Reference-parrot.memory.compaction.policies).
 
 ## Alias `get_default_counter`
 
-Re-exported from [`parrot.memory.compaction.tokens.get_default_counter`](ref:parrot.memory.compaction.tokens).
+Re-exported from [`parrot.memory.compaction.tokens.get_default_counter`](API-Reference-parrot.memory.compaction.tokens).
 
 ## Alias `get_policy`
 
-Re-exported from [`parrot.memory.compaction.policies.get_policy`](ref:parrot.memory.compaction.policies).
+Re-exported from [`parrot.memory.compaction.policies.get_policy`](API-Reference-parrot.memory.compaction.policies).
 
 ## Alias `needs_recount`
 
-Re-exported from [`parrot.memory.compaction.tokens.needs_recount`](ref:parrot.memory.compaction.tokens).
+Re-exported from [`parrot.memory.compaction.tokens.needs_recount`](API-Reference-parrot.memory.compaction.tokens).
 
 ## Alias `prune_turn`
 
-Re-exported from [`parrot.memory.compaction.policies.prune_turn`](ref:parrot.memory.compaction.policies).
+Re-exported from [`parrot.memory.compaction.policies.prune_turn`](API-Reference-parrot.memory.compaction.policies).
 
 ## Function `render_raw_view`
 

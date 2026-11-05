@@ -1,6 +1,6 @@
 # parrot.agents.demo
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/agents/demo.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/agents/demo.py)
 
 HITL Demo Agent — Travel Concierge.
 
@@ -29,15 +29,15 @@ Usage (via the web HITL stack)::
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Alias `AbstractToolArgsSchema`
 
-Re-exported from [`parrot.tools.abstract.AbstractToolArgsSchema`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractToolArgsSchema`](API-Reference-parrot.tools.abstract).
 
 ## Alias `BasicAgent`
 
-Re-exported from [`parrot.bots.agent.BasicAgent`](ref:parrot.bots.agent).
+Re-exported from [`parrot.bots.agent.BasicAgent`](API-Reference-parrot.bots.agent).
 
 ## Class `BookFlightSchema`
 
@@ -97,18 +97,18 @@ Returns: `List[AbstractTool]` — A list containing :class:`WebHumanTool`, :clas
 
 ## Alias `HandoffTool`
 
-Re-exported from [`parrot.core.tools.handoff.HandoffTool`](ref:parrot.core.tools.handoff).
+Re-exported from [`parrot.core.tools.handoff.HandoffTool`](API-Reference-parrot.core.tools.handoff).
 
 ## Alias `HumanInteractionInterrupt`
 
-Re-exported from [`parrot.core.exceptions.HumanInteractionInterrupt`](ref:parrot.core.exceptions).
+Re-exported from [`parrot.core.exceptions.HumanInteractionInterrupt`](API-Reference-parrot.core.exceptions).
 
 ## Alias `WebHumanTool`
 
-Re-exported from [`parrot.handlers.web_hitl.WebHumanTool`](ref:parrot.handlers.web_hitl).
+Re-exported from [`parrot.handlers.web_hitl.WebHumanTool`](API-Reference-parrot.handlers.web_hitl).
 
 ## Attribute `logger`
 
 ## Alias `register_agent`
 
-Re-exported from [`parrot.registry.register_agent`](ref:parrot.registry).
+Re-exported from [`parrot.registry.register_agent`](API-Reference-parrot.registry).

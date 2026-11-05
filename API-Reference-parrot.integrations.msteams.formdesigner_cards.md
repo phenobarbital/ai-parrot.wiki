@@ -1,16 +1,16 @@
 # parrot.integrations.msteams.formdesigner_cards
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/formdesigner_cards.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msteams/formdesigner_cards.py)
 
 Adaptive Cards for FormDesigner form serving (FEAT-734 M3).
 
 ## Alias `DEFAULT_ADAPTIVE_CARD_VERSION`
 
-Re-exported from [`parrot.outputs.cards.spec.DEFAULT_ADAPTIVE_CARD_VERSION`](ref:parrot.outputs.cards.spec).
+Re-exported from [`parrot.outputs.cards.spec.DEFAULT_ADAPTIVE_CARD_VERSION`](API-Reference-parrot.outputs.cards.spec).
 
 ## Alias `FormDescriptor`
 
-Re-exported from [`parrot.integrations.msteams.formdesigner_client.FormDescriptor`](ref:parrot.integrations.msteams.formdesigner_client).
+Re-exported from [`parrot.integrations.msteams.formdesigner_client.FormDescriptor`](API-Reference-parrot.integrations.msteams.formdesigner_client).
 
 ## Attribute `PICKER_ACTION_KEY`
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.retriever
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/graphindex/retriever.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/graphindex/retriever.py)
 
 Graph-Expanded Retrieval Pipeline.
 
@@ -39,11 +39,11 @@ Fields:
 
 ## Alias `CommunitiesResult`
 
-Re-exported from [`parrot.knowledge.graphindex.communities.CommunitiesResult`](ref:parrot.knowledge.graphindex.communities).
+Re-exported from [`parrot.knowledge.graphindex.communities.CommunitiesResult`](API-Reference-parrot.knowledge.graphindex.communities).
 
 ## Alias `Embedder`
 
-Re-exported from [`parrot.knowledge.graphindex.protocols.Embedder`](ref:parrot.knowledge.graphindex.protocols).
+Re-exported from [`parrot.knowledge.graphindex.protocols.Embedder`](API-Reference-parrot.knowledge.graphindex.protocols).
 
 ## Class `ExpansionConfig`
 
@@ -111,7 +111,7 @@ Fields:
 
 ## Alias `HybridPageIndexSearch`
 
-Re-exported from [`parrot.knowledge.pageindex.hybrid_search.HybridPageIndexSearch`](ref:parrot.knowledge.pageindex.hybrid_search).
+Re-exported from [`parrot.knowledge.pageindex.hybrid_search.HybridPageIndexSearch`](API-Reference-parrot.knowledge.pageindex.hybrid_search).
 
 ## Class `ScoredNode`
 
@@ -137,12 +137,12 @@ Fields:
 
 ## Alias `SignalRelevanceConfig`
 
-Re-exported from [`parrot.knowledge.graphindex.signals.SignalRelevanceConfig`](ref:parrot.knowledge.graphindex.signals).
+Re-exported from [`parrot.knowledge.graphindex.signals.SignalRelevanceConfig`](API-Reference-parrot.knowledge.graphindex.signals).
 
 ## Alias `UniversalNode`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `relevance_neighborhood`
 
-Re-exported from [`parrot.knowledge.graphindex.signals.relevance_neighborhood`](ref:parrot.knowledge.graphindex.signals).
+Re-exported from [`parrot.knowledge.graphindex.signals.relevance_neighborhood`](API-Reference-parrot.knowledge.graphindex.signals).

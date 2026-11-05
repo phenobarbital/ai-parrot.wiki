@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.persist_arango
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/graphindex/persist_arango.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/graphindex/persist_arango.py)
 
 Persistence stage for GraphIndex.
 
@@ -169,7 +169,7 @@ Returns: `dict[str, Any]` — ``{"status": "reverted", ...}`` on success or ``{"
 
 ## Alias `AssertionMeta`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.AssertionMeta`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.AssertionMeta`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Attribute `COMMITS_COLLECTION`
 
@@ -177,35 +177,35 @@ Re-exported from [`parrot.knowledge.graphindex.schema.AssertionMeta`](ref:parrot
 
 ## Alias `CommitReceipt`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.CommitReceipt`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.CommitReceipt`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `EDGE_KIND_TO_COLLECTION`
 
-Re-exported from [`parrot.knowledge.graphindex.meta_ontology.EDGE_KIND_TO_COLLECTION`](ref:parrot.knowledge.graphindex.meta_ontology).
+Re-exported from [`parrot.knowledge.graphindex.meta_ontology.EDGE_KIND_TO_COLLECTION`](API-Reference-parrot.knowledge.graphindex.meta_ontology).
 
 ## Alias `GraphDocumentStore`
 
-Re-exported from [`parrot.knowledge.ontology.contracts.GraphDocumentStore`](ref:parrot.knowledge.ontology.contracts).
+Re-exported from [`parrot.knowledge.ontology.contracts.GraphDocumentStore`](API-Reference-parrot.knowledge.ontology.contracts).
 
 ## Alias `GraphUpdate`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.GraphUpdate`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.GraphUpdate`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `KIND_TO_COLLECTION`
 
-Re-exported from [`parrot.knowledge.graphindex.meta_ontology.KIND_TO_COLLECTION`](ref:parrot.knowledge.graphindex.meta_ontology).
+Re-exported from [`parrot.knowledge.graphindex.meta_ontology.KIND_TO_COLLECTION`](API-Reference-parrot.knowledge.graphindex.meta_ontology).
 
 ## Alias `TenantContext`
 
-Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `UniversalEdge`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.UniversalEdge`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.UniversalEdge`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `UniversalNode`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Function `create_arango_persistence`
 
@@ -223,6 +223,6 @@ Returns: `ArangoPersistence` — A ready ``ArangoPersistence``.
 
 ## Alias `edge_key`
 
-Re-exported from [`parrot.knowledge.graphindex.protocols.edge_key`](ref:parrot.knowledge.graphindex.protocols).
+Re-exported from [`parrot.knowledge.graphindex.protocols.edge_key`](API-Reference-parrot.knowledge.graphindex.protocols).
 
 ## Attribute `logger`

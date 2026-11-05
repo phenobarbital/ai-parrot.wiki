@@ -1,12 +1,12 @@
 # parrot_pipelines.planogram.identification.spill
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/identification/spill.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/identification/spill.py)
 
 Post-identify guard against a neighbouring product spilling into an adjacent slot area.
 
 ## Alias `Identification`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.Identification`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.Identification`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Attribute `SPILL_EVIDENCE`
 
@@ -14,7 +14,7 @@ Type: `str`
 
 ## Alias `Slot`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.Slot`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.Slot`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Attribute `logger`
 

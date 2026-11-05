@@ -1,6 +1,6 @@
 # parrot.interfaces.obsidian.index
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interfaces/obsidian/index.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/obsidian/index.py)
 
 In-memory vault index: wikilink resolution, backlinks, tags, aliases.
 
@@ -14,11 +14,11 @@ duplicates — Obsidian's tiebreak), then an alias match.
 
 ## Alias `ObsidianLink`
 
-Re-exported from [`parrot.interfaces.obsidian.models.ObsidianLink`](ref:parrot.interfaces.obsidian.models).
+Re-exported from [`parrot.interfaces.obsidian.models.ObsidianLink`](API-Reference-parrot.interfaces.obsidian.models).
 
 ## Alias `ObsidianNote`
 
-Re-exported from [`parrot.interfaces.obsidian.models.ObsidianNote`](ref:parrot.interfaces.obsidian.models).
+Re-exported from [`parrot.interfaces.obsidian.models.ObsidianNote`](API-Reference-parrot.interfaces.obsidian.models).
 
 ## Class `VaultIndex`
 

@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.manager
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/manager.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/telegram/manager.py)
 
 Telegram Bot Manager.
 
@@ -10,21 +10,21 @@ aiogram polling for each configured bot.
 
 ## Alias `AbstractBot`
 
-Re-exported from [`parrot.bots.abstract.AbstractBot`](ref:parrot.bots.abstract).
+Re-exported from [`parrot.bots.abstract.AbstractBot`](API-Reference-parrot.bots.abstract).
 
 ## Alias `BotManager`
 
-Re-exported from [`parrot.manager.BotManager`](ref:parrot.manager).
+Re-exported from [`parrot.manager.BotManager`](API-Reference-parrot.manager).
 
 ## Attribute `ENV_DIR`
 
 ## Alias `TelegramAgentConfig`
 
-Re-exported from [`parrot.integrations.telegram.models.TelegramAgentConfig`](ref:parrot.integrations.telegram.models).
+Re-exported from [`parrot.integrations.telegram.models.TelegramAgentConfig`](API-Reference-parrot.integrations.telegram.models).
 
 ## Alias `TelegramAgentWrapper`
 
-Re-exported from [`parrot.integrations.telegram.wrapper.TelegramAgentWrapper`](ref:parrot.integrations.telegram.wrapper).
+Re-exported from [`parrot.integrations.telegram.wrapper.TelegramAgentWrapper`](API-Reference-parrot.integrations.telegram.wrapper).
 
 ## Class `TelegramBotManager`
 
@@ -92,8 +92,8 @@ Returns: `bool`
 
 ## Alias `TelegramBotsConfig`
 
-Re-exported from [`parrot.integrations.telegram.models.TelegramBotsConfig`](ref:parrot.integrations.telegram.models).
+Re-exported from [`parrot.integrations.telegram.models.TelegramBotsConfig`](API-Reference-parrot.integrations.telegram.models).
 
 ## Alias `discover_telegram_commands`
 
-Re-exported from [`parrot.integrations.telegram.decorators.discover_telegram_commands`](ref:parrot.integrations.telegram.decorators).
+Re-exported from [`parrot.integrations.telegram.decorators.discover_telegram_commands`](API-Reference-parrot.integrations.telegram.decorators).

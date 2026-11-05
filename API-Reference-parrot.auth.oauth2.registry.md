@@ -1,6 +1,6 @@
 # parrot.auth.oauth2.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/auth/oauth2/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/oauth2/registry.py)
 
 OAuth2 provider registry.
 
@@ -10,11 +10,11 @@ at application startup via :func:`register_oauth2_provider`.
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot.tools.AbstractToolkit`](ref:parrot.tools).
+Re-exported from [`parrot.tools.AbstractToolkit`](API-Reference-parrot.tools).
 
 ## Alias `CredentialResolver`
 
-Re-exported from [`parrot.auth.credentials.CredentialResolver`](ref:parrot.auth.credentials).
+Re-exported from [`parrot.auth.credentials.CredentialResolver`](API-Reference-parrot.auth.credentials).
 
 ## Class `OAuth2Provider`
 

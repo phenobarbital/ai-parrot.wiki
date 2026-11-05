@@ -1,6 +1,6 @@
 # parrot.interfaces.google
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interfaces/google.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/google.py)
 
 Google Services Client for AI-Parrot.
 
@@ -69,7 +69,7 @@ Returns: `Dict[str, Any]`
 
 ## Alias `ConfigError`
 
-Re-exported from [`parrot.exceptions.ConfigError`](ref:parrot.exceptions).
+Re-exported from [`parrot.exceptions.ConfigError`](API-Reference-parrot.exceptions).
 
 ## Class `CredentialsInterface`
 
@@ -274,7 +274,7 @@ Returns: `Dict[str, Any]`
 
 ## Alias `GOOGLE_CREDENTIALS_FILE`
 
-Re-exported from [`parrot.conf.GOOGLE_CREDENTIALS_FILE`](ref:parrot.conf).
+Re-exported from [`parrot.conf.GOOGLE_CREDENTIALS_FILE`](API-Reference-parrot.conf).
 
 ## Class `GoogleClient`
 
@@ -530,7 +530,7 @@ Ensure we have usable user creds in memory; load from Redis/file cache if possib
 
 ## Alias `REDIS_HISTORY_URL`
 
-Re-exported from [`parrot.conf.REDIS_HISTORY_URL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.REDIS_HISTORY_URL`](API-Reference-parrot.conf).
 
 ## Function `create_google_client`
 

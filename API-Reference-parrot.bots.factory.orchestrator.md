@@ -1,6 +1,6 @@
 # parrot.bots.factory.orchestrator
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/factory/orchestrator.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/factory/orchestrator.py)
 
 AgentFactoryOrchestrator — the user-facing entry point of the factory.
 
@@ -48,80 +48,80 @@ Returns: `FactoryResult`
 
 ## Alias `BaseFactoryBuilder`
 
-Re-exported from [`parrot.bots.factory.builders.BaseFactoryBuilder`](ref:parrot.bots.factory.builders).
+Re-exported from [`parrot.bots.factory.builders.BaseFactoryBuilder`](API-Reference-parrot.bots.factory.builders).
 
 ## Alias `BasicAgent`
 
-Re-exported from [`parrot.bots.agent.BasicAgent`](ref:parrot.bots.agent).
+Re-exported from [`parrot.bots.agent.BasicAgent`](API-Reference-parrot.bots.agent).
 
 ## Alias `BuilderOutput`
 
-Re-exported from [`parrot.bots.factory.contracts.BuilderOutput`](ref:parrot.bots.factory.contracts).
+Re-exported from [`parrot.bots.factory.contracts.BuilderOutput`](API-Reference-parrot.bots.factory.contracts).
 
 ## Alias `BuilderType`
 
-Re-exported from [`parrot.bots.factory.contracts.BuilderType`](ref:parrot.bots.factory.contracts).
+Re-exported from [`parrot.bots.factory.contracts.BuilderType`](API-Reference-parrot.bots.factory.contracts).
 
 ## Alias `ChoiceOption`
 
-Re-exported from [`parrot.human.models.ChoiceOption`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.ChoiceOption`](API-Reference-parrot.human.models).
 
 ## Alias `CloneAgentBuilder`
 
-Re-exported from [`parrot.bots.factory.builders.CloneAgentBuilder`](ref:parrot.bots.factory.builders).
+Re-exported from [`parrot.bots.factory.builders.CloneAgentBuilder`](API-Reference-parrot.bots.factory.builders).
 
 ## Alias `FactoryRequest`
 
-Re-exported from [`parrot.bots.factory.contracts.FactoryRequest`](ref:parrot.bots.factory.contracts).
+Re-exported from [`parrot.bots.factory.contracts.FactoryRequest`](API-Reference-parrot.bots.factory.contracts).
 
 ## Alias `FactoryResult`
 
-Re-exported from [`parrot.bots.factory.contracts.FactoryResult`](ref:parrot.bots.factory.contracts).
+Re-exported from [`parrot.bots.factory.contracts.FactoryResult`](API-Reference-parrot.bots.factory.contracts).
 
 ## Alias `FactoryStatus`
 
-Re-exported from [`parrot.bots.factory.contracts.FactoryStatus`](ref:parrot.bots.factory.contracts).
+Re-exported from [`parrot.bots.factory.contracts.FactoryStatus`](API-Reference-parrot.bots.factory.contracts).
 
 ## Alias `HITLCheckpoint`
 
-Re-exported from [`parrot.bots.factory.contracts.HITLCheckpoint`](ref:parrot.bots.factory.contracts).
+Re-exported from [`parrot.bots.factory.contracts.HITLCheckpoint`](API-Reference-parrot.bots.factory.contracts).
 
 ## Alias `HumanInteraction`
 
-Re-exported from [`parrot.human.models.HumanInteraction`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.HumanInteraction`](API-Reference-parrot.human.models).
 
 ## Alias `HumanInteractionManager`
 
-Re-exported from [`parrot.human.manager.HumanInteractionManager`](ref:parrot.human.manager).
+Re-exported from [`parrot.human.manager.HumanInteractionManager`](API-Reference-parrot.human.manager).
 
 ## Alias `InteractionStatus`
 
-Re-exported from [`parrot.human.models.InteractionStatus`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.InteractionStatus`](API-Reference-parrot.human.models).
 
 ## Alias `InteractionType`
 
-Re-exported from [`parrot.human.models.InteractionType`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.InteractionType`](API-Reference-parrot.human.models).
 
 ## Alias `RAGBuilderAgent`
 
-Re-exported from [`parrot.bots.factory.builders.RAGBuilderAgent`](ref:parrot.bots.factory.builders).
+Re-exported from [`parrot.bots.factory.builders.RAGBuilderAgent`](API-Reference-parrot.bots.factory.builders).
 
 ## Alias `RouterDecision`
 
-Re-exported from [`parrot.bots.factory.contracts.RouterDecision`](ref:parrot.bots.factory.contracts).
+Re-exported from [`parrot.bots.factory.contracts.RouterDecision`](API-Reference-parrot.bots.factory.contracts).
 
 ## Alias `TimeoutAction`
 
-Re-exported from [`parrot.human.models.TimeoutAction`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.TimeoutAction`](API-Reference-parrot.human.models).
 
 ## Alias `ToolAgentBuilderAgent`
 
-Re-exported from [`parrot.bots.factory.builders.ToolAgentBuilderAgent`](ref:parrot.bots.factory.builders).
+Re-exported from [`parrot.bots.factory.builders.ToolAgentBuilderAgent`](API-Reference-parrot.bots.factory.builders).
 
 ## Alias `config`
 
-Re-exported from [`parrot.conf.config`](ref:parrot.conf).
+Re-exported from [`parrot.conf.config`](API-Reference-parrot.conf).
 
 ## Alias `finalize_agent_registration`
 
-Re-exported from [`parrot.bots.factory.tools.finalize.finalize_agent_registration`](ref:parrot.bots.factory.tools.finalize).
+Re-exported from [`parrot.bots.factory.tools.finalize.finalize_agent_registration`](API-Reference-parrot.bots.factory.tools.finalize).

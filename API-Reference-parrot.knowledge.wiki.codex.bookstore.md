@@ -1,12 +1,12 @@
 # parrot.knowledge.wiki.codex.bookstore
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/codex/bookstore.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/codex/bookstore.py)
 
 Managed Bookstore MCP and skill installation for Codex.
 
 ## Alias `BOOKSTORE_SKILL`
 
-Re-exported from [`parrot.knowledge.wiki.codex.bookstore_assets.BOOKSTORE_SKILL`](ref:parrot.knowledge.wiki.codex.bookstore_assets).
+Re-exported from [`parrot.knowledge.wiki.codex.bookstore_assets.BOOKSTORE_SKILL`](API-Reference-parrot.knowledge.wiki.codex.bookstore_assets).
 
 ## Attribute `BOOKSTORE_SKIPPED`
 
@@ -59,7 +59,7 @@ Returns: `str`
 
 ## Alias `resolve_locations`
 
-Re-exported from [`parrot.knowledge.bookstore.config.resolve_locations`](ref:parrot.knowledge.bookstore.config).
+Re-exported from [`parrot.knowledge.bookstore.config.resolve_locations`](API-Reference-parrot.knowledge.bookstore.config).
 
 ## Function `uninstall_bookstore`
 

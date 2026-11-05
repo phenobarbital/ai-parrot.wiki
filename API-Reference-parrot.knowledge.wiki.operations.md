@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.operations
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/operations.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/operations.py)
 
 Framework-free wiki operations shared by the framework tools and the SDK MCP transport (FEAT-540 M3).
 
@@ -10,23 +10,23 @@ that map an :class:`OperationResult` onto a ``ToolResult``. This module must sta
 
 ## Alias `ADR_CATEGORY`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_CATEGORY`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_CATEGORY`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `ADR_MANAGED_PAGE`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_MANAGED_PAGE`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_MANAGED_PAGE`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `BaseWikiStore`
 
-Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `DEFAULT_BUDGET_TOKENS`
 
-Re-exported from [`parrot.knowledge.wiki.context.DEFAULT_BUDGET_TOKENS`](ref:parrot.knowledge.wiki.context).
+Re-exported from [`parrot.knowledge.wiki.context.DEFAULT_BUDGET_TOKENS`](API-Reference-parrot.knowledge.wiki.context).
 
 ## Alias `FindingRouter`
 
-Re-exported from [`parrot.knowledge.lint.routing.FindingRouter`](ref:parrot.knowledge.lint.routing).
+Re-exported from [`parrot.knowledge.lint.routing.FindingRouter`](API-Reference-parrot.knowledge.lint.routing).
 
 ## Attribute `HASHES_MAX_IDS`
 
@@ -64,11 +64,11 @@ Fields:
 
 ## Alias `LintOptions`
 
-Re-exported from [`parrot.knowledge.lint.LintOptions`](ref:parrot.knowledge.lint).
+Re-exported from [`parrot.knowledge.lint.LintOptions`](API-Reference-parrot.knowledge.lint).
 
 ## Alias `LintRunner`
 
-Re-exported from [`parrot.knowledge.lint.LintRunner`](ref:parrot.knowledge.lint).
+Re-exported from [`parrot.knowledge.lint.LintRunner`](API-Reference-parrot.knowledge.lint).
 
 ## Class `OperationResult`
 
@@ -113,7 +113,7 @@ Fields:
 
 ## Alias `SymbolRecord`
 
-Re-exported from [`parrot.knowledge.wiki.symbols.SymbolRecord`](ref:parrot.knowledge.wiki.symbols).
+Re-exported from [`parrot.knowledge.wiki.symbols.SymbolRecord`](API-Reference-parrot.knowledge.wiki.symbols).
 
 ## Class `SyncPagesInput`
 
@@ -141,7 +141,7 @@ Fields:
 
 ## Alias `WikiBookkeeper`
 
-Re-exported from [`parrot.knowledge.wiki.bookkeeper.WikiBookkeeper`](ref:parrot.knowledge.wiki.bookkeeper).
+Re-exported from [`parrot.knowledge.wiki.bookkeeper.WikiBookkeeper`](API-Reference-parrot.knowledge.wiki.bookkeeper).
 
 ## Class `WikiLintInput`
 
@@ -176,11 +176,11 @@ Fields:
 
 ## Alias `WikiPageRecord`
 
-Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `WikiProjectConfig`
 
-Re-exported from [`parrot.knowledge.wiki.project.WikiProjectConfig`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.WikiProjectConfig`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Class `WikiQueryInput`
 
@@ -237,15 +237,15 @@ Fields:
 
 ## Alias `WikiStoreBusy`
 
-Re-exported from [`parrot.knowledge.wiki.store.WikiStoreBusy`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.WikiStoreBusy`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `current_actor`
 
-Re-exported from [`parrot.knowledge.wiki.actor.current_actor`](ref:parrot.knowledge.wiki.actor).
+Re-exported from [`parrot.knowledge.wiki.actor.current_actor`](API-Reference-parrot.knowledge.wiki.actor).
 
 ## Alias `estimate_tokens`
 
-Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Attribute `logger`
 
@@ -437,4 +437,4 @@ Returns: `OperationResult`
 
 ## Alias `pack_results`
 
-Re-exported from [`parrot.knowledge.wiki.context.pack_results`](ref:parrot.knowledge.wiki.context).
+Re-exported from [`parrot.knowledge.wiki.context.pack_results`](API-Reference-parrot.knowledge.wiki.context).

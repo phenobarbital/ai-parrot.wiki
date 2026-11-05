@@ -1,6 +1,6 @@
 # parrot.roost.messages
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/roost/messages.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/roost/messages.py)
 
 Roost message model and the structural seam over the Squawk envelope (FEAT-747 M1).
 
@@ -18,7 +18,7 @@ Fields:
 
 ## Alias `CarrierKind`
 
-Re-exported from [`parrot.roost.performatives.CarrierKind`](ref:parrot.roost.performatives).
+Re-exported from [`parrot.roost.performatives.CarrierKind`](API-Reference-parrot.roost.performatives).
 
 ## Class `EnvelopeLike`
 
@@ -38,7 +38,7 @@ Attributes:
 
 ## Alias `FailureCode`
 
-Re-exported from [`parrot.roost.performatives.FailureCode`](ref:parrot.roost.performatives).
+Re-exported from [`parrot.roost.performatives.FailureCode`](API-Reference-parrot.roost.performatives).
 
 ## Class `FailureInfo`
 
@@ -54,7 +54,7 @@ Fields:
 
 ## Alias `InteractionProtocol`
 
-Re-exported from [`parrot.roost.performatives.InteractionProtocol`](ref:parrot.roost.performatives).
+Re-exported from [`parrot.roost.performatives.InteractionProtocol`](API-Reference-parrot.roost.performatives).
 
 ## Class `LocalEnvelope`
 
@@ -74,7 +74,7 @@ Fields:
 
 ## Alias `Performative`
 
-Re-exported from [`parrot.roost.performatives.Performative`](ref:parrot.roost.performatives).
+Re-exported from [`parrot.roost.performatives.Performative`](API-Reference-parrot.roost.performatives).
 
 ## Class `RoostMessage`
 
@@ -145,8 +145,8 @@ Returns: `Optional[str]`
 
 ## Alias `TraceContext`
 
-Re-exported from [`parrot.core.events.lifecycle.TraceContext`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.TraceContext`](API-Reference-parrot.core.events.lifecycle).
 
 ## Alias `obligation_for`
 
-Re-exported from [`parrot.roost.performatives.obligation_for`](ref:parrot.roost.performatives).
+Re-exported from [`parrot.roost.performatives.obligation_for`](API-Reference-parrot.roost.performatives).

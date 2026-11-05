@@ -1,6 +1,6 @@
 # parrot.handlers.agents.factory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/agents/factory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/agents/factory.py)
 
 HTTP handler for the AgentFactoryOrchestrator.
 
@@ -42,35 +42,35 @@ Returns: `web.Response`
 
 ## Alias `AgentFactoryOrchestrator`
 
-Re-exported from [`parrot.bots.factory.AgentFactoryOrchestrator`](ref:parrot.bots.factory).
+Re-exported from [`parrot.bots.factory.AgentFactoryOrchestrator`](API-Reference-parrot.bots.factory).
 
 ## Alias `FactoryRequest`
 
-Re-exported from [`parrot.bots.factory.FactoryRequest`](ref:parrot.bots.factory).
+Re-exported from [`parrot.bots.factory.FactoryRequest`](API-Reference-parrot.bots.factory).
 
 ## Alias `FactoryResult`
 
-Re-exported from [`parrot.bots.factory.FactoryResult`](ref:parrot.bots.factory).
+Re-exported from [`parrot.bots.factory.FactoryResult`](API-Reference-parrot.bots.factory).
 
 ## Alias `HumanChannel`
 
-Re-exported from [`parrot.human.channels.HumanChannel`](ref:parrot.human.channels).
+Re-exported from [`parrot.human.channels.HumanChannel`](API-Reference-parrot.human.channels).
 
 ## Alias `HumanInteraction`
 
-Re-exported from [`parrot.human.models.HumanInteraction`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.HumanInteraction`](API-Reference-parrot.human.models).
 
 ## Alias `HumanInteractionManager`
 
-Re-exported from [`parrot.human.manager.HumanInteractionManager`](ref:parrot.human.manager).
+Re-exported from [`parrot.human.manager.HumanInteractionManager`](API-Reference-parrot.human.manager).
 
 ## Alias `HumanResponse`
 
-Re-exported from [`parrot.human.models.HumanResponse`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.HumanResponse`](API-Reference-parrot.human.models).
 
 ## Alias `InteractionType`
 
-Re-exported from [`parrot.human.models.InteractionType`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.InteractionType`](API-Reference-parrot.human.models).
 
 ## Function `build_auto_approve_manager`
 

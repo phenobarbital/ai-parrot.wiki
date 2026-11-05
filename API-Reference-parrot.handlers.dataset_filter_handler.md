@@ -1,6 +1,6 @@
 # parrot.handlers.dataset_filter_handler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/handlers/dataset_filter_handler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/handlers/dataset_filter_handler.py)
 
 Dataset common-field filter HTTP handler and AgenTalk envelope (FEAT-225 Module 7).
 
@@ -112,10 +112,10 @@ Returns: `web.Response` — JSON ``FilterResult`` with ``applied`` and ``skipped
 
 ## Alias `DatasetManager`
 
-Re-exported from [`parrot.tools.dataset_manager.tool.DatasetManager`](ref:parrot.tools.dataset_manager.tool).
+Re-exported from [`parrot.tools.dataset_manager.tool.DatasetManager`](API-Reference-parrot.tools.dataset_manager.tool).
 
 ## Alias `FilterResult`
 
-Re-exported from [`parrot.tools.dataset_manager.filtering.contracts.FilterResult`](ref:parrot.tools.dataset_manager.filtering.contracts).
+Re-exported from [`parrot.tools.dataset_manager.filtering.contracts.FilterResult`](API-Reference-parrot.tools.dataset_manager.filtering.contracts).
 
 ## Attribute `logger`

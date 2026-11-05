@@ -1,6 +1,6 @@
 # parrot_loaders.vimeo
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-loaders/src/parrot_loaders/vimeo.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-loaders/src/parrot_loaders/vimeo.py)
 
 ## Class `VimeoLoader`
 
@@ -36,4 +36,4 @@ Returns: `list`
 
 ## Alias `YoutubeLoader`
 
-Re-exported from [`parrot_loaders.youtube.YoutubeLoader`](ref:parrot_loaders.youtube).
+Re-exported from [`parrot_loaders.youtube.YoutubeLoader`](API-Reference-parrot_loaders.youtube).

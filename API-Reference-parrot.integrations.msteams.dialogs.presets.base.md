@@ -1,6 +1,6 @@
 # parrot.integrations.msteams.dialogs.presets.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/dialogs/presets/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msteams/dialogs/presets/base.py)
 
 Base Form Dialog with common functionality.
 
@@ -190,11 +190,11 @@ Returns: `DialogTurnResult`
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot.forms.FormSchema`](ref:parrot.forms).
+Re-exported from `parrot.forms.FormSchema`.
 
 ## Alias `StyleSchema`
 
-Re-exported from [`parrot.forms.StyleSchema`](ref:parrot.forms).
+Re-exported from `parrot.forms.StyleSchema`.
 
 ## Attribute `VALIDATION_ERRORS_KEY`
 

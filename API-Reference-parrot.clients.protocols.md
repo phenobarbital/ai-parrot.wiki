@@ -1,6 +1,6 @@
 # parrot.clients.protocols
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/clients/protocols.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/clients/protocols.py)
 
 Structural protocols for client capabilities (FEAT-416).
 
@@ -11,11 +11,11 @@ not part of the ``AbstractClient`` ABC itself. Follows the same
 
 ## Alias `LiveVoiceResponse`
 
-Re-exported from [`parrot.models.voice.LiveVoiceResponse`](ref:parrot.models.voice).
+Re-exported from [`parrot.models.voice.LiveVoiceResponse`](API-Reference-parrot.models.voice).
 
 ## Alias `VoiceCapabilities`
 
-Re-exported from [`parrot.models.voice.VoiceCapabilities`](ref:parrot.models.voice).
+Re-exported from [`parrot.models.voice.VoiceCapabilities`](API-Reference-parrot.models.voice).
 
 ## Class `VoiceCapable`
 
@@ -63,4 +63,4 @@ Returns: `AsyncIterator[LiveVoiceResponse]`
 
 ## Alias `VoiceStreamOptions`
 
-Re-exported from [`parrot.models.voice.VoiceStreamOptions`](ref:parrot.models.voice).
+Re-exported from [`parrot.models.voice.VoiceStreamOptions`](API-Reference-parrot.models.voice).

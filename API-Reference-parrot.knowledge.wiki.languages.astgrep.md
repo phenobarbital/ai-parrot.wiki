@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.languages.astgrep
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/languages/astgrep.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/languages/astgrep.py)
 
 Optional ast-grep structural extraction seam for the wiki scanners.
 
@@ -90,19 +90,19 @@ Returns: `RuleSet | None` — The validated :class:`RuleSet`, or ``None`` when n
 
 ## Alias `StructuralOutline`
 
-Re-exported from [`parrot.knowledge.wiki.symbols.StructuralOutline`](ref:parrot.knowledge.wiki.symbols).
+Re-exported from [`parrot.knowledge.wiki.symbols.StructuralOutline`](API-Reference-parrot.knowledge.wiki.symbols).
 
 ## Alias `SymbolKind`
 
-Re-exported from [`parrot.knowledge.wiki.symbols.SymbolKind`](ref:parrot.knowledge.wiki.symbols).
+Re-exported from [`parrot.knowledge.wiki.symbols.SymbolKind`](API-Reference-parrot.knowledge.wiki.symbols).
 
 ## Alias `SymbolRecord`
 
-Re-exported from [`parrot.knowledge.wiki.symbols.SymbolRecord`](ref:parrot.knowledge.wiki.symbols).
+Re-exported from [`parrot.knowledge.wiki.symbols.SymbolRecord`](API-Reference-parrot.knowledge.wiki.symbols).
 
 ## Alias `SymbolRef`
 
-Re-exported from [`parrot.knowledge.wiki.symbols.SymbolRef`](ref:parrot.knowledge.wiki.symbols).
+Re-exported from [`parrot.knowledge.wiki.symbols.SymbolRef`](API-Reference-parrot.knowledge.wiki.symbols).
 
 ## Class `SymbolSpec`
 
@@ -416,7 +416,7 @@ Returns: `str`
 
 ## Alias `sha1_of_text`
 
-Re-exported from [`parrot.knowledge.wiki.symbols.sha1_of_text`](ref:parrot.knowledge.wiki.symbols).
+Re-exported from [`parrot.knowledge.wiki.symbols.sha1_of_text`](API-Reference-parrot.knowledge.wiki.symbols).
 
 ## Function `supported_language`
 

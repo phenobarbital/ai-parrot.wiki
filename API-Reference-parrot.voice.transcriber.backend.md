@@ -1,6 +1,6 @@
 # parrot.voice.transcriber.backend
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/voice/transcriber/backend.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/voice/transcriber/backend.py)
 
 Abstract Transcriber Backend.
 
@@ -85,4 +85,4 @@ Example::
 
 ## Alias `TranscriptionResult`
 
-Re-exported from [`parrot.voice.transcriber.models.TranscriptionResult`](ref:parrot.voice.transcriber.models).
+Re-exported from [`parrot.voice.transcriber.models.TranscriptionResult`](API-Reference-parrot.voice.transcriber.models).

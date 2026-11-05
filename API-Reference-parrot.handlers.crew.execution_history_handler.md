@@ -1,6 +1,6 @@
 # parrot.handlers.crew.execution_history_handler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/crew/execution_history_handler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/crew/execution_history_handler.py)
 
 REST API Handler for AgentCrew Saved Execution History (FEAT-307).
 
@@ -67,36 +67,36 @@ Delete a saved execution.
 
 ## Alias `CrewNotFoundError`
 
-Re-exported from [`parrot.handlers.crew.saved_execution_service.CrewNotFoundError`](ref:parrot.handlers.crew.saved_execution_service).
+Re-exported from [`parrot.handlers.crew.saved_execution_service.CrewNotFoundError`](API-Reference-parrot.handlers.crew.saved_execution_service).
 
 ## Alias `ExecutionFilter`
 
-Re-exported from [`parrot.handlers.crew.models.ExecutionFilter`](ref:parrot.handlers.crew.models).
+Re-exported from [`parrot.handlers.crew.models.ExecutionFilter`](API-Reference-parrot.handlers.crew.models).
 
 ## Alias `ExecutionNotFoundError`
 
-Re-exported from [`parrot.handlers.crew.saved_execution_service.ExecutionNotFoundError`](ref:parrot.handlers.crew.saved_execution_service).
+Re-exported from [`parrot.handlers.crew.saved_execution_service.ExecutionNotFoundError`](API-Reference-parrot.handlers.crew.saved_execution_service).
 
 ## Alias `ReplayValidationError`
 
-Re-exported from [`parrot.handlers.crew.saved_execution_service.ReplayValidationError`](ref:parrot.handlers.crew.saved_execution_service).
+Re-exported from [`parrot.handlers.crew.saved_execution_service.ReplayValidationError`](API-Reference-parrot.handlers.crew.saved_execution_service).
 
 ## Alias `SavedExecutionService`
 
-Re-exported from [`parrot.handlers.crew.saved_execution_service.SavedExecutionService`](ref:parrot.handlers.crew.saved_execution_service).
+Re-exported from [`parrot.handlers.crew.saved_execution_service.SavedExecutionService`](API-Reference-parrot.handlers.crew.saved_execution_service).
 
 ## Alias `ScheduleRequest`
 
-Re-exported from [`parrot.handlers.crew.models.ScheduleRequest`](ref:parrot.handlers.crew.models).
+Re-exported from [`parrot.handlers.crew.models.ScheduleRequest`](API-Reference-parrot.handlers.crew.models).
 
 ## Alias `SchedulerUnavailableError`
 
-Re-exported from [`parrot.handlers.crew.saved_execution_service.SchedulerUnavailableError`](ref:parrot.handlers.crew.saved_execution_service).
+Re-exported from [`parrot.handlers.crew.saved_execution_service.SchedulerUnavailableError`](API-Reference-parrot.handlers.crew.saved_execution_service).
 
 ## Alias `get_result_storage`
 
-Re-exported from [`parrot.bots.flows.core.storage.backends.get_result_storage`](ref:parrot.bots.flows.core.storage.backends).
+Re-exported from [`parrot.bots.flows.core.storage.backends.get_result_storage`](API-Reference-parrot.bots.flows.core.storage.backends).
 
 ## Alias `resolve_session_tenant`
 
-Re-exported from [`parrot.handlers.crew._tenancy.resolve_session_tenant`](ref:parrot.handlers.crew._tenancy).
+Re-exported from [`parrot.handlers.crew._tenancy.resolve_session_tenant`](API-Reference-parrot.handlers.crew._tenancy).

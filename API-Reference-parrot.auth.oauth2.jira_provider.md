@@ -1,6 +1,6 @@
 # parrot.auth.oauth2.jira_provider
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/auth/oauth2/jira_provider.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/oauth2/jira_provider.py)
 
 Jira OAuth2 provider for the AI-Parrot integrations registry.
 
@@ -9,7 +9,7 @@ no Jira-specific business logic lives here) and the ``JiraToolkit`` factory.
 
 ## Alias `CredentialResolver`
 
-Re-exported from [`parrot.auth.credentials.CredentialResolver`](ref:parrot.auth.credentials).
+Re-exported from [`parrot.auth.credentials.CredentialResolver`](API-Reference-parrot.auth.credentials).
 
 ## Class `JiraOAuth2Provider`
 
@@ -58,10 +58,10 @@ enforces this at construction; see jiratoolkit.py:766-770).
 
 ## Alias `JiraOAuthManager`
 
-Re-exported from [`parrot.auth.jira_oauth.JiraOAuthManager`](ref:parrot.auth.jira_oauth).
+Re-exported from [`parrot.auth.jira_oauth.JiraOAuthManager`](API-Reference-parrot.auth.jira_oauth).
 
 ## Alias `OAuth2Provider`
 
-Re-exported from [`parrot.auth.oauth2.registry.OAuth2Provider`](ref:parrot.auth.oauth2.registry).
+Re-exported from [`parrot.auth.oauth2.registry.OAuth2Provider`](API-Reference-parrot.auth.oauth2.registry).
 
 ## Attribute `logger`

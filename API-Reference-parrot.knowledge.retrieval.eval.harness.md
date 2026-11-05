@@ -1,6 +1,6 @@
 # parrot.knowledge.retrieval.eval.harness
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/retrieval/eval/harness.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/retrieval/eval/harness.py)
 
 The evaluation harness itself (spec §7): golden set + routing eval + head-to-head.
 
@@ -11,7 +11,7 @@ retriever it measures.
 
 ## Alias `ClassMetrics`
 
-Re-exported from [`parrot.knowledge.retrieval.eval.metrics.ClassMetrics`](ref:parrot.knowledge.retrieval.eval.metrics).
+Re-exported from [`parrot.knowledge.retrieval.eval.metrics.ClassMetrics`](API-Reference-parrot.knowledge.retrieval.eval.metrics).
 
 ## Class `GoldenQuery`
 
@@ -59,15 +59,15 @@ Fields:
 
 ## Alias `LatencyPercentiles`
 
-Re-exported from [`parrot.knowledge.retrieval.eval.metrics.LatencyPercentiles`](ref:parrot.knowledge.retrieval.eval.metrics).
+Re-exported from [`parrot.knowledge.retrieval.eval.metrics.LatencyPercentiles`](API-Reference-parrot.knowledge.retrieval.eval.metrics).
 
 ## Alias `QueryClass`
 
-Re-exported from [`parrot.knowledge.retrieval.classifier.QueryClass`](ref:parrot.knowledge.retrieval.classifier).
+Re-exported from [`parrot.knowledge.retrieval.classifier.QueryClass`](API-Reference-parrot.knowledge.retrieval.classifier).
 
 ## Alias `QueryClassifier`
 
-Re-exported from [`parrot.knowledge.retrieval.classifier.QueryClassifier`](ref:parrot.knowledge.retrieval.classifier).
+Re-exported from [`parrot.knowledge.retrieval.classifier.QueryClassifier`](API-Reference-parrot.knowledge.retrieval.classifier).
 
 ## Class `RoutingEvalReport`
 
@@ -86,7 +86,7 @@ Fields:
 
 ## Alias `latency_percentiles`
 
-Re-exported from [`parrot.knowledge.retrieval.eval.metrics.latency_percentiles`](ref:parrot.knowledge.retrieval.eval.metrics).
+Re-exported from [`parrot.knowledge.retrieval.eval.metrics.latency_percentiles`](API-Reference-parrot.knowledge.retrieval.eval.metrics).
 
 ## Function `load_golden_set`
 
@@ -104,11 +104,11 @@ Returns: `GoldenSet` — The parsed, validated `GoldenSet`.
 
 ## Alias `precision_recall_per_class`
 
-Re-exported from [`parrot.knowledge.retrieval.eval.metrics.precision_recall_per_class`](ref:parrot.knowledge.retrieval.eval.metrics).
+Re-exported from [`parrot.knowledge.retrieval.eval.metrics.precision_recall_per_class`](API-Reference-parrot.knowledge.retrieval.eval.metrics).
 
 ## Alias `recall_at_k`
 
-Re-exported from [`parrot.knowledge.retrieval.eval.metrics.recall_at_k`](ref:parrot.knowledge.retrieval.eval.metrics).
+Re-exported from [`parrot.knowledge.retrieval.eval.metrics.recall_at_k`](API-Reference-parrot.knowledge.retrieval.eval.metrics).
 
 ## Function `run_head_to_head`
 
@@ -156,4 +156,4 @@ Returns: `RoutingEvalReport` — The computed `RoutingEvalReport`.
 
 ## Alias `traversal_free_fraction`
 
-Re-exported from [`parrot.knowledge.retrieval.eval.metrics.traversal_free_fraction`](ref:parrot.knowledge.retrieval.eval.metrics).
+Re-exported from [`parrot.knowledge.retrieval.eval.metrics.traversal_free_fraction`](API-Reference-parrot.knowledge.retrieval.eval.metrics).

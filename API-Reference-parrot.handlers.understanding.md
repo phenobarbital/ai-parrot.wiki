@@ -1,6 +1,6 @@
 # parrot.handlers.understanding
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/understanding.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/understanding.py)
 
 HTTP handler for image and video understanding via Google GenAI.
 
@@ -62,12 +62,12 @@ Returns: `web.Response` — 200 JSON payload with the request schema, supported 
 
 ## Alias `UnderstandingRequest`
 
-Re-exported from [`parrot.handlers.models.understanding.UnderstandingRequest`](ref:parrot.handlers.models.understanding).
+Re-exported from [`parrot.handlers.models.understanding.UnderstandingRequest`](API-Reference-parrot.handlers.models.understanding).
 
 ## Alias `UnderstandingResponse`
 
-Re-exported from [`parrot.handlers.models.understanding.UnderstandingResponse`](ref:parrot.handlers.models.understanding).
+Re-exported from [`parrot.handlers.models.understanding.UnderstandingResponse`](API-Reference-parrot.handlers.models.understanding).
 
 ## Alias `media_type_from_filename`
 
-Re-exported from [`parrot.handlers.models.understanding.media_type_from_filename`](ref:parrot.handlers.models.understanding).
+Re-exported from [`parrot.handlers.models.understanding.media_type_from_filename`](API-Reference-parrot.handlers.models.understanding).

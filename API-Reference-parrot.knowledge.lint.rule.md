@@ -1,20 +1,20 @@
 # parrot.knowledge.lint.rule
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/lint/rule.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/lint/rule.py)
 
 LintRule protocol and fingerprint helper (FEAT-625).
 
 ## Alias `Finding`
 
-Re-exported from [`parrot.knowledge.lint.models.Finding`](ref:parrot.knowledge.lint.models).
+Re-exported from [`parrot.knowledge.lint.models.Finding`](API-Reference-parrot.knowledge.lint.models).
 
 ## Alias `FixResult`
 
-Re-exported from [`parrot.knowledge.lint.models.FixResult`](ref:parrot.knowledge.lint.models).
+Re-exported from [`parrot.knowledge.lint.models.FixResult`](API-Reference-parrot.knowledge.lint.models).
 
 ## Alias `LintContext`
 
-Re-exported from [`parrot.knowledge.lint.context.LintContext`](ref:parrot.knowledge.lint.context).
+Re-exported from [`parrot.knowledge.lint.context.LintContext`](API-Reference-parrot.knowledge.lint.context).
 
 ## Class `LintRule`
 
@@ -55,7 +55,7 @@ Returns: `FixResult | None`
 
 ## Alias `Severity`
 
-Re-exported from [`parrot.knowledge.lint.models.Severity`](ref:parrot.knowledge.lint.models).
+Re-exported from [`parrot.knowledge.lint.models.Severity`](API-Reference-parrot.knowledge.lint.models).
 
 ## Function `make_fingerprint`
 

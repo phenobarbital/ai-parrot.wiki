@@ -1,6 +1,6 @@
 # parrot.memory.compaction.recover
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/memory/compaction/recover.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/memory/compaction/recover.py)
 
 ``read_omitted_content`` recovery tool for per-turn conversation compaction (FEAT-525).
 
@@ -18,11 +18,11 @@ is the bot's job).
 
 ## Alias `ConversationMemory`
 
-Re-exported from [`parrot.memory.abstract.ConversationMemory`](ref:parrot.memory.abstract).
+Re-exported from [`parrot.memory.abstract.ConversationMemory`](API-Reference-parrot.memory.abstract).
 
 ## Alias `EXPIRED_MESSAGE`
 
-Re-exported from [`parrot.memory.compaction.omission.EXPIRED_MESSAGE`](ref:parrot.memory.compaction.omission).
+Re-exported from [`parrot.memory.compaction.omission.EXPIRED_MESSAGE`](API-Reference-parrot.memory.compaction.omission).
 
 ## Attribute `NO_ARGS_MESSAGE`
 
@@ -58,14 +58,14 @@ Returns: `Callable[..., Awaitable[str]]` — An ``async def read_omitted_content
 
 ## Alias `current_memory_key_id`
 
-Re-exported from [`parrot.observability.context.current_memory_key_id`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_memory_key_id`](API-Reference-parrot.observability.context).
 
 ## Alias `current_session_id`
 
-Re-exported from [`parrot.observability.context.current_session_id`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_session_id`](API-Reference-parrot.observability.context).
 
 ## Alias `current_user_id`
 
-Re-exported from [`parrot.observability.context.current_user_id`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_user_id`](API-Reference-parrot.observability.context).
 
 ## Attribute `logger`

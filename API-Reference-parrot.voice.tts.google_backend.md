@@ -1,6 +1,6 @@
 # parrot.voice.tts.google_backend
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/voice/tts/google_backend.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/voice/tts/google_backend.py)
 
 Google TTS Backend.
 
@@ -16,11 +16,11 @@ Added by FEAT-213 (Telegram Voice Reply TTS Output).
 
 ## Alias `AbstractTTSBackend`
 
-Re-exported from [`parrot.voice.tts.backend.AbstractTTSBackend`](ref:parrot.voice.tts.backend).
+Re-exported from [`parrot.voice.tts.backend.AbstractTTSBackend`](API-Reference-parrot.voice.tts.backend).
 
 ## Alias `GoogleGenAIClient`
 
-Re-exported from [`parrot.clients.google.GoogleGenAIClient`](ref:parrot.clients.google).
+Re-exported from [`parrot.clients.google.GoogleGenAIClient`](API-Reference-parrot.clients.google).
 
 ## Class `GoogleTTSBackend`
 
@@ -86,4 +86,4 @@ method clears the internal reference to allow garbage collection.
 
 ## Alias `SynthesisResult`
 
-Re-exported from [`parrot.voice.tts.models.SynthesisResult`](ref:parrot.voice.tts.models).
+Re-exported from [`parrot.voice.tts.models.SynthesisResult`](API-Reference-parrot.voice.tts.models).

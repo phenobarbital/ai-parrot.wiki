@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/graphindex/cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/graphindex/cli.py)
 
 GraphIndex CLI — build a knowledge graph from a code repository.
 
@@ -31,25 +31,25 @@ pipeline; this CLI intentionally covers only the local code path.
 
 ## Alias `CodeExtractor`
 
-Re-exported from [`parrot.knowledge.graphindex.extractors.code.CodeExtractor`](ref:parrot.knowledge.graphindex.extractors.code).
+Re-exported from [`parrot.knowledge.graphindex.extractors.code.CodeExtractor`](API-Reference-parrot.knowledge.graphindex.extractors.code).
 
 ## Attribute `DEFAULT_OUTPUT_DIRNAME`
 
 ## Alias `GraphAssembler`
 
-Re-exported from [`parrot.knowledge.graphindex.assemble.GraphAssembler`](ref:parrot.knowledge.graphindex.assemble).
+Re-exported from [`parrot.knowledge.graphindex.assemble.GraphAssembler`](API-Reference-parrot.knowledge.graphindex.assemble).
 
 ## Alias `SCAN_EXCLUDE_DIRS`
 
-Re-exported from [`parrot.knowledge.scan_excludes.SCAN_EXCLUDE_DIRS`](ref:parrot.knowledge.scan_excludes).
+Re-exported from [`parrot.knowledge.scan_excludes.SCAN_EXCLUDE_DIRS`](API-Reference-parrot.knowledge.scan_excludes).
 
 ## Alias `UniversalEdge`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.UniversalEdge`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.UniversalEdge`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `UniversalNode`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Function `build_code_graph`
 
@@ -72,11 +72,11 @@ Returns: `dict` — A summary dict with counts, output paths, top god nodes and 
 
 ## Alias `compute_analytics`
 
-Re-exported from [`parrot.knowledge.graphindex.analytics.compute_analytics`](ref:parrot.knowledge.graphindex.analytics).
+Re-exported from [`parrot.knowledge.graphindex.analytics.compute_analytics`](API-Reference-parrot.knowledge.graphindex.analytics).
 
 ## Alias `detect_communities`
 
-Re-exported from [`parrot.knowledge.graphindex.communities.detect_communities`](ref:parrot.knowledge.graphindex.communities).
+Re-exported from [`parrot.knowledge.graphindex.communities.detect_communities`](API-Reference-parrot.knowledge.graphindex.communities).
 
 ## Function `discover_python_files`
 
@@ -97,11 +97,11 @@ Returns: `list[Path]` — A sorted list of ``.py`` file paths (deterministic ord
 
 ## Alias `export_graph`
 
-Re-exported from [`parrot.knowledge.graphindex.export_html.export_graph`](ref:parrot.knowledge.graphindex.export_html).
+Re-exported from [`parrot.knowledge.graphindex.export_html.export_graph`](API-Reference-parrot.knowledge.graphindex.export_html).
 
 ## Alias `generate_report`
 
-Re-exported from [`parrot.knowledge.graphindex.analytics.generate_report`](ref:parrot.knowledge.graphindex.analytics).
+Re-exported from [`parrot.knowledge.graphindex.analytics.generate_report`](API-Reference-parrot.knowledge.graphindex.analytics).
 
 ## Attribute `logger`
 

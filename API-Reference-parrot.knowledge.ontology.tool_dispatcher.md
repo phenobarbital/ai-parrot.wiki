@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.tool_dispatcher
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/tool_dispatcher.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/ontology/tool_dispatcher.py)
 
 Jinja2-based tool call dispatcher for the ontology pipeline (FEAT-158).
 
@@ -35,11 +35,11 @@ parameters, not HTML. Safety lives in per-filter escapers (``jql_quote``,
 
 ## Alias `AuthorizationRequired`
 
-Re-exported from [`parrot.auth.exceptions.AuthorizationRequired`](ref:parrot.auth.exceptions).
+Re-exported from [`parrot.auth.exceptions.AuthorizationRequired`](API-Reference-parrot.auth.exceptions).
 
 ## Alias `PermissionContext`
 
-Re-exported from [`parrot.auth.permission.PermissionContext`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.PermissionContext`](API-Reference-parrot.auth.permission).
 
 ## Class `RenderError`
 
@@ -112,15 +112,15 @@ cannot resolve OAuth credentials. Propagated unchanged.
 
 ## Alias `ToolCallSpec`
 
-Re-exported from [`parrot.knowledge.ontology.schema.ToolCallSpec`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.ToolCallSpec`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `ToolManager`
 
-Re-exported from [`parrot.tools.manager.ToolManager`](ref:parrot.tools.manager).
+Re-exported from [`parrot.tools.manager.ToolManager`](API-Reference-parrot.tools.manager).
 
 ## Alias `UserSession`
 
-Re-exported from [`parrot.auth.permission.UserSession`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.UserSession`](API-Reference-parrot.auth.permission).
 
 ## Function `jira_accounts`
 

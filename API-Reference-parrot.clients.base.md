@@ -1,10 +1,10 @@
 # parrot.clients.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/clients/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/clients/base.py)
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.AIMessage`](ref:parrot.models).
+Re-exported from [`parrot.models.AIMessage`](API-Reference-parrot.models).
 
 ## Class `AbstractClient`
 
@@ -324,11 +324,11 @@ Raises:
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Alias `AfterClientCallEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.AfterClientCallEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.AfterClientCallEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Class `BatchRequest`
 
@@ -348,47 +348,47 @@ Fields:
 
 ## Alias `BeforeClientCallEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.BeforeClientCallEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.BeforeClientCallEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `BudgetDefaults`
 
-Re-exported from [`parrot.clients.budget_scope.BudgetDefaults`](ref:parrot.clients.budget_scope).
+Re-exported from [`parrot.clients.budget_scope.BudgetDefaults`](API-Reference-parrot.clients.budget_scope).
 
 ## Alias `BudgetRequest`
 
-Re-exported from [`parrot.clients.budget_scope.BudgetRequest`](ref:parrot.clients.budget_scope).
+Re-exported from [`parrot.clients.budget_scope.BudgetRequest`](API-Reference-parrot.clients.budget_scope).
 
 ## Alias `BudgetUnsupported`
 
-Re-exported from [`parrot.core.exceptions.BudgetUnsupported`](ref:parrot.core.exceptions).
+Re-exported from [`parrot.core.exceptions.BudgetUnsupported`](API-Reference-parrot.core.exceptions).
 
 ## Alias `ClientCallFailedEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.ClientCallFailedEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.ClientCallFailedEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `ClientRoundEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.ClientRoundEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.ClientRoundEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `CompletionUsage`
 
-Re-exported from [`parrot.models.basic.CompletionUsage`](ref:parrot.models.basic).
+Re-exported from [`parrot.models.basic.CompletionUsage`](API-Reference-parrot.models.basic).
 
 ## Alias `EventEmitterMixin`
 
-Re-exported from [`parrot.core.events.lifecycle.EventEmitterMixin`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.EventEmitterMixin`](API-Reference-parrot.core.events.lifecycle).
 
 ## Alias `HistoryMessage`
 
-Re-exported from [`parrot.memory.render.HistoryMessage`](ref:parrot.memory.render).
+Re-exported from [`parrot.memory.render.HistoryMessage`](API-Reference-parrot.memory.render).
 
 ## Alias `InvokeError`
 
-Re-exported from [`parrot.exceptions.InvokeError`](ref:parrot.exceptions).
+Re-exported from [`parrot.exceptions.InvokeError`](API-Reference-parrot.exceptions).
 
 ## Alias `InvokeResult`
 
-Re-exported from [`parrot.models.responses.InvokeResult`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.InvokeResult`](API-Reference-parrot.models.responses).
 
 ## Attribute `LLM_PRESETS`
 
@@ -411,11 +411,11 @@ Attributes:
 
 ## Alias `OutputFormat`
 
-Re-exported from [`parrot.models.OutputFormat`](ref:parrot.models).
+Re-exported from [`parrot.models.OutputFormat`](API-Reference-parrot.models).
 
 ## Alias `PythonREPLTool`
 
-Re-exported from [`parrot.tools.pythonrepl.PythonREPLTool`](ref:parrot.tools.pythonrepl).
+Re-exported from [`parrot.tools.pythonrepl.PythonREPLTool`](API-Reference-parrot.tools.pythonrepl).
 
 ## Class `RetryConfig`
 
@@ -455,7 +455,7 @@ Configuration for streaming retry behavior.
 
 ## Alias `StructuredOutputConfig`
 
-Re-exported from [`parrot.models.StructuredOutputConfig`](ref:parrot.models).
+Re-exported from [`parrot.models.StructuredOutputConfig`](API-Reference-parrot.models).
 
 ## Class `TokenRetryMixin`
 
@@ -505,59 +505,59 @@ Returns: `int`
 
 ## Alias `ToolDefinition`
 
-Re-exported from [`parrot.tools.manager.ToolDefinition`](ref:parrot.tools.manager).
+Re-exported from [`parrot.tools.manager.ToolDefinition`](API-Reference-parrot.tools.manager).
 
 ## Alias `ToolFormat`
 
-Re-exported from [`parrot.tools.manager.ToolFormat`](ref:parrot.tools.manager).
+Re-exported from [`parrot.tools.manager.ToolFormat`](API-Reference-parrot.tools.manager).
 
 ## Alias `ToolManager`
 
-Re-exported from [`parrot.tools.manager.ToolManager`](ref:parrot.tools.manager).
+Re-exported from [`parrot.tools.manager.ToolManager`](API-Reference-parrot.tools.manager).
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot.tools.abstract.ToolResult`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.ToolResult`](API-Reference-parrot.tools.abstract).
 
 ## Alias `TraceContext`
 
-Re-exported from [`parrot.core.events.lifecycle.TraceContext`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.TraceContext`](API-Reference-parrot.core.events.lifecycle).
 
 ## Alias `TruncatedResponseError`
 
-Re-exported from [`parrot.exceptions.TruncatedResponseError`](ref:parrot.exceptions).
+Re-exported from [`parrot.exceptions.TruncatedResponseError`](API-Reference-parrot.exceptions).
 
 ## Alias `budget_entry`
 
-Re-exported from [`parrot.clients.budget_scope.budget_entry`](ref:parrot.clients.budget_scope).
+Re-exported from [`parrot.clients.budget_scope.budget_entry`](API-Reference-parrot.clients.budget_scope).
 
 ## Alias `current_agent_name`
 
-Re-exported from [`parrot.observability.context.current_agent_name`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_agent_name`](API-Reference-parrot.observability.context).
 
 ## Alias `current_session_id`
 
-Re-exported from [`parrot.observability.context.current_session_id`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_session_id`](API-Reference-parrot.observability.context).
 
 ## Alias `current_tenant`
 
-Re-exported from [`parrot.observability.context.current_tenant`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_tenant`](API-Reference-parrot.observability.context).
 
 ## Alias `current_user_id`
 
-Re-exported from [`parrot.observability.context.current_user_id`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_user_id`](API-Reference-parrot.observability.context).
 
 ## Alias `get_shared_cost_calculator`
 
-Re-exported from [`parrot.observability.cost.get_shared_cost_calculator`](ref:parrot.observability.cost).
+Re-exported from [`parrot.observability.cost.get_shared_cost_calculator`](API-Reference-parrot.observability.cost).
 
 ## Alias `last_call_cost`
 
-Re-exported from [`parrot.observability.cost.last_call_cost`](ref:parrot.observability.cost).
+Re-exported from [`parrot.observability.cost.last_call_cost`](API-Reference-parrot.observability.cost).
 
 ## Alias `lazy_import`
 
-Re-exported from [`parrot._imports.lazy_import`](ref:parrot._imports).
+Re-exported from [`parrot._imports.lazy_import`](API-Reference-parrot._imports).
 
 ## Function `register_python_tool`
 

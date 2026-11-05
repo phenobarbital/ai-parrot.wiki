@@ -1,6 +1,6 @@
 # parrot.human.channels.telegram
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/human/channels/telegram.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/human/channels/telegram.py)
 
 Telegram Human Channel for AI-Parrot HITL.
 
@@ -20,33 +20,33 @@ share the same aiogram Bot instance or use a dedicated one for HITL.
 
 ## Alias `ChannelRegistry`
 
-Re-exported from [`parrot.human.channels.ChannelRegistry`](ref:parrot.human.channels).
+Re-exported from [`parrot.human.channels.ChannelRegistry`](API-Reference-parrot.human.channels).
 
 ## Alias `ChoiceOption`
 
-Re-exported from [`parrot.human.models.ChoiceOption`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.ChoiceOption`](API-Reference-parrot.human.models).
 
 ## Alias `ESCALATE_OPTION_KEY`
 
-Re-exported from [`parrot.human.channels.base.ESCALATE_OPTION_KEY`](ref:parrot.human.channels.base).
+Re-exported from [`parrot.human.channels.base.ESCALATE_OPTION_KEY`](API-Reference-parrot.human.channels.base).
 
 ## Attribute `HAS_AIOGRAM`
 
 ## Alias `HumanChannel`
 
-Re-exported from [`parrot.human.channels.base.HumanChannel`](ref:parrot.human.channels.base).
+Re-exported from [`parrot.human.channels.base.HumanChannel`](API-Reference-parrot.human.channels.base).
 
 ## Alias `HumanInteraction`
 
-Re-exported from [`parrot.human.models.HumanInteraction`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.HumanInteraction`](API-Reference-parrot.human.models).
 
 ## Alias `HumanResponse`
 
-Re-exported from [`parrot.human.models.HumanResponse`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.HumanResponse`](API-Reference-parrot.human.models).
 
 ## Alias `InteractionType`
 
-Re-exported from [`parrot.human.models.InteractionType`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.InteractionType`](API-Reference-parrot.human.models).
 
 ## Class `TelegramHumanChannel`
 

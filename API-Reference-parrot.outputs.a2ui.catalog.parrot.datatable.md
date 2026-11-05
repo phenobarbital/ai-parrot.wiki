@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog.parrot.datatable
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/datatable.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/datatable.py)
 
 A2UI ``DataTable`` catalog component (Module 5, FEAT-470 TASK-2539 — v1.0 lowering).
 
@@ -19,19 +19,19 @@ this module eagerly walking an already-resolved row list.
 
 ## Alias `BasicNode`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.base.BasicNode`](ref:parrot.outputs.a2ui.catalog.base).
+Re-exported from [`parrot.outputs.a2ui.catalog.base.BasicNode`](API-Reference-parrot.outputs.a2ui.catalog.base).
 
 ## Alias `BasicTree`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.base.BasicTree`](ref:parrot.outputs.a2ui.catalog.base).
+Re-exported from [`parrot.outputs.a2ui.catalog.base.BasicTree`](API-Reference-parrot.outputs.a2ui.catalog.base).
 
 ## Alias `ChildTemplate`
 
-Re-exported from [`parrot.outputs.a2ui.models.ChildTemplate`](ref:parrot.outputs.a2ui.models).
+Re-exported from [`parrot.outputs.a2ui.models.ChildTemplate`](API-Reference-parrot.outputs.a2ui.models).
 
 ## Alias `Component`
 
-Re-exported from [`parrot.outputs.a2ui.models.Component`](ref:parrot.outputs.a2ui.models).
+Re-exported from [`parrot.outputs.a2ui.models.Component`](API-Reference-parrot.outputs.a2ui.models).
 
 ## Attribute `DATATABLE_INSTRUCTIONS`
 
@@ -58,12 +58,12 @@ Returns: `BasicTree`
 
 ## Alias `StructuredTableConfig`
 
-Re-exported from [`parrot.models.outputs.StructuredTableConfig`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.StructuredTableConfig`](API-Reference-parrot.models.outputs).
 
 ## Alias `derive_schema`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.parrot._derive.derive_schema`](ref:parrot.outputs.a2ui.catalog.parrot._derive).
+Re-exported from [`parrot.outputs.a2ui.catalog.parrot._derive.derive_schema`](API-Reference-parrot.outputs.a2ui.catalog.parrot._derive).
 
 ## Alias `register_component`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.register_component`](ref:parrot.outputs.a2ui.catalog).
+Re-exported from [`parrot.outputs.a2ui.catalog.register_component`](API-Reference-parrot.outputs.a2ui.catalog).

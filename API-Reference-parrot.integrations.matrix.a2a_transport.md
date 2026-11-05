@@ -1,6 +1,6 @@
 # parrot.integrations.matrix.a2a_transport
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/matrix/a2a_transport.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/matrix/a2a_transport.py)
 
 Matrix A2A Transport — agent-to-agent communication over Matrix.
 
@@ -10,7 +10,7 @@ with persistent history.
 
 ## Alias `AgentCardEventContent`
 
-Re-exported from [`parrot.integrations.matrix.events.AgentCardEventContent`](ref:parrot.integrations.matrix.events).
+Re-exported from [`parrot.integrations.matrix.events.AgentCardEventContent`](API-Reference-parrot.integrations.matrix.events).
 
 ## Class `MatrixA2ATransport`
 
@@ -128,20 +128,20 @@ Returns: `Optional[ResultEventContent]` — Parsed ResultEventContent or None on
 
 ## Alias `MatrixClientWrapper`
 
-Re-exported from [`parrot.integrations.matrix.client.MatrixClientWrapper`](ref:parrot.integrations.matrix.client).
+Re-exported from [`parrot.integrations.matrix.client.MatrixClientWrapper`](API-Reference-parrot.integrations.matrix.client).
 
 ## Alias `ParrotEventType`
 
-Re-exported from [`parrot.integrations.matrix.events.ParrotEventType`](ref:parrot.integrations.matrix.events).
+Re-exported from [`parrot.integrations.matrix.events.ParrotEventType`](API-Reference-parrot.integrations.matrix.events).
 
 ## Alias `ResultEventContent`
 
-Re-exported from [`parrot.integrations.matrix.events.ResultEventContent`](ref:parrot.integrations.matrix.events).
+Re-exported from [`parrot.integrations.matrix.events.ResultEventContent`](API-Reference-parrot.integrations.matrix.events).
 
 ## Alias `StatusEventContent`
 
-Re-exported from [`parrot.integrations.matrix.events.StatusEventContent`](ref:parrot.integrations.matrix.events).
+Re-exported from [`parrot.integrations.matrix.events.StatusEventContent`](API-Reference-parrot.integrations.matrix.events).
 
 ## Alias `TaskEventContent`
 
-Re-exported from [`parrot.integrations.matrix.events.TaskEventContent`](ref:parrot.integrations.matrix.events).
+Re-exported from [`parrot.integrations.matrix.events.TaskEventContent`](API-Reference-parrot.integrations.matrix.events).

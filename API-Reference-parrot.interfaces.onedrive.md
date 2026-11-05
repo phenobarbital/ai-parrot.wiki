@@ -1,10 +1,10 @@
 # parrot.interfaces.onedrive
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interfaces/onedrive.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/onedrive.py)
 
 ## Alias `O365Client`
 
-Re-exported from [`parrot.interfaces.o365.O365Client`](ref:parrot.interfaces.o365).
+Re-exported from [`parrot.interfaces.o365.O365Client`](API-Reference-parrot.interfaces.o365).
 
 ## Class `OneDriveClient`
 

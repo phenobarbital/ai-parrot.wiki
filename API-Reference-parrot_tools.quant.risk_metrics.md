@@ -1,6 +1,6 @@
 # parrot_tools.quant.risk_metrics
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/quant/risk_metrics.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/quant/risk_metrics.py)
 
 Risk Metrics Engine for QuantToolkit.
 
@@ -14,19 +14,19 @@ Provides comprehensive risk calculations for single assets and portfolios:
 
 ## Alias `AssetRiskInput`
 
-Re-exported from [`parrot_tools.quant.models.AssetRiskInput`](ref:parrot_tools.quant.models).
+Re-exported from [`parrot_tools.quant.models.AssetRiskInput`](API-Reference-parrot_tools.quant.models).
 
 ## Alias `PortfolioRiskInput`
 
-Re-exported from [`parrot_tools.quant.models.PortfolioRiskInput`](ref:parrot_tools.quant.models).
+Re-exported from [`parrot_tools.quant.models.PortfolioRiskInput`](API-Reference-parrot_tools.quant.models).
 
 ## Alias `PortfolioRiskOutput`
 
-Re-exported from [`parrot_tools.quant.models.PortfolioRiskOutput`](ref:parrot_tools.quant.models).
+Re-exported from [`parrot_tools.quant.models.PortfolioRiskOutput`](API-Reference-parrot_tools.quant.models).
 
 ## Alias `RiskMetricsOutput`
 
-Re-exported from [`parrot_tools.quant.models.RiskMetricsOutput`](ref:parrot_tools.quant.models).
+Re-exported from [`parrot_tools.quant.models.RiskMetricsOutput`](API-Reference-parrot_tools.quant.models).
 
 ## Function `compute_beta`
 

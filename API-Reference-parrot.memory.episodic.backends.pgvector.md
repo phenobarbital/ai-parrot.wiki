@@ -1,6 +1,6 @@
 # parrot.memory.episodic.backends.pgvector
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/memory/episodic/backends/pgvector.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/memory/episodic/backends/pgvector.py)
 
 PgVector backend for episodic memory storage.
 
@@ -9,19 +9,19 @@ Auto-creates schema, table, and indexes on configure().
 
 ## Alias `EpisodeCategory`
 
-Re-exported from [`parrot.memory.episodic.models.EpisodeCategory`](ref:parrot.memory.episodic.models).
+Re-exported from [`parrot.memory.episodic.models.EpisodeCategory`](API-Reference-parrot.memory.episodic.models).
 
 ## Alias `EpisodeOutcome`
 
-Re-exported from [`parrot.memory.episodic.models.EpisodeOutcome`](ref:parrot.memory.episodic.models).
+Re-exported from [`parrot.memory.episodic.models.EpisodeOutcome`](API-Reference-parrot.memory.episodic.models).
 
 ## Alias `EpisodeSearchResult`
 
-Re-exported from [`parrot.memory.episodic.models.EpisodeSearchResult`](ref:parrot.memory.episodic.models).
+Re-exported from [`parrot.memory.episodic.models.EpisodeSearchResult`](API-Reference-parrot.memory.episodic.models).
 
 ## Alias `EpisodicMemory`
 
-Re-exported from [`parrot.memory.episodic.models.EpisodicMemory`](ref:parrot.memory.episodic.models).
+Re-exported from [`parrot.memory.episodic.models.EpisodicMemory`](API-Reference-parrot.memory.episodic.models).
 
 ## Class `PgVectorBackend`
 

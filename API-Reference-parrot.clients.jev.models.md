@@ -1,6 +1,6 @@
 # parrot.clients.jev.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-jev/src/parrot/clients/jev/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-jev/src/parrot/clients/jev/models.py)
 
 Wire models for TypeSafe AI's System One API, served by the Jev model.
 
@@ -56,7 +56,7 @@ Attributes:
 
 ## Alias `JevConfigurationError`
 
-Re-exported from [`parrot.clients.jev.exceptions.JevConfigurationError`](ref:parrot.clients.jev.exceptions).
+Re-exported from [`parrot.clients.jev.exceptions.JevConfigurationError`](API-Reference-parrot.clients.jev.exceptions).
 
 ## Class `JevModel`
 

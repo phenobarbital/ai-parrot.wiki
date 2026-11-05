@@ -1,6 +1,6 @@
 # parrot.bots.flows.core.context
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/flows/core/context.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/flows/core/context.py)
 
 Flow Primitives — FlowContext.
 
@@ -16,7 +16,7 @@ Backward-compat aliases (forwarded to the primary methods):
 
 ## Alias `AgentLike`
 
-Re-exported from [`parrot.bots.flows.core.types.AgentLike`](ref:parrot.bots.flows.core.types).
+Re-exported from [`parrot.bots.flows.core.types.AgentLike`](API-Reference-parrot.bots.flows.core.types).
 
 ## Class `AgentNotFoundError`
 
@@ -28,15 +28,15 @@ Inherits from ``LookupError`` so callers can catch it with either
 
 ## Alias `AgentRef`
 
-Re-exported from [`parrot.bots.flows.core.types.AgentRef`](ref:parrot.bots.flows.core.types).
+Re-exported from [`parrot.bots.flows.core.types.AgentRef`](API-Reference-parrot.bots.flows.core.types).
 
 ## Alias `AgentRegistry`
 
-Re-exported from [`parrot.registry.registry.AgentRegistry`](ref:parrot.registry.registry).
+Re-exported from [`parrot.registry.registry.AgentRegistry`](API-Reference-parrot.registry.registry).
 
 ## Alias `ContextSnapshot`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.model.ContextSnapshot`](ref:parrot.bots.flows.core.checkpoint.model).
+Re-exported from [`parrot.bots.flows.core.checkpoint.model.ContextSnapshot`](API-Reference-parrot.bots.flows.core.checkpoint.model).
 
 ## Class `FlowContext`
 
@@ -233,12 +233,12 @@ Returns: `Dict[str, Any]` — Same as ``get_input_for_node()``.
 
 ## Alias `FlowStateSerializer`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.serializer.FlowStateSerializer`](ref:parrot.bots.flows.core.checkpoint.serializer).
+Re-exported from [`parrot.bots.flows.core.checkpoint.serializer.FlowStateSerializer`](API-Reference-parrot.bots.flows.core.checkpoint.serializer).
 
 ## Alias `NodeExecutionInfo`
 
-Re-exported from [`parrot.bots.flows.core.result.NodeExecutionInfo`](ref:parrot.bots.flows.core.result).
+Re-exported from [`parrot.bots.flows.core.result.NodeExecutionInfo`](API-Reference-parrot.bots.flows.core.result).
 
 ## Alias `TraceContext`
 
-Re-exported from [`parrot.core.events.lifecycle.TraceContext`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.TraceContext`](API-Reference-parrot.core.events.lifecycle).

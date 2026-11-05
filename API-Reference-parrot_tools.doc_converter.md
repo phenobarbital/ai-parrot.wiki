@@ -1,16 +1,16 @@
 # parrot_tools.doc_converter
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/doc_converter.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/doc_converter.py)
 
 DocumentConverterTool - Convert documents to JSON/Markdown via Docling.
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot_tools.abstract.AbstractTool`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.AbstractTool`.
 
 ## Alias `AbstractToolArgsSchema`
 
-Re-exported from [`parrot_tools.abstract.AbstractToolArgsSchema`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.AbstractToolArgsSchema`.
 
 ## Class `DocumentConverterTool`
 
@@ -38,4 +38,4 @@ Attributes:
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot_tools.abstract.ToolResult`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.ToolResult`.

@@ -1,6 +1,6 @@
 # parrot_formdesigner.extractors.yaml
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/extractors/yaml.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/extractors/yaml.py)
 
 YAML extractor for FormSchema generation.
 
@@ -12,63 +12,63 @@ Uses yaml_rs (Rust) when available, falls back to PyYAML.
 
 ## Alias `ConditionOperator`
 
-Re-exported from [`parrot_formdesigner.core.constraints.ConditionOperator`](ref:parrot_formdesigner.core.constraints).
+Re-exported from [`parrot_formdesigner.core.constraints.ConditionOperator`](API-Reference-parrot_formdesigner.core.constraints).
 
 ## Alias `DependencyOperation`
 
-Re-exported from [`parrot_formdesigner.core.constraints.DependencyOperation`](ref:parrot_formdesigner.core.constraints).
+Re-exported from [`parrot_formdesigner.core.constraints.DependencyOperation`](API-Reference-parrot_formdesigner.core.constraints).
 
 ## Alias `DependencyRule`
 
-Re-exported from [`parrot_formdesigner.core.constraints.DependencyRule`](ref:parrot_formdesigner.core.constraints).
+Re-exported from [`parrot_formdesigner.core.constraints.DependencyRule`](API-Reference-parrot_formdesigner.core.constraints).
 
 ## Alias `EntityRef`
 
-Re-exported from [`parrot_formdesigner.core.relations.EntityRef`](ref:parrot_formdesigner.core.relations).
+Re-exported from [`parrot_formdesigner.core.relations.EntityRef`](API-Reference-parrot_formdesigner.core.relations).
 
 ## Alias `FieldCondition`
 
-Re-exported from [`parrot_formdesigner.core.constraints.FieldCondition`](ref:parrot_formdesigner.core.constraints).
+Re-exported from [`parrot_formdesigner.core.constraints.FieldCondition`](API-Reference-parrot_formdesigner.core.constraints).
 
 ## Alias `FieldConstraints`
 
-Re-exported from [`parrot_formdesigner.core.constraints.FieldConstraints`](ref:parrot_formdesigner.core.constraints).
+Re-exported from [`parrot_formdesigner.core.constraints.FieldConstraints`](API-Reference-parrot_formdesigner.core.constraints).
 
 ## Alias `FieldOption`
 
-Re-exported from [`parrot_formdesigner.core.options.FieldOption`](ref:parrot_formdesigner.core.options).
+Re-exported from [`parrot_formdesigner.core.options.FieldOption`](API-Reference-parrot_formdesigner.core.options).
 
 ## Alias `FieldType`
 
-Re-exported from [`parrot_formdesigner.core.types.FieldType`](ref:parrot_formdesigner.core.types).
+Re-exported from [`parrot_formdesigner.core.types.FieldType`](API-Reference-parrot_formdesigner.core.types).
 
 ## Alias `FormField`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormField`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormField`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSection`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSection`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSection`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `LocalizedString`
 
-Re-exported from [`parrot_formdesigner.core.types.LocalizedString`](ref:parrot_formdesigner.core.types).
+Re-exported from [`parrot_formdesigner.core.types.LocalizedString`](API-Reference-parrot_formdesigner.core.types).
 
 ## Alias `PostDependency`
 
-Re-exported from [`parrot_formdesigner.core.constraints.PostDependency`](ref:parrot_formdesigner.core.constraints).
+Re-exported from [`parrot_formdesigner.core.constraints.PostDependency`](API-Reference-parrot_formdesigner.core.constraints).
 
 ## Alias `RelationSpec`
 
-Re-exported from [`parrot_formdesigner.core.relations.RelationSpec`](ref:parrot_formdesigner.core.relations).
+Re-exported from [`parrot_formdesigner.core.relations.RelationSpec`](API-Reference-parrot_formdesigner.core.relations).
 
 ## Alias `SubmitAction`
 
-Re-exported from [`parrot_formdesigner.core.schema.SubmitAction`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.SubmitAction`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Attribute `YAMLExtractor`
 
@@ -134,6 +134,6 @@ Raises:
 
 ## Alias `resolve_rule_references`
 
-Re-exported from [`parrot_formdesigner.core.resolution.resolve_rule_references`](ref:parrot_formdesigner.core.resolution).
+Re-exported from [`parrot_formdesigner.core.resolution.resolve_rule_references`](API-Reference-parrot_formdesigner.core.resolution).
 
 ## Attribute `yaml_loads`

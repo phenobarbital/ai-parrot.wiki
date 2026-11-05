@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.nodes.feature_handoff
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/nodes/feature_handoff.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/nodes/feature_handoff.py)
 
 FeatureHandoffNode — draft PR, docs artifact, wiki page, graph write-back.
 

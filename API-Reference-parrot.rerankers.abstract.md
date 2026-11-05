@@ -1,6 +1,6 @@
 # parrot.rerankers.abstract
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/rerankers/abstract.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/rerankers/abstract.py)
 
 Abstract base class for relevance rerankers.
 
@@ -60,8 +60,8 @@ is a no-op; subclasses override to release GPU memory or thread pools.
 
 ## Alias `RerankedDocument`
 
-Re-exported from [`parrot.rerankers.models.RerankedDocument`](ref:parrot.rerankers.models).
+Re-exported from [`parrot.rerankers.models.RerankedDocument`](API-Reference-parrot.rerankers.models).
 
 ## Alias `SearchResult`
 
-Re-exported from [`parrot.models.stores.SearchResult`](ref:parrot.models.stores).
+Re-exported from [`parrot.models.stores.SearchResult`](API-Reference-parrot.models.stores).

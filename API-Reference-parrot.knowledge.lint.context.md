@@ -1,12 +1,12 @@
 # parrot.knowledge.lint.context
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/lint/context.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/lint/context.py)
 
 Per-run lazy cache over the wiki store (FEAT-625).
 
 ## Alias `BaseWikiStore`
 
-Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Class `LintContext`
 
@@ -65,4 +65,4 @@ Drop every cache (called by the runner after fixes).
 
 ## Alias `LintOptions`
 
-Re-exported from [`parrot.knowledge.lint.models.LintOptions`](ref:parrot.knowledge.lint.models).
+Re-exported from [`parrot.knowledge.lint.models.LintOptions`](API-Reference-parrot.knowledge.lint.models).

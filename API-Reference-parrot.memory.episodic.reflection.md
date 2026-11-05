@@ -1,6 +1,6 @@
 # parrot.memory.episodic.reflection
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/memory/episodic/reflection.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/memory/episodic/reflection.py)
 
 Reflection engine for episodic memory.
 
@@ -9,11 +9,11 @@ and extracts actionable lessons to store alongside episodes.
 
 ## Alias `AbstractClient`
 
-Re-exported from [`parrot.clients.base.AbstractClient`](ref:parrot.clients.base).
+Re-exported from [`parrot.clients.base.AbstractClient`](API-Reference-parrot.clients.base).
 
 ## Alias `EpisodeOutcome`
 
-Re-exported from [`parrot.memory.episodic.models.EpisodeOutcome`](ref:parrot.memory.episodic.models).
+Re-exported from [`parrot.memory.episodic.models.EpisodeOutcome`](API-Reference-parrot.memory.episodic.models).
 
 ## Attribute `REFLECTION_PROMPT`
 
@@ -51,6 +51,6 @@ Returns: `ReflectionResult` — ReflectionResult with reflection, lesson_learned
 
 ## Alias `ReflectionResult`
 
-Re-exported from [`parrot.memory.episodic.models.ReflectionResult`](ref:parrot.memory.episodic.models).
+Re-exported from [`parrot.memory.episodic.models.ReflectionResult`](API-Reference-parrot.memory.episodic.models).
 
 ## Attribute `logger`

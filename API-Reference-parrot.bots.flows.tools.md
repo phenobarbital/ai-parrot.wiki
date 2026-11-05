@@ -1,6 +1,6 @@
 # parrot.bots.flows.tools
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/flows/tools.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/flows/tools.py)
 
 Flow Tools — ResultRetrievalTool.
 
@@ -13,11 +13,11 @@ remaining consumers until they are migrated.
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Alias `ExecutionMemory`
 
-Re-exported from [`parrot.bots.flows.core.storage.memory.ExecutionMemory`](ref:parrot.bots.flows.core.storage.memory).
+Re-exported from [`parrot.bots.flows.core.storage.memory.ExecutionMemory`](API-Reference-parrot.bots.flows.core.storage.memory).
 
 ## Class `ResultRetrievalTool`
 

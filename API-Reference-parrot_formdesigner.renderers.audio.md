@@ -1,6 +1,6 @@
 # parrot_formdesigner.renderers.audio
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/renderers/audio.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/renderers/audio.py)
 
 AudioFormRenderer — Standalone audio form renderer for parrot-formdesigner.
 
@@ -14,11 +14,11 @@ Added by FEAT-224 (FormDesigner Audio Renderer).
 
 ## Alias `AbstractFormRenderer`
 
-Re-exported from [`parrot_formdesigner.renderers.base.AbstractFormRenderer`](ref:parrot_formdesigner.renderers.base).
+Re-exported from [`parrot_formdesigner.renderers.base.AbstractFormRenderer`](API-Reference-parrot_formdesigner.renderers.base).
 
 ## Alias `AudioFormManifest`
 
-Re-exported from [`parrot_formdesigner.audio.models.AudioFormManifest`](ref:parrot_formdesigner.audio.models).
+Re-exported from [`parrot_formdesigner.audio.models.AudioFormManifest`](API-Reference-parrot_formdesigner.audio.models).
 
 ## Class `AudioFormRenderer`
 
@@ -84,43 +84,43 @@ Returns: `RenderedForm` — RenderedForm with content as a dict (AudioFormManife
 
 ## Alias `AudioQuestion`
 
-Re-exported from [`parrot_formdesigner.audio.models.AudioQuestion`](ref:parrot_formdesigner.audio.models).
+Re-exported from [`parrot_formdesigner.audio.models.AudioQuestion`](API-Reference-parrot_formdesigner.audio.models).
 
 ## Alias `AudioSessionConfig`
 
-Re-exported from [`parrot_formdesigner.audio.models.AudioSessionConfig`](ref:parrot_formdesigner.audio.models).
+Re-exported from [`parrot_formdesigner.audio.models.AudioSessionConfig`](API-Reference-parrot_formdesigner.audio.models).
 
 ## Alias `FieldType`
 
-Re-exported from [`parrot_formdesigner.core.types.FieldType`](ref:parrot_formdesigner.core.types).
+Re-exported from [`parrot_formdesigner.core.types.FieldType`](API-Reference-parrot_formdesigner.core.types).
 
 ## Alias `FormField`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormField`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormField`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSubsection`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSubsection`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSubsection`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `LocalizedString`
 
-Re-exported from [`parrot_formdesigner.core.types.LocalizedString`](ref:parrot_formdesigner.core.types).
+Re-exported from [`parrot_formdesigner.core.types.LocalizedString`](API-Reference-parrot_formdesigner.core.types).
 
 ## Alias `RenderedForm`
 
-Re-exported from [`parrot_formdesigner.core.schema.RenderedForm`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.RenderedForm`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `StyleSchema`
 
-Re-exported from [`parrot_formdesigner.core.style.StyleSchema`](ref:parrot_formdesigner.core.style).
+Re-exported from [`parrot_formdesigner.core.style.StyleSchema`](API-Reference-parrot_formdesigner.core.style).
 
 ## Alias `VoiceMode`
 
-Re-exported from [`parrot_formdesigner.audio.models.VoiceMode`](ref:parrot_formdesigner.audio.models).
+Re-exported from [`parrot_formdesigner.audio.models.VoiceMode`](API-Reference-parrot_formdesigner.audio.models).
 
 ## Function `build_audio_synthesizer`
 
@@ -159,21 +159,21 @@ Returns: `VoiceMode` — The VoiceMode for this field.
 
 ## Alias `field_voice_meta`
 
-Re-exported from [`parrot_formdesigner.core.voice.field_voice_meta`](ref:parrot_formdesigner.core.voice).
+Re-exported from [`parrot_formdesigner.core.voice.field_voice_meta`](API-Reference-parrot_formdesigner.core.voice).
 
 ## Alias `is_sensitive`
 
-Re-exported from [`parrot_formdesigner.core.voice.is_sensitive`](ref:parrot_formdesigner.core.voice).
+Re-exported from [`parrot_formdesigner.core.voice.is_sensitive`](API-Reference-parrot_formdesigner.core.voice).
 
 ## Alias `llm_validation_enabled`
 
-Re-exported from [`parrot_formdesigner.core.llm_validation.llm_validation_enabled`](ref:parrot_formdesigner.core.llm_validation).
+Re-exported from [`parrot_formdesigner.core.llm_validation.llm_validation_enabled`](API-Reference-parrot_formdesigner.core.llm_validation).
 
 ## Attribute `logger`
 
 ## Alias `render_author_prompt`
 
-Re-exported from [`parrot_formdesigner.audio.narration.engine.render_author_prompt`](ref:parrot_formdesigner.audio.narration.engine).
+Re-exported from [`parrot_formdesigner.audio.narration.engine.render_author_prompt`](API-Reference-parrot_formdesigner.audio.narration.engine).
 
 ## Function `synthesize_with_fallback`
 

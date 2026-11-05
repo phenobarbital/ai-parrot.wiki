@@ -1,32 +1,32 @@
 # parrot.flows.dev_loop.dispatchers.zai
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/zai.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/zai.py)
 
 ZaiCodeDispatcher — local coding-agent loop bound to ``ZaiClient`` / GLM-5.2.
 
 ## Alias `DispatchLabels`
 
-Re-exported from [`parrot.flows.dev_loop.models.DispatchLabels`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.DispatchLabels`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Alias `LLMCodeDispatcher`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers.llm.LLMCodeDispatcher`](ref:parrot.flows.dev_loop.dispatchers.llm).
+Re-exported from [`parrot.flows.dev_loop.dispatchers.llm.LLMCodeDispatcher`](API-Reference-parrot.flows.dev_loop.dispatchers.llm).
 
 ## Alias `LLMFactory`
 
-Re-exported from [`parrot.clients.factory.LLMFactory`](ref:parrot.clients.factory).
+Re-exported from [`parrot.clients.factory.LLMFactory`](API-Reference-parrot.clients.factory).
 
 ## Alias `SessionHost`
 
-Re-exported from [`parrot.flows.dev_loop.session_state.SessionHost`](ref:parrot.flows.dev_loop.session_state).
+Re-exported from [`parrot.flows.dev_loop.session_state.SessionHost`](API-Reference-parrot.flows.dev_loop.session_state).
 
 ## Alias `T`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.T`](ref:parrot.flows.dev_loop.dispatchers._shared).
+Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.T`](API-Reference-parrot.flows.dev_loop.dispatchers._shared).
 
 ## Alias `ZaiCodeDispatchProfile`
 
-Re-exported from [`parrot.flows.dev_loop.models.ZaiCodeDispatchProfile`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.ZaiCodeDispatchProfile`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Class `ZaiCodeDispatcher`
 

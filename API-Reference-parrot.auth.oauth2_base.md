@@ -1,6 +1,6 @@
 # parrot.auth.oauth2_base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/auth/oauth2_base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/oauth2_base.py)
 
 Generic OAuth 2.0 / PKCE manager for AI-Parrot toolkits.
 
@@ -230,7 +230,7 @@ Attributes:
 
 ## Alias `ConnectionEventPublisher`
 
-Re-exported from [`parrot.auth.oauth2.events.ConnectionEventPublisher`](ref:parrot.auth.oauth2.events).
+Re-exported from [`parrot.auth.oauth2.events.ConnectionEventPublisher`](API-Reference-parrot.auth.oauth2.events).
 
 ## Class `CredentialPersistenceError`
 
@@ -279,11 +279,11 @@ Provider rejected the refresh token; the grant is revoked locally.
 
 ## Alias `OAUTH2_LEGACY_KEYS_UNTIL`
 
-Re-exported from [`parrot.conf.OAUTH2_LEGACY_KEYS_UNTIL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.OAUTH2_LEGACY_KEYS_UNTIL`](API-Reference-parrot.conf).
 
 ## Alias `Principal`
 
-Re-exported from [`parrot.auth.principal.Principal`](ref:parrot.auth.principal).
+Re-exported from [`parrot.auth.principal.Principal`](API-Reference-parrot.auth.principal).
 
 ## Class `RefreshTransientError`
 
@@ -334,18 +334,18 @@ Delete a credential.
 
 ## Alias `delete_vault_credential`
 
-Re-exported from [`parrot.security.vault_utils.delete_vault_credential`](ref:parrot.security.vault_utils).
+Re-exported from [`parrot.security.vault_utils.delete_vault_credential`](API-Reference-parrot.security.vault_utils).
 
 ## Attribute `logger`
 
 ## Alias `resolve_principal`
 
-Re-exported from [`parrot.auth.principal.resolve_principal`](ref:parrot.auth.principal).
+Re-exported from [`parrot.auth.principal.resolve_principal`](API-Reference-parrot.auth.principal).
 
 ## Alias `retrieve_vault_credential`
 
-Re-exported from [`parrot.security.vault_utils.retrieve_vault_credential`](ref:parrot.security.vault_utils).
+Re-exported from [`parrot.security.vault_utils.retrieve_vault_credential`](API-Reference-parrot.security.vault_utils).
 
 ## Alias `store_vault_credential`
 
-Re-exported from [`parrot.security.vault_utils.store_vault_credential`](ref:parrot.security.vault_utils).
+Re-exported from [`parrot.security.vault_utils.store_vault_credential`](API-Reference-parrot.security.vault_utils).

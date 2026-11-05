@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.pdf_to_markdown
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/pageindex/pdf_to_markdown.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/pdf_to_markdown.py)
 
 PDF → per-page markdown extraction for PageIndex.
 

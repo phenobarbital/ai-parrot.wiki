@@ -1,6 +1,6 @@
 # parrot_tools.zammad
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/zammad.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/zammad.py)
 
 ZammadToolkit — exposes Zammad helpdesk operations as agent tools.
 
@@ -14,7 +14,7 @@ Configuration falls back to the ``ZAMMAD_*`` keys in :mod:`parrot.conf`
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot_tools.toolkit.AbstractToolkit`](ref:parrot_tools.toolkit).
+Re-exported from `parrot_tools.toolkit.AbstractToolkit`.
 
 ## Class `CloseTicketInput`
 
@@ -378,4 +378,4 @@ Returns: `dict[str, Any]`
 
 ## Alias `tool_schema`
 
-Re-exported from [`parrot_tools.decorators.tool_schema`](ref:parrot_tools.decorators).
+Re-exported from `parrot_tools.decorators.tool_schema`.

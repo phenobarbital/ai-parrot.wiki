@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.arango_store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/arango_store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/arango_store.py)
 
 ArangoDBWikiStore — ArangoDB-backed retrieval plane for the LLM Wiki.
 
@@ -384,7 +384,7 @@ Returns: `list[str]`
 
 ## Alias `BaseWikiStore`
 
-Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Attribute `EDGES_COLLECTION`
 
@@ -400,11 +400,11 @@ Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](ref:parrot.knowle
 
 ## Alias `SymbolRecord`
 
-Re-exported from [`parrot.knowledge.wiki.symbols.SymbolRecord`](ref:parrot.knowledge.wiki.symbols).
+Re-exported from [`parrot.knowledge.wiki.symbols.SymbolRecord`](API-Reference-parrot.knowledge.wiki.symbols).
 
 ## Alias `WikiPageRecord`
 
-Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Function `document_key`
 
@@ -453,14 +453,14 @@ Returns: `str` — A string usable directly as an ArangoDB ``_key``.
 
 ## Alias `estimate_tokens`
 
-Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Attribute `logger`
 
 ## Alias `rank_by_cosine`
 
-Re-exported from [`parrot.knowledge.wiki.store.rank_by_cosine`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.rank_by_cosine`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `sym_concept_id`
 
-Re-exported from [`parrot.knowledge.wiki.symbols.sym_concept_id`](ref:parrot.knowledge.wiki.symbols).
+Re-exported from [`parrot.knowledge.wiki.symbols.sym_concept_id`](API-Reference-parrot.knowledge.wiki.symbols).

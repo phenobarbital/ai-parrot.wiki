@@ -1,6 +1,6 @@
 # parrot.interfaces.database
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interfaces/database.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/database.py)
 
 DB (asyncdb) Extension.
 
@@ -225,6 +225,6 @@ Returns: `dict[str, Any]` — A ``dict[str, Any]`` with driver-specific credenti
 
 ## Alias `lazy_import`
 
-Re-exported from [`parrot._imports.lazy_import`](ref:parrot._imports).
+Re-exported from [`parrot._imports.lazy_import`](API-Reference-parrot._imports).
 
 ## Attribute `logger`

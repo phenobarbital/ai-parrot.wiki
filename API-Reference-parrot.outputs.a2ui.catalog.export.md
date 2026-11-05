@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog.export
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/export.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/export.py)
 
 ``export_catalog_definition`` — the parrot catalog's ``catalog_definition.json``
 (Module 5, FEAT-470 TASK-2540); ``export_functions``/``agent_capabilities``

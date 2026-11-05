@@ -1,6 +1,6 @@
 # parrot.integrations.msteams.hitl_cards
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/hitl_cards.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msteams/hitl_cards.py)
 
 Adaptive Card renderer for the Teams HITL channel.
 
@@ -41,63 +41,63 @@ OQ-5 resolution -- ``form_schema`` -> ``Input.*`` mapping:
 
 ## Alias `ACElement`
 
-Re-exported from [`parrot.outputs.cards.elements.ACElement`](ref:parrot.outputs.cards.elements).
+Re-exported from [`parrot.outputs.cards.elements.ACElement`](API-Reference-parrot.outputs.cards.elements).
 
 ## Alias `ActionSubmit`
 
-Re-exported from [`parrot.outputs.cards.ActionSubmit`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.ActionSubmit`](API-Reference-parrot.outputs.cards).
 
 ## Alias `CardFormSection`
 
-Re-exported from [`parrot.outputs.cards.sections.FormSection`](ref:parrot.outputs.cards.sections).
+Re-exported from [`parrot.outputs.cards.sections.FormSection`](API-Reference-parrot.outputs.cards.sections).
 
 ## Alias `CardSection`
 
-Re-exported from [`parrot.outputs.cards.sections.CardSection`](ref:parrot.outputs.cards.sections).
+Re-exported from [`parrot.outputs.cards.sections.CardSection`](API-Reference-parrot.outputs.cards.sections).
 
 ## Alias `CardSpec`
 
-Re-exported from [`parrot.outputs.cards.CardSpec`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.CardSpec`](API-Reference-parrot.outputs.cards).
 
 ## Alias `ChoiceOption`
 
-Re-exported from [`parrot.human.models.ChoiceOption`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.ChoiceOption`](API-Reference-parrot.human.models).
 
 ## Alias `DEFAULT_ADAPTIVE_CARD_VERSION`
 
-Re-exported from [`parrot.outputs.cards.DEFAULT_ADAPTIVE_CARD_VERSION`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.DEFAULT_ADAPTIVE_CARD_VERSION`](API-Reference-parrot.outputs.cards).
 
 ## Alias `ESCALATE_OPTION_KEY`
 
-Re-exported from [`parrot.human.channels.base.ESCALATE_OPTION_KEY`](ref:parrot.human.channels.base).
+Re-exported from [`parrot.human.channels.base.ESCALATE_OPTION_KEY`](API-Reference-parrot.human.channels.base).
 
 ## Alias `FormFieldSpec`
 
-Re-exported from [`parrot.outputs.cards.FormFieldSpec`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.FormFieldSpec`](API-Reference-parrot.outputs.cards).
 
 ## Alias `HumanInteraction`
 
-Re-exported from [`parrot.human.models.HumanInteraction`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.HumanInteraction`](API-Reference-parrot.human.models).
 
 ## Alias `InputChoice`
 
-Re-exported from [`parrot.outputs.cards.InputChoice`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.InputChoice`](API-Reference-parrot.outputs.cards).
 
 ## Alias `InputChoiceSet`
 
-Re-exported from [`parrot.outputs.cards.InputChoiceSet`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.InputChoiceSet`](API-Reference-parrot.outputs.cards).
 
 ## Alias `InputText`
 
-Re-exported from [`parrot.outputs.cards.InputText`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.InputText`](API-Reference-parrot.outputs.cards).
 
 ## Alias `InteractionType`
 
-Re-exported from [`parrot.human.models.InteractionType`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.InteractionType`](API-Reference-parrot.human.models).
 
 ## Alias `RawElementsSection`
 
-Re-exported from [`parrot.outputs.cards.RawElementsSection`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.RawElementsSection`](API-Reference-parrot.outputs.cards).
 
 ## Class `TeamsCardRenderer`
 
@@ -143,12 +143,12 @@ Returns: `Dict[str, Any]` — An Adaptive Card dict in a greyed-out disabled sty
 
 ## Alias `TextBlock`
 
-Re-exported from [`parrot.outputs.cards.TextBlock`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.TextBlock`](API-Reference-parrot.outputs.cards).
 
 ## Alias `escalate_option`
 
-Re-exported from [`parrot.human.channels.base.escalate_option`](ref:parrot.human.channels.base).
+Re-exported from [`parrot.human.channels.base.escalate_option`](API-Reference-parrot.human.channels.base).
 
 ## Alias `render_card`
 
-Re-exported from [`parrot.outputs.cards.render`](ref:parrot.outputs.cards).
+Re-exported from [`parrot.outputs.cards.render`](API-Reference-parrot.outputs.cards).

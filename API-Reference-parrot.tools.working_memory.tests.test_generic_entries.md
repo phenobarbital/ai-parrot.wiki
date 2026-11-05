@@ -1,6 +1,6 @@
 # parrot.tools.working_memory.tests.test_generic_entries
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/working_memory/tests/test_generic_entries.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/working_memory/tests/test_generic_entries.py)
 
 Tests for generic (non-DataFrame) entry support in WorkingMemoryToolkit.
 
@@ -16,27 +16,27 @@ Covers:
 
 ## Alias `CatalogEntry`
 
-Re-exported from [`parrot.tools.working_memory.internals.CatalogEntry`](ref:parrot.tools.working_memory.internals).
+Re-exported from [`parrot.tools.working_memory.internals.CatalogEntry`](API-Reference-parrot.tools.working_memory.internals).
 
 ## Alias `EntryType`
 
-Re-exported from [`parrot.tools.working_memory.EntryType`](ref:parrot.tools.working_memory).
+Re-exported from [`parrot.tools.working_memory.EntryType`](API-Reference-parrot.tools.working_memory).
 
 ## Alias `GenericEntry`
 
-Re-exported from [`parrot.tools.working_memory.GenericEntry`](ref:parrot.tools.working_memory).
+Re-exported from [`parrot.tools.working_memory.GenericEntry`](API-Reference-parrot.tools.working_memory).
 
 ## Alias `GetResultInput`
 
-Re-exported from [`parrot.tools.working_memory.models.GetResultInput`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.GetResultInput`](API-Reference-parrot.tools.working_memory.models).
 
 ## Alias `SearchStoredInput`
 
-Re-exported from [`parrot.tools.working_memory.models.SearchStoredInput`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.SearchStoredInput`](API-Reference-parrot.tools.working_memory.models).
 
 ## Alias `StoreResultInput`
 
-Re-exported from [`parrot.tools.working_memory.models.StoreResultInput`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.StoreResultInput`](API-Reference-parrot.tools.working_memory.models).
 
 ## Class `TestBackwardCompat`
 
@@ -344,8 +344,8 @@ Regression: `data` must survive the execute() validation pipeline.
 
 ## Alias `WorkingMemoryCatalog`
 
-Re-exported from [`parrot.tools.working_memory.internals.WorkingMemoryCatalog`](ref:parrot.tools.working_memory.internals).
+Re-exported from [`parrot.tools.working_memory.internals.WorkingMemoryCatalog`](API-Reference-parrot.tools.working_memory.internals).
 
 ## Alias `WorkingMemoryToolkit`
 
-Re-exported from [`parrot.tools.working_memory.WorkingMemoryToolkit`](ref:parrot.tools.working_memory).
+Re-exported from [`parrot.tools.working_memory.WorkingMemoryToolkit`](API-Reference-parrot.tools.working_memory).

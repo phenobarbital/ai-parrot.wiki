@@ -1,6 +1,6 @@
 # parrot.integrations.slack.assistant
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/slack/assistant.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/slack/assistant.py)
 
 Slack Agents & AI Apps integration for AI-Parrot.
 
@@ -13,11 +13,11 @@ Ref: https://api.slack.com/docs/apps/ai
 
 ## Alias `OutputMode`
 
-Re-exported from [`parrot.models.outputs.OutputMode`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
 ## Alias `SlackAgentWrapper`
 
-Re-exported from [`parrot.integrations.slack.wrapper.SlackAgentWrapper`](ref:parrot.integrations.slack.wrapper).
+Re-exported from [`parrot.integrations.slack.wrapper.SlackAgentWrapper`](API-Reference-parrot.integrations.slack.wrapper).
 
 ## Class `SlackAssistantHandler`
 
@@ -100,4 +100,4 @@ Returns: `Optional[Dict[str, Any]]` — Context dictionary if available, None ot
 
 ## Alias `parse_response`
 
-Re-exported from [`parrot.integrations.parser.parse_response`](ref:parrot.integrations.parser).
+Re-exported from [`parrot.integrations.parser.parse_response`](API-Reference-parrot.integrations.parser).

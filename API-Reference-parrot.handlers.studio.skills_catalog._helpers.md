@@ -1,6 +1,6 @@
 # parrot.handlers.studio.skills_catalog._helpers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/skills_catalog/_helpers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/skills_catalog/_helpers.py)
 
 Module-level helpers of the shared skills catalog: shared-index registry, markdown validation, reconcile.
 
@@ -10,7 +10,7 @@ Module-level helpers of the shared skills catalog: shared-index registry, markdo
 
 ## Alias `SkillCatalogEntry`
 
-Re-exported from [`parrot.handlers.models.skills_catalog.SkillCatalogEntry`](ref:parrot.handlers.models.skills_catalog).
+Re-exported from [`parrot.handlers.models.skills_catalog.SkillCatalogEntry`](API-Reference-parrot.handlers.models.skills_catalog).
 
 ## Function `index_published_skill`
 
@@ -48,7 +48,7 @@ Returns: `str`
 
 ## Alias `parse_skill_file`
 
-Re-exported from [`parrot.skills.parsers.parse_skill_file`](ref:parrot.skills.parsers).
+Re-exported from [`parrot.skills.parsers.parse_skill_file`](API-Reference-parrot.skills.parsers).
 
 ## Function `reconcile_skills_catalog`
 

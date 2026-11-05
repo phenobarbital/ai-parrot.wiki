@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.inspection
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/inspection.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/inspection.py)
 
 Read-only SDD context and delivery projections using existing fidelity rules.
 
@@ -45,7 +45,7 @@ inside its own methods -- keeping this module's own imports independent of
 
 ## Alias `ExecutionEvidenceStore`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.evidence.ExecutionEvidenceStore`](ref:parrot.flows.dev_loop.sdd_coder.evidence).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.evidence.ExecutionEvidenceStore`](API-Reference-parrot.flows.dev_loop.sdd_coder.evidence).
 
 ## Attribute `GIT_TIMEOUT_S`
 
@@ -53,15 +53,15 @@ Type: `float`
 
 ## Alias `TaskRef`
 
-Re-exported from [`parrot.flows.dev_loop.task_scheduler.TaskRef`](ref:parrot.flows.dev_loop.task_scheduler).
+Re-exported from [`parrot.flows.dev_loop.task_scheduler.TaskRef`](API-Reference-parrot.flows.dev_loop.task_scheduler).
 
 ## Alias `TaskScheduler`
 
-Re-exported from [`parrot.flows.dev_loop.task_scheduler.TaskScheduler`](ref:parrot.flows.dev_loop.task_scheduler).
+Re-exported from [`parrot.flows.dev_loop.task_scheduler.TaskScheduler`](API-Reference-parrot.flows.dev_loop.task_scheduler).
 
 ## Alias `check_fidelity`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.check_fidelity`](ref:parrot.flows.dev_loop.sdd_coder.fidelity).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.check_fidelity`](API-Reference-parrot.flows.dev_loop.sdd_coder.fidelity).
 
 ## Function `delivery_report`
 
@@ -96,19 +96,19 @@ execution-owned attempt branch exists for it.
 
 ## Alias `git_env`
 
-Re-exported from [`parrot.flows.dev_loop.procs.git_env`](ref:parrot.flows.dev_loop.procs).
+Re-exported from [`parrot.flows.dev_loop.procs.git_env`](API-Reference-parrot.flows.dev_loop.procs).
 
 ## Alias `parse_task_files`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.parse_task_files`](ref:parrot.flows.dev_loop.sdd_coder.fidelity).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.parse_task_files`](API-Reference-parrot.flows.dev_loop.sdd_coder.fidelity).
 
 ## Alias `resolve_index_path`
 
-Re-exported from [`parrot.flows.dev_loop.task_scheduler.resolve_index_path`](ref:parrot.flows.dev_loop.task_scheduler).
+Re-exported from [`parrot.flows.dev_loop.task_scheduler.resolve_index_path`](API-Reference-parrot.flows.dev_loop.task_scheduler).
 
 ## Alias `run_bounded`
 
-Re-exported from [`parrot.flows.dev_loop.procs.run_bounded`](ref:parrot.flows.dev_loop.procs).
+Re-exported from [`parrot.flows.dev_loop.procs.run_bounded`](API-Reference-parrot.flows.dev_loop.procs).
 
 ## Function `task_context`
 

@@ -1,6 +1,6 @@
 # parrot.server.ui.serving
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/server/ui/serving.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/server/ui/serving.py)
 
 Embedded web UI serving.
 
@@ -21,11 +21,11 @@ same ``setup_*_routes(app)`` pattern as
 
 ## Alias `AdminCatalogHandler`
 
-Re-exported from [`parrot.server.ui.catalog.AdminCatalogHandler`](ref:parrot.server.ui.catalog).
+Re-exported from [`parrot.server.ui.catalog.AdminCatalogHandler`](API-Reference-parrot.server.ui.catalog).
 
 ## Alias `AdminStatusHandler`
 
-Re-exported from [`parrot.server.ui.status.AdminStatusHandler`](ref:parrot.server.ui.status).
+Re-exported from [`parrot.server.ui.status.AdminStatusHandler`](API-Reference-parrot.server.ui.status).
 
 ## Attribute `DEFAULT_PREFIX`
 

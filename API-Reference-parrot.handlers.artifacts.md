@@ -1,6 +1,6 @@
 # parrot.handlers.artifacts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/artifacts.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/artifacts.py)
 
 REST handler for artifact CRUD.
 
@@ -13,11 +13,11 @@ FEAT-197: Added ArtifactPublicHTMLView and HTML content-negotiation.
 
 ## Alias `Artifact`
 
-Re-exported from [`parrot.storage.models.Artifact`](ref:parrot.storage.models).
+Re-exported from [`parrot.storage.models.Artifact`](API-Reference-parrot.storage.models).
 
 ## Alias `ArtifactCreator`
 
-Re-exported from [`parrot.storage.models.ArtifactCreator`](ref:parrot.storage.models).
+Re-exported from [`parrot.storage.models.ArtifactCreator`](API-Reference-parrot.storage.models).
 
 ## Class `ArtifactDetailView`
 
@@ -118,12 +118,12 @@ Returns: `web.Response`
 
 ## Alias `ArtifactType`
 
-Re-exported from [`parrot.storage.models.ArtifactType`](ref:parrot.storage.models).
+Re-exported from [`parrot.storage.models.ArtifactType`](API-Reference-parrot.storage.models).
 
 ## Alias `build_csp_headers`
 
-Re-exported from [`parrot.handlers.csp.build_csp_headers`](ref:parrot.handlers.csp).
+Re-exported from [`parrot.handlers.csp.build_csp_headers`](API-Reference-parrot.handlers.csp).
 
 ## Alias `frame_ancestors_from_env`
 
-Re-exported from [`parrot.handlers.csp.frame_ancestors_from_env`](ref:parrot.handlers.csp).
+Re-exported from [`parrot.handlers.csp.frame_ancestors_from_env`](API-Reference-parrot.handlers.csp).

@@ -1,6 +1,6 @@
 # parrot.storage.metrics
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/storage/metrics.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/storage/metrics.py)
 
 StorageMetrics protocol and no-op default implementation.
 

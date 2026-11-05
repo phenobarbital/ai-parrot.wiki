@@ -1,10 +1,10 @@
 # parrot.bots.database.router
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/database/router.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/database/router.py)
 
 ## Alias `INTENT_COMPONENT_MAPPING`
 
-Re-exported from [`parrot.bots.database.models.INTENT_COMPONENT_MAPPING`](ref:parrot.bots.database.models).
+Re-exported from [`parrot.bots.database.models.INTENT_COMPONENT_MAPPING`](API-Reference-parrot.bots.database.models).
 
 ## Attribute `INTENT_ROLE_MAPPING`
 
@@ -12,15 +12,15 @@ Type: `Dict[QueryIntent, UserRole]`
 
 ## Alias `OutputComponent`
 
-Re-exported from [`parrot.bots.database.models.OutputComponent`](ref:parrot.bots.database.models).
+Re-exported from [`parrot.bots.database.models.OutputComponent`](API-Reference-parrot.bots.database.models).
 
 ## Alias `QueryIntent`
 
-Re-exported from [`parrot.bots.database.models.QueryIntent`](ref:parrot.bots.database.models).
+Re-exported from [`parrot.bots.database.models.QueryIntent`](API-Reference-parrot.bots.database.models).
 
 ## Alias `RouteDecision`
 
-Re-exported from [`parrot.bots.database.models.RouteDecision`](ref:parrot.bots.database.models).
+Re-exported from [`parrot.bots.database.models.RouteDecision`](API-Reference-parrot.bots.database.models).
 
 ## Class `SchemaQueryRouter`
 
@@ -71,8 +71,8 @@ Returns: `RouteDecision`
 
 ## Alias `UserRole`
 
-Re-exported from [`parrot.bots.database.models.UserRole`](ref:parrot.bots.database.models).
+Re-exported from [`parrot.bots.database.models.UserRole`](API-Reference-parrot.bots.database.models).
 
 ## Alias `get_default_components`
 
-Re-exported from [`parrot.bots.database.models.get_default_components`](ref:parrot.bots.database.models).
+Re-exported from [`parrot.bots.database.models.get_default_components`](API-Reference-parrot.bots.database.models).

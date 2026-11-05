@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.postgres_store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/postgres_store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/postgres_store.py)
 
 PostgresWikiStore — Postgres-backed retrieval plane for the LLM Wiki (FEAT-520 Module 5).
 
@@ -54,7 +54,7 @@ joined to CURRENT versions only), and adds a dimension guard to both
 
 ## Alias `BaseWikiStore`
 
-Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Class `PostgresWikiStore`
 
@@ -415,38 +415,38 @@ Returns: `list[SymbolRecord]` — Symbol records ranked by the best of the two s
 
 ## Alias `SymbolKind`
 
-Re-exported from [`parrot.knowledge.wiki.symbols.SymbolKind`](ref:parrot.knowledge.wiki.symbols).
+Re-exported from [`parrot.knowledge.wiki.symbols.SymbolKind`](API-Reference-parrot.knowledge.wiki.symbols).
 
 ## Alias `SymbolRecord`
 
-Re-exported from [`parrot.knowledge.wiki.symbols.SymbolRecord`](ref:parrot.knowledge.wiki.symbols).
+Re-exported from [`parrot.knowledge.wiki.symbols.SymbolRecord`](API-Reference-parrot.knowledge.wiki.symbols).
 
 ## Alias `WikiPageRecord`
 
-Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `create_pg_pool`
 
-Re-exported from [`parrot.knowledge.graphindex.pg_schema.create_pg_pool`](ref:parrot.knowledge.graphindex.pg_schema).
+Re-exported from [`parrot.knowledge.graphindex.pg_schema.create_pg_pool`](API-Reference-parrot.knowledge.graphindex.pg_schema).
 
 ## Alias `ensure_schema`
 
-Re-exported from [`parrot.knowledge.graphindex.pg_schema.ensure_schema`](ref:parrot.knowledge.graphindex.pg_schema).
+Re-exported from [`parrot.knowledge.graphindex.pg_schema.ensure_schema`](API-Reference-parrot.knowledge.graphindex.pg_schema).
 
 ## Alias `estimate_tokens`
 
-Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Attribute `logger`
 
 ## Alias `resolve_regconfig`
 
-Re-exported from [`parrot.knowledge.graphindex.pg_schema.resolve_regconfig`](ref:parrot.knowledge.graphindex.pg_schema).
+Re-exported from [`parrot.knowledge.graphindex.pg_schema.resolve_regconfig`](API-Reference-parrot.knowledge.graphindex.pg_schema).
 
 ## Alias `sym_concept_id`
 
-Re-exported from [`parrot.knowledge.wiki.symbols.sym_concept_id`](ref:parrot.knowledge.wiki.symbols).
+Re-exported from [`parrot.knowledge.wiki.symbols.sym_concept_id`](API-Reference-parrot.knowledge.wiki.symbols).
 
 ## Alias `validate_embedding_dim`
 
-Re-exported from [`parrot.knowledge.graphindex.pg_schema.validate_embedding_dim`](ref:parrot.knowledge.graphindex.pg_schema).
+Re-exported from [`parrot.knowledge.graphindex.pg_schema.validate_embedding_dim`](API-Reference-parrot.knowledge.graphindex.pg_schema).

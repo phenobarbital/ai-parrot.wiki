@@ -1,6 +1,6 @@
 # parrot_tools.security.base_parser
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/security/base_parser.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/security/base_parser.py)
 
 Base parser for normalizing security scanner output.
 
@@ -85,8 +85,8 @@ Raises:
 
 ## Alias `ScanResult`
 
-Re-exported from [`parrot_tools.security.models.ScanResult`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.ScanResult`](API-Reference-parrot_tools.security.models).
 
 ## Alias `SecurityFinding`
 
-Re-exported from [`parrot_tools.security.models.SecurityFinding`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.SecurityFinding`](API-Reference-parrot_tools.security.models).

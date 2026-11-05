@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.linked.conditions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/outputs/a2ui/linked/conditions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/linked/conditions.py)
 
 Canonical ``SourceRequest`` → QuerySource ``conditions`` derivation (FEAT-598 S5, spec §7).
 
@@ -12,11 +12,11 @@ Type: `frozenset[str]`
 
 ## Alias `LinkedDataSource`
 
-Re-exported from [`parrot.outputs.a2ui.linked.models.LinkedDataSource`](ref:parrot.outputs.a2ui.linked.models).
+Re-exported from [`parrot.outputs.a2ui.linked.models.LinkedDataSource`](API-Reference-parrot.outputs.a2ui.linked.models).
 
 ## Alias `SourceRequest`
 
-Re-exported from [`parrot.outputs.a2ui.linked.models.SourceRequest`](ref:parrot.outputs.a2ui.linked.models).
+Re-exported from [`parrot.outputs.a2ui.linked.models.SourceRequest`](API-Reference-parrot.outputs.a2ui.linked.models).
 
 ## Function `derive_conditions`
 

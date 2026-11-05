@@ -1,6 +1,6 @@
 # parrot_tools.rss.storage
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/rss/storage.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/rss/storage.py)
 
 Disk storage for archived RSS articles.
 
@@ -12,7 +12,7 @@ Layout::
 
 ## Alias `FeedItemMetadata`
 
-Re-exported from [`parrot_tools.rss.models.FeedItemMetadata`](ref:parrot_tools.rss.models).
+Re-exported from [`parrot_tools.rss.models.FeedItemMetadata`](API-Reference-parrot_tools.rss.models).
 
 ## Attribute `HTML_FILENAME`
 
@@ -149,4 +149,4 @@ Raises:
 
 ## Alias `is_item_id`
 
-Re-exported from [`parrot_tools.rss.models.is_item_id`](ref:parrot_tools.rss.models).
+Re-exported from [`parrot_tools.rss.models.is_item_id`](API-Reference-parrot_tools.rss.models).

@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.decisions.render
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/render.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/render.py)
 
 Budgeted dossier packing and rendering (FEAT-578 Module 4).
 
@@ -16,15 +16,15 @@ like a documented decision (AC3, AC9).
 
 ## Alias `DecisionDiagnostic`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionDiagnostic`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionDiagnostic`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionDossier`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionDossier`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionDossier`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionHit`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionHit`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionHit`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Attribute `MAX_LIMIT`
 
@@ -58,7 +58,7 @@ Returns: `int`
 
 ## Alias `estimate_tokens`
 
-Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Function `labels_of`
 

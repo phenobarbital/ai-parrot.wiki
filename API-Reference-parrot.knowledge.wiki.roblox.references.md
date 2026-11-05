@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.roblox.references
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/roblox/references.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/roblox/references.py)
 
 Bounded static code-to-API candidate resolution (FEAT-532 TASK-2906).
 
@@ -34,15 +34,15 @@ diagnostic only.
 
 ## Alias `RobloxApiCatalog`
 
-Re-exported from [`parrot.knowledge.wiki.roblox.models.RobloxApiCatalog`](ref:parrot.knowledge.wiki.roblox.models).
+Re-exported from [`parrot.knowledge.wiki.roblox.models.RobloxApiCatalog`](API-Reference-parrot.knowledge.wiki.roblox.models).
 
 ## Alias `RobloxApiReferenceCandidate`
 
-Re-exported from [`parrot.knowledge.wiki.roblox.models.RobloxApiReferenceCandidate`](ref:parrot.knowledge.wiki.roblox.models).
+Re-exported from [`parrot.knowledge.wiki.roblox.models.RobloxApiReferenceCandidate`](API-Reference-parrot.knowledge.wiki.roblox.models).
 
 ## Alias `RobloxReferenceExtractionKind`
 
-Re-exported from [`parrot.knowledge.wiki.roblox.models.RobloxReferenceExtractionKind`](ref:parrot.knowledge.wiki.roblox.models).
+Re-exported from [`parrot.knowledge.wiki.roblox.models.RobloxReferenceExtractionKind`](API-Reference-parrot.knowledge.wiki.roblox.models).
 
 ## Function `extract_api_reference_candidates`
 
@@ -61,8 +61,8 @@ Returns: `tuple[list[RobloxApiReferenceCandidate], list[str]]` — ``(candidates
 
 ## Alias `luau_guard`
 
-Re-exported from [`parrot.knowledge.wiki.languages.luau_guard`](ref:parrot.knowledge.wiki.languages).
+Re-exported from [`parrot.knowledge.wiki.languages.luau_guard`](API-Reference-parrot.knowledge.wiki.languages).
 
 ## Alias `treesitter`
 
-Re-exported from [`parrot.knowledge.wiki.languages.treesitter`](ref:parrot.knowledge.wiki.languages).
+Re-exported from [`parrot.knowledge.wiki.languages.treesitter`](API-Reference-parrot.knowledge.wiki.languages).

@@ -1,6 +1,6 @@
 # parrot.metrics.store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/metrics/store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/metrics/store.py)
 
 MetricStore protocol and the in-memory backend (FEAT-756 M2).
 
@@ -66,7 +66,7 @@ Returns: `bool`
 
 ## Alias `MetricDefinition`
 
-Re-exported from [`parrot.metrics.models.MetricDefinition`](ref:parrot.metrics.models).
+Re-exported from [`parrot.metrics.models.MetricDefinition`](API-Reference-parrot.metrics.models).
 
 ## Class `MetricStore`
 

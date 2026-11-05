@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.guard
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/guard.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/guard.py)
 
 Over-broad pytest guard for sdd-coder attempts (FEAT-563, spec Module 3).
 
@@ -28,11 +28,11 @@ Fields:
 
 ## Alias `RunnerAdapter`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.runners.base.RunnerAdapter`](ref:parrot.flows.dev_loop.test_scope.runners.base).
+Re-exported from [`parrot.flows.dev_loop.test_scope.runners.base.RunnerAdapter`](API-Reference-parrot.flows.dev_loop.test_scope.runners.base).
 
 ## Alias `ScopePlan`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.ScopePlan`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.ScopePlan`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Attribute `VERDICT_ARGV`
 
@@ -40,7 +40,7 @@ Type: `tuple[str, ...]`
 
 ## Alias `changed_files`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.select.changed_files`](ref:parrot.flows.dev_loop.test_scope.select).
+Re-exported from [`parrot.flows.dev_loop.test_scope.select.changed_files`](API-Reference-parrot.flows.dev_loop.test_scope.select).
 
 ## Function `guard_argv`
 
@@ -70,16 +70,16 @@ Returns: `tuple[GuardOutcome, str | None]`
 
 ## Alias `load_registry`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.runners.registry.load_registry`](ref:parrot.flows.dev_loop.test_scope.runners.registry).
+Re-exported from [`parrot.flows.dev_loop.test_scope.runners.registry.load_registry`](API-Reference-parrot.flows.dev_loop.test_scope.runners.registry).
 
 ## Alias `parse_validation_commands`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.contract.parse_validation_commands`](ref:parrot.flows.dev_loop.test_scope.contract).
+Re-exported from [`parrot.flows.dev_loop.test_scope.contract.parse_validation_commands`](API-Reference-parrot.flows.dev_loop.test_scope.contract).
 
 ## Alias `plan_tests`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.select.plan_tests`](ref:parrot.flows.dev_loop.test_scope.select).
+Re-exported from [`parrot.flows.dev_loop.test_scope.select.plan_tests`](API-Reference-parrot.flows.dev_loop.test_scope.select).
 
 ## Alias `read_attempt_context`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.context.read_attempt_context`](ref:parrot.flows.dev_loop.test_scope.context).
+Re-exported from [`parrot.flows.dev_loop.test_scope.context.read_attempt_context`](API-Reference-parrot.flows.dev_loop.test_scope.context).

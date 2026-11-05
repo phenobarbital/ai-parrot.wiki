@@ -1,6 +1,6 @@
 # parrot.cli.login
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/cli/login.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/cli/login.py)
 
 `parrot login` / `logout` and the 0600 login file (FEAT-774 M1). Never logs token material.
 
@@ -14,7 +14,7 @@
 
 ## Alias `DeviceCodeError`
 
-Re-exported from [`parrot.auth.oauth2.device_code.DeviceCodeError`](ref:parrot.auth.oauth2.device_code).
+Re-exported from [`parrot.auth.oauth2.device_code.DeviceCodeError`](API-Reference-parrot.auth.oauth2.device_code).
 
 ## Class `LoginExpired`
 
@@ -116,7 +116,7 @@ Returns: `bool`
 
 ## Alias `discover_authorization_server`
 
-Re-exported from [`parrot.auth.oauth2.device_code.discover_authorization_server`](ref:parrot.auth.oauth2.device_code).
+Re-exported from [`parrot.auth.oauth2.device_code.discover_authorization_server`](API-Reference-parrot.auth.oauth2.device_code).
 
 ## Function `is_insecure_remote_http`
 
@@ -156,7 +156,7 @@ Revoke the login (best effort) and delete the login file and the connection cach
 
 ## Alias `make_pkce_pair`
 
-Re-exported from [`parrot.auth.oauth2.device_code.make_pkce_pair`](ref:parrot.auth.oauth2.device_code).
+Re-exported from [`parrot.auth.oauth2.device_code.make_pkce_pair`](API-Reference-parrot.auth.oauth2.device_code).
 
 ## Function `metadata_endpoint`
 
@@ -178,7 +178,7 @@ Raises:
 
 ## Alias `poll_device_token`
 
-Re-exported from [`parrot.auth.oauth2.device_code.poll_device_token`](ref:parrot.auth.oauth2.device_code).
+Re-exported from [`parrot.auth.oauth2.device_code.poll_device_token`](API-Reference-parrot.auth.oauth2.device_code).
 
 ## Function `refresh_login`
 
@@ -200,7 +200,7 @@ Raises:
 
 ## Alias `request_device_authorization`
 
-Re-exported from [`parrot.auth.oauth2.device_code.request_device_authorization`](ref:parrot.auth.oauth2.device_code).
+Re-exported from [`parrot.auth.oauth2.device_code.request_device_authorization`](API-Reference-parrot.auth.oauth2.device_code).
 
 ## Function `whoami`
 

@@ -1,6 +1,6 @@
 # parrot_tools.browsing.catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/browsing/catalog.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/browsing/catalog.py)
 
 ActionCatalog — disk-backed store of sites and their catalogued actions.
 
@@ -163,14 +163,14 @@ Returns: `bool` — ``True`` when the file existed and was removed.
 
 ## Alias `SiteAction`
 
-Re-exported from [`parrot_tools.browsing.models.SiteAction`](ref:parrot_tools.browsing.models).
+Re-exported from [`parrot_tools.browsing.models.SiteAction`](API-Reference-parrot_tools.browsing.models).
 
 ## Alias `SiteInfo`
 
-Re-exported from [`parrot_tools.browsing.models.SiteInfo`](ref:parrot_tools.browsing.models).
+Re-exported from [`parrot_tools.browsing.models.SiteInfo`](API-Reference-parrot_tools.browsing.models).
 
 ## Attribute `logger`
 
 ## Alias `slugify`
 
-Re-exported from [`parrot_tools.browsing.models.slugify`](ref:parrot_tools.browsing.models).
+Re-exported from [`parrot_tools.browsing.models.slugify`](API-Reference-parrot_tools.browsing.models).

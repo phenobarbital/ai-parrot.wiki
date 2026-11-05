@@ -1,6 +1,6 @@
 # parrot.storage.backends.sqlite
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/storage/backends/sqlite.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/storage/backends/sqlite.py)
 
 SQLite conversation backend — zero-dependency local storage.
 
@@ -21,7 +21,7 @@ FEAT-116: dynamodb-fallback-redis — Module 4 (SQLite backend).
 
 ## Alias `ConversationBackend`
 
-Re-exported from [`parrot.storage.backends.base.ConversationBackend`](ref:parrot.storage.backends.base).
+Re-exported from [`parrot.storage.backends.base.ConversationBackend`](API-Reference-parrot.storage.backends.base).
 
 ## Class `ConversationSQLiteBackend`
 

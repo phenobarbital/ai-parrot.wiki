@@ -1,6 +1,6 @@
 # parrot_tools.legal.boe.queries
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/legal/boe/queries.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/legal/boe/queries.py)
 
 Typed wrappers around the declarative traversal patterns (``article_in_force``,
 ``search_articles``).
@@ -19,11 +19,11 @@ already selected.
 
 ## Alias `ArticleHit`
 
-Re-exported from [`parrot_tools.legal.boe.models.ArticleHit`](ref:parrot_tools.legal.boe.models).
+Re-exported from [`parrot_tools.legal.boe.models.ArticleHit`](API-Reference-parrot_tools.legal.boe.models).
 
 ## Alias `ArticleVersion`
 
-Re-exported from [`parrot_tools.legal.boe.models.ArticleVersion`](ref:parrot_tools.legal.boe.models).
+Re-exported from [`parrot_tools.legal.boe.models.ArticleVersion`](API-Reference-parrot_tools.legal.boe.models).
 
 ## Function `article_in_force`
 

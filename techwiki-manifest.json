@@ -1880,14 +1880,14 @@
       "kind": "generated"
     },
     {
-      "id": "ref:parrot._imports",
-      "name": "API-Reference-parrot._imports",
+      "id": "ref:parrot",
+      "name": "API-Reference-parrot",
       "section": "api",
       "kind": "generated"
     },
     {
-      "id": "ref:parrot._version",
-      "name": "API-Reference-parrot._version",
+      "id": "ref:parrot._imports",
+      "name": "API-Reference-parrot._imports",
       "section": "api",
       "kind": "generated"
     },
@@ -2128,6 +2128,12 @@
     {
       "id": "ref:parrot.agents.obsidian",
       "name": "API-Reference-parrot.agents.obsidian",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.auth",
+      "name": "API-Reference-parrot.auth",
       "section": "api",
       "kind": "generated"
     },
@@ -2456,6 +2462,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot.autonomous",
+      "name": "API-Reference-parrot.autonomous",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot.autonomous.admin",
       "name": "API-Reference-parrot.autonomous.admin",
       "section": "api",
@@ -2464,6 +2476,12 @@
     {
       "id": "ref:parrot.autonomous.cli",
       "name": "API-Reference-parrot.autonomous.cli",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.autonomous.deploy",
+      "name": "API-Reference-parrot.autonomous.deploy",
       "section": "api",
       "kind": "generated"
     },
@@ -2668,6 +2686,12 @@
     {
       "id": "ref:parrot.bots.data",
       "name": "API-Reference-parrot.bots.data",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.bots.database",
+      "name": "API-Reference-parrot.bots.database",
       "section": "api",
       "kind": "generated"
     },
@@ -3332,6 +3356,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot.bots.guardrails.builtin",
+      "name": "API-Reference-parrot.bots.guardrails.builtin",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot.bots.guardrails.builtin._engine_chassis",
       "name": "API-Reference-parrot.bots.guardrails.builtin._engine_chassis",
       "section": "api",
@@ -3836,6 +3866,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot.cli.tui",
+      "name": "API-Reference-parrot.cli.tui",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot.cli.tui.adapter",
       "name": "API-Reference-parrot.cli.tui.adapter",
       "section": "api",
@@ -4066,6 +4102,12 @@
     {
       "id": "ref:parrot.clients.google.openai_compat",
       "name": "API-Reference-parrot.clients.google.openai_compat",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.clients.google.reel",
+      "name": "API-Reference-parrot.clients.google.reel",
       "section": "api",
       "kind": "generated"
     },
@@ -4388,6 +4430,18 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot.core",
+      "name": "API-Reference-parrot.core",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.core.events",
+      "name": "API-Reference-parrot.core.events",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot.core.events.lifecycle",
       "name": "API-Reference-parrot.core.events.lifecycle",
       "section": "api",
@@ -4540,6 +4594,12 @@
     {
       "id": "ref:parrot.core.hooks.whatsapp_redis",
       "name": "API-Reference-parrot.core.hooks.whatsapp_redis",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.core.tools",
+      "name": "API-Reference-parrot.core.tools",
       "section": "api",
       "kind": "generated"
     },
@@ -4916,6 +4976,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot.experts",
+      "name": "API-Reference-parrot.experts",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot.experts.activation",
       "name": "API-Reference-parrot.experts.activation",
       "section": "api",
@@ -4934,6 +5000,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot.experts.knowledge",
+      "name": "API-Reference-parrot.experts.knowledge",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot.experts.knowledge.budget",
       "name": "API-Reference-parrot.experts.knowledge.budget",
       "section": "api",
@@ -4948,6 +5020,12 @@
     {
       "id": "ref:parrot.experts.knowledge.resolver",
       "name": "API-Reference-parrot.experts.knowledge.resolver",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.experts.knowledge.sources",
+      "name": "API-Reference-parrot.experts.knowledge.sources",
       "section": "api",
       "kind": "generated"
     },
@@ -5032,6 +5110,12 @@
     {
       "id": "ref:parrot.experts.view",
       "name": "API-Reference-parrot.experts.view",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.flows",
+      "name": "API-Reference-parrot.flows",
       "section": "api",
       "kind": "generated"
     },
@@ -5374,6 +5458,12 @@
     {
       "id": "ref:parrot.flows.dev_loop.native_artifacts",
       "name": "API-Reference-parrot.flows.dev_loop.native_artifacts",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.flows.dev_loop.nodes",
+      "name": "API-Reference-parrot.flows.dev_loop.nodes",
       "section": "api",
       "kind": "generated"
     },
@@ -5944,6 +6034,12 @@
     {
       "id": "ref:parrot.flows.thales.runner",
       "name": "API-Reference-parrot.flows.thales.runner",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.handlers",
+      "name": "API-Reference-parrot.handlers",
       "section": "api",
       "kind": "generated"
     },
@@ -6800,6 +6896,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot.handlers.studio.storage.services",
+      "name": "API-Reference-parrot.handlers.studio.storage.services",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot.handlers.studio.storage.services._common",
       "name": "API-Reference-parrot.handlers.studio.storage.services._common",
       "section": "api",
@@ -7028,6 +7130,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot.helpers",
+      "name": "API-Reference-parrot.helpers",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot.helpers.infographics",
       "name": "API-Reference-parrot.helpers.infographics",
       "section": "api",
@@ -7036,6 +7144,12 @@
     {
       "id": "ref:parrot.human",
       "name": "API-Reference-parrot.human",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.human.channels",
+      "name": "API-Reference-parrot.human.channels",
       "section": "api",
       "kind": "generated"
     },
@@ -7118,6 +7232,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot.install",
+      "name": "API-Reference-parrot.install",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot.install.cli",
       "name": "API-Reference-parrot.install.cli",
       "section": "api",
@@ -7126,6 +7246,18 @@
     {
       "id": "ref:parrot.install.conf",
       "name": "API-Reference-parrot.install.conf",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.integrations",
+      "name": "API-Reference-parrot.integrations",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.integrations.a2a",
+      "name": "API-Reference-parrot.integrations.a2a",
       "section": "api",
       "kind": "generated"
     },
@@ -7670,6 +7802,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot.integrations.mcp",
+      "name": "API-Reference-parrot.integrations.mcp",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot.integrations.mcp.fireflies_a2a",
       "name": "API-Reference-parrot.integrations.mcp.fireflies_a2a",
       "section": "api",
@@ -7684,6 +7822,12 @@
     {
       "id": "ref:parrot.integrations.models",
       "name": "API-Reference-parrot.integrations.models",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.integrations.msagentsdk",
+      "name": "API-Reference-parrot.integrations.msagentsdk",
       "section": "api",
       "kind": "generated"
     },
@@ -7792,6 +7936,12 @@
     {
       "id": "ref:parrot.integrations.msteams.connections",
       "name": "API-Reference-parrot.integrations.msteams.connections",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.integrations.msteams.dialogs",
+      "name": "API-Reference-parrot.integrations.msteams.dialogs",
       "section": "api",
       "kind": "generated"
     },
@@ -8108,6 +8258,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot.integrations.telegram",
+      "name": "API-Reference-parrot.integrations.telegram",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot.integrations.telegram.auth",
       "name": "API-Reference-parrot.integrations.telegram.auth",
       "section": "api",
@@ -8302,6 +8458,12 @@
     {
       "id": "ref:parrot.integrations.utils",
       "name": "API-Reference-parrot.integrations.utils",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.integrations.whatsapp",
+      "name": "API-Reference-parrot.integrations.whatsapp",
       "section": "api",
       "kind": "generated"
     },
@@ -8552,6 +8714,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot.interfaces.images",
+      "name": "API-Reference-parrot.interfaces.images",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot.interfaces.images.plugins",
       "name": "API-Reference-parrot.interfaces.images.plugins",
       "section": "api",
@@ -8764,6 +8932,12 @@
     {
       "id": "ref:parrot.interfaces.zammad",
       "name": "API-Reference-parrot.interfaces.zammad",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.knowledge",
+      "name": "API-Reference-parrot.knowledge",
       "section": "api",
       "kind": "generated"
     },
@@ -9134,6 +9308,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot.knowledge.lint",
+      "name": "API-Reference-parrot.knowledge.lint",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot.knowledge.lint.context",
       "name": "API-Reference-parrot.knowledge.lint.context",
       "section": "api",
@@ -9208,6 +9388,12 @@
     {
       "id": "ref:parrot.knowledge.lint.runner",
       "name": "API-Reference-parrot.knowledge.lint.runner",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.knowledge.manuals",
+      "name": "API-Reference-parrot.knowledge.manuals",
       "section": "api",
       "kind": "generated"
     },
@@ -9316,6 +9502,12 @@
     {
       "id": "ref:parrot.knowledge.okf.utils",
       "name": "API-Reference-parrot.knowledge.okf.utils",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.knowledge.ontology",
+      "name": "API-Reference-parrot.knowledge.ontology",
       "section": "api",
       "kind": "generated"
     },
@@ -9800,6 +9992,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot.knowledge.wiki",
+      "name": "API-Reference-parrot.knowledge.wiki",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot.knowledge.wiki.actor",
       "name": "API-Reference-parrot.knowledge.wiki.actor",
       "section": "api",
@@ -9826,6 +10024,12 @@
     {
       "id": "ref:parrot.knowledge.wiki.charter",
       "name": "API-Reference-parrot.knowledge.wiki.charter",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.knowledge.wiki.claude_code",
+      "name": "API-Reference-parrot.knowledge.wiki.claude_code",
       "section": "api",
       "kind": "generated"
     },
@@ -10502,6 +10706,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot.knowledge.wiki.roblox",
+      "name": "API-Reference-parrot.knowledge.wiki.roblox",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot.knowledge.wiki.roblox.acquire",
       "name": "API-Reference-parrot.knowledge.wiki.roblox.acquire",
       "section": "api",
@@ -10562,6 +10772,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot.knowledge.wiki.schema",
+      "name": "API-Reference-parrot.knowledge.wiki.schema",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot.knowledge.wiki.schema.ids",
       "name": "API-Reference-parrot.knowledge.wiki.schema.ids",
       "section": "api",
@@ -10576,6 +10792,12 @@
     {
       "id": "ref:parrot.knowledge.wiki.schema.operations",
       "name": "API-Reference-parrot.knowledge.wiki.schema.operations",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.knowledge.wiki.schema.producers",
+      "name": "API-Reference-parrot.knowledge.wiki.schema.producers",
       "section": "api",
       "kind": "generated"
     },
@@ -10636,6 +10858,12 @@
     {
       "id": "ref:parrot.knowledge.wiki.sources_backend",
       "name": "API-Reference-parrot.knowledge.wiki.sources_backend",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.knowledge.wiki.standup",
+      "name": "API-Reference-parrot.knowledge.wiki.standup",
       "section": "api",
       "kind": "generated"
     },
@@ -10898,6 +11126,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot.manager",
+      "name": "API-Reference-parrot.manager",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot.manager.ephemeral",
       "name": "API-Reference-parrot.manager.ephemeral",
       "section": "api",
@@ -10924,6 +11158,12 @@
     {
       "id": "ref:parrot.manager.studio_runtime",
       "name": "API-Reference-parrot.manager.studio_runtime",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.mcp",
+      "name": "API-Reference-parrot.mcp",
       "section": "api",
       "kind": "generated"
     },
@@ -11288,6 +11528,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot.memory.dream",
+      "name": "API-Reference-parrot.memory.dream",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot.memory.dream.brain",
       "name": "API-Reference-parrot.memory.dream.brain",
       "section": "api",
@@ -11426,6 +11672,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot.memory.skills",
+      "name": "API-Reference-parrot.memory.skills",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot.memory.skills.file_registry",
       "name": "API-Reference-parrot.memory.skills.file_registry",
       "section": "api",
@@ -11500,6 +11752,12 @@
     {
       "id": "ref:parrot.memory.unified.routing",
       "name": "API-Reference-parrot.memory.unified.routing",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.metrics",
+      "name": "API-Reference-parrot.metrics",
       "section": "api",
       "kind": "generated"
     },
@@ -11840,6 +12098,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot.observability.subscribers",
+      "name": "API-Reference-parrot.observability.subscribers",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot.observability.subscribers.metrics",
       "name": "API-Reference-parrot.observability.subscribers.metrics",
       "section": "api",
@@ -11968,6 +12232,12 @@
     {
       "id": "ref:parrot.outputs.a2ui.catalog.export",
       "name": "API-Reference-parrot.outputs.a2ui.catalog.export",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.outputs.a2ui.catalog.parrot",
+      "name": "API-Reference-parrot.outputs.a2ui.catalog.parrot",
       "section": "api",
       "kind": "generated"
     },
@@ -12302,6 +12572,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot.outputs.a2ui_renderers",
+      "name": "API-Reference-parrot.outputs.a2ui_renderers",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot.outputs.a2ui_renderers._graph_svg",
       "name": "API-Reference-parrot.outputs.a2ui_renderers._graph_svg",
       "section": "api",
@@ -12446,6 +12722,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot.outputs.formats.assets",
+      "name": "API-Reference-parrot.outputs.formats.assets",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot.outputs.formats.assets.design_system",
       "name": "API-Reference-parrot.outputs.formats.assets.design_system",
       "section": "api",
@@ -12472,6 +12754,12 @@
     {
       "id": "ref:parrot.outputs.formats.echarts",
       "name": "API-Reference-parrot.outputs.formats.echarts",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.outputs.formats.generators",
+      "name": "API-Reference-parrot.outputs.formats.generators",
       "section": "api",
       "kind": "generated"
     },
@@ -12538,6 +12826,12 @@
     {
       "id": "ref:parrot.outputs.formats.markdown",
       "name": "API-Reference-parrot.outputs.formats.markdown",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.outputs.formats.mixins",
+      "name": "API-Reference-parrot.outputs.formats.mixins",
       "section": "api",
       "kind": "generated"
     },
@@ -12776,6 +13070,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot.roost",
+      "name": "API-Reference-parrot.roost",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot.roost.audit",
       "name": "API-Reference-parrot.roost.audit",
       "section": "api",
@@ -12784,6 +13084,12 @@
     {
       "id": "ref:parrot.roost.blackboard",
       "name": "API-Reference-parrot.roost.blackboard",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.roost.carriers",
+      "name": "API-Reference-parrot.roost.carriers",
       "section": "api",
       "kind": "generated"
     },
@@ -12878,6 +13184,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot.scheduler",
+      "name": "API-Reference-parrot.scheduler",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot.scheduler.base",
       "name": "API-Reference-parrot.scheduler.base",
       "section": "api",
@@ -12932,6 +13244,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot.sdd",
+      "name": "API-Reference-parrot.sdd",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot.sdd.audit",
       "name": "API-Reference-parrot.sdd.audit",
       "section": "api",
@@ -12958,6 +13276,12 @@
     {
       "id": "ref:parrot.sdd.launch_cli",
       "name": "API-Reference-parrot.sdd.launch_cli",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.sdd.scripts",
+      "name": "API-Reference-parrot.sdd.scripts",
       "section": "api",
       "kind": "generated"
     },
@@ -13202,6 +13526,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot.sdd.techwiki",
+      "name": "API-Reference-parrot.sdd.techwiki",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot.sdd.techwiki.api",
       "name": "API-Reference-parrot.sdd.techwiki.api",
       "section": "api",
@@ -13334,6 +13664,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot.self_",
+      "name": "API-Reference-parrot.self_",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot.self_.cli",
       "name": "API-Reference-parrot.self_.cli",
       "section": "api",
@@ -13408,6 +13744,12 @@
     {
       "id": "ref:parrot.semantic.execution",
       "name": "API-Reference-parrot.semantic.execution",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.semantic.governance",
+      "name": "API-Reference-parrot.semantic.governance",
       "section": "api",
       "kind": "generated"
     },
@@ -13496,6 +13838,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot.server",
+      "name": "API-Reference-parrot.server",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot.server.ui",
       "name": "API-Reference-parrot.server.ui",
       "section": "api",
@@ -13532,6 +13880,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot.services",
+      "name": "API-Reference-parrot.services",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot.services.agent_service",
       "name": "API-Reference-parrot.services.agent_service",
       "section": "api",
@@ -13540,6 +13894,12 @@
     {
       "id": "ref:parrot.services.client",
       "name": "API-Reference-parrot.services.client",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.services.comm_center",
+      "name": "API-Reference-parrot.services.comm_center",
       "section": "api",
       "kind": "generated"
     },
@@ -13642,6 +14002,12 @@
     {
       "id": "ref:parrot.services.worker_pool",
       "name": "API-Reference-parrot.services.worker_pool",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.setup",
+      "name": "API-Reference-parrot.setup",
       "section": "api",
       "kind": "generated"
     },
@@ -13762,6 +14128,12 @@
     {
       "id": "ref:parrot.skills.tools",
       "name": "API-Reference-parrot.skills.tools",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.squawk",
+      "name": "API-Reference-parrot.squawk",
       "section": "api",
       "kind": "generated"
     },
@@ -14224,6 +14596,12 @@
     {
       "id": "ref:parrot.tools.compression.budget",
       "name": "API-Reference-parrot.tools.compression.budget",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.tools.compression.codecs",
+      "name": "API-Reference-parrot.tools.compression.codecs",
       "section": "api",
       "kind": "generated"
     },
@@ -14864,6 +15242,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot.tools.optimizations",
+      "name": "API-Reference-parrot.tools.optimizations",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot.tools.optimizations.base",
       "name": "API-Reference-parrot.tools.optimizations.base",
       "section": "api",
@@ -15476,6 +15860,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot_formdesigner",
+      "name": "API-Reference-parrot_formdesigner",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot_formdesigner.api",
       "name": "API-Reference-parrot_formdesigner.api",
       "section": "api",
@@ -15926,6 +16316,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot_formdesigner.renderers.fields",
+      "name": "API-Reference-parrot_formdesigner.renderers.fields",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot_formdesigner.renderers.fields.audio",
       "name": "API-Reference-parrot_formdesigner.renderers.fields.audio",
       "section": "api",
@@ -16190,6 +16586,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot_formdesigner.services.sandbox",
+      "name": "API-Reference-parrot_formdesigner.services.sandbox",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot_formdesigner.services.sandbox.broker",
       "name": "API-Reference-parrot_formdesigner.services.sandbox.broker",
       "section": "api",
@@ -16276,6 +16678,12 @@
     {
       "id": "ref:parrot_formdesigner.services.sinks.postgres_table",
       "name": "API-Reference-parrot_formdesigner.services.sinks.postgres_table",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot_formdesigner.services.snippets",
+      "name": "API-Reference-parrot_formdesigner.services.snippets",
       "section": "api",
       "kind": "generated"
     },
@@ -16586,6 +16994,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot_loaders.files",
+      "name": "API-Reference-parrot_loaders.files",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot_loaders.files.abstract",
       "name": "API-Reference-parrot_loaders.files.abstract",
       "section": "api",
@@ -16802,6 +17216,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot_pipelines.planogram",
+      "name": "API-Reference-parrot_pipelines.planogram",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot_pipelines.planogram.backend",
       "name": "API-Reference-parrot_pipelines.planogram.backend",
       "section": "api",
@@ -17014,6 +17434,12 @@
     {
       "id": "ref:parrot_pipelines.planogram.plan",
       "name": "API-Reference-parrot_pipelines.planogram.plan",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot_pipelines.planogram.stages",
+      "name": "API-Reference-parrot_pipelines.planogram.stages",
       "section": "api",
       "kind": "generated"
     },
@@ -17564,6 +17990,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot_tools.database",
+      "name": "API-Reference-parrot_tools.database",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot_tools.database.abstract",
       "name": "API-Reference-parrot_tools.database.abstract",
       "section": "api",
@@ -18020,6 +18452,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot_tools.interfaces",
+      "name": "API-Reference-parrot_tools.interfaces",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot_tools.interfaces.gigsmart",
       "name": "API-Reference-parrot_tools.interfaces.gigsmart",
       "section": "api",
@@ -18136,6 +18574,12 @@
     {
       "id": "ref:parrot_tools.interfaces.gigsmart.queries.timesheets",
       "name": "API-Reference-parrot_tools.interfaces.gigsmart.queries.timesheets",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot_tools.interfaces.workday",
+      "name": "API-Reference-parrot_tools.interfaces.workday",
       "section": "api",
       "kind": "generated"
     },
@@ -18824,6 +19268,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot_tools.metrics",
+      "name": "API-Reference-parrot_tools.metrics",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot_tools.metrics.executors",
       "name": "API-Reference-parrot_tools.metrics.executors",
       "section": "api",
@@ -19166,6 +19616,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot_tools.procedures",
+      "name": "API-Reference-parrot_tools.procedures",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot_tools.procedures.__main__",
       "name": "API-Reference-parrot_tools.procedures.__main__",
       "section": "api",
@@ -19420,6 +19876,12 @@
     {
       "id": "ref:parrot_tools.resttool",
       "name": "API-Reference-parrot_tools.resttool",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot_tools.retail",
+      "name": "API-Reference-parrot_tools.retail",
       "section": "api",
       "kind": "generated"
     },
@@ -19916,6 +20378,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot_tools.security.scoutsuite",
+      "name": "API-Reference-parrot_tools.security.scoutsuite",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot_tools.security.scoutsuite.config",
       "name": "API-Reference-parrot_tools.security.scoutsuite.config",
       "section": "api",
@@ -20078,6 +20546,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot_tools.tool_optimizations",
+      "name": "API-Reference-parrot_tools.tool_optimizations",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot_tools.tool_optimizations.contracts",
       "name": "API-Reference-parrot_tools.tool_optimizations.contracts",
       "section": "api",
@@ -20140,6 +20614,12 @@
     {
       "id": "ref:parrot_tools.whatif_toolkit",
       "name": "API-Reference-parrot_tools.whatif_toolkit",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot_tools.wiki",
+      "name": "API-Reference-parrot_tools.wiki",
       "section": "api",
       "kind": "generated"
     },
@@ -20218,6 +20698,12 @@
     {
       "id": "ref:parrot_tools.zipcode",
       "name": "API-Reference-parrot_tools.zipcode",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot_tools.zoom",
+      "name": "API-Reference-parrot_tools.zoom",
       "section": "api",
       "kind": "generated"
     },

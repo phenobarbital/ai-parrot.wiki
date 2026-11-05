@@ -1,26 +1,26 @@
 # parrot.interfaces.sharepoint
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interfaces/sharepoint.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/sharepoint.py)
 
 ## Alias `O365Client`
 
-Re-exported from [`parrot.interfaces.o365.O365Client`](ref:parrot.interfaces.o365).
+Re-exported from [`parrot.interfaces.o365.O365Client`](API-Reference-parrot.interfaces.o365).
 
 ## Alias `SHAREPOINT_APP_ID`
 
-Re-exported from [`parrot.conf.SHAREPOINT_APP_ID`](ref:parrot.conf).
+Re-exported from [`parrot.conf.SHAREPOINT_APP_ID`](API-Reference-parrot.conf).
 
 ## Alias `SHAREPOINT_APP_SECRET`
 
-Re-exported from [`parrot.conf.SHAREPOINT_APP_SECRET`](ref:parrot.conf).
+Re-exported from [`parrot.conf.SHAREPOINT_APP_SECRET`](API-Reference-parrot.conf).
 
 ## Alias `SHAREPOINT_TENANT_ID`
 
-Re-exported from [`parrot.conf.SHAREPOINT_TENANT_ID`](ref:parrot.conf).
+Re-exported from [`parrot.conf.SHAREPOINT_TENANT_ID`](API-Reference-parrot.conf).
 
 ## Alias `SHAREPOINT_TENANT_NAME`
 
-Re-exported from [`parrot.conf.SHAREPOINT_TENANT_NAME`](ref:parrot.conf).
+Re-exported from [`parrot.conf.SHAREPOINT_TENANT_NAME`](API-Reference-parrot.conf).
 
 ## Class `SharepointClient`
 

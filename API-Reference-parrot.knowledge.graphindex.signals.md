@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.signals
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/graphindex/signals.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/graphindex/signals.py)
 
 Signal Knowledge Graph relevance model for GraphIndex (FEAT-190).
 
@@ -25,15 +25,15 @@ in ``[0, 1]`` whenever the configured weights sum to 1.0 (enforced by
 
 ## Alias `EdgeKind`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.EdgeKind`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.EdgeKind`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `Embedder`
 
-Re-exported from [`parrot.knowledge.graphindex.protocols.Embedder`](ref:parrot.knowledge.graphindex.protocols).
+Re-exported from [`parrot.knowledge.graphindex.protocols.Embedder`](API-Reference-parrot.knowledge.graphindex.protocols).
 
 ## Alias `NodeKind`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.NodeKind`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.NodeKind`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Class `SignalRelevance`
 
@@ -85,7 +85,7 @@ Fields:
 
 ## Alias `UniversalNode`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Function `compute_pairwise_signals`
 

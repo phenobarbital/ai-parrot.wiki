@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.linked.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/outputs/a2ui/linked/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/linked/models.py)
 
 Wire models of ``parrot_data_sources`` and the transform DSL v1 (FEAT-598).
 
@@ -270,4 +270,4 @@ Fields:
 
 ## Alias `is_valid_pointer`
 
-Re-exported from [`parrot.outputs.a2ui.models.is_valid_pointer`](ref:parrot.outputs.a2ui.models).
+Re-exported from [`parrot.outputs.a2ui.models.is_valid_pointer`](API-Reference-parrot.outputs.a2ui.models).

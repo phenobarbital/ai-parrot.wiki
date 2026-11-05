@@ -1,6 +1,6 @@
 # parrot_tools.hooba.credentials
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/hooba/credentials.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/hooba/credentials.py)
 
 Broker-backed Hooba credentials and the cookie-session login hook (FEAT-602 M2).
 
@@ -48,7 +48,7 @@ Login rejected, credentials unavailable, or no ``sid`` cookie in the login respo
 
 ## Alias `HoobaSettings`
 
-Re-exported from [`parrot_tools.hooba.settings.HoobaSettings`](ref:parrot_tools.hooba.settings).
+Re-exported from [`parrot_tools.hooba.settings.HoobaSettings`](API-Reference-parrot_tools.hooba.settings).
 
 ## Attribute `logger`
 

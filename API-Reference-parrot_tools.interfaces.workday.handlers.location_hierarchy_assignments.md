@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.workday.handlers.location_hierarchy_assignments
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/location_hierarchy_assignments.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/location_hierarchy_assignments.py)
 
 Get_Location_Hierarchy_Organization_Assignments operation handler.
 
@@ -59,14 +59,14 @@ Returns: `pd.DataFrame` — DataFrame with all location hierarchy organization a
 
 ## Alias `WorkdayTypeBase`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.base.WorkdayTypeBase`](ref:parrot_tools.interfaces.workday.handlers.base).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.base.WorkdayTypeBase`](API-Reference-parrot_tools.interfaces.workday.handlers.base).
 
 ## Attribute `logger`
 
 ## Alias `parse_location_hierarchy_assignment`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.location_hierarchy_assignments_parsers.parse_location_hierarchy_assignment`](ref:parrot_tools.interfaces.workday.parsers.location_hierarchy_assignments_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.location_hierarchy_assignments_parsers.parse_location_hierarchy_assignment`](API-Reference-parrot_tools.interfaces.workday.parsers.location_hierarchy_assignments_parsers).
 
 ## Alias `safe_serialize`
 
-Re-exported from [`parrot_tools.interfaces.workday.utils.safe_serialize`](ref:parrot_tools.interfaces.workday.utils).
+Re-exported from [`parrot_tools.interfaces.workday.utils.safe_serialize`](API-Reference-parrot_tools.interfaces.workday.utils).

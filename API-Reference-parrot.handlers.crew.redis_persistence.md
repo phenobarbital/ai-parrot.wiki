@@ -1,6 +1,6 @@
 # parrot.handlers.crew.redis_persistence
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/crew/redis_persistence.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/crew/redis_persistence.py)
 
 Redis Persistence for AgentsCrew Definitions.
 
@@ -9,7 +9,7 @@ Crew definitions from Redis using JSON serialization.
 
 ## Alias `CrewDefinition`
 
-Re-exported from [`parrot.handlers.crew.models.CrewDefinition`](ref:parrot.handlers.crew.models).
+Re-exported from [`parrot.handlers.crew.models.CrewDefinition`](API-Reference-parrot.handlers.crew.models).
 
 ## Class `CrewRedis`
 
@@ -171,7 +171,7 @@ Returns: `int` — Number of crews deleted
 
 ## Alias `REDIS_URL`
 
-Re-exported from [`parrot.conf.REDIS_URL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.REDIS_URL`](API-Reference-parrot.conf).
 
 ## Function `test_crew_redis`
 

@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.report
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/report.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/report.py)
 
 Structured pytest result recording for the SDD cycle (FEAT-695).
 
@@ -9,11 +9,11 @@ Stdlib-only, like the rest of the kernel. Records are temporary artifacts under
 
 ## Alias `Invocation`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.Invocation`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.Invocation`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Alias `OVERRIDE_MARKER_EXPRESSION`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.planner.OVERRIDE_MARKER_EXPRESSION`](ref:parrot.flows.dev_loop.test_scope.planner).
+Re-exported from [`parrot.flows.dev_loop.test_scope.planner.OVERRIDE_MARKER_EXPRESSION`](API-Reference-parrot.flows.dev_loop.test_scope.planner).
 
 ## Attribute `REPORT_ROOT_ENV`
 
@@ -21,7 +21,7 @@ Re-exported from [`parrot.flows.dev_loop.test_scope.planner.OVERRIDE_MARKER_EXPR
 
 ## Alias `RunReport`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.RunReport`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.RunReport`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Attribute `STATUSES`
 

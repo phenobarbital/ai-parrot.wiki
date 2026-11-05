@@ -1,6 +1,6 @@
 # parrot_tools.legal.boe.datasource
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/legal/boe/datasource.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/legal/boe/datasource.py)
 
 BOEDataSource — ExtractDataSource adapter for BOE consolidated legislation.
 
@@ -75,8 +75,8 @@ Returns: `tuple[list[dict[str, Any]], list[str]]` — A ``(relations, errors)`` 
 
 ## Alias `ParsedNorm`
 
-Re-exported from [`parrot_tools.legal.boe.models.ParsedNorm`](ref:parrot_tools.legal.boe.models).
+Re-exported from [`parrot_tools.legal.boe.models.ParsedNorm`](API-Reference-parrot_tools.legal.boe.models).
 
 ## Alias `parse_consolidated`
 
-Re-exported from [`parrot_tools.legal.boe.parser.parse_consolidated`](ref:parrot_tools.legal.boe.parser).
+Re-exported from [`parrot_tools.legal.boe.parser.parse_consolidated`](API-Reference-parrot_tools.legal.boe.parser).

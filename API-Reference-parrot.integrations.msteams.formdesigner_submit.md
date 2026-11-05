@@ -1,6 +1,6 @@
 # parrot.integrations.msteams.formdesigner_submit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/formdesigner_submit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msteams/formdesigner_submit.py)
 
 Pure helpers for forwarding FormDesigner Teams-card submissions (FEAT-551 M4).
 
@@ -10,7 +10,7 @@ parse_envelope -> verify_envelope -> RecentActivityCache.seen -> extract_answers
 
 ## Alias `DEFAULT_ADAPTIVE_CARD_VERSION`
 
-Re-exported from [`parrot.outputs.cards.spec.DEFAULT_ADAPTIVE_CARD_VERSION`](ref:parrot.outputs.cards.spec).
+Re-exported from [`parrot.outputs.cards.spec.DEFAULT_ADAPTIVE_CARD_VERSION`](API-Reference-parrot.outputs.cards.spec).
 
 ## Class `EnvelopeRejected`
 

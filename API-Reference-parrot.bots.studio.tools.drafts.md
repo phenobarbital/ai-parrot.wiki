@@ -1,6 +1,6 @@
 # parrot.bots.studio.tools.drafts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/studio/tools/drafts.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/studio/tools/drafts.py)
 
 Draft pipeline tools (TASK-2513) and the declarative bundle tool (database mode).
 
@@ -32,4 +32,4 @@ Returns: `dict` — ``{name, status, file_path, validation_report}``.
 
 ## Alias `tool`
 
-Re-exported from [`parrot.tools.tool`](ref:parrot.tools).
+Re-exported from [`parrot.tools.tool`](API-Reference-parrot.tools).

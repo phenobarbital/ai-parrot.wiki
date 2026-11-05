@@ -1,6 +1,6 @@
 # parrot.interfaces.aws
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interfaces/aws.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/aws.py)
 
 AWS Interface for AI-Parrot
 Provides async context manager for AWS service clients using aioboto3
@@ -69,16 +69,16 @@ Returns: `Dict[str, Any]` — Dict with UserId, Account, and Arn
 
 ## Alias `AWS_ACCESS_KEY`
 
-Re-exported from [`parrot.conf.AWS_ACCESS_KEY`](ref:parrot.conf).
+Re-exported from [`parrot.conf.AWS_ACCESS_KEY`](API-Reference-parrot.conf).
 
 ## Alias `AWS_CREDENTIALS`
 
-Re-exported from [`parrot.conf.AWS_CREDENTIALS`](ref:parrot.conf).
+Re-exported from [`parrot.conf.AWS_CREDENTIALS`](API-Reference-parrot.conf).
 
 ## Alias `AWS_REGION_NAME`
 
-Re-exported from [`parrot.conf.AWS_REGION_NAME`](ref:parrot.conf).
+Re-exported from [`parrot.conf.AWS_REGION_NAME`](API-Reference-parrot.conf).
 
 ## Alias `AWS_SECRET_KEY`
 
-Re-exported from [`parrot.conf.AWS_SECRET_KEY`](ref:parrot.conf).
+Re-exported from [`parrot.conf.AWS_SECRET_KEY`](API-Reference-parrot.conf).

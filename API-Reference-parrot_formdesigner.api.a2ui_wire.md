@@ -1,6 +1,6 @@
 # parrot_formdesigner.api.a2ui_wire
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/api/a2ui_wire.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/api/a2ui_wire.py)
 
 A2UI wire helpers for the form endpoints (FEAT-544, TASK-3074).
 
@@ -59,7 +59,7 @@ Attributes:
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Function `a2ui_response`
 
@@ -95,11 +95,11 @@ Returns: `list[dict[str, Any]]` — An ``updateDataModel{path: "/submission"}`` 
 
 ## Alias `field_id_from_pointer_token`
 
-Re-exported from [`parrot_formdesigner.renderers.a2ui.field_id_from_pointer_token`](ref:parrot_formdesigner.renderers.a2ui).
+Re-exported from [`parrot_formdesigner.renderers.a2ui.field_id_from_pointer_token`](API-Reference-parrot_formdesigner.renderers.a2ui).
 
 ## Alias `field_pointer`
 
-Re-exported from [`parrot_formdesigner.renderers.a2ui.field_pointer`](ref:parrot_formdesigner.renderers.a2ui).
+Re-exported from [`parrot_formdesigner.renderers.a2ui.field_pointer`](API-Reference-parrot_formdesigner.renderers.a2ui).
 
 ## Function `is_a2ui_request`
 

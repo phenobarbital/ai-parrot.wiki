@@ -1,12 +1,12 @@
 # parrot.flows.dev_loop.sdd_coder.jobs
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/jobs.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/jobs.py)
 
 In-memory job registry for the sdd_coder MCP server (spec §3 M4; AC-12, AC-21).
 
 ## Alias `CoderJob`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderJob`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderJob`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Class `JobTable`
 
@@ -88,4 +88,4 @@ Returns: `CoderJob`
 
 ## Alias `TaskResult`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.TaskResult`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.TaskResult`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).

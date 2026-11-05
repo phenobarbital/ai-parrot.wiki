@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.decisions.repository
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/repository.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/repository.py)
 
 Store-facing persistence for ADR records (FEAT-578 Module 2).
 
@@ -10,39 +10,39 @@ codes. Every ADR mutation in the feature goes through :meth:`save`.
 
 ## Alias `ADR_CATEGORY`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_CATEGORY`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_CATEGORY`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `ADR_INVENTORY_LIMIT`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_INVENTORY_LIMIT`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_INVENTORY_LIMIT`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `ADR_READ_ONLY`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_READ_ONLY`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_READ_ONLY`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `ADR_REVISION_CONFLICT`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_REVISION_CONFLICT`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_REVISION_CONFLICT`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `ADR_WRITE_UNSUPPORTED`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_WRITE_UNSUPPORTED`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_WRITE_UNSUPPORTED`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `BaseWikiStore`
 
-Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `DecisionDiagnostic`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionDiagnostic`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionDiagnostic`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionError`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionError`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionError`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionRecord`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionRecord`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionRecord`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Class `DecisionRepository`
 
@@ -129,8 +129,8 @@ a conditional write, ``ADR_READ_ONLY`` on a read-only plane,
 
 ## Alias `decision_from_page`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.codec.decision_from_page`](ref:parrot.knowledge.wiki.decisions.codec).
+Re-exported from [`parrot.knowledge.wiki.decisions.codec.decision_from_page`](API-Reference-parrot.knowledge.wiki.decisions.codec).
 
 ## Alias `decision_to_page`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.codec.decision_to_page`](ref:parrot.knowledge.wiki.decisions.codec).
+Re-exported from [`parrot.knowledge.wiki.decisions.codec.decision_to_page`](API-Reference-parrot.knowledge.wiki.decisions.codec).

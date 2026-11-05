@@ -1,6 +1,6 @@
 # parrot.skills.store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/skills/store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/skills/store.py)
 
 SkillRegistry - Git-like versioned skill/knowledge store.
 
@@ -12,11 +12,11 @@ Provides:
 
 ## Alias `ContentType`
 
-Re-exported from [`parrot.skills.models.ContentType`](ref:parrot.skills.models).
+Re-exported from [`parrot.skills.models.ContentType`](API-Reference-parrot.skills.models).
 
 ## Alias `ExtractedSkill`
 
-Re-exported from [`parrot.skills.models.ExtractedSkill`](ref:parrot.skills.models).
+Re-exported from [`parrot.skills.models.ExtractedSkill`](API-Reference-parrot.skills.models).
 
 ## Attribute `FAISS_AVAILABLE`
 
@@ -24,15 +24,15 @@ Re-exported from [`parrot.skills.models.ExtractedSkill`](ref:parrot.skills.model
 
 ## Alias `Skill`
 
-Re-exported from [`parrot.skills.models.Skill`](ref:parrot.skills.models).
+Re-exported from [`parrot.skills.models.Skill`](API-Reference-parrot.skills.models).
 
 ## Alias `SkillCategory`
 
-Re-exported from [`parrot.skills.models.SkillCategory`](ref:parrot.skills.models).
+Re-exported from [`parrot.skills.models.SkillCategory`](API-Reference-parrot.skills.models).
 
 ## Alias `SkillMetadata`
 
-Re-exported from [`parrot.skills.models.SkillMetadata`](ref:parrot.skills.models).
+Re-exported from [`parrot.skills.models.SkillMetadata`](API-Reference-parrot.skills.models).
 
 ## Class `SkillRegistry`
 
@@ -215,15 +215,15 @@ Cleanup resources.
 
 ## Alias `SkillSearchResult`
 
-Re-exported from [`parrot.skills.models.SkillSearchResult`](ref:parrot.skills.models).
+Re-exported from [`parrot.skills.models.SkillSearchResult`](API-Reference-parrot.skills.models).
 
 ## Alias `SkillStatus`
 
-Re-exported from [`parrot.skills.models.SkillStatus`](ref:parrot.skills.models).
+Re-exported from [`parrot.skills.models.SkillStatus`](API-Reference-parrot.skills.models).
 
 ## Alias `SkillVersion`
 
-Re-exported from [`parrot.skills.models.SkillVersion`](ref:parrot.skills.models).
+Re-exported from [`parrot.skills.models.SkillVersion`](API-Reference-parrot.skills.models).
 
 ## Function `apply_unified_diff`
 
@@ -269,4 +269,4 @@ Returns: `SkillRegistry`
 
 ## Alias `quiet_faiss_loader`
 
-Re-exported from [`parrot.utils.faiss_logging.quiet_faiss_loader`](ref:parrot.utils.faiss_logging).
+Re-exported from [`parrot.utils.faiss_logging.quiet_faiss_loader`](API-Reference-parrot.utils.faiss_logging).

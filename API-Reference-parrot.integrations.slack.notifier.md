@@ -1,6 +1,6 @@
 # parrot.integrations.slack.notifier
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/slack/notifier.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/slack/notifier.py)
 
 Provider-agnostic Slack connection notifier (FEAT-777 M2, AC-6).
 
@@ -9,7 +9,7 @@ channel: with several Slack bots the last registered token wins (v1 limitation).
 
 ## Alias `ConnectionEvent`
 
-Re-exported from [`parrot.auth.oauth2.events.ConnectionEvent`](ref:parrot.auth.oauth2.events).
+Re-exported from [`parrot.auth.oauth2.events.ConnectionEvent`](API-Reference-parrot.auth.oauth2.events).
 
 ## Class `SlackConnectionNotifier`
 

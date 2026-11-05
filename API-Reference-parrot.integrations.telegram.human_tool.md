@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.human_tool
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/human_tool.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/telegram/human_tool.py)
 
 Telegram-aware HumanTool.
 
@@ -15,7 +15,7 @@ and still have the right manager + recipient resolved at invocation time.
 
 ## Alias `HumanTool`
 
-Re-exported from [`parrot.human.HumanTool`](ref:parrot.human).
+Re-exported from [`parrot.human.HumanTool`](API-Reference-parrot.human).
 
 ## Class `TelegramHumanTool`
 
@@ -35,8 +35,8 @@ Resolution order for ``target_humans`` on each invocation:
 
 ## Alias `get_current_telegram_chat_id`
 
-Re-exported from [`parrot.integrations.telegram.context.get_current_telegram_chat_id`](ref:parrot.integrations.telegram.context).
+Re-exported from [`parrot.integrations.telegram.context.get_current_telegram_chat_id`](API-Reference-parrot.integrations.telegram.context).
 
 ## Alias `get_default_human_manager`
 
-Re-exported from [`parrot.human.get_default_human_manager`](ref:parrot.human).
+Re-exported from [`parrot.human.get_default_human_manager`](API-Reference-parrot.human).

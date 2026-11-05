@@ -1,6 +1,6 @@
 # parrot.mcp.session_store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/mcp/session_store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/mcp/session_store.py)
 
 Redis-backed shared session + event store (FEAT-477, Module 6, G5/OQ4).
 

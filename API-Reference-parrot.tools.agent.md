@@ -1,20 +1,20 @@
 # parrot.tools.agent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/agent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/agent.py)
 
 Complete Fixed AgentTool with Correct Schema Structure
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.responses.AIMessage`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AIMessage`](API-Reference-parrot.models.responses).
 
 ## Alias `AbstractBot`
 
-Re-exported from [`parrot.bots.abstract.AbstractBot`](ref:parrot.bots.abstract).
+Re-exported from [`parrot.bots.abstract.AbstractBot`](API-Reference-parrot.bots.abstract).
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Class `AgentContext`
 
@@ -44,11 +44,11 @@ Fields:
 
 ## Alias `AgentResponse`
 
-Re-exported from [`parrot.models.responses.AgentResponse`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AgentResponse`](API-Reference-parrot.models.responses).
 
 ## Alias `AgentResult`
 
-Re-exported from [`parrot.models.crew.AgentResult`](ref:parrot.models.crew).
+Re-exported from [`parrot.models.crew.AgentResult`](API-Reference-parrot.models.crew).
 
 ## Class `AgentTool`
 
@@ -93,15 +93,15 @@ Returns: `Dict[str, Any]`
 
 ## Alias `ConversationTurn`
 
-Re-exported from [`parrot.memory.ConversationTurn`](ref:parrot.memory).
+Re-exported from [`parrot.memory.ConversationTurn`](API-Reference-parrot.memory).
 
 ## Alias `GrantDenied`
 
-Re-exported from [`parrot.roost.grant.GrantDenied`](ref:parrot.roost.grant).
+Re-exported from [`parrot.roost.grant.GrantDenied`](API-Reference-parrot.roost.grant).
 
 ## Alias `OutputMode`
 
-Re-exported from [`parrot.models.outputs.OutputMode`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
 ## Class `QuestionInput`
 
@@ -117,8 +117,8 @@ Fields:
 
 ## Alias `RoostEndpoint`
 
-Re-exported from [`parrot.roost.endpoint.RoostEndpoint`](ref:parrot.roost.endpoint).
+Re-exported from [`parrot.roost.endpoint.RoostEndpoint`](API-Reference-parrot.roost.endpoint).
 
 ## Alias `RoostFailure`
 
-Re-exported from [`parrot.roost.endpoint.RoostFailure`](ref:parrot.roost.endpoint).
+Re-exported from [`parrot.roost.endpoint.RoostFailure`](API-Reference-parrot.roost.endpoint).

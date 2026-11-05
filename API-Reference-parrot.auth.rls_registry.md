@@ -1,6 +1,6 @@
 # parrot.auth.rls_registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/auth/rls_registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/rls_registry.py)
 
 Row-Level Security (RLS) Registry for FEAT-228 Data-Plane Authorization.
 
@@ -36,7 +36,7 @@ Usage::
 
 ## Alias `PermissionContext`
 
-Re-exported from [`parrot.auth.permission.PermissionContext`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.PermissionContext`](API-Reference-parrot.auth.permission).
 
 ## Class `RlsPredicate`
 

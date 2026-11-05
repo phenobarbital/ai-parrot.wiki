@@ -1,14 +1,14 @@
 # parrot_tools.shell_tool.actions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/shell_tool/actions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/shell_tool/actions.py)
 
 ## Alias `ActionResult`
 
-Re-exported from [`parrot_tools.shell_tool.models.ActionResult`](ref:parrot_tools.shell_tool.models).
+Re-exported from [`parrot_tools.shell_tool.models.ActionResult`](API-Reference-parrot_tools.shell_tool.models).
 
 ## Alias `BaseAction`
 
-Re-exported from [`parrot_tools.shell_tool.models.BaseAction`](ref:parrot_tools.shell_tool.models).
+Re-exported from [`parrot_tools.shell_tool.models.BaseAction`](API-Reference-parrot_tools.shell_tool.models).
 
 ## Class `CheckExists`
 

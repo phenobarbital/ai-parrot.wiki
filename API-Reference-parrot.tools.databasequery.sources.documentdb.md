@@ -1,6 +1,6 @@
 # parrot.tools.databasequery.sources.documentdb
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/databasequery/sources/documentdb.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/databasequery/sources/documentdb.py)
 
 AWS DocumentDB database source for DatabaseToolkit.
 
@@ -42,8 +42,8 @@ Returns: `dict[str, Any]` — Dict with DocumentDB connection parameters includi
 
 ## Alias `MongoSource`
 
-Re-exported from [`parrot.tools.databasequery.sources.mongodb.MongoSource`](ref:parrot.tools.databasequery.sources.mongodb).
+Re-exported from [`parrot.tools.databasequery.sources.mongodb.MongoSource`](API-Reference-parrot.tools.databasequery.sources.mongodb).
 
 ## Alias `register_source`
 
-Re-exported from [`parrot.tools.databasequery.sources.register_source`](ref:parrot.tools.databasequery.sources).
+Re-exported from [`parrot.tools.databasequery.sources.register_source`](API-Reference-parrot.tools.databasequery.sources).

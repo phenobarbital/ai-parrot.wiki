@@ -1,6 +1,6 @@
 # parrot_tools.mermaid_diagram
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/mermaid_diagram.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/mermaid_diagram.py)
 
 ``MermaidDiagramTool`` — render Mermaid source as an inline A2UI ``MermaidDiagram`` surface (FEAT-753).
 

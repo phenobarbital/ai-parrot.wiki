@@ -1,6 +1,6 @@
 # parrot.handlers.web_hitl
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/web_hitl.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/web_hitl.py)
 
 Web HITL (Human-in-the-Loop) support for AI-Parrot.
 
@@ -28,7 +28,7 @@ This module provides:
 
 ## Alias `ESCALATE_OPTION_KEY`
 
-Re-exported from [`parrot.human.channels.base.ESCALATE_OPTION_KEY`](ref:parrot.human.channels.base).
+Re-exported from [`parrot.human.channels.base.ESCALATE_OPTION_KEY`](API-Reference-parrot.human.channels.base).
 
 ## Class `HITLResponseBody`
 
@@ -62,19 +62,19 @@ Returns: `web.Response` — 200 — ``{"ok": true, "interaction_id": "..."}`` on
 
 ## Alias `HumanInteractionManager`
 
-Re-exported from [`parrot.human.HumanInteractionManager`](ref:parrot.human).
+Re-exported from [`parrot.human.HumanInteractionManager`](API-Reference-parrot.human).
 
 ## Alias `HumanResponse`
 
-Re-exported from [`parrot.human.models.HumanResponse`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.HumanResponse`](API-Reference-parrot.human.models).
 
 ## Alias `HumanTool`
 
-Re-exported from [`parrot.human.HumanTool`](ref:parrot.human).
+Re-exported from [`parrot.human.HumanTool`](API-Reference-parrot.human).
 
 ## Alias `InteractionType`
 
-Re-exported from [`parrot.human.models.InteractionType`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.InteractionType`](API-Reference-parrot.human.models).
 
 ## Class `SuspendingWebHumanTool`
 
@@ -105,7 +105,7 @@ coexist.  Wire an agent with one or the other at construction:
 
 ## Alias `WaitStrategy`
 
-Re-exported from [`parrot.human.WaitStrategy`](ref:parrot.human).
+Re-exported from [`parrot.human.WaitStrategy`](API-Reference-parrot.human).
 
 ## Class `WebHumanTool`
 
@@ -138,7 +138,7 @@ Returns: `Optional[str]` — The WebSocket channel name previously set by func:`
 
 ## Alias `get_default_human_manager`
 
-Re-exported from [`parrot.human.get_default_human_manager`](ref:parrot.human).
+Re-exported from [`parrot.human.get_default_human_manager`](API-Reference-parrot.human).
 
 ## Function `is_authenticated`
 
@@ -175,7 +175,7 @@ Returns: `Token` — class:`contextvars.Token` that can be used to restore the p
 
 ## Alias `set_default_human_manager`
 
-Re-exported from [`parrot.human.set_default_human_manager`](ref:parrot.human).
+Re-exported from [`parrot.human.set_default_human_manager`](API-Reference-parrot.human).
 
 ## Function `setup_web_hitl`
 

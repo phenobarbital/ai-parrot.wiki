@@ -1,6 +1,6 @@
 # parrot_formdesigner.core._location_data
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/core/_location_data.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/core/_location_data.py)
 
 Offline country reference data via pycountry.
 
@@ -15,7 +15,7 @@ If pycountry is not installed, functions degrade gracefully:
 
 ## Alias `FieldOption`
 
-Re-exported from [`parrot_formdesigner.core.options.FieldOption`](ref:parrot_formdesigner.core.options).
+Re-exported from [`parrot_formdesigner.core.options.FieldOption`](API-Reference-parrot_formdesigner.core.options).
 
 ## Function `get_country_info`
 

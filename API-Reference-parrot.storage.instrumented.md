@@ -1,6 +1,6 @@
 # parrot.storage.instrumented
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/storage/instrumented.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/storage/instrumented.py)
 
 InstrumentedBackend — transparent ConversationBackend wrapper.
 
@@ -12,7 +12,7 @@ FEAT-116: dynamodb-fallback-redis — Module 8 (observability hooks).
 
 ## Alias `ConversationBackend`
 
-Re-exported from [`parrot.storage.backends.base.ConversationBackend`](ref:parrot.storage.backends.base).
+Re-exported from [`parrot.storage.backends.base.ConversationBackend`](API-Reference-parrot.storage.backends.base).
 
 ## Class `InstrumentedBackend`
 
@@ -180,8 +180,8 @@ Returns: `int`
 
 ## Alias `NoopStorageMetrics`
 
-Re-exported from [`parrot.storage.metrics.NoopStorageMetrics`](ref:parrot.storage.metrics).
+Re-exported from [`parrot.storage.metrics.NoopStorageMetrics`](API-Reference-parrot.storage.metrics).
 
 ## Alias `StorageMetrics`
 
-Re-exported from [`parrot.storage.metrics.StorageMetrics`](ref:parrot.storage.metrics).
+Re-exported from [`parrot.storage.metrics.StorageMetrics`](API-Reference-parrot.storage.metrics).

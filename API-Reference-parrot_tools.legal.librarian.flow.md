@@ -1,6 +1,6 @@
 # parrot_tools.legal.librarian.flow
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/legal/librarian/flow.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/legal/librarian/flow.py)
 
 The retrieval DAG (FEAT-449 §2 Overview flow, §3 M6).
 
@@ -34,7 +34,7 @@ executed/tested path.
 
 ## Alias `LegalAnswer`
 
-Re-exported from [`parrot_tools.legal.librarian.models.LegalAnswer`](ref:parrot_tools.legal.librarian.models).
+Re-exported from [`parrot_tools.legal.librarian.models.LegalAnswer`](API-Reference-parrot_tools.legal.librarian.models).
 
 ## Class `LibrarianLike`
 
@@ -65,27 +65,27 @@ Returns: `Any`
 
 ## Alias `PayloadEntry`
 
-Re-exported from [`parrot_tools.legal.librarian.models.PayloadEntry`](ref:parrot_tools.legal.librarian.models).
+Re-exported from [`parrot_tools.legal.librarian.models.PayloadEntry`](API-Reference-parrot_tools.legal.librarian.models).
 
 ## Alias `ReadingNote`
 
-Re-exported from [`parrot_tools.legal.librarian.models.ReadingNote`](ref:parrot_tools.legal.librarian.models).
+Re-exported from [`parrot_tools.legal.librarian.models.ReadingNote`](API-Reference-parrot_tools.legal.librarian.models).
 
 ## Alias `SpanRef`
 
-Re-exported from [`parrot_tools.legal.librarian.models.SpanRef`](ref:parrot_tools.legal.librarian.models).
+Re-exported from [`parrot_tools.legal.librarian.models.SpanRef`](API-Reference-parrot_tools.legal.librarian.models).
 
 ## Alias `SpanVerifier`
 
-Re-exported from [`parrot_tools.legal.librarian.verifier.SpanVerifier`](ref:parrot_tools.legal.librarian.verifier).
+Re-exported from [`parrot_tools.legal.librarian.verifier.SpanVerifier`](API-Reference-parrot_tools.legal.librarian.verifier).
 
 ## Alias `SuppressionLog`
 
-Re-exported from [`parrot_tools.legal.librarian.suppression.SuppressionLog`](ref:parrot_tools.legal.librarian.suppression).
+Re-exported from [`parrot_tools.legal.librarian.suppression.SuppressionLog`](API-Reference-parrot_tools.legal.librarian.suppression).
 
 ## Alias `SuppressionRecord`
 
-Re-exported from [`parrot_tools.legal.librarian.models.SuppressionRecord`](ref:parrot_tools.legal.librarian.models).
+Re-exported from [`parrot_tools.legal.librarian.models.SuppressionRecord`](API-Reference-parrot_tools.legal.librarian.models).
 
 ## Function `answer`
 
@@ -111,7 +111,7 @@ Returns: `LegalAnswer` — The final, span-verified, groundedness-checked ``Lega
 
 ## Alias `article_in_force`
 
-Re-exported from [`parrot_tools.legal.boe.queries.article_in_force`](ref:parrot_tools.legal.boe.queries).
+Re-exported from [`parrot_tools.legal.boe.queries.article_in_force`](API-Reference-parrot_tools.legal.boe.queries).
 
 ## Function `as_of_extract`
 
@@ -169,7 +169,7 @@ Returns: `tuple[dict[str, PayloadEntry], str, dict[str, float | None]]` — A tu
 
 ## Alias `extract_as_of`
 
-Re-exported from [`parrot_tools.legal.librarian.as_of.extract_as_of`](ref:parrot_tools.legal.librarian.as_of).
+Re-exported from [`parrot_tools.legal.librarian.as_of.extract_as_of`](API-Reference-parrot_tools.legal.librarian.as_of).
 
 ## Function `graph_retrieve`
 
@@ -209,12 +209,12 @@ Returns: `LegalAnswer` — ``answer`` with any atom-contradicted sentences remov
 
 ## Alias `is_valid_boe_id`
 
-Re-exported from [`parrot_tools.legal.ids.is_valid_boe_id`](ref:parrot_tools.legal.ids).
+Re-exported from [`parrot_tools.legal.ids.is_valid_boe_id`](API-Reference-parrot_tools.legal.ids).
 
 ## Alias `regex_dates`
 
-Re-exported from [`parrot_tools.legal.librarian.as_of.regex_dates`](ref:parrot_tools.legal.librarian.as_of).
+Re-exported from [`parrot_tools.legal.librarian.as_of.regex_dates`](API-Reference-parrot_tools.legal.librarian.as_of).
 
 ## Alias `search_articles`
 
-Re-exported from [`parrot_tools.legal.boe.queries.search_articles`](ref:parrot_tools.legal.boe.queries).
+Re-exported from [`parrot_tools.legal.boe.queries.search_articles`](API-Reference-parrot_tools.legal.boe.queries).

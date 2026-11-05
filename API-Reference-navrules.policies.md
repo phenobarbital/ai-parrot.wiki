@@ -1,12 +1,12 @@
 # navrules.policies
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/navrules/src/navrules/policies.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/navrules/src/navrules/policies.py)
 
 Evaluation policies and typed results.
 
 ## Alias `AbstractRule`
 
-Re-exported from [`navrules.abstract.AbstractRule`](ref:navrules.abstract).
+Re-exported from [`navrules.abstract.AbstractRule`](API-Reference-navrules.abstract).
 
 ## Class `Policy`
 

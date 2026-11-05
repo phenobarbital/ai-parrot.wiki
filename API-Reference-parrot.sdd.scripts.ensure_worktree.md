@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.ensure_worktree
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/sdd/scripts/ensure_worktree.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/scripts/ensure_worktree.py)
 
 Idempotent feature/hotfix worktree provisioning for SDD commands (FEAT-552).
 
@@ -17,11 +17,11 @@ Raised when the worktree cannot be provisioned (CLI exit code 1).
 
 ## Alias `WorktreePlan`
 
-Re-exported from [`parrot.sdd.scripts.sdd_meta.WorktreePlan`](ref:parrot.sdd.scripts.sdd_meta).
+Re-exported from [`parrot.sdd.scripts.sdd_meta.WorktreePlan`](API-Reference-parrot.sdd.scripts.sdd_meta).
 
 ## Alias `brief_worktree_plan`
 
-Re-exported from [`parrot.sdd.scripts.brief_meta.brief_worktree_plan`](ref:parrot.sdd.scripts.brief_meta).
+Re-exported from [`parrot.sdd.scripts.brief_meta.brief_worktree_plan`](API-Reference-parrot.sdd.scripts.brief_meta).
 
 ## Function `ensure`
 
@@ -61,7 +61,7 @@ Raises:
 
 ## Alias `load_sdd_config`
 
-Re-exported from [`parrot.sdd.config.load_sdd_config`](ref:parrot.sdd.config).
+Re-exported from [`parrot.sdd.config.load_sdd_config`](API-Reference-parrot.sdd.config).
 
 ## Attribute `logger`
 
@@ -84,10 +84,10 @@ Returns: `int`
 
 ## Alias `plan_worktree`
 
-Re-exported from [`parrot.sdd.scripts.sdd_meta.plan_worktree`](ref:parrot.sdd.scripts.sdd_meta).
+Re-exported from [`parrot.sdd.scripts.sdd_meta.plan_worktree`](API-Reference-parrot.sdd.scripts.sdd_meta).
 
 ## Alias `resolve_flow`
 
-Re-exported from [`parrot.sdd.scripts.sdd_meta.resolve_flow`](ref:parrot.sdd.scripts.sdd_meta).
+Re-exported from [`parrot.sdd.scripts.sdd_meta.resolve_flow`](API-Reference-parrot.sdd.scripts.sdd_meta).
 
 ## Attribute `sync_native_artifacts`

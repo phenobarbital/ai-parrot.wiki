@@ -1,6 +1,6 @@
 # parrot.integrations.liveavatar.output_bridge
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/output_bridge.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/output_bridge.py)
 
 Structured-output → AgentChat UI bridge (FEAT-243 / FEAT-249).
 

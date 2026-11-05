@@ -1,12 +1,12 @@
 # parrot.bots.suggestions.protocol
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/suggestions/protocol.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/suggestions/protocol.py)
 
 Suggestion provider protocol (FEAT-752).
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.responses.AIMessage`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AIMessage`](API-Reference-parrot.models.responses).
 
 ## Attribute `LANES`
 
@@ -16,11 +16,11 @@ Type: `tuple[str, ...]`
 
 ## Alias `OutputMode`
 
-Re-exported from [`parrot.models.outputs.OutputMode`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
 ## Alias `Suggestion`
 
-Re-exported from [`parrot.models.suggestions.Suggestion`](ref:parrot.models.suggestions).
+Re-exported from [`parrot.models.suggestions.Suggestion`](API-Reference-parrot.models.suggestions).
 
 ## Class `SuggestionContext`
 

@@ -1,6 +1,6 @@
 # parrot.clients.google.live
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-google/src/parrot/clients/google/live.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-google/src/parrot/clients/google/live.py)
 
 GeminiLiveClient - Live/Realtime API Client for AI-Parrot
 
@@ -165,11 +165,11 @@ Not supported: GeminiLiveClient does not implement suspend/resume.
 
 ## Alias `GoogleVoiceModel`
 
-Re-exported from [`parrot.models.google.GoogleVoiceModel`](ref:parrot.models.google).
+Re-exported from [`parrot.models.google.GoogleVoiceModel`](API-Reference-parrot.models.google).
 
 ## Alias `LiveCompletionUsage`
 
-Re-exported from [`parrot.models.voice.LiveCompletionUsage`](ref:parrot.models.voice).
+Re-exported from [`parrot.models.voice.LiveCompletionUsage`](API-Reference-parrot.models.voice).
 
 ## Class `LiveToolAdapter`
 
@@ -213,15 +213,15 @@ Returns: `tuple[types.FunctionResponse, Optional[Dict[str, Any]]]`
 
 ## Alias `LiveToolCall`
 
-Re-exported from [`parrot.models.voice.LiveToolCall`](ref:parrot.models.voice).
+Re-exported from [`parrot.models.voice.LiveToolCall`](API-Reference-parrot.models.voice).
 
 ## Alias `LiveVoiceResponse`
 
-Re-exported from [`parrot.models.voice.LiveVoiceResponse`](ref:parrot.models.voice).
+Re-exported from [`parrot.models.voice.LiveVoiceResponse`](API-Reference-parrot.models.voice).
 
 ## Alias `VoiceTurnMetadata`
 
-Re-exported from [`parrot.models.voice.VoiceTurnMetadata`](ref:parrot.models.voice).
+Re-exported from [`parrot.models.voice.VoiceTurnMetadata`](API-Reference-parrot.models.voice).
 
 ## Function `create_live_client`
 

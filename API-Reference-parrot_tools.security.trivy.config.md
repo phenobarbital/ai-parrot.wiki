@@ -1,6 +1,6 @@
 # parrot_tools.security.trivy.config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/security/trivy/config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/security/trivy/config.py)
 
 Trivy configuration model.
 
@@ -9,7 +9,7 @@ severity filters, scanner types, output formats, and cache settings.
 
 ## Alias `BaseExecutorConfig`
 
-Re-exported from [`parrot_tools.security.base_executor.BaseExecutorConfig`](ref:parrot_tools.security.base_executor).
+Re-exported from [`parrot_tools.security.base_executor.BaseExecutorConfig`](API-Reference-parrot_tools.security.base_executor).
 
 ## Class `TrivyConfig`
 

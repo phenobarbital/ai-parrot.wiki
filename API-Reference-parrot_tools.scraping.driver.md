@@ -1,25 +1,25 @@
 # parrot_tools.scraping.driver
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/scraping/driver.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/scraping/driver.py)
 
 Enhanced Selenium Setup for WebScrapingTool
 Extracted and adapted from SeleniumService class
 
 ## Alias `CHROME_OPTIONS`
 
-Re-exported from [`parrot_tools.scraping.options.CHROME_OPTIONS`](ref:parrot_tools.scraping.options).
+Re-exported from [`parrot_tools.scraping.options.CHROME_OPTIONS`](API-Reference-parrot_tools.scraping.options).
 
 ## Alias `FIREFOX_OPTIONS`
 
-Re-exported from [`parrot_tools.scraping.options.FIREFOX_OPTIONS`](ref:parrot_tools.scraping.options).
+Re-exported from [`parrot_tools.scraping.options.FIREFOX_OPTIONS`](API-Reference-parrot_tools.scraping.options).
 
 ## Alias `MOBILE_DEVICES`
 
-Re-exported from [`parrot_tools.scraping.options.MOBILE_DEVICES`](ref:parrot_tools.scraping.options).
+Re-exported from [`parrot_tools.scraping.options.MOBILE_DEVICES`](API-Reference-parrot_tools.scraping.options).
 
 ## Alias `MOBILE_USER_AGENTS`
 
-Re-exported from [`parrot_tools.scraping.options.MOBILE_USER_AGENTS`](ref:parrot_tools.scraping.options).
+Re-exported from [`parrot_tools.scraping.options.MOBILE_USER_AGENTS`](API-Reference-parrot_tools.scraping.options).
 
 ## Class `SeleniumSetup`
 
@@ -53,8 +53,8 @@ Get configured WebDriver instance.
 
 ## Alias `UNDETECTED_OPTIONS`
 
-Re-exported from [`parrot_tools.scraping.options.UNDETECTED_OPTIONS`](ref:parrot_tools.scraping.options).
+Re-exported from [`parrot_tools.scraping.options.UNDETECTED_OPTIONS`](API-Reference-parrot_tools.scraping.options).
 
 ## Alias `USER_AGENTS`
 
-Re-exported from [`parrot_tools.scraping.options.USER_AGENTS`](ref:parrot_tools.scraping.options).
+Re-exported from [`parrot_tools.scraping.options.USER_AGENTS`](API-Reference-parrot_tools.scraping.options).

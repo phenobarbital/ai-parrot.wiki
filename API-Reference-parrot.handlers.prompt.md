@@ -1,6 +1,6 @@
 # parrot.handlers.prompt
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/prompt.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/prompt.py)
 
 HTTP handler for runtime system-prompt fine-tuning — ``/api/v1/agents/prompt``.
 
@@ -29,15 +29,15 @@ Workflow (mirrors the phases requested in FEAT prompt-tuner):
 
 ## Alias `AbstractBot`
 
-Re-exported from [`parrot.bots.abstract.AbstractBot`](ref:parrot.bots.abstract).
+Re-exported from [`parrot.bots.abstract.AbstractBot`](API-Reference-parrot.bots.abstract).
 
 ## Alias `BEHAVIOR_LAYER`
 
-Re-exported from [`parrot.bots.prompts.layers.BEHAVIOR_LAYER`](ref:parrot.bots.prompts.layers).
+Re-exported from [`parrot.bots.prompts.layers.BEHAVIOR_LAYER`](API-Reference-parrot.bots.prompts.layers).
 
 ## Alias `BotManager`
 
-Re-exported from [`parrot.manager.BotManager`](ref:parrot.manager).
+Re-exported from [`parrot.manager.BotManager`](API-Reference-parrot.manager).
 
 ## Attribute `DEFAULT_TUNER_LLM`
 
@@ -45,35 +45,35 @@ Re-exported from [`parrot.manager.BotManager`](ref:parrot.manager).
 
 ## Alias `IDENTITY_LAYER`
 
-Re-exported from [`parrot.bots.prompts.layers.IDENTITY_LAYER`](ref:parrot.bots.prompts.layers).
+Re-exported from [`parrot.bots.prompts.layers.IDENTITY_LAYER`](API-Reference-parrot.bots.prompts.layers).
 
 ## Alias `KNOWLEDGE_LAYER`
 
-Re-exported from [`parrot.bots.prompts.layers.KNOWLEDGE_LAYER`](ref:parrot.bots.prompts.layers).
+Re-exported from [`parrot.bots.prompts.layers.KNOWLEDGE_LAYER`](API-Reference-parrot.bots.prompts.layers).
 
 ## Alias `KNOWLEDGE_SCOPE_LAYER`
 
-Re-exported from [`parrot.bots.prompts.domain_layers.KNOWLEDGE_SCOPE_LAYER`](ref:parrot.bots.prompts.domain_layers).
+Re-exported from [`parrot.bots.prompts.domain_layers.KNOWLEDGE_SCOPE_LAYER`](API-Reference-parrot.bots.prompts.domain_layers).
 
 ## Alias `LLMFactory`
 
-Re-exported from [`parrot.clients.factory.LLMFactory`](ref:parrot.clients.factory).
+Re-exported from [`parrot.clients.factory.LLMFactory`](API-Reference-parrot.clients.factory).
 
 ## Alias `OUTPUT_LAYER`
 
-Re-exported from [`parrot.bots.prompts.layers.OUTPUT_LAYER`](ref:parrot.bots.prompts.layers).
+Re-exported from [`parrot.bots.prompts.layers.OUTPUT_LAYER`](API-Reference-parrot.bots.prompts.layers).
 
 ## Alias `PRE_INSTRUCTIONS_LAYER`
 
-Re-exported from [`parrot.bots.prompts.layers.PRE_INSTRUCTIONS_LAYER`](ref:parrot.bots.prompts.layers).
+Re-exported from [`parrot.bots.prompts.layers.PRE_INSTRUCTIONS_LAYER`](API-Reference-parrot.bots.prompts.layers).
 
 ## Alias `PromptBuilder`
 
-Re-exported from [`parrot.bots.prompts.builder.PromptBuilder`](ref:parrot.bots.prompts.builder).
+Re-exported from [`parrot.bots.prompts.builder.PromptBuilder`](API-Reference-parrot.bots.prompts.builder).
 
 ## Alias `PromptLayer`
 
-Re-exported from [`parrot.bots.prompts.layers.PromptLayer`](ref:parrot.bots.prompts.layers).
+Re-exported from [`parrot.bots.prompts.layers.PromptLayer`](API-Reference-parrot.bots.prompts.layers).
 
 ## Class `PromptTunerHandler`
 
@@ -127,18 +127,18 @@ Returns: `web.Response`
 
 ## Alias `SECURITY_LAYER`
 
-Re-exported from [`parrot.bots.prompts.layers.SECURITY_LAYER`](ref:parrot.bots.prompts.layers).
+Re-exported from [`parrot.bots.prompts.layers.SECURITY_LAYER`](API-Reference-parrot.bots.prompts.layers).
 
 ## Attribute `SEMANTIC_FIELDS`
 
 ## Alias `TOOLS_LAYER`
 
-Re-exported from [`parrot.bots.prompts.layers.TOOLS_LAYER`](ref:parrot.bots.prompts.layers).
+Re-exported from [`parrot.bots.prompts.layers.TOOLS_LAYER`](API-Reference-parrot.bots.prompts.layers).
 
 ## Alias `USER_SESSION_LAYER`
 
-Re-exported from [`parrot.bots.prompts.layers.USER_SESSION_LAYER`](ref:parrot.bots.prompts.layers).
+Re-exported from [`parrot.bots.prompts.layers.USER_SESSION_LAYER`](API-Reference-parrot.bots.prompts.layers).
 
 ## Alias `dynamic_values`
 
-Re-exported from [`parrot.bots.dynamic_values.dynamic_values`](ref:parrot.bots.dynamic_values).
+Re-exported from [`parrot.bots.dynamic_values.dynamic_values`](API-Reference-parrot.bots.dynamic_values).

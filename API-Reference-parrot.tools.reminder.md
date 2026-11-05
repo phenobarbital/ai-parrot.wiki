@@ -1,6 +1,6 @@
 # parrot.tools.reminder
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/reminder.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/reminder.py)
 
 One-time reminder tooling for agents — FEAT-115.
 
@@ -17,15 +17,15 @@ dotted-path reference (``parrot.tools.reminder:deliver_reminder``).
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](ref:parrot.tools.toolkit).
+Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.tools.toolkit).
 
 ## Alias `NotificationMixin`
 
-Re-exported from [`parrot.notifications.NotificationMixin`](ref:parrot.notifications).
+Re-exported from [`parrot.notifications.NotificationMixin`](API-Reference-parrot.notifications).
 
 ## Alias `PermissionContext`
 
-Re-exported from [`parrot.auth.permission.PermissionContext`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.PermissionContext`](API-Reference-parrot.auth.permission).
 
 ## Class `ReminderToolkit`
 

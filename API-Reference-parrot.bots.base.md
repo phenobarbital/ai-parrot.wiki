@@ -1,6 +1,6 @@
 # parrot.bots.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/base.py)
 
 BaseBot - Concrete implementation of AbstractBot.
 
@@ -9,19 +9,19 @@ abstract base class. It implements all required abstract methods.
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.AIMessage`](ref:parrot.models).
+Re-exported from [`parrot.models.AIMessage`](API-Reference-parrot.models).
 
 ## Alias `AbstractBot`
 
-Re-exported from [`parrot.bots.abstract.AbstractBot`](ref:parrot.bots.abstract).
+Re-exported from [`parrot.bots.abstract.AbstractBot`](API-Reference-parrot.bots.abstract).
 
 ## Alias `AfterInvokeEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.AfterInvokeEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.AfterInvokeEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `AgentStatus`
 
-Re-exported from [`parrot.models.status.AgentStatus`](ref:parrot.models.status).
+Re-exported from [`parrot.models.status.AgentStatus`](API-Reference-parrot.models.status).
 
 ## Class `BaseBot`
 
@@ -179,64 +179,64 @@ Returns: `AsyncIterator[Union[str, AIMessage]]`
 
 ## Alias `BeforeInvokeEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.BeforeInvokeEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.BeforeInvokeEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `BudgetExhausted`
 
-Re-exported from [`parrot.core.exceptions.BudgetExhausted`](ref:parrot.core.exceptions).
+Re-exported from [`parrot.core.exceptions.BudgetExhausted`](API-Reference-parrot.core.exceptions).
 
 ## Alias `CompletionUsage`
 
-Re-exported from [`parrot.models.CompletionUsage`](ref:parrot.models).
+Re-exported from [`parrot.models.CompletionUsage`](API-Reference-parrot.models).
 
 ## Alias `ConversationTurn`
 
-Re-exported from [`parrot.memory.ConversationTurn`](ref:parrot.memory).
+Re-exported from [`parrot.memory.ConversationTurn`](API-Reference-parrot.memory).
 
 ## Alias `InvokeFailedEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.InvokeFailedEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.InvokeFailedEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `OUTPUT_SYSTEM_PROMPT`
 
-Re-exported from [`parrot.bots.prompts.OUTPUT_SYSTEM_PROMPT`](ref:parrot.bots.prompts).
+Re-exported from [`parrot.bots.prompts.OUTPUT_SYSTEM_PROMPT`](API-Reference-parrot.bots.prompts).
 
 ## Alias `OutputMode`
 
-Re-exported from [`parrot.models.outputs.OutputMode`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
 ## Alias `RequestContext`
 
-Re-exported from [`parrot.utils.helpers.RequestContext`](ref:parrot.utils.helpers).
+Re-exported from [`parrot.utils.helpers.RequestContext`](API-Reference-parrot.utils.helpers).
 
 ## Alias `StructuredOutputConfig`
 
-Re-exported from [`parrot.models.StructuredOutputConfig`](ref:parrot.models).
+Re-exported from [`parrot.models.StructuredOutputConfig`](API-Reference-parrot.models).
 
 ## Alias `TraceContext`
 
-Re-exported from [`parrot.core.events.lifecycle.TraceContext`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.TraceContext`](API-Reference-parrot.core.events.lifecycle).
 
 ## Alias `current_agent_name`
 
-Re-exported from [`parrot.observability.context.current_agent_name`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_agent_name`](API-Reference-parrot.observability.context).
 
 ## Alias `current_memory_key_id`
 
-Re-exported from [`parrot.observability.context.current_memory_key_id`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_memory_key_id`](API-Reference-parrot.observability.context).
 
 ## Alias `current_session_id`
 
-Re-exported from [`parrot.observability.context.current_session_id`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_session_id`](API-Reference-parrot.observability.context).
 
 ## Alias `current_tenant`
 
-Re-exported from [`parrot.observability.context.current_tenant`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_tenant`](API-Reference-parrot.observability.context).
 
 ## Alias `current_user_id`
 
-Re-exported from [`parrot.observability.context.current_user_id`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_user_id`](API-Reference-parrot.observability.context).
 
 ## Alias `finalize_a2ui_response`
 
-Re-exported from [`parrot.outputs.a2ui.emission.finalize_a2ui_response`](ref:parrot.outputs.a2ui.emission).
+Re-exported from [`parrot.outputs.a2ui.emission.finalize_a2ui_response`](API-Reference-parrot.outputs.a2ui.emission).

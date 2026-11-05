@@ -1,6 +1,6 @@
 # parrot.handlers.studio.storage.vault_targets
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/storage/vault_targets.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/storage/vault_targets.py)
 
 ``navigator_session.vault_targets`` for the phase-2 Postgres secret tables (spec §2.10, M12).
 
@@ -12,11 +12,11 @@ no longer find it, iteration skips it, and ``restore_raw`` puts the original key
 
 ## Alias `CREDENTIAL_PURPOSE`
 
-Re-exported from [`parrot.security.credentials_utils.CREDENTIAL_PURPOSE`](ref:parrot.security.credentials_utils).
+Re-exported from [`parrot.security.credentials_utils.CREDENTIAL_PURPOSE`](API-Reference-parrot.security.credentials_utils).
 
 ## Alias `LLM_KEY_PURPOSE`
 
-Re-exported from [`parrot.security.credentials_utils.LLM_KEY_PURPOSE`](ref:parrot.security.credentials_utils).
+Re-exported from [`parrot.security.credentials_utils.LLM_KEY_PURPOSE`](API-Reference-parrot.security.credentials_utils).
 
 ## Class `PgUserCredentialsTarget`
 
@@ -30,11 +30,11 @@ Re-exported from [`parrot.security.credentials_utils.LLM_KEY_PURPOSE`](ref:parro
 
 ## Alias `credential_context`
 
-Re-exported from [`parrot.security.credentials_utils.credential_context`](ref:parrot.security.credentials_utils).
+Re-exported from [`parrot.security.credentials_utils.credential_context`](API-Reference-parrot.security.credentials_utils).
 
 ## Alias `llm_key_context`
 
-Re-exported from [`parrot.security.credentials_utils.llm_key_context`](ref:parrot.security.credentials_utils).
+Re-exported from [`parrot.security.credentials_utils.llm_key_context`](API-Reference-parrot.security.credentials_utils).
 
 ## Function `user_credentials_factory`
 

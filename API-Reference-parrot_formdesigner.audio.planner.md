@@ -1,28 +1,28 @@
 # parrot_formdesigner.audio.planner
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/audio/planner.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/audio/planner.py)
 
 Visible-plan computation for audio form sessions (FEAT-649, Module 5).
 
 ## Alias `AudioAnswer`
 
-Re-exported from [`parrot_formdesigner.audio.models.AudioAnswer`](ref:parrot_formdesigner.audio.models).
+Re-exported from [`parrot_formdesigner.audio.models.AudioAnswer`](API-Reference-parrot_formdesigner.audio.models).
 
 ## Alias `AudioFormManifest`
 
-Re-exported from [`parrot_formdesigner.audio.models.AudioFormManifest`](ref:parrot_formdesigner.audio.models).
+Re-exported from [`parrot_formdesigner.audio.models.AudioFormManifest`](API-Reference-parrot_formdesigner.audio.models).
 
 ## Alias `FieldType`
 
-Re-exported from [`parrot_formdesigner.core.types.FieldType`](ref:parrot_formdesigner.core.types).
+Re-exported from [`parrot_formdesigner.core.types.FieldType`](API-Reference-parrot_formdesigner.core.types).
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSubsection`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSubsection`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSubsection`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Class `PlanDelta`
 
@@ -117,20 +117,20 @@ Returns: `str | None`
 
 ## Alias `RuleEvaluator`
 
-Re-exported from [`parrot_formdesigner.services.rule_evaluator.RuleEvaluator`](ref:parrot_formdesigner.services.rule_evaluator).
+Re-exported from [`parrot_formdesigner.services.rule_evaluator.RuleEvaluator`](API-Reference-parrot_formdesigner.services.rule_evaluator).
 
 ## Alias `RuleResolution`
 
-Re-exported from [`parrot_formdesigner.services.rule_evaluator.RuleResolution`](ref:parrot_formdesigner.services.rule_evaluator).
+Re-exported from [`parrot_formdesigner.services.rule_evaluator.RuleResolution`](API-Reference-parrot_formdesigner.services.rule_evaluator).
 
 ## Alias `VoiceFormConfig`
 
-Re-exported from [`parrot_formdesigner.core.voice.VoiceFormConfig`](ref:parrot_formdesigner.core.voice).
+Re-exported from [`parrot_formdesigner.core.voice.VoiceFormConfig`](API-Reference-parrot_formdesigner.core.voice).
 
 ## Alias `unwrap_voice`
 
-Re-exported from [`parrot_formdesigner.core.voice_answer.unwrap_voice`](ref:parrot_formdesigner.core.voice_answer).
+Re-exported from [`parrot_formdesigner.core.voice_answer.unwrap_voice`](API-Reference-parrot_formdesigner.core.voice_answer).
 
 ## Alias `walk_fields`
 
-Re-exported from [`parrot_formdesigner.core.schema.walk_fields`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.walk_fields`](API-Reference-parrot_formdesigner.core.schema).

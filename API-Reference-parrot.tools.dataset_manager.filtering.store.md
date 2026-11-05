@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.filtering.store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/dataset_manager/filtering/store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/dataset_manager/filtering/store.py)
 
 Pure validation helpers for the FilterDefinition instance store (FEAT-225 Module 2).
 

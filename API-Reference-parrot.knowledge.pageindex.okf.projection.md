@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.okf.projection
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/pageindex/okf/projection.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/okf/projection.py)
 
 Deterministic sidecar and index.md generation for OKF.
 
@@ -25,7 +25,7 @@ Design notes (from spec §2.2, D1, D8):
 
 ## Alias `NodeContentStore`
 
-Re-exported from [`parrot.knowledge.pageindex.content_store.NodeContentStore`](ref:parrot.knowledge.pageindex.content_store).
+Re-exported from [`parrot.knowledge.pageindex.content_store.NodeContentStore`](API-Reference-parrot.knowledge.pageindex.content_store).
 
 ## Class `ProjectionReport`
 
@@ -42,7 +42,7 @@ Fields:
 
 ## Alias `flatten_concept_id_for_filename`
 
-Re-exported from [`parrot.knowledge.okf.utils.flatten_concept_id_for_filename`](ref:parrot.knowledge.okf.utils).
+Re-exported from [`parrot.knowledge.okf.utils.flatten_concept_id_for_filename`](API-Reference-parrot.knowledge.okf.utils).
 
 ## Function `generate_index_md`
 
@@ -67,7 +67,7 @@ Returns: `str` — Deterministic Markdown string for the ``index.md`` file.
 
 ## Alias `project_frontmatter`
 
-Re-exported from [`parrot.knowledge.okf.frontmatter.project_frontmatter`](ref:parrot.knowledge.okf.frontmatter).
+Re-exported from [`parrot.knowledge.okf.frontmatter.project_frontmatter`](API-Reference-parrot.knowledge.okf.frontmatter).
 
 ## Function `project_sidecar`
 
@@ -108,4 +108,4 @@ Returns: `ProjectionReport` — ``ProjectionReport`` with counts and filenames o
 
 ## Alias `structure_to_list`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.structure_to_list`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.structure_to_list`](API-Reference-parrot.knowledge.pageindex.utils).

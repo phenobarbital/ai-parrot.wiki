@@ -1,6 +1,6 @@
 # parrot.cli.repl
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/cli/repl.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/cli/repl.py)
 
 REPL engine for the AI-Parrot agent CLI.
 
@@ -13,7 +13,7 @@ Also exports ``REPLConfig`` — a Pydantic v2 model holding session configuratio
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.responses.AIMessage`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AIMessage`](API-Reference-parrot.models.responses).
 
 ## Class `AgentREPL`
 
@@ -137,11 +137,11 @@ Register a custom slash command with the dispatcher.
 
 ## Alias `ConversationTurn`
 
-Re-exported from [`parrot.cli.commands.ConversationTurn`](ref:parrot.cli.commands).
+Re-exported from [`parrot.cli.commands.ConversationTurn`](API-Reference-parrot.cli.commands).
 
 ## Alias `PostTurnHook`
 
-Re-exported from [`parrot.cli.events.PostTurnHook`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.PostTurnHook`](API-Reference-parrot.cli.events).
 
 ## Class `REPLConfig`
 
@@ -165,48 +165,48 @@ Fields:
 
 ## Alias `ResponseRenderer`
 
-Re-exported from [`parrot.cli.renderer.ResponseRenderer`](ref:parrot.cli.renderer).
+Re-exported from [`parrot.cli.renderer.ResponseRenderer`](API-Reference-parrot.cli.renderer).
 
 ## Alias `SlashCommand`
 
-Re-exported from [`parrot.cli.commands.SlashCommand`](ref:parrot.cli.commands).
+Re-exported from [`parrot.cli.commands.SlashCommand`](API-Reference-parrot.cli.commands).
 
 ## Alias `SlashCommandDispatcher`
 
-Re-exported from [`parrot.cli.commands.SlashCommandDispatcher`](ref:parrot.cli.commands).
+Re-exported from [`parrot.cli.commands.SlashCommandDispatcher`](API-Reference-parrot.cli.commands).
 
 ## Alias `TextDelta`
 
-Re-exported from [`parrot.cli.events.TextDelta`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.TextDelta`](API-Reference-parrot.cli.events).
 
 ## Alias `ToolCall`
 
-Re-exported from [`parrot.models.basic.ToolCall`](ref:parrot.models.basic).
+Re-exported from [`parrot.models.basic.ToolCall`](API-Reference-parrot.models.basic).
 
 ## Alias `TurnCompleted`
 
-Re-exported from [`parrot.cli.events.TurnCompleted`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.TurnCompleted`](API-Reference-parrot.cli.events).
 
 ## Alias `TurnFailed`
 
-Re-exported from [`parrot.cli.events.TurnFailed`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.TurnFailed`](API-Reference-parrot.cli.events).
 
 ## Alias `TurnRunner`
 
-Re-exported from [`parrot.cli.session.TurnRunner`](ref:parrot.cli.session).
+Re-exported from [`parrot.cli.session.TurnRunner`](API-Reference-parrot.cli.session).
 
 ## Alias `TurnStarted`
 
-Re-exported from [`parrot.cli.events.TurnStarted`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.TurnStarted`](API-Reference-parrot.cli.events).
 
 ## Alias `UIMode`
 
-Re-exported from [`parrot.cli.modes.UIMode`](ref:parrot.cli.modes).
+Re-exported from [`parrot.cli.modes.UIMode`](API-Reference-parrot.cli.modes).
 
 ## Alias `get_console`
 
-Re-exported from [`parrot.cli.console.get_console`](ref:parrot.cli.console).
+Re-exported from [`parrot.cli.console.get_console`](API-Reference-parrot.cli.console).
 
 ## Alias `history_path`
 
-Re-exported from [`parrot.cli.modes.history_path`](ref:parrot.cli.modes).
+Re-exported from [`parrot.cli.modes.history_path`](API-Reference-parrot.cli.modes).

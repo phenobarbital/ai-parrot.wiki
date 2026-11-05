@@ -1,6 +1,6 @@
 # parrot_tools.workday.tool
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/workday/tool.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/workday/tool.py)
 
 Workday Toolkit - A unified toolkit for Workday SOAP operations with multi-service support.
 
@@ -10,7 +10,7 @@ async tools, extending AbstractToolkit and using SOAPClient for SOAP/WSDL handli
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot_tools.toolkit.AbstractToolkit`](ref:parrot_tools.toolkit).
+Re-exported from `parrot_tools.toolkit.AbstractToolkit`.
 
 ## Class `CustomReportInput`
 
@@ -251,15 +251,15 @@ Fields:
 
 ## Alias `WorkdayComposable`
 
-Re-exported from [`parrot_tools.interfaces.workday.service.WorkdayService`](ref:parrot_tools.interfaces.workday.service).
+Re-exported from [`parrot_tools.interfaces.workday.service.WorkdayService`](API-Reference-parrot_tools.interfaces.workday.service).
 
 ## Alias `WorkdayConfig`
 
-Re-exported from [`parrot_tools.interfaces.workday.config.WorkdayConfig`](ref:parrot_tools.interfaces.workday.config).
+Re-exported from [`parrot_tools.interfaces.workday.config.WorkdayConfig`](API-Reference-parrot_tools.interfaces.workday.config).
 
 ## Alias `WorkdayResponseParser`
 
-Re-exported from [`parrot_tools.workday.models.WorkdayResponseParser`](ref:parrot_tools.workday.models).
+Re-exported from [`parrot_tools.workday.models.WorkdayResponseParser`](API-Reference-parrot_tools.workday.models).
 
 ## Class `WorkdayToolkit`
 
@@ -845,20 +845,20 @@ Fields:
 
 ## Alias `WorkerModel`
 
-Re-exported from [`parrot_tools.workday.models.WorkerModel`](ref:parrot_tools.workday.models).
+Re-exported from [`parrot_tools.workday.models.WorkerModel`](API-Reference-parrot_tools.workday.models).
 
 ## Alias `ensure_list`
 
-Re-exported from [`parrot_tools.interfaces.workday.utils.utils.ensure_list`](ref:parrot_tools.interfaces.workday.utils.utils).
+Re-exported from [`parrot_tools.interfaces.workday.utils.utils.ensure_list`](API-Reference-parrot_tools.interfaces.workday.utils.utils).
 
 ## Alias `extract_by_type`
 
-Re-exported from [`parrot_tools.interfaces.workday.utils.utils.extract_by_type`](ref:parrot_tools.interfaces.workday.utils.utils).
+Re-exported from [`parrot_tools.interfaces.workday.utils.utils.extract_by_type`](API-Reference-parrot_tools.interfaces.workday.utils.utils).
 
 ## Alias `first`
 
-Re-exported from [`parrot_tools.interfaces.workday.utils.utils.first`](ref:parrot_tools.interfaces.workday.utils.utils).
+Re-exported from [`parrot_tools.interfaces.workday.utils.utils.first`](API-Reference-parrot_tools.interfaces.workday.utils.utils).
 
 ## Alias `tool_schema`
 
-Re-exported from [`parrot_tools.decorators.tool_schema`](ref:parrot_tools.decorators).
+Re-exported from `parrot_tools.decorators.tool_schema`.

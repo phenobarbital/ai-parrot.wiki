@@ -1,6 +1,6 @@
 # parrot.integrations.slack.oauth_callback
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/slack/oauth_callback.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/slack/oauth_callback.py)
 
 Slack OAuth callback helpers for Jira 3LO flow (FEAT-225).
 
@@ -20,7 +20,7 @@ The notifier must be registered on the aiohttp app as
 
 ## Alias `JiraTokenSet`
 
-Re-exported from [`parrot.auth.jira_oauth.JiraTokenSet`](ref:parrot.auth.jira_oauth).
+Re-exported from [`parrot.auth.jira_oauth.JiraTokenSet`](API-Reference-parrot.auth.jira_oauth).
 
 ## Class `SlackOAuthNotifier`
 

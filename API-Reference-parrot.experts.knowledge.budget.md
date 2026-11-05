@@ -1,6 +1,6 @@
 # parrot.experts.knowledge.budget
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/experts/knowledge/budget.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/experts/knowledge/budget.py)
 
 Knowledge budget and revision helpers (FEAT-778 M4, §8 Q1).
 
@@ -23,7 +23,7 @@ Returns: `int` — The truncated knowledge-token budget.
 
 ## Alias `resolve_window`
 
-Re-exported from [`parrot.memory.compaction.budget.resolve_window`](ref:parrot.memory.compaction.budget).
+Re-exported from [`parrot.memory.compaction.budget.resolve_window`](API-Reference-parrot.memory.compaction.budget).
 
 ## Function `sha256_revision`
 

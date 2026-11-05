@@ -1,6 +1,6 @@
 # parrot.knowledge.bookstore._llm
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/bookstore/_llm.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/bookstore/_llm.py)
 
 Shared LLM resolution for the bookstore CLI and MCP server.
 

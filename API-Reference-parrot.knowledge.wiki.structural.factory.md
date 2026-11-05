@@ -1,18 +1,18 @@
 # parrot.knowledge.wiki.structural.factory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/structural/factory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/structural/factory.py)
 
 Framework-free namespace-aware service factory for the structural plane.
 
 ## Alias `FederatedWikiStore`
 
-Re-exported from [`parrot.knowledge.wiki.federation.FederatedWikiStore`](ref:parrot.knowledge.wiki.federation).
+Re-exported from [`parrot.knowledge.wiki.federation.FederatedWikiStore`](API-Reference-parrot.knowledge.wiki.federation).
 
 ## Attribute `ServiceFactory`
 
 ## Alias `StructuralService`
 
-Re-exported from [`parrot.knowledge.wiki.structural.service.StructuralService`](ref:parrot.knowledge.wiki.structural.service).
+Re-exported from [`parrot.knowledge.wiki.structural.service.StructuralService`](API-Reference-parrot.knowledge.wiki.structural.service).
 
 ## Function `make_structural_service_factory`
 

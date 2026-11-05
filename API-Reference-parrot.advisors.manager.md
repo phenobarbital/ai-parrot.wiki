@@ -1,22 +1,22 @@
 # parrot.advisors.manager
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-advisors/src/parrot/advisors/manager.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-advisors/src/parrot/advisors/manager.py)
 
 ## Alias `REDIS_HISTORY_URL`
 
-Re-exported from [`parrot.conf.REDIS_HISTORY_URL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.REDIS_HISTORY_URL`](API-Reference-parrot.conf).
 
 ## Alias `SelectionHistory`
 
-Re-exported from [`parrot.advisors.state.SelectionHistory`](ref:parrot.advisors.state).
+Re-exported from [`parrot.advisors.state.SelectionHistory`](API-Reference-parrot.advisors.state).
 
 ## Alias `SelectionPhase`
 
-Re-exported from [`parrot.advisors.state.SelectionPhase`](ref:parrot.advisors.state).
+Re-exported from [`parrot.advisors.state.SelectionPhase`](API-Reference-parrot.advisors.state).
 
 ## Alias `SelectionState`
 
-Re-exported from [`parrot.advisors.state.SelectionState`](ref:parrot.advisors.state).
+Re-exported from [`parrot.advisors.state.SelectionState`](API-Reference-parrot.advisors.state).
 
 ## Class `SelectionStateManager`
 
@@ -167,4 +167,4 @@ Close Redis connection.
 
 ## Alias `StateSnapshot`
 
-Re-exported from [`parrot.advisors.state.StateSnapshot`](ref:parrot.advisors.state).
+Re-exported from [`parrot.advisors.state.StateSnapshot`](API-Reference-parrot.advisors.state).

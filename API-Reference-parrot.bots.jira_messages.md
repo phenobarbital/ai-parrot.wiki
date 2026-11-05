@@ -1,6 +1,6 @@
 # parrot.bots.jira_messages
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/jira_messages.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/jira_messages.py)
 
 Localized operational messages for JiraSpecialist (FEAT-638).
 
@@ -15,7 +15,7 @@ in GROUNDING_SENTINELS (see wiki/prompts/output-language.md).
 
 ## Alias `FALLBACK_LANGUAGE`
 
-Re-exported from [`parrot.bots.prompts.language.FALLBACK_LANGUAGE`](ref:parrot.bots.prompts.language).
+Re-exported from [`parrot.bots.prompts.language.FALLBACK_LANGUAGE`](API-Reference-parrot.bots.prompts.language).
 
 ## Attribute `JIRA_MESSAGES`
 
@@ -41,7 +41,7 @@ Fields:
 
 ## Alias `normalize_language`
 
-Re-exported from [`parrot.bots.prompts.language.normalize_language`](ref:parrot.bots.prompts.language).
+Re-exported from [`parrot.bots.prompts.language.normalize_language`](API-Reference-parrot.bots.prompts.language).
 
 ## Function `render_message`
 

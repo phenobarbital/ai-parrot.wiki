@@ -1,16 +1,16 @@
 # parrot.eval.evaluators.groundedness
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/eval/evaluators/groundedness.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/eval/evaluators/groundedness.py)
 
 GroundednessMetric — offline FEAT-398 scoring over a Trajectory (FEAT-652, Module 3).
 
 ## Alias `EvalTask`
 
-Re-exported from [`parrot.eval.models.EvalTask`](ref:parrot.eval.models).
+Re-exported from [`parrot.eval.models.EvalTask`](API-Reference-parrot.eval.models).
 
 ## Alias `EvidenceIndex`
 
-Re-exported from [`parrot.security.groundedness.EvidenceIndex`](ref:parrot.security.groundedness).
+Re-exported from [`parrot.security.groundedness.EvidenceIndex`](API-Reference-parrot.security.groundedness).
 
 ## Class `GroundednessMetric`
 
@@ -42,38 +42,38 @@ Returns: `MetricScore` — A groundedness metric score, or a non-fatal failure s
 
 ## Alias `GroundednessPolicy`
 
-Re-exported from [`parrot.security.groundedness.GroundednessPolicy`](ref:parrot.security.groundedness).
+Re-exported from [`parrot.security.groundedness.GroundednessPolicy`](API-Reference-parrot.security.groundedness).
 
 ## Alias `GroundednessReport`
 
-Re-exported from [`parrot.security.groundedness.GroundednessReport`](ref:parrot.security.groundedness).
+Re-exported from [`parrot.security.groundedness.GroundednessReport`](API-Reference-parrot.security.groundedness).
 
 ## Alias `GroundednessScorer`
 
-Re-exported from [`parrot.security.groundedness.GroundednessScorer`](ref:parrot.security.groundedness).
+Re-exported from [`parrot.security.groundedness.GroundednessScorer`](API-Reference-parrot.security.groundedness).
 
 ## Alias `Metric`
 
-Re-exported from [`parrot.eval.evaluators.base.Metric`](ref:parrot.eval.evaluators.base).
+Re-exported from [`parrot.eval.evaluators.base.Metric`](API-Reference-parrot.eval.evaluators.base).
 
 ## Alias `MetricScore`
 
-Re-exported from [`parrot.eval.models.MetricScore`](ref:parrot.eval.models).
+Re-exported from [`parrot.eval.models.MetricScore`](API-Reference-parrot.eval.models).
 
 ## Alias `Sandbox`
 
-Re-exported from [`parrot.eval.sandbox.base.Sandbox`](ref:parrot.eval.sandbox.base).
+Re-exported from [`parrot.eval.sandbox.base.Sandbox`](API-Reference-parrot.eval.sandbox.base).
 
 ## Alias `ToolCall`
 
-Re-exported from [`parrot.models.basic.ToolCall`](ref:parrot.models.basic).
+Re-exported from [`parrot.models.basic.ToolCall`](API-Reference-parrot.models.basic).
 
 ## Alias `Trajectory`
 
-Re-exported from [`parrot.eval.models.Trajectory`](ref:parrot.eval.models).
+Re-exported from [`parrot.eval.models.Trajectory`](API-Reference-parrot.eval.models).
 
 ## Attribute `logger`
 
 ## Alias `register_metric`
 
-Re-exported from [`parrot.eval.registry.register_metric`](ref:parrot.eval.registry).
+Re-exported from [`parrot.eval.registry.register_metric`](API-Reference-parrot.eval.registry).

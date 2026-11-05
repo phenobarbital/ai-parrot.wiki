@@ -1,6 +1,6 @@
 # parrot.tools.repo.graph_search
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/repo/graph_search.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/repo/graph_search.py)
 
 Worktree-aware resolution and opening of the wiki retrieval plane.
 
@@ -21,7 +21,7 @@ reason)` pair or, for `resolve_plane_root`, to `repo_root` unchanged.
 
 ## Alias `RepoSearchHit`
 
-Re-exported from [`parrot.tools.repo.models.RepoSearchHit`](ref:parrot.tools.repo.models).
+Re-exported from [`parrot.tools.repo.models.RepoSearchHit`](API-Reference-parrot.tools.repo.models).
 
 ## Attribute `logger`
 

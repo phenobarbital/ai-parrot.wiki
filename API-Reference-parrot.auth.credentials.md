@@ -1,6 +1,6 @@
 # parrot.auth.credentials
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/auth/credentials.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/credentials.py)
 
 Credential resolution abstractions for toolkits.
 
@@ -180,15 +180,15 @@ Returns: `str`
 
 ## Alias `PermissionContext`
 
-Re-exported from [`parrot.auth.permission.PermissionContext`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.PermissionContext`](API-Reference-parrot.auth.permission).
 
 ## Alias `Principal`
 
-Re-exported from [`parrot.auth.principal.Principal`](ref:parrot.auth.principal).
+Re-exported from [`parrot.auth.principal.Principal`](API-Reference-parrot.auth.principal).
 
 ## Alias `PrincipalResolver`
 
-Re-exported from [`parrot.auth.principal.PrincipalResolver`](ref:parrot.auth.principal).
+Re-exported from [`parrot.auth.principal.PrincipalResolver`](API-Reference-parrot.auth.principal).
 
 ## Class `ProviderCredentialConfig`
 

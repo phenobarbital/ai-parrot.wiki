@@ -1,24 +1,24 @@
 # parrot.integrations.matrix.roost.blackboard
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/matrix/roost/blackboard.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/matrix/roost/blackboard.py)
 
 Room-state blackboard over ``m.parrot.blackboard`` state events (FEAT-747 M12).
 
 ## Alias `Blackboard`
 
-Re-exported from [`parrot.roost.blackboard.Blackboard`](ref:parrot.roost.blackboard).
+Re-exported from [`parrot.roost.blackboard.Blackboard`](API-Reference-parrot.roost.blackboard).
 
 ## Alias `BlackboardEntry`
 
-Re-exported from [`parrot.roost.blackboard.BlackboardEntry`](ref:parrot.roost.blackboard).
+Re-exported from [`parrot.roost.blackboard.BlackboardEntry`](API-Reference-parrot.roost.blackboard).
 
 ## Alias `BlackboardStateContent`
 
-Re-exported from [`parrot.integrations.matrix.events.BlackboardStateContent`](ref:parrot.integrations.matrix.events).
+Re-exported from [`parrot.integrations.matrix.events.BlackboardStateContent`](API-Reference-parrot.integrations.matrix.events).
 
 ## Alias `KeyACL`
 
-Re-exported from [`parrot.roost.blackboard.KeyACL`](ref:parrot.roost.blackboard).
+Re-exported from [`parrot.roost.blackboard.KeyACL`](API-Reference-parrot.roost.blackboard).
 
 ## Class `MatrixBlackboard`
 
@@ -85,26 +85,26 @@ Returns: `List[str]`
 
 ## Alias `MatrixClientWrapper`
 
-Re-exported from [`parrot.integrations.matrix.client.MatrixClientWrapper`](ref:parrot.integrations.matrix.client).
+Re-exported from [`parrot.integrations.matrix.client.MatrixClientWrapper`](API-Reference-parrot.integrations.matrix.client).
 
 ## Alias `ParrotEventType`
 
-Re-exported from [`parrot.integrations.matrix.events.ParrotEventType`](ref:parrot.integrations.matrix.events).
+Re-exported from [`parrot.integrations.matrix.events.ParrotEventType`](API-Reference-parrot.integrations.matrix.events).
 
 ## Alias `ReadDeniedError`
 
-Re-exported from [`parrot.roost.blackboard.ReadDeniedError`](ref:parrot.roost.blackboard).
+Re-exported from [`parrot.roost.blackboard.ReadDeniedError`](API-Reference-parrot.roost.blackboard).
 
 ## Alias `StaleWriteError`
 
-Re-exported from [`parrot.roost.blackboard.StaleWriteError`](ref:parrot.roost.blackboard).
+Re-exported from [`parrot.roost.blackboard.StaleWriteError`](API-Reference-parrot.roost.blackboard).
 
 ## Alias `WriterDeniedError`
 
-Re-exported from [`parrot.roost.blackboard.WriterDeniedError`](ref:parrot.roost.blackboard).
+Re-exported from [`parrot.roost.blackboard.WriterDeniedError`](API-Reference-parrot.roost.blackboard).
 
 ## Alias `WriterPolicy`
 
-Re-exported from [`parrot.roost.blackboard.WriterPolicy`](ref:parrot.roost.blackboard).
+Re-exported from [`parrot.roost.blackboard.WriterPolicy`](API-Reference-parrot.roost.blackboard).
 
 ## Attribute `logger`

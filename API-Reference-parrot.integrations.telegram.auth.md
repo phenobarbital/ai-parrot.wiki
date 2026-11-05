@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.auth
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/auth.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/telegram/auth.py)
 
 Telegram user authentication — strategies and session management.
 
@@ -67,7 +67,7 @@ Returns: `bool` — True if the token is still valid.
 
 ## Alias `AbstractBot`
 
-Re-exported from [`parrot.bots.abstract.AbstractBot`](ref:parrot.bots.abstract).
+Re-exported from [`parrot.bots.abstract.AbstractBot`](API-Reference-parrot.bots.abstract).
 
 ## Class `AzureAuthStrategy`
 
@@ -526,7 +526,7 @@ Returns: `Optional[Dict[str, Any]]` — Userinfo dict on success, None on failur
 
 ## Alias `OAuth2ProviderConfig`
 
-Re-exported from [`parrot.integrations.core.auth.oauth2_providers.OAuth2ProviderConfig`](ref:parrot.integrations.core.auth.oauth2_providers).
+Re-exported from [`parrot.integrations.core.auth.oauth2_providers.OAuth2ProviderConfig`](API-Reference-parrot.integrations.core.auth.oauth2_providers).
 
 ## Class `TelegramUserSession`
 
@@ -666,10 +666,10 @@ Clear authentication state (logout).
 
 ## Alias `ToolManager`
 
-Re-exported from [`parrot.tools.manager.ToolManager`](ref:parrot.tools.manager).
+Re-exported from [`parrot.tools.manager.ToolManager`](API-Reference-parrot.tools.manager).
 
 ## Alias `get_provider`
 
-Re-exported from [`parrot.integrations.core.auth.oauth2_providers.get_provider`](ref:parrot.integrations.core.auth.oauth2_providers).
+Re-exported from [`parrot.integrations.core.auth.oauth2_providers.get_provider`](API-Reference-parrot.integrations.core.auth.oauth2_providers).
 
 ## Attribute `logger`

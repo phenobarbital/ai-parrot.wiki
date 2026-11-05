@@ -1,6 +1,6 @@
 # parrot_formdesigner.renderers.telegram.router
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/renderers/telegram/router.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/renderers/telegram/router.py)
 
 Telegram form conversation router.
 
@@ -9,11 +9,11 @@ keyboards (FSMContext) and WebApp data submissions.
 
 ## Alias `FormActionCallback`
 
-Re-exported from [`parrot_formdesigner.renderers.telegram.models.FormActionCallback`](ref:parrot_formdesigner.renderers.telegram.models).
+Re-exported from [`parrot_formdesigner.renderers.telegram.models.FormActionCallback`](API-Reference-parrot_formdesigner.renderers.telegram.models).
 
 ## Alias `FormFieldCallback`
 
-Re-exported from [`parrot_formdesigner.renderers.telegram.models.FormFieldCallback`](ref:parrot_formdesigner.renderers.telegram.models).
+Re-exported from [`parrot_formdesigner.renderers.telegram.models.FormFieldCallback`](API-Reference-parrot_formdesigner.renderers.telegram.models).
 
 ## Class `FormFilling`
 
@@ -21,15 +21,15 @@ FSM state for an active form conversation.
 
 ## Alias `FormRegistry`
 
-Re-exported from [`parrot_formdesigner.services.registry.FormRegistry`](ref:parrot_formdesigner.services.registry).
+Re-exported from [`parrot_formdesigner.services.registry.FormRegistry`](API-Reference-parrot_formdesigner.services.registry).
 
 ## Alias `FormValidator`
 
-Re-exported from [`parrot_formdesigner.services.validators.FormValidator`](ref:parrot_formdesigner.services.validators).
+Re-exported from [`parrot_formdesigner.services.validators.FormValidator`](API-Reference-parrot_formdesigner.services.validators).
 
 ## Alias `TelegramFormPayload`
 
-Re-exported from [`parrot_formdesigner.renderers.telegram.models.TelegramFormPayload`](ref:parrot_formdesigner.renderers.telegram.models).
+Re-exported from [`parrot_formdesigner.renderers.telegram.models.TelegramFormPayload`](API-Reference-parrot_formdesigner.renderers.telegram.models).
 
 ## Class `TelegramFormRouter`
 
@@ -62,14 +62,14 @@ Initiate a form conversation in the given chat.
 
 ## Alias `TelegramFormStep`
 
-Re-exported from [`parrot_formdesigner.renderers.telegram.models.TelegramFormStep`](ref:parrot_formdesigner.renderers.telegram.models).
+Re-exported from [`parrot_formdesigner.renderers.telegram.models.TelegramFormStep`](API-Reference-parrot_formdesigner.renderers.telegram.models).
 
 ## Alias `TelegramRenderMode`
 
-Re-exported from [`parrot_formdesigner.renderers.telegram.models.TelegramRenderMode`](ref:parrot_formdesigner.renderers.telegram.models).
+Re-exported from [`parrot_formdesigner.renderers.telegram.models.TelegramRenderMode`](API-Reference-parrot_formdesigner.renderers.telegram.models).
 
 ## Alias `TelegramRenderer`
 
-Re-exported from [`parrot_formdesigner.renderers.telegram.renderer.TelegramRenderer`](ref:parrot_formdesigner.renderers.telegram.renderer).
+Re-exported from [`parrot_formdesigner.renderers.telegram.renderer.TelegramRenderer`](API-Reference-parrot_formdesigner.renderers.telegram.renderer).
 
 ## Attribute `logger`

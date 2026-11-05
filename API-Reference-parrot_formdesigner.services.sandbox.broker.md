@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.sandbox.broker
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/sandbox/broker.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/sandbox/broker.py)
 
 Host broker: manifest-allowlisted I/O for tier BROKERED/TOOLKIT (FEAT-459 / M11).
 
@@ -14,23 +14,23 @@ allowlist raises CapabilityDenied and is logged as a security event.
 
 ## Alias `BrokerRequest`
 
-Re-exported from [`parrot_formdesigner.services.sandbox.protocol.BrokerRequest`](ref:parrot_formdesigner.services.sandbox.protocol).
+Re-exported from [`parrot_formdesigner.services.sandbox.protocol.BrokerRequest`](API-Reference-parrot_formdesigner.services.sandbox.protocol).
 
 ## Alias `BrokerResponse`
 
-Re-exported from [`parrot_formdesigner.services.sandbox.protocol.BrokerResponse`](ref:parrot_formdesigner.services.sandbox.protocol).
+Re-exported from [`parrot_formdesigner.services.sandbox.protocol.BrokerResponse`](API-Reference-parrot_formdesigner.services.sandbox.protocol).
 
 ## Alias `CapabilityDenied`
 
-Re-exported from [`parrot_formdesigner.core.snippets.CapabilityDenied`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.CapabilityDenied`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Alias `CapabilityManifest`
 
-Re-exported from [`parrot_formdesigner.core.snippets.CapabilityManifest`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.CapabilityManifest`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Alias `CapabilityTier`
 
-Re-exported from [`parrot_formdesigner.core.snippets.CapabilityTier`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.CapabilityTier`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Class `HostBroker`
 

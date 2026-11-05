@@ -1,6 +1,6 @@
 # parrot_tools.scraping.orchestrator
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/scraping/orchestrator.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/scraping/orchestrator.py)
 
 ScrapingOrchestrator for AI-Parrot
 Complete integration layer that coordinates LLM-directed web scraping
@@ -135,19 +135,19 @@ Add a post-processor function for result enhancement
 
 ## Alias `ScrapingResult`
 
-Re-exported from [`parrot_tools.scraping.models.ScrapingResult`](ref:parrot_tools.scraping.models).
+Re-exported from [`parrot_tools.scraping.models.ScrapingResult`](API-Reference-parrot_tools.scraping.models).
 
 ## Alias `ScrapingSelector`
 
-Re-exported from [`parrot_tools.scraping.models.ScrapingSelector`](ref:parrot_tools.scraping.models).
+Re-exported from [`parrot_tools.scraping.models.ScrapingSelector`](API-Reference-parrot_tools.scraping.models).
 
 ## Alias `ScrapingStep`
 
-Re-exported from [`parrot_tools.scraping.models.ScrapingStep`](ref:parrot_tools.scraping.models).
+Re-exported from [`parrot_tools.scraping.models.ScrapingStep`](API-Reference-parrot_tools.scraping.models).
 
 ## Alias `WebScrapingTool`
 
-Re-exported from [`parrot_tools.scraping.tool.WebScrapingTool`](ref:parrot_tools.scraping.tool).
+Re-exported from [`parrot_tools.scraping.tool.WebScrapingTool`](API-Reference-parrot_tools.scraping.tool).
 
 ## Function `example_ecommerce_scraping`
 

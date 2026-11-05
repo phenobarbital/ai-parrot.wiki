@@ -1,6 +1,6 @@
 # parrot.clients.anthropic.claude_agent_bridge
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-anthropic/src/parrot/clients/anthropic/claude_agent_bridge.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-anthropic/src/parrot/clients/anthropic/claude_agent_bridge.py)
 
 Bridges a live `ToolManager` into an in-process Claude Agent SDK MCP server
 (FEAT-434 — Claude Agent Tool Bridge, spec §3 Module 1).
@@ -27,7 +27,7 @@ so `import parrot.clients.anthropic.claude_agent_bridge` always succeeds.
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Class `ClaudeAgentToolBridge`
 
@@ -97,16 +97,16 @@ Returns: `list[str]` — `mcp__<namespace>__<tool>` strings, for `allowed_tools`
 
 ## Alias `MCPToolAdapter`
 
-Re-exported from [`parrot.mcp.adapter.MCPToolAdapter`](ref:parrot.mcp.adapter).
+Re-exported from [`parrot.mcp.adapter.MCPToolAdapter`](API-Reference-parrot.mcp.adapter).
 
 ## Alias `PermissionContext`
 
-Re-exported from [`parrot.auth.permission.PermissionContext`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.PermissionContext`](API-Reference-parrot.auth.permission).
 
 ## Alias `ToolManager`
 
-Re-exported from [`parrot.tools.manager.ToolManager`](ref:parrot.tools.manager).
+Re-exported from [`parrot.tools.manager.ToolManager`](API-Reference-parrot.tools.manager).
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot.tools.abstract.ToolResult`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.ToolResult`](API-Reference-parrot.tools.abstract).

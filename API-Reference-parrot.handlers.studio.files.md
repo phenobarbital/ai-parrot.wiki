@@ -1,6 +1,6 @@
 # parrot.handlers.studio.files
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/files.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/files.py)
 
 Studio per-agent asset file management — identity/kb/skills CRUD
 (FEAT-467 TASK-2514).
@@ -13,31 +13,31 @@ Module 6).
 
 ## Alias `AGENTS_DIR`
 
-Re-exported from [`parrot.conf.AGENTS_DIR`](ref:parrot.conf).
+Re-exported from [`parrot.conf.AGENTS_DIR`](API-Reference-parrot.conf).
 
 ## Alias `BotModel`
 
-Re-exported from [`parrot.handlers.models.BotModel`](ref:parrot.handlers.models).
+Re-exported from [`parrot.handlers.models.BotModel`](API-Reference-parrot.handlers.models).
 
 ## Attribute `IDENTITY_FILENAMES`
 
 ## Alias `IDENTITY_FILES`
 
-Re-exported from [`parrot.bots.prompts.identity.IDENTITY_FILES`](ref:parrot.bots.prompts.identity).
+Re-exported from [`parrot.bots.prompts.identity.IDENTITY_FILES`](API-Reference-parrot.bots.prompts.identity).
 
 ## Attribute `KB_EXTENSIONS`
 
 ## Alias `StudioAssetInput`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioAssetInput`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioAssetInput`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioBaseView`
 
-Re-exported from [`parrot.handlers.studio._base.StudioBaseView`](ref:parrot.handlers.studio._base).
+Re-exported from [`parrot.handlers.studio._base.StudioBaseView`](API-Reference-parrot.handlers.studio._base).
 
 ## Alias `StudioError`
 
-Re-exported from [`parrot.handlers.studio.models.StudioError`](ref:parrot.handlers.studio.models).
+Re-exported from [`parrot.handlers.studio.models.StudioError`](API-Reference-parrot.handlers.studio.models).
 
 ## Class `StudioFilesHandler`
 
@@ -69,12 +69,12 @@ Delete one file (database mode: ``StudioAssetService``).
 
 ## Alias `is_valid_slug`
 
-Re-exported from [`parrot.handlers.studio._base.is_valid_slug`](ref:parrot.handlers.studio._base).
+Re-exported from [`parrot.handlers.studio._base.is_valid_slug`](API-Reference-parrot.handlers.studio._base).
 
 ## Alias `parse_skill_file`
 
-Re-exported from [`parrot.skills.parsers.parse_skill_file`](ref:parrot.skills.parsers).
+Re-exported from [`parrot.skills.parsers.parse_skill_file`](API-Reference-parrot.skills.parsers).
 
 ## Alias `resolve_safe_path`
 
-Re-exported from [`parrot.handlers.studio._base.resolve_safe_path`](ref:parrot.handlers.studio._base).
+Re-exported from [`parrot.handlers.studio._base.resolve_safe_path`](API-Reference-parrot.handlers.studio._base).

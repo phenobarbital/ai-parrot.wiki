@@ -1,13 +1,13 @@
 # parrot.handlers.studio.testing._helpers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/testing/_helpers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/testing/_helpers.py)
 
 Registry-class resolution and tool instantiation helpers of the Studio testing surface.
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Alias `get_toolkit_resolver`
 
-Re-exported from [`parrot.tools.resolver.get_toolkit_resolver`](ref:parrot.tools.resolver).
+Re-exported from [`parrot.tools.resolver.get_toolkit_resolver`](API-Reference-parrot.tools.resolver).

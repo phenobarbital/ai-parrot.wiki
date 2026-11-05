@@ -1,6 +1,6 @@
 # parrot.bots.factory.tools.vector_store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/factory/tools/vector_store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/factory/tools/vector_store.py)
 
 Provision a PgVector table for a RAG agent.
 
@@ -28,4 +28,4 @@ Returns: `Dict[str, Any]` — Dict with ``provider``, ``table``, ``schema``, ``d
 
 ## Alias `tool`
 
-Re-exported from [`parrot.tools.decorators.tool`](ref:parrot.tools.decorators).
+Re-exported from [`parrot.tools.decorators.tool`](API-Reference-parrot.tools.decorators).

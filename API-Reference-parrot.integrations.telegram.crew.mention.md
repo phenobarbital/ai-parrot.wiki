@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.crew.mention
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/crew/mention.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/telegram/crew/mention.py)
 
 MentionBuilder — utilities for constructing @mention strings.
 
@@ -10,7 +10,7 @@ the crew transport for message addressing.
 
 ## Alias `AgentCard`
 
-Re-exported from [`parrot.integrations.telegram.crew.agent_card.AgentCard`](ref:parrot.integrations.telegram.crew.agent_card).
+Re-exported from [`parrot.integrations.telegram.crew.agent_card.AgentCard`](API-Reference-parrot.integrations.telegram.crew.agent_card).
 
 ## Function `format_reply`
 

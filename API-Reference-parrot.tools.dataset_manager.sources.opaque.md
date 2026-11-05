@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.sources.opaque
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/opaque.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/opaque.py)
 
 Opaque-Source Resolvers for FEAT-228 Data-Plane Authorization.
 
@@ -29,11 +29,11 @@ Usage::
 
 ## Alias `DataSource`
 
-Re-exported from [`parrot.tools.dataset_manager.sources.base.DataSource`](ref:parrot.tools.dataset_manager.sources.base).
+Re-exported from [`parrot.tools.dataset_manager.sources.base.DataSource`](API-Reference-parrot.tools.dataset_manager.sources.base).
 
 ## Alias `PhysicalResources`
 
-Re-exported from [`parrot.tools.dataset_manager.sources.resolver.PhysicalResources`](ref:parrot.tools.dataset_manager.sources.resolver).
+Re-exported from [`parrot.tools.dataset_manager.sources.resolver.PhysicalResources`](API-Reference-parrot.tools.dataset_manager.sources.resolver).
 
 ## Function `resolve_opaque_source`
 

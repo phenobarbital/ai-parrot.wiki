@@ -1,12 +1,12 @@
 # parrot.auth.grants
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/auth/grants.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/grants.py)
 
 Grant subsystem for bounded approval windows (FEAT-211).
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Class `Grant`
 
@@ -168,7 +168,7 @@ Fields:
 
 ## Alias `HumanInteractionManager`
 
-Re-exported from [`parrot.human.manager.HumanInteractionManager`](ref:parrot.human.manager).
+Re-exported from [`parrot.human.manager.HumanInteractionManager`](API-Reference-parrot.human.manager).
 
 ## Class `InMemoryGrantStore`
 
@@ -239,4 +239,4 @@ Returns: `int` — Number of grants removed.
 
 ## Alias `PermissionContext`
 
-Re-exported from [`parrot.auth.permission.PermissionContext`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.PermissionContext`](API-Reference-parrot.auth.permission).

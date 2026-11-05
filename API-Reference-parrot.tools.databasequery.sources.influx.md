@@ -1,6 +1,6 @@
 # parrot.tools.databasequery.sources.influx
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/databasequery/sources/influx.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/databasequery/sources/influx.py)
 
 InfluxDB time-series database source for DatabaseToolkit.
 
@@ -12,11 +12,11 @@ Part of FEAT-062 — DatabaseToolkit.
 
 ## Alias `AbstractDatabaseSource`
 
-Re-exported from [`parrot.tools.databasequery.base.AbstractDatabaseSource`](ref:parrot.tools.databasequery.base).
+Re-exported from [`parrot.tools.databasequery.base.AbstractDatabaseSource`](API-Reference-parrot.tools.databasequery.base).
 
 ## Alias `ColumnMeta`
 
-Re-exported from [`parrot.tools.databasequery.base.ColumnMeta`](ref:parrot.tools.databasequery.base).
+Re-exported from [`parrot.tools.databasequery.base.ColumnMeta`](API-Reference-parrot.tools.databasequery.base).
 
 ## Class `InfluxSource`
 
@@ -116,24 +116,24 @@ Returns: `RowResult` — RowResult with the first record or found=False.
 
 ## Alias `MetadataResult`
 
-Re-exported from [`parrot.tools.databasequery.base.MetadataResult`](ref:parrot.tools.databasequery.base).
+Re-exported from [`parrot.tools.databasequery.base.MetadataResult`](API-Reference-parrot.tools.databasequery.base).
 
 ## Alias `QueryResult`
 
-Re-exported from [`parrot.tools.databasequery.base.QueryResult`](ref:parrot.tools.databasequery.base).
+Re-exported from [`parrot.tools.databasequery.base.QueryResult`](API-Reference-parrot.tools.databasequery.base).
 
 ## Alias `RowResult`
 
-Re-exported from [`parrot.tools.databasequery.base.RowResult`](ref:parrot.tools.databasequery.base).
+Re-exported from [`parrot.tools.databasequery.base.RowResult`](API-Reference-parrot.tools.databasequery.base).
 
 ## Alias `TableMeta`
 
-Re-exported from [`parrot.tools.databasequery.base.TableMeta`](ref:parrot.tools.databasequery.base).
+Re-exported from [`parrot.tools.databasequery.base.TableMeta`](API-Reference-parrot.tools.databasequery.base).
 
 ## Alias `ValidationResult`
 
-Re-exported from [`parrot.tools.databasequery.base.ValidationResult`](ref:parrot.tools.databasequery.base).
+Re-exported from [`parrot.tools.databasequery.base.ValidationResult`](API-Reference-parrot.tools.databasequery.base).
 
 ## Alias `register_source`
 
-Re-exported from [`parrot.tools.databasequery.sources.register_source`](ref:parrot.tools.databasequery.sources).
+Re-exported from [`parrot.tools.databasequery.sources.register_source`](API-Reference-parrot.tools.databasequery.sources).

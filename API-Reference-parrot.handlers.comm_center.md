@@ -1,6 +1,6 @@
 # parrot.handlers.comm_center
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/comm_center.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/comm_center.py)
 
 CommCenterHandler — bulk notification sender, Jinja2 template CRUD, and
 the placeholder catalog (spec §2, §3 Module 7).
@@ -240,51 +240,51 @@ Register every CommCenter route (spec §2). Repo convention, not inherited.
 
 ## Alias `FileTooLargeError`
 
-Re-exported from [`parrot.services.comm_center.ingest.FileTooLargeError`](ref:parrot.services.comm_center.ingest).
+Re-exported from [`parrot.services.comm_center.ingest.FileTooLargeError`](API-Reference-parrot.services.comm_center.ingest).
 
 ## Alias `IngestionError`
 
-Re-exported from [`parrot.services.comm_center.ingest.IngestionError`](ref:parrot.services.comm_center.ingest).
+Re-exported from [`parrot.services.comm_center.ingest.IngestionError`](API-Reference-parrot.services.comm_center.ingest).
 
 ## Alias `MAX_FILE_SIZE`
 
-Re-exported from [`parrot.services.comm_center.ingest.MAX_FILE_SIZE`](ref:parrot.services.comm_center.ingest).
+Re-exported from [`parrot.services.comm_center.ingest.MAX_FILE_SIZE`](API-Reference-parrot.services.comm_center.ingest).
 
 ## Alias `NotificationBatchRecipient`
 
-Re-exported from [`parrot.handlers.models.NotificationBatchRecipient`](ref:parrot.handlers.models).
+Re-exported from [`parrot.handlers.models.NotificationBatchRecipient`](API-Reference-parrot.handlers.models).
 
 ## Alias `NotificationTemplate`
 
-Re-exported from [`parrot.handlers.models.NotificationTemplate`](ref:parrot.handlers.models).
+Re-exported from [`parrot.handlers.models.NotificationTemplate`](API-Reference-parrot.handlers.models).
 
 ## Alias `PARROT_SCHEMA`
 
-Re-exported from [`parrot.conf.PARROT_SCHEMA`](ref:parrot.conf).
+Re-exported from [`parrot.conf.PARROT_SCHEMA`](API-Reference-parrot.conf).
 
 ## Alias `RecipientIn`
 
-Re-exported from [`parrot.services.comm_center.models.RecipientIn`](ref:parrot.services.comm_center.models).
+Re-exported from [`parrot.services.comm_center.models.RecipientIn`](API-Reference-parrot.services.comm_center.models).
 
 ## Alias `RenderError`
 
-Re-exported from [`parrot.services.comm_center.render.RenderError`](ref:parrot.services.comm_center.render).
+Re-exported from [`parrot.services.comm_center.render.RenderError`](API-Reference-parrot.services.comm_center.render).
 
 ## Alias `SenderRequest`
 
-Re-exported from [`parrot.services.comm_center.models.SenderRequest`](ref:parrot.services.comm_center.models).
+Re-exported from [`parrot.services.comm_center.models.SenderRequest`](API-Reference-parrot.services.comm_center.models).
 
 ## Alias `SenderResponse`
 
-Re-exported from [`parrot.services.comm_center.models.SenderResponse`](ref:parrot.services.comm_center.models).
+Re-exported from [`parrot.services.comm_center.models.SenderResponse`](API-Reference-parrot.services.comm_center.models).
 
 ## Alias `SingleMessageRequest`
 
-Re-exported from [`parrot.services.comm_center.models.SingleMessageRequest`](ref:parrot.services.comm_center.models).
+Re-exported from [`parrot.services.comm_center.models.SingleMessageRequest`](API-Reference-parrot.services.comm_center.models).
 
 ## Alias `SingleMessageResponse`
 
-Re-exported from [`parrot.services.comm_center.models.SingleMessageResponse`](ref:parrot.services.comm_center.models).
+Re-exported from [`parrot.services.comm_center.models.SingleMessageResponse`](API-Reference-parrot.services.comm_center.models).
 
 ## Class `TemplateNotFoundError`
 
@@ -298,32 +298,32 @@ would silently turn an unrelated ``KeyError`` bug into a misleading
 
 ## Alias `aggregate_batch_status`
 
-Re-exported from [`parrot.services.comm_center.dispatch.aggregate_batch_status`](ref:parrot.services.comm_center.dispatch).
+Re-exported from [`parrot.services.comm_center.dispatch.aggregate_batch_status`](API-Reference-parrot.services.comm_center.dispatch).
 
 ## Alias `build_catalog`
 
-Re-exported from [`parrot.handlers.comm_center_placeholders.build_catalog`](ref:parrot.handlers.comm_center_placeholders).
+Re-exported from [`parrot.handlers.comm_center_placeholders.build_catalog`](API-Reference-parrot.handlers.comm_center_placeholders).
 
 ## Alias `default_dsn`
 
-Re-exported from [`parrot.conf.default_dsn`](ref:parrot.conf).
+Re-exported from [`parrot.conf.default_dsn`](API-Reference-parrot.conf).
 
 ## Alias `dispatch_retry_batch`
 
-Re-exported from [`parrot.services.comm_center.dispatch.retry_batch`](ref:parrot.services.comm_center.dispatch).
+Re-exported from [`parrot.services.comm_center.dispatch.retry_batch`](API-Reference-parrot.services.comm_center.dispatch).
 
 ## Alias `ingest_recipients`
 
-Re-exported from [`parrot.services.comm_center.ingest.ingest_recipients`](ref:parrot.services.comm_center.ingest).
+Re-exported from [`parrot.services.comm_center.ingest.ingest_recipients`](API-Reference-parrot.services.comm_center.ingest).
 
 ## Alias `launch_fan_out`
 
-Re-exported from [`parrot.services.comm_center.dispatch.launch_fan_out`](ref:parrot.services.comm_center.dispatch).
+Re-exported from [`parrot.services.comm_center.dispatch.launch_fan_out`](API-Reference-parrot.services.comm_center.dispatch).
 
 ## Alias `prepare`
 
-Re-exported from [`parrot.services.comm_center.render.prepare`](ref:parrot.services.comm_center.render).
+Re-exported from [`parrot.services.comm_center.render.prepare`](API-Reference-parrot.services.comm_center.render).
 
 ## Alias `publish_one`
 
-Re-exported from [`parrot.services.comm_center.dispatch.publish_one`](ref:parrot.services.comm_center.dispatch).
+Re-exported from [`parrot.services.comm_center.dispatch.publish_one`](API-Reference-parrot.services.comm_center.dispatch).

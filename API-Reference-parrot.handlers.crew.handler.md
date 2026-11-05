@@ -1,6 +1,6 @@
 # parrot.handlers.crew.handler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/crew/handler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/crew/handler.py)
 
 REST API Handler for AgentCrew Management.
 
@@ -8,11 +8,11 @@ Provides endpoints for creating, managing, and deleting agent crews.
 
 ## Alias `AgentCrew`
 
-Re-exported from [`parrot.bots.flows.crew.AgentCrew`](ref:parrot.bots.flows.crew).
+Re-exported from [`parrot.bots.flows.crew.AgentCrew`](API-Reference-parrot.bots.flows.crew).
 
 ## Alias `CrewDefinition`
 
-Re-exported from [`parrot.handlers.crew.models.CrewDefinition`](ref:parrot.handlers.crew.models).
+Re-exported from [`parrot.handlers.crew.models.CrewDefinition`](API-Reference-parrot.handlers.crew.models).
 
 ## Class `CrewHandler`
 
@@ -129,16 +129,16 @@ tenant (otherwise 400).
 
 ## Alias `ExecutionMode`
 
-Re-exported from [`parrot.handlers.crew.models.ExecutionMode`](ref:parrot.handlers.crew.models).
+Re-exported from [`parrot.handlers.crew.models.ExecutionMode`](API-Reference-parrot.handlers.crew.models).
 
 ## Alias `apply_google_api_key`
 
-Re-exported from [`parrot.bots.flows.crew.credentials.apply_google_api_key`](ref:parrot.bots.flows.crew.credentials).
+Re-exported from [`parrot.bots.flows.crew.credentials.apply_google_api_key`](API-Reference-parrot.bots.flows.crew.credentials).
 
 ## Alias `get_crew_google_api_key`
 
-Re-exported from [`parrot.bots.flows.crew.credentials.get_crew_google_api_key`](ref:parrot.bots.flows.crew.credentials).
+Re-exported from [`parrot.bots.flows.crew.credentials.get_crew_google_api_key`](API-Reference-parrot.bots.flows.crew.credentials).
 
 ## Alias `resolve_session_tenant`
 
-Re-exported from [`parrot.handlers.crew._tenancy.resolve_session_tenant`](ref:parrot.handlers.crew._tenancy).
+Re-exported from [`parrot.handlers.crew._tenancy.resolve_session_tenant`](API-Reference-parrot.handlers.crew._tenancy).

@@ -1,16 +1,16 @@
 # parrot_formdesigner.audio.normalize.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/audio/normalize/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/audio/normalize/base.py)
 
 Result and context types for spoken-value post-processors (FEAT-653).
 
 ## Alias `FieldType`
 
-Re-exported from [`parrot_formdesigner.core.types.FieldType`](ref:parrot_formdesigner.core.types).
+Re-exported from [`parrot_formdesigner.core.types.FieldType`](API-Reference-parrot_formdesigner.core.types).
 
 ## Alias `Lexicon`
 
-Re-exported from [`parrot_formdesigner.audio.narration.lexicon.Lexicon`](ref:parrot_formdesigner.audio.narration.lexicon).
+Re-exported from [`parrot_formdesigner.audio.narration.lexicon.Lexicon`](API-Reference-parrot_formdesigner.audio.narration.lexicon).
 
 ## Class `NormalizeContext`
 

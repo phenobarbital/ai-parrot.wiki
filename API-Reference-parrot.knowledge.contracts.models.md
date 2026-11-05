@@ -1,6 +1,6 @@
 # parrot.knowledge.contracts.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/contracts/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/contracts/models.py)
 
 Typed contract models — the normative data plane of FEAT-539.
 
@@ -23,7 +23,7 @@ Type: `tuple[str, ...]`
 
 ## Alias `AnswerProvenance`
 
-Re-exported from [`parrot.knowledge.common.provenance.AnswerProvenance`](ref:parrot.knowledge.common.provenance).
+Re-exported from [`parrot.knowledge.common.provenance.AnswerProvenance`](API-Reference-parrot.knowledge.common.provenance).
 
 ## Class `AnswerRecord`
 
@@ -284,15 +284,15 @@ Returns: `bool` — True when ``valid_from <= as_of < valid_to``; an unknown ``v
 
 ## Alias `Evidence`
 
-Re-exported from [`parrot.knowledge.common.provenance.Evidence`](ref:parrot.knowledge.common.provenance).
+Re-exported from [`parrot.knowledge.common.provenance.Evidence`](API-Reference-parrot.knowledge.common.provenance).
 
 ## Alias `Extracted`
 
-Re-exported from [`parrot.knowledge.common.provenance.Extracted`](ref:parrot.knowledge.common.provenance).
+Re-exported from [`parrot.knowledge.common.provenance.Extracted`](API-Reference-parrot.knowledge.common.provenance).
 
 ## Alias `FieldProvenance`
 
-Re-exported from [`parrot.knowledge.common.provenance.FieldProvenance`](ref:parrot.knowledge.common.provenance).
+Re-exported from [`parrot.knowledge.common.provenance.FieldProvenance`](API-Reference-parrot.knowledge.common.provenance).
 
 ## Class `HandoffBrief`
 
@@ -384,7 +384,7 @@ Fields:
 
 ## Alias `MAX_QUOTE_CHARS`
 
-Re-exported from [`parrot.knowledge.common.provenance.MAX_QUOTE_CHARS`](ref:parrot.knowledge.common.provenance).
+Re-exported from [`parrot.knowledge.common.provenance.MAX_QUOTE_CHARS`](API-Reference-parrot.knowledge.common.provenance).
 
 ## Attribute `OBLIGATION_KINDS`
 
@@ -503,7 +503,7 @@ Fields:
 
 ## Alias `ProvenanceOrigin`
 
-Re-exported from [`parrot.knowledge.common.provenance.ProvenanceOrigin`](ref:parrot.knowledge.common.provenance).
+Re-exported from [`parrot.knowledge.common.provenance.ProvenanceOrigin`](API-Reference-parrot.knowledge.common.provenance).
 
 ## Class `PublicationRecord`
 
@@ -666,11 +666,11 @@ Fields:
 
 ## Alias `TocEntry`
 
-Re-exported from [`parrot.knowledge.bookstore.models.TocEntry`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.TocEntry`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Alias `UNSUBSTANTIATED_CONFIDENCE_CAP`
 
-Re-exported from [`parrot.knowledge.common.provenance.UNSUBSTANTIATED_CONFIDENCE_CAP`](ref:parrot.knowledge.common.provenance).
+Re-exported from [`parrot.knowledge.common.provenance.UNSUBSTANTIATED_CONFIDENCE_CAP`](API-Reference-parrot.knowledge.common.provenance).
 
 ## Attribute `VERIFICATION_STATES`
 
@@ -682,7 +682,7 @@ Type: `tuple[str, ...]`
 
 ## Alias `VerificationState`
 
-Re-exported from [`parrot.knowledge.common.provenance.VerificationState`](ref:parrot.knowledge.common.provenance).
+Re-exported from [`parrot.knowledge.common.provenance.VerificationState`](API-Reference-parrot.knowledge.common.provenance).
 
 ## Attribute `VersionKind`
 

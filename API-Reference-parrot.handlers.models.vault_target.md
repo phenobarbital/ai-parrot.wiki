@@ -1,6 +1,6 @@
 # parrot.handlers.models.vault_target
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/models/vault_target.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/models/vault_target.py)
 
 Vault protected target for ``users_bots`` sealed columns (FEAT-099).
 
@@ -20,15 +20,15 @@ columns untouched, so a restore can bring them back.
 
 ## Alias `PARROT_SCHEMA`
 
-Re-exported from [`parrot.conf.PARROT_SCHEMA`](ref:parrot.conf).
+Re-exported from [`parrot.conf.PARROT_SCHEMA`](API-Reference-parrot.conf).
 
 ## Alias `USER_BOT_FIELDS`
 
-Re-exported from [`parrot.handlers.models._encrypted_field.USER_BOT_FIELDS`](ref:parrot.handlers.models._encrypted_field).
+Re-exported from [`parrot.handlers.models._encrypted_field.USER_BOT_FIELDS`](API-Reference-parrot.handlers.models._encrypted_field).
 
 ## Alias `USER_BOT_PURPOSE`
 
-Re-exported from [`parrot.handlers.models._encrypted_field.USER_BOT_PURPOSE`](ref:parrot.handlers.models._encrypted_field).
+Re-exported from [`parrot.handlers.models._encrypted_field.USER_BOT_PURPOSE`](API-Reference-parrot.handlers.models._encrypted_field).
 
 ## Class `UsersBotsTarget`
 
@@ -119,12 +119,12 @@ Returns: `Optional[UsersBotsTarget]` — Target, or ``None`` when no PostgreSQL 
 
 ## Alias `normalize_user_id`
 
-Re-exported from [`parrot.security.credentials_utils.normalize_user_id`](ref:parrot.security.credentials_utils).
+Re-exported from [`parrot.security.credentials_utils.normalize_user_id`](API-Reference-parrot.security.credentials_utils).
 
 ## Alias `unwrap_legacy_envelope`
 
-Re-exported from [`parrot.handlers.models._encrypted_field.unwrap_legacy_envelope`](ref:parrot.handlers.models._encrypted_field).
+Re-exported from [`parrot.handlers.models._encrypted_field.unwrap_legacy_envelope`](API-Reference-parrot.handlers.models._encrypted_field).
 
 ## Alias `user_bot_context`
 
-Re-exported from [`parrot.handlers.models._encrypted_field.user_bot_context`](ref:parrot.handlers.models._encrypted_field).
+Re-exported from [`parrot.handlers.models._encrypted_field.user_bot_context`](API-Reference-parrot.handlers.models._encrypted_field).

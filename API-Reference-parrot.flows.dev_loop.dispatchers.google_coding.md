@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.dispatchers.google_coding
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/google_coding.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/google_coding.py)
 
 GoogleCodingDispatcher — orchestration glue between AgentsFlow and the
 Google Antigravity CLI console (``agy``) in headless mode.
@@ -12,43 +12,43 @@ changing the dev-loop graph.
 
 ## Alias `CONVENTIONS_PREAMBLE`
 
-Re-exported from [`parrot.flows.dev_loop._subagent_defs.CONVENTIONS_PREAMBLE`](ref:parrot.flows.dev_loop._subagent_defs).
+Re-exported from [`parrot.flows.dev_loop._subagent_defs.CONVENTIONS_PREAMBLE`](API-Reference-parrot.flows.dev_loop._subagent_defs).
 
 ## Alias `ClaudeCodeDispatchProfile`
 
-Re-exported from [`parrot.flows.dev_loop.models.ClaudeCodeDispatchProfile`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.ClaudeCodeDispatchProfile`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Alias `CodexCodeDispatchProfile`
 
-Re-exported from [`parrot.flows.dev_loop.models.CodexCodeDispatchProfile`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.CodexCodeDispatchProfile`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Alias `DispatchEvent`
 
-Re-exported from [`parrot.flows.dev_loop.models.DispatchEvent`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.DispatchEvent`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Alias `DispatchExecutionError`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.DispatchExecutionError`](ref:parrot.flows.dev_loop.dispatchers._shared).
+Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.DispatchExecutionError`](API-Reference-parrot.flows.dev_loop.dispatchers._shared).
 
 ## Alias `DispatchLabels`
 
-Re-exported from [`parrot.flows.dev_loop.models.DispatchLabels`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.DispatchLabels`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Alias `DispatchOutputValidationError`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.DispatchOutputValidationError`](ref:parrot.flows.dev_loop.dispatchers._shared).
+Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.DispatchOutputValidationError`](API-Reference-parrot.flows.dev_loop.dispatchers._shared).
 
 ## Alias `GeminiCodeDispatchProfile`
 
-Re-exported from [`parrot.flows.dev_loop.models.GeminiCodeDispatchProfile`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.GeminiCodeDispatchProfile`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Alias `GeminiCodeDispatcher`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers.gemini.GeminiCodeDispatcher`](ref:parrot.flows.dev_loop.dispatchers.gemini).
+Re-exported from [`parrot.flows.dev_loop.dispatchers.gemini.GeminiCodeDispatcher`](API-Reference-parrot.flows.dev_loop.dispatchers.gemini).
 
 ## Alias `GoogleCodingDispatchProfile`
 
-Re-exported from [`parrot.flows.dev_loop.models.GoogleCodingDispatchProfile`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.GoogleCodingDispatchProfile`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Class `GoogleCodingDispatcher`
 
@@ -88,32 +88,32 @@ Returns: `T`
 
 ## Alias `SessionHost`
 
-Re-exported from [`parrot.flows.dev_loop.session_state.SessionHost`](ref:parrot.flows.dev_loop.session_state).
+Re-exported from [`parrot.flows.dev_loop.session_state.SessionHost`](API-Reference-parrot.flows.dev_loop.session_state).
 
 ## Alias `T`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.T`](ref:parrot.flows.dev_loop.dispatchers._shared).
+Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.T`](API-Reference-parrot.flows.dev_loop.dispatchers._shared).
 
 ## Alias `bind_labels`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.bind_labels`](ref:parrot.flows.dev_loop.dispatchers._shared).
+Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.bind_labels`](API-Reference-parrot.flows.dev_loop.dispatchers._shared).
 
 ## Alias `conf`
 
-Re-exported from [`parrot.conf`](ref:parrot).
+Re-exported from [`parrot.conf`](API-Reference-parrot).
 
 ## Alias `load_project_conventions`
 
-Re-exported from [`parrot.flows.dev_loop._subagent_defs.load_project_conventions`](ref:parrot.flows.dev_loop._subagent_defs).
+Re-exported from [`parrot.flows.dev_loop._subagent_defs.load_project_conventions`](API-Reference-parrot.flows.dev_loop._subagent_defs).
 
 ## Alias `load_subagent_definition`
 
-Re-exported from [`parrot.flows.dev_loop._subagent_defs.load_subagent_definition`](ref:parrot.flows.dev_loop._subagent_defs).
+Re-exported from [`parrot.flows.dev_loop._subagent_defs.load_subagent_definition`](API-Reference-parrot.flows.dev_loop._subagent_defs).
 
 ## Alias `normalize_payload`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.normalize_payload`](ref:parrot.flows.dev_loop.dispatchers._shared).
+Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.normalize_payload`](API-Reference-parrot.flows.dev_loop.dispatchers._shared).
 
 ## Alias `summarize_tool_input`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.summarize_tool_input`](ref:parrot.flows.dev_loop.dispatchers._shared).
+Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.summarize_tool_input`](API-Reference-parrot.flows.dev_loop.dispatchers._shared).

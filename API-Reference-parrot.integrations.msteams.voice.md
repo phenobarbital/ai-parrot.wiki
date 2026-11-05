@@ -1,6 +1,6 @@
 # parrot.integrations.msteams.voice
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/voice/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msteams/voice/__init__.py)
 
 MS Teams Voice Module.
 
@@ -16,32 +16,32 @@ keeps only MS Teams-specific components (AudioAttachment).
 
 ## Alias `AbstractTranscriberBackend`
 
-Re-exported from [`parrot.voice.transcriber.AbstractTranscriberBackend`](ref:parrot.voice.transcriber).
+Re-exported from [`parrot.voice.transcriber.AbstractTranscriberBackend`](API-Reference-parrot.voice.transcriber).
 
 ## Alias `AudioAttachment`
 
-Re-exported from [`parrot.integrations.msteams.voice.models.AudioAttachment`](ref:parrot.integrations.msteams.voice.models).
+Re-exported from [`parrot.integrations.msteams.voice.models.AudioAttachment`](API-Reference-parrot.integrations.msteams.voice.models).
 
 ## Alias `FasterWhisperBackend`
 
-Re-exported from [`parrot.voice.transcriber.FasterWhisperBackend`](ref:parrot.voice.transcriber).
+Re-exported from [`parrot.voice.transcriber.FasterWhisperBackend`](API-Reference-parrot.voice.transcriber).
 
 ## Alias `OpenAIWhisperBackend`
 
-Re-exported from [`parrot.voice.transcriber.OpenAIWhisperBackend`](ref:parrot.voice.transcriber).
+Re-exported from [`parrot.voice.transcriber.OpenAIWhisperBackend`](API-Reference-parrot.voice.transcriber).
 
 ## Alias `TranscriberBackend`
 
-Re-exported from [`parrot.voice.transcriber.TranscriberBackend`](ref:parrot.voice.transcriber).
+Re-exported from [`parrot.voice.transcriber.TranscriberBackend`](API-Reference-parrot.voice.transcriber).
 
 ## Alias `TranscriptionResult`
 
-Re-exported from [`parrot.voice.transcriber.TranscriptionResult`](ref:parrot.voice.transcriber).
+Re-exported from [`parrot.voice.transcriber.TranscriptionResult`](API-Reference-parrot.voice.transcriber).
 
 ## Alias `VoiceTranscriber`
 
-Re-exported from [`parrot.voice.transcriber.VoiceTranscriber`](ref:parrot.voice.transcriber).
+Re-exported from [`parrot.voice.transcriber.VoiceTranscriber`](API-Reference-parrot.voice.transcriber).
 
 ## Alias `VoiceTranscriberConfig`
 
-Re-exported from [`parrot.voice.transcriber.VoiceTranscriberConfig`](ref:parrot.voice.transcriber).
+Re-exported from [`parrot.voice.transcriber.VoiceTranscriberConfig`](API-Reference-parrot.voice.transcriber).

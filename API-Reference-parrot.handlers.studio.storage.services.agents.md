@@ -1,42 +1,42 @@
 # parrot.handlers.studio.storage.services.agents
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/storage/services/agents.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/storage/services/agents.py)
 
 StudioAgentService (spec §2.5). Validates data; never decides access.
 
 ## Alias `AgentMCPServerSpec`
 
-Re-exported from [`parrot.tools.spec.AgentMCPServerSpec`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.AgentMCPServerSpec`](API-Reference-parrot.tools.spec).
 
 ## Attribute `MAX_NAME_LENGTH`
 
 ## Alias `NormalizedTooling`
 
-Re-exported from [`parrot.tools.spec.NormalizedTooling`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.NormalizedTooling`](API-Reference-parrot.tools.spec).
 
 ## Alias `StudioAgentAssetsQuota`
 
-Re-exported from [`parrot.handlers.studio.storage.services._common.StudioAgentAssetsQuota`](ref:parrot.handlers.studio.storage.services._common).
+Re-exported from [`parrot.handlers.studio.storage.services._common.StudioAgentAssetsQuota`](API-Reference-parrot.handlers.studio.storage.services._common).
 
 ## Alias `StudioAgentBundle`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioAgentBundle`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioAgentBundle`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioAgentDefinition`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioAgentDefinition`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioAgentDefinition`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioAgentHead`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioAgentHead`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioAgentHead`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioAgentPatch`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioAgentPatch`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioAgentPatch`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioAgentRecord`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioAgentRecord`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioAgentRecord`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Class `StudioAgentService`
 
@@ -204,57 +204,57 @@ Returns: `list[StudioAgentRecord]`
 
 ## Alias `StudioAgentSnapshot`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioAgentSnapshot`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioAgentSnapshot`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioAssetInput`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioAssetInput`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioAssetInput`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioClassAllowlist`
 
-Re-exported from [`parrot.handlers.studio.storage.services._common.StudioClassAllowlist`](ref:parrot.handlers.studio.storage.services._common).
+Re-exported from [`parrot.handlers.studio.storage.services._common.StudioClassAllowlist`](API-Reference-parrot.handlers.studio.storage.services._common).
 
 ## Alias `StudioLimits`
 
-Re-exported from [`parrot.handlers.studio.storage.services._common.StudioLimits`](ref:parrot.handlers.studio.storage.services._common).
+Re-exported from [`parrot.handlers.studio.storage.services._common.StudioLimits`](API-Reference-parrot.handlers.studio.storage.services._common).
 
 ## Alias `StudioNotFound`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioNotFound`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioNotFound`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioPartition`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioPartition`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioPartition`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioRepositories`
 
-Re-exported from [`parrot.handlers.studio.storage.repositories.StudioRepositories`](ref:parrot.handlers.studio.storage.repositories).
+Re-exported from [`parrot.handlers.studio.storage.repositories.StudioRepositories`](API-Reference-parrot.handlers.studio.storage.repositories).
 
 ## Alias `StudioToolingGate`
 
-Re-exported from [`parrot.handlers.studio.storage.services._common.StudioToolingGate`](ref:parrot.handlers.studio.storage.services._common).
+Re-exported from [`parrot.handlers.studio.storage.services._common.StudioToolingGate`](API-Reference-parrot.handlers.studio.storage.services._common).
 
 ## Alias `StudioToolingService`
 
-Re-exported from [`parrot.handlers.studio.storage.services.tooling.StudioToolingService`](ref:parrot.handlers.studio.storage.services.tooling).
+Re-exported from [`parrot.handlers.studio.storage.services.tooling.StudioToolingService`](API-Reference-parrot.handlers.studio.storage.services.tooling).
 
 ## Alias `StudioValidationError`
 
-Re-exported from [`parrot.handlers.studio.storage.services._common.StudioValidationError`](ref:parrot.handlers.studio.storage.services._common).
+Re-exported from [`parrot.handlers.studio.storage.services._common.StudioValidationError`](API-Reference-parrot.handlers.studio.storage.services._common).
 
 ## Alias `StudioWriteGuard`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioWriteGuard`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioWriteGuard`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `ToolkitSpec`
 
-Re-exported from [`parrot.tools.spec.ToolkitSpec`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.ToolkitSpec`](API-Reference-parrot.tools.spec).
 
 ## Attribute `logger`
 
 ## Alias `mcp_row`
 
-Re-exported from [`parrot.handlers.studio.storage.services.tooling.mcp_row`](ref:parrot.handlers.studio.storage.services.tooling).
+Re-exported from [`parrot.handlers.studio.storage.services.tooling.mcp_row`](API-Reference-parrot.handlers.studio.storage.services.tooling).
 
 ## Function `merge_general_fields`
 
@@ -271,23 +271,23 @@ Returns: `StudioAgentDefinition`
 
 ## Alias `normalize_tooling`
 
-Re-exported from [`parrot.tools.spec.normalize_tooling`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.normalize_tooling`](API-Reference-parrot.tools.spec).
 
 ## Alias `normalized_tooling_for`
 
-Re-exported from [`parrot.handlers.studio.storage.services._common.normalized_tooling_for`](ref:parrot.handlers.studio.storage.services._common).
+Re-exported from [`parrot.handlers.studio.storage.services._common.normalized_tooling_for`](API-Reference-parrot.handlers.studio.storage.services._common).
 
 ## Alias `studio_transaction`
 
-Re-exported from [`parrot.handlers.studio.storage.repositories.studio_transaction`](ref:parrot.handlers.studio.storage.repositories).
+Re-exported from [`parrot.handlers.studio.storage.repositories.studio_transaction`](API-Reference-parrot.handlers.studio.storage.repositories).
 
 ## Alias `toolkit_override_vault_name`
 
-Re-exported from [`parrot.tools.spec.toolkit_override_vault_name`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.toolkit_override_vault_name`](API-Reference-parrot.tools.spec).
 
 ## Alias `toolkit_row`
 
-Re-exported from [`parrot.handlers.studio.storage.services.tooling.toolkit_row`](ref:parrot.handlers.studio.storage.services.tooling).
+Re-exported from [`parrot.handlers.studio.storage.services.tooling.toolkit_row`](API-Reference-parrot.handlers.studio.storage.services.tooling).
 
 ## Function `validate_agent_name`
 
@@ -301,12 +301,12 @@ The name is a slug (``^[a-z0-9_-]+$``, at most 64 characters); ``':'`` can never
 
 ## Alias `validate_asset_input`
 
-Re-exported from [`parrot.handlers.studio.storage.services._common.validate_asset_input`](ref:parrot.handlers.studio.storage.services._common).
+Re-exported from [`parrot.handlers.studio.storage.services._common.validate_asset_input`](API-Reference-parrot.handlers.studio.storage.services._common).
 
 ## Alias `validate_definition_for`
 
-Re-exported from [`parrot.handlers.studio.storage.services._common.validate_definition_for`](ref:parrot.handlers.studio.storage.services._common).
+Re-exported from [`parrot.handlers.studio.storage.services._common.validate_definition_for`](API-Reference-parrot.handlers.studio.storage.services._common).
 
 ## Alias `validate_visibility`
 
-Re-exported from [`parrot.handlers.studio.storage.services._common.validate_visibility`](ref:parrot.handlers.studio.storage.services._common).
+Re-exported from [`parrot.handlers.studio.storage.services._common.validate_visibility`](API-Reference-parrot.handlers.studio.storage.services._common).

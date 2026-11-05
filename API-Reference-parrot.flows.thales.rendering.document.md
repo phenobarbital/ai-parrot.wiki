@@ -1,6 +1,6 @@
 # parrot.flows.thales.rendering.document
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/thales/rendering/document.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/thales/rendering/document.py)
 
 Final-document composition + optional PDF rasterization (FEAT-425 Module 4).
 
@@ -11,11 +11,11 @@ and its absence is never fatal (spec AC).
 
 ## Alias `Bibliography`
 
-Re-exported from [`parrot.flows.thales.models.Bibliography`](ref:parrot.flows.thales.models).
+Re-exported from [`parrot.flows.thales.models.Bibliography`](API-Reference-parrot.flows.thales.models).
 
 ## Alias `TemplateEngine`
 
-Re-exported from [`parrot.template.engine.TemplateEngine`](ref:parrot.template.engine).
+Re-exported from [`parrot.template.engine.TemplateEngine`](API-Reference-parrot.template.engine).
 
 ## Attribute `logger`
 

@@ -1,28 +1,28 @@
 # parrot.interfaces.file.graph
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interfaces/file/graph.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/file/graph.py)
 
 FileManagerInterface over Microsoft Graph drives (SharePoint and OneDrive).
 
 ## Alias `BatchErrorCode`
 
-Re-exported from [`parrot.interfaces.file.batch.BatchErrorCode`](ref:parrot.interfaces.file.batch).
+Re-exported from [`parrot.interfaces.file.batch.BatchErrorCode`](API-Reference-parrot.interfaces.file.batch).
 
 ## Alias `BatchItemResult`
 
-Re-exported from [`parrot.interfaces.file.batch.BatchItemResult`](ref:parrot.interfaces.file.batch).
+Re-exported from [`parrot.interfaces.file.batch.BatchItemResult`](API-Reference-parrot.interfaces.file.batch).
 
 ## Alias `BatchState`
 
-Re-exported from [`parrot.interfaces.file.batch.BatchState`](ref:parrot.interfaces.file.batch).
+Re-exported from [`parrot.interfaces.file.batch.BatchState`](API-Reference-parrot.interfaces.file.batch).
 
 ## Alias `BatchSummary`
 
-Re-exported from [`parrot.interfaces.file.batch.BatchSummary`](ref:parrot.interfaces.file.batch).
+Re-exported from [`parrot.interfaces.file.batch.BatchSummary`](API-Reference-parrot.interfaces.file.batch).
 
 ## Alias `DriveEntry`
 
-Re-exported from [`parrot.interfaces.file.entries.DriveEntry`](ref:parrot.interfaces.file.entries).
+Re-exported from [`parrot.interfaces.file.entries.DriveEntry`](API-Reference-parrot.interfaces.file.entries).
 
 ## Class `GraphDriveFileManager`
 

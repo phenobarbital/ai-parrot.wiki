@@ -1,6 +1,6 @@
 # parrot.bots.guardrails.builtin.pbac
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/guardrails/builtin/pbac.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/guardrails/builtin/pbac.py)
 
 PBACToolCallGuardrail — policy-driven tool-call denial (FEAT-406).
 
@@ -17,23 +17,23 @@ consume a grant.
 
 ## Alias `Guardrail`
 
-Re-exported from [`parrot.bots.guardrails.base.Guardrail`](ref:parrot.bots.guardrails.base).
+Re-exported from [`parrot.bots.guardrails.base.Guardrail`](API-Reference-parrot.bots.guardrails.base).
 
 ## Alias `GuardrailAction`
 
-Re-exported from [`parrot.bots.guardrails.base.GuardrailAction`](ref:parrot.bots.guardrails.base).
+Re-exported from [`parrot.bots.guardrails.base.GuardrailAction`](API-Reference-parrot.bots.guardrails.base).
 
 ## Alias `GuardrailContext`
 
-Re-exported from [`parrot.bots.guardrails.base.GuardrailContext`](ref:parrot.bots.guardrails.base).
+Re-exported from [`parrot.bots.guardrails.base.GuardrailContext`](API-Reference-parrot.bots.guardrails.base).
 
 ## Alias `GuardrailResult`
 
-Re-exported from [`parrot.bots.guardrails.base.GuardrailResult`](ref:parrot.bots.guardrails.base).
+Re-exported from [`parrot.bots.guardrails.base.GuardrailResult`](API-Reference-parrot.bots.guardrails.base).
 
 ## Alias `GuardrailStage`
 
-Re-exported from [`parrot.bots.guardrails.base.GuardrailStage`](ref:parrot.bots.guardrails.base).
+Re-exported from [`parrot.bots.guardrails.base.GuardrailStage`](API-Reference-parrot.bots.guardrails.base).
 
 ## Class `PBACToolCallGuardrail`
 
@@ -72,7 +72,7 @@ Returns: `GuardrailResult` — ``GuardrailResult(action=PASS)`` on ALLOW (or whe
 
 ## Alias `PermissionContext`
 
-Re-exported from [`parrot.auth.permission.PermissionContext`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.PermissionContext`](API-Reference-parrot.auth.permission).
 
 ## Class `PolicyDenialReport`
 
@@ -92,10 +92,10 @@ Fields:
 
 ## Alias `UserInfoService`
 
-Re-exported from [`parrot.auth.userinfo.UserInfoService`](ref:parrot.auth.userinfo).
+Re-exported from [`parrot.auth.userinfo.UserInfoService`](API-Reference-parrot.auth.userinfo).
 
 ## Attribute `logger`
 
 ## Alias `to_eval_context`
 
-Re-exported from [`parrot.auth.permission.to_eval_context`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.to_eval_context`](API-Reference-parrot.auth.permission).

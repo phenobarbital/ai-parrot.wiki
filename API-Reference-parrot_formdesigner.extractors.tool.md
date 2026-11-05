@@ -1,6 +1,6 @@
 # parrot_formdesigner.extractors.tool
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/extractors/tool.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/extractors/tool.py)
 
 Tool extractor for FormSchema generation from AbstractTool instances.
 
@@ -9,19 +9,19 @@ with tool-specific metadata (name, description) and field filtering.
 
 ## Alias `FormField`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormField`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormField`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSection`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSection`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSection`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `PydanticExtractor`
 
-Re-exported from [`parrot_formdesigner.extractors.pydantic.PydanticExtractor`](ref:parrot_formdesigner.extractors.pydantic).
+Re-exported from [`parrot_formdesigner.extractors.pydantic.PydanticExtractor`](API-Reference-parrot_formdesigner.extractors.pydantic).
 
 ## Class `ToolExtractor`
 
@@ -58,4 +58,4 @@ Raises:
 
 ## Alias `resolve_rule_references`
 
-Re-exported from [`parrot_formdesigner.core.resolution.resolve_rule_references`](ref:parrot_formdesigner.core.resolution).
+Re-exported from [`parrot_formdesigner.core.resolution.resolve_rule_references`](API-Reference-parrot_formdesigner.core.resolution).

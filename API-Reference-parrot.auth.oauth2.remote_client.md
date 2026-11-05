@@ -1,6 +1,6 @@
 # parrot.auth.oauth2.remote_client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/auth/oauth2/remote_client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/oauth2/remote_client.py)
 
 aiohttp client for /api/v1/connections* (FEAT-774 M4). CLI-side only; never imports server code.
 
@@ -20,7 +20,7 @@ Fields:
 
 ## Alias `NotConnected`
 
-Re-exported from [`parrot.auth.oauth2.models.NotConnected`](ref:parrot.auth.oauth2.models).
+Re-exported from [`parrot.auth.oauth2.models.NotConnected`](API-Reference-parrot.auth.oauth2.models).
 
 ## Class `NotLoggedIn`
 
@@ -28,7 +28,7 @@ No login record; run `parrot login`.
 
 ## Alias `PulledToken`
 
-Re-exported from [`parrot.auth.oauth2.models.PulledToken`](ref:parrot.auth.oauth2.models).
+Re-exported from [`parrot.auth.oauth2.models.PulledToken`](API-Reference-parrot.auth.oauth2.models).
 
 ## Class `ServerConnectionsClient`
 
@@ -151,4 +151,4 @@ Returns: `Dict[str, Any]`
 
 ## Alias `WhoAmI`
 
-Re-exported from [`parrot.auth.oauth2.models.WhoAmI`](ref:parrot.auth.oauth2.models).
+Re-exported from [`parrot.auth.oauth2.models.WhoAmI`](API-Reference-parrot.auth.oauth2.models).

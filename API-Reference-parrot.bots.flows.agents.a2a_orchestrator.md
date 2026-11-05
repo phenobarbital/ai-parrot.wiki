@@ -1,6 +1,6 @@
 # parrot.bots.flows.agents.a2a_orchestrator
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/flows/agents/a2a_orchestrator.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/flows/agents/a2a_orchestrator.py)
 
 A2A-Enhanced Orchestrator Agent.
 
@@ -14,15 +14,15 @@ All class signatures are preserved; no API changes.
 
 ## Alias `A2AAgentConnection`
 
-Re-exported from [`parrot.a2a.client.A2AAgentConnection`](ref:parrot.a2a.client).
+Re-exported from [`parrot.a2a.client.A2AAgentConnection`](API-Reference-parrot.a2a.client).
 
 ## Alias `A2AClient`
 
-Re-exported from [`parrot.a2a.client.A2AClient`](ref:parrot.a2a.client).
+Re-exported from [`parrot.a2a.client.A2AClient`](API-Reference-parrot.a2a.client).
 
 ## Alias `A2AClientMixin`
 
-Re-exported from [`parrot.a2a.mixin.A2AClientMixin`](ref:parrot.a2a.mixin).
+Re-exported from [`parrot.a2a.mixin.A2AClientMixin`](API-Reference-parrot.a2a.mixin).
 
 ## Class `A2AOrchestratorAgent`
 
@@ -102,11 +102,11 @@ Shutdown orchestrator and cleanup all connections.
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Alias `AbstractToolArgsSchema`
 
-Re-exported from [`parrot.tools.abstract.AbstractToolArgsSchema`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractToolArgsSchema`](API-Reference-parrot.tools.abstract).
 
 ## Class `DiscoverA2AAgentsInput`
 
@@ -141,4 +141,4 @@ Attributes:
 
 ## Alias `OrchestratorAgent`
 
-Re-exported from [`parrot.bots.flows.agents.orchestrator.OrchestratorAgent`](ref:parrot.bots.flows.agents.orchestrator).
+Re-exported from [`parrot.bots.flows.agents.orchestrator.OrchestratorAgent`](API-Reference-parrot.bots.flows.agents.orchestrator).

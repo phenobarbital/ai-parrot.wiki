@@ -1,6 +1,6 @@
 # parrot.models.suggestions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/models/suggestions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/models/suggestions.py)
 
 Follow-up suggestion chip models (FEAT-752).
 
@@ -10,7 +10,7 @@ Type: `frozenset[str]`
 
 ## Alias `OutputMode`
 
-Re-exported from [`parrot.models.outputs.OutputMode`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
 ## Class `Suggestion`
 

@@ -1,6 +1,6 @@
 # parrot.bots.factory.tools.finalize
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/factory/tools/finalize.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/factory/tools/finalize.py)
 
 Finalize step — write the YAML and reload the registry.
 
@@ -10,15 +10,15 @@ very end of the factory flow, **after** the user has approved the
 
 ## Alias `AgentDefinition`
 
-Re-exported from [`parrot.bots.factory.contracts.AgentDefinition`](ref:parrot.bots.factory.contracts).
+Re-exported from [`parrot.bots.factory.contracts.AgentDefinition`](API-Reference-parrot.bots.factory.contracts).
 
 ## Alias `BotConfig`
 
-Re-exported from [`parrot.registry.registry.BotConfig`](ref:parrot.registry.registry).
+Re-exported from [`parrot.registry.registry.BotConfig`](API-Reference-parrot.registry.registry).
 
 ## Alias `agent_registry`
 
-Re-exported from [`parrot.registry.agent_registry`](ref:parrot.registry).
+Re-exported from [`parrot.registry.agent_registry`](API-Reference-parrot.registry).
 
 ## Function `finalize_agent_registration`
 
@@ -38,7 +38,7 @@ Returns: `Dict[str, Any]`
 
 ## Alias `tool`
 
-Re-exported from [`parrot.tools.decorators.tool`](ref:parrot.tools.decorators).
+Re-exported from [`parrot.tools.decorators.tool`](API-Reference-parrot.tools.decorators).
 
 ## Function `write_agent_yaml`
 

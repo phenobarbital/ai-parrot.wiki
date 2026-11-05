@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.grounding
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/graphindex/grounding.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/graphindex/grounding.py)
 
 Grounding evaluator — check claims against graph evidence.
 
@@ -25,11 +25,11 @@ Example revise contract::
 
 ## Alias `GraphContextBuilder`
 
-Re-exported from [`parrot.knowledge.graphindex.context_builder.GraphContextBuilder`](ref:parrot.knowledge.graphindex.context_builder).
+Re-exported from [`parrot.knowledge.graphindex.context_builder.GraphContextBuilder`](API-Reference-parrot.knowledge.graphindex.context_builder).
 
 ## Alias `GraphExpandedRetriever`
 
-Re-exported from [`parrot.knowledge.graphindex.retriever.GraphExpandedRetriever`](ref:parrot.knowledge.graphindex.retriever).
+Re-exported from [`parrot.knowledge.graphindex.retriever.GraphExpandedRetriever`](API-Reference-parrot.knowledge.graphindex.retriever).
 
 ## Class `GroundingEvaluator`
 
@@ -87,4 +87,4 @@ Fields:
 
 ## Alias `stable_edge_id`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.stable_edge_id`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.stable_edge_id`](API-Reference-parrot.knowledge.graphindex.schema).

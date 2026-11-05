@@ -1,20 +1,20 @@
 # parrot.integrations.knowledge_upload.service
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/knowledge_upload/service.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/knowledge_upload/service.py)
 
 Platform-agnostic knowledge upload service (FEAT-647).
 
 ## Alias `EmployeeProfile`
 
-Re-exported from [`parrot.auth.userinfo.EmployeeProfile`](ref:parrot.auth.userinfo).
+Re-exported from [`parrot.auth.userinfo.EmployeeProfile`](API-Reference-parrot.auth.userinfo).
 
 ## Alias `IngestTarget`
 
-Re-exported from [`parrot.integrations.knowledge_upload.targets.base.IngestTarget`](ref:parrot.integrations.knowledge_upload.targets.base).
+Re-exported from [`parrot.integrations.knowledge_upload.targets.base.IngestTarget`](API-Reference-parrot.integrations.knowledge_upload.targets.base).
 
 ## Alias `KnowledgeUploadConfig`
 
-Re-exported from [`parrot.integrations.knowledge_upload.models.KnowledgeUploadConfig`](ref:parrot.integrations.knowledge_upload.models).
+Re-exported from [`parrot.integrations.knowledge_upload.models.KnowledgeUploadConfig`](API-Reference-parrot.integrations.knowledge_upload.models).
 
 ## Class `KnowledgeUploadService`
 
@@ -111,46 +111,46 @@ Cancel running jobs and await them.
 
 ## Alias `UploadOutcome`
 
-Re-exported from [`parrot.integrations.knowledge_upload.models.UploadOutcome`](ref:parrot.integrations.knowledge_upload.models).
+Re-exported from [`parrot.integrations.knowledge_upload.models.UploadOutcome`](API-Reference-parrot.integrations.knowledge_upload.models).
 
 ## Alias `UploadPolicy`
 
-Re-exported from [`parrot.integrations.knowledge_upload.policy.UploadPolicy`](ref:parrot.integrations.knowledge_upload.policy).
+Re-exported from [`parrot.integrations.knowledge_upload.policy.UploadPolicy`](API-Reference-parrot.integrations.knowledge_upload.policy).
 
 ## Alias `UploadRequest`
 
-Re-exported from [`parrot.integrations.knowledge_upload.models.UploadRequest`](ref:parrot.integrations.knowledge_upload.models).
+Re-exported from [`parrot.integrations.knowledge_upload.models.UploadRequest`](API-Reference-parrot.integrations.knowledge_upload.models).
 
 ## Alias `UploadStatus`
 
-Re-exported from [`parrot.integrations.knowledge_upload.models.UploadStatus`](ref:parrot.integrations.knowledge_upload.models).
+Re-exported from [`parrot.integrations.knowledge_upload.models.UploadStatus`](API-Reference-parrot.integrations.knowledge_upload.models).
 
 ## Alias `UploadTargetKind`
 
-Re-exported from [`parrot.integrations.knowledge_upload.models.UploadTargetKind`](ref:parrot.integrations.knowledge_upload.models).
+Re-exported from [`parrot.integrations.knowledge_upload.models.UploadTargetKind`](API-Reference-parrot.integrations.knowledge_upload.models).
 
 ## Alias `UploaderIdentity`
 
-Re-exported from [`parrot.integrations.knowledge_upload.models.UploaderIdentity`](ref:parrot.integrations.knowledge_upload.models).
+Re-exported from [`parrot.integrations.knowledge_upload.models.UploaderIdentity`](API-Reference-parrot.integrations.knowledge_upload.models).
 
 ## Alias `UserInfoService`
 
-Re-exported from [`parrot.auth.userinfo.UserInfoService`](ref:parrot.auth.userinfo).
+Re-exported from [`parrot.auth.userinfo.UserInfoService`](API-Reference-parrot.auth.userinfo).
 
 ## Attribute `audit_logger`
 
 ## Alias `resolve_profile`
 
-Re-exported from [`parrot.integrations.knowledge_upload.policy.resolve_profile`](ref:parrot.integrations.knowledge_upload.policy).
+Re-exported from [`parrot.integrations.knowledge_upload.policy.resolve_profile`](API-Reference-parrot.integrations.knowledge_upload.policy).
 
 ## Alias `safe_filename`
 
-Re-exported from [`parrot.integrations.knowledge_upload.staging.safe_filename`](ref:parrot.integrations.knowledge_upload.staging).
+Re-exported from [`parrot.integrations.knowledge_upload.staging.safe_filename`](API-Reference-parrot.integrations.knowledge_upload.staging).
 
 ## Alias `staged_file`
 
-Re-exported from [`parrot.integrations.knowledge_upload.staging.staged_file`](ref:parrot.integrations.knowledge_upload.staging).
+Re-exported from [`parrot.integrations.knowledge_upload.staging.staged_file`](API-Reference-parrot.integrations.knowledge_upload.staging).
 
 ## Alias `sweep_staging`
 
-Re-exported from [`parrot.integrations.knowledge_upload.staging.sweep_staging`](ref:parrot.integrations.knowledge_upload.staging).
+Re-exported from [`parrot.integrations.knowledge_upload.staging.sweep_staging`](API-Reference-parrot.integrations.knowledge_upload.staging).

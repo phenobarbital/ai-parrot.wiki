@@ -1,6 +1,6 @@
 # parrot.stores.abstract
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/stores/abstract.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/stores/abstract.py)
 
 ## Class `AbstractStore`
 
@@ -256,28 +256,28 @@ Returns: `int`
 
 ## Alias `ConfigError`
 
-Re-exported from [`parrot.exceptions.ConfigError`](ref:parrot.exceptions).
+Re-exported from [`parrot.exceptions.ConfigError`](API-Reference-parrot.exceptions).
 
 ## Alias `ContextualTemplate`
 
-Re-exported from [`parrot.stores.utils.contextual.ContextualTemplate`](ref:parrot.stores.utils.contextual).
+Re-exported from [`parrot.stores.utils.contextual.ContextualTemplate`](API-Reference-parrot.stores.utils.contextual).
 
 ## Alias `DEFAULT_MAX_HEADER_TOKENS`
 
-Re-exported from [`parrot.stores.utils.contextual.DEFAULT_MAX_HEADER_TOKENS`](ref:parrot.stores.utils.contextual).
+Re-exported from [`parrot.stores.utils.contextual.DEFAULT_MAX_HEADER_TOKENS`](API-Reference-parrot.stores.utils.contextual).
 
 ## Alias `DEFAULT_TEMPLATE`
 
-Re-exported from [`parrot.stores.utils.contextual.DEFAULT_TEMPLATE`](ref:parrot.stores.utils.contextual).
+Re-exported from [`parrot.stores.utils.contextual.DEFAULT_TEMPLATE`](API-Reference-parrot.stores.utils.contextual).
 
 ## Alias `EMBEDDING_DEFAULT_MODEL`
 
-Re-exported from [`parrot.conf.EMBEDDING_DEFAULT_MODEL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.EMBEDDING_DEFAULT_MODEL`](API-Reference-parrot.conf).
 
 ## Alias `build_contextual_text`
 
-Re-exported from [`parrot.stores.utils.contextual.build_contextual_text`](ref:parrot.stores.utils.contextual).
+Re-exported from [`parrot.stores.utils.contextual.build_contextual_text`](API-Reference-parrot.stores.utils.contextual).
 
 ## Alias `supported_embeddings`
 
-Re-exported from [`parrot.embeddings.supported_embeddings`](ref:parrot.embeddings).
+Re-exported from [`parrot.embeddings.supported_embeddings`](API-Reference-parrot.embeddings).

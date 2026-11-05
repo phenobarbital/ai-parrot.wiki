@@ -1,12 +1,12 @@
 # parrot.knowledge.pageindex.retriever
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/pageindex/retriever.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/retriever.py)
 
 PageIndex tree-search retriever for RAG.
 
 ## Alias `PageIndexLLMAdapter`
 
-Re-exported from [`parrot.knowledge.pageindex.llm_adapter.PageIndexLLMAdapter`](ref:parrot.knowledge.pageindex.llm_adapter).
+Re-exported from [`parrot.knowledge.pageindex.llm_adapter.PageIndexLLMAdapter`](API-Reference-parrot.knowledge.pageindex.llm_adapter).
 
 ## Class `PageIndexRetriever`
 
@@ -89,12 +89,12 @@ Returns: `PageIndexRetriever`
 
 ## Alias `TreeSearchResult`
 
-Re-exported from [`parrot.knowledge.pageindex.schemas.TreeSearchResult`](ref:parrot.knowledge.pageindex.schemas).
+Re-exported from [`parrot.knowledge.pageindex.schemas.TreeSearchResult`](API-Reference-parrot.knowledge.pageindex.schemas).
 
 ## Alias `find_node_by_id`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.find_node_by_id`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.find_node_by_id`](API-Reference-parrot.knowledge.pageindex.utils).
 
 ## Alias `get_nodes`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.get_nodes`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.get_nodes`](API-Reference-parrot.knowledge.pageindex.utils).

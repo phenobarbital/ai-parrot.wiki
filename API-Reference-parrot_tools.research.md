@@ -1,6 +1,6 @@
 # parrot_tools.research
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/research/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/research/__init__.py)
 
 Research tools for AI-Parrot agents (FEAT-426).
 
@@ -16,40 +16,40 @@ methods simply report a clear, actionable error instead of raising.
 
 ## Alias `AcademicResearchToolkit`
 
-Re-exported from [`parrot_tools.research.academic.AcademicResearchToolkit`](ref:parrot_tools.research.academic).
+Re-exported from [`parrot_tools.research.academic.AcademicResearchToolkit`](API-Reference-parrot_tools.research.academic).
 
 ## Alias `BaseResearchToolkit`
 
-Re-exported from [`parrot_tools.research.base.BaseResearchToolkit`](ref:parrot_tools.research.base).
+Re-exported from [`parrot_tools.research.base.BaseResearchToolkit`](API-Reference-parrot_tools.research.base).
 
 ## Alias `Citation`
 
-Re-exported from [`parrot_tools.research.models.Citation`](ref:parrot_tools.research.models).
+Re-exported from [`parrot_tools.research.models.Citation`](API-Reference-parrot_tools.research.models).
 
 ## Alias `DatasetResult`
 
-Re-exported from [`parrot_tools.research.models.DatasetResult`](ref:parrot_tools.research.models).
+Re-exported from [`parrot_tools.research.models.DatasetResult`](API-Reference-parrot_tools.research.models).
 
 ## Alias `IndicatorValue`
 
-Re-exported from [`parrot_tools.research.models.IndicatorValue`](ref:parrot_tools.research.models).
+Re-exported from [`parrot_tools.research.models.IndicatorValue`](API-Reference-parrot_tools.research.models).
 
 ## Alias `OpenDataToolkit`
 
-Re-exported from [`parrot_tools.research.open_data.OpenDataToolkit`](ref:parrot_tools.research.open_data).
+Re-exported from [`parrot_tools.research.open_data.OpenDataToolkit`](API-Reference-parrot_tools.research.open_data).
 
 ## Alias `PaperResult`
 
-Re-exported from [`parrot_tools.research.models.PaperResult`](ref:parrot_tools.research.models).
+Re-exported from [`parrot_tools.research.models.PaperResult`](API-Reference-parrot_tools.research.models).
 
 ## Alias `ResearchResult`
 
-Re-exported from [`parrot_tools.research.models.ResearchResult`](ref:parrot_tools.research.models).
+Re-exported from [`parrot_tools.research.models.ResearchResult`](API-Reference-parrot_tools.research.models).
 
 ## Alias `ResearchRouter`
 
-Re-exported from [`parrot_tools.research.router.ResearchRouter`](ref:parrot_tools.research.router).
+Re-exported from [`parrot_tools.research.router.ResearchRouter`](API-Reference-parrot_tools.research.router).
 
 ## Alias `ResearchRouterArgs`
 
-Re-exported from [`parrot_tools.research.router.ResearchRouterArgs`](ref:parrot_tools.research.router).
+Re-exported from [`parrot_tools.research.router.ResearchRouterArgs`](API-Reference-parrot_tools.research.router).

@@ -1,6 +1,6 @@
 # parrot.tools.obsidian
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/obsidian.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/obsidian.py)
 
 ObsidianToolkit — agent tools for managing an Obsidian vault.
 
@@ -17,11 +17,11 @@ every public async method becomes an LLM-callable tool named
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](ref:parrot.tools.toolkit).
+Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.tools.toolkit).
 
 ## Alias `ObsidianNote`
 
-Re-exported from [`parrot.interfaces.obsidian.ObsidianNote`](ref:parrot.interfaces.obsidian).
+Re-exported from [`parrot.interfaces.obsidian.ObsidianNote`](API-Reference-parrot.interfaces.obsidian).
 
 ## Class `ObsidianToolkit`
 
@@ -373,8 +373,8 @@ unresolvable relates_to targets.
 
 ## Alias `ObsidianVaultInterface`
 
-Re-exported from [`parrot.interfaces.obsidian.ObsidianVaultInterface`](ref:parrot.interfaces.obsidian).
+Re-exported from [`parrot.interfaces.obsidian.ObsidianVaultInterface`](API-Reference-parrot.interfaces.obsidian).
 
 ## Alias `create_vault_backend`
 
-Re-exported from [`parrot.interfaces.obsidian.create_vault_backend`](ref:parrot.interfaces.obsidian).
+Re-exported from [`parrot.interfaces.obsidian.create_vault_backend`](API-Reference-parrot.interfaces.obsidian).

@@ -1,6 +1,6 @@
 # parrot.bots.flows.core.checkpoint.store.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/flows/core/checkpoint/store/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/flows/core/checkpoint/store/base.py)
 
 CheckpointStore abstract base class (FEAT-399, TASK-2048).
 
@@ -141,4 +141,4 @@ Release any underlying connection/pool. Safe to call multiple times.
 
 ## Alias `FlowCheckpoint`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.model.FlowCheckpoint`](ref:parrot.bots.flows.core.checkpoint.model).
+Re-exported from [`parrot.bots.flows.core.checkpoint.model.FlowCheckpoint`](API-Reference-parrot.bots.flows.core.checkpoint.model).

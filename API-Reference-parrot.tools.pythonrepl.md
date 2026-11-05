@@ -1,12 +1,12 @@
 # parrot.tools.pythonrepl
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/pythonrepl.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/pythonrepl.py)
 
 PythonREPLTool migrated to use AbstractTool framework.
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Class `PythonREPLArgs`
 
@@ -202,11 +202,11 @@ Returns: `str`
 
 ## Alias `lazy_import`
 
-Re-exported from [`parrot._imports.lazy_import`](ref:parrot._imports).
+Re-exported from [`parrot._imports.lazy_import`](API-Reference-parrot._imports).
 
 ## Alias `redact_text`
 
-Re-exported from [`parrot.security.redaction.redact_text`](ref:parrot.security.redaction).
+Re-exported from [`parrot.security.redaction.redact_text`](API-Reference-parrot.security.redaction).
 
 ## Function `resolve_execution_mode`
 

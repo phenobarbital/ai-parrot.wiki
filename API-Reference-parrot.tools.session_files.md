@@ -1,12 +1,12 @@
 # parrot.tools.session_files
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/session_files.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/session_files.py)
 
 Agent-facing view of the per-session file store.
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](ref:parrot.tools.toolkit).
+Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.tools.toolkit).
 
 ## Attribute `DEFAULT_MAX_FILE_BYTES`
 
@@ -26,11 +26,11 @@ No RequestContext is bound to this asyncio task.
 
 ## Alias `SessionFileError`
 
-Re-exported from [`parrot.interfaces.file.session.SessionFileError`](ref:parrot.interfaces.file.session).
+Re-exported from [`parrot.interfaces.file.session.SessionFileError`](API-Reference-parrot.interfaces.file.session).
 
 ## Alias `SessionFileStore`
 
-Re-exported from [`parrot.interfaces.file.session.SessionFileStore`](ref:parrot.interfaces.file.session).
+Re-exported from [`parrot.interfaces.file.session.SessionFileStore`](API-Reference-parrot.interfaces.file.session).
 
 ## Class `SessionFileToolkit`
 
@@ -97,4 +97,4 @@ Returns: `Dict[str, Any]`
 
 ## Alias `current_context`
 
-Re-exported from [`parrot.utils.helpers.current_context`](ref:parrot.utils.helpers).
+Re-exported from [`parrot.utils.helpers.current_context`](API-Reference-parrot.utils.helpers).

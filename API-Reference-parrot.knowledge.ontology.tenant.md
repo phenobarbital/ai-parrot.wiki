@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.tenant
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/tenant.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/ontology/tenant.py)
 
 Multi-tenant ontology resolution and caching.
 
@@ -14,35 +14,35 @@ async ``resolve_with_overlay()`` method.  The existing synchronous
 
 ## Alias `ConceptCatalogService`
 
-Re-exported from [`parrot.knowledge.ontology.concept_catalog.service.ConceptCatalogService`](ref:parrot.knowledge.ontology.concept_catalog.service).
+Re-exported from [`parrot.knowledge.ontology.concept_catalog.service.ConceptCatalogService`](API-Reference-parrot.knowledge.ontology.concept_catalog.service).
 
 ## Alias `ConceptRow`
 
-Re-exported from [`parrot.knowledge.ontology.concept_catalog.models.ConceptRow`](ref:parrot.knowledge.ontology.concept_catalog.models).
+Re-exported from [`parrot.knowledge.ontology.concept_catalog.models.ConceptRow`](API-Reference-parrot.knowledge.ontology.concept_catalog.models).
 
 ## Alias `EntityDef`
 
-Re-exported from [`parrot.knowledge.ontology.schema.EntityDef`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.EntityDef`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `OntologyDefinition`
 
-Re-exported from [`parrot.knowledge.ontology.schema.OntologyDefinition`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.OntologyDefinition`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `OntologyMerger`
 
-Re-exported from [`parrot.knowledge.ontology.merger.OntologyMerger`](ref:parrot.knowledge.ontology.merger).
+Re-exported from [`parrot.knowledge.ontology.merger.OntologyMerger`](API-Reference-parrot.knowledge.ontology.merger).
 
 ## Alias `SchemaOverlayRow`
 
-Re-exported from [`parrot.knowledge.ontology.schema_overlay.models.SchemaOverlayRow`](ref:parrot.knowledge.ontology.schema_overlay.models).
+Re-exported from [`parrot.knowledge.ontology.schema_overlay.models.SchemaOverlayRow`](API-Reference-parrot.knowledge.ontology.schema_overlay.models).
 
 ## Alias `SchemaOverlayService`
 
-Re-exported from [`parrot.knowledge.ontology.schema_overlay.service.SchemaOverlayService`](ref:parrot.knowledge.ontology.schema_overlay.service).
+Re-exported from [`parrot.knowledge.ontology.schema_overlay.service.SchemaOverlayService`](API-Reference-parrot.knowledge.ontology.schema_overlay.service).
 
 ## Alias `TenantContext`
 
-Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Class `TenantOntologyManager`
 
@@ -117,6 +117,6 @@ Returns: `TenantContext` — ``TenantContext`` with the fully composed ontology.
 
 ## Alias `TraversalPattern`
 
-Re-exported from [`parrot.knowledge.ontology.schema.TraversalPattern`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.TraversalPattern`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Attribute `logger`

@@ -1,12 +1,12 @@
 # parrot.human.node
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/human/node.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/human/node.py)
 
 HumanDecisionNode — a flow node that pauses for human decisions.
 
 ## Alias `ConsensusMode`
 
-Re-exported from [`parrot.human.models.ConsensusMode`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.ConsensusMode`](API-Reference-parrot.human.models).
 
 ## Class `HumanDecisionNode`
 
@@ -125,24 +125,24 @@ failure policy rather than silently receiving ``None``.
 
 ## Alias `HumanInteraction`
 
-Re-exported from [`parrot.human.models.HumanInteraction`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.HumanInteraction`](API-Reference-parrot.human.models).
 
 ## Alias `HumanInteractionManager`
 
-Re-exported from [`parrot.human.manager.HumanInteractionManager`](ref:parrot.human.manager).
+Re-exported from [`parrot.human.manager.HumanInteractionManager`](API-Reference-parrot.human.manager).
 
 ## Alias `InteractionResult`
 
-Re-exported from [`parrot.human.models.InteractionResult`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.InteractionResult`](API-Reference-parrot.human.models).
 
 ## Alias `InteractionStatus`
 
-Re-exported from [`parrot.human.models.InteractionStatus`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.InteractionStatus`](API-Reference-parrot.human.models).
 
 ## Alias `InteractionType`
 
-Re-exported from [`parrot.human.models.InteractionType`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.InteractionType`](API-Reference-parrot.human.models).
 
 ## Alias `Severity`
 
-Re-exported from [`parrot.human.models.Severity`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.Severity`](API-Reference-parrot.human.models).

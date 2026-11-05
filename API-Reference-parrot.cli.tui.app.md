@@ -1,6 +1,6 @@
 # parrot.cli.tui.app
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/cli/tui/app.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/cli/tui/app.py)
 
 Full-screen Textual workspace for ``parrot agent`` (spec §3 Module 11).
 
@@ -121,19 +121,19 @@ Narrow terminals (< 60 cols): collapse tool panels and mark the status bar compa
 
 ## Alias `Composer`
 
-Re-exported from [`parrot.cli.tui.widgets.Composer`](ref:parrot.cli.tui.widgets).
+Re-exported from [`parrot.cli.tui.widgets.Composer`](API-Reference-parrot.cli.tui.widgets).
 
 ## Alias `ConversationTurn`
 
-Re-exported from [`parrot.cli.commands.ConversationTurn`](ref:parrot.cli.commands).
+Re-exported from [`parrot.cli.commands.ConversationTurn`](API-Reference-parrot.cli.commands).
 
 ## Alias `DrawerLogHandler`
 
-Re-exported from [`parrot.cli.tui.adapter.DrawerLogHandler`](ref:parrot.cli.tui.adapter).
+Re-exported from [`parrot.cli.tui.adapter.DrawerLogHandler`](API-Reference-parrot.cli.tui.adapter).
 
 ## Alias `LogDrawer`
 
-Re-exported from [`parrot.cli.tui.widgets.LogDrawer`](ref:parrot.cli.tui.widgets).
+Re-exported from [`parrot.cli.tui.widgets.LogDrawer`](API-Reference-parrot.cli.tui.widgets).
 
 ## Attribute `NARROW_WIDTH`
 
@@ -141,44 +141,44 @@ Re-exported from [`parrot.cli.tui.widgets.LogDrawer`](ref:parrot.cli.tui.widgets
 
 ## Alias `REPLConfig`
 
-Re-exported from [`parrot.cli.repl.REPLConfig`](ref:parrot.cli.repl).
+Re-exported from [`parrot.cli.repl.REPLConfig`](API-Reference-parrot.cli.repl).
 
 ## Alias `SlashCommandDispatcher`
 
-Re-exported from [`parrot.cli.commands.SlashCommandDispatcher`](ref:parrot.cli.commands).
+Re-exported from [`parrot.cli.commands.SlashCommandDispatcher`](API-Reference-parrot.cli.commands).
 
 ## Alias `StatusBar`
 
-Re-exported from [`parrot.cli.tui.widgets.StatusBar`](ref:parrot.cli.tui.widgets).
+Re-exported from [`parrot.cli.tui.widgets.StatusBar`](API-Reference-parrot.cli.tui.widgets).
 
 ## Alias `TUICommandContext`
 
-Re-exported from [`parrot.cli.tui.adapter.TUICommandContext`](ref:parrot.cli.tui.adapter).
+Re-exported from [`parrot.cli.tui.adapter.TUICommandContext`](API-Reference-parrot.cli.tui.adapter).
 
 ## Alias `TUIRenderer`
 
-Re-exported from [`parrot.cli.tui.adapter.TUIRenderer`](ref:parrot.cli.tui.adapter).
+Re-exported from [`parrot.cli.tui.adapter.TUIRenderer`](API-Reference-parrot.cli.tui.adapter).
 
 ## Alias `ToolActivity`
 
-Re-exported from [`parrot.cli.tui.widgets.ToolActivity`](ref:parrot.cli.tui.widgets).
+Re-exported from [`parrot.cli.tui.widgets.ToolActivity`](API-Reference-parrot.cli.tui.widgets).
 
 ## Alias `TranscriptView`
 
-Re-exported from [`parrot.cli.tui.widgets.TranscriptView`](ref:parrot.cli.tui.widgets).
+Re-exported from [`parrot.cli.tui.widgets.TranscriptView`](API-Reference-parrot.cli.tui.widgets).
 
 ## Alias `TurnCancelled`
 
-Re-exported from [`parrot.cli.events.TurnCancelled`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.TurnCancelled`](API-Reference-parrot.cli.events).
 
 ## Alias `TurnCompleted`
 
-Re-exported from [`parrot.cli.events.TurnCompleted`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.TurnCompleted`](API-Reference-parrot.cli.events).
 
 ## Alias `TurnFailed`
 
-Re-exported from [`parrot.cli.events.TurnFailed`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.TurnFailed`](API-Reference-parrot.cli.events).
 
 ## Alias `TurnRunner`
 
-Re-exported from [`parrot.cli.session.TurnRunner`](ref:parrot.cli.session).
+Re-exported from [`parrot.cli.session.TurnRunner`](API-Reference-parrot.cli.session).

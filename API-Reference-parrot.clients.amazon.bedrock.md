@@ -1,6 +1,6 @@
 # parrot.clients.amazon.bedrock
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/bedrock.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/bedrock.py)
 
 Native AWS Bedrock Converse API client for AI-Parrot (FEAT-302, FEAT-315).
 
@@ -35,39 +35,39 @@ See ``sdd/specs/bedrock-client-llm.spec.md`` and
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.responses.AIMessage`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AIMessage`](API-Reference-parrot.models.responses).
 
 ## Alias `AIMessageFactory`
 
-Re-exported from [`parrot.models.responses.AIMessageFactory`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AIMessageFactory`](API-Reference-parrot.models.responses).
 
 ## Alias `AWS_CREDENTIALS`
 
-Re-exported from [`parrot.conf.AWS_CREDENTIALS`](ref:parrot.conf).
+Re-exported from [`parrot.conf.AWS_CREDENTIALS`](API-Reference-parrot.conf).
 
 ## Alias `AWS_NOVA_API_KEY`
 
-Re-exported from [`parrot.conf.AWS_NOVA_API_KEY`](ref:parrot.conf).
+Re-exported from [`parrot.conf.AWS_NOVA_API_KEY`](API-Reference-parrot.conf).
 
 ## Alias `AWS_REGION_NAME`
 
-Re-exported from [`parrot.conf.AWS_REGION_NAME`](ref:parrot.conf).
+Re-exported from [`parrot.conf.AWS_REGION_NAME`](API-Reference-parrot.conf).
 
 ## Alias `AbstractClient`
 
-Re-exported from [`parrot.clients.base.AbstractClient`](ref:parrot.clients.base).
+Re-exported from [`parrot.clients.base.AbstractClient`](API-Reference-parrot.clients.base).
 
 ## Alias `AmazonModel`
 
-Re-exported from [`parrot.clients.amazon.models.AmazonModel`](ref:parrot.clients.amazon.models).
+Re-exported from [`parrot.clients.amazon.models.AmazonModel`](API-Reference-parrot.clients.amazon.models).
 
 ## Alias `BEDROCK_AWS_REGION`
 
-Re-exported from [`parrot.conf.BEDROCK_AWS_REGION`](ref:parrot.conf).
+Re-exported from [`parrot.conf.BEDROCK_AWS_REGION`](API-Reference-parrot.conf).
 
 ## Alias `BedrockBudgetAdapter`
 
-Re-exported from [`parrot.clients.amazon.budget.BedrockBudgetAdapter`](ref:parrot.clients.amazon.budget).
+Re-exported from [`parrot.clients.amazon.budget.BedrockBudgetAdapter`](API-Reference-parrot.clients.amazon.budget).
 
 ## Class `BedrockConverseBase`
 
@@ -275,31 +275,31 @@ Attributes:
 
 ## Alias `BudgetAccountingError`
 
-Re-exported from [`parrot.core.exceptions.BudgetAccountingError`](ref:parrot.core.exceptions).
+Re-exported from [`parrot.core.exceptions.BudgetAccountingError`](API-Reference-parrot.core.exceptions).
 
 ## Alias `BudgetError`
 
-Re-exported from [`parrot.core.exceptions.BudgetError`](ref:parrot.core.exceptions).
+Re-exported from [`parrot.core.exceptions.BudgetError`](API-Reference-parrot.core.exceptions).
 
 ## Alias `BudgetExhausted`
 
-Re-exported from [`parrot.core.exceptions.BudgetExhausted`](ref:parrot.core.exceptions).
+Re-exported from [`parrot.core.exceptions.BudgetExhausted`](API-Reference-parrot.core.exceptions).
 
 ## Alias `CompletionUsage`
 
-Re-exported from [`parrot.models.basic.CompletionUsage`](ref:parrot.models.basic).
+Re-exported from [`parrot.models.basic.CompletionUsage`](API-Reference-parrot.models.basic).
 
 ## Alias `HistoryMessage`
 
-Re-exported from [`parrot.memory.render.HistoryMessage`](ref:parrot.memory.render).
+Re-exported from [`parrot.memory.render.HistoryMessage`](API-Reference-parrot.memory.render).
 
 ## Alias `InvokeError`
 
-Re-exported from [`parrot.exceptions.InvokeError`](ref:parrot.exceptions).
+Re-exported from [`parrot.exceptions.InvokeError`](API-Reference-parrot.exceptions).
 
 ## Alias `InvokeResult`
 
-Re-exported from [`parrot.models.responses.InvokeResult`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.InvokeResult`](API-Reference-parrot.models.responses).
 
 ## Attribute `NO_SAMPLING_MODEL_FAMILIES`
 
@@ -307,31 +307,31 @@ Type: `tuple[str, ...]`
 
 ## Alias `StructuredOutputConfig`
 
-Re-exported from [`parrot.models.outputs.StructuredOutputConfig`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.StructuredOutputConfig`](API-Reference-parrot.models.outputs).
 
 ## Alias `TOKEN_BUDGET_STATE_KEY`
 
-Re-exported from [`parrot.clients.budget_scope.TOKEN_BUDGET_STATE_KEY`](ref:parrot.clients.budget_scope).
+Re-exported from [`parrot.clients.budget_scope.TOKEN_BUDGET_STATE_KEY`](API-Reference-parrot.clients.budget_scope).
 
 ## Alias `ToolCall`
 
-Re-exported from [`parrot.models.basic.ToolCall`](ref:parrot.models.basic).
+Re-exported from [`parrot.models.basic.ToolCall`](API-Reference-parrot.models.basic).
 
 ## Alias `ToolFormat`
 
-Re-exported from [`parrot.tools.manager.ToolFormat`](ref:parrot.tools.manager).
+Re-exported from [`parrot.tools.manager.ToolFormat`](API-Reference-parrot.tools.manager).
 
 ## Alias `current_budget_scope`
 
-Re-exported from [`parrot.clients.budget_scope.current_budget_scope`](ref:parrot.clients.budget_scope).
+Re-exported from [`parrot.clients.budget_scope.current_budget_scope`](API-Reference-parrot.clients.budget_scope).
 
 ## Alias `current_session_id`
 
-Re-exported from [`parrot.observability.context.current_session_id`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_session_id`](API-Reference-parrot.observability.context).
 
 ## Alias `current_user_id`
 
-Re-exported from [`parrot.observability.context.current_user_id`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_user_id`](API-Reference-parrot.observability.context).
 
 ## Function `rejects_sampling_params`
 
@@ -347,4 +347,4 @@ Returns: `bool` — ``True`` when ``temperature``/``topP``/``topK`` must be omit
 
 ## Alias `translate_bedrock_model`
 
-Re-exported from [`parrot.clients.amazon.models.translate`](ref:parrot.clients.amazon.models).
+Re-exported from [`parrot.clients.amazon.models.translate`](API-Reference-parrot.clients.amazon.models).

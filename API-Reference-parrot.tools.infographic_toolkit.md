@@ -1,6 +1,6 @@
 # parrot.tools.infographic_toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/infographic_toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/infographic_toolkit.py)
 
 InfographicToolkit — Frozen multi-dataset HTML infographic artifacts (FEAT-197).
 
@@ -22,43 +22,43 @@ to opt back into HTML-only rendering.
 
 ## Alias `AbstractRecipeStore`
 
-Re-exported from [`parrot.outputs.a2ui.recipes.store.AbstractRecipeStore`](ref:parrot.outputs.a2ui.recipes.store).
+Re-exported from [`parrot.outputs.a2ui.recipes.store.AbstractRecipeStore`](API-Reference-parrot.outputs.a2ui.recipes.store).
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](ref:parrot.tools.toolkit).
+Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.tools.toolkit).
 
 ## Alias `Artifact`
 
-Re-exported from [`parrot.storage.models.Artifact`](ref:parrot.storage.models).
+Re-exported from [`parrot.storage.models.Artifact`](API-Reference-parrot.storage.models).
 
 ## Alias `ArtifactCreator`
 
-Re-exported from [`parrot.storage.models.ArtifactCreator`](ref:parrot.storage.models).
+Re-exported from [`parrot.storage.models.ArtifactCreator`](API-Reference-parrot.storage.models).
 
 ## Alias `ArtifactStore`
 
-Re-exported from [`parrot.storage.artifacts.ArtifactStore`](ref:parrot.storage.artifacts).
+Re-exported from [`parrot.storage.artifacts.ArtifactStore`](API-Reference-parrot.storage.artifacts).
 
 ## Alias `ArtifactType`
 
-Re-exported from [`parrot.storage.models.ArtifactType`](ref:parrot.storage.models).
+Re-exported from [`parrot.storage.models.ArtifactType`](API-Reference-parrot.storage.models).
 
 ## Alias `BlockSpec`
 
-Re-exported from [`parrot.models.infographic_templates.BlockSpec`](ref:parrot.models.infographic_templates).
+Re-exported from [`parrot.models.infographic_templates.BlockSpec`](API-Reference-parrot.models.infographic_templates).
 
 ## Alias `FreezeProvenanceError`
 
-Re-exported from [`parrot.tools.infographic_recipes.freeze.FreezeProvenanceError`](ref:parrot.tools.infographic_recipes.freeze).
+Re-exported from [`parrot.tools.infographic_recipes.freeze.FreezeProvenanceError`](API-Reference-parrot.tools.infographic_recipes.freeze).
 
 ## Alias `FreezeValidationError`
 
-Re-exported from [`parrot.tools.infographic_recipes.freeze.FreezeValidationError`](ref:parrot.tools.infographic_recipes.freeze).
+Re-exported from [`parrot.tools.infographic_recipes.freeze.FreezeValidationError`](API-Reference-parrot.tools.infographic_recipes.freeze).
 
 ## Alias `InfographicBlock`
 
-Re-exported from [`parrot.models.infographic.InfographicBlock`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.InfographicBlock`](API-Reference-parrot.models.infographic).
 
 ## Class `InfographicRenderResult`
 
@@ -81,11 +81,11 @@ Fields:
 
 ## Alias `InfographicResponse`
 
-Re-exported from [`parrot.models.infographic.InfographicResponse`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.InfographicResponse`](API-Reference-parrot.models.infographic).
 
 ## Alias `InfographicTemplate`
 
-Re-exported from [`parrot.models.infographic_templates.InfographicTemplate`](ref:parrot.models.infographic_templates).
+Re-exported from [`parrot.models.infographic_templates.InfographicTemplate`](API-Reference-parrot.models.infographic_templates).
 
 ## Class `InfographicToolkit`
 
@@ -469,11 +469,11 @@ Valid codes::
 
 ## Alias `JSBundle`
 
-Re-exported from [`parrot.models.infographic.JSBundle`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.JSBundle`](API-Reference-parrot.models.infographic).
 
 ## Alias `JinjaConfig`
 
-Re-exported from [`parrot.template.engine.JinjaConfig`](ref:parrot.template.engine).
+Re-exported from [`parrot.template.engine.JinjaConfig`](API-Reference-parrot.template.engine).
 
 ## Attribute `MAX_ENHANCE_ROWS`
 
@@ -481,56 +481,56 @@ Type: `int`
 
 ## Alias `OutputMode`
 
-Re-exported from [`parrot.models.outputs.OutputMode`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
 ## Alias `RecipeNotFoundError`
 
-Re-exported from [`parrot.outputs.a2ui.recipes.store.RecipeNotFoundError`](ref:parrot.outputs.a2ui.recipes.store).
+Re-exported from [`parrot.outputs.a2ui.recipes.store.RecipeNotFoundError`](API-Reference-parrot.outputs.a2ui.recipes.store).
 
 ## Alias `RecipeRunException`
 
-Re-exported from [`parrot.tools.infographic_recipes.runner.RecipeRunException`](ref:parrot.tools.infographic_recipes.runner).
+Re-exported from [`parrot.tools.infographic_recipes.runner.RecipeRunException`](API-Reference-parrot.tools.infographic_recipes.runner).
 
 ## Alias `RecipeRunner`
 
-Re-exported from [`parrot.tools.infographic_recipes.runner.RecipeRunner`](ref:parrot.tools.infographic_recipes.runner).
+Re-exported from [`parrot.tools.infographic_recipes.runner.RecipeRunner`](API-Reference-parrot.tools.infographic_recipes.runner).
 
 ## Alias `SectionDescriptor`
 
-Re-exported from [`parrot.tools.infographic_sections.SectionDescriptor`](ref:parrot.tools.infographic_sections).
+Re-exported from [`parrot.tools.infographic_sections.SectionDescriptor`](API-Reference-parrot.tools.infographic_sections).
 
 ## Alias `ServerParam`
 
-Re-exported from [`parrot.tools.server_params.ServerParam`](ref:parrot.tools.server_params).
+Re-exported from [`parrot.tools.server_params.ServerParam`](API-Reference-parrot.tools.server_params).
 
 ## Alias `TemplateEngine`
 
-Re-exported from [`parrot.template.engine.TemplateEngine`](ref:parrot.template.engine).
+Re-exported from [`parrot.template.engine.TemplateEngine`](API-Reference-parrot.template.engine).
 
 ## Alias `build_principal_context`
 
-Re-exported from [`parrot.auth.permission.build_principal_context`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.build_principal_context`](API-Reference-parrot.auth.permission).
 
 ## Alias `build_public_html_url`
 
-Re-exported from [`parrot.storage.artifact_signing.build_public_html_url`](ref:parrot.storage.artifact_signing).
+Re-exported from [`parrot.storage.artifact_signing.build_public_html_url`](API-Reference-parrot.storage.artifact_signing).
 
 ## Alias `freeze_session_envelope`
 
-Re-exported from [`parrot.tools.infographic_recipes.freeze.freeze_session_envelope`](ref:parrot.tools.infographic_recipes.freeze).
+Re-exported from [`parrot.tools.infographic_recipes.freeze.freeze_session_envelope`](API-Reference-parrot.tools.infographic_recipes.freeze).
 
 ## Alias `get_infographic_html_renderer`
 
-Re-exported from [`parrot.outputs.formats.get_infographic_html_renderer`](ref:parrot.outputs.formats).
+Re-exported from [`parrot.outputs.formats.get_infographic_html_renderer`](API-Reference-parrot.outputs.formats).
 
 ## Alias `infographic_registry`
 
-Re-exported from [`parrot.models.infographic_templates.infographic_registry`](ref:parrot.models.infographic_templates).
+Re-exported from [`parrot.models.infographic_templates.infographic_registry`](API-Reference-parrot.models.infographic_templates).
 
 ## Alias `theme_registry`
 
-Re-exported from [`parrot.models.infographic.theme_registry`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.theme_registry`](API-Reference-parrot.models.infographic).
 
 ## Alias `transformer_registry`
 
-Re-exported from [`parrot.outputs.a2ui.recipes.transformers.transformer_registry`](ref:parrot.outputs.a2ui.recipes.transformers).
+Re-exported from [`parrot.outputs.a2ui.recipes.transformers.transformer_registry`](API-Reference-parrot.outputs.a2ui.recipes.transformers).

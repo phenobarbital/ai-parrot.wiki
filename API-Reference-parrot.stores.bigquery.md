@@ -1,22 +1,22 @@
 # parrot.stores.bigquery
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-embeddings/src/parrot/stores/bigquery.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-embeddings/src/parrot/stores/bigquery.py)
 
 ## Alias `AbstractStore`
 
-Re-exported from [`parrot.stores.abstract.AbstractStore`](ref:parrot.stores.abstract).
+Re-exported from [`parrot.stores.abstract.AbstractStore`](API-Reference-parrot.stores.abstract).
 
 ## Alias `BIGQUERY_CREDENTIALS`
 
-Re-exported from [`parrot.conf.BIGQUERY_CREDENTIALS`](ref:parrot.conf).
+Re-exported from [`parrot.conf.BIGQUERY_CREDENTIALS`](API-Reference-parrot.conf).
 
 ## Alias `BIGQUERY_DATASET`
 
-Re-exported from [`parrot.conf.BIGQUERY_DATASET`](ref:parrot.conf).
+Re-exported from [`parrot.conf.BIGQUERY_DATASET`](API-Reference-parrot.conf).
 
 ## Alias `BIGQUERY_PROJECT_ID`
 
-Re-exported from [`parrot.conf.BIGQUERY_PROJECT_ID`](ref:parrot.conf).
+Re-exported from [`parrot.conf.BIGQUERY_PROJECT_ID`](API-Reference-parrot.conf).
 
 ## Class `BigQueryStore`
 
@@ -335,20 +335,20 @@ Disconnect from BigQuery (cleanup resources).
 
 ## Alias `DistanceStrategy`
 
-Re-exported from [`parrot.stores.models.DistanceStrategy`](ref:parrot.stores.models).
+Re-exported from [`parrot.stores.models.DistanceStrategy`](API-Reference-parrot.stores.models).
 
 ## Alias `Document`
 
-Re-exported from [`parrot.stores.models.Document`](ref:parrot.stores.models).
+Re-exported from [`parrot.stores.models.Document`](API-Reference-parrot.stores.models).
 
 ## Alias `DriverError`
 
-Re-exported from [`parrot.exceptions.DriverError`](ref:parrot.exceptions).
+Re-exported from [`parrot.exceptions.DriverError`](API-Reference-parrot.exceptions).
 
 ## Alias `LateChunkingProcessor`
 
-Re-exported from [`parrot.stores.utils.chunking.LateChunkingProcessor`](ref:parrot.stores.utils.chunking).
+Re-exported from [`parrot.stores.utils.chunking.LateChunkingProcessor`](API-Reference-parrot.stores.utils.chunking).
 
 ## Alias `SearchResult`
 
-Re-exported from [`parrot.stores.models.SearchResult`](ref:parrot.stores.models).
+Re-exported from [`parrot.stores.models.SearchResult`](API-Reference-parrot.stores.models).

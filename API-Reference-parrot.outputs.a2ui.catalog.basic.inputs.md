@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog.basic.inputs
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/basic/inputs.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/basic/inputs.py)
 
 A2UI v1.0 Basic Catalog — input/actionable primitives (TASK-2536).
 

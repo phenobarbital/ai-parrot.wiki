@@ -1,6 +1,6 @@
 # parrot.flows.thales.models.result
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/thales/models/result.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/thales/models/result.py)
 
 Result / manifest contracts for the "Thales" research flow (FEAT-425).
 
@@ -19,11 +19,11 @@ Fields:
 
 ## Alias `Bibliography`
 
-Re-exported from [`parrot.flows.thales.models.slides.Bibliography`](ref:parrot.flows.thales.models.slides).
+Re-exported from [`parrot.flows.thales.models.slides.Bibliography`](API-Reference-parrot.flows.thales.models.slides).
 
 ## Alias `ResearchDeck`
 
-Re-exported from [`parrot.flows.thales.models.deck.ResearchDeck`](ref:parrot.flows.thales.models.deck).
+Re-exported from [`parrot.flows.thales.models.deck.ResearchDeck`](API-Reference-parrot.flows.thales.models.deck).
 
 ## Class `ThalesResult`
 

@@ -1,6 +1,6 @@
 # parrot.handlers.studio.drafts._models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/drafts/_models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/drafts/_models.py)
 
 Request models of the draft pipeline.
 
@@ -35,4 +35,4 @@ Fields:
 
 ## Alias `StudioAgentBundle`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioAgentBundle`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioAgentBundle`](API-Reference-parrot.handlers.studio.storage.models).

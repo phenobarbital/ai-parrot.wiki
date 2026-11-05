@@ -1,10 +1,10 @@
 # parrot_tools.interfaces.workday.handlers.applicants
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/applicants.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/applicants.py)
 
 ## Alias `Applicant`
 
-Re-exported from [`parrot_tools.interfaces.workday.models.applicant.Applicant`](ref:parrot_tools.interfaces.workday.models.applicant).
+Re-exported from [`parrot_tools.interfaces.workday.models.applicant.Applicant`](API-Reference-parrot_tools.interfaces.workday.models.applicant).
 
 ## Class `ApplicantType`
 
@@ -30,52 +30,52 @@ Returns: `pd.DataFrame`
 
 ## Alias `WorkdayTypeBase`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.base.WorkdayTypeBase`](ref:parrot_tools.interfaces.workday.handlers.base).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.base.WorkdayTypeBase`](API-Reference-parrot_tools.interfaces.workday.handlers.base).
 
 ## Alias `parse_applicant_background_check_data`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.applicant_parsers.parse_applicant_background_check_data`](ref:parrot_tools.interfaces.workday.parsers.applicant_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.applicant_parsers.parse_applicant_background_check_data`](API-Reference-parrot_tools.interfaces.workday.parsers.applicant_parsers).
 
 ## Alias `parse_applicant_contact_data`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.applicant_parsers.parse_applicant_contact_data`](ref:parrot_tools.interfaces.workday.parsers.applicant_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.applicant_parsers.parse_applicant_contact_data`](API-Reference-parrot_tools.interfaces.workday.parsers.applicant_parsers).
 
 ## Alias `parse_applicant_document_data`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.applicant_parsers.parse_applicant_document_data`](ref:parrot_tools.interfaces.workday.parsers.applicant_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.applicant_parsers.parse_applicant_document_data`](API-Reference-parrot_tools.interfaces.workday.parsers.applicant_parsers).
 
 ## Alias `parse_applicant_education_data`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.applicant_parsers.parse_applicant_education_data`](ref:parrot_tools.interfaces.workday.parsers.applicant_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.applicant_parsers.parse_applicant_education_data`](API-Reference-parrot_tools.interfaces.workday.parsers.applicant_parsers).
 
 ## Alias `parse_applicant_experience_data`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.applicant_parsers.parse_applicant_experience_data`](ref:parrot_tools.interfaces.workday.parsers.applicant_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.applicant_parsers.parse_applicant_experience_data`](API-Reference-parrot_tools.interfaces.workday.parsers.applicant_parsers).
 
 ## Alias `parse_applicant_identification_data`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.applicant_parsers.parse_applicant_identification_data`](ref:parrot_tools.interfaces.workday.parsers.applicant_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.applicant_parsers.parse_applicant_identification_data`](API-Reference-parrot_tools.interfaces.workday.parsers.applicant_parsers).
 
 ## Alias `parse_applicant_organization_data`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.applicant_parsers.parse_applicant_organization_data`](ref:parrot_tools.interfaces.workday.parsers.applicant_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.applicant_parsers.parse_applicant_organization_data`](API-Reference-parrot_tools.interfaces.workday.parsers.applicant_parsers).
 
 ## Alias `parse_applicant_personal_data`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.applicant_parsers.parse_applicant_personal_data`](ref:parrot_tools.interfaces.workday.parsers.applicant_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.applicant_parsers.parse_applicant_personal_data`](API-Reference-parrot_tools.interfaces.workday.parsers.applicant_parsers).
 
 ## Alias `parse_applicant_recruitment_data`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.applicant_parsers.parse_applicant_recruitment_data`](ref:parrot_tools.interfaces.workday.parsers.applicant_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.applicant_parsers.parse_applicant_recruitment_data`](API-Reference-parrot_tools.interfaces.workday.parsers.applicant_parsers).
 
 ## Alias `parse_applicant_reference`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.applicant_parsers.parse_applicant_reference`](ref:parrot_tools.interfaces.workday.parsers.applicant_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.applicant_parsers.parse_applicant_reference`](API-Reference-parrot_tools.interfaces.workday.parsers.applicant_parsers).
 
 ## Alias `parse_applicant_skills_data`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.applicant_parsers.parse_applicant_skills_data`](ref:parrot_tools.interfaces.workday.parsers.applicant_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.applicant_parsers.parse_applicant_skills_data`](API-Reference-parrot_tools.interfaces.workday.parsers.applicant_parsers).
 
 ## Alias `safe_serialize`
 
-Re-exported from [`parrot_tools.interfaces.workday.utils.safe_serialize`](ref:parrot_tools.interfaces.workday.utils).
+Re-exported from [`parrot_tools.interfaces.workday.utils.safe_serialize`](API-Reference-parrot_tools.interfaces.workday.utils).

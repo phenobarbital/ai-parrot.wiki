@@ -1,6 +1,6 @@
 # parrot.core.events.lifecycle.events.agent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/core/events/lifecycle/events/agent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/core/events/lifecycle/events/agent.py)
 
 Agent lifecycle events.
 

@@ -1,6 +1,6 @@
 # parrot.registry.routing.store_router
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/registry/routing/store_router.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/registry/routing/store_router.py)
 
 StoreRouter core orchestrator (FEAT-111 Module 7).
 
@@ -17,19 +17,19 @@ Usage::
 
 ## Alias `AbstractStore`
 
-Re-exported from [`parrot.stores.abstract.AbstractStore`](ref:parrot.stores.abstract).
+Re-exported from [`parrot.stores.abstract.AbstractStore`](API-Reference-parrot.stores.abstract).
 
 ## Alias `DEFAULT_STORE_RULES`
 
-Re-exported from [`parrot.registry.routing.rules.DEFAULT_STORE_RULES`](ref:parrot.registry.routing.rules).
+Re-exported from [`parrot.registry.routing.rules.DEFAULT_STORE_RULES`](API-Reference-parrot.registry.routing.rules).
 
 ## Alias `DecisionCache`
 
-Re-exported from [`parrot.registry.routing.cache.DecisionCache`](ref:parrot.registry.routing.cache).
+Re-exported from [`parrot.registry.routing.cache.DecisionCache`](API-Reference-parrot.registry.routing.cache).
 
 ## Alias `MultiSearch`
 
-Re-exported from [`parrot.models.MultiSearch`](ref:parrot.models).
+Re-exported from [`parrot.models.MultiSearch`](API-Reference-parrot.models).
 
 ## Class `NoSuitableStoreError`
 
@@ -38,11 +38,11 @@ and no store scored above the confidence floor.
 
 ## Alias `OntologyPreAnnotator`
 
-Re-exported from [`parrot.registry.routing.ontology_signal.OntologyPreAnnotator`](ref:parrot.registry.routing.ontology_signal).
+Re-exported from [`parrot.registry.routing.ontology_signal.OntologyPreAnnotator`](API-Reference-parrot.registry.routing.ontology_signal).
 
 ## Alias `StoreFallbackPolicy`
 
-Re-exported from [`parrot.registry.routing.models.StoreFallbackPolicy`](ref:parrot.registry.routing.models).
+Re-exported from [`parrot.registry.routing.models.StoreFallbackPolicy`](API-Reference-parrot.registry.routing.models).
 
 ## Class `StoreRouter`
 
@@ -98,28 +98,28 @@ Returns: `list` — List of results (may be empty).  Deduplication is the caller
 
 ## Alias `StoreRouterConfig`
 
-Re-exported from [`parrot.registry.routing.models.StoreRouterConfig`](ref:parrot.registry.routing.models).
+Re-exported from [`parrot.registry.routing.models.StoreRouterConfig`](API-Reference-parrot.registry.routing.models).
 
 ## Alias `StoreRoutingDecision`
 
-Re-exported from [`parrot.registry.routing.models.StoreRoutingDecision`](ref:parrot.registry.routing.models).
+Re-exported from [`parrot.registry.routing.models.StoreRoutingDecision`](API-Reference-parrot.registry.routing.models).
 
 ## Alias `StoreScore`
 
-Re-exported from [`parrot.registry.routing.models.StoreScore`](ref:parrot.registry.routing.models).
+Re-exported from [`parrot.registry.routing.models.StoreScore`](API-Reference-parrot.registry.routing.models).
 
 ## Alias `StoreType`
 
-Re-exported from [`parrot.models.StoreType`](ref:parrot.models).
+Re-exported from [`parrot.models.StoreType`](API-Reference-parrot.models).
 
 ## Alias `apply_rules`
 
-Re-exported from [`parrot.registry.routing.rules.apply_rules`](ref:parrot.registry.routing.rules).
+Re-exported from [`parrot.registry.routing.rules.apply_rules`](API-Reference-parrot.registry.routing.rules).
 
 ## Alias `build_cache_key`
 
-Re-exported from [`parrot.registry.routing.cache.build_cache_key`](ref:parrot.registry.routing.cache).
+Re-exported from [`parrot.registry.routing.cache.build_cache_key`](API-Reference-parrot.registry.routing.cache).
 
 ## Alias `run_llm_ranking`
 
-Re-exported from [`parrot.registry.routing.llm_helper.run_llm_ranking`](ref:parrot.registry.routing.llm_helper).
+Re-exported from [`parrot.registry.routing.llm_helper.run_llm_ranking`](API-Reference-parrot.registry.routing.llm_helper).

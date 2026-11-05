@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.okf.frontmatter
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/pageindex/okf/frontmatter.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/okf/frontmatter.py)
 
 Backwards-compatible re-export shim for OKF frontmatter engine.
 
@@ -15,12 +15,12 @@ continue to work without modification.
 
 ## Alias `ConceptFrontmatter`
 
-Re-exported from [`parrot.knowledge.okf.frontmatter.ConceptFrontmatter`](ref:parrot.knowledge.okf.frontmatter).
+Re-exported from [`parrot.knowledge.okf.frontmatter.ConceptFrontmatter`](API-Reference-parrot.knowledge.okf.frontmatter).
 
 ## Alias `parse_frontmatter`
 
-Re-exported from [`parrot.knowledge.okf.frontmatter.parse_frontmatter`](ref:parrot.knowledge.okf.frontmatter).
+Re-exported from [`parrot.knowledge.okf.frontmatter.parse_frontmatter`](API-Reference-parrot.knowledge.okf.frontmatter).
 
 ## Alias `project_frontmatter`
 
-Re-exported from [`parrot.knowledge.okf.frontmatter.project_frontmatter`](ref:parrot.knowledge.okf.frontmatter).
+Re-exported from [`parrot.knowledge.okf.frontmatter.project_frontmatter`](API-Reference-parrot.knowledge.okf.frontmatter).

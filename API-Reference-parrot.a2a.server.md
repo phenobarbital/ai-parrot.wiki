@@ -1,6 +1,6 @@
 # parrot.a2a.server
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/a2a/server.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/a2a/server.py)
 
 A2A Server - Wraps an AI-Parrot Agent as an A2A-compliant HTTP service.
 
@@ -164,120 +164,120 @@ Returns: `Task`
 
 ## Alias `A2A_ERROR_CODES`
 
-Re-exported from [`parrot.a2a.models.A2A_ERROR_CODES`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.A2A_ERROR_CODES`](API-Reference-parrot.a2a.models).
 
 ## Alias `A2UICallContext`
 
-Re-exported from [`parrot.outputs.a2ui.runtime.models.A2UICallContext`](ref:parrot.outputs.a2ui.runtime.models).
+Re-exported from [`parrot.outputs.a2ui.runtime.models.A2UICallContext`](API-Reference-parrot.outputs.a2ui.runtime.models).
 
 ## Alias `A2UIRuntime`
 
-Re-exported from [`parrot.outputs.a2ui.runtime.dispatch.A2UIRuntime`](ref:parrot.outputs.a2ui.runtime.dispatch).
+Re-exported from [`parrot.outputs.a2ui.runtime.dispatch.A2UIRuntime`](API-Reference-parrot.outputs.a2ui.runtime.dispatch).
 
 ## Alias `A2UI_EXTENSION_URI`
 
-Re-exported from [`parrot.a2a.models.A2UI_EXTENSION_URI`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.A2UI_EXTENSION_URI`](API-Reference-parrot.a2a.models).
 
 ## Alias `A2UI_MEDIA_TYPE`
 
-Re-exported from [`parrot.a2a.models.A2UI_MEDIA_TYPE`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.A2UI_MEDIA_TYPE`](API-Reference-parrot.a2a.models).
 
 ## Alias `AbstractBot`
 
-Re-exported from [`parrot.bots.abstract.AbstractBot`](ref:parrot.bots.abstract).
+Re-exported from [`parrot.bots.abstract.AbstractBot`](API-Reference-parrot.bots.abstract).
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Alias `AgentCapabilities`
 
-Re-exported from [`parrot.a2a.models.AgentCapabilities`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.AgentCapabilities`](API-Reference-parrot.a2a.models).
 
 ## Alias `AgentCard`
 
-Re-exported from [`parrot.a2a.models.AgentCard`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.AgentCard`](API-Reference-parrot.a2a.models).
 
 ## Alias `AgentInterface`
 
-Re-exported from [`parrot.a2a.models.AgentInterface`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.AgentInterface`](API-Reference-parrot.a2a.models).
 
 ## Alias `AgentSkill`
 
-Re-exported from [`parrot.a2a.models.AgentSkill`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.AgentSkill`](API-Reference-parrot.a2a.models).
 
 ## Alias `Artifact`
 
-Re-exported from [`parrot.a2a.models.Artifact`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.Artifact`](API-Reference-parrot.a2a.models).
 
 ## Alias `ConversationMemorySurfaceStore`
 
-Re-exported from [`parrot.outputs.a2ui.runtime.adapters.ConversationMemorySurfaceStore`](ref:parrot.outputs.a2ui.runtime.adapters).
+Re-exported from [`parrot.outputs.a2ui.runtime.adapters.ConversationMemorySurfaceStore`](API-Reference-parrot.outputs.a2ui.runtime.adapters).
 
 ## Alias `DEFAULT_CATALOG_ID`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.base.DEFAULT_CATALOG_ID`](ref:parrot.outputs.a2ui.catalog.base).
+Re-exported from [`parrot.outputs.a2ui.catalog.base.DEFAULT_CATALOG_ID`](API-Reference-parrot.outputs.a2ui.catalog.base).
 
 ## Alias `Message`
 
-Re-exported from [`parrot.a2a.models.Message`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.Message`](API-Reference-parrot.a2a.models).
 
 ## Alias `OutputMode`
 
-Re-exported from [`parrot.models.outputs.OutputMode`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
 ## Alias `Part`
 
-Re-exported from [`parrot.a2a.models.Part`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.Part`](API-Reference-parrot.a2a.models).
 
 ## Alias `PushNotificationStore`
 
-Re-exported from [`parrot.a2a.push_notifications.PushNotificationStore`](ref:parrot.a2a.push_notifications).
+Re-exported from [`parrot.a2a.push_notifications.PushNotificationStore`](API-Reference-parrot.a2a.push_notifications).
 
 ## Alias `Role`
 
-Re-exported from [`parrot.a2a.models.Role`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.Role`](API-Reference-parrot.a2a.models).
 
 ## Alias `SendMessageConfiguration`
 
-Re-exported from [`parrot.a2a.models.SendMessageConfiguration`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.SendMessageConfiguration`](API-Reference-parrot.a2a.models).
 
 ## Alias `Task`
 
-Re-exported from [`parrot.a2a.models.Task`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.Task`](API-Reference-parrot.a2a.models).
 
 ## Alias `TaskPushNotificationConfig`
 
-Re-exported from [`parrot.a2a.models.TaskPushNotificationConfig`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.TaskPushNotificationConfig`](API-Reference-parrot.a2a.models).
 
 ## Alias `TaskState`
 
-Re-exported from [`parrot.a2a.models.TaskState`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.TaskState`](API-Reference-parrot.a2a.models).
 
 ## Alias `TaskStatus`
 
-Re-exported from [`parrot.a2a.models.TaskStatus`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.TaskStatus`](API-Reference-parrot.a2a.models).
 
 ## Alias `ToolManagerExecutor`
 
-Re-exported from [`parrot.outputs.a2ui.runtime.adapters.ToolManagerExecutor`](ref:parrot.outputs.a2ui.runtime.adapters).
+Re-exported from [`parrot.outputs.a2ui.runtime.adapters.ToolManagerExecutor`](API-Reference-parrot.outputs.a2ui.runtime.adapters).
 
 ## Alias `markdown_to_plain`
 
-Re-exported from [`parrot.outputs.formats.text.markdown_to_plain`](ref:parrot.outputs.formats.text).
+Re-exported from [`parrot.outputs.formats.text.markdown_to_plain`](API-Reference-parrot.outputs.formats.text).
 
 ## Alias `parse_task_state`
 
-Re-exported from [`parrot.a2a.models.parse_task_state`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.parse_task_state`](API-Reference-parrot.a2a.models).
 
 ## Alias `register_a2ui_extension`
 
-Re-exported from [`parrot.a2a.models.register_a2ui_extension`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.register_a2ui_extension`](API-Reference-parrot.a2a.models).
 
 ## Alias `serialize_role`
 
-Re-exported from [`parrot.a2a.models.serialize_role`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.serialize_role`](API-Reference-parrot.a2a.models).
 
 ## Alias `serialize_task_state`
 
-Re-exported from [`parrot.a2a.models.serialize_task_state`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.serialize_task_state`](API-Reference-parrot.a2a.models).

@@ -1,6 +1,6 @@
 # parrot.auth.oauth2.o365_devicecode_provider
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/auth/oauth2/o365_devicecode_provider.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/oauth2/o365_devicecode_provider.py)
 
 O365 device-code (headless) credential resolver — FEAT-266.
 
@@ -29,7 +29,7 @@ Resolution steps:
 
 ## Alias `CredentialResolver`
 
-Re-exported from [`parrot.auth.credentials.CredentialResolver`](ref:parrot.auth.credentials).
+Re-exported from [`parrot.auth.credentials.CredentialResolver`](API-Reference-parrot.auth.credentials).
 
 ## Class `O365DeviceCodeCredentialResolver`
 
@@ -101,10 +101,10 @@ Returns: `bool`
 
 ## Alias `Principal`
 
-Re-exported from [`parrot.auth.principal.Principal`](ref:parrot.auth.principal).
+Re-exported from [`parrot.auth.principal.Principal`](API-Reference-parrot.auth.principal).
 
 ## Attribute `logger`
 
 ## Alias `resolve_principal`
 
-Re-exported from [`parrot.auth.principal.resolve_principal`](ref:parrot.auth.principal).
+Re-exported from [`parrot.auth.principal.resolve_principal`](API-Reference-parrot.auth.principal).

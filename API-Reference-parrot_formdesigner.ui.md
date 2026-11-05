@@ -1,6 +1,6 @@
 # parrot_formdesigner.ui
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/ui/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/ui/__init__.py)
 
 parrot_formdesigner.ui — HTML pages + Telegram WebApp surface.
 
@@ -14,4 +14,4 @@ policy as api/).
 
 ## Alias `setup_form_ui`
 
-Re-exported from [`parrot_formdesigner.ui.routes.setup_form_ui`](ref:parrot_formdesigner.ui.routes).
+Re-exported from [`parrot_formdesigner.ui.routes.setup_form_ui`](API-Reference-parrot_formdesigner.ui.routes).

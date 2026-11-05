@@ -1,6 +1,6 @@
 # parrot_tools.pulumi.executor
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/pulumi/executor.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/pulumi/executor.py)
 
 Pulumi executor for running infrastructure deployment commands.
 
@@ -9,11 +9,11 @@ and helper methods for preview, apply, destroy, and status operations.
 
 ## Alias `BaseExecutor`
 
-Re-exported from [`parrot_tools.security.base_executor.BaseExecutor`](ref:parrot_tools.security.base_executor).
+Re-exported from [`parrot_tools.security.base_executor.BaseExecutor`](API-Reference-parrot_tools.security.base_executor).
 
 ## Alias `PulumiConfig`
 
-Re-exported from [`parrot_tools.pulumi.config.PulumiConfig`](ref:parrot_tools.pulumi.config).
+Re-exported from [`parrot_tools.pulumi.config.PulumiConfig`](API-Reference-parrot_tools.pulumi.config).
 
 ## Class `PulumiExecutor`
 
@@ -108,8 +108,8 @@ Returns: `tuple[list[str], str]` — Tuple of (stack_names, error_message).
 
 ## Alias `PulumiOperationResult`
 
-Re-exported from [`parrot_tools.pulumi.config.PulumiOperationResult`](ref:parrot_tools.pulumi.config).
+Re-exported from [`parrot_tools.pulumi.config.PulumiOperationResult`](API-Reference-parrot_tools.pulumi.config).
 
 ## Alias `PulumiResource`
 
-Re-exported from [`parrot_tools.pulumi.config.PulumiResource`](ref:parrot_tools.pulumi.config).
+Re-exported from [`parrot_tools.pulumi.config.PulumiResource`](API-Reference-parrot_tools.pulumi.config).

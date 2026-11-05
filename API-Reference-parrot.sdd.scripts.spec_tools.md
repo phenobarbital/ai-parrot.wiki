@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.spec_tools
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/sdd/scripts/spec_tools.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/scripts/spec_tools.py)
 
 Helpers behind /sdd-spec's design-research and intake sub-flows (FEAT-633 Q1 residual).
 
@@ -112,7 +112,7 @@ Returns: `int`
 
 ## Alias `existing_feature_id`
 
-Re-exported from [`parrot.sdd.scripts.reserve_ids.existing_feature_id`](ref:parrot.sdd.scripts.reserve_ids).
+Re-exported from [`parrot.sdd.scripts.reserve_ids.existing_feature_id`](API-Reference-parrot.sdd.scripts.reserve_ids).
 
 ## Function `main`
 

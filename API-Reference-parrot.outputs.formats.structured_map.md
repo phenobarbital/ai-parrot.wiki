@@ -1,6 +1,6 @@
 # parrot.outputs.formats.structured_map
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-visualizations/src/parrot/outputs/formats/structured_map.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-visualizations/src/parrot/outputs/formats/structured_map.py)
 
 FEAT-221: Structured Map Output Mode renderer.
 
@@ -28,27 +28,27 @@ Key design decisions (mirroring StructuredTableRenderer):
 
 ## Alias `BaseChart`
 
-Re-exported from [`parrot.outputs.formats.chart.BaseChart`](ref:parrot.outputs.formats.chart).
+Re-exported from [`parrot.outputs.formats.chart.BaseChart`](API-Reference-parrot.outputs.formats.chart).
 
 ## Alias `MapColumn`
 
-Re-exported from [`parrot.models.outputs.MapColumn`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.MapColumn`](API-Reference-parrot.models.outputs).
 
 ## Alias `MapLayer`
 
-Re-exported from [`parrot.models.outputs.MapLayer`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.MapLayer`](API-Reference-parrot.models.outputs).
 
 ## Alias `MapQuery`
 
-Re-exported from [`parrot.models.outputs.MapQuery`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.MapQuery`](API-Reference-parrot.models.outputs).
 
 ## Alias `MapViewport`
 
-Re-exported from [`parrot.models.outputs.MapViewport`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.MapViewport`](API-Reference-parrot.models.outputs).
 
 ## Alias `OutputMode`
 
-Re-exported from [`parrot.models.outputs.OutputMode`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
 ## Attribute `STRUCTURED_MAP_REFINE_PROMPT`
 
@@ -56,7 +56,7 @@ Re-exported from [`parrot.models.outputs.OutputMode`](ref:parrot.models.outputs)
 
 ## Alias `StructuredMapConfig`
 
-Re-exported from [`parrot.models.outputs.StructuredMapConfig`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.StructuredMapConfig`](API-Reference-parrot.models.outputs).
 
 ## Class `StructuredMapRenderer`
 
@@ -117,14 +117,14 @@ Returns: `tuple[Any, Any | None]` — Tuple[Any, Optional[Any]]:
 
 ## Alias `StructuredOutputBase`
 
-Re-exported from [`parrot.outputs.formats.structured_base.StructuredOutputBase`](ref:parrot.outputs.formats.structured_base).
+Re-exported from [`parrot.outputs.formats.structured_base.StructuredOutputBase`](API-Reference-parrot.outputs.formats.structured_base).
 
 ## Alias `base_column_types`
 
-Re-exported from [`parrot.outputs.formats.table_types.base_column_types`](ref:parrot.outputs.formats.table_types).
+Re-exported from [`parrot.outputs.formats.table_types.base_column_types`](API-Reference-parrot.outputs.formats.table_types).
 
 ## Attribute `logger`
 
 ## Alias `register_renderer`
 
-Re-exported from [`parrot.outputs.formats.register_renderer`](ref:parrot.outputs.formats).
+Re-exported from [`parrot.outputs.formats.register_renderer`](API-Reference-parrot.outputs.formats).

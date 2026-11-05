@@ -1,6 +1,6 @@
 # parrot.registry.routing.route_bank
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/registry/routing/route_bank.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/registry/routing/route_bank.py)
 
 ``routes.yaml`` phrase-bank loading and merging (FEAT-755).
 
@@ -45,7 +45,7 @@ Fields:
 
 ## Alias `TENANTS_DIRNAME`
 
-Re-exported from [`parrot.skills.tenancy.TENANTS_DIRNAME`](ref:parrot.skills.tenancy).
+Re-exported from [`parrot.skills.tenancy.TENANTS_DIRNAME`](API-Reference-parrot.skills.tenancy).
 
 ## Function `agent_routes_path`
 
@@ -102,7 +102,7 @@ Returns: `ResolvedRouteBanks` — The resolved global and per-tenant phrase bank
 
 ## Alias `secure_path`
 
-Re-exported from [`parrot.utils.paths.secure_path`](ref:parrot.utils.paths).
+Re-exported from [`parrot.utils.paths.secure_path`](API-Reference-parrot.utils.paths).
 
 ## Function `tenant_routes_path`
 
@@ -123,4 +123,4 @@ Raises:
 
 ## Alias `validate_tenant_id`
 
-Re-exported from [`parrot.skills.tenancy.validate_tenant_id`](ref:parrot.skills.tenancy).
+Re-exported from [`parrot.skills.tenancy.validate_tenant_id`](API-Reference-parrot.skills.tenancy).

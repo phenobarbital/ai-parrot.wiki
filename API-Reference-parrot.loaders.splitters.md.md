@@ -1,6 +1,6 @@
 # parrot.loaders.splitters.md
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/loaders/splitters/md.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/loaders/splitters/md.py)
 
 Rust-backed Markdown splitter (thin wrapper over semantic_text_splitter.MarkdownSplitter).
 
@@ -8,7 +8,7 @@ Respects fenced code blocks, headers, lists, and blockquotes natively.
 
 ## Alias `BaseTextSplitter`
 
-Re-exported from [`parrot.loaders.splitters.base.BaseTextSplitter`](ref:parrot.loaders.splitters.base).
+Re-exported from [`parrot.loaders.splitters.base.BaseTextSplitter`](API-Reference-parrot.loaders.splitters.base).
 
 ## Class `MarkdownTextSplitter`
 
@@ -53,6 +53,6 @@ Returns: `List[TextChunk]`
 
 ## Alias `TextChunk`
 
-Re-exported from [`parrot.loaders.splitters.base.TextChunk`](ref:parrot.loaders.splitters.base).
+Re-exported from [`parrot.loaders.splitters.base.TextChunk`](API-Reference-parrot.loaders.splitters.base).
 
 ## Attribute `logger`

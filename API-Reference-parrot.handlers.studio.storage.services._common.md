@@ -1,6 +1,6 @@
 # parrot.handlers.studio.storage.services._common
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/storage/services/_common.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/storage/services/_common.py)
 
 Shared foundation of the Studio services (spec §2.5/§2.5b): limits, allowlists, validators, gate, container.
 
@@ -10,7 +10,7 @@ Shared foundation of the Studio services (spec §2.5/§2.5b): limits, allowlists
 
 ## Alias `NormalizedTooling`
 
-Re-exported from [`parrot.tools.spec.NormalizedTooling`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.NormalizedTooling`](API-Reference-parrot.tools.spec).
 
 ## Class `StudioAgentAssetsQuota`
 
@@ -18,11 +18,11 @@ The agent's total asset bytes would exceed the quota (413 ``agent_assets_quota``
 
 ## Alias `StudioAgentDefinition`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioAgentDefinition`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioAgentDefinition`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioAgentService`
 
-Re-exported from [`parrot.handlers.studio.storage.services.agents.StudioAgentService`](ref:parrot.handlers.studio.storage.services.agents).
+Re-exported from [`parrot.handlers.studio.storage.services.agents.StudioAgentService`](API-Reference-parrot.handlers.studio.storage.services.agents).
 
 ## Class `StudioAssetFileTooLarge`
 
@@ -30,15 +30,15 @@ One asset over its per-kind cap (413 ``asset_too_large``).
 
 ## Alias `StudioAssetInput`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioAssetInput`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioAssetInput`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioAssetService`
 
-Re-exported from [`parrot.handlers.studio.storage.services.assets.StudioAssetService`](ref:parrot.handlers.studio.storage.services.assets).
+Re-exported from [`parrot.handlers.studio.storage.services.assets.StudioAssetService`](API-Reference-parrot.handlers.studio.storage.services.assets).
 
 ## Alias `StudioAssetTooLarge`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioAssetTooLarge`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioAssetTooLarge`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Class `StudioBinaryAssetRefused`
 
@@ -87,7 +87,7 @@ Returns: `bool`
 
 ## Alias `StudioDraftService`
 
-Re-exported from [`parrot.handlers.studio.storage.services.drafts.StudioDraftService`](ref:parrot.handlers.studio.storage.services.drafts).
+Re-exported from [`parrot.handlers.studio.storage.services.drafts.StudioDraftService`](API-Reference-parrot.handlers.studio.storage.services.drafts).
 
 ## Class `StudioLimits`
 
@@ -131,11 +131,11 @@ Returns: `int`
 
 ## Alias `StudioPartition`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioPartition`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioPartition`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioRepositories`
 
-Re-exported from [`parrot.handlers.studio.storage.repositories.StudioRepositories`](ref:parrot.handlers.studio.storage.repositories).
+Re-exported from [`parrot.handlers.studio.storage.repositories.StudioRepositories`](API-Reference-parrot.handlers.studio.storage.repositories).
 
 ## Class `StudioServices`
 
@@ -163,7 +163,7 @@ Fields:
 
 ## Alias `StudioSkillCatalogService`
 
-Re-exported from [`parrot.handlers.studio.storage.services.catalog.StudioSkillCatalogService`](ref:parrot.handlers.studio.storage.services.catalog).
+Re-exported from [`parrot.handlers.studio.storage.services.catalog.StudioSkillCatalogService`](API-Reference-parrot.handlers.studio.storage.services.catalog).
 
 ## Class `StudioToolingGate`
 
@@ -193,15 +193,15 @@ the tenant toolkit allow-list (only toolkits added or re-configured are); ``None
 
 ## Alias `StudioToolingRecord`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioToolingRecord`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioToolingRecord`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioToolingRefused`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioToolingRefused`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioToolingRefused`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioToolingService`
 
-Re-exported from [`parrot.handlers.studio.storage.services.tooling.StudioToolingService`](ref:parrot.handlers.studio.storage.services.tooling).
+Re-exported from [`parrot.handlers.studio.storage.services.tooling.StudioToolingService`](API-Reference-parrot.handlers.studio.storage.services.tooling).
 
 ## Class `StudioValidationError`
 
@@ -239,7 +239,7 @@ Returns: `StudioServices`
 
 ## Alias `normalize_tooling`
 
-Re-exported from [`parrot.tools.spec.normalize_tooling`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.normalize_tooling`](API-Reference-parrot.tools.spec).
 
 ## Function `normalized_tooling_for`
 

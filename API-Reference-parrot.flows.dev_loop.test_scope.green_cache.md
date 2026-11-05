@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.green_cache
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/green_cache.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/green_cache.py)
 
 Content-addressed green cache across merges within one feature (FEAT-699, spec §3 Module 4).
 
@@ -17,11 +17,11 @@ Type: `int`
 
 ## Alias `GreenCacheEntry`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.GreenCacheEntry`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.GreenCacheEntry`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Alias `ImportIndex`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.impact.ImportIndex`](ref:parrot.flows.dev_loop.test_scope.impact).
+Re-exported from [`parrot.flows.dev_loop.test_scope.impact.ImportIndex`](API-Reference-parrot.flows.dev_loop.test_scope.impact).
 
 ## Attribute `SELECTOR_VERSION`
 
@@ -29,23 +29,23 @@ Type: `str`
 
 ## Alias `ScopePlan`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.ScopePlan`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.ScopePlan`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Alias `ScopePolicy`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.policy.ScopePolicy`](ref:parrot.flows.dev_loop.test_scope.policy).
+Re-exported from [`parrot.flows.dev_loop.test_scope.policy.ScopePolicy`](API-Reference-parrot.flows.dev_loop.test_scope.policy).
 
 ## Alias `TestContract`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.TestContract`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.TestContract`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Alias `TestTarget`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.TestTarget`](ref:parrot.flows.dev_loop.test_scope.datatypes).
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.TestTarget`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Alias `build_plan`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.planner.build_plan`](ref:parrot.flows.dev_loop.test_scope.planner).
+Re-exported from [`parrot.flows.dev_loop.test_scope.planner.build_plan`](API-Reference-parrot.flows.dev_loop.test_scope.planner).
 
 ## Function `cache_namespace`
 
@@ -135,4 +135,4 @@ Returns: `str`
 
 ## Alias `worktree_git_dir`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.context.worktree_git_dir`](ref:parrot.flows.dev_loop.test_scope.context).
+Re-exported from [`parrot.flows.dev_loop.test_scope.context.worktree_git_dir`](API-Reference-parrot.flows.dev_loop.test_scope.context).

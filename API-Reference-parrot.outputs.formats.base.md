@@ -1,6 +1,6 @@
 # parrot.outputs.formats.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/outputs/formats/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/outputs/formats/base.py)
 
 ## Class `BaseRenderer`
 
@@ -65,7 +65,7 @@ Returns: `Tuple[Any, Optional[Any]]` — Tuple[Any, Optional[Any]]: (content, wr
 
 ## Alias `PythonPandasTool`
 
-Re-exported from [`parrot.tools.pythonpandas.PythonPandasTool`](ref:parrot.tools.pythonpandas).
+Re-exported from [`parrot.tools.pythonpandas.PythonPandasTool`](API-Reference-parrot.tools.pythonpandas).
 
 ## Class `RenderError`
 

@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.dispatchers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/__init__.py)
 
 Code-agent dispatchers — orchestration glue between AgentsFlow and each
 supported LLM coding backend (FEAT-129/270/375).
@@ -18,60 +18,60 @@ This ``__init__`` re-exports every public name that used to live on
 
 ## Alias `ClaudeCodeDispatcher`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers.claude.ClaudeCodeDispatcher`](ref:parrot.flows.dev_loop.dispatchers.claude).
+Re-exported from [`parrot.flows.dev_loop.dispatchers.claude.ClaudeCodeDispatcher`](API-Reference-parrot.flows.dev_loop.dispatchers.claude).
 
 ## Alias `CodexCodeDispatcher`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers.codex.CodexCodeDispatcher`](ref:parrot.flows.dev_loop.dispatchers.codex).
+Re-exported from [`parrot.flows.dev_loop.dispatchers.codex.CodexCodeDispatcher`](API-Reference-parrot.flows.dev_loop.dispatchers.codex).
 
 ## Alias `DevLoopCodeDispatcher`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.DevLoopCodeDispatcher`](ref:parrot.flows.dev_loop.dispatchers._shared).
+Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.DevLoopCodeDispatcher`](API-Reference-parrot.flows.dev_loop.dispatchers._shared).
 
 ## Alias `DispatchExecutionError`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.DispatchExecutionError`](ref:parrot.flows.dev_loop.dispatchers._shared).
+Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.DispatchExecutionError`](API-Reference-parrot.flows.dev_loop.dispatchers._shared).
 
 ## Alias `DispatchOutputValidationError`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.DispatchOutputValidationError`](ref:parrot.flows.dev_loop.dispatchers._shared).
+Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.DispatchOutputValidationError`](API-Reference-parrot.flows.dev_loop.dispatchers._shared).
 
 ## Alias `GeminiCodeDispatcher`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers.gemini.GeminiCodeDispatcher`](ref:parrot.flows.dev_loop.dispatchers.gemini).
+Re-exported from [`parrot.flows.dev_loop.dispatchers.gemini.GeminiCodeDispatcher`](API-Reference-parrot.flows.dev_loop.dispatchers.gemini).
 
 ## Alias `GoogleCodingDispatcher`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers.google_coding.GoogleCodingDispatcher`](ref:parrot.flows.dev_loop.dispatchers.google_coding).
+Re-exported from [`parrot.flows.dev_loop.dispatchers.google_coding.GoogleCodingDispatcher`](API-Reference-parrot.flows.dev_loop.dispatchers.google_coding).
 
 ## Alias `GoogleCompatCodeDispatcher`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers.google_compat.GoogleCompatCodeDispatcher`](ref:parrot.flows.dev_loop.dispatchers.google_compat).
+Re-exported from [`parrot.flows.dev_loop.dispatchers.google_compat.GoogleCompatCodeDispatcher`](API-Reference-parrot.flows.dev_loop.dispatchers.google_compat).
 
 ## Alias `GrokCodeDispatcher`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers.grok.GrokCodeDispatcher`](ref:parrot.flows.dev_loop.dispatchers.grok).
+Re-exported from [`parrot.flows.dev_loop.dispatchers.grok.GrokCodeDispatcher`](API-Reference-parrot.flows.dev_loop.dispatchers.grok).
 
 ## Alias `LLMCodeDispatcher`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers.llm.LLMCodeDispatcher`](ref:parrot.flows.dev_loop.dispatchers.llm).
+Re-exported from [`parrot.flows.dev_loop.dispatchers.llm.LLMCodeDispatcher`](API-Reference-parrot.flows.dev_loop.dispatchers.llm).
 
 ## Alias `MantleAdversarialReviewDispatcher`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers.mantle.MantleAdversarialReviewDispatcher`](ref:parrot.flows.dev_loop.dispatchers.mantle).
+Re-exported from [`parrot.flows.dev_loop.dispatchers.mantle.MantleAdversarialReviewDispatcher`](API-Reference-parrot.flows.dev_loop.dispatchers.mantle).
 
 ## Alias `MoonshotCodeDispatcher`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers.moonshot.MoonshotCodeDispatcher`](ref:parrot.flows.dev_loop.dispatchers.moonshot).
+Re-exported from [`parrot.flows.dev_loop.dispatchers.moonshot.MoonshotCodeDispatcher`](API-Reference-parrot.flows.dev_loop.dispatchers.moonshot).
 
 ## Alias `NovaAdversarialReviewDispatcher`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers.nova.NovaAdversarialReviewDispatcher`](ref:parrot.flows.dev_loop.dispatchers.nova).
+Re-exported from [`parrot.flows.dev_loop.dispatchers.nova.NovaAdversarialReviewDispatcher`](API-Reference-parrot.flows.dev_loop.dispatchers.nova).
 
 ## Alias `NovaCodeDispatcher`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers.nova.NovaCodeDispatcher`](ref:parrot.flows.dev_loop.dispatchers.nova).
+Re-exported from [`parrot.flows.dev_loop.dispatchers.nova.NovaCodeDispatcher`](API-Reference-parrot.flows.dev_loop.dispatchers.nova).
 
 ## Alias `ZaiCodeDispatcher`
 
-Re-exported from [`parrot.flows.dev_loop.dispatchers.zai.ZaiCodeDispatcher`](ref:parrot.flows.dev_loop.dispatchers.zai).
+Re-exported from [`parrot.flows.dev_loop.dispatchers.zai.ZaiCodeDispatcher`](API-Reference-parrot.flows.dev_loop.dispatchers.zai).

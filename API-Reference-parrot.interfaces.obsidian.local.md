@@ -1,6 +1,6 @@
 # parrot.interfaces.obsidian.local
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interfaces/obsidian/local.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/obsidian/local.py)
 
 Direct-filesystem Obsidian vault backend.
 
@@ -11,7 +11,7 @@ resolved path must stay under the vault root (same discipline as
 
 ## Alias `CANVAS_SUFFIX`
 
-Re-exported from [`parrot.interfaces.obsidian.models.CANVAS_SUFFIX`](ref:parrot.interfaces.obsidian.models).
+Re-exported from [`parrot.interfaces.obsidian.models.CANVAS_SUFFIX`](API-Reference-parrot.interfaces.obsidian.models).
 
 ## Class `LocalVaultBackend`
 
@@ -104,16 +104,16 @@ Returns: `list[VaultSearchHit]`
 
 ## Alias `NOTE_SUFFIX`
 
-Re-exported from [`parrot.interfaces.obsidian.models.NOTE_SUFFIX`](ref:parrot.interfaces.obsidian.models).
+Re-exported from [`parrot.interfaces.obsidian.models.NOTE_SUFFIX`](API-Reference-parrot.interfaces.obsidian.models).
 
 ## Alias `ObsidianVaultInterface`
 
-Re-exported from [`parrot.interfaces.obsidian.abstract.ObsidianVaultInterface`](ref:parrot.interfaces.obsidian.abstract).
+Re-exported from [`parrot.interfaces.obsidian.abstract.ObsidianVaultInterface`](API-Reference-parrot.interfaces.obsidian.abstract).
 
 ## Alias `VaultFileInfo`
 
-Re-exported from [`parrot.interfaces.obsidian.models.VaultFileInfo`](ref:parrot.interfaces.obsidian.models).
+Re-exported from [`parrot.interfaces.obsidian.models.VaultFileInfo`](API-Reference-parrot.interfaces.obsidian.models).
 
 ## Alias `VaultSearchHit`
 
-Re-exported from [`parrot.interfaces.obsidian.models.VaultSearchHit`](ref:parrot.interfaces.obsidian.models).
+Re-exported from [`parrot.interfaces.obsidian.models.VaultSearchHit`](API-Reference-parrot.interfaces.obsidian.models).

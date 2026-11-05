@@ -1,6 +1,6 @@
 # parrot.stores.arango
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-embeddings/src/parrot/stores/arango.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-embeddings/src/parrot/stores/arango.py)
 
 ArangoDBStore: Vector Store implementation for ArangoDB.
 
@@ -15,7 +15,7 @@ Provides comprehensive vector storage with graph support, including:
 
 ## Alias `AbstractStore`
 
-Re-exported from [`parrot.stores.abstract.AbstractStore`](ref:parrot.stores.abstract).
+Re-exported from [`parrot.stores.abstract.AbstractStore`](API-Reference-parrot.stores.abstract).
 
 ## Class `ArangoDBStore`
 
@@ -384,20 +384,20 @@ Returns: `bool` — True if successful
 
 ## Alias `DistanceStrategy`
 
-Re-exported from [`parrot.stores.models.DistanceStrategy`](ref:parrot.stores.models).
+Re-exported from [`parrot.stores.models.DistanceStrategy`](API-Reference-parrot.stores.models).
 
 ## Alias `Document`
 
-Re-exported from [`parrot.stores.models.Document`](ref:parrot.stores.models).
+Re-exported from [`parrot.stores.models.Document`](API-Reference-parrot.stores.models).
 
 ## Alias `EMBEDDING_DEFAULT_MODEL`
 
-Re-exported from [`parrot.conf.EMBEDDING_DEFAULT_MODEL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.EMBEDDING_DEFAULT_MODEL`](API-Reference-parrot.conf).
 
 ## Alias `SearchResult`
 
-Re-exported from [`parrot.stores.models.SearchResult`](ref:parrot.stores.models).
+Re-exported from [`parrot.stores.models.SearchResult`](API-Reference-parrot.stores.models).
 
 ## Alias `lazy_import`
 
-Re-exported from [`parrot._imports.lazy_import`](ref:parrot._imports).
+Re-exported from [`parrot._imports.lazy_import`](API-Reference-parrot._imports).

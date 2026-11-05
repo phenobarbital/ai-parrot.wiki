@@ -1,6 +1,6 @@
 # parrot.knowledge.retrieval.eval.metrics
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/retrieval/eval/metrics.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/retrieval/eval/metrics.py)
 
 Reference-based metrics for the evaluation harness (spec §7).
 
@@ -38,7 +38,7 @@ Fields:
 
 ## Alias `QueryClass`
 
-Re-exported from [`parrot.knowledge.retrieval.classifier.QueryClass`](ref:parrot.knowledge.retrieval.classifier).
+Re-exported from [`parrot.knowledge.retrieval.classifier.QueryClass`](API-Reference-parrot.knowledge.retrieval.classifier).
 
 ## Function `check_regression`
 

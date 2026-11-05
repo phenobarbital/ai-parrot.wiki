@@ -1,6 +1,6 @@
 # parrot.interfaces.images.plugins.exif
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interfaces/images/plugins/exif.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/images/plugins/exif.py)
 
 ## Class `EXIFPlugin`
 
@@ -114,7 +114,7 @@ Returns: `dict`
 
 ## Alias `ImagePlugin`
 
-Re-exported from [`parrot.interfaces.images.plugins.abstract.ImagePlugin`](ref:parrot.interfaces.images.plugins.abstract).
+Re-exported from [`parrot.interfaces.images.plugins.abstract.ImagePlugin`](API-Reference-parrot.interfaces.images.plugins.abstract).
 
 ## Function `get_xmp_modify_date`
 

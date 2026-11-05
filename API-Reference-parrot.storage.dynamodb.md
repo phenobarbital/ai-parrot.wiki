@@ -1,6 +1,6 @@
 # parrot.storage.dynamodb
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/storage/dynamodb.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/storage/dynamodb.py)
 
 Backward-compatible re-export shim for ConversationDynamoDB.
 
@@ -11,4 +11,4 @@ FEAT-116: dynamodb-fallback-redis — Module 3 (re-export shim).
 
 ## Alias `ConversationDynamoDB`
 
-Re-exported from [`parrot.storage.backends.dynamodb.ConversationDynamoDB`](ref:parrot.storage.backends.dynamodb).
+Re-exported from [`parrot.storage.backends.dynamodb.ConversationDynamoDB`](API-Reference-parrot.storage.backends.dynamodb).

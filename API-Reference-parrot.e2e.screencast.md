@@ -1,6 +1,6 @@
 # parrot.e2e.screencast
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/e2e/screencast.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/e2e/screencast.py)
 
 In-connection operational screencast recorder for E2E exploration (FEAT-762 M1).
 
@@ -42,7 +42,7 @@ Returns: `bool` — True when capture is running, False when nothing triggered i
 
 ## Alias `E2EScreencastError`
 
-Re-exported from [`parrot.e2e.errors.E2EScreencastError`](ref:parrot.e2e.errors).
+Re-exported from [`parrot.e2e.errors.E2EScreencastError`](API-Reference-parrot.e2e.errors).
 
 ## Attribute `SCREENCAST_FILENAME`
 

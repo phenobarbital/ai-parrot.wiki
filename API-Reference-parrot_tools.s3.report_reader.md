@@ -1,6 +1,6 @@
 # parrot_tools.s3.report_reader
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/s3/report_reader.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/s3/report_reader.py)
 
 S3ReportReaderToolkit — LLM-facing agnostic S3 report reader.
 
@@ -15,11 +15,11 @@ Module implements Spec §3 Module 1 (FEAT-184).
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot_tools.toolkit.AbstractToolkit`](ref:parrot_tools.toolkit).
+Re-exported from `parrot_tools.toolkit.AbstractToolkit`.
 
 ## Alias `GenericReportComparator`
 
-Re-exported from [`parrot_tools.s3.comparator.GenericReportComparator`](ref:parrot_tools.s3.comparator).
+Re-exported from [`parrot_tools.s3.comparator.GenericReportComparator`](API-Reference-parrot_tools.s3.comparator).
 
 ## Class `S3ReportReaderToolkit`
 
@@ -204,4 +204,4 @@ Returns: `dict` — Dict with ``scanners``, ``frameworks``, and ``report_kinds``
 
 ## Alias `get_report_parser`
 
-Re-exported from [`parrot_tools.security.parsers.get_report_parser`](ref:parrot_tools.security.parsers).
+Re-exported from [`parrot_tools.security.parsers.get_report_parser`](API-Reference-parrot_tools.security.parsers).

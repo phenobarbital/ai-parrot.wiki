@@ -1,6 +1,6 @@
 # parrot.handlers.openai_compat
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/openai_compat.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/openai_compat.py)
 
 OpenAI-compatible streaming chat-completions endpoint (FEAT-247).
 
@@ -45,11 +45,11 @@ groups.
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.responses.AIMessage`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AIMessage`](API-Reference-parrot.models.responses).
 
 ## Alias `AbstractBot`
 
-Re-exported from [`parrot.bots.base.AbstractBot`](ref:parrot.bots.base).
+Re-exported from [`parrot.bots.base.AbstractBot`](API-Reference-parrot.bots.base).
 
 ## Class `ChatCompletionRequest`
 
@@ -80,7 +80,7 @@ Fields:
 
 ## Alias `FULLMODE_SESSIONS_KEY`
 
-Re-exported from [`parrot.handlers.avatar_fullmode.FULLMODE_SESSIONS_KEY`](ref:parrot.handlers.avatar_fullmode).
+Re-exported from [`parrot.handlers.avatar_fullmode.FULLMODE_SESSIONS_KEY`](API-Reference-parrot.handlers.avatar_fullmode).
 
 ## Attribute `OPENAI_COMPAT_BEARER_TOKEN_ENV`
 

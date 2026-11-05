@@ -1,6 +1,6 @@
 # parrot.auth.dataset_guard
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/auth/dataset_guard.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/dataset_guard.py)
 
 PBAC enforcement helper for DatasetManager.
 
@@ -160,8 +160,8 @@ Returns: `bool` — ``True`` when the policy allows this user to read the datase
 
 ## Alias `PermissionContext`
 
-Re-exported from [`parrot.auth.permission.PermissionContext`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.PermissionContext`](API-Reference-parrot.auth.permission).
 
 ## Alias `to_eval_context`
 
-Re-exported from [`parrot.auth.permission.to_eval_context`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.to_eval_context`](API-Reference-parrot.auth.permission).

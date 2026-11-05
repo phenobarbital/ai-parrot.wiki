@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.workday.rest
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/rest.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/rest.py)
 
 Workday REST API client (``/ccx/api``).
 
@@ -42,7 +42,7 @@ needs its ``close()`` registered on application shutdown (``app.on_cleanup``)
 
 ## Alias `WorkdayConfig`
 
-Re-exported from [`parrot_tools.interfaces.workday.config.WorkdayConfig`](ref:parrot_tools.interfaces.workday.config).
+Re-exported from [`parrot_tools.interfaces.workday.config.WorkdayConfig`](API-Reference-parrot_tools.interfaces.workday.config).
 
 ## Class `WorkdayRestClient`
 

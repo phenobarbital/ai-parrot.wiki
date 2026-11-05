@@ -1,12 +1,12 @@
 # parrot.bots.mixins.metric_routing
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/mixins/metric_routing.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/mixins/metric_routing.py)
 
 Metric default-shape slot of the output-mode chain (FEAT-756 M8).
 
 ## Alias `MetricRegistry`
 
-Re-exported from [`parrot.metrics.registry.MetricRegistry`](ref:parrot.metrics.registry).
+Re-exported from [`parrot.metrics.registry.MetricRegistry`](API-Reference-parrot.metrics.registry).
 
 ## Class `MetricRoutingMixin`
 
@@ -38,24 +38,24 @@ Attach (or replace) the registry after construction.
 
 ## Alias `OutputMode`
 
-Re-exported from [`parrot.models.outputs.OutputMode`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
 ## Alias `OutputShape`
 
-Re-exported from [`parrot.registry.routing.route_labels.OutputShape`](ref:parrot.registry.routing.route_labels).
+Re-exported from [`parrot.registry.routing.route_labels.OutputShape`](API-Reference-parrot.registry.routing.route_labels).
 
 ## Alias `bind_metric_match`
 
-Re-exported from [`parrot.metrics.context.bind_metric_match`](ref:parrot.metrics.context).
+Re-exported from [`parrot.metrics.context.bind_metric_match`](API-Reference-parrot.metrics.context).
 
 ## Alias `is_inline_component`
 
-Re-exported from [`parrot.registry.routing.route_labels.is_inline_component`](ref:parrot.registry.routing.route_labels).
+Re-exported from [`parrot.registry.routing.route_labels.is_inline_component`](API-Reference-parrot.registry.routing.route_labels).
 
 ## Alias `resolve_metric_tenant`
 
-Re-exported from [`parrot.metrics.context.resolve_metric_tenant`](ref:parrot.metrics.context).
+Re-exported from [`parrot.metrics.context.resolve_metric_tenant`](API-Reference-parrot.metrics.context).
 
 ## Alias `set_output_shape`
 
-Re-exported from [`parrot.registry.routing.route_labels.set_output_shape`](ref:parrot.registry.routing.route_labels).
+Re-exported from [`parrot.registry.routing.route_labels.set_output_shape`](API-Reference-parrot.registry.routing.route_labels).

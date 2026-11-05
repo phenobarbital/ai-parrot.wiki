@@ -1,12 +1,12 @@
 # parrot.squawk.client.received_ledger
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-squawk/src/parrot/squawk/client/received_ledger.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-squawk/src/parrot/squawk/client/received_ledger.py)
 
 Client-side received ledger (D13 level 2): what came back, from whom, under which contract, and what the LLM did with it.
 
 ## Alias `CallCost`
 
-Re-exported from [`parrot.interagent.CallCost`](ref:parrot.interagent).
+Re-exported from [`parrot.interagent.CallCost`](API-Reference-parrot.interagent).
 
 ## Class `ReceivedLedger`
 

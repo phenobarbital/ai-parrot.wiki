@@ -1,6 +1,6 @@
 # parrot.services.comm_center.render
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/services/comm_center/render.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/services/comm_center/render.py)
 
 Render + validation core — the CommCenter "partial-render gateway".
 
@@ -31,19 +31,19 @@ Three verified traps live in :func:`build_wire_payload` (spec §6):
 
 ## Alias `DATE_RESOLVERS`
 
-Re-exported from [`parrot.outputs.a2ui.recipes.params.DATE_RESOLVERS`](ref:parrot.outputs.a2ui.recipes.params).
+Re-exported from [`parrot.outputs.a2ui.recipes.params.DATE_RESOLVERS`](API-Reference-parrot.outputs.a2ui.recipes.params).
 
 ## Alias `PreparedBatch`
 
-Re-exported from [`parrot.services.comm_center.models.PreparedBatch`](ref:parrot.services.comm_center.models).
+Re-exported from [`parrot.services.comm_center.models.PreparedBatch`](API-Reference-parrot.services.comm_center.models).
 
 ## Alias `PreparedMessage`
 
-Re-exported from [`parrot.services.comm_center.models.PreparedMessage`](ref:parrot.services.comm_center.models).
+Re-exported from [`parrot.services.comm_center.models.PreparedMessage`](API-Reference-parrot.services.comm_center.models).
 
 ## Alias `RecipientIn`
 
-Re-exported from [`parrot.services.comm_center.models.RecipientIn`](ref:parrot.services.comm_center.models).
+Re-exported from [`parrot.services.comm_center.models.RecipientIn`](API-Reference-parrot.services.comm_center.models).
 
 ## Class `RenderError`
 
@@ -54,7 +54,7 @@ a single recipient is processed.
 
 ## Alias `SkippedRow`
 
-Re-exported from [`parrot.services.comm_center.models.SkippedRow`](ref:parrot.services.comm_center.models).
+Re-exported from [`parrot.services.comm_center.models.SkippedRow`](API-Reference-parrot.services.comm_center.models).
 
 ## Function `build_preview`
 
@@ -164,7 +164,7 @@ Raises:
 
 ## Alias `resolve_date`
 
-Re-exported from [`parrot.outputs.a2ui.recipes.params.resolve_date`](ref:parrot.outputs.a2ui.recipes.params).
+Re-exported from [`parrot.outputs.a2ui.recipes.params.resolve_date`](API-Reference-parrot.outputs.a2ui.recipes.params).
 
 ## Function `resolve_functions`
 

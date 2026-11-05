@@ -1,6 +1,6 @@
 # parrot.interfaces.rss_content
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interfaces/rss_content.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/rss_content.py)
 
 RSSContentInterface - RSS parsing with content extraction from linked pages.
 
@@ -33,8 +33,8 @@ Returns: `Any`
 
 ## Alias `RSSInterface`
 
-Re-exported from [`parrot.interfaces.rss.RSSInterface`](ref:parrot.interfaces.rss).
+Re-exported from [`parrot.interfaces.rss.RSSInterface`](API-Reference-parrot.interfaces.rss).
 
 ## Alias `cPrint`
 
-Re-exported from [`parrot.utils.cPrint`](ref:parrot.utils).
+Re-exported from [`parrot.utils.cPrint`](API-Reference-parrot.utils).

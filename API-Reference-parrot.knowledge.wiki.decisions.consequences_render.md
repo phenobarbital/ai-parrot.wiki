@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.decisions.consequences_render
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/consequences_render.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/consequences_render.py)
 
 Deterministic Markdown for the generated spec sections (FEAT-784 Module 7).
 
@@ -19,21 +19,21 @@ Attributes:
 
 ## Alias `ConsequenceReport`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.consequences.ConsequenceReport`](ref:parrot.knowledge.wiki.decisions.consequences).
+Re-exported from [`parrot.knowledge.wiki.decisions.consequences.ConsequenceReport`](API-Reference-parrot.knowledge.wiki.decisions.consequences).
 
 ## Alias `ConsequenceService`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.consequences.ConsequenceService`](ref:parrot.knowledge.wiki.decisions.consequences).
+Re-exported from [`parrot.knowledge.wiki.decisions.consequences.ConsequenceService`](API-Reference-parrot.knowledge.wiki.decisions.consequences).
 
 ## Attribute `GOVERNING_HEADING`
 
 ## Alias `GoverningDossier`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.consequences.GoverningDossier`](ref:parrot.knowledge.wiki.decisions.consequences).
+Re-exported from [`parrot.knowledge.wiki.decisions.consequences.GoverningDossier`](API-Reference-parrot.knowledge.wiki.decisions.consequences).
 
 ## Alias `GoverningEntry`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.consequences.GoverningEntry`](ref:parrot.knowledge.wiki.decisions.consequences).
+Re-exported from [`parrot.knowledge.wiki.decisions.consequences.GoverningEntry`](API-Reference-parrot.knowledge.wiki.decisions.consequences).
 
 ## Attribute `NOT_CONFIGURED_LINE`
 
@@ -52,7 +52,7 @@ Returns: `CheckResult`
 
 ## Alias `estimate_tokens`
 
-Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Function `render_consequences`
 

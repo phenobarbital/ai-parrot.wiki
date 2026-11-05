@@ -1,18 +1,18 @@
 # parrot_pipelines.handlers.planogram_compliance
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/handlers/planogram_compliance.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/handlers/planogram_compliance.py)
 
 HTTP handler for planogram compliance analysis with async job support.
 
 ## Alias `EndcapGeometry`
 
-Re-exported from [`parrot_pipelines.models.EndcapGeometry`](ref:parrot_pipelines.models).
+Re-exported from [`parrot_pipelines.models.EndcapGeometry`](API-Reference-parrot_pipelines.models).
 
 ## Attribute `MAX_UPLOAD_SIZE`
 
 ## Alias `PlanogramCompliance`
 
-Re-exported from [`parrot_pipelines.planogram.plan.PlanogramCompliance`](ref:parrot_pipelines.planogram.plan).
+Re-exported from [`parrot_pipelines.planogram.plan.PlanogramCompliance`](API-Reference-parrot_pipelines.planogram.plan).
 
 ## Class `PlanogramComplianceHandler`
 
@@ -58,4 +58,4 @@ Returns: `web.Response`
 
 ## Alias `PlanogramConfig`
 
-Re-exported from [`parrot_pipelines.models.PlanogramConfig`](ref:parrot_pipelines.models).
+Re-exported from [`parrot_pipelines.models.PlanogramConfig`](API-Reference-parrot_pipelines.models).

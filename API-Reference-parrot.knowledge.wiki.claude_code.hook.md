@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.claude_code.hook
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/claude_code/hook.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/claude_code/hook.py)
 
 PreToolUse hook runtime for the Claude Code wiki integration.
 
@@ -24,21 +24,21 @@ Design constraints:
 
 ## Alias `CODE_SUFFIXES`
 
-Re-exported from [`parrot.knowledge.wiki.file_suffixes.CODE_SUFFIXES`](ref:parrot.knowledge.wiki.file_suffixes).
+Re-exported from [`parrot.knowledge.wiki.file_suffixes.CODE_SUFFIXES`](API-Reference-parrot.knowledge.wiki.file_suffixes).
 
 ## Alias `DOC_SUFFIXES`
 
-Re-exported from [`parrot.knowledge.wiki.file_suffixes.DOC_SUFFIXES`](ref:parrot.knowledge.wiki.file_suffixes).
+Re-exported from [`parrot.knowledge.wiki.file_suffixes.DOC_SUFFIXES`](API-Reference-parrot.knowledge.wiki.file_suffixes).
 
 ## Alias `NUDGE_TEXT`
 
-Re-exported from [`parrot.knowledge.wiki.claude_code.assets.NUDGE_TEXT`](ref:parrot.knowledge.wiki.claude_code.assets).
+Re-exported from [`parrot.knowledge.wiki.claude_code.assets.NUDGE_TEXT`](API-Reference-parrot.knowledge.wiki.claude_code.assets).
 
 ## Attribute `STATE_FILENAME`
 
 ## Alias `WikiProjectConfig`
 
-Re-exported from [`parrot.knowledge.wiki.project.WikiProjectConfig`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.WikiProjectConfig`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Function `build_nudge`
 

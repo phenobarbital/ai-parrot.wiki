@@ -1,40 +1,40 @@
 # parrot.integrations.slack.devloop.commands
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/slack/devloop/commands.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/slack/devloop/commands.py)
 
 `/devloop` slash-command handler (FEAT-555 M10).
 
 ## Alias `CommandSyntaxError`
 
-Re-exported from [`parrot.integrations.devloop.models.CommandSyntaxError`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.CommandSyntaxError`](API-Reference-parrot.integrations.devloop.models).
 
 ## Alias `DevLoopDispatchService`
 
-Re-exported from [`parrot.integrations.devloop.service.DevLoopDispatchService`](ref:parrot.integrations.devloop.service).
+Re-exported from [`parrot.integrations.devloop.service.DevLoopDispatchService`](API-Reference-parrot.integrations.devloop.service).
 
 ## Alias `NotRunOwnerError`
 
-Re-exported from [`parrot.integrations.devloop.models.NotRunOwnerError`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.NotRunOwnerError`](API-Reference-parrot.integrations.devloop.models).
 
 ## Alias `Requester`
 
-Re-exported from [`parrot.integrations.devloop.models.Requester`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.Requester`](API-Reference-parrot.integrations.devloop.models).
 
 ## Alias `RunNotFoundError`
 
-Re-exported from [`parrot.integrations.devloop.models.RunNotFoundError`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.RunNotFoundError`](API-Reference-parrot.integrations.devloop.models).
 
 ## Alias `SlackAgentWrapper`
 
-Re-exported from [`parrot.integrations.slack.wrapper.SlackAgentWrapper`](ref:parrot.integrations.slack.wrapper).
+Re-exported from [`parrot.integrations.slack.wrapper.SlackAgentWrapper`](API-Reference-parrot.integrations.slack.wrapper).
 
 ## Alias `SlackDevLoopTransport`
 
-Re-exported from [`parrot.integrations.slack.devloop.transport.SlackDevLoopTransport`](ref:parrot.integrations.slack.devloop.transport).
+Re-exported from [`parrot.integrations.slack.devloop.transport.SlackDevLoopTransport`](API-Reference-parrot.integrations.slack.devloop.transport).
 
 ## Alias `USAGE`
 
-Re-exported from [`parrot.integrations.devloop.parser.USAGE`](ref:parrot.integrations.devloop.parser).
+Re-exported from [`parrot.integrations.devloop.parser.USAGE`](API-Reference-parrot.integrations.devloop.parser).
 
 ## Function `devloop_command_handler`
 
@@ -59,4 +59,4 @@ Returns: `dict[str, Any]` — The immediate ephemeral ack dict.
 
 ## Alias `parse_command`
 
-Re-exported from [`parrot.integrations.devloop.parser.parse_command`](ref:parrot.integrations.devloop.parser).
+Re-exported from [`parrot.integrations.devloop.parser.parse_command`](API-Reference-parrot.integrations.devloop.parser).

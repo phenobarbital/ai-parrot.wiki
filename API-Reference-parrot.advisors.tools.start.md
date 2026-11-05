@@ -1,16 +1,16 @@
 # parrot.advisors.tools.start
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-advisors/src/parrot/advisors/tools/start.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-advisors/src/parrot/advisors/tools/start.py)
 
 StartSelectionTool - Initiates a product selection wizard session.
 
 ## Alias `BaseAdvisorTool`
 
-Re-exported from [`parrot.advisors.tools.base.BaseAdvisorTool`](ref:parrot.advisors.tools.base).
+Re-exported from [`parrot.advisors.tools.base.BaseAdvisorTool`](API-Reference-parrot.advisors.tools.base).
 
 ## Alias `ProductAdvisorToolArgs`
 
-Re-exported from [`parrot.advisors.tools.base.ProductAdvisorToolArgs`](ref:parrot.advisors.tools.base).
+Re-exported from [`parrot.advisors.tools.base.ProductAdvisorToolArgs`](API-Reference-parrot.advisors.tools.base).
 
 ## Class `StartSelectionArgs`
 
@@ -51,8 +51,8 @@ Attributes:
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot.tools.abstract.ToolResult`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.ToolResult`](API-Reference-parrot.tools.abstract).
 
 ## Alias `infer_criteria_from_response`
 
-Re-exported from [`parrot.advisors.tools.utils.infer_criteria_from_response`](ref:parrot.advisors.tools.utils).
+Re-exported from [`parrot.advisors.tools.utils.infer_criteria_from_response`](API-Reference-parrot.advisors.tools.utils).

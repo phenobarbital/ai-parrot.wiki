@@ -1,12 +1,12 @@
 # parrot.semantic.governance.pipeline
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-semantic/src/parrot/semantic/governance/pipeline.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-semantic/src/parrot/semantic/governance/pipeline.py)
 
 Fixed-order request-local governance with exact provenance.
 
 ## Alias `ColumnUse`
 
-Re-exported from [`parrot.semantic.governance.lineage.ColumnUse`](ref:parrot.semantic.governance.lineage).
+Re-exported from [`parrot.semantic.governance.lineage.ColumnUse`](API-Reference-parrot.semantic.governance.lineage).
 
 ## Class `GovernancePipeline`
 
@@ -45,67 +45,67 @@ Raises:
 
 ## Alias `GovernedQuery`
 
-Re-exported from [`parrot.semantic.models.GovernedQuery`](ref:parrot.semantic.models).
+Re-exported from [`parrot.semantic.models.GovernedQuery`](API-Reference-parrot.semantic.models).
 
 ## Alias `LoadedModel`
 
-Re-exported from [`parrot.semantic.loader.LoadedModel`](ref:parrot.semantic.loader).
+Re-exported from [`parrot.semantic.loader.LoadedModel`](API-Reference-parrot.semantic.loader).
 
 ## Alias `PbacGate`
 
-Re-exported from [`parrot.semantic.governance.pbac.PbacGate`](ref:parrot.semantic.governance.pbac).
+Re-exported from [`parrot.semantic.governance.pbac.PbacGate`](API-Reference-parrot.semantic.governance.pbac).
 
 ## Alias `PermissionContext`
 
-Re-exported from [`parrot.auth.PermissionContext`](ref:parrot.auth).
+Re-exported from [`parrot.auth.PermissionContext`](API-Reference-parrot.auth).
 
 ## Alias `PhysicalResources`
 
-Re-exported from [`parrot.tools.dataset_manager.sources.resolver.PhysicalResources`](ref:parrot.tools.dataset_manager.sources.resolver).
+Re-exported from [`parrot.tools.dataset_manager.sources.resolver.PhysicalResources`](API-Reference-parrot.tools.dataset_manager.sources.resolver).
 
 ## Alias `PositiveGuard`
 
-Re-exported from [`parrot.semantic.governance.guard.PositiveGuard`](ref:parrot.semantic.governance.guard).
+Re-exported from [`parrot.semantic.governance.guard.PositiveGuard`](API-Reference-parrot.semantic.governance.guard).
 
 ## Alias `QueryValidator`
 
-Re-exported from [`parrot.security.query_validator.QueryValidator`](ref:parrot.security.query_validator).
+Re-exported from [`parrot.security.query_validator.QueryValidator`](API-Reference-parrot.security.query_validator).
 
 ## Alias `RlsPushdown`
 
-Re-exported from [`parrot.semantic.governance.rls.RlsPushdown`](ref:parrot.semantic.governance.rls).
+Re-exported from [`parrot.semantic.governance.rls.RlsPushdown`](API-Reference-parrot.semantic.governance.rls).
 
 ## Alias `SemanticAccessError`
 
-Re-exported from [`parrot.semantic.errors.SemanticAccessError`](ref:parrot.semantic.errors).
+Re-exported from [`parrot.semantic.errors.SemanticAccessError`](API-Reference-parrot.semantic.errors).
 
 ## Alias `SemanticError`
 
-Re-exported from [`parrot.semantic.errors.SemanticError`](ref:parrot.semantic.errors).
+Re-exported from [`parrot.semantic.errors.SemanticError`](API-Reference-parrot.semantic.errors).
 
 ## Alias `SemanticValidationError`
 
-Re-exported from [`parrot.semantic.errors.SemanticValidationError`](ref:parrot.semantic.errors).
+Re-exported from [`parrot.semantic.errors.SemanticValidationError`](API-Reference-parrot.semantic.errors).
 
 ## Alias `apply_masks`
 
-Re-exported from [`parrot.semantic.governance.masking.apply_masks`](ref:parrot.semantic.governance.masking).
+Re-exported from [`parrot.semantic.governance.masking.apply_masks`](API-Reference-parrot.semantic.governance.masking).
 
 ## Alias `effective_allowed_functions`
 
-Re-exported from [`parrot.semantic.governance.guard.effective_allowed_functions`](ref:parrot.semantic.governance.guard).
+Re-exported from [`parrot.semantic.governance.guard.effective_allowed_functions`](API-Reference-parrot.semantic.governance.guard).
 
 ## Alias `enforce_usage_rights`
 
-Re-exported from [`parrot.semantic.governance.lineage.enforce_usage_rights`](ref:parrot.semantic.governance.lineage).
+Re-exported from [`parrot.semantic.governance.lineage.enforce_usage_rights`](API-Reference-parrot.semantic.governance.lineage).
 
 ## Alias `resolve_column_uses`
 
-Re-exported from [`parrot.semantic.governance.lineage.resolve_column_uses`](ref:parrot.semantic.governance.lineage).
+Re-exported from [`parrot.semantic.governance.lineage.resolve_column_uses`](API-Reference-parrot.semantic.governance.lineage).
 
 ## Alias `resources_from_ast`
 
-Re-exported from [`parrot.semantic.governance.pbac.resources_from_ast`](ref:parrot.semantic.governance.pbac).
+Re-exported from [`parrot.semantic.governance.pbac.resources_from_ast`](API-Reference-parrot.semantic.governance.pbac).
 
 ## Function `subject_digest`
 

@@ -1,6 +1,6 @@
 # parrot.tools
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/__init__.py)
 
 Tools infrastructure for building Agents.
 
@@ -13,64 +13,64 @@ Resolution chain for tool imports:
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Alias `AbstractToolExecutor`
 
-Re-exported from [`parrot.tools.executors.AbstractToolExecutor`](ref:parrot.tools.executors).
+Re-exported from [`parrot.tools.executors.AbstractToolExecutor`](API-Reference-parrot.tools.executors).
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](ref:parrot.tools.toolkit).
+Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.tools.toolkit).
 
 ## Alias `AgentTool`
 
-Re-exported from [`parrot.tools.agent.AgentTool`](ref:parrot.tools.agent).
+Re-exported from [`parrot.tools.agent.AgentTool`](API-Reference-parrot.tools.agent).
 
 ## Alias `LocalToolExecutor`
 
-Re-exported from [`parrot.tools.executors.LocalToolExecutor`](ref:parrot.tools.executors).
+Re-exported from [`parrot.tools.executors.LocalToolExecutor`](API-Reference-parrot.tools.executors).
 
 ## Alias `MCPToolManagerMixin`
 
-Re-exported from [`parrot.tools.mcp_mixin.MCPToolManagerMixin`](ref:parrot.tools.mcp_mixin).
+Re-exported from [`parrot.tools.mcp_mixin.MCPToolManagerMixin`](API-Reference-parrot.tools.mcp_mixin).
 
 ## Alias `SpawnSubAgentInput`
 
-Re-exported from [`parrot.tools.spawn.SpawnSubAgentInput`](ref:parrot.tools.spawn).
+Re-exported from [`parrot.tools.spawn.SpawnSubAgentInput`](API-Reference-parrot.tools.spawn).
 
 ## Alias `SpawnSubAgentTool`
 
-Re-exported from [`parrot.tools.spawn.SpawnSubAgentTool`](ref:parrot.tools.spawn).
+Re-exported from [`parrot.tools.spawn.SpawnSubAgentTool`](API-Reference-parrot.tools.spawn).
 
 ## Alias `ToJsonTool`
 
-Re-exported from [`parrot.tools.json_tool.ToJsonTool`](ref:parrot.tools.json_tool).
+Re-exported from [`parrot.tools.json_tool.ToJsonTool`](API-Reference-parrot.tools.json_tool).
 
 ## Alias `ToolExecutionEnvelope`
 
-Re-exported from [`parrot.tools.executors.ToolExecutionEnvelope`](ref:parrot.tools.executors).
+Re-exported from [`parrot.tools.executors.ToolExecutionEnvelope`](API-Reference-parrot.tools.executors).
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot.tools.abstract.ToolResult`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.ToolResult`](API-Reference-parrot.tools.abstract).
 
 ## Alias `ToolkitRegistry`
 
-Re-exported from [`parrot.tools.registry.ToolkitRegistry`](ref:parrot.tools.registry).
+Re-exported from [`parrot.tools.registry.ToolkitRegistry`](API-Reference-parrot.tools.registry).
 
 ## Alias `ToolkitTool`
 
-Re-exported from [`parrot.tools.toolkit.ToolkitTool`](ref:parrot.tools.toolkit).
+Re-exported from [`parrot.tools.toolkit.ToolkitTool`](API-Reference-parrot.tools.toolkit).
 
 ## Alias `get_supported_toolkits`
 
-Re-exported from [`parrot.tools.registry.get_supported_toolkits`](ref:parrot.tools.registry).
+Re-exported from [`parrot.tools.registry.get_supported_toolkits`](API-Reference-parrot.tools.registry).
 
 ## Alias `tool`
 
-Re-exported from [`parrot.tools.decorators.tool`](ref:parrot.tools.decorators).
+Re-exported from [`parrot.tools.decorators.tool`](API-Reference-parrot.tools.decorators).
 
 ## Alias `tool_schema`
 
-Re-exported from [`parrot.tools.decorators.tool_schema`](ref:parrot.tools.decorators).
+Re-exported from [`parrot.tools.decorators.tool_schema`](API-Reference-parrot.tools.decorators).

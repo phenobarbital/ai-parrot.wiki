@@ -1,6 +1,6 @@
 # parrot.clients.amazon.nova.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/nova/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/nova/client.py)
 
 NovaClient — unified client for all Amazon Nova models (FEAT-315).
 
@@ -24,23 +24,23 @@ design.
 
 ## Alias `AmazonModel`
 
-Re-exported from [`parrot.clients.amazon.models.AmazonModel`](ref:parrot.clients.amazon.models).
+Re-exported from [`parrot.clients.amazon.models.AmazonModel`](API-Reference-parrot.clients.amazon.models).
 
 ## Alias `AudioFormat`
 
-Re-exported from [`parrot.models.voice.AudioFormat`](ref:parrot.models.voice).
+Re-exported from [`parrot.models.voice.AudioFormat`](API-Reference-parrot.models.voice).
 
 ## Alias `BedrockConverseBase`
 
-Re-exported from [`parrot.clients.amazon.bedrock.BedrockConverseBase`](ref:parrot.clients.amazon.bedrock).
+Re-exported from [`parrot.clients.amazon.bedrock.BedrockConverseBase`](API-Reference-parrot.clients.amazon.bedrock).
 
 ## Alias `NOVA_VOICE_CATALOG`
 
-Re-exported from [`parrot.clients.amazon.nova.audio.NOVA_VOICE_CATALOG`](ref:parrot.clients.amazon.nova.audio).
+Re-exported from [`parrot.clients.amazon.nova.audio.NOVA_VOICE_CATALOG`](API-Reference-parrot.clients.amazon.nova.audio).
 
 ## Alias `NovaAudio`
 
-Re-exported from [`parrot.clients.amazon.nova.audio.NovaAudio`](ref:parrot.clients.amazon.nova.audio).
+Re-exported from [`parrot.clients.amazon.nova.audio.NovaAudio`](API-Reference-parrot.clients.amazon.nova.audio).
 
 ## Class `NovaClient`
 
@@ -100,12 +100,12 @@ Attributes:
 
 ## Alias `NovaGeneration`
 
-Re-exported from [`parrot.clients.amazon.nova.generation.NovaGeneration`](ref:parrot.clients.amazon.nova.generation).
+Re-exported from [`parrot.clients.amazon.nova.generation.NovaGeneration`](API-Reference-parrot.clients.amazon.nova.generation).
 
 ## Alias `VoiceCapabilities`
 
-Re-exported from [`parrot.models.voice.VoiceCapabilities`](ref:parrot.models.voice).
+Re-exported from [`parrot.models.voice.VoiceCapabilities`](API-Reference-parrot.models.voice).
 
 ## Alias `VoiceProvider`
 
-Re-exported from [`parrot.models.voice.VoiceProvider`](ref:parrot.models.voice).
+Re-exported from [`parrot.models.voice.VoiceProvider`](API-Reference-parrot.models.voice).

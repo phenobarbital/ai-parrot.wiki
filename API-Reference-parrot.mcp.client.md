@@ -1,6 +1,6 @@
 # parrot.mcp.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/mcp/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/mcp/client.py)
 
 ## Class `AuthCredential`
 
@@ -197,7 +197,7 @@ MCP connection related errors.
 
 ## Alias `MCPOAuth2Config`
 
-Re-exported from [`parrot.mcp.oauth2_config.MCPOAuth2Config`](ref:parrot.mcp.oauth2_config).
+Re-exported from [`parrot.mcp.oauth2_config.MCPOAuth2Config`](API-Reference-parrot.mcp.oauth2_config).
 
 ## Class `MCPRateLimitError`
 
@@ -226,15 +226,15 @@ Attributes:
 
 ## Alias `ReadonlyContext`
 
-Re-exported from [`parrot.mcp.context.ReadonlyContext`](ref:parrot.mcp.context).
+Re-exported from [`parrot.mcp.context.ReadonlyContext`](API-Reference-parrot.mcp.context).
 
 ## Alias `ToolPredicate`
 
-Re-exported from [`parrot.mcp.filtering.ToolPredicate`](ref:parrot.mcp.filtering).
+Re-exported from [`parrot.mcp.filtering.ToolPredicate`](API-Reference-parrot.mcp.filtering).
 
 ## Alias `get_mcp_oauth2_preset`
 
-Re-exported from [`parrot.mcp.oauth2_config.get_mcp_oauth2_preset`](ref:parrot.mcp.oauth2_config).
+Re-exported from [`parrot.mcp.oauth2_config.get_mcp_oauth2_preset`](API-Reference-parrot.mcp.oauth2_config).
 
 ## Function `parse_retry_after`
 

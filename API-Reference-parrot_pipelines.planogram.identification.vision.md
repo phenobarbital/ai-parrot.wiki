@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.identification.vision
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/identification/vision.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/identification/vision.py)
 
 Provider-neutral vision adapter — the only caller of ``ask_to_image`` in the new planogram cycle.
 
@@ -10,7 +10,7 @@ Type: `FrozenSet[str]`
 
 ## Alias `ResolvedBackend`
 
-Re-exported from [`parrot_pipelines.planogram.backend.ResolvedBackend`](ref:parrot_pipelines.planogram.backend).
+Re-exported from [`parrot_pipelines.planogram.backend.ResolvedBackend`](API-Reference-parrot_pipelines.planogram.backend).
 
 ## Attribute `SUPPORTED_KWARGS`
 

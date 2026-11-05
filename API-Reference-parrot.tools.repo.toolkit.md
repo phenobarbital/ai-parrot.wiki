@@ -1,6 +1,6 @@
 # parrot.tools.repo.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/repo/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/repo/toolkit.py)
 
 ``ReadOnlyRepoToolkit`` — cwd-confined, write-free repository access.
 
@@ -17,43 +17,43 @@ to expose. There is no flag that adds write capability.
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](ref:parrot.tools.toolkit).
+Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.tools.toolkit).
 
 ## Alias `GitBlameInput`
 
-Re-exported from [`parrot.tools.repo.schemas.GitBlameInput`](ref:parrot.tools.repo.schemas).
+Re-exported from [`parrot.tools.repo.schemas.GitBlameInput`](API-Reference-parrot.tools.repo.schemas).
 
 ## Alias `GitLogInput`
 
-Re-exported from [`parrot.tools.repo.schemas.GitLogInput`](ref:parrot.tools.repo.schemas).
+Re-exported from [`parrot.tools.repo.schemas.GitLogInput`](API-Reference-parrot.tools.repo.schemas).
 
 ## Alias `GitShowInput`
 
-Re-exported from [`parrot.tools.repo.schemas.GitShowInput`](ref:parrot.tools.repo.schemas).
+Re-exported from [`parrot.tools.repo.schemas.GitShowInput`](API-Reference-parrot.tools.repo.schemas).
 
 ## Alias `GrepFilesInput`
 
-Re-exported from [`parrot.tools.repo.schemas.GrepFilesInput`](ref:parrot.tools.repo.schemas).
+Re-exported from [`parrot.tools.repo.schemas.GrepFilesInput`](API-Reference-parrot.tools.repo.schemas).
 
 ## Alias `InvalidRefError`
 
-Re-exported from [`parrot.tools.repo.git_tools.InvalidRefError`](ref:parrot.tools.repo.git_tools).
+Re-exported from [`parrot.tools.repo.git_tools.InvalidRefError`](API-Reference-parrot.tools.repo.git_tools).
 
 ## Alias `LOG_FORMAT`
 
-Re-exported from [`parrot.tools.repo.git_tools.LOG_FORMAT`](ref:parrot.tools.repo.git_tools).
+Re-exported from [`parrot.tools.repo.git_tools.LOG_FORMAT`](API-Reference-parrot.tools.repo.git_tools).
 
 ## Alias `ListFilesInput`
 
-Re-exported from [`parrot.tools.repo.schemas.ListFilesInput`](ref:parrot.tools.repo.schemas).
+Re-exported from [`parrot.tools.repo.schemas.ListFilesInput`](API-Reference-parrot.tools.repo.schemas).
 
 ## Alias `PathOutsideRootError`
 
-Re-exported from [`parrot.tools.repo.confinement.PathOutsideRootError`](ref:parrot.tools.repo.confinement).
+Re-exported from [`parrot.tools.repo.confinement.PathOutsideRootError`](API-Reference-parrot.tools.repo.confinement).
 
 ## Alias `ReadFileInput`
 
-Re-exported from [`parrot.tools.repo.schemas.ReadFileInput`](ref:parrot.tools.repo.schemas).
+Re-exported from [`parrot.tools.repo.schemas.ReadFileInput`](API-Reference-parrot.tools.repo.schemas).
 
 ## Class `ReadOnlyRepoToolkit`
 
@@ -234,88 +234,88 @@ Returns: `dict[str, Any]` — Mapping with a `results` list, or an `error` key w
 
 ## Alias `RelatedCodeInput`
 
-Re-exported from [`parrot.tools.repo.schemas.RelatedCodeInput`](ref:parrot.tools.repo.schemas).
+Re-exported from [`parrot.tools.repo.schemas.RelatedCodeInput`](API-Reference-parrot.tools.repo.schemas).
 
 ## Alias `RepoReadResult`
 
-Re-exported from [`parrot.tools.repo.models.RepoReadResult`](ref:parrot.tools.repo.models).
+Re-exported from [`parrot.tools.repo.models.RepoReadResult`](API-Reference-parrot.tools.repo.models).
 
 ## Alias `RepoSearchHit`
 
-Re-exported from [`parrot.tools.repo.models.RepoSearchHit`](ref:parrot.tools.repo.models).
+Re-exported from [`parrot.tools.repo.models.RepoSearchHit`](API-Reference-parrot.tools.repo.models).
 
 ## Alias `RepoSearchResult`
 
-Re-exported from [`parrot.tools.repo.models.RepoSearchResult`](ref:parrot.tools.repo.models).
+Re-exported from [`parrot.tools.repo.models.RepoSearchResult`](API-Reference-parrot.tools.repo.models).
 
 ## Alias `RepoToolError`
 
-Re-exported from [`parrot.tools.repo.models.RepoToolError`](ref:parrot.tools.repo.models).
+Re-exported from [`parrot.tools.repo.models.RepoToolError`](API-Reference-parrot.tools.repo.models).
 
 ## Alias `SHOW_FORMAT`
 
-Re-exported from [`parrot.tools.repo.git_tools.SHOW_FORMAT`](ref:parrot.tools.repo.git_tools).
+Re-exported from [`parrot.tools.repo.git_tools.SHOW_FORMAT`](API-Reference-parrot.tools.repo.git_tools).
 
 ## Alias `SearchCodeInput`
 
-Re-exported from [`parrot.tools.repo.schemas.SearchCodeInput`](ref:parrot.tools.repo.schemas).
+Re-exported from [`parrot.tools.repo.schemas.SearchCodeInput`](API-Reference-parrot.tools.repo.schemas).
 
 ## Alias `SecretFileError`
 
-Re-exported from [`parrot.tools.repo.confinement.SecretFileError`](ref:parrot.tools.repo.confinement).
+Re-exported from [`parrot.tools.repo.confinement.SecretFileError`](API-Reference-parrot.tools.repo.confinement).
 
 ## Alias `WebSearchInput`
 
-Re-exported from [`parrot.tools.repo.schemas.WebSearchInput`](ref:parrot.tools.repo.schemas).
+Re-exported from [`parrot.tools.repo.schemas.WebSearchInput`](API-Reference-parrot.tools.repo.schemas).
 
 ## Alias `is_secret_path`
 
-Re-exported from [`parrot.tools.repo.confinement.is_secret_path`](ref:parrot.tools.repo.confinement).
+Re-exported from [`parrot.tools.repo.confinement.is_secret_path`](API-Reference-parrot.tools.repo.confinement).
 
 ## Alias `map_neighbor_hit`
 
-Re-exported from [`parrot.tools.repo.graph_search.map_neighbor_hit`](ref:parrot.tools.repo.graph_search).
+Re-exported from [`parrot.tools.repo.graph_search.map_neighbor_hit`](API-Reference-parrot.tools.repo.graph_search).
 
 ## Alias `map_search_hit`
 
-Re-exported from [`parrot.tools.repo.graph_search.map_search_hit`](ref:parrot.tools.repo.graph_search).
+Re-exported from [`parrot.tools.repo.graph_search.map_search_hit`](API-Reference-parrot.tools.repo.graph_search).
 
 ## Alias `open_plane`
 
-Re-exported from [`parrot.tools.repo.graph_search.open_plane`](ref:parrot.tools.repo.graph_search).
+Re-exported from [`parrot.tools.repo.graph_search.open_plane`](API-Reference-parrot.tools.repo.graph_search).
 
 ## Alias `pack_results`
 
-Re-exported from [`parrot.knowledge.wiki.context.pack_results`](ref:parrot.knowledge.wiki.context).
+Re-exported from [`parrot.knowledge.wiki.context.pack_results`](API-Reference-parrot.knowledge.wiki.context).
 
 ## Alias `parse_blame`
 
-Re-exported from [`parrot.tools.repo.git_tools.parse_blame`](ref:parrot.tools.repo.git_tools).
+Re-exported from [`parrot.tools.repo.git_tools.parse_blame`](API-Reference-parrot.tools.repo.git_tools).
 
 ## Alias `parse_log`
 
-Re-exported from [`parrot.tools.repo.git_tools.parse_log`](ref:parrot.tools.repo.git_tools).
+Re-exported from [`parrot.tools.repo.git_tools.parse_log`](API-Reference-parrot.tools.repo.git_tools).
 
 ## Alias `resolve_readable_path`
 
-Re-exported from [`parrot.tools.repo.confinement.resolve_readable_path`](ref:parrot.tools.repo.confinement).
+Re-exported from [`parrot.tools.repo.confinement.resolve_readable_path`](API-Reference-parrot.tools.repo.confinement).
 
 ## Alias `resolve_within_root`
 
-Re-exported from [`parrot.tools.repo.confinement.resolve_within_root`](ref:parrot.tools.repo.confinement).
+Re-exported from [`parrot.tools.repo.confinement.resolve_within_root`](API-Reference-parrot.tools.repo.confinement).
 
 ## Alias `split_show_output`
 
-Re-exported from [`parrot.tools.repo.git_tools.split_show_output`](ref:parrot.tools.repo.git_tools).
+Re-exported from [`parrot.tools.repo.git_tools.split_show_output`](API-Reference-parrot.tools.repo.git_tools).
 
 ## Alias `tool_schema`
 
-Re-exported from [`parrot.tools.decorators.tool_schema`](ref:parrot.tools.decorators).
+Re-exported from [`parrot.tools.decorators.tool_schema`](API-Reference-parrot.tools.decorators).
 
 ## Alias `validate_ref`
 
-Re-exported from [`parrot.tools.repo.git_tools.validate_ref`](ref:parrot.tools.repo.git_tools).
+Re-exported from [`parrot.tools.repo.git_tools.validate_ref`](API-Reference-parrot.tools.repo.git_tools).
 
 ## Alias `wiki_search_module`
 
-Re-exported from [`parrot.knowledge.wiki.search`](ref:parrot.knowledge.wiki).
+Re-exported from [`parrot.knowledge.wiki.search`](API-Reference-parrot.knowledge.wiki).

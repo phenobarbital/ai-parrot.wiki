@@ -1,48 +1,48 @@
 # parrot_pipelines.planogram.comparison.projection
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/comparison/projection.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/comparison/projection.py)
 
 Projection of shelf scores onto the public ComplianceResult vocabulary (FEAT-574).
 
 ## Alias `AssessmentStatus`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.AssessmentStatus`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.AssessmentStatus`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `ComparisonResult`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.ComparisonResult`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.ComparisonResult`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `CompletenessPolicy`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.definition.CompletenessPolicy`](ref:parrot_pipelines.planogram.comparison.definition).
+Re-exported from [`parrot_pipelines.planogram.comparison.definition.CompletenessPolicy`](API-Reference-parrot_pipelines.planogram.comparison.definition).
 
 ## Alias `FacingDefinition`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.definition.FacingDefinition`](ref:parrot_pipelines.planogram.comparison.definition).
+Re-exported from [`parrot_pipelines.planogram.comparison.definition.FacingDefinition`](API-Reference-parrot_pipelines.planogram.comparison.definition).
 
 ## Alias `FacingStatus`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.FacingStatus`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.FacingStatus`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `PositionResult`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.PositionResult`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.PositionResult`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `ReportingPolicy`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.definition.ReportingPolicy`](ref:parrot_pipelines.planogram.comparison.definition).
+Re-exported from [`parrot_pipelines.planogram.comparison.definition.ReportingPolicy`](API-Reference-parrot_pipelines.planogram.comparison.definition).
 
 ## Alias `ShelfScore`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.ShelfScore`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.ShelfScore`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `SlotsDefinition`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.definition.SlotsDefinition`](ref:parrot_pipelines.planogram.comparison.definition).
+Re-exported from [`parrot_pipelines.planogram.comparison.definition.SlotsDefinition`](API-Reference-parrot_pipelines.planogram.comparison.definition).
 
 ## Alias `facing_presence`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.presence.facing_presence`](ref:parrot_pipelines.planogram.comparison.presence).
+Re-exported from [`parrot_pipelines.planogram.comparison.presence.facing_presence`](API-Reference-parrot_pipelines.planogram.comparison.presence).
 
 ## Function `finalize_comparison`
 

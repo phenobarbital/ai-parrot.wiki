@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.checkpoint
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/checkpoint.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/checkpoint.py)
 
 Durable neutral handoff after authoritative execution settlement.
 
@@ -40,19 +40,19 @@ scratch and rejects any drift -- it never approves the underlying code.
 
 ## Alias `BackgroundBudgetExceededError`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.background.BackgroundBudgetExceededError`](ref:parrot.flows.dev_loop.sdd_coder.background).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.background.BackgroundBudgetExceededError`](API-Reference-parrot.flows.dev_loop.sdd_coder.background).
 
 ## Alias `BackgroundNotFoundError`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.background.BackgroundNotFoundError`](ref:parrot.flows.dev_loop.sdd_coder.background).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.background.BackgroundNotFoundError`](API-Reference-parrot.flows.dev_loop.sdd_coder.background).
 
 ## Alias `BackgroundRegistration`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.BackgroundRegistration`](ref:parrot.flows.dev_loop.sdd_coder.optimization_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.BackgroundRegistration`](API-Reference-parrot.flows.dev_loop.sdd_coder.optimization_models).
 
 ## Alias `BackgroundRegistry`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.background.BackgroundRegistry`](ref:parrot.flows.dev_loop.sdd_coder.background).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.background.BackgroundRegistry`](API-Reference-parrot.flows.dev_loop.sdd_coder.background).
 
 ## Class `CheckpointBusyError`
 
@@ -81,15 +81,15 @@ aprobación anterior cubre el nuevo diff."
 
 ## Alias `EvidenceRef`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.EvidenceRef`](ref:parrot.flows.dev_loop.sdd_coder.optimization_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.EvidenceRef`](API-Reference-parrot.flows.dev_loop.sdd_coder.optimization_models).
 
 ## Alias `ExecutionEvidenceStore`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.evidence.ExecutionEvidenceStore`](ref:parrot.flows.dev_loop.sdd_coder.evidence).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.evidence.ExecutionEvidenceStore`](API-Reference-parrot.flows.dev_loop.sdd_coder.evidence).
 
 ## Alias `ExecutionSnapshot`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.ExecutionSnapshot`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.ExecutionSnapshot`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Attribute `GIT_TIMEOUT_S`
 
@@ -97,15 +97,15 @@ Type: `float`
 
 ## Alias `ReviewCheckpoint`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.ReviewCheckpoint`](ref:parrot.flows.dev_loop.sdd_coder.optimization_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.ReviewCheckpoint`](API-Reference-parrot.flows.dev_loop.sdd_coder.optimization_models).
 
 ## Alias `TaskScheduler`
 
-Re-exported from [`parrot.flows.dev_loop.task_scheduler.TaskScheduler`](ref:parrot.flows.dev_loop.task_scheduler).
+Re-exported from [`parrot.flows.dev_loop.task_scheduler.TaskScheduler`](API-Reference-parrot.flows.dev_loop.task_scheduler).
 
 ## Alias `git_env`
 
-Re-exported from [`parrot.flows.dev_loop.procs.git_env`](ref:parrot.flows.dev_loop.procs).
+Re-exported from [`parrot.flows.dev_loop.procs.git_env`](API-Reference-parrot.flows.dev_loop.procs).
 
 ## Function `load_review_checkpoint`
 
@@ -155,15 +155,15 @@ feature/worktree than requested.
 
 ## Alias `resolve_durable_root`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.telemetry.resolve_durable_root`](ref:parrot.flows.dev_loop.sdd_coder.telemetry).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.telemetry.resolve_durable_root`](API-Reference-parrot.flows.dev_loop.sdd_coder.telemetry).
 
 ## Alias `resolve_index_path`
 
-Re-exported from [`parrot.flows.dev_loop.task_scheduler.resolve_index_path`](ref:parrot.flows.dev_loop.task_scheduler).
+Re-exported from [`parrot.flows.dev_loop.task_scheduler.resolve_index_path`](API-Reference-parrot.flows.dev_loop.task_scheduler).
 
 ## Alias `run_bounded`
 
-Re-exported from [`parrot.flows.dev_loop.procs.run_bounded`](ref:parrot.flows.dev_loop.procs).
+Re-exported from [`parrot.flows.dev_loop.procs.run_bounded`](API-Reference-parrot.flows.dev_loop.procs).
 
 ## Function `validate_review_checkpoint`
 

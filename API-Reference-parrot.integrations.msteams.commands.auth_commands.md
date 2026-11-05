@@ -1,24 +1,24 @@
 # parrot.integrations.msteams.commands.auth_commands
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/commands/auth_commands.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msteams/commands/auth_commands.py)
 
 /login, /logout and /whoami for the MS Teams lane.
 
 ## Alias `MSTeamsAuthStrategy`
 
-Re-exported from [`parrot.integrations.msteams.auth.MSTeamsAuthStrategy`](ref:parrot.integrations.msteams.auth).
+Re-exported from [`parrot.integrations.msteams.auth.MSTeamsAuthStrategy`](API-Reference-parrot.integrations.msteams.auth).
 
 ## Alias `MSTeamsCommandRouter`
 
-Re-exported from [`parrot.integrations.msteams.commands.MSTeamsCommandRouter`](ref:parrot.integrations.msteams.commands).
+Re-exported from [`parrot.integrations.msteams.commands.MSTeamsCommandRouter`](API-Reference-parrot.integrations.msteams.commands).
 
 ## Alias `REASON_BACKEND_NOT_LOADED`
 
-Re-exported from [`parrot.auth.token_exchange.REASON_BACKEND_NOT_LOADED`](ref:parrot.auth.token_exchange).
+Re-exported from [`parrot.auth.token_exchange.REASON_BACKEND_NOT_LOADED`](API-Reference-parrot.auth.token_exchange).
 
 ## Alias `REASON_USER_NOT_FOUND`
 
-Re-exported from [`parrot.auth.token_exchange.REASON_USER_NOT_FOUND`](ref:parrot.auth.token_exchange).
+Re-exported from [`parrot.auth.token_exchange.REASON_USER_NOT_FOUND`](API-Reference-parrot.auth.token_exchange).
 
 ## Attribute `logger`
 

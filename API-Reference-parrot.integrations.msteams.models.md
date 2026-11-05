@@ -1,16 +1,16 @@
 # parrot.integrations.msteams.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msteams/models.py)
 
 Data models for MS Teams bot configuration.
 
 ## Alias `DEFAULT_ADAPTIVE_CARD_VERSION`
 
-Re-exported from [`parrot.outputs.cards.spec.DEFAULT_ADAPTIVE_CARD_VERSION`](ref:parrot.outputs.cards.spec).
+Re-exported from [`parrot.outputs.cards.spec.DEFAULT_ADAPTIVE_CARD_VERSION`](API-Reference-parrot.outputs.cards.spec).
 
 ## Alias `KnowledgeUploadConfig`
 
-Re-exported from [`parrot.integrations.knowledge_upload.models.KnowledgeUploadConfig`](ref:parrot.integrations.knowledge_upload.models).
+Re-exported from [`parrot.integrations.knowledge_upload.models.KnowledgeUploadConfig`](API-Reference-parrot.integrations.knowledge_upload.models).
 
 ## Class `MSTeamsAgentConfig`
 
@@ -127,6 +127,6 @@ The FormDesigner Teams branch has a bearer token but no signing secret.
 
 ## Alias `VoiceTranscriberConfig`
 
-Re-exported from [`parrot.integrations.msteams.voice.models.VoiceTranscriberConfig`](ref:parrot.integrations.msteams.voice.models).
+Re-exported from [`parrot.integrations.msteams.voice.models.VoiceTranscriberConfig`](API-Reference-parrot.integrations.msteams.voice.models).
 
 ## Attribute `logger`

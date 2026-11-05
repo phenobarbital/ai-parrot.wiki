@@ -1,22 +1,22 @@
 # parrot.handlers.stream
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/stream.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/stream.py)
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.responses.AIMessage`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AIMessage`](API-Reference-parrot.models.responses).
 
 ## Alias `AbstractBot`
 
-Re-exported from [`parrot.bots.AbstractBot`](ref:parrot.bots).
+Re-exported from [`parrot.bots.AbstractBot`](API-Reference-parrot.bots).
 
 ## Alias `AfterToolCallEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.AfterToolCallEvent`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.AfterToolCallEvent`](API-Reference-parrot.core.events.lifecycle).
 
 ## Alias `BeforeToolCallEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.BeforeToolCallEvent`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.BeforeToolCallEvent`](API-Reference-parrot.core.events.lifecycle).
 
 ## Class `StreamHandler`
 
@@ -141,18 +141,18 @@ the route is no longer excluded — see that method's docstring.
 
 ## Alias `ToolCallFailedEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.ToolCallFailedEvent`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.ToolCallFailedEvent`](API-Reference-parrot.core.events.lifecycle).
 
 ## Alias `get_global_registry`
 
-Re-exported from [`parrot.core.events.lifecycle.get_global_registry`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.get_global_registry`](API-Reference-parrot.core.events.lifecycle).
 
 ## Alias `in_turn_scope`
 
-Re-exported from [`parrot.core.events.lifecycle.turn_scope.in_turn_scope`](ref:parrot.core.events.lifecycle.turn_scope).
+Re-exported from [`parrot.core.events.lifecycle.turn_scope.in_turn_scope`](API-Reference-parrot.core.events.lifecycle.turn_scope).
 
 ## Attribute `logger`
 
 ## Alias `turn_scope`
 
-Re-exported from [`parrot.core.events.lifecycle.turn_scope.turn_scope`](ref:parrot.core.events.lifecycle.turn_scope).
+Re-exported from [`parrot.core.events.lifecycle.turn_scope.turn_scope`](API-Reference-parrot.core.events.lifecycle.turn_scope).

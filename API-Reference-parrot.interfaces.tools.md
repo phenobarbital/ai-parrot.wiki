@@ -1,6 +1,6 @@
 # parrot.interfaces.tools
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interfaces/tools.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/tools.py)
 
 ToolInterface - Interface for tool management functionality.
 
@@ -9,39 +9,39 @@ in bot implementations.
 
 ## Alias `AbstractClient`
 
-Re-exported from [`parrot.clients.base.AbstractClient`](ref:parrot.clients.base).
+Re-exported from [`parrot.clients.base.AbstractClient`](API-Reference-parrot.clients.base).
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.AbstractTool`](ref:parrot.tools).
+Re-exported from [`parrot.tools.AbstractTool`](API-Reference-parrot.tools).
 
 ## Alias `AgentMCPServerSpec`
 
-Re-exported from [`parrot.tools.spec.AgentMCPServerSpec`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.AgentMCPServerSpec`](API-Reference-parrot.tools.spec).
 
 ## Alias `DatasetManager`
 
-Re-exported from [`parrot.tools.dataset_manager.tool.DatasetManager`](ref:parrot.tools.dataset_manager.tool).
+Re-exported from [`parrot.tools.dataset_manager.tool.DatasetManager`](API-Reference-parrot.tools.dataset_manager.tool).
 
 ## Alias `MCPServerConfig`
 
-Re-exported from [`parrot.mcp.MCPServerConfig`](ref:parrot.mcp).
+Re-exported from [`parrot.mcp.MCPServerConfig`](API-Reference-parrot.mcp).
 
 ## Alias `SUPPORTED_CLIENTS`
 
-Re-exported from [`parrot.clients.factory.SUPPORTED_CLIENTS`](ref:parrot.clients.factory).
+Re-exported from [`parrot.clients.factory.SUPPORTED_CLIENTS`](API-Reference-parrot.clients.factory).
 
 ## Alias `TenantToolingPolicy`
 
-Re-exported from [`parrot.tools.tooling_policy.TenantToolingPolicy`](ref:parrot.tools.tooling_policy).
+Re-exported from [`parrot.tools.tooling_policy.TenantToolingPolicy`](API-Reference-parrot.tools.tooling_policy).
 
 ## Alias `TenantToolingRefused`
 
-Re-exported from [`parrot.tools.tooling_policy.TenantToolingRefused`](ref:parrot.tools.tooling_policy).
+Re-exported from [`parrot.tools.tooling_policy.TenantToolingRefused`](API-Reference-parrot.tools.tooling_policy).
 
 ## Alias `ToolDefinition`
 
-Re-exported from [`parrot.tools.manager.ToolDefinition`](ref:parrot.tools.manager).
+Re-exported from [`parrot.tools.manager.ToolDefinition`](API-Reference-parrot.tools.manager).
 
 ## Class `ToolInterface`
 
@@ -174,32 +174,32 @@ Returns: `AbstractClient` — The language model to use.
 
 ## Alias `ToolParamRefused`
 
-Re-exported from [`parrot.tools.tooling_policy.ToolParamRefused`](ref:parrot.tools.tooling_policy).
+Re-exported from [`parrot.tools.tooling_policy.ToolParamRefused`](API-Reference-parrot.tools.tooling_policy).
 
 ## Alias `ToolingSubject`
 
-Re-exported from [`parrot.tools.tooling_policy.ToolingSubject`](ref:parrot.tools.tooling_policy).
+Re-exported from [`parrot.tools.tooling_policy.ToolingSubject`](API-Reference-parrot.tools.tooling_policy).
 
 ## Alias `ToolkitSpec`
 
-Re-exported from [`parrot.tools.spec.ToolkitSpec`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.ToolkitSpec`](API-Reference-parrot.tools.spec).
 
 ## Alias `constructor_server_params`
 
-Re-exported from [`parrot.tools.server_params.constructor_server_params`](ref:parrot.tools.server_params).
+Re-exported from [`parrot.tools.server_params.constructor_server_params`](API-Reference-parrot.tools.server_params).
 
 ## Alias `get_toolkit_resolver`
 
-Re-exported from [`parrot.tools.resolver.get_toolkit_resolver`](ref:parrot.tools.resolver).
+Re-exported from [`parrot.tools.resolver.get_toolkit_resolver`](API-Reference-parrot.tools.resolver).
 
 ## Alias `hydrate_mcp`
 
-Re-exported from [`parrot.tools.spec.hydrate_mcp`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.hydrate_mcp`](API-Reference-parrot.tools.spec).
 
 ## Alias `hydrate_params`
 
-Re-exported from [`parrot.tools.spec.hydrate_params`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.hydrate_params`](API-Reference-parrot.tools.spec).
 
 ## Alias `tooling_revision`
 
-Re-exported from [`parrot.tools.spec.tooling_revision`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.tooling_revision`](API-Reference-parrot.tools.spec).

@@ -1,6 +1,6 @@
 # parrot.tools.execution_plan.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/execution_plan/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/execution_plan/toolkit.py)
 
 ``ExecutionPlanToolkit`` — lets a plain ``BasicAgent`` trigger a deterministic
 tool-call DAG (``ExecutionPlan``) through a bounded tool call, with zero LLM
@@ -14,27 +14,27 @@ allowlist/catalog layering are added by TASK-2181/2182/2183 respectively.
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](ref:parrot.tools.toolkit).
+Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.tools.toolkit).
 
 ## Alias `AgentRegistry`
 
-Re-exported from [`parrot.registry.registry.AgentRegistry`](ref:parrot.registry.registry).
+Re-exported from [`parrot.registry.registry.AgentRegistry`](API-Reference-parrot.registry.registry).
 
 ## Alias `ArtifactRef`
 
-Re-exported from [`parrot.bots.flows.plan.ArtifactRef`](ref:parrot.bots.flows.plan).
+Re-exported from [`parrot.bots.flows.plan.ArtifactRef`](API-Reference-parrot.bots.flows.plan).
 
 ## Alias `CheckpointPersistenceError`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.CheckpointPersistenceError`](ref:parrot.bots.flows.core.checkpoint).
+Re-exported from [`parrot.bots.flows.core.checkpoint.CheckpointPersistenceError`](API-Reference-parrot.bots.flows.core.checkpoint).
 
 ## Alias `CheckpointStore`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.CheckpointStore`](ref:parrot.bots.flows.core.checkpoint).
+Re-exported from [`parrot.bots.flows.core.checkpoint.CheckpointStore`](API-Reference-parrot.bots.flows.core.checkpoint).
 
 ## Alias `ExecutionPlan`
 
-Re-exported from [`parrot.bots.flows.plan.ExecutionPlan`](ref:parrot.bots.flows.plan).
+Re-exported from [`parrot.bots.flows.plan.ExecutionPlan`](API-Reference-parrot.bots.flows.plan).
 
 ## Class `ExecutionPlanToolkit`
 
@@ -188,204 +188,204 @@ Returns: `ToolResult`
 
 ## Alias `FlowCheckpointer`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.FlowCheckpointer`](ref:parrot.bots.flows.core.checkpoint).
+Re-exported from [`parrot.bots.flows.core.checkpoint.FlowCheckpointer`](API-Reference-parrot.bots.flows.core.checkpoint).
 
 ## Alias `FlowContext`
 
-Re-exported from [`parrot.bots.flows.core.context.FlowContext`](ref:parrot.bots.flows.core.context).
+Re-exported from [`parrot.bots.flows.core.context.FlowContext`](API-Reference-parrot.bots.flows.core.context).
 
 ## Alias `FlowDefinition`
 
-Re-exported from [`parrot.bots.flows.flow.definition.FlowDefinition`](ref:parrot.bots.flows.flow.definition).
+Re-exported from [`parrot.bots.flows.flow.definition.FlowDefinition`](API-Reference-parrot.bots.flows.flow.definition).
 
 ## Alias `FlowLockedError`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.FlowLockedError`](ref:parrot.bots.flows.core.checkpoint).
+Re-exported from [`parrot.bots.flows.core.checkpoint.FlowLockedError`](API-Reference-parrot.bots.flows.core.checkpoint).
 
 ## Alias `FlowStateSerializer`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.FlowStateSerializer`](ref:parrot.bots.flows.core.checkpoint).
+Re-exported from [`parrot.bots.flows.core.checkpoint.FlowStateSerializer`](API-Reference-parrot.bots.flows.core.checkpoint).
 
 ## Alias `PLAN_RUN_SHARED_KEY`
 
-Re-exported from [`parrot.tools.execution_plan.models.PLAN_RUN_SHARED_KEY`](ref:parrot.tools.execution_plan.models).
+Re-exported from [`parrot.tools.execution_plan.models.PLAN_RUN_SHARED_KEY`](API-Reference-parrot.tools.execution_plan.models).
 
 ## Alias `PermissionContext`
 
-Re-exported from [`parrot.auth.permission.PermissionContext`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.PermissionContext`](API-Reference-parrot.auth.permission).
 
 ## Alias `PlanArtifactsArgs`
 
-Re-exported from [`parrot.tools.execution_plan.models.PlanArtifactsArgs`](ref:parrot.tools.execution_plan.models).
+Re-exported from [`parrot.tools.execution_plan.models.PlanArtifactsArgs`](API-Reference-parrot.tools.execution_plan.models).
 
 ## Alias `PlanAuthoringError`
 
-Re-exported from [`parrot.tools.execution_plan.planner.PlanAuthoringError`](ref:parrot.tools.execution_plan.planner).
+Re-exported from [`parrot.tools.execution_plan.planner.PlanAuthoringError`](API-Reference-parrot.tools.execution_plan.planner).
 
 ## Alias `PlanContinuation`
 
-Re-exported from [`parrot.tools.execution_plan.checkpoint.PlanContinuation`](ref:parrot.tools.execution_plan.checkpoint).
+Re-exported from [`parrot.tools.execution_plan.checkpoint.PlanContinuation`](API-Reference-parrot.tools.execution_plan.checkpoint).
 
 ## Alias `PlanDelta`
 
-Re-exported from [`parrot.tools.execution_plan.models.PlanDelta`](ref:parrot.tools.execution_plan.models).
+Re-exported from [`parrot.tools.execution_plan.models.PlanDelta`](API-Reference-parrot.tools.execution_plan.models).
 
 ## Alias `PlanExecuteArgs`
 
-Re-exported from [`parrot.tools.execution_plan.models.PlanExecuteArgs`](ref:parrot.tools.execution_plan.models).
+Re-exported from [`parrot.tools.execution_plan.models.PlanExecuteArgs`](API-Reference-parrot.tools.execution_plan.models).
 
 ## Alias `PlanFileStore`
 
-Re-exported from [`parrot.tools.execution_plan.store.PlanFileStore`](ref:parrot.tools.execution_plan.store).
+Re-exported from [`parrot.tools.execution_plan.store.PlanFileStore`](API-Reference-parrot.tools.execution_plan.store).
 
 ## Alias `PlanFlow`
 
-Re-exported from [`parrot.tools.execution_plan.checkpoint.PlanFlow`](ref:parrot.tools.execution_plan.checkpoint).
+Re-exported from [`parrot.tools.execution_plan.checkpoint.PlanFlow`](API-Reference-parrot.tools.execution_plan.checkpoint).
 
 ## Alias `PlanLoadError`
 
-Re-exported from [`parrot.tools.execution_plan.store.PlanLoadError`](ref:parrot.tools.execution_plan.store).
+Re-exported from [`parrot.tools.execution_plan.store.PlanLoadError`](API-Reference-parrot.tools.execution_plan.store).
 
 ## Alias `PlanMemoryBinding`
 
-Re-exported from [`parrot.tools.execution_plan.memory.PlanMemoryBinding`](ref:parrot.tools.execution_plan.memory).
+Re-exported from [`parrot.tools.execution_plan.memory.PlanMemoryBinding`](API-Reference-parrot.tools.execution_plan.memory).
 
 ## Alias `PlanPlanner`
 
-Re-exported from [`parrot.tools.execution_plan.planner.PlanPlanner`](ref:parrot.tools.execution_plan.planner).
+Re-exported from [`parrot.tools.execution_plan.planner.PlanPlanner`](API-Reference-parrot.tools.execution_plan.planner).
 
 ## Alias `PlanRecoveryConfig`
 
-Re-exported from [`parrot.tools.execution_plan.models.PlanRecoveryConfig`](ref:parrot.tools.execution_plan.models).
+Re-exported from [`parrot.tools.execution_plan.models.PlanRecoveryConfig`](API-Reference-parrot.tools.execution_plan.models).
 
 ## Alias `PlanRecoveryEnvelope`
 
-Re-exported from [`parrot.tools.execution_plan.models.PlanRecoveryEnvelope`](ref:parrot.tools.execution_plan.models).
+Re-exported from [`parrot.tools.execution_plan.models.PlanRecoveryEnvelope`](API-Reference-parrot.tools.execution_plan.models).
 
 ## Alias `PlanRepairArgs`
 
-Re-exported from [`parrot.tools.execution_plan.models.PlanRepairArgs`](ref:parrot.tools.execution_plan.models).
+Re-exported from [`parrot.tools.execution_plan.models.PlanRepairArgs`](API-Reference-parrot.tools.execution_plan.models).
 
 ## Alias `PlanResumeArgs`
 
-Re-exported from [`parrot.tools.execution_plan.models.PlanResumeArgs`](ref:parrot.tools.execution_plan.models).
+Re-exported from [`parrot.tools.execution_plan.models.PlanResumeArgs`](API-Reference-parrot.tools.execution_plan.models).
 
 ## Alias `PlanRun`
 
-Re-exported from [`parrot.tools.execution_plan.models.PlanRun`](ref:parrot.tools.execution_plan.models).
+Re-exported from [`parrot.tools.execution_plan.models.PlanRun`](API-Reference-parrot.tools.execution_plan.models).
 
 ## Alias `PlanRunError`
 
-Re-exported from [`parrot.tools.execution_plan.models.PlanRunError`](ref:parrot.tools.execution_plan.models).
+Re-exported from [`parrot.tools.execution_plan.models.PlanRunError`](API-Reference-parrot.tools.execution_plan.models).
 
 ## Alias `PlanRunManifest`
 
-Re-exported from [`parrot.tools.execution_plan.models.PlanRunManifest`](ref:parrot.tools.execution_plan.models).
+Re-exported from [`parrot.tools.execution_plan.models.PlanRunManifest`](API-Reference-parrot.tools.execution_plan.models).
 
 ## Alias `PlanRunMetadata`
 
-Re-exported from [`parrot.tools.execution_plan.models.PlanRunMetadata`](ref:parrot.tools.execution_plan.models).
+Re-exported from [`parrot.tools.execution_plan.models.PlanRunMetadata`](API-Reference-parrot.tools.execution_plan.models).
 
 ## Alias `PlanRunResolver`
 
-Re-exported from [`parrot.tools.execution_plan.runs.PlanRunResolver`](ref:parrot.tools.execution_plan.runs).
+Re-exported from [`parrot.tools.execution_plan.runs.PlanRunResolver`](API-Reference-parrot.tools.execution_plan.runs).
 
 ## Alias `PlanRunSummary`
 
-Re-exported from [`parrot.tools.execution_plan.models.PlanRunSummary`](ref:parrot.tools.execution_plan.models).
+Re-exported from [`parrot.tools.execution_plan.models.PlanRunSummary`](API-Reference-parrot.tools.execution_plan.models).
 
 ## Alias `PlanStatusArgs`
 
-Re-exported from [`parrot.tools.execution_plan.models.PlanStatusArgs`](ref:parrot.tools.execution_plan.models).
+Re-exported from [`parrot.tools.execution_plan.models.PlanStatusArgs`](API-Reference-parrot.tools.execution_plan.models).
 
 ## Alias `PlanValidateArgs`
 
-Re-exported from [`parrot.tools.execution_plan.models.PlanValidateArgs`](ref:parrot.tools.execution_plan.models).
+Re-exported from [`parrot.tools.execution_plan.models.PlanValidateArgs`](API-Reference-parrot.tools.execution_plan.models).
 
 ## Alias `RestoreError`
 
-Re-exported from [`parrot.tools.execution_plan.memory.RestoreError`](ref:parrot.tools.execution_plan.memory).
+Re-exported from [`parrot.tools.execution_plan.memory.RestoreError`](API-Reference-parrot.tools.execution_plan.memory).
 
 ## Alias `RunRecord`
 
-Re-exported from [`parrot.tools.execution_plan.models.RunRecord`](ref:parrot.tools.execution_plan.models).
+Re-exported from [`parrot.tools.execution_plan.models.RunRecord`](API-Reference-parrot.tools.execution_plan.models).
 
 ## Alias `TaskMemoryRuntime`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.config.TaskMemoryRuntime`](ref:parrot.tools.working_memory.task_memory.config).
+Re-exported from [`parrot.tools.working_memory.task_memory.config.TaskMemoryRuntime`](API-Reference-parrot.tools.working_memory.task_memory.config).
 
 ## Alias `TaskScope`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.models.TaskScope`](ref:parrot.tools.working_memory.task_memory.models).
+Re-exported from [`parrot.tools.working_memory.task_memory.models.TaskScope`](API-Reference-parrot.tools.working_memory.task_memory.models).
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot.tools.abstract.ToolResult`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.ToolResult`](API-Reference-parrot.tools.abstract).
 
 ## Alias `ValidationReport`
 
-Re-exported from [`parrot.bots.flows.plan.validator.ValidationReport`](ref:parrot.bots.flows.plan.validator).
+Re-exported from [`parrot.bots.flows.plan.validator.ValidationReport`](API-Reference-parrot.bots.flows.plan.validator).
 
 ## Alias `WorkingMemoryToolkit`
 
-Re-exported from [`parrot.tools.working_memory.tool.WorkingMemoryToolkit`](ref:parrot.tools.working_memory.tool).
+Re-exported from [`parrot.tools.working_memory.tool.WorkingMemoryToolkit`](API-Reference-parrot.tools.working_memory.tool).
 
 ## Alias `build_catalog`
 
-Re-exported from [`parrot.tools.execution_plan.catalog.build_catalog`](ref:parrot.tools.execution_plan.catalog).
+Re-exported from [`parrot.tools.execution_plan.catalog.build_catalog`](API-Reference-parrot.tools.execution_plan.catalog).
 
 ## Alias `build_manifest`
 
-Re-exported from [`parrot.bots.flows.plan.build_manifest`](ref:parrot.bots.flows.plan).
+Re-exported from [`parrot.bots.flows.plan.build_manifest`](API-Reference-parrot.bots.flows.plan).
 
 ## Alias `build_plan_flow`
 
-Re-exported from [`parrot.tools.execution_plan.checkpoint.build_plan_flow`](ref:parrot.tools.execution_plan.checkpoint).
+Re-exported from [`parrot.tools.execution_plan.checkpoint.build_plan_flow`](API-Reference-parrot.tools.execution_plan.checkpoint).
 
 ## Alias `eligible_repair_nodes`
 
-Re-exported from [`parrot.tools.execution_plan.repair.eligible_repair_nodes`](ref:parrot.tools.execution_plan.repair).
+Re-exported from [`parrot.tools.execution_plan.repair.eligible_repair_nodes`](API-Reference-parrot.tools.execution_plan.repair).
 
 ## Alias `get_checkpoint_store`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.get_checkpoint_store`](ref:parrot.bots.flows.core.checkpoint).
+Re-exported from [`parrot.bots.flows.core.checkpoint.get_checkpoint_store`](API-Reference-parrot.bots.flows.core.checkpoint).
 
 ## Alias `merge_delta`
 
-Re-exported from [`parrot.tools.execution_plan.repair.merge_delta`](ref:parrot.tools.execution_plan.repair).
+Re-exported from [`parrot.tools.execution_plan.repair.merge_delta`](API-Reference-parrot.tools.execution_plan.repair).
 
 ## Alias `plan_fingerprint`
 
-Re-exported from [`parrot.tools.execution_plan.runs.plan_fingerprint`](ref:parrot.tools.execution_plan.runs).
+Re-exported from [`parrot.tools.execution_plan.runs.plan_fingerprint`](API-Reference-parrot.tools.execution_plan.runs).
 
 ## Alias `plan_run_projector`
 
-Re-exported from [`parrot.tools.execution_plan.checkpoint.plan_run_projector`](ref:parrot.tools.execution_plan.checkpoint).
+Re-exported from [`parrot.tools.execution_plan.checkpoint.plan_run_projector`](API-Reference-parrot.tools.execution_plan.checkpoint).
 
 ## Alias `process_identity`
 
-Re-exported from [`parrot.tools.execution_plan.runs.process_identity`](ref:parrot.tools.execution_plan.runs).
+Re-exported from [`parrot.tools.execution_plan.runs.process_identity`](API-Reference-parrot.tools.execution_plan.runs).
 
 ## Alias `protected_node_ids`
 
-Re-exported from [`parrot.tools.execution_plan.repair.protected_node_ids`](ref:parrot.tools.execution_plan.repair).
+Re-exported from [`parrot.tools.execution_plan.repair.protected_node_ids`](API-Reference-parrot.tools.execution_plan.repair).
 
 ## Alias `register_plan_checkpoint_types`
 
-Re-exported from [`parrot.tools.execution_plan.runs.register_plan_checkpoint_types`](ref:parrot.tools.execution_plan.runs).
+Re-exported from [`parrot.tools.execution_plan.runs.register_plan_checkpoint_types`](API-Reference-parrot.tools.execution_plan.runs).
 
 ## Alias `select_latest`
 
-Re-exported from [`parrot.tools.execution_plan.runs.select_latest`](ref:parrot.tools.execution_plan.runs).
+Re-exported from [`parrot.tools.execution_plan.runs.select_latest`](API-Reference-parrot.tools.execution_plan.runs).
 
 ## Alias `tool_schema`
 
-Re-exported from [`parrot.tools.decorators.tool_schema`](ref:parrot.tools.decorators).
+Re-exported from [`parrot.tools.decorators.tool_schema`](API-Reference-parrot.tools.decorators).
 
 ## Alias `validate_delta`
 
-Re-exported from [`parrot.tools.execution_plan.repair.validate_delta`](ref:parrot.tools.execution_plan.repair).
+Re-exported from [`parrot.tools.execution_plan.repair.validate_delta`](API-Reference-parrot.tools.execution_plan.repair).
 
 ## Alias `validate_with_allowlist`
 
-Re-exported from [`parrot.tools.execution_plan.catalog.validate_with_allowlist`](ref:parrot.tools.execution_plan.catalog).
+Re-exported from [`parrot.tools.execution_plan.catalog.validate_with_allowlist`](API-Reference-parrot.tools.execution_plan.catalog).

@@ -1,6 +1,6 @@
 # parrot.integrations.matrix.crew.swarm_toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/swarm_toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/swarm_toolkit.py)
 
 Agent-facing swarm toolkit for the Matrix agent swarm (FEAT-463).
 
@@ -12,7 +12,7 @@ discover/post to swarm channels.
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot.tools.AbstractToolkit`](ref:parrot.tools).
+Re-exported from [`parrot.tools.AbstractToolkit`](API-Reference-parrot.tools).
 
 ## Class `AgentSwarmToolkit`
 
@@ -106,22 +106,22 @@ Returns: `str` — The id of the sent event, or a ``"forbidden: ..."`` message w
 
 ## Alias `ChannelManager`
 
-Re-exported from [`parrot.integrations.matrix.crew.channels.ChannelManager`](ref:parrot.integrations.matrix.crew.channels).
+Re-exported from [`parrot.integrations.matrix.crew.channels.ChannelManager`](API-Reference-parrot.integrations.matrix.crew.channels).
 
 ## Alias `MatrixAppService`
 
-Re-exported from [`parrot.integrations.matrix.appservice.MatrixAppService`](ref:parrot.integrations.matrix.appservice).
+Re-exported from [`parrot.integrations.matrix.appservice.MatrixAppService`](API-Reference-parrot.integrations.matrix.appservice).
 
 ## Alias `MatrixCrewRegistry`
 
-Re-exported from [`parrot.integrations.matrix.crew.registry.MatrixCrewRegistry`](ref:parrot.integrations.matrix.crew.registry).
+Re-exported from [`parrot.integrations.matrix.crew.registry.MatrixCrewRegistry`](API-Reference-parrot.integrations.matrix.crew.registry).
 
 ## Alias `TunnelRegistry`
 
-Re-exported from [`parrot.integrations.matrix.crew.tunnel.TunnelRegistry`](ref:parrot.integrations.matrix.crew.tunnel).
+Re-exported from [`parrot.integrations.matrix.crew.tunnel.TunnelRegistry`](API-Reference-parrot.integrations.matrix.crew.tunnel).
 
 ## Alias `ctx`
 
-Re-exported from [`parrot.integrations.matrix.crew.context`](ref:parrot.integrations.matrix.crew).
+Re-exported from [`parrot.integrations.matrix.crew.context`](API-Reference-parrot.integrations.matrix.crew).
 
 ## Attribute `logger`

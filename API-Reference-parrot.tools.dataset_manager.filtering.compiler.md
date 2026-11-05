@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.filtering.compiler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/dataset_manager/filtering/compiler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/dataset_manager/filtering/compiler.py)
 
 Filter Compiler for FEAT-225 Module 3.
 
@@ -89,4 +89,4 @@ is malformed.
 
 ## Alias `FilterCondition`
 
-Re-exported from [`parrot.tools.dataset_manager.filtering.contracts.FilterCondition`](ref:parrot.tools.dataset_manager.filtering.contracts).
+Re-exported from [`parrot.tools.dataset_manager.filtering.contracts.FilterCondition`](API-Reference-parrot.tools.dataset_manager.filtering.contracts).

@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.google.assets
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/google/assets.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/google/assets.py)
 
 Managed assets for Google Antigravity / Gemini CLI WikiToolkit integration.
 
@@ -30,7 +30,7 @@ Managed assets for Google Antigravity / Gemini CLI WikiToolkit integration.
 
 ## Alias `ToolkitSection`
 
-Re-exported from [`parrot.mcp.toolkit_config.ToolkitSection`](ref:parrot.mcp.toolkit_config).
+Re-exported from [`parrot.mcp.toolkit_config.ToolkitSection`](API-Reference-parrot.mcp.toolkit_config).
 
 ## Function `bookstore_mcp_entry`
 
@@ -91,7 +91,7 @@ Returns: `str`
 
 ## Alias `script_path`
 
-Re-exported from [`parrot.launcher.script_path`](ref:parrot.launcher).
+Re-exported from [`parrot.launcher.script_path`](API-Reference-parrot.launcher).
 
 ## Function `toolkit_mcp_entries`
 

@@ -1,6 +1,6 @@
 # parrot.rerankers.local
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-embeddings/src/parrot/rerankers/local.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-embeddings/src/parrot/rerankers/local.py)
 
 Local cross-encoder reranker implementation.
 
@@ -23,7 +23,7 @@ Device/precision autodetection:
 
 ## Alias `AbstractReranker`
 
-Re-exported from [`parrot.rerankers.abstract.AbstractReranker`](ref:parrot.rerankers.abstract).
+Re-exported from [`parrot.rerankers.abstract.AbstractReranker`](API-Reference-parrot.rerankers.abstract).
 
 ## Class `LocalCrossEncoderReranker`
 
@@ -68,14 +68,14 @@ triple and should not be unloaded unilaterally.
 
 ## Alias `RerankedDocument`
 
-Re-exported from [`parrot.rerankers.models.RerankedDocument`](ref:parrot.rerankers.models).
+Re-exported from [`parrot.rerankers.models.RerankedDocument`](API-Reference-parrot.rerankers.models).
 
 ## Alias `RerankerConfig`
 
-Re-exported from [`parrot.rerankers.models.RerankerConfig`](ref:parrot.rerankers.models).
+Re-exported from [`parrot.rerankers.models.RerankerConfig`](API-Reference-parrot.rerankers.models).
 
 ## Alias `SearchResult`
 
-Re-exported from [`parrot.models.stores.SearchResult`](ref:parrot.models.stores).
+Re-exported from [`parrot.models.stores.SearchResult`](API-Reference-parrot.models.stores).
 
 ## Attribute `logger`

@@ -1,20 +1,20 @@
 # parrot.squawk.server.promotion
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-squawk/src/parrot/squawk/server/promotion.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-squawk/src/parrot/squawk/server/promotion.py)
 
 Promotion loop: LLM-backed call patterns → drafted deterministic capability → human approval (Q10, D12).
 
 ## Alias `CallCost`
 
-Re-exported from [`parrot.interagent.CallCost`](ref:parrot.interagent).
+Re-exported from [`parrot.interagent.CallCost`](API-Reference-parrot.interagent).
 
 ## Alias `CallerIdentity`
 
-Re-exported from [`parrot.interagent.CallerIdentity`](ref:parrot.interagent).
+Re-exported from [`parrot.interagent.CallerIdentity`](API-Reference-parrot.interagent).
 
 ## Alias `CapabilityBinding`
 
-Re-exported from [`parrot.squawk.contract.CapabilityBinding`](ref:parrot.squawk.contract).
+Re-exported from [`parrot.squawk.contract.CapabilityBinding`](API-Reference-parrot.squawk.contract).
 
 ## Class `PromotionAnalyzer`
 
@@ -93,24 +93,24 @@ Fields:
 
 ## Alias `ServedLedger`
 
-Re-exported from [`parrot.squawk.server.ledger.ServedLedger`](ref:parrot.squawk.server.ledger).
+Re-exported from [`parrot.squawk.server.ledger.ServedLedger`](API-Reference-parrot.squawk.server.ledger).
 
 ## Alias `ServedLedgerEntry`
 
-Re-exported from [`parrot.interagent.ServedLedgerEntry`](ref:parrot.interagent).
+Re-exported from [`parrot.interagent.ServedLedgerEntry`](API-Reference-parrot.interagent).
 
 ## Alias `SquawkCapability`
 
-Re-exported from [`parrot.interagent.SquawkCapability`](ref:parrot.interagent).
+Re-exported from [`parrot.interagent.SquawkCapability`](API-Reference-parrot.interagent).
 
 ## Alias `SquawkContract`
 
-Re-exported from [`parrot.interagent.SquawkContract`](ref:parrot.interagent).
+Re-exported from [`parrot.interagent.SquawkContract`](API-Reference-parrot.interagent).
 
 ## Alias `build_contract`
 
-Re-exported from [`parrot.squawk.contract.build_contract`](ref:parrot.squawk.contract).
+Re-exported from [`parrot.squawk.contract.build_contract`](API-Reference-parrot.squawk.contract).
 
 ## Alias `check_version_rules`
 
-Re-exported from [`parrot.squawk.contract.bindings.check_version_rules`](ref:parrot.squawk.contract.bindings).
+Re-exported from [`parrot.squawk.contract.bindings.check_version_rules`](API-Reference-parrot.squawk.contract.bindings).

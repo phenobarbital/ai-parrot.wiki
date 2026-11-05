@@ -1,6 +1,6 @@
 # parrot.handlers.agents.ephemeral
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/agents/ephemeral.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/agents/ephemeral.py)
 
 HTTP handler for ephemeral user agent lifecycle (FEAT-149 TASK-1040).
 

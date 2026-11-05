@@ -1,6 +1,6 @@
 # parrot_tools.computer.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/computer/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/computer/toolkit.py)
 
 ComputerInteractionToolkit — AbstractToolkit subclass for computer-use actions.
 
@@ -10,7 +10,7 @@ and task/loop execution as agent-callable tools. Handles coordinate normalizatio
 
 ## Alias `AsyncComputerBackend`
 
-Re-exported from [`parrot_tools.computer.backend.AsyncComputerBackend`](ref:parrot_tools.computer.backend).
+Re-exported from [`parrot_tools.computer.backend.AsyncComputerBackend`](API-Reference-parrot_tools.computer.backend).
 
 ## Class `ComputerInteractionToolkit`
 
@@ -376,10 +376,10 @@ Returns: `dict` — Dict confirming the abort signal was set.
 
 ## Alias `ComputerTask`
 
-Re-exported from [`parrot_tools.computer.models.ComputerTask`](ref:parrot_tools.computer.models).
+Re-exported from [`parrot_tools.computer.models.ComputerTask`](API-Reference-parrot_tools.computer.models).
 
 ## Alias `EnvState`
 
-Re-exported from [`parrot_tools.computer.models.EnvState`](ref:parrot_tools.computer.models).
+Re-exported from [`parrot_tools.computer.models.EnvState`](API-Reference-parrot_tools.computer.models).
 
 ## Attribute `logger`

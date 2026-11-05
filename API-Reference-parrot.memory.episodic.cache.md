@@ -1,6 +1,6 @@
 # parrot.memory.episodic.cache
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/memory/episodic/cache.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/memory/episodic/cache.py)
 
 Redis hot cache for episodic memory.
 
@@ -94,10 +94,10 @@ episode HASHes referenced by the ZSET.
 
 ## Alias `EpisodicMemory`
 
-Re-exported from [`parrot.memory.episodic.models.EpisodicMemory`](ref:parrot.memory.episodic.models).
+Re-exported from [`parrot.memory.episodic.models.EpisodicMemory`](API-Reference-parrot.memory.episodic.models).
 
 ## Alias `MemoryNamespace`
 
-Re-exported from [`parrot.memory.episodic.models.MemoryNamespace`](ref:parrot.memory.episodic.models).
+Re-exported from [`parrot.memory.episodic.models.MemoryNamespace`](API-Reference-parrot.memory.episodic.models).
 
 ## Attribute `logger`

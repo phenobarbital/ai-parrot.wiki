@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.export_html
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/graphindex/export_html.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/graphindex/export_html.py)
 
 GraphIndex HTML export — interactive, self-contained knowledge-graph map.
 

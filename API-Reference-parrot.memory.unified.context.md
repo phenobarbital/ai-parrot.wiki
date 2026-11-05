@@ -1,6 +1,6 @@
 # parrot.memory.unified.context
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/memory/unified/context.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/memory/unified/context.py)
 
 Context assembler for unified memory — priority-based token budgeting.
 
@@ -44,10 +44,10 @@ Returns: `MemoryContext` — MemoryContext with filled sections and accurate tok
 
 ## Alias `MemoryConfig`
 
-Re-exported from [`parrot.memory.unified.models.MemoryConfig`](ref:parrot.memory.unified.models).
+Re-exported from [`parrot.memory.unified.models.MemoryConfig`](API-Reference-parrot.memory.unified.models).
 
 ## Alias `MemoryContext`
 
-Re-exported from [`parrot.memory.unified.models.MemoryContext`](ref:parrot.memory.unified.models).
+Re-exported from [`parrot.memory.unified.models.MemoryContext`](API-Reference-parrot.memory.unified.models).
 
 ## Attribute `logger`

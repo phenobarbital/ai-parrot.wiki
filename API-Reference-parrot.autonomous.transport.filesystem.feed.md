@@ -1,6 +1,6 @@
 # parrot.autonomous.transport.filesystem.feed
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/autonomous/transport/filesystem/feed.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/autonomous/transport/filesystem/feed.py)
 
 ActivityFeed — global append-only JSONL event log.
 
@@ -46,6 +46,6 @@ Returns: `List[Dict[str, Any]]` — List of event dicts, oldest first. Empty lis
 
 ## Alias `FilesystemTransportConfig`
 
-Re-exported from [`parrot.autonomous.transport.filesystem.config.FilesystemTransportConfig`](ref:parrot.autonomous.transport.filesystem.config).
+Re-exported from [`parrot.autonomous.transport.filesystem.config.FilesystemTransportConfig`](API-Reference-parrot.autonomous.transport.filesystem.config).
 
 ## Attribute `logger`

@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.snippets.approval
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/snippets/approval.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/snippets/approval.py)
 
 Tenant snippet approval service (FEAT-459 / M6).
 
@@ -17,7 +17,7 @@ minimal M15 stub landing early over blocking this task).
 
 ## Alias `CapabilityManifest`
 
-Re-exported from [`parrot_formdesigner.core.snippets.CapabilityManifest`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.CapabilityManifest`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Attribute `ConformanceCheckFn`
 
@@ -34,7 +34,7 @@ Attributes:
 
 ## Alias `DbSnippetStore`
 
-Re-exported from [`parrot_formdesigner.services.snippets.db_store.DbSnippetStore`](ref:parrot_formdesigner.services.snippets.db_store).
+Re-exported from [`parrot_formdesigner.services.snippets.db_store.DbSnippetStore`](API-Reference-parrot_formdesigner.services.snippets.db_store).
 
 ## Class `SnippetApprovalService`
 
@@ -144,14 +144,14 @@ Returns: `list[SnippetBundle]`
 
 ## Alias `SnippetBundle`
 
-Re-exported from [`parrot_formdesigner.core.snippets.SnippetBundle`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.SnippetBundle`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Alias `SnippetSource`
 
-Re-exported from [`parrot_formdesigner.core.snippets.SnippetSource`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.SnippetSource`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Alias `SnippetStatus`
 
-Re-exported from [`parrot_formdesigner.core.snippets.SnippetStatus`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.SnippetStatus`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Attribute `logger`

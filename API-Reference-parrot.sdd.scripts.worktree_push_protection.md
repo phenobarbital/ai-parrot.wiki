@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.worktree_push_protection
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/sdd/scripts/worktree_push_protection.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/scripts/worktree_push_protection.py)
 
 Provision or remove sandbox push protection on one SDD linked worktree (host only).
 
@@ -12,15 +12,15 @@ worktrees are never touched.
 
 ## Alias `EXIT_OK`
 
-Re-exported from [`parrot.sdd.scripts.worktree_sync.EXIT_OK`](ref:parrot.sdd.scripts.worktree_sync).
+Re-exported from [`parrot.sdd.scripts.worktree_sync.EXIT_OK`](API-Reference-parrot.sdd.scripts.worktree_sync).
 
 ## Alias `EXIT_TARGET`
 
-Re-exported from [`parrot.sdd.scripts.worktree_sync.EXIT_TARGET`](ref:parrot.sdd.scripts.worktree_sync).
+Re-exported from [`parrot.sdd.scripts.worktree_sync.EXIT_TARGET`](API-Reference-parrot.sdd.scripts.worktree_sync).
 
 ## Alias `EXIT_TRANSPORT`
 
-Re-exported from [`parrot.sdd.scripts.worktree_sync.EXIT_TRANSPORT`](ref:parrot.sdd.scripts.worktree_sync).
+Re-exported from [`parrot.sdd.scripts.worktree_sync.EXIT_TRANSPORT`](API-Reference-parrot.sdd.scripts.worktree_sync).
 
 ## Attribute `NO_PUSH`
 
@@ -40,7 +40,7 @@ Fields:
 
 ## Alias `SyncError`
 
-Re-exported from [`parrot.sdd.scripts.worktree_sync.SyncError`](ref:parrot.sdd.scripts.worktree_sync).
+Re-exported from [`parrot.sdd.scripts.worktree_sync.SyncError`](API-Reference-parrot.sdd.scripts.worktree_sync).
 
 ## Function `disable`
 
@@ -77,7 +77,7 @@ Raises:
 
 ## Alias `in_sandbox`
 
-Re-exported from [`parrot.sdd.scripts.worktree_sync.in_sandbox`](ref:parrot.sdd.scripts.worktree_sync).
+Re-exported from [`parrot.sdd.scripts.worktree_sync.in_sandbox`](API-Reference-parrot.sdd.scripts.worktree_sync).
 
 ## Function `main`
 
@@ -93,8 +93,8 @@ Returns: `int`
 
 ## Alias `push_protection_ok`
 
-Re-exported from [`parrot.sdd.scripts.worktree_sync.push_protection_ok`](ref:parrot.sdd.scripts.worktree_sync).
+Re-exported from [`parrot.sdd.scripts.worktree_sync.push_protection_ok`](API-Reference-parrot.sdd.scripts.worktree_sync).
 
 ## Alias `resolve_target`
 
-Re-exported from [`parrot.sdd.scripts.worktree_sync.resolve_target`](ref:parrot.sdd.scripts.worktree_sync).
+Re-exported from [`parrot.sdd.scripts.worktree_sync.resolve_target`](API-Reference-parrot.sdd.scripts.worktree_sync).

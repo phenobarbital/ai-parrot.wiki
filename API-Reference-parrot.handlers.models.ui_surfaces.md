@@ -1,6 +1,6 @@
 # parrot.handlers.models.ui_surfaces
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/models/ui_surfaces.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/models/ui_surfaces.py)
 
 PgUISurfaceStore — persistence for the ui_surfaces plane (FEAT-492).
 
@@ -281,10 +281,10 @@ Fields:
 
 ## Alias `default_dsn`
 
-Re-exported from [`parrot.conf.default_dsn`](ref:parrot.conf).
+Re-exported from [`parrot.conf.default_dsn`](API-Reference-parrot.conf).
 
 ## Alias `has_data_sources`
 
-Re-exported from [`parrot.outputs.a2ui.linked.has_data_sources`](ref:parrot.outputs.a2ui.linked).
+Re-exported from [`parrot.outputs.a2ui.linked.has_data_sources`](API-Reference-parrot.outputs.a2ui.linked).
 
 ## Attribute `logger`

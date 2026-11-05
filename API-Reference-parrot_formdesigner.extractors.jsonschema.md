@@ -1,6 +1,6 @@
 # parrot_formdesigner.extractors.jsonschema
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/extractors/jsonschema.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/extractors/jsonschema.py)
 
 JSON Schema extractor for FormSchema generation.
 
@@ -10,39 +10,39 @@ format keywords, enum conversion, and oneOf/anyOf union types.
 
 ## Alias `DependencyRule`
 
-Re-exported from [`parrot_formdesigner.core.constraints.DependencyRule`](ref:parrot_formdesigner.core.constraints).
+Re-exported from [`parrot_formdesigner.core.constraints.DependencyRule`](API-Reference-parrot_formdesigner.core.constraints).
 
 ## Alias `EntityRef`
 
-Re-exported from [`parrot_formdesigner.core.relations.EntityRef`](ref:parrot_formdesigner.core.relations).
+Re-exported from [`parrot_formdesigner.core.relations.EntityRef`](API-Reference-parrot_formdesigner.core.relations).
 
 ## Alias `FieldConstraints`
 
-Re-exported from [`parrot_formdesigner.core.constraints.FieldConstraints`](ref:parrot_formdesigner.core.constraints).
+Re-exported from [`parrot_formdesigner.core.constraints.FieldConstraints`](API-Reference-parrot_formdesigner.core.constraints).
 
 ## Alias `FieldOption`
 
-Re-exported from [`parrot_formdesigner.core.options.FieldOption`](ref:parrot_formdesigner.core.options).
+Re-exported from [`parrot_formdesigner.core.options.FieldOption`](API-Reference-parrot_formdesigner.core.options).
 
 ## Alias `FieldType`
 
-Re-exported from [`parrot_formdesigner.core.types.FieldType`](ref:parrot_formdesigner.core.types).
+Re-exported from [`parrot_formdesigner.core.types.FieldType`](API-Reference-parrot_formdesigner.core.types).
 
 ## Alias `FormField`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormField`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormField`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSection`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSection`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSection`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSubsection`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSubsection`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSubsection`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Attribute `JSONSchemaExtractor`
 
@@ -76,18 +76,18 @@ Returns: `FormSchema` — FormSchema representing the JSON Schema structure.
 
 ## Alias `OptionsSource`
 
-Re-exported from [`parrot_formdesigner.core.options.OptionsSource`](ref:parrot_formdesigner.core.options).
+Re-exported from [`parrot_formdesigner.core.options.OptionsSource`](API-Reference-parrot_formdesigner.core.options).
 
 ## Alias `PostDependency`
 
-Re-exported from [`parrot_formdesigner.core.constraints.PostDependency`](ref:parrot_formdesigner.core.constraints).
+Re-exported from [`parrot_formdesigner.core.constraints.PostDependency`](API-Reference-parrot_formdesigner.core.constraints).
 
 ## Alias `RelationSpec`
 
-Re-exported from [`parrot_formdesigner.core.relations.RelationSpec`](ref:parrot_formdesigner.core.relations).
+Re-exported from [`parrot_formdesigner.core.relations.RelationSpec`](API-Reference-parrot_formdesigner.core.relations).
 
 ## Attribute `logger`
 
 ## Alias `resolve_rule_references`
 
-Re-exported from [`parrot_formdesigner.core.resolution.resolve_rule_references`](ref:parrot_formdesigner.core.resolution).
+Re-exported from [`parrot_formdesigner.core.resolution.resolve_rule_references`](API-Reference-parrot_formdesigner.core.resolution).

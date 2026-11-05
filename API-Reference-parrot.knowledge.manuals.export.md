@@ -1,6 +1,6 @@
 # parrot.knowledge.manuals.export
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/manuals/export.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/manuals/export.py)
 
 Offline export bundle for one manual revision (FEAT-601 M14, Q9).
 
@@ -42,11 +42,11 @@ Fields:
 
 ## Alias `ManualCard`
 
-Re-exported from [`parrot.knowledge.manuals.models.ManualCard`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.ManualCard`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Alias `Tip`
 
-Re-exported from [`parrot.knowledge.manuals.models.Tip`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.Tip`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Function `export_bundle`
 

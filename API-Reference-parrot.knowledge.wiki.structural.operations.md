@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.structural.operations
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/structural/operations.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/structural/operations.py)
 
 Framework-free structural plane operations (FEAT-540 M3).
 
@@ -34,19 +34,19 @@ Fields:
 
 ## Alias `DEFAULT_BUDGET_TOKENS`
 
-Re-exported from [`parrot.knowledge.wiki.context.DEFAULT_BUDGET_TOKENS`](ref:parrot.knowledge.wiki.context).
+Re-exported from [`parrot.knowledge.wiki.context.DEFAULT_BUDGET_TOKENS`](API-Reference-parrot.knowledge.wiki.context).
 
 ## Alias `OperationResult`
 
-Re-exported from [`parrot.knowledge.wiki.operations.OperationResult`](ref:parrot.knowledge.wiki.operations).
+Re-exported from [`parrot.knowledge.wiki.operations.OperationResult`](API-Reference-parrot.knowledge.wiki.operations).
 
 ## Alias `SymbolHit`
 
-Re-exported from [`parrot.knowledge.wiki.structural.service.SymbolHit`](ref:parrot.knowledge.wiki.structural.service).
+Re-exported from [`parrot.knowledge.wiki.structural.service.SymbolHit`](API-Reference-parrot.knowledge.wiki.structural.service).
 
 ## Alias `SymbolKind`
 
-Re-exported from [`parrot.knowledge.wiki.symbols.SymbolKind`](ref:parrot.knowledge.wiki.symbols).
+Re-exported from [`parrot.knowledge.wiki.symbols.SymbolKind`](API-Reference-parrot.knowledge.wiki.symbols).
 
 ## Class `SymbolLookupInput`
 
@@ -107,4 +107,4 @@ Returns: `OperationResult`
 
 ## Alias `truncate_to_tokens`
 
-Re-exported from [`parrot.knowledge.wiki.context.truncate_to_tokens`](ref:parrot.knowledge.wiki.context).
+Re-exported from [`parrot.knowledge.wiki.context.truncate_to_tokens`](API-Reference-parrot.knowledge.wiki.context).

@@ -1,6 +1,6 @@
 # parrot.handlers.jobs.job
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/jobs/job.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/jobs/job.py)
 
 Job Manager for Asynchronous Crew Execution.
 
@@ -12,7 +12,7 @@ every job mutation to Redis, making jobs durable across server restarts.
 
 ## Alias `Job`
 
-Re-exported from [`parrot.handlers.jobs.models.Job`](ref:parrot.handlers.jobs.models).
+Re-exported from [`parrot.handlers.jobs.models.Job`](API-Reference-parrot.handlers.jobs.models).
 
 ## Class `JobManager`
 
@@ -228,8 +228,8 @@ Returns: `Optional[Job]` — Job if found in memory, None otherwise.
 
 ## Alias `JobStatus`
 
-Re-exported from [`parrot.handlers.jobs.models.JobStatus`](ref:parrot.handlers.jobs.models).
+Re-exported from [`parrot.handlers.jobs.models.JobStatus`](API-Reference-parrot.handlers.jobs.models).
 
 ## Alias `RedisJobStore`
 
-Re-exported from [`parrot.handlers.jobs.redis_store.RedisJobStore`](ref:parrot.handlers.jobs.redis_store).
+Re-exported from [`parrot.handlers.jobs.redis_store.RedisJobStore`](API-Reference-parrot.handlers.jobs.redis_store).

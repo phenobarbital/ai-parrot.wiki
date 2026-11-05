@@ -1,6 +1,6 @@
 # parrot.observability.cost
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/observability/cost/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/observability/cost/__init__.py)
 
 parrot.observability.cost — USD cost calculation for LLM calls.
 
@@ -10,11 +10,11 @@ Namespace package. Concrete calculator lives in:
 
 ## Alias `AfterClientCallEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.AfterClientCallEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.AfterClientCallEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `CostCalculator`
 
-Re-exported from [`parrot.observability.cost.calculator.CostCalculator`](ref:parrot.observability.cost.calculator).
+Re-exported from [`parrot.observability.cost.calculator.CostCalculator`](API-Reference-parrot.observability.cost.calculator).
 
 ## Function `backfill_estimated_cost`
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.export
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/export.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/export.py)
 
 OKF v0.1 bundle export for the LLM Wiki (export-only boundary).
 
@@ -24,7 +24,7 @@ OKF types are producer-defined, so this remains conformant.
 
 ## Alias `BaseWikiStore`
 
-Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Attribute `CATEGORY_TO_OKF_TYPE`
 
@@ -80,7 +80,7 @@ Returns: `WikiExportReport` — class:`WikiExportReport`.
 
 ## Alias `flatten_concept_id_for_filename`
 
-Re-exported from [`parrot.knowledge.okf.utils.flatten_concept_id_for_filename`](ref:parrot.knowledge.okf.utils).
+Re-exported from [`parrot.knowledge.okf.utils.flatten_concept_id_for_filename`](API-Reference-parrot.knowledge.okf.utils).
 
 ## Function `generate_index`
 

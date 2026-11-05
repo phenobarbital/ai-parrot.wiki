@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.publish
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/graphindex/publish.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/graphindex/publish.py)
 
 GraphPublisher — the durable write path for agent graph memory.
 
@@ -17,15 +17,15 @@ backend exposing ``apply_update`` / ``get_commit`` / ``list_commits`` /
 
 ## Alias `AssertionMeta`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.AssertionMeta`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.AssertionMeta`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `CommitReceipt`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.CommitReceipt`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.CommitReceipt`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `GraphPersistence`
 
-Re-exported from [`parrot.knowledge.graphindex.protocols.GraphPersistence`](ref:parrot.knowledge.graphindex.protocols).
+Re-exported from [`parrot.knowledge.graphindex.protocols.GraphPersistence`](API-Reference-parrot.knowledge.graphindex.protocols).
 
 ## Class `GraphPublisher`
 
@@ -88,14 +88,14 @@ Returns: `dict[str, Any]` — ``{"status": "reverted", ...}`` or ``{"error": ...
 
 ## Alias `GraphUpdate`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.GraphUpdate`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.GraphUpdate`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `Provenance`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.Provenance`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.Provenance`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `TenantContext`
 
-Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Attribute `logger`

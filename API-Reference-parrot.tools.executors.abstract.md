@@ -1,6 +1,6 @@
 # parrot.tools.executors.abstract
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/executors/abstract.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/executors/abstract.py)
 
 Abstract executor interface and serializable envelope.
 
@@ -10,7 +10,7 @@ on by the remote runtime.
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Class `AbstractToolExecutor`
 
@@ -60,7 +60,7 @@ Idempotent: calling ``close()`` multiple times must not raise.
 
 ## Alias `PermissionContext`
 
-Re-exported from [`parrot.auth.permission.PermissionContext`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.PermissionContext`](API-Reference-parrot.auth.permission).
 
 ## Class `ToolExecutionEnvelope`
 
@@ -82,11 +82,11 @@ Fields:
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot.tools.abstract.ToolResult`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.ToolResult`](API-Reference-parrot.tools.abstract).
 
 ## Alias `TraceContext`
 
-Re-exported from [`parrot.core.events.lifecycle.trace.TraceContext`](ref:parrot.core.events.lifecycle.trace).
+Re-exported from `parrot.core.events.lifecycle.trace.TraceContext`.
 
 ## Function `build_envelope_from_tool`
 

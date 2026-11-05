@@ -1,6 +1,6 @@
 # parrot.bots.flows.crew.nodes
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/flows/crew/nodes.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/flows/crew/nodes.py)
 
 Crew-specific node type for AgentCrew orchestration.
 
@@ -23,8 +23,8 @@ combined into a single natural-language prompt string.
 
 ## Alias `DependencyResults`
 
-Re-exported from [`parrot.bots.flows.core.types.DependencyResults`](ref:parrot.bots.flows.core.types).
+Re-exported from [`parrot.bots.flows.core.types.DependencyResults`](API-Reference-parrot.bots.flows.core.types).
 
 ## Alias `FlowContext`
 
-Re-exported from [`parrot.bots.flows.core.context.FlowContext`](ref:parrot.bots.flows.core.context).
+Re-exported from [`parrot.bots.flows.core.context.FlowContext`](API-Reference-parrot.bots.flows.core.context).

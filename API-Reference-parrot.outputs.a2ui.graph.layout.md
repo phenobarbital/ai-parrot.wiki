@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.graph.layout
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/outputs/a2ui/graph/layout.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/graph/layout.py)
 
 Deterministic layered layout for the ``Graph`` vocabulary (FEAT-529 Module 4).
 

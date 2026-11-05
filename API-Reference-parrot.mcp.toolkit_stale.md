@@ -1,6 +1,6 @@
 # parrot.mcp.toolkit_stale
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/mcp/toolkit_stale.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/mcp/toolkit_stale.py)
 
 Stale `parrot-<name>` MCP toolkit entries across the three hosts' config files (FEAT-795 M6).
 
@@ -22,11 +22,11 @@ Fields:
 
 ## Alias `available_templates`
 
-Re-exported from [`parrot.mcp.toolkit_seed.available_templates`](ref:parrot.mcp.toolkit_seed).
+Re-exported from [`parrot.mcp.toolkit_seed.available_templates`](API-Reference-parrot.mcp.toolkit_seed).
 
 ## Alias `codex_assets`
 
-Re-exported from [`parrot.knowledge.wiki.codex.assets`](ref:parrot.knowledge.wiki.codex).
+Re-exported from [`parrot.knowledge.wiki.codex.assets`](API-Reference-parrot.knowledge.wiki.codex).
 
 ## Function `find_stale_mcp_entries`
 
@@ -64,7 +64,7 @@ Returns: `bool`
 
 ## Alias `load_toolkits_config`
 
-Re-exported from [`parrot.mcp.toolkit_config.load_toolkits_config`](ref:parrot.mcp.toolkit_config).
+Re-exported from [`parrot.mcp.toolkit_config.load_toolkits_config`](API-Reference-parrot.mcp.toolkit_config).
 
 ## Attribute `logger`
 
@@ -86,8 +86,8 @@ Returns: `list[str]` — Per-entry removal, retention, warning, approval, and re
 
 ## Alias `toolkit_config_paths`
 
-Re-exported from [`parrot.knowledge.wiki.google.installer.toolkit_config_paths`](ref:parrot.knowledge.wiki.google.installer).
+Re-exported from [`parrot.knowledge.wiki.google.installer.toolkit_config_paths`](API-Reference-parrot.knowledge.wiki.google.installer).
 
 ## Alias `uninstall_toolkit_approvals`
 
-Re-exported from [`parrot.knowledge.wiki.claude_code.installer.uninstall_toolkit_approvals`](ref:parrot.knowledge.wiki.claude_code.installer).
+Re-exported from [`parrot.knowledge.wiki.claude_code.installer.uninstall_toolkit_approvals`](API-Reference-parrot.knowledge.wiki.claude_code.installer).

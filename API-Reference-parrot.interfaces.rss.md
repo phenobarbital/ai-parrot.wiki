@@ -1,10 +1,10 @@
 # parrot.interfaces.rss
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interfaces/rss.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/rss.py)
 
 ## Alias `HTTPService`
 
-Re-exported from [`parrot.interfaces.http.HTTPService`](ref:parrot.interfaces.http).
+Re-exported from [`parrot.interfaces.http.HTTPService`](API-Reference-parrot.interfaces.http).
 
 ## Class `RSSInterface`
 
@@ -33,4 +33,4 @@ Returns: `Any`
 
 ## Alias `cPrint`
 
-Re-exported from [`parrot.utils.cPrint`](ref:parrot.utils).
+Re-exported from [`parrot.utils.cPrint`](API-Reference-parrot.utils).

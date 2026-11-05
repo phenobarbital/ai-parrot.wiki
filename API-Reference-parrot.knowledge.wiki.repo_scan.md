@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.repo_scan
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/repo_scan.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/repo_scan.py)
 
 Deterministic codebase scanner for the LLM Wiki retrieval plane.
 
@@ -30,7 +30,7 @@ auto-upsert installed by ``parrot claude install``.
 
 ## Alias `CODE_SUFFIXES`
 
-Re-exported from [`parrot.knowledge.wiki.file_suffixes.CODE_SUFFIXES`](ref:parrot.knowledge.wiki.file_suffixes).
+Re-exported from [`parrot.knowledge.wiki.file_suffixes.CODE_SUFFIXES`](API-Reference-parrot.knowledge.wiki.file_suffixes).
 
 ## Attribute `CONFIG_SUFFIXES`
 
@@ -54,7 +54,7 @@ Type: `frozenset[str]`
 
 ## Alias `DOC_SUFFIXES`
 
-Re-exported from [`parrot.knowledge.wiki.file_suffixes.DOC_SUFFIXES`](ref:parrot.knowledge.wiki.file_suffixes).
+Re-exported from [`parrot.knowledge.wiki.file_suffixes.DOC_SUFFIXES`](API-Reference-parrot.knowledge.wiki.file_suffixes).
 
 ## Class `FileSlice`
 
@@ -74,7 +74,7 @@ Fields:
 
 ## Alias `PythonScanner`
 
-Re-exported from [`parrot.knowledge.wiki.languages.python.PythonScanner`](ref:parrot.knowledge.wiki.languages.python).
+Re-exported from [`parrot.knowledge.wiki.languages.python.PythonScanner`](API-Reference-parrot.knowledge.wiki.languages.python).
 
 ## Class `RepoScan`
 
@@ -95,15 +95,15 @@ Fields:
 
 ## Alias `SCAN_EXCLUDE_DIRS`
 
-Re-exported from [`parrot.knowledge.scan_excludes.SCAN_EXCLUDE_DIRS`](ref:parrot.knowledge.scan_excludes).
+Re-exported from [`parrot.knowledge.scan_excludes.SCAN_EXCLUDE_DIRS`](API-Reference-parrot.knowledge.scan_excludes).
 
 ## Alias `SymbolRecord`
 
-Re-exported from [`parrot.knowledge.wiki.symbols.SymbolRecord`](ref:parrot.knowledge.wiki.symbols).
+Re-exported from [`parrot.knowledge.wiki.symbols.SymbolRecord`](API-Reference-parrot.knowledge.wiki.symbols).
 
 ## Alias `SymbolRef`
 
-Re-exported from [`parrot.knowledge.wiki.symbols.SymbolRef`](ref:parrot.knowledge.wiki.symbols).
+Re-exported from [`parrot.knowledge.wiki.symbols.SymbolRef`](API-Reference-parrot.knowledge.wiki.symbols).
 
 ## Class `SymbolResolver`
 
@@ -135,11 +135,11 @@ Returns: `list[tuple[str, str, str, str]]` — ``(src_concept, dst_concept, rel,
 
 ## Alias `WikiPageRecord`
 
-Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `all_scanners`
 
-Re-exported from [`parrot.knowledge.wiki.languages.all_scanners`](ref:parrot.knowledge.wiki.languages).
+Re-exported from [`parrot.knowledge.wiki.languages.all_scanners`](API-Reference-parrot.knowledge.wiki.languages).
 
 ## Function `build_dir_pages`
 
@@ -258,7 +258,7 @@ Returns: `list[str]` — Sorted list of POSIX-style relative paths.
 
 ## Alias `estimate_tokens`
 
-Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Function `file_concept_id`
 
@@ -362,20 +362,20 @@ Returns: `RepoScan` — A fully populated :class:`RepoScan`.
 
 ## Alias `scanned_suffixes`
 
-Re-exported from [`parrot.knowledge.wiki.languages.scanned_suffixes`](ref:parrot.knowledge.wiki.languages).
+Re-exported from [`parrot.knowledge.wiki.languages.scanned_suffixes`](API-Reference-parrot.knowledge.wiki.languages).
 
 ## Alias `scanner_for`
 
-Re-exported from [`parrot.knowledge.wiki.languages.scanner_for`](ref:parrot.knowledge.wiki.languages).
+Re-exported from [`parrot.knowledge.wiki.languages.scanner_for`](API-Reference-parrot.knowledge.wiki.languages).
 
 ## Alias `set_scan_root`
 
-Re-exported from [`parrot.knowledge.wiki.languages.set_scan_root`](ref:parrot.knowledge.wiki.languages).
+Re-exported from [`parrot.knowledge.wiki.languages.set_scan_root`](API-Reference-parrot.knowledge.wiki.languages).
 
 ## Alias `sym_concept_id`
 
-Re-exported from [`parrot.knowledge.wiki.symbols.sym_concept_id`](ref:parrot.knowledge.wiki.symbols).
+Re-exported from [`parrot.knowledge.wiki.symbols.sym_concept_id`](API-Reference-parrot.knowledge.wiki.symbols).
 
 ## Alias `symbol_to_page_fields`
 
-Re-exported from [`parrot.knowledge.wiki.symbols.symbol_to_page_fields`](ref:parrot.knowledge.wiki.symbols).
+Re-exported from [`parrot.knowledge.wiki.symbols.symbol_to_page_fields`](API-Reference-parrot.knowledge.wiki.symbols).

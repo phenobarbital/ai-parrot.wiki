@@ -1,6 +1,6 @@
 # parrot_tools.scraping.executor
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/scraping/executor.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/scraping/executor.py)
 
 Step Executor — standalone scraping plan execution.
 
@@ -13,15 +13,15 @@ no Selenium-specific imports live in this module.
 
 ## Alias `AbstractDriver`
 
-Re-exported from [`parrot_tools.scraping.drivers.abstract.AbstractDriver`](ref:parrot_tools.scraping.drivers.abstract).
+Re-exported from [`parrot_tools.scraping.drivers.abstract.AbstractDriver`](API-Reference-parrot_tools.scraping.drivers.abstract).
 
 ## Alias `CredentialResolverFn`
 
-Re-exported from [`parrot_tools.scraping.session_actions.CredentialResolverFn`](ref:parrot_tools.scraping.session_actions).
+Re-exported from [`parrot_tools.scraping.session_actions.CredentialResolverFn`](API-Reference-parrot_tools.scraping.session_actions).
 
 ## Alias `DriverConfig`
 
-Re-exported from [`parrot_tools.scraping.toolkit_models.DriverConfig`](ref:parrot_tools.scraping.toolkit_models).
+Re-exported from [`parrot_tools.scraping.toolkit_models.DriverConfig`](API-Reference-parrot_tools.scraping.toolkit_models).
 
 ## Attribute `MAX_SCREENSHOT_BASE64_BYTES`
 
@@ -31,67 +31,67 @@ Type: `int`
 
 ## Alias `ScrapingPlan`
 
-Re-exported from [`parrot_tools.scraping.plan.ScrapingPlan`](ref:parrot_tools.scraping.plan).
+Re-exported from [`parrot_tools.scraping.plan.ScrapingPlan`](API-Reference-parrot_tools.scraping.plan).
 
 ## Alias `ScrapingResult`
 
-Re-exported from [`parrot_tools.scraping.models.ScrapingResult`](ref:parrot_tools.scraping.models).
+Re-exported from [`parrot_tools.scraping.models.ScrapingResult`](API-Reference-parrot_tools.scraping.models).
 
 ## Alias `ScrapingSelector`
 
-Re-exported from [`parrot_tools.scraping.models.ScrapingSelector`](ref:parrot_tools.scraping.models).
+Re-exported from [`parrot_tools.scraping.models.ScrapingSelector`](API-Reference-parrot_tools.scraping.models).
 
 ## Alias `ScrapingStep`
 
-Re-exported from [`parrot_tools.scraping.models.ScrapingStep`](ref:parrot_tools.scraping.models).
+Re-exported from [`parrot_tools.scraping.models.ScrapingStep`](API-Reference-parrot_tools.scraping.models).
 
 ## Alias `check_navigation`
 
-Re-exported from [`parrot_tools.scraping.confine.check_navigation`](ref:parrot_tools.scraping.confine).
+Re-exported from [`parrot_tools.scraping.confine.check_navigation`](API-Reference-parrot_tools.scraping.confine).
 
 ## Alias `confined_file`
 
-Re-exported from [`parrot_tools.scraping.confine.confined_file`](ref:parrot_tools.scraping.confine).
+Re-exported from [`parrot_tools.scraping.confine.confined_file`](API-Reference-parrot_tools.scraping.confine).
 
 ## Alias `exec_authenticate`
 
-Re-exported from [`parrot_tools.scraping.session_actions.exec_authenticate`](ref:parrot_tools.scraping.session_actions).
+Re-exported from [`parrot_tools.scraping.session_actions.exec_authenticate`](API-Reference-parrot_tools.scraping.session_actions).
 
 ## Alias `exec_await_browser_event`
 
-Re-exported from [`parrot_tools.scraping.session_actions.exec_await_browser_event`](ref:parrot_tools.scraping.session_actions).
+Re-exported from [`parrot_tools.scraping.session_actions.exec_await_browser_event`](API-Reference-parrot_tools.scraping.session_actions).
 
 ## Alias `exec_await_human`
 
-Re-exported from [`parrot_tools.scraping.session_actions.exec_await_human`](ref:parrot_tools.scraping.session_actions).
+Re-exported from [`parrot_tools.scraping.session_actions.exec_await_human`](API-Reference-parrot_tools.scraping.session_actions).
 
 ## Alias `exec_await_keypress`
 
-Re-exported from [`parrot_tools.scraping.session_actions.exec_await_keypress`](ref:parrot_tools.scraping.session_actions).
+Re-exported from [`parrot_tools.scraping.session_actions.exec_await_keypress`](API-Reference-parrot_tools.scraping.session_actions).
 
 ## Alias `exec_conditional`
 
-Re-exported from [`parrot_tools.scraping.advanced_actions.exec_conditional`](ref:parrot_tools.scraping.advanced_actions).
+Re-exported from [`parrot_tools.scraping.advanced_actions.exec_conditional`](API-Reference-parrot_tools.scraping.advanced_actions).
 
 ## Alias `exec_get_cookies`
 
-Re-exported from [`parrot_tools.scraping.session_actions.exec_get_cookies`](ref:parrot_tools.scraping.session_actions).
+Re-exported from [`parrot_tools.scraping.session_actions.exec_get_cookies`](API-Reference-parrot_tools.scraping.session_actions).
 
 ## Alias `exec_loop`
 
-Re-exported from [`parrot_tools.scraping.advanced_actions.exec_loop`](ref:parrot_tools.scraping.advanced_actions).
+Re-exported from [`parrot_tools.scraping.advanced_actions.exec_loop`](API-Reference-parrot_tools.scraping.advanced_actions).
 
 ## Alias `exec_set_cookies`
 
-Re-exported from [`parrot_tools.scraping.session_actions.exec_set_cookies`](ref:parrot_tools.scraping.session_actions).
+Re-exported from [`parrot_tools.scraping.session_actions.exec_set_cookies`](API-Reference-parrot_tools.scraping.session_actions).
 
 ## Alias `exec_upload_file`
 
-Re-exported from [`parrot_tools.scraping.session_actions.exec_upload_file`](ref:parrot_tools.scraping.session_actions).
+Re-exported from [`parrot_tools.scraping.session_actions.exec_upload_file`](API-Reference-parrot_tools.scraping.session_actions).
 
 ## Alias `exec_wait_for_download`
 
-Re-exported from [`parrot_tools.scraping.session_actions.exec_wait_for_download`](ref:parrot_tools.scraping.session_actions).
+Re-exported from [`parrot_tools.scraping.session_actions.exec_wait_for_download`](API-Reference-parrot_tools.scraping.session_actions).
 
 ## Function `execute_plan_steps`
 

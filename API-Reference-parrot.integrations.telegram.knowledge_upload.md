@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.knowledge_upload
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/knowledge_upload.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/telegram/knowledge_upload.py)
 
 Telegram commands for chat-driven knowledge upload (FEAT-647).
 
@@ -10,13 +10,13 @@ Type: `dict[str, UploadTargetKind]`
 
 ## Alias `KnowledgeUploadService`
 
-Re-exported from [`parrot.integrations.knowledge_upload.service.KnowledgeUploadService`](ref:parrot.integrations.knowledge_upload.service).
+Re-exported from [`parrot.integrations.knowledge_upload.service.KnowledgeUploadService`](API-Reference-parrot.integrations.knowledge_upload.service).
 
 ## Attribute `TELEGRAM_MAX_DOWNLOAD_MB`
 
 ## Alias `TelegramAgentWrapper`
 
-Re-exported from [`parrot.integrations.telegram.wrapper.TelegramAgentWrapper`](ref:parrot.integrations.telegram.wrapper).
+Re-exported from [`parrot.integrations.telegram.wrapper.TelegramAgentWrapper`](API-Reference-parrot.integrations.telegram.wrapper).
 
 ## Class `TelegramKnowledgeUpload`
 
@@ -68,19 +68,19 @@ Cancel running upload jobs (no-op when the service was never built).
 
 ## Alias `UploadOutcome`
 
-Re-exported from [`parrot.integrations.knowledge_upload.models.UploadOutcome`](ref:parrot.integrations.knowledge_upload.models).
+Re-exported from [`parrot.integrations.knowledge_upload.models.UploadOutcome`](API-Reference-parrot.integrations.knowledge_upload.models).
 
 ## Alias `UploadRequest`
 
-Re-exported from [`parrot.integrations.knowledge_upload.models.UploadRequest`](ref:parrot.integrations.knowledge_upload.models).
+Re-exported from [`parrot.integrations.knowledge_upload.models.UploadRequest`](API-Reference-parrot.integrations.knowledge_upload.models).
 
 ## Alias `UploadTargetKind`
 
-Re-exported from [`parrot.integrations.knowledge_upload.models.UploadTargetKind`](ref:parrot.integrations.knowledge_upload.models).
+Re-exported from [`parrot.integrations.knowledge_upload.models.UploadTargetKind`](API-Reference-parrot.integrations.knowledge_upload.models).
 
 ## Alias `UploaderIdentity`
 
-Re-exported from [`parrot.integrations.knowledge_upload.models.UploaderIdentity`](ref:parrot.integrations.knowledge_upload.models).
+Re-exported from [`parrot.integrations.knowledge_upload.models.UploaderIdentity`](API-Reference-parrot.integrations.knowledge_upload.models).
 
 ## Function `parse_ingest_args`
 

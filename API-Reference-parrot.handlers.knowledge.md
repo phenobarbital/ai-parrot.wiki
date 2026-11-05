@@ -1,6 +1,6 @@
 # parrot.handlers.knowledge
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/knowledge.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/knowledge.py)
 
 HTTP handler to manage an agent's knowledge index (PageIndex / GraphIndex).
 
@@ -28,11 +28,11 @@ toolkit has no document-level edit/delete primitives.
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.responses.AIMessage`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AIMessage`](API-Reference-parrot.models.responses).
 
 ## Alias `AbstractBot`
 
-Re-exported from [`parrot.bots.AbstractBot`](ref:parrot.bots).
+Re-exported from [`parrot.bots.AbstractBot`](API-Reference-parrot.bots).
 
 ## Class `AgentKnowledgeHandler`
 

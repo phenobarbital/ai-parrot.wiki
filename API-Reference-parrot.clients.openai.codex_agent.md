@@ -1,14 +1,14 @@
 # parrot.clients.openai.codex_agent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-openai/src/parrot/clients/openai/codex_agent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-openai/src/parrot/clients/openai/codex_agent.py)
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.AIMessage`](ref:parrot.models).
+Re-exported from [`parrot.models.AIMessage`](API-Reference-parrot.models).
 
 ## Alias `AbstractClient`
 
-Re-exported from [`parrot.clients.base.AbstractClient`](ref:parrot.clients.base).
+Re-exported from [`parrot.clients.base.AbstractClient`](API-Reference-parrot.clients.base).
 
 ## Attribute `ApprovalPolicy`
 
@@ -58,23 +58,23 @@ Fields:
 
 ## Alias `CodexToolBridge`
 
-Re-exported from [`parrot.clients.openai.codex_tool_bridge.CodexToolBridge`](ref:parrot.clients.openai.codex_tool_bridge).
+Re-exported from [`parrot.clients.openai.codex_tool_bridge.CodexToolBridge`](API-Reference-parrot.clients.openai.codex_tool_bridge).
 
 ## Alias `CompletionUsage`
 
-Re-exported from [`parrot.models.basic.CompletionUsage`](ref:parrot.models.basic).
+Re-exported from [`parrot.models.basic.CompletionUsage`](API-Reference-parrot.models.basic).
 
 ## Alias `InvokeError`
 
-Re-exported from [`parrot.exceptions.InvokeError`](ref:parrot.exceptions).
+Re-exported from [`parrot.exceptions.InvokeError`](API-Reference-parrot.exceptions).
 
 ## Alias `InvokeResult`
 
-Re-exported from [`parrot.models.responses.InvokeResult`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.InvokeResult`](API-Reference-parrot.models.responses).
 
 ## Alias `MessageResponse`
 
-Re-exported from [`parrot.clients.base.MessageResponse`](ref:parrot.clients.base).
+Re-exported from [`parrot.clients.base.MessageResponse`](API-Reference-parrot.clients.base).
 
 ## Class `OpenAICodexClient`
 
@@ -207,14 +207,14 @@ Returns: `list[Any]`
 
 ## Alias `OpenAIModel`
 
-Re-exported from [`parrot.clients.openai.models.OpenAIModel`](ref:parrot.clients.openai.models).
+Re-exported from [`parrot.clients.openai.models.OpenAIModel`](API-Reference-parrot.clients.openai.models).
 
 ## Attribute `SandboxMode`
 
 ## Alias `StructuredOutputConfig`
 
-Re-exported from [`parrot.models.StructuredOutputConfig`](ref:parrot.models).
+Re-exported from [`parrot.models.StructuredOutputConfig`](API-Reference-parrot.models).
 
 ## Alias `ToolCall`
 
-Re-exported from [`parrot.models.basic.ToolCall`](ref:parrot.models.basic).
+Re-exported from [`parrot.models.basic.ToolCall`](API-Reference-parrot.models.basic).

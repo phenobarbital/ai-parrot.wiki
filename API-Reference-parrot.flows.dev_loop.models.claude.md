@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.models.claude
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/models/claude.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/models/claude.py)
 
 Claude Code dispatch/review profiles for the dev-loop flow (FEAT-129/270).
 
@@ -51,4 +51,4 @@ Attributes:
 
 ## Alias `validate_allowed_domains`
 
-Re-exported from [`parrot.flows.dev_loop.native_claude_sandbox.validate_allowed_domains`](ref:parrot.flows.dev_loop.native_claude_sandbox).
+Re-exported from `parrot.flows.dev_loop.native_claude_sandbox.validate_allowed_domains`.

@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.perception.slots
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/perception/slots.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/perception/slots.py)
 
 Slot geometry with pluggable anchoring rules (FEAT-574). Pure and picklable.
 
@@ -20,11 +20,11 @@ How a slot is derived from its anchor shape.
 
 ## Alias `ShapeCandidate`
 
-Re-exported from [`parrot_pipelines.planogram.perception.profiles.ShapeCandidate`](ref:parrot_pipelines.planogram.perception.profiles).
+Re-exported from [`parrot_pipelines.planogram.perception.profiles.ShapeCandidate`](API-Reference-parrot_pipelines.planogram.perception.profiles).
 
 ## Alias `Slot`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.Slot`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.Slot`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Attribute `TOP_OFFSET`
 

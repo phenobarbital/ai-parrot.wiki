@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.concept_catalog.worker
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/concept_catalog/worker.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/ontology/concept_catalog/worker.py)
 
 Concept Catalog Sync Worker (FEAT-159 TASK-1089).
 
@@ -10,7 +10,7 @@ publishes cache-invalidation messages to Redis pub/sub.
 
 ## Alias `ArangoOntologyGraphStore`
 
-Re-exported from [`parrot.knowledge.ontology.graph_store.ArangoOntologyGraphStore`](ref:parrot.knowledge.ontology.graph_store).
+Re-exported from [`parrot.knowledge.ontology.graph_store.ArangoOntologyGraphStore`](API-Reference-parrot.knowledge.ontology.graph_store).
 
 ## Class `ConceptCatalogSyncWorker`
 
@@ -53,4 +53,4 @@ Returns: `int` — Number of rows fetched (not necessarily all successfully proc
 
 ## Alias `TenantContext`
 
-Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](API-Reference-parrot.knowledge.ontology.schema).

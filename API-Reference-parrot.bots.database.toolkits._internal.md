@@ -1,6 +1,6 @@
 # parrot.bots.database.toolkits._internal
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/database/toolkits/_internal.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/database/toolkits/_internal.py)
 
 DatabaseAgentToolkit — internal helper tools for DatabaseAgent.
 
@@ -12,7 +12,7 @@ Module 3 of FEAT-164 (database-agent-homologation).
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](ref:parrot.tools.toolkit).
+Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.tools.toolkit).
 
 ## Class `DatabaseAgentToolkit`
 
@@ -228,10 +228,10 @@ Returns: `Tuple[int, int]` — Tuple of ``(table_count, view_count)``. Returns `
 
 ## Alias `OutputComponent`
 
-Re-exported from [`parrot.bots.database.models.OutputComponent`](ref:parrot.bots.database.models).
+Re-exported from [`parrot.bots.database.models.OutputComponent`](API-Reference-parrot.bots.database.models).
 
 ## Attribute `logger`
 
 ## Alias `tool`
 
-Re-exported from [`parrot.tools.tool`](ref:parrot.tools).
+Re-exported from [`parrot.tools.tool`](API-Reference-parrot.tools).

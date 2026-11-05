@@ -1,6 +1,6 @@
 # parrot.skills.mixin
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/skills/mixin.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/skills/mixin.py)
 
 SkillRegistryMixin for AbstractBot integration.
 
@@ -20,27 +20,27 @@ Prompt layer name of the ``<available_skills>`` block (global view / non-tenant 
 
 ## Alias `RequestContext`
 
-Re-exported from [`parrot.utils.helpers.RequestContext`](ref:parrot.utils.helpers).
+Re-exported from [`parrot.utils.helpers.RequestContext`](API-Reference-parrot.utils.helpers).
 
 ## Alias `Skill`
 
-Re-exported from [`parrot.skills.models.Skill`](ref:parrot.skills.models).
+Re-exported from [`parrot.skills.models.Skill`](API-Reference-parrot.skills.models).
 
 ## Alias `SkillCategory`
 
-Re-exported from [`parrot.skills.models.SkillCategory`](ref:parrot.skills.models).
+Re-exported from [`parrot.skills.models.SkillCategory`](API-Reference-parrot.skills.models).
 
 ## Alias `SkillDefinition`
 
-Re-exported from [`parrot.skills.models.SkillDefinition`](ref:parrot.skills.models).
+Re-exported from [`parrot.skills.models.SkillDefinition`](API-Reference-parrot.skills.models).
 
 ## Alias `SkillFileRegistry`
 
-Re-exported from [`parrot.skills.file_registry.SkillFileRegistry`](ref:parrot.skills.file_registry).
+Re-exported from [`parrot.skills.file_registry.SkillFileRegistry`](API-Reference-parrot.skills.file_registry).
 
 ## Alias `SkillRegistry`
 
-Re-exported from [`parrot.skills.store.SkillRegistry`](ref:parrot.skills.store).
+Re-exported from [`parrot.skills.store.SkillRegistry`](API-Reference-parrot.skills.store).
 
 ## Class `SkillRegistryHooks`
 
@@ -243,7 +243,7 @@ Returns: `List[Dict[str, Any]]`
 
 ## Alias `SkillView`
 
-Re-exported from [`parrot.skills.tenancy.SkillView`](ref:parrot.skills.tenancy).
+Re-exported from [`parrot.skills.tenancy.SkillView`](API-Reference-parrot.skills.tenancy).
 
 ## Attribute `TENANT_SKILLS_LAYER_PREFIX`
 
@@ -251,44 +251,44 @@ Prompt layer name prefix of the per-tenant ``<available_skills>`` blocks (FEAT-7
 
 ## Alias `TenantTreeReport`
 
-Re-exported from [`parrot.skills.tenancy.TenantTreeReport`](ref:parrot.skills.tenancy).
+Re-exported from [`parrot.skills.tenancy.TenantTreeReport`](API-Reference-parrot.skills.tenancy).
 
 ## Alias `bind_skill_tenant`
 
-Re-exported from [`parrot.skills.tenancy.bind_skill_tenant`](ref:parrot.skills.tenancy).
+Re-exported from [`parrot.skills.tenancy.bind_skill_tenant`](API-Reference-parrot.skills.tenancy).
 
 ## Alias `create_skill_registry`
 
-Re-exported from [`parrot.skills.store.create_skill_registry`](ref:parrot.skills.store).
+Re-exported from [`parrot.skills.store.create_skill_registry`](API-Reference-parrot.skills.store).
 
 ## Alias `create_skill_tools`
 
-Re-exported from [`parrot.skills.tools.create_skill_tools`](ref:parrot.skills.tools).
+Re-exported from [`parrot.skills.tools.create_skill_tools`](API-Reference-parrot.skills.tools).
 
 ## Alias `current_active_skill`
 
-Re-exported from [`parrot.skills.tenancy.current_active_skill`](ref:parrot.skills.tenancy).
+Re-exported from [`parrot.skills.tenancy.current_active_skill`](API-Reference-parrot.skills.tenancy).
 
 ## Alias `current_skill_tenant`
 
-Re-exported from [`parrot.skills.tenancy.current_skill_tenant`](ref:parrot.skills.tenancy).
+Re-exported from [`parrot.skills.tenancy.current_skill_tenant`](API-Reference-parrot.skills.tenancy).
 
 ## Alias `discover_tenant_dirs`
 
-Re-exported from [`parrot.skills.tenancy.discover_tenant_dirs`](ref:parrot.skills.tenancy).
+Re-exported from [`parrot.skills.tenancy.discover_tenant_dirs`](API-Reference-parrot.skills.tenancy).
 
 ## Alias `reset_skill_tenant`
 
-Re-exported from [`parrot.skills.tenancy.reset_skill_tenant`](ref:parrot.skills.tenancy).
+Re-exported from [`parrot.skills.tenancy.reset_skill_tenant`](API-Reference-parrot.skills.tenancy).
 
 ## Alias `set_active_skill`
 
-Re-exported from [`parrot.skills.tenancy.set_active_skill`](ref:parrot.skills.tenancy).
+Re-exported from [`parrot.skills.tenancy.set_active_skill`](API-Reference-parrot.skills.tenancy).
 
 ## Alias `tenant_skills_dir`
 
-Re-exported from [`parrot.skills.tenancy.tenant_skills_dir`](ref:parrot.skills.tenancy).
+Re-exported from [`parrot.skills.tenancy.tenant_skills_dir`](API-Reference-parrot.skills.tenancy).
 
 ## Alias `validate_tenant_id`
 
-Re-exported from [`parrot.skills.tenancy.validate_tenant_id`](ref:parrot.skills.tenancy).
+Re-exported from [`parrot.skills.tenancy.validate_tenant_id`](API-Reference-parrot.skills.tenancy).

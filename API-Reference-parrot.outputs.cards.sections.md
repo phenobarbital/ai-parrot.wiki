@@ -1,12 +1,12 @@
 # parrot.outputs.cards.sections
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/outputs/cards/sections.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/outputs/cards/sections.py)
 
 Composable semantic sections for CardSpec.
 
 ## Alias `ACElement`
 
-Re-exported from [`parrot.outputs.cards.elements.ACElement`](ref:parrot.outputs.cards.elements).
+Re-exported from [`parrot.outputs.cards.elements.ACElement`](API-Reference-parrot.outputs.cards.elements).
 
 ## Class `CardSection`
 
@@ -94,7 +94,7 @@ Attributes:
 
 ## Alias `InputChoice`
 
-Re-exported from [`parrot.outputs.cards.inputs.InputChoice`](ref:parrot.outputs.cards.inputs).
+Re-exported from [`parrot.outputs.cards.inputs.InputChoice`](API-Reference-parrot.outputs.cards.inputs).
 
 ## Class `MetricEntry`
 
@@ -163,7 +163,7 @@ Attributes:
 
 ## Alias `ToggleGroup`
 
-Re-exported from [`parrot.outputs.cards.toggle.ToggleGroup`](ref:parrot.outputs.cards.toggle).
+Re-exported from [`parrot.outputs.cards.toggle.ToggleGroup`](API-Reference-parrot.outputs.cards.toggle).
 
 ## Class `ToggleSection`
 

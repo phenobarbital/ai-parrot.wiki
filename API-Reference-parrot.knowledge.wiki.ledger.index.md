@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.ledger.index
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/index.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/index.py)
 
 LedgerIndex — materialized query view over ``events.jsonl`` backed by ``LedgerStore``.
 
@@ -38,27 +38,27 @@ Attributes:
 
 ## Alias `IssueAcknowledgedPayload`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueAcknowledgedPayload`](ref:parrot.knowledge.wiki.ledger.events).
+Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueAcknowledgedPayload`](API-Reference-parrot.knowledge.wiki.ledger.events).
 
 ## Alias `IssueClaimedPayload`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueClaimedPayload`](ref:parrot.knowledge.wiki.ledger.events).
+Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueClaimedPayload`](API-Reference-parrot.knowledge.wiki.ledger.events).
 
 ## Alias `IssueClosedPayload`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueClosedPayload`](ref:parrot.knowledge.wiki.ledger.events).
+Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueClosedPayload`](API-Reference-parrot.knowledge.wiki.ledger.events).
 
 ## Alias `IssueOpenedPayload`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueOpenedPayload`](ref:parrot.knowledge.wiki.ledger.events).
+Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueOpenedPayload`](API-Reference-parrot.knowledge.wiki.ledger.events).
 
 ## Alias `IssueUnclaimedPayload`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueUnclaimedPayload`](ref:parrot.knowledge.wiki.ledger.events).
+Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueUnclaimedPayload`](API-Reference-parrot.knowledge.wiki.ledger.events).
 
 ## Alias `LedgerEvent`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.events.LedgerEvent`](ref:parrot.knowledge.wiki.ledger.events).
+Re-exported from [`parrot.knowledge.wiki.ledger.events.LedgerEvent`](API-Reference-parrot.knowledge.wiki.ledger.events).
 
 ## Class `LedgerIndex`
 
@@ -206,14 +206,14 @@ Returns: `int` — Number of issue pages folded.
 
 ## Alias `LedgerLog`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.log.LedgerLog`](ref:parrot.knowledge.wiki.ledger.log).
+Re-exported from [`parrot.knowledge.wiki.ledger.log.LedgerLog`](API-Reference-parrot.knowledge.wiki.ledger.log).
 
 ## Alias `LedgerStore`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.store.LedgerStore`](ref:parrot.knowledge.wiki.ledger.store).
+Re-exported from [`parrot.knowledge.wiki.ledger.store.LedgerStore`](API-Reference-parrot.knowledge.wiki.ledger.store).
 
 ## Alias `WikiPageRecord`
 
-Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Attribute `logger`

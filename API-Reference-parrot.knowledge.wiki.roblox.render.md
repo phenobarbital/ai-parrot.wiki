@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.roblox.render
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/roblox/render.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/roblox/render.py)
 
 Pure, deterministic Roblox API class/enum page rendering (FEAT-532 TASK-2901).
 
@@ -27,7 +27,7 @@ Two-stage pipeline:
 
 ## Alias `NormalizedApiDump`
 
-Re-exported from [`parrot.knowledge.wiki.roblox.models.NormalizedApiDump`](ref:parrot.knowledge.wiki.roblox.models).
+Re-exported from [`parrot.knowledge.wiki.roblox.models.NormalizedApiDump`](API-Reference-parrot.knowledge.wiki.roblox.models).
 
 ## Class `RenderedGeneration`
 
@@ -61,31 +61,31 @@ Fields:
 
 ## Alias `RobloxApiCatalog`
 
-Re-exported from [`parrot.knowledge.wiki.roblox.models.RobloxApiCatalog`](ref:parrot.knowledge.wiki.roblox.models).
+Re-exported from [`parrot.knowledge.wiki.roblox.models.RobloxApiCatalog`](API-Reference-parrot.knowledge.wiki.roblox.models).
 
 ## Alias `RobloxApiClass`
 
-Re-exported from [`parrot.knowledge.wiki.roblox.models.RobloxApiClass`](ref:parrot.knowledge.wiki.roblox.models).
+Re-exported from [`parrot.knowledge.wiki.roblox.models.RobloxApiClass`](API-Reference-parrot.knowledge.wiki.roblox.models).
 
 ## Alias `RobloxApiEnum`
 
-Re-exported from [`parrot.knowledge.wiki.roblox.models.RobloxApiEnum`](ref:parrot.knowledge.wiki.roblox.models).
+Re-exported from [`parrot.knowledge.wiki.roblox.models.RobloxApiEnum`](API-Reference-parrot.knowledge.wiki.roblox.models).
 
 ## Alias `RobloxApiEnumItem`
 
-Re-exported from [`parrot.knowledge.wiki.roblox.models.RobloxApiEnumItem`](ref:parrot.knowledge.wiki.roblox.models).
+Re-exported from [`parrot.knowledge.wiki.roblox.models.RobloxApiEnumItem`](API-Reference-parrot.knowledge.wiki.roblox.models).
 
 ## Alias `RobloxApiMember`
 
-Re-exported from [`parrot.knowledge.wiki.roblox.models.RobloxApiMember`](ref:parrot.knowledge.wiki.roblox.models).
+Re-exported from [`parrot.knowledge.wiki.roblox.models.RobloxApiMember`](API-Reference-parrot.knowledge.wiki.roblox.models).
 
 ## Alias `RobloxApiParameter`
 
-Re-exported from [`parrot.knowledge.wiki.roblox.models.RobloxApiParameter`](ref:parrot.knowledge.wiki.roblox.models).
+Re-exported from [`parrot.knowledge.wiki.roblox.models.RobloxApiParameter`](API-Reference-parrot.knowledge.wiki.roblox.models).
 
 ## Alias `WikiPageRecord`
 
-Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Function `build_normalized_dump`
 
@@ -109,11 +109,11 @@ Returns: `NormalizedApiDump` — The merged, not-yet-sorted :class:`NormalizedAp
 
 ## Alias `class_page_id`
 
-Re-exported from [`parrot.knowledge.wiki.roblox.models.class_page_id`](ref:parrot.knowledge.wiki.roblox.models).
+Re-exported from [`parrot.knowledge.wiki.roblox.models.class_page_id`](API-Reference-parrot.knowledge.wiki.roblox.models).
 
 ## Alias `enum_page_id`
 
-Re-exported from [`parrot.knowledge.wiki.roblox.models.enum_page_id`](ref:parrot.knowledge.wiki.roblox.models).
+Re-exported from [`parrot.knowledge.wiki.roblox.models.enum_page_id`](API-Reference-parrot.knowledge.wiki.roblox.models).
 
 ## Function `render_generation`
 
@@ -131,4 +131,4 @@ Returns: `RenderedGeneration` — class:`RenderedGeneration`. Deterministic: reo
 
 ## Alias `wiki_store`
 
-Re-exported from [`parrot.knowledge.wiki.store`](ref:parrot.knowledge.wiki).
+Re-exported from [`parrot.knowledge.wiki.store`](API-Reference-parrot.knowledge.wiki).

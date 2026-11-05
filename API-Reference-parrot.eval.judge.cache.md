@@ -1,6 +1,6 @@
 # parrot.eval.judge.cache
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/eval/judge/cache.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/eval/judge/cache.py)
 
 JudgeCache backends (FEAT-652, Module 4).
 
@@ -64,11 +64,11 @@ Store (or overwrite) the verdict for ``key``.
 
 ## Alias `JudgeVerdict`
 
-Re-exported from [`parrot.eval.judge.models.JudgeVerdict`](ref:parrot.eval.judge.models).
+Re-exported from [`parrot.eval.judge.models.JudgeVerdict`](API-Reference-parrot.eval.judge.models).
 
 ## Alias `PostgresEvalSink`
 
-Re-exported from [`parrot.eval.sink.PostgresEvalSink`](ref:parrot.eval.sink).
+Re-exported from [`parrot.eval.sink.PostgresEvalSink`](API-Reference-parrot.eval.sink).
 
 ## Class `PostgresJudgeCache`
 

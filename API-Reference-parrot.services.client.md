@@ -1,6 +1,6 @@
 # parrot.services.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/services/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/services/client.py)
 
 Client for submitting tasks to AgentService via Redis Streams.
 
@@ -83,8 +83,8 @@ Returns: `Optional[TaskResult]` — TaskResult if completed within timeout.
 
 ## Alias `AgentTask`
 
-Re-exported from [`parrot.services.models.AgentTask`](ref:parrot.services.models).
+Re-exported from [`parrot.services.models.AgentTask`](API-Reference-parrot.services.models).
 
 ## Alias `TaskResult`
 
-Re-exported from [`parrot.services.models.TaskResult`](ref:parrot.services.models).
+Re-exported from [`parrot.services.models.TaskResult`](API-Reference-parrot.services.models).

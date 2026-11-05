@@ -1,48 +1,48 @@
 # parrot.clients.anthropic.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-anthropic/src/parrot/clients/anthropic/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-anthropic/src/parrot/clients/anthropic/client.py)
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.AIMessage`](ref:parrot.models).
+Re-exported from [`parrot.models.AIMessage`](API-Reference-parrot.models).
 
 ## Alias `AIMessageFactory`
 
-Re-exported from [`parrot.models.AIMessageFactory`](ref:parrot.models).
+Re-exported from [`parrot.models.AIMessageFactory`](API-Reference-parrot.models).
 
 ## Alias `ANTHROPIC_AWS_API_KEY`
 
-Re-exported from [`parrot.conf.ANTHROPIC_AWS_API_KEY`](ref:parrot.conf).
+Re-exported from [`parrot.conf.ANTHROPIC_AWS_API_KEY`](API-Reference-parrot.conf).
 
 ## Alias `ANTHROPIC_AWS_WORKSPACE_ID`
 
-Re-exported from [`parrot.conf.ANTHROPIC_AWS_WORKSPACE_ID`](ref:parrot.conf).
+Re-exported from [`parrot.conf.ANTHROPIC_AWS_WORKSPACE_ID`](API-Reference-parrot.conf).
 
 ## Alias `AWS_ACCESS_KEY`
 
-Re-exported from [`parrot.conf.AWS_ACCESS_KEY`](ref:parrot.conf).
+Re-exported from [`parrot.conf.AWS_ACCESS_KEY`](API-Reference-parrot.conf).
 
 ## Alias `AWS_REGION_NAME`
 
-Re-exported from [`parrot.conf.AWS_REGION_NAME`](ref:parrot.conf).
+Re-exported from [`parrot.conf.AWS_REGION_NAME`](API-Reference-parrot.conf).
 
 ## Alias `AWS_SECRET_KEY`
 
-Re-exported from [`parrot.conf.AWS_SECRET_KEY`](ref:parrot.conf).
+Re-exported from [`parrot.conf.AWS_SECRET_KEY`](API-Reference-parrot.conf).
 
 ## Alias `AWS_SESSION_TOKEN`
 
-Re-exported from [`parrot.conf.AWS_SESSION_TOKEN`](ref:parrot.conf).
+Re-exported from [`parrot.conf.AWS_SESSION_TOKEN`](API-Reference-parrot.conf).
 
 ## Alias `AbstractClient`
 
-Re-exported from [`parrot.clients.base.AbstractClient`](ref:parrot.clients.base).
+Re-exported from [`parrot.clients.base.AbstractClient`](API-Reference-parrot.clients.base).
 
 ## Attribute `AnthropicBackend`
 
 ## Alias `AnthropicBackendProtocol`
 
-Re-exported from [`parrot.clients.anthropic.backends.AnthropicBackendProtocol`](ref:parrot.clients.anthropic.backends).
+Re-exported from [`parrot.clients.anthropic.backends.AnthropicBackendProtocol`](API-Reference-parrot.clients.anthropic.backends).
 
 ## Class `AnthropicClient`
 
@@ -357,82 +357,82 @@ Raises:
 
 ## Alias `BEDROCK_AWS_REGION`
 
-Re-exported from [`parrot.conf.BEDROCK_AWS_REGION`](ref:parrot.conf).
+Re-exported from [`parrot.conf.BEDROCK_AWS_REGION`](API-Reference-parrot.conf).
 
 ## Alias `BatchRequest`
 
-Re-exported from [`parrot.clients.base.BatchRequest`](ref:parrot.clients.base).
+Re-exported from [`parrot.clients.base.BatchRequest`](API-Reference-parrot.clients.base).
 
 ## Attribute `ClaudeClient`
 
 ## Alias `ClaudeModel`
 
-Re-exported from [`parrot.clients.anthropic.models.ClaudeModel`](ref:parrot.clients.anthropic.models).
+Re-exported from [`parrot.clients.anthropic.models.ClaudeModel`](API-Reference-parrot.clients.anthropic.models).
 
 ## Alias `ClientStreamChunkEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.ClientStreamChunkEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.ClientStreamChunkEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `CompletionUsage`
 
-Re-exported from [`parrot.models.CompletionUsage`](ref:parrot.models).
+Re-exported from [`parrot.models.CompletionUsage`](API-Reference-parrot.models).
 
 ## Alias `HistoryMessage`
 
-Re-exported from [`parrot.memory.render.HistoryMessage`](ref:parrot.memory.render).
+Re-exported from [`parrot.memory.render.HistoryMessage`](API-Reference-parrot.memory.render).
 
 ## Alias `InvokeError`
 
-Re-exported from [`parrot.exceptions.InvokeError`](ref:parrot.exceptions).
+Re-exported from [`parrot.exceptions.InvokeError`](API-Reference-parrot.exceptions).
 
 ## Alias `InvokeResult`
 
-Re-exported from [`parrot.models.responses.InvokeResult`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.InvokeResult`](API-Reference-parrot.models.responses).
 
 ## Alias `ObjectDetectionResult`
 
-Re-exported from [`parrot.models.ObjectDetectionResult`](ref:parrot.models).
+Re-exported from [`parrot.models.ObjectDetectionResult`](API-Reference-parrot.models).
 
 ## Alias `OutputFormat`
 
-Re-exported from [`parrot.models.OutputFormat`](ref:parrot.models).
+Re-exported from [`parrot.models.OutputFormat`](API-Reference-parrot.models).
 
 ## Alias `ProductReview`
 
-Re-exported from [`parrot.models.outputs.ProductReview`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.ProductReview`](API-Reference-parrot.models.outputs).
 
 ## Alias `PromptCacheAppliedEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.PromptCacheAppliedEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.PromptCacheAppliedEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `PromptCacheSkippedEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.PromptCacheSkippedEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.PromptCacheSkippedEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `SentimentAnalysis`
 
-Re-exported from [`parrot.models.outputs.SentimentAnalysis`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.SentimentAnalysis`](API-Reference-parrot.models.outputs).
 
 ## Alias `StreamingRetryConfig`
 
-Re-exported from [`parrot.clients.base.StreamingRetryConfig`](ref:parrot.clients.base).
+Re-exported from [`parrot.clients.base.StreamingRetryConfig`](API-Reference-parrot.clients.base).
 
 ## Alias `StructuredOutputConfig`
 
-Re-exported from [`parrot.models.StructuredOutputConfig`](ref:parrot.models).
+Re-exported from [`parrot.models.StructuredOutputConfig`](API-Reference-parrot.models).
 
 ## Alias `ToolCall`
 
-Re-exported from [`parrot.models.ToolCall`](ref:parrot.models).
+Re-exported from [`parrot.models.ToolCall`](API-Reference-parrot.models).
 
 ## Alias `current_session_id`
 
-Re-exported from [`parrot.observability.context.current_session_id`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_session_id`](API-Reference-parrot.observability.context).
 
 ## Alias `current_user_id`
 
-Re-exported from [`parrot.observability.context.current_user_id`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_user_id`](API-Reference-parrot.observability.context).
 
 ## Alias `quiet_http_loggers`
 
-Re-exported from [`parrot.utils.http_logging.quiet_http_loggers`](ref:parrot.utils.http_logging).
+Re-exported from [`parrot.utils.http_logging.quiet_http_loggers`](API-Reference-parrot.utils.http_logging).

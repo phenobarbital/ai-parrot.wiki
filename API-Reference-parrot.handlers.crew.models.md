@@ -1,6 +1,6 @@
 # parrot.handlers.crew.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/crew/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/crew/models.py)
 
 Data models for AgentCrew API.
 
@@ -12,11 +12,11 @@ re-exported here for backward compatibility.
 
 ## Alias `AgentDefinition`
 
-Re-exported from [`parrot.models.crew_definition.AgentDefinition`](ref:parrot.models.crew_definition).
+Re-exported from [`parrot.models.crew_definition.AgentDefinition`](API-Reference-parrot.models.crew_definition).
 
 ## Alias `CrewDefinition`
 
-Re-exported from [`parrot.models.crew_definition.CrewDefinition`](ref:parrot.models.crew_definition).
+Re-exported from [`parrot.models.crew_definition.CrewDefinition`](API-Reference-parrot.models.crew_definition).
 
 ## Class `CrewJob`
 
@@ -155,7 +155,7 @@ Fields:
 
 ## Alias `ExecutionMode`
 
-Re-exported from [`parrot.models.crew_definition.ExecutionMode`](ref:parrot.models.crew_definition).
+Re-exported from [`parrot.models.crew_definition.ExecutionMode`](API-Reference-parrot.models.crew_definition).
 
 ## Class `ExecutionSummary`
 
@@ -176,7 +176,7 @@ Fields:
 
 ## Alias `FlowRelation`
 
-Re-exported from [`parrot.models.crew_definition.FlowRelation`](ref:parrot.models.crew_definition).
+Re-exported from [`parrot.models.crew_definition.FlowRelation`](API-Reference-parrot.models.crew_definition).
 
 ## Class `JobStatus`
 
@@ -219,4 +219,4 @@ Fields:
 
 ## Alias `ToolNodeDefinition`
 
-Re-exported from [`parrot.models.crew_definition.ToolNodeDefinition`](ref:parrot.models.crew_definition).
+Re-exported from [`parrot.models.crew_definition.ToolNodeDefinition`](API-Reference-parrot.models.crew_definition).

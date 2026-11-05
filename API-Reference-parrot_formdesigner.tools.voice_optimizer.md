@@ -1,36 +1,36 @@
 # parrot_formdesigner.tools.voice_optimizer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/tools/voice_optimizer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/tools/voice_optimizer.py)
 
 Design-time voice optimiser (FEAT-649): proposes hints/prompts, never writes.
 
 ## Alias `AudioFormRenderer`
 
-Re-exported from [`parrot_formdesigner.renderers.audio.AudioFormRenderer`](ref:parrot_formdesigner.renderers.audio).
+Re-exported from [`parrot_formdesigner.renderers.audio.AudioFormRenderer`](API-Reference-parrot_formdesigner.renderers.audio).
 
 ## Alias `FieldType`
 
-Re-exported from [`parrot_formdesigner.core.types.FieldType`](ref:parrot_formdesigner.core.types).
+Re-exported from [`parrot_formdesigner.core.types.FieldType`](API-Reference-parrot_formdesigner.core.types).
 
 ## Alias `FormField`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormField`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormField`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `Lexicon`
 
-Re-exported from [`parrot_formdesigner.audio.narration.lexicon.Lexicon`](ref:parrot_formdesigner.audio.narration.lexicon).
+Re-exported from [`parrot_formdesigner.audio.narration.lexicon.Lexicon`](API-Reference-parrot_formdesigner.audio.narration.lexicon).
 
 ## Alias `Narrator`
 
-Re-exported from [`parrot_formdesigner.audio.narration.engine.Narrator`](ref:parrot_formdesigner.audio.narration.engine).
+Re-exported from [`parrot_formdesigner.audio.narration.engine.Narrator`](API-Reference-parrot_formdesigner.audio.narration.engine).
 
 ## Alias `VoiceFormConfig`
 
-Re-exported from [`parrot_formdesigner.core.voice.VoiceFormConfig`](ref:parrot_formdesigner.core.voice).
+Re-exported from [`parrot_formdesigner.core.voice.VoiceFormConfig`](API-Reference-parrot_formdesigner.core.voice).
 
 ## Class `VoiceHintProposal`
 
@@ -88,10 +88,10 @@ Returns: `list[str]`
 
 ## Alias `command_option_collisions`
 
-Re-exported from [`parrot_formdesigner.audio.commands.command_option_collisions`](ref:parrot_formdesigner.audio.commands).
+Re-exported from [`parrot_formdesigner.audio.commands.command_option_collisions`](API-Reference-parrot_formdesigner.audio.commands).
 
 ## Attribute `logger`
 
 ## Alias `normalize`
 
-Re-exported from [`parrot_formdesigner.audio.narration.lexicon.normalize`](ref:parrot_formdesigner.audio.narration.lexicon).
+Re-exported from [`parrot_formdesigner.audio.narration.lexicon.normalize`](API-Reference-parrot_formdesigner.audio.narration.lexicon).

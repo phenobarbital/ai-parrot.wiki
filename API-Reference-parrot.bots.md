@@ -1,6 +1,6 @@
 # parrot.bots
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/__init__.py)
 
 Bot and Agent implementations.
 
@@ -12,16 +12,16 @@ into the process. Every concrete bot class is still reachable as
 
 ## Alias `AbstractBot`
 
-Re-exported from [`parrot.bots.abstract.AbstractBot`](ref:parrot.bots.abstract).
+Re-exported from [`parrot.bots.abstract.AbstractBot`](API-Reference-parrot.bots.abstract).
 
 ## Alias `Agent`
 
-Re-exported from [`parrot.bots.agent.Agent`](ref:parrot.bots.agent).
+Re-exported from [`parrot.bots.agent.Agent`](API-Reference-parrot.bots.agent).
 
 ## Alias `BaseBot`
 
-Re-exported from [`parrot.bots.base.BaseBot`](ref:parrot.bots.base).
+Re-exported from [`parrot.bots.base.BaseBot`](API-Reference-parrot.bots.base).
 
 ## Alias `BasicAgent`
 
-Re-exported from [`parrot.bots.agent.BasicAgent`](ref:parrot.bots.agent).
+Re-exported from [`parrot.bots.agent.BasicAgent`](API-Reference-parrot.bots.agent).

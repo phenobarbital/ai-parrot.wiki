@@ -1,6 +1,6 @@
 # parrot.handlers.studio.meta_agent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/meta_agent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/meta_agent.py)
 
 Studio assistant — conversational surface for the AgentStudio meta-agent
 (FEAT-467 TASK-2521).
@@ -21,7 +21,7 @@ tenants inside one login never reaches the other tenant's instance or history.
 
 ## Alias `AgentStudioAgent`
 
-Re-exported from [`parrot.bots.studio.AgentStudioAgent`](ref:parrot.bots.studio).
+Re-exported from [`parrot.bots.studio.AgentStudioAgent`](API-Reference-parrot.bots.studio).
 
 ## Class `AssistantAskRequest`
 
@@ -37,7 +37,7 @@ Fields:
 
 ## Alias `KeySourceRefusal`
 
-Re-exported from [`parrot.handlers.studio.key_source.KeySourceRefusal`](ref:parrot.handlers.studio.key_source).
+Re-exported from [`parrot.handlers.studio.key_source.KeySourceRefusal`](API-Reference-parrot.handlers.studio.key_source).
 
 ## Class `Partition`
 
@@ -72,23 +72,23 @@ Reset ONLY the caller's partition: pop its entry and retire that instance (clean
 
 ## Alias `StudioBaseView`
 
-Re-exported from [`parrot.handlers.studio._base.StudioBaseView`](ref:parrot.handlers.studio._base).
+Re-exported from [`parrot.handlers.studio._base.StudioBaseView`](API-Reference-parrot.handlers.studio._base).
 
 ## Alias `StudioError`
 
-Re-exported from [`parrot.handlers.studio.models.StudioError`](ref:parrot.handlers.studio.models).
+Re-exported from [`parrot.handlers.studio.models.StudioError`](API-Reference-parrot.handlers.studio.models).
 
 ## Alias `StudioTenantRequired`
 
-Re-exported from [`parrot.handlers.studio.access.StudioTenantRequired`](ref:parrot.handlers.studio.access).
+Re-exported from [`parrot.handlers.studio.access.StudioTenantRequired`](API-Reference-parrot.handlers.studio.access).
 
 ## Alias `build_tool_scope`
 
-Re-exported from [`parrot.handlers.studio.access.build_tool_scope`](ref:parrot.handlers.studio.access).
+Re-exported from [`parrot.handlers.studio.access.build_tool_scope`](API-Reference-parrot.handlers.studio.access).
 
 ## Alias `choose_key_source`
 
-Re-exported from [`parrot.handlers.studio.key_source.choose_key_source`](ref:parrot.handlers.studio.key_source).
+Re-exported from [`parrot.handlers.studio.key_source.choose_key_source`](API-Reference-parrot.handlers.studio.key_source).
 
 ## Function `cleanup_studio_assistants`
 
@@ -102,12 +102,12 @@ Re-exported from [`parrot.handlers.studio.key_source.choose_key_source`](ref:par
 
 ## Alias `key_source_choice_enabled`
 
-Re-exported from [`parrot.handlers.studio.key_source.key_source_choice_enabled`](ref:parrot.handlers.studio.key_source).
+Re-exported from [`parrot.handlers.studio.key_source.key_source_choice_enabled`](API-Reference-parrot.handlers.studio.key_source).
 
 ## Alias `resolve_user_api_key`
 
-Re-exported from [`parrot.handlers.studio.byok.resolve_user_api_key`](ref:parrot.handlers.studio.byok).
+Re-exported from [`parrot.handlers.studio.byok.resolve_user_api_key`](API-Reference-parrot.handlers.studio.byok).
 
 ## Alias `studio_conversation_kwargs`
 
-Re-exported from [`parrot.handlers.studio.conversation.studio_conversation_kwargs`](ref:parrot.handlers.studio.conversation).
+Re-exported from [`parrot.handlers.studio.conversation.studio_conversation_kwargs`](API-Reference-parrot.handlers.studio.conversation).

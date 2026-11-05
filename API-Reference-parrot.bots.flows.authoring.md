@@ -1,6 +1,6 @@
 # parrot.bots.flows.authoring
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/flows/authoring/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/flows/authoring/__init__.py)
 
 Author an ``AgentCrew`` or ``AgentsFlow`` from a natural-language request.
 
@@ -44,128 +44,128 @@ Typical use::
 
 ## Alias `AgentEntry`
 
-Re-exported from [`parrot.bots.flows.authoring.catalog.AgentEntry`](ref:parrot.bots.flows.authoring.catalog).
+Re-exported from [`parrot.bots.flows.authoring.catalog.AgentEntry`](API-Reference-parrot.bots.flows.authoring.catalog).
 
 ## Alias `AssemblyError`
 
-Re-exported from [`parrot.bots.flows.authoring.assembler.AssemblyError`](ref:parrot.bots.flows.authoring.assembler).
+Re-exported from [`parrot.bots.flows.authoring.assembler.AssemblyError`](API-Reference-parrot.bots.flows.authoring.assembler).
 
 ## Alias `AuthoringProgress`
 
-Re-exported from [`parrot.bots.flows.authoring.contracts.AuthoringProgress`](ref:parrot.bots.flows.authoring.contracts).
+Re-exported from [`parrot.bots.flows.authoring.contracts.AuthoringProgress`](API-Reference-parrot.bots.flows.authoring.contracts).
 
 ## Alias `AuthoringStage`
 
-Re-exported from [`parrot.bots.flows.authoring.contracts.AuthoringStage`](ref:parrot.bots.flows.authoring.contracts).
+Re-exported from [`parrot.bots.flows.authoring.contracts.AuthoringStage`](API-Reference-parrot.bots.flows.authoring.contracts).
 
 ## Alias `AuthoringStatus`
 
-Re-exported from [`parrot.bots.flows.authoring.contracts.AuthoringStatus`](ref:parrot.bots.flows.authoring.contracts).
+Re-exported from [`parrot.bots.flows.authoring.contracts.AuthoringStatus`](API-Reference-parrot.bots.flows.authoring.contracts).
 
 ## Alias `BlueprintNode`
 
-Re-exported from [`parrot.bots.flows.authoring.blueprint.BlueprintNode`](ref:parrot.bots.flows.authoring.blueprint).
+Re-exported from [`parrot.bots.flows.authoring.blueprint.BlueprintNode`](API-Reference-parrot.bots.flows.authoring.blueprint).
 
 ## Alias `BlueprintSkeleton`
 
-Re-exported from [`parrot.bots.flows.authoring.blueprint.BlueprintSkeleton`](ref:parrot.bots.flows.authoring.blueprint).
+Re-exported from [`parrot.bots.flows.authoring.blueprint.BlueprintSkeleton`](API-Reference-parrot.bots.flows.authoring.blueprint).
 
 ## Alias `BlueprintTransition`
 
-Re-exported from [`parrot.bots.flows.authoring.blueprint.BlueprintTransition`](ref:parrot.bots.flows.authoring.blueprint).
+Re-exported from [`parrot.bots.flows.authoring.blueprint.BlueprintTransition`](API-Reference-parrot.bots.flows.authoring.blueprint).
 
 ## Alias `CapabilityGap`
 
-Re-exported from [`parrot.bots.flows.authoring.contracts.CapabilityGap`](ref:parrot.bots.flows.authoring.contracts).
+Re-exported from [`parrot.bots.flows.authoring.contracts.CapabilityGap`](API-Reference-parrot.bots.flows.authoring.contracts).
 
 ## Alias `ComponentCatalog`
 
-Re-exported from [`parrot.bots.flows.authoring.catalog.ComponentCatalog`](ref:parrot.bots.flows.authoring.catalog).
+Re-exported from [`parrot.bots.flows.authoring.catalog.ComponentCatalog`](API-Reference-parrot.bots.flows.authoring.catalog).
 
 ## Alias `FlowAuthor`
 
-Re-exported from [`parrot.bots.flows.authoring.author.FlowAuthor`](ref:parrot.bots.flows.authoring.author).
+Re-exported from [`parrot.bots.flows.authoring.author.FlowAuthor`](API-Reference-parrot.bots.flows.authoring.author).
 
 ## Alias `FlowAuthoringError`
 
-Re-exported from [`parrot.bots.flows.authoring.author.FlowAuthoringError`](ref:parrot.bots.flows.authoring.author).
+Re-exported from [`parrot.bots.flows.authoring.author.FlowAuthoringError`](API-Reference-parrot.bots.flows.authoring.author).
 
 ## Alias `FlowAuthoringOrchestrator`
 
-Re-exported from [`parrot.bots.flows.authoring.orchestrator.FlowAuthoringOrchestrator`](ref:parrot.bots.flows.authoring.orchestrator).
+Re-exported from [`parrot.bots.flows.authoring.orchestrator.FlowAuthoringOrchestrator`](API-Reference-parrot.bots.flows.authoring.orchestrator).
 
 ## Alias `FlowAuthoringRequest`
 
-Re-exported from [`parrot.bots.flows.authoring.contracts.FlowAuthoringRequest`](ref:parrot.bots.flows.authoring.contracts).
+Re-exported from [`parrot.bots.flows.authoring.contracts.FlowAuthoringRequest`](API-Reference-parrot.bots.flows.authoring.contracts).
 
 ## Alias `FlowAuthoringResult`
 
-Re-exported from [`parrot.bots.flows.authoring.contracts.FlowAuthoringResult`](ref:parrot.bots.flows.authoring.contracts).
+Re-exported from [`parrot.bots.flows.authoring.contracts.FlowAuthoringResult`](API-Reference-parrot.bots.flows.authoring.contracts).
 
 ## Alias `NodeStub`
 
-Re-exported from [`parrot.bots.flows.authoring.blueprint.NodeStub`](ref:parrot.bots.flows.authoring.blueprint).
+Re-exported from [`parrot.bots.flows.authoring.blueprint.NodeStub`](API-Reference-parrot.bots.flows.authoring.blueprint).
 
 ## Alias `NodeTypeEntry`
 
-Re-exported from [`parrot.bots.flows.authoring.catalog.NodeTypeEntry`](ref:parrot.bots.flows.authoring.catalog).
+Re-exported from [`parrot.bots.flows.authoring.catalog.NodeTypeEntry`](API-Reference-parrot.bots.flows.authoring.catalog).
 
 ## Alias `ToolEntry`
 
-Re-exported from [`parrot.bots.flows.authoring.catalog.ToolEntry`](ref:parrot.bots.flows.authoring.catalog).
+Re-exported from [`parrot.bots.flows.authoring.catalog.ToolEntry`](API-Reference-parrot.bots.flows.authoring.catalog).
 
 ## Alias `ValidationIssue`
 
-Re-exported from [`parrot.bots.flows.authoring.validator.ValidationIssue`](ref:parrot.bots.flows.authoring.validator).
+Re-exported from [`parrot.bots.flows.authoring.validator.ValidationIssue`](API-Reference-parrot.bots.flows.authoring.validator).
 
 ## Alias `ValidationReport`
 
-Re-exported from [`parrot.bots.flows.authoring.validator.ValidationReport`](ref:parrot.bots.flows.authoring.validator).
+Re-exported from [`parrot.bots.flows.authoring.validator.ValidationReport`](API-Reference-parrot.bots.flows.authoring.validator).
 
 ## Alias `WorkflowBlueprint`
 
-Re-exported from [`parrot.bots.flows.authoring.blueprint.WorkflowBlueprint`](ref:parrot.bots.flows.authoring.blueprint).
+Re-exported from [`parrot.bots.flows.authoring.blueprint.WorkflowBlueprint`](API-Reference-parrot.bots.flows.authoring.blueprint).
 
 ## Alias `assemble`
 
-Re-exported from [`parrot.bots.flows.authoring.assembler.assemble`](ref:parrot.bots.flows.authoring.assembler).
+Re-exported from [`parrot.bots.flows.authoring.assembler.assemble`](API-Reference-parrot.bots.flows.authoring.assembler).
 
 ## Alias `blueprint_json_schema`
 
-Re-exported from [`parrot.bots.flows.authoring.schemas.blueprint_json_schema`](ref:parrot.bots.flows.authoring.schemas).
+Re-exported from [`parrot.bots.flows.authoring.schemas.blueprint_json_schema`](API-Reference-parrot.bots.flows.authoring.schemas).
 
 ## Alias `build_catalog`
 
-Re-exported from [`parrot.bots.flows.authoring.catalog.build_catalog`](ref:parrot.bots.flows.authoring.catalog).
+Re-exported from [`parrot.bots.flows.authoring.catalog.build_catalog`](API-Reference-parrot.bots.flows.authoring.catalog).
 
 ## Alias `node_config_json_schema`
 
-Re-exported from [`parrot.bots.flows.authoring.schemas.node_config_json_schema`](ref:parrot.bots.flows.authoring.schemas).
+Re-exported from [`parrot.bots.flows.authoring.schemas.node_config_json_schema`](API-Reference-parrot.bots.flows.authoring.schemas).
 
 ## Alias `node_json_schema`
 
-Re-exported from [`parrot.bots.flows.authoring.schemas.node_json_schema`](ref:parrot.bots.flows.authoring.schemas).
+Re-exported from [`parrot.bots.flows.authoring.schemas.node_json_schema`](API-Reference-parrot.bots.flows.authoring.schemas).
 
 ## Alias `skeleton_json_schema`
 
-Re-exported from [`parrot.bots.flows.authoring.schemas.skeleton_json_schema`](ref:parrot.bots.flows.authoring.schemas).
+Re-exported from [`parrot.bots.flows.authoring.schemas.skeleton_json_schema`](API-Reference-parrot.bots.flows.authoring.schemas).
 
 ## Alias `to_crew_definition`
 
-Re-exported from [`parrot.bots.flows.authoring.assembler.to_crew_definition`](ref:parrot.bots.flows.authoring.assembler).
+Re-exported from [`parrot.bots.flows.authoring.assembler.to_crew_definition`](API-Reference-parrot.bots.flows.authoring.assembler).
 
 ## Alias `to_flow_definition`
 
-Re-exported from [`parrot.bots.flows.authoring.assembler.to_flow_definition`](ref:parrot.bots.flows.authoring.assembler).
+Re-exported from [`parrot.bots.flows.authoring.assembler.to_flow_definition`](API-Reference-parrot.bots.flows.authoring.assembler).
 
 ## Alias `transitions_json_schema`
 
-Re-exported from [`parrot.bots.flows.authoring.schemas.transitions_json_schema`](ref:parrot.bots.flows.authoring.schemas).
+Re-exported from [`parrot.bots.flows.authoring.schemas.transitions_json_schema`](API-Reference-parrot.bots.flows.authoring.schemas).
 
 ## Alias `validate_against_schema`
 
-Re-exported from [`parrot.bots.flows.authoring.schemas.validate_against_schema`](ref:parrot.bots.flows.authoring.schemas).
+Re-exported from [`parrot.bots.flows.authoring.schemas.validate_against_schema`](API-Reference-parrot.bots.flows.authoring.schemas).
 
 ## Alias `validate_blueprint`
 
-Re-exported from [`parrot.bots.flows.authoring.validator.validate_blueprint`](ref:parrot.bots.flows.authoring.validator).
+Re-exported from [`parrot.bots.flows.authoring.validator.validate_blueprint`](API-Reference-parrot.bots.flows.authoring.validator).

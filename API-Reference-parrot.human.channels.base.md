@@ -1,6 +1,6 @@
 # parrot.human.channels.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/human/channels/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/human/channels/base.py)
 
 Abstract base class for human communication channels.
 
@@ -8,7 +8,7 @@ Abstract base class for human communication channels.
 
 ## Alias `ChoiceOption`
 
-Re-exported from [`parrot.human.models.ChoiceOption`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.ChoiceOption`](API-Reference-parrot.human.models).
 
 ## Attribute `ESCALATE_OPTION_KEY`
 
@@ -136,11 +136,11 @@ interactions via the manager.
 
 ## Alias `HumanInteraction`
 
-Re-exported from [`parrot.human.models.HumanInteraction`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.HumanInteraction`](API-Reference-parrot.human.models).
 
 ## Alias `HumanResponse`
 
-Re-exported from [`parrot.human.models.HumanResponse`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.HumanResponse`](API-Reference-parrot.human.models).
 
 ## Attribute `ResponseCallback`
 

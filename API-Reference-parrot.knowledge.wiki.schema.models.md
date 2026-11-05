@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.schema.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/schema/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/schema/models.py)
 
 Schema-plane records and configuration (FEAT-600 M1).
 
@@ -84,7 +84,7 @@ Fields:
 
 ## Alias `TableMetadata`
 
-Re-exported from [`parrot.knowledge.wiki.schema.table_metadata.TableMetadata`](ref:parrot.knowledge.wiki.schema.table_metadata).
+Re-exported from [`parrot.knowledge.wiki.schema.table_metadata.TableMetadata`](API-Reference-parrot.knowledge.wiki.schema.table_metadata).
 
 ## Class `TableRecord`
 

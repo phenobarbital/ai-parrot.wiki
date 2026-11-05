@@ -1,12 +1,12 @@
 # parrot.loaders.splitters.semantic
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/loaders/splitters/semantic.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/loaders/splitters/semantic.py)
 
 Rust-backed semantic text splitter (thin wrapper over TextSplitter from semantic_text_splitter).
 
 ## Alias `BaseTextSplitter`
 
-Re-exported from [`parrot.loaders.splitters.base.BaseTextSplitter`](ref:parrot.loaders.splitters.base).
+Re-exported from [`parrot.loaders.splitters.base.BaseTextSplitter`](API-Reference-parrot.loaders.splitters.base).
 
 ## Class `SemanticTextSplitter`
 
@@ -53,6 +53,6 @@ Returns: `List[TextChunk]`
 
 ## Alias `TextChunk`
 
-Re-exported from [`parrot.loaders.splitters.base.TextChunk`](ref:parrot.loaders.splitters.base).
+Re-exported from [`parrot.loaders.splitters.base.TextChunk`](API-Reference-parrot.loaders.splitters.base).
 
 ## Attribute `logger`

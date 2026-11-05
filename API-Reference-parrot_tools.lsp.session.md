@@ -1,6 +1,6 @@
 # parrot_tools.lsp.session
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/lsp/session.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/lsp/session.py)
 
 Own Pyright startup, requests and bounded process shutdown (FEAT-580, M2).
 

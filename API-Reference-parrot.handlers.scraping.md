@@ -1,44 +1,44 @@
 # parrot.handlers.scraping
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/scraping/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/scraping/__init__.py)
 
 Scraping HTTP handlers for exposing WebScrapingToolkit over REST API.
 
 ## Alias `ActionInfo`
 
-Re-exported from [`parrot.handlers.scraping.models.ActionInfo`](ref:parrot.handlers.scraping.models).
+Re-exported from [`parrot.handlers.scraping.models.ActionInfo`](API-Reference-parrot.handlers.scraping.models).
 
 ## Alias `CrawlRequest`
 
-Re-exported from [`parrot.handlers.scraping.models.CrawlRequest`](ref:parrot.handlers.scraping.models).
+Re-exported from [`parrot.handlers.scraping.models.CrawlRequest`](API-Reference-parrot.handlers.scraping.models).
 
 ## Alias `DriverTypeInfo`
 
-Re-exported from [`parrot.handlers.scraping.models.DriverTypeInfo`](ref:parrot.handlers.scraping.models).
+Re-exported from [`parrot.handlers.scraping.models.DriverTypeInfo`](API-Reference-parrot.handlers.scraping.models).
 
 ## Alias `PlanCreateRequest`
 
-Re-exported from [`parrot.handlers.scraping.models.PlanCreateRequest`](ref:parrot.handlers.scraping.models).
+Re-exported from [`parrot.handlers.scraping.models.PlanCreateRequest`](API-Reference-parrot.handlers.scraping.models).
 
 ## Alias `PlanSaveRequest`
 
-Re-exported from [`parrot.handlers.scraping.models.PlanSaveRequest`](ref:parrot.handlers.scraping.models).
+Re-exported from [`parrot.handlers.scraping.models.PlanSaveRequest`](API-Reference-parrot.handlers.scraping.models).
 
 ## Alias `ScrapeRequest`
 
-Re-exported from [`parrot.handlers.scraping.models.ScrapeRequest`](ref:parrot.handlers.scraping.models).
+Re-exported from [`parrot.handlers.scraping.models.ScrapeRequest`](API-Reference-parrot.handlers.scraping.models).
 
 ## Alias `ScrapingHandler`
 
-Re-exported from [`parrot.handlers.scraping.handler.ScrapingHandler`](ref:parrot.handlers.scraping.handler).
+Re-exported from [`parrot.handlers.scraping.handler.ScrapingHandler`](API-Reference-parrot.handlers.scraping.handler).
 
 ## Alias `ScrapingInfoHandler`
 
-Re-exported from [`parrot.handlers.scraping.info.ScrapingInfoHandler`](ref:parrot.handlers.scraping.info).
+Re-exported from [`parrot.handlers.scraping.info.ScrapingInfoHandler`](API-Reference-parrot.handlers.scraping.info).
 
 ## Alias `StrategyInfo`
 
-Re-exported from [`parrot.handlers.scraping.models.StrategyInfo`](ref:parrot.handlers.scraping.models).
+Re-exported from [`parrot.handlers.scraping.models.StrategyInfo`](API-Reference-parrot.handlers.scraping.models).
 
 ## Function `setup_scraping_routes`
 

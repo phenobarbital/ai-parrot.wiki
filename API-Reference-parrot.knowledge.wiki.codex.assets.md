@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.codex.assets
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/codex/assets.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/codex/assets.py)
 
 Managed assets for the Codex WikiToolkit integration.
 
@@ -34,11 +34,11 @@ Managed assets for the Codex WikiToolkit integration.
 
 ## Alias `ToolkitSection`
 
-Re-exported from [`parrot.mcp.toolkit_config.ToolkitSection`](ref:parrot.mcp.toolkit_config).
+Re-exported from [`parrot.mcp.toolkit_config.ToolkitSection`](API-Reference-parrot.mcp.toolkit_config).
 
 ## Alias `WikiRemoteConfig`
 
-Re-exported from [`parrot.knowledge.wiki.project.WikiRemoteConfig`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.WikiRemoteConfig`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Function `conventions_section`
 
@@ -97,7 +97,7 @@ Returns: `str`
 
 ## Alias `script_path`
 
-Re-exported from [`parrot.launcher.script_path`](ref:parrot.launcher).
+Re-exported from [`parrot.launcher.script_path`](API-Reference-parrot.launcher).
 
 ## Function `toolkit_mcp_block`
 

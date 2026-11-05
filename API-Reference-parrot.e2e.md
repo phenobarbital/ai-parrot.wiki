@@ -1,6 +1,6 @@
 # parrot.e2e
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/e2e/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/e2e/__init__.py)
 
 Deterministic E2E gate and agentic exploration package (FEAT-581).
 
@@ -13,92 +13,92 @@ land in later tasks and must not be imported here.
 
 ## Alias `E2EBudgetError`
 
-Re-exported from [`parrot.e2e.errors.E2EBudgetError`](ref:parrot.e2e.errors).
+Re-exported from [`parrot.e2e.errors.E2EBudgetError`](API-Reference-parrot.e2e.errors).
 
 ## Alias `E2EConfigError`
 
-Re-exported from [`parrot.e2e.errors.E2EConfigError`](ref:parrot.e2e.errors).
+Re-exported from [`parrot.e2e.errors.E2EConfigError`](API-Reference-parrot.e2e.errors).
 
 ## Alias `E2EError`
 
-Re-exported from [`parrot.e2e.errors.E2EError`](ref:parrot.e2e.errors).
+Re-exported from [`parrot.e2e.errors.E2EError`](API-Reference-parrot.e2e.errors).
 
 ## Alias `E2EEvidenceError`
 
-Re-exported from [`parrot.e2e.errors.E2EEvidenceError`](ref:parrot.e2e.errors).
+Re-exported from [`parrot.e2e.errors.E2EEvidenceError`](API-Reference-parrot.e2e.errors).
 
 ## Alias `E2EPlan`
 
-Re-exported from [`parrot.e2e.models.E2EPlan`](ref:parrot.e2e.models).
+Re-exported from [`parrot.e2e.models.E2EPlan`](API-Reference-parrot.e2e.models).
 
 ## Alias `E2EPrerequisiteError`
 
-Re-exported from [`parrot.e2e.errors.E2EPrerequisiteError`](ref:parrot.e2e.errors).
+Re-exported from [`parrot.e2e.errors.E2EPrerequisiteError`](API-Reference-parrot.e2e.errors).
 
 ## Alias `E2ETargetError`
 
-Re-exported from [`parrot.e2e.errors.E2ETargetError`](ref:parrot.e2e.errors).
+Re-exported from [`parrot.e2e.errors.E2ETargetError`](API-Reference-parrot.e2e.errors).
 
 ## Alias `E2EVerdict`
 
-Re-exported from [`parrot.e2e.models.E2EVerdict`](ref:parrot.e2e.models).
+Re-exported from [`parrot.e2e.models.E2EVerdict`](API-Reference-parrot.e2e.models).
 
 ## Alias `EXIT_BLOCKED`
 
-Re-exported from [`parrot.e2e.errors.EXIT_BLOCKED`](ref:parrot.e2e.errors).
+Re-exported from [`parrot.e2e.errors.EXIT_BLOCKED`](API-Reference-parrot.e2e.errors).
 
 ## Alias `EXIT_CONFIG`
 
-Re-exported from [`parrot.e2e.errors.EXIT_CONFIG`](ref:parrot.e2e.errors).
+Re-exported from [`parrot.e2e.errors.EXIT_CONFIG`](API-Reference-parrot.e2e.errors).
 
 ## Alias `EXIT_EVIDENCE`
 
-Re-exported from [`parrot.e2e.errors.EXIT_EVIDENCE`](ref:parrot.e2e.errors).
+Re-exported from [`parrot.e2e.errors.EXIT_EVIDENCE`](API-Reference-parrot.e2e.errors).
 
 ## Alias `EXIT_FAILURE`
 
-Re-exported from [`parrot.e2e.errors.EXIT_FAILURE`](ref:parrot.e2e.errors).
+Re-exported from [`parrot.e2e.errors.EXIT_FAILURE`](API-Reference-parrot.e2e.errors).
 
 ## Alias `EXIT_SIGINT`
 
-Re-exported from [`parrot.e2e.errors.EXIT_SIGINT`](ref:parrot.e2e.errors).
+Re-exported from [`parrot.e2e.errors.EXIT_SIGINT`](API-Reference-parrot.e2e.errors).
 
 ## Alias `EXIT_SIGTERM`
 
-Re-exported from [`parrot.e2e.errors.EXIT_SIGTERM`](ref:parrot.e2e.errors).
+Re-exported from [`parrot.e2e.errors.EXIT_SIGTERM`](API-Reference-parrot.e2e.errors).
 
 ## Alias `EXIT_SUCCESS`
 
-Re-exported from [`parrot.e2e.errors.EXIT_SUCCESS`](ref:parrot.e2e.errors).
+Re-exported from [`parrot.e2e.errors.EXIT_SUCCESS`](API-Reference-parrot.e2e.errors).
 
 ## Alias `LiveBudget`
 
-Re-exported from [`parrot.e2e.models.LiveBudget`](ref:parrot.e2e.models).
+Re-exported from [`parrot.e2e.models.LiveBudget`](API-Reference-parrot.e2e.models).
 
 ## Alias `ProcessIdentity`
 
-Re-exported from [`parrot.e2e.models.ProcessIdentity`](ref:parrot.e2e.models).
+Re-exported from [`parrot.e2e.models.ProcessIdentity`](API-Reference-parrot.e2e.models).
 
 ## Alias `RunState`
 
-Re-exported from [`parrot.e2e.models.RunState`](ref:parrot.e2e.models).
+Re-exported from [`parrot.e2e.models.RunState`](API-Reference-parrot.e2e.models).
 
 ## Alias `ScenarioResult`
 
-Re-exported from [`parrot.e2e.models.ScenarioResult`](ref:parrot.e2e.models).
+Re-exported from [`parrot.e2e.models.ScenarioResult`](API-Reference-parrot.e2e.models).
 
 ## Alias `ScenarioSpec`
 
-Re-exported from [`parrot.e2e.models.ScenarioSpec`](ref:parrot.e2e.models).
+Re-exported from [`parrot.e2e.models.ScenarioSpec`](API-Reference-parrot.e2e.models).
 
 ## Alias `SourceIdentity`
 
-Re-exported from [`parrot.e2e.models.SourceIdentity`](ref:parrot.e2e.models).
+Re-exported from [`parrot.e2e.models.SourceIdentity`](API-Reference-parrot.e2e.models).
 
 ## Alias `TargetConfig`
 
-Re-exported from [`parrot.e2e.models.TargetConfig`](ref:parrot.e2e.models).
+Re-exported from [`parrot.e2e.models.TargetConfig`](API-Reference-parrot.e2e.models).
 
 ## Alias `VerificationResult`
 
-Re-exported from [`parrot.e2e.models.VerificationResult`](ref:parrot.e2e.models).
+Re-exported from [`parrot.e2e.models.VerificationResult`](API-Reference-parrot.e2e.models).

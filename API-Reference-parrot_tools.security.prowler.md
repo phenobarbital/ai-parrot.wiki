@@ -1,6 +1,6 @@
 # parrot_tools.security.prowler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/security/prowler/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/security/prowler/__init__.py)
 
 Prowler security scanner integration.
 
@@ -9,12 +9,12 @@ AWS, Azure, GCP, and Kubernetes.
 
 ## Alias `ProwlerConfig`
 
-Re-exported from [`parrot_tools.security.prowler.config.ProwlerConfig`](ref:parrot_tools.security.prowler.config).
+Re-exported from [`parrot_tools.security.prowler.config.ProwlerConfig`](API-Reference-parrot_tools.security.prowler.config).
 
 ## Alias `ProwlerExecutor`
 
-Re-exported from [`parrot_tools.security.prowler.executor.ProwlerExecutor`](ref:parrot_tools.security.prowler.executor).
+Re-exported from [`parrot_tools.security.prowler.executor.ProwlerExecutor`](API-Reference-parrot_tools.security.prowler.executor).
 
 ## Alias `ProwlerParser`
 
-Re-exported from [`parrot_tools.security.prowler.parser.ProwlerParser`](ref:parrot_tools.security.prowler.parser).
+Re-exported from [`parrot_tools.security.prowler.parser.ProwlerParser`](API-Reference-parrot_tools.security.prowler.parser).

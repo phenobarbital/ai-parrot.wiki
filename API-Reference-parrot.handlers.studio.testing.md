@@ -1,6 +1,6 @@
 # parrot.handlers.studio.testing
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/testing/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/testing/__init__.py)
 
 Studio testing surface — test/ask, deterministic tool execute, tool
 assignment (FEAT-467 TASK-2517).
@@ -26,11 +26,11 @@ ask / legacy / database-mode bodies are in ``_models.py`` / ``_helpers.py`` /
 
 ## Alias `LLMFactory`
 
-Re-exported from [`parrot.clients.factory.LLMFactory`](ref:parrot.clients.factory).
+Re-exported from [`parrot.clients.factory.LLMFactory`](API-Reference-parrot.clients.factory).
 
 ## Alias `SESSION_PREFIX`
 
-Re-exported from [`parrot.handlers.studio.testing._models.SESSION_PREFIX`](ref:parrot.handlers.studio.testing._models).
+Re-exported from [`parrot.handlers.studio.testing._models.SESSION_PREFIX`](API-Reference-parrot.handlers.studio.testing._models).
 
 ## Class `StudioTestingHandler`
 
@@ -74,24 +74,24 @@ config is TASK-2518's concern; this endpoint always reports
 
 ## Alias `TestAskRequest`
 
-Re-exported from [`parrot.handlers.studio.testing._models.TestAskRequest`](ref:parrot.handlers.studio.testing._models).
+Re-exported from [`parrot.handlers.studio.testing._models.TestAskRequest`](API-Reference-parrot.handlers.studio.testing._models).
 
 ## Alias `ToolAssignRequest`
 
-Re-exported from [`parrot.handlers.studio.testing._models.ToolAssignRequest`](ref:parrot.handlers.studio.testing._models).
+Re-exported from [`parrot.handlers.studio.testing._models.ToolAssignRequest`](API-Reference-parrot.handlers.studio.testing._models).
 
 ## Alias `ToolExecuteRequest`
 
-Re-exported from [`parrot.handlers.studio.testing._models.ToolExecuteRequest`](ref:parrot.handlers.studio.testing._models).
+Re-exported from [`parrot.handlers.studio.testing._models.ToolExecuteRequest`](API-Reference-parrot.handlers.studio.testing._models).
 
 ## Alias `ToolkitAssignEntry`
 
-Re-exported from [`parrot.handlers.studio.testing._models.ToolkitAssignEntry`](ref:parrot.handlers.studio.testing._models).
+Re-exported from [`parrot.handlers.studio.testing._models.ToolkitAssignEntry`](API-Reference-parrot.handlers.studio.testing._models).
 
 ## Alias `resolve_class`
 
-Re-exported from [`parrot.tools.discovery.resolve_class`](ref:parrot.tools.discovery).
+Re-exported from [`parrot.tools.discovery.resolve_class`](API-Reference-parrot.tools.discovery).
 
 ## Alias `resolve_user_api_key`
 
-Re-exported from [`parrot.handlers.studio.byok.resolve_user_api_key`](ref:parrot.handlers.studio.byok).
+Re-exported from [`parrot.handlers.studio.byok.resolve_user_api_key`](API-Reference-parrot.handlers.studio.byok).

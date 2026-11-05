@@ -1,6 +1,6 @@
 # parrot.services.identity_credential_sink
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/services/identity_credential_sink.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/services/identity_credential_sink.py)
 
 Transactional CredentialStore adapter for navigator-auth's Identity Vault.
 
@@ -57,7 +57,7 @@ Delete every credential row for a principal and provider atomically.
 
 ## Alias `Principal`
 
-Re-exported from [`parrot.auth.principal.Principal`](ref:parrot.auth.principal).
+Re-exported from [`parrot.auth.principal.Principal`](API-Reference-parrot.auth.principal).
 
 ## Class `StaleCredentialError`
 

@@ -1,6 +1,6 @@
 # parrot.integrations.msteams.commands.connect_commands
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/commands/connect_commands.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msteams/commands/connect_commands.py)
 
 Generic Teams connection commands (FEAT-775 M3): one guarded connector for commands and automatic offers.
 
@@ -10,33 +10,33 @@ Generic Teams connection commands (FEAT-775 M3): one guarded connector for comma
 
 ## Alias `MSTEAMS_CHANNEL`
 
-Re-exported from [`parrot.integrations.msteams.connections.MSTEAMS_CHANNEL`](ref:parrot.integrations.msteams.connections).
+Re-exported from [`parrot.integrations.msteams.connections.MSTEAMS_CHANNEL`](API-Reference-parrot.integrations.msteams.connections).
 
 ## Alias `MSTeamsCommandRouter`
 
-Re-exported from [`parrot.integrations.msteams.commands.MSTeamsCommandRouter`](ref:parrot.integrations.msteams.commands).
+Re-exported from [`parrot.integrations.msteams.commands.MSTeamsCommandRouter`](API-Reference-parrot.integrations.msteams.commands).
 
 ## Alias `MSTeamsPrincipalSource`
 
-Re-exported from [`parrot.integrations.msteams.connections.MSTeamsPrincipalSource`](ref:parrot.integrations.msteams.connections).
+Re-exported from [`parrot.integrations.msteams.connections.MSTeamsPrincipalSource`](API-Reference-parrot.integrations.msteams.connections).
 
 ## Alias `OAuth2ProviderRegistry`
 
-Re-exported from [`parrot.auth.oauth2.registry.OAuth2ProviderRegistry`](ref:parrot.auth.oauth2.registry).
+Re-exported from [`parrot.auth.oauth2.registry.OAuth2ProviderRegistry`](API-Reference-parrot.auth.oauth2.registry).
 
 ## Attribute `PERSONAL_ONLY`
 
 ## Alias `PermissionContext`
 
-Re-exported from [`parrot.auth.permission.PermissionContext`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.PermissionContext`](API-Reference-parrot.auth.permission).
 
 ## Alias `Principal`
 
-Re-exported from [`parrot.auth.principal.Principal`](ref:parrot.auth.principal).
+Re-exported from [`parrot.auth.principal.Principal`](API-Reference-parrot.auth.principal).
 
 ## Alias `TeamsConnectState`
 
-Re-exported from [`parrot.integrations.msteams.connections.TeamsConnectState`](ref:parrot.integrations.msteams.connections).
+Re-exported from [`parrot.integrations.msteams.connections.TeamsConnectState`](API-Reference-parrot.integrations.msteams.connections).
 
 ## Class `TeamsConnector`
 
@@ -149,21 +149,21 @@ Fields:
 
 ## Alias `build_msteams_permission_context`
 
-Re-exported from [`parrot.integrations.msteams.connections.build_msteams_permission_context`](ref:parrot.integrations.msteams.connections).
+Re-exported from [`parrot.integrations.msteams.connections.build_msteams_permission_context`](API-Reference-parrot.integrations.msteams.connections).
 
 ## Alias `connect_card`
 
-Re-exported from [`parrot.integrations.msteams.connections.connect_card`](ref:parrot.integrations.msteams.connections).
+Re-exported from [`parrot.integrations.msteams.connections.connect_card`](API-Reference-parrot.integrations.msteams.connections).
 
 ## Alias `connections_status_card`
 
-Re-exported from [`parrot.integrations.msteams.connections.connections_status_card`](ref:parrot.integrations.msteams.connections).
+Re-exported from [`parrot.integrations.msteams.connections.connections_status_card`](API-Reference-parrot.integrations.msteams.connections).
 
 ## Attribute `logger`
 
 ## Alias `provider_picker_card`
 
-Re-exported from [`parrot.integrations.msteams.connections.provider_picker_card`](ref:parrot.integrations.msteams.connections).
+Re-exported from [`parrot.integrations.msteams.connections.provider_picker_card`](API-Reference-parrot.integrations.msteams.connections).
 
 ## Function `register_connection_commands`
 
@@ -178,4 +178,4 @@ Register generic Teams connection commands and legacy Jira aliases.
 
 ## Alias `send_adaptive_card`
 
-Re-exported from [`parrot.integrations.msteams.connections.send_adaptive_card`](ref:parrot.integrations.msteams.connections).
+Re-exported from [`parrot.integrations.msteams.connections.send_adaptive_card`](API-Reference-parrot.integrations.msteams.connections).

@@ -1,6 +1,6 @@
 # parrot.handlers.crew.special_nodes
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/crew/special_nodes.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/crew/special_nodes.py)
 
 Curated special-node catalog for the crew builder UI.
 

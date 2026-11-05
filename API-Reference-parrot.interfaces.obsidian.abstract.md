@@ -1,6 +1,6 @@
 # parrot.interfaces.obsidian.abstract
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interfaces/obsidian/abstract.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/obsidian/abstract.py)
 
 Backend-agnostic async access to an Obsidian vault.
 
@@ -12,27 +12,27 @@ conveniences on top: parsed-note access (:meth:`get_note`), async iteration
 
 ## Alias `CANVAS_SUFFIX`
 
-Re-exported from [`parrot.interfaces.obsidian.models.CANVAS_SUFFIX`](ref:parrot.interfaces.obsidian.models).
+Re-exported from [`parrot.interfaces.obsidian.models.CANVAS_SUFFIX`](API-Reference-parrot.interfaces.obsidian.models).
 
 ## Alias `DEFAULT_SKIP_PATTERNS`
 
-Re-exported from [`parrot.interfaces.obsidian.models.DEFAULT_SKIP_PATTERNS`](ref:parrot.interfaces.obsidian.models).
+Re-exported from [`parrot.interfaces.obsidian.models.DEFAULT_SKIP_PATTERNS`](API-Reference-parrot.interfaces.obsidian.models).
 
 ## Alias `NOTE_SUFFIX`
 
-Re-exported from [`parrot.interfaces.obsidian.models.NOTE_SUFFIX`](ref:parrot.interfaces.obsidian.models).
+Re-exported from [`parrot.interfaces.obsidian.models.NOTE_SUFFIX`](API-Reference-parrot.interfaces.obsidian.models).
 
 ## Alias `ObsidianCanvas`
 
-Re-exported from [`parrot.interfaces.obsidian.models.ObsidianCanvas`](ref:parrot.interfaces.obsidian.models).
+Re-exported from [`parrot.interfaces.obsidian.models.ObsidianCanvas`](API-Reference-parrot.interfaces.obsidian.models).
 
 ## Alias `ObsidianNote`
 
-Re-exported from [`parrot.interfaces.obsidian.models.ObsidianNote`](ref:parrot.interfaces.obsidian.models).
+Re-exported from [`parrot.interfaces.obsidian.models.ObsidianNote`](API-Reference-parrot.interfaces.obsidian.models).
 
 ## Alias `ObsidianNoteParser`
 
-Re-exported from [`parrot.interfaces.obsidian.parser.ObsidianNoteParser`](ref:parrot.interfaces.obsidian.parser).
+Re-exported from [`parrot.interfaces.obsidian.parser.ObsidianNoteParser`](API-Reference-parrot.interfaces.obsidian.parser).
 
 ## Class `ObsidianVaultInterface`
 
@@ -247,16 +247,16 @@ Raised for vault access failures (missing note, backend errors).
 
 ## Alias `VaultFileInfo`
 
-Re-exported from [`parrot.interfaces.obsidian.models.VaultFileInfo`](ref:parrot.interfaces.obsidian.models).
+Re-exported from [`parrot.interfaces.obsidian.models.VaultFileInfo`](API-Reference-parrot.interfaces.obsidian.models).
 
 ## Alias `VaultIndex`
 
-Re-exported from [`parrot.interfaces.obsidian.index.VaultIndex`](ref:parrot.interfaces.obsidian.index).
+Re-exported from [`parrot.interfaces.obsidian.index.VaultIndex`](API-Reference-parrot.interfaces.obsidian.index).
 
 ## Alias `VaultSearchHit`
 
-Re-exported from [`parrot.interfaces.obsidian.models.VaultSearchHit`](ref:parrot.interfaces.obsidian.models).
+Re-exported from [`parrot.interfaces.obsidian.models.VaultSearchHit`](API-Reference-parrot.interfaces.obsidian.models).
 
 ## Alias `parse_canvas`
 
-Re-exported from [`parrot.interfaces.obsidian.parser.parse_canvas`](ref:parrot.interfaces.obsidian.parser).
+Re-exported from [`parrot.interfaces.obsidian.parser.parse_canvas`](API-Reference-parrot.interfaces.obsidian.parser).

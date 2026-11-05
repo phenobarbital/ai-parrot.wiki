@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.reserve_ids
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/sdd/scripts/reserve_ids.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/scripts/reserve_ids.py)
 
 ``reserve_ids.py`` — the git-native compare-and-swap TASK/FEAT ID allocator.
 
@@ -24,7 +24,7 @@ publish local-only commits on the base branch.
 
 ## Alias `IdLedger`
 
-Re-exported from [`parrot.sdd.scripts.id_ledger.IdLedger`](ref:parrot.sdd.scripts.id_ledger).
+Re-exported from [`parrot.sdd.scripts.id_ledger.IdLedger`](API-Reference-parrot.sdd.scripts.id_ledger).
 
 ## Class `IdReservation`
 
@@ -47,7 +47,7 @@ push failure) is violated.
 
 ## Alias `LEDGER_PATH`
 
-Re-exported from [`parrot.sdd.scripts.id_ledger.LEDGER_PATH`](ref:parrot.sdd.scripts.id_ledger).
+Re-exported from [`parrot.sdd.scripts.id_ledger.LEDGER_PATH`](API-Reference-parrot.sdd.scripts.id_ledger).
 
 ## Function `existing_feature_id`
 
@@ -144,4 +144,4 @@ feature id (see :func:`existing_feature_id`).
 
 ## Alias `save_ledger`
 
-Re-exported from [`parrot.sdd.scripts.id_ledger.save_ledger`](ref:parrot.sdd.scripts.id_ledger).
+Re-exported from [`parrot.sdd.scripts.id_ledger.save_ledger`](API-Reference-parrot.sdd.scripts.id_ledger).

@@ -1,6 +1,6 @@
 # parrot.stores.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/stores/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/stores/models.py)
 
 Store data models.
 
@@ -30,8 +30,8 @@ Fields:
 
 ## Alias `SearchResult`
 
-Re-exported from [`parrot.models.stores.SearchResult`](ref:parrot.models.stores).
+Re-exported from [`parrot.models.stores.SearchResult`](API-Reference-parrot.models.stores).
 
 ## Alias `StoreConfig`
 
-Re-exported from [`parrot.models.stores.StoreConfig`](ref:parrot.models.stores).
+Re-exported from [`parrot.models.stores.StoreConfig`](API-Reference-parrot.models.stores).

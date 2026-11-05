@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.ledger.shared_log
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/shared_log.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/shared_log.py)
 
 Shared ledger event log: append-only export/import between a machine's log and git (FEAT-694).
 
@@ -14,7 +14,7 @@ Type: `Path`
 
 ## Alias `CODER_SUSPENSION_CATEGORY`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.coder_suspensions.CODER_SUSPENSION_CATEGORY`](ref:parrot.knowledge.wiki.ledger.coder_suspensions).
+Re-exported from [`parrot.knowledge.wiki.ledger.coder_suspensions.CODER_SUSPENSION_CATEGORY`](API-Reference-parrot.knowledge.wiki.ledger.coder_suspensions).
 
 ## Class `ClaimConflict`
 
@@ -35,11 +35,11 @@ Type: `frozenset[str]`
 
 ## Alias `LedgerEvent`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.events.LedgerEvent`](ref:parrot.knowledge.wiki.ledger.events).
+Re-exported from [`parrot.knowledge.wiki.ledger.events.LedgerEvent`](API-Reference-parrot.knowledge.wiki.ledger.events).
 
 ## Alias `LedgerLog`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.log.LedgerLog`](ref:parrot.knowledge.wiki.ledger.log).
+Re-exported from [`parrot.knowledge.wiki.ledger.log.LedgerLog`](API-Reference-parrot.knowledge.wiki.ledger.log).
 
 ## Attribute `MARKER_FILENAME`
 

@@ -1,12 +1,12 @@
 # parrot.integrations.knowledge_upload.policy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/knowledge_upload/policy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/knowledge_upload/policy.py)
 
 Authorization policy: username OR group allow-list, deny by default.
 
 ## Alias `EmployeeProfile`
 
-Re-exported from [`parrot.auth.userinfo.EmployeeProfile`](ref:parrot.auth.userinfo).
+Re-exported from [`parrot.auth.userinfo.EmployeeProfile`](API-Reference-parrot.auth.userinfo).
 
 ## Class `UploadPolicy`
 
@@ -31,11 +31,11 @@ Returns: `bool`
 
 ## Alias `UploaderIdentity`
 
-Re-exported from [`parrot.integrations.knowledge_upload.models.UploaderIdentity`](ref:parrot.integrations.knowledge_upload.models).
+Re-exported from [`parrot.integrations.knowledge_upload.models.UploaderIdentity`](API-Reference-parrot.integrations.knowledge_upload.models).
 
 ## Alias `UserInfoService`
 
-Re-exported from [`parrot.auth.userinfo.UserInfoService`](ref:parrot.auth.userinfo).
+Re-exported from [`parrot.auth.userinfo.UserInfoService`](API-Reference-parrot.auth.userinfo).
 
 ## Attribute `logger`
 

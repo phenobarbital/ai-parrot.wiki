@@ -1,6 +1,6 @@
 # parrot.flows.thales.definition
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/thales/definition.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/thales/definition.py)
 
 Flow assembly for the "Thales" research flow (FEAT-425 Module 5).
 
@@ -57,23 +57,23 @@ correction in point 2 above).
 
 ## Alias `AgentTaskMachine`
 
-Re-exported from [`parrot.bots.flows.core.fsm.AgentTaskMachine`](ref:parrot.bots.flows.core.fsm).
+Re-exported from [`parrot.bots.flows.core.fsm.AgentTaskMachine`](API-Reference-parrot.bots.flows.core.fsm).
 
 ## Alias `AgentsFlow`
 
-Re-exported from [`parrot.bots.flows.flow.flow.AgentsFlow`](ref:parrot.bots.flows.flow.flow).
+Re-exported from [`parrot.bots.flows.flow.flow.AgentsFlow`](API-Reference-parrot.bots.flows.flow.flow).
 
 ## Alias `BibliographyNode`
 
-Re-exported from [`parrot.flows.thales.nodes.BibliographyNode`](ref:parrot.flows.thales.nodes).
+Re-exported from [`parrot.flows.thales.nodes.BibliographyNode`](API-Reference-parrot.flows.thales.nodes).
 
 ## Alias `DROPPED_DECK_SENTINEL`
 
-Re-exported from [`parrot.flows.thales.nodes.deck_builder.DROPPED_DECK_SENTINEL`](ref:parrot.flows.thales.nodes.deck_builder).
+Re-exported from [`parrot.flows.thales.nodes.deck_builder.DROPPED_DECK_SENTINEL`](API-Reference-parrot.flows.thales.nodes.deck_builder).
 
 ## Alias `DeckBuilderNode`
 
-Re-exported from [`parrot.flows.thales.nodes.DeckBuilderNode`](ref:parrot.flows.thales.nodes).
+Re-exported from [`parrot.flows.thales.nodes.DeckBuilderNode`](API-Reference-parrot.flows.thales.nodes).
 
 ## Class `EdgeSpec`
 
@@ -95,43 +95,43 @@ Attributes:
 
 ## Alias `EndNode`
 
-Re-exported from [`parrot.bots.flows.core.node.EndNode`](ref:parrot.bots.flows.core.node).
+Re-exported from [`parrot.bots.flows.core.node.EndNode`](API-Reference-parrot.bots.flows.core.node).
 
 ## Alias `ExecSummaryNode`
 
-Re-exported from [`parrot.flows.thales.nodes.ExecSummaryNode`](ref:parrot.flows.thales.nodes).
+Re-exported from [`parrot.flows.thales.nodes.ExecSummaryNode`](API-Reference-parrot.flows.thales.nodes).
 
 ## Alias `FinalDocumentNode`
 
-Re-exported from [`parrot.flows.thales.nodes.FinalDocumentNode`](ref:parrot.flows.thales.nodes).
+Re-exported from [`parrot.flows.thales.nodes.FinalDocumentNode`](API-Reference-parrot.flows.thales.nodes).
 
 ## Alias `InfographicNode`
 
-Re-exported from [`parrot.flows.thales.nodes.InfographicNode`](ref:parrot.flows.thales.nodes).
+Re-exported from [`parrot.flows.thales.nodes.InfographicNode`](API-Reference-parrot.flows.thales.nodes).
 
 ## Alias `Node`
 
-Re-exported from [`parrot.bots.flows.core.node.Node`](ref:parrot.bots.flows.core.node).
+Re-exported from [`parrot.bots.flows.core.node.Node`](API-Reference-parrot.bots.flows.core.node).
 
 ## Alias `ResearchAngle`
 
-Re-exported from [`parrot.flows.thales.models.ResearchAngle`](ref:parrot.flows.thales.models).
+Re-exported from [`parrot.flows.thales.models.ResearchAngle`](API-Reference-parrot.flows.thales.models).
 
 ## Alias `SlideSpec`
 
-Re-exported from [`parrot.flows.thales.models.SlideSpec`](ref:parrot.flows.thales.models).
+Re-exported from [`parrot.flows.thales.models.SlideSpec`](API-Reference-parrot.flows.thales.models).
 
 ## Alias `SlideSpecNode`
 
-Re-exported from [`parrot.flows.thales.nodes.SlideSpecNode`](ref:parrot.flows.thales.nodes).
+Re-exported from [`parrot.flows.thales.nodes.SlideSpecNode`](API-Reference-parrot.flows.thales.nodes).
 
 ## Alias `StartNode`
 
-Re-exported from [`parrot.bots.flows.core.node.StartNode`](ref:parrot.bots.flows.core.node).
+Re-exported from [`parrot.bots.flows.core.node.StartNode`](API-Reference-parrot.bots.flows.core.node).
 
 ## Alias `ThalesConfig`
 
-Re-exported from [`parrot.flows.thales.models.ThalesConfig`](ref:parrot.flows.thales.models).
+Re-exported from [`parrot.flows.thales.models.ThalesConfig`](API-Reference-parrot.flows.thales.models).
 
 ## Class `ThalesNodeDeps`
 
@@ -165,7 +165,7 @@ Fields:
 
 ## Alias `arxiv_to_findings`
 
-Re-exported from [`parrot.flows.thales.factories.arxiv_to_findings`](ref:parrot.flows.thales.factories).
+Re-exported from [`parrot.flows.thales.factories.arxiv_to_findings`](API-Reference-parrot.flows.thales.factories).
 
 ## Function `assemble_thales_flow`
 
@@ -188,11 +188,11 @@ Returns: `AgentsFlow` — A configured ``AgentsFlow`` instance ready for ``run_f
 
 ## Alias `build_arxiv_agent`
 
-Re-exported from [`parrot.flows.thales.factories.build_arxiv_agent`](ref:parrot.flows.thales.factories).
+Re-exported from [`parrot.flows.thales.factories.build_arxiv_agent`](API-Reference-parrot.flows.thales.factories).
 
 ## Alias `build_deep_research_caller`
 
-Re-exported from [`parrot.flows.thales.factories.build_deep_research_caller`](ref:parrot.flows.thales.factories).
+Re-exported from [`parrot.flows.thales.factories.build_deep_research_caller`](API-Reference-parrot.flows.thales.factories).
 
 ## Function `build_thales_nodes_and_edges`
 
@@ -214,24 +214,24 @@ Returns: `tuple[list[Node], list[EdgeSpec]]` — ``(nodes, edges)`` — every ``
 
 ## Alias `build_web_agent`
 
-Re-exported from [`parrot.flows.thales.factories.build_web_agent`](ref:parrot.flows.thales.factories).
+Re-exported from [`parrot.flows.thales.factories.build_web_agent`](API-Reference-parrot.flows.thales.factories).
 
 ## Alias `deep_research_to_findings`
 
-Re-exported from [`parrot.flows.thales.factories.deep_research_to_findings`](ref:parrot.flows.thales.factories).
+Re-exported from [`parrot.flows.thales.factories.deep_research_to_findings`](API-Reference-parrot.flows.thales.factories).
 
 ## Alias `extract_groundedness_report`
 
-Re-exported from [`parrot.flows.thales.factories.extract_groundedness_report`](ref:parrot.flows.thales.factories).
+Re-exported from [`parrot.flows.thales.factories.extract_groundedness_report`](API-Reference-parrot.flows.thales.factories).
 
 ## Alias `register_thales_node`
 
-Re-exported from [`parrot.flows.thales.nodes.registry.register_thales_node`](ref:parrot.flows.thales.nodes.registry).
+Re-exported from [`parrot.flows.thales.nodes.registry.register_thales_node`](API-Reference-parrot.flows.thales.nodes.registry).
 
 ## Alias `render_slide`
 
-Re-exported from [`parrot.flows.thales.rendering.render_slide`](ref:parrot.flows.thales.rendering).
+Re-exported from [`parrot.flows.thales.rendering.render_slide`](API-Reference-parrot.flows.thales.rendering).
 
 ## Alias `websearch_to_findings`
 
-Re-exported from [`parrot.flows.thales.factories.websearch_to_findings`](ref:parrot.flows.thales.factories).
+Re-exported from [`parrot.flows.thales.factories.websearch_to_findings`](API-Reference-parrot.flows.thales.factories).

@@ -1,6 +1,6 @@
 # parrot_tools.multistoresearch.origins.lancedb
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/multistoresearch/origins/lancedb.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/multistoresearch/origins/lancedb.py)
 
 LanceDB search origin: vector or native hybrid, plus an explicit FTS route.
 
@@ -57,4 +57,4 @@ Returns: `list[OriginHit]`
 
 ## Alias `SearchOrigin`
 
-Re-exported from [`parrot_tools.multistoresearch.origins.base.SearchOrigin`](ref:parrot_tools.multistoresearch.origins.base).
+Re-exported from [`parrot_tools.multistoresearch.origins.base.SearchOrigin`](API-Reference-parrot_tools.multistoresearch.origins.base).

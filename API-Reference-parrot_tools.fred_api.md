@@ -1,20 +1,20 @@
 # parrot_tools.fred_api
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/fred_api.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/fred_api.py)
 
 FredAPITool for interacting with Federal Reserve Economic Data (FRED) API.
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot_tools.abstract.AbstractTool`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.AbstractTool`.
 
 ## Alias `AbstractToolArgsSchema`
 
-Re-exported from [`parrot_tools.abstract.AbstractToolArgsSchema`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.AbstractToolArgsSchema`.
 
 ## Alias `DEFAULT_TOOL_CACHE_TTL`
 
-Re-exported from [`parrot_tools.cache.DEFAULT_TOOL_CACHE_TTL`](ref:parrot_tools.cache).
+Re-exported from [`parrot_tools.cache.DEFAULT_TOOL_CACHE_TTL`](API-Reference-parrot_tools.cache).
 
 ## Class `FredAPITool`
 
@@ -58,8 +58,8 @@ Attributes:
 
 ## Alias `ToolCache`
 
-Re-exported from [`parrot_tools.cache.ToolCache`](ref:parrot_tools.cache).
+Re-exported from [`parrot_tools.cache.ToolCache`](API-Reference-parrot_tools.cache).
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot_tools.abstract.ToolResult`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.ToolResult`.

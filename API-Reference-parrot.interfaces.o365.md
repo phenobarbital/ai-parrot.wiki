@@ -1,10 +1,10 @@
 # parrot.interfaces.o365
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interfaces/o365.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/o365.py)
 
 ## Alias `CredentialsInterface`
 
-Re-exported from [`parrot.interfaces.credentials.CredentialsInterface`](ref:parrot.interfaces.credentials).
+Re-exported from [`parrot.interfaces.credentials.CredentialsInterface`](API-Reference-parrot.interfaces.credentials).
 
 ## Class `MSALCacheTokenCredential`
 
@@ -275,22 +275,22 @@ Supports both public and confidential clients.
 
 ## Alias `O365_CLIENT_ID`
 
-Re-exported from [`parrot.conf.O365_CLIENT_ID`](ref:parrot.conf).
+Re-exported from [`parrot.conf.O365_CLIENT_ID`](API-Reference-parrot.conf).
 
 ## Alias `O365_CLIENT_SECRET`
 
-Re-exported from [`parrot.conf.O365_CLIENT_SECRET`](ref:parrot.conf).
+Re-exported from [`parrot.conf.O365_CLIENT_SECRET`](API-Reference-parrot.conf).
 
 ## Alias `O365_TENANT_ID`
 
-Re-exported from [`parrot.conf.O365_TENANT_ID`](ref:parrot.conf).
+Re-exported from [`parrot.conf.O365_TENANT_ID`](API-Reference-parrot.conf).
 
 ## Alias `REDIS_HISTORY_URL`
 
-Re-exported from [`parrot.conf.REDIS_HISTORY_URL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.REDIS_HISTORY_URL`](API-Reference-parrot.conf).
 
 ## Alias `SHAREPOINT_TENANT_NAME`
 
-Re-exported from [`parrot.conf.SHAREPOINT_TENANT_NAME`](ref:parrot.conf).
+Re-exported from [`parrot.conf.SHAREPOINT_TENANT_NAME`](API-Reference-parrot.conf).
 
 ## Attribute `TOKEN_CACHE_TTL_SECONDS`

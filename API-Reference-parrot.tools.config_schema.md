@@ -1,6 +1,6 @@
 # parrot.tools.config_schema
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/config_schema.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/config_schema.py)
 
 Toolkit configuration JSON Schema (FEAT-593): one Draft 2020-12 envelope per toolkit.
 
@@ -50,7 +50,7 @@ Returns: `ToolkitSchemaEnvelope`
 
 ## Alias `constructor_server_params`
 
-Re-exported from [`parrot.tools.server_params.constructor_server_params`](ref:parrot.tools.server_params).
+Re-exported from [`parrot.tools.server_params.constructor_server_params`](API-Reference-parrot.tools.server_params).
 
 ## Function `introspect_config_schema`
 

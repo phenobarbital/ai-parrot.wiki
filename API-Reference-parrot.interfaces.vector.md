@@ -1,6 +1,6 @@
 # parrot.interfaces.vector
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interfaces/vector.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/vector.py)
 
 VectorInterface - Interface for vector store and search functionality.
 
@@ -9,11 +9,11 @@ various search operations including ensemble search and result fusion.
 
 ## Alias `AbstractStore`
 
-Re-exported from [`parrot.stores.AbstractStore`](ref:parrot.stores).
+Re-exported from [`parrot.stores.AbstractStore`](API-Reference-parrot.stores).
 
 ## Alias `StoreConfig`
 
-Re-exported from [`parrot.models.stores.StoreConfig`](ref:parrot.models.stores).
+Re-exported from [`parrot.models.stores.StoreConfig`](API-Reference-parrot.models.stores).
 
 ## Class `VectorInterface`
 
@@ -48,4 +48,4 @@ Define the Vector Store.
 
 ## Alias `supported_stores`
 
-Re-exported from [`parrot.stores.supported_stores`](ref:parrot.stores).
+Re-exported from [`parrot.stores.supported_stores`](API-Reference-parrot.stores).

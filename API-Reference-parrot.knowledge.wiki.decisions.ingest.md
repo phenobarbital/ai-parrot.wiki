@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.decisions.ingest
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/ingest.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/ingest.py)
 
 ADR discovery and idempotent source refresh (FEAT-578 Module 3).
 
@@ -10,75 +10,75 @@ refresh must not disturb independently reviewed candidates (spec §2, AC7).
 
 ## Alias `ADR_READ_ONLY`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_READ_ONLY`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_READ_ONLY`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `ADR_REFERENCE_AMBIGUOUS`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_REFERENCE_AMBIGUOUS`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_REFERENCE_AMBIGUOUS`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `ADR_REFERENCE_MISSING`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_REFERENCE_MISSING`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_REFERENCE_MISSING`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `ADR_SOURCE_UNAVAILABLE`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_SOURCE_UNAVAILABLE`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_SOURCE_UNAVAILABLE`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `BaseWikiStore`
 
-Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `DecisionConfig`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionConfig`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionConfig`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionDiagnostic`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionDiagnostic`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionDiagnostic`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionError`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionError`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionError`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionLink`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionLink`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionLink`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionRecord`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionRecord`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionRecord`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionRepository`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.repository.DecisionRepository`](ref:parrot.knowledge.wiki.decisions.repository).
+Re-exported from [`parrot.knowledge.wiki.decisions.repository.DecisionRepository`](API-Reference-parrot.knowledge.wiki.decisions.repository).
 
 ## Alias `EvidenceRef`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.EvidenceRef`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.EvidenceRef`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `SCAN_EXCLUDE_DIRS`
 
-Re-exported from [`parrot.knowledge.scan_excludes.SCAN_EXCLUDE_DIRS`](ref:parrot.knowledge.scan_excludes).
+Re-exported from [`parrot.knowledge.scan_excludes.SCAN_EXCLUDE_DIRS`](API-Reference-parrot.knowledge.scan_excludes).
 
 ## Alias `SEED_HEADING`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.spec_entries.SEED_HEADING`](ref:parrot.knowledge.wiki.decisions.spec_entries).
+Re-exported from [`parrot.knowledge.wiki.decisions.spec_entries.SEED_HEADING`](API-Reference-parrot.knowledge.wiki.decisions.spec_entries).
 
 ## Alias `SyncResult`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.SyncResult`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.SyncResult`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `build_evidence`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.evidence.build_evidence`](ref:parrot.knowledge.wiki.decisions.evidence).
+Re-exported from [`parrot.knowledge.wiki.decisions.evidence.build_evidence`](API-Reference-parrot.knowledge.wiki.decisions.evidence).
 
 ## Alias `content_fingerprint`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.codec.content_fingerprint`](ref:parrot.knowledge.wiki.decisions.codec).
+Re-exported from [`parrot.knowledge.wiki.decisions.codec.content_fingerprint`](API-Reference-parrot.knowledge.wiki.decisions.codec).
 
 ## Alias `decision_to_page`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.codec.decision_to_page`](ref:parrot.knowledge.wiki.decisions.codec).
+Re-exported from [`parrot.knowledge.wiki.decisions.codec.decision_to_page`](API-Reference-parrot.knowledge.wiki.decisions.codec).
 
 ## Function `discover_adr_sources`
 
@@ -104,17 +104,17 @@ Returns: `list[str]`
 
 ## Alias `discover_python_files`
 
-Re-exported from [`parrot.knowledge.graphindex.cli.discover_python_files`](ref:parrot.knowledge.graphindex.cli).
+Re-exported from [`parrot.knowledge.graphindex.cli.discover_python_files`](API-Reference-parrot.knowledge.graphindex.cli).
 
 ## Alias `extract_python_citations`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.evidence.extract_python_citations`](ref:parrot.knowledge.wiki.decisions.evidence).
+Re-exported from [`parrot.knowledge.wiki.decisions.evidence.extract_python_citations`](API-Reference-parrot.knowledge.wiki.decisions.evidence).
 
 ## Attribute `logger`
 
 ## Alias `parse_adr`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.parser.parse_adr`](ref:parrot.knowledge.wiki.decisions.parser).
+Re-exported from [`parrot.knowledge.wiki.decisions.parser.parse_adr`](API-Reference-parrot.knowledge.wiki.decisions.parser).
 
 ## Function `project_links`
 

@@ -1,6 +1,6 @@
 # parrot.flows.thales.factories
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/thales/factories.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/thales/factories.py)
 
 Research agent & node factories for the "Thales" research flow (FEAT-425).
 
@@ -13,41 +13,41 @@ each source's raw output (plus grounding/groundedness metadata) into
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.responses.AIMessage`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AIMessage`](API-Reference-parrot.models.responses).
 
 ## Alias `Agent`
 
-Re-exported from [`parrot.bots.agent.Agent`](ref:parrot.bots.agent).
+Re-exported from [`parrot.bots.agent.Agent`](API-Reference-parrot.bots.agent).
 
 ## Alias `AgentRegistry`
 
-Re-exported from [`parrot.registry.registry.AgentRegistry`](ref:parrot.registry.registry).
+Re-exported from [`parrot.registry.registry.AgentRegistry`](API-Reference-parrot.registry.registry).
 
 ## Attribute `DEFAULT_DEEP_RESEARCH_LLM`
 
 ## Alias `Finding`
 
-Re-exported from [`parrot.flows.thales.models.Finding`](ref:parrot.flows.thales.models).
+Re-exported from [`parrot.flows.thales.models.Finding`](API-Reference-parrot.flows.thales.models).
 
 ## Alias `LLMFactory`
 
-Re-exported from [`parrot.clients.factory.LLMFactory`](ref:parrot.clients.factory).
+Re-exported from [`parrot.clients.factory.LLMFactory`](API-Reference-parrot.clients.factory).
 
 ## Alias `ResearchAngle`
 
-Re-exported from [`parrot.flows.thales.models.ResearchAngle`](ref:parrot.flows.thales.models).
+Re-exported from [`parrot.flows.thales.models.ResearchAngle`](API-Reference-parrot.flows.thales.models).
 
 ## Alias `SourceClaim`
 
-Re-exported from [`parrot.flows.thales.models.SourceClaim`](ref:parrot.flows.thales.models).
+Re-exported from [`parrot.flows.thales.models.SourceClaim`](API-Reference-parrot.flows.thales.models).
 
 ## Alias `ThalesConfig`
 
-Re-exported from [`parrot.flows.thales.models.ThalesConfig`](ref:parrot.flows.thales.models).
+Re-exported from [`parrot.flows.thales.models.ThalesConfig`](API-Reference-parrot.flows.thales.models).
 
 ## Alias `WebSearchAgent`
 
-Re-exported from [`parrot.bots.search.WebSearchAgent`](ref:parrot.bots.search).
+Re-exported from [`parrot.bots.search.WebSearchAgent`](API-Reference-parrot.bots.search).
 
 ## Function `arxiv_to_findings`
 

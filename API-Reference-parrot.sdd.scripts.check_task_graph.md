@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.check_task_graph
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/sdd/scripts/check_task_graph.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/scripts/check_task_graph.py)
 
 ``check_task_graph.py`` — deterministic lint for a per-spec task graph.
 
@@ -94,7 +94,7 @@ Attributes:
 
 ## Alias `SddConfigError`
 
-Re-exported from [`parrot.sdd.config.SddConfigError`](ref:parrot.sdd.config).
+Re-exported from [`parrot.sdd.config.SddConfigError`](API-Reference-parrot.sdd.config).
 
 ## Attribute `VALIDATION_CONTRACT`
 
@@ -125,7 +125,7 @@ Returns: `str`
 
 ## Alias `load_sdd_config`
 
-Re-exported from [`parrot.sdd.config.load_sdd_config`](ref:parrot.sdd.config).
+Re-exported from [`parrot.sdd.config.load_sdd_config`](API-Reference-parrot.sdd.config).
 
 ## Function `main`
 

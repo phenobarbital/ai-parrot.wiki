@@ -1,6 +1,6 @@
 # parrot_tools.scraping.driver_factory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/scraping/driver_factory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/scraping/driver_factory.py)
 
 Factory for creating browser automation driver instances.
 
@@ -14,7 +14,7 @@ module works even when only one library is installed.
 
 ## Alias `AbstractDriver`
 
-Re-exported from [`parrot_tools.scraping.drivers.abstract.AbstractDriver`](ref:parrot_tools.scraping.drivers.abstract).
+Re-exported from [`parrot_tools.scraping.drivers.abstract.AbstractDriver`](API-Reference-parrot_tools.scraping.drivers.abstract).
 
 ## Class `DriverFactory`
 
@@ -49,4 +49,4 @@ invalid for Playwright.
 
 ## Alias `resolve_browser_binary`
 
-Re-exported from [`parrot_tools.scraping.toolkit_models.resolve_browser_binary`](ref:parrot_tools.scraping.toolkit_models).
+Re-exported from [`parrot_tools.scraping.toolkit_models.resolve_browser_binary`](API-Reference-parrot_tools.scraping.toolkit_models).

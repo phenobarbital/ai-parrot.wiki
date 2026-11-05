@@ -1,16 +1,16 @@
 # parrot.knowledge.wiki.inbox.archive
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/inbox/archive.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/inbox/archive.py)
 
 Date-stamped original archiving and git index bookkeeping.
 
 ## Alias `ArchiveResult`
 
-Re-exported from [`parrot.knowledge.wiki.inbox.models.ArchiveResult`](ref:parrot.knowledge.wiki.inbox.models).
+Re-exported from [`parrot.knowledge.wiki.inbox.models.ArchiveResult`](API-Reference-parrot.knowledge.wiki.inbox.models).
 
 ## Alias `SourceCollectionManager`
 
-Re-exported from [`parrot.knowledge.wiki.sources.SourceCollectionManager`](ref:parrot.knowledge.wiki.sources).
+Re-exported from [`parrot.knowledge.wiki.sources.SourceCollectionManager`](API-Reference-parrot.knowledge.wiki.sources).
 
 ## Function `archive_destination`
 

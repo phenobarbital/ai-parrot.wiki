@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.roblox.project
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/roblox/project.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/roblox/project.py)
 
 Bounded Roblox mapping reader and unique require resolver (FEAT-532 TASK-2898).
 
@@ -36,7 +36,7 @@ discovery already produced.
 
 ## Alias `RobloxInstanceIndex`
 
-Re-exported from [`parrot.knowledge.wiki.roblox.models.RobloxInstanceIndex`](ref:parrot.knowledge.wiki.roblox.models).
+Re-exported from [`parrot.knowledge.wiki.roblox.models.RobloxInstanceIndex`](API-Reference-parrot.knowledge.wiki.roblox.models).
 
 ## Function `build_instance_index`
 

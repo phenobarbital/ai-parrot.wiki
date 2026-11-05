@@ -1,6 +1,6 @@
 # parrot.knowledge.retrieval.sections
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/retrieval/sections.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/retrieval/sections.py)
 
 `SectionSelector` — derives which wiki sections a query needs (OQ-5).
 
@@ -22,7 +22,7 @@ Type: `frozenset[str]`
 
 ## Alias `QueryClass`
 
-Re-exported from [`parrot.knowledge.retrieval.classifier.QueryClass`](ref:parrot.knowledge.retrieval.classifier).
+Re-exported from [`parrot.knowledge.retrieval.classifier.QueryClass`](API-Reference-parrot.knowledge.retrieval.classifier).
 
 ## Attribute `RATIONALE_TAGS`
 

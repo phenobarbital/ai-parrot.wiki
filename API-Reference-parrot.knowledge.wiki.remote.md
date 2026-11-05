@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.remote
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/remote.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/remote.py)
 
 Minimal MCP Streamable HTTP client for one remote wiki mount (FEAT-569).
 
@@ -81,6 +81,6 @@ Typed failure raised while communicating with a remote wiki.
 
 ## Alias `WikiRemoteConfig`
 
-Re-exported from [`parrot.knowledge.wiki.project.WikiRemoteConfig`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.WikiRemoteConfig`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Attribute `logger`

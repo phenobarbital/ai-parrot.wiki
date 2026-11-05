@@ -1,6 +1,6 @@
 # parrot.autonomous.deploy.installer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/autonomous/deploy/installer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/autonomous/deploy/installer.py)
 
 Generates deployment configs for AutonomousOrchestrator agents.
 
@@ -53,19 +53,19 @@ Returns: `dict[str, Path]`
 
 ## Alias `GUNICORN_CONFIG_TEMPLATE`
 
-Re-exported from [`parrot.autonomous.deploy.templates.GUNICORN_CONFIG_TEMPLATE`](ref:parrot.autonomous.deploy.templates).
+Re-exported from [`parrot.autonomous.deploy.templates.GUNICORN_CONFIG_TEMPLATE`](API-Reference-parrot.autonomous.deploy.templates).
 
 ## Alias `SAMPLE_AGENT_TEMPLATE`
 
-Re-exported from [`parrot.autonomous.deploy.templates.SAMPLE_AGENT_TEMPLATE`](ref:parrot.autonomous.deploy.templates).
+Re-exported from [`parrot.autonomous.deploy.templates.SAMPLE_AGENT_TEMPLATE`](API-Reference-parrot.autonomous.deploy.templates).
 
 ## Alias `SUPERVISORD_CONFIG_TEMPLATE`
 
-Re-exported from [`parrot.autonomous.deploy.templates.SUPERVISORD_CONFIG_TEMPLATE`](ref:parrot.autonomous.deploy.templates).
+Re-exported from [`parrot.autonomous.deploy.templates.SUPERVISORD_CONFIG_TEMPLATE`](API-Reference-parrot.autonomous.deploy.templates).
 
 ## Alias `SYSTEMD_SERVICE_TEMPLATE`
 
-Re-exported from [`parrot.autonomous.deploy.templates.SYSTEMD_SERVICE_TEMPLATE`](ref:parrot.autonomous.deploy.templates).
+Re-exported from [`parrot.autonomous.deploy.templates.SYSTEMD_SERVICE_TEMPLATE`](API-Reference-parrot.autonomous.deploy.templates).
 
 ## Function `create_sample_agent`
 

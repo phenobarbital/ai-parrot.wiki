@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.sinks.mapper
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/sinks/mapper.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/sinks/mapper.py)
 
 Submission mapper — tabular flattening and document nesting.
 
@@ -24,23 +24,23 @@ Pure functions only: no I/O, no sink, no storage code imported here.
 
 ## Alias `FieldType`
 
-Re-exported from [`parrot_formdesigner.core.types.FieldType`](ref:parrot_formdesigner.core.types).
+Re-exported from [`parrot_formdesigner.core.types.FieldType`](API-Reference-parrot_formdesigner.core.types).
 
 ## Alias `FormField`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormField`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormField`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSubmission`
 
-Re-exported from [`parrot_formdesigner.services.submissions.FormSubmission`](ref:parrot_formdesigner.services.submissions).
+Re-exported from [`parrot_formdesigner.services.submissions.FormSubmission`](API-Reference-parrot_formdesigner.services.submissions).
 
 ## Alias `FormSubsection`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSubsection`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSubsection`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Attribute `RESERVED_COLUMNS`
 
@@ -48,7 +48,7 @@ Type: `frozenset[str]`
 
 ## Alias `SectionItem`
 
-Re-exported from [`parrot_formdesigner.core.schema.SectionItem`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.SectionItem`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Function `column_names_for`
 
@@ -118,7 +118,7 @@ Returns: `dict[str, Any]` — A dict with every reserved column plus a ``"data"`
 
 ## Alias `validate_identifier`
 
-Re-exported from [`parrot_formdesigner.services._identifiers.validate_identifier`](ref:parrot_formdesigner.services._identifiers).
+Re-exported from [`parrot_formdesigner.services._identifiers.validate_identifier`](API-Reference-parrot_formdesigner.services._identifiers).
 
 ## Function `voice_capable_columns`
 

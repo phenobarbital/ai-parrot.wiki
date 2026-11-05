@@ -1,6 +1,6 @@
 # parrot.memory.unified.manager
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/memory/unified/manager.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/memory/unified/manager.py)
 
 Unified Memory Manager — coordinates all long-term memory subsystems.
 
@@ -10,43 +10,43 @@ token-budgeted context assembly.
 
 ## Alias `BrainStore`
 
-Re-exported from [`parrot.memory.dream.BrainStore`](ref:parrot.memory.dream).
+Re-exported from [`parrot.memory.dream.BrainStore`](API-Reference-parrot.memory.dream).
 
 ## Alias `ContextAssembler`
 
-Re-exported from [`parrot.memory.unified.context.ContextAssembler`](ref:parrot.memory.unified.context).
+Re-exported from [`parrot.memory.unified.context.ContextAssembler`](API-Reference-parrot.memory.unified.context).
 
 ## Alias `ConversationMemory`
 
-Re-exported from [`parrot.memory.abstract.ConversationMemory`](ref:parrot.memory.abstract).
+Re-exported from [`parrot.memory.abstract.ConversationMemory`](API-Reference-parrot.memory.abstract).
 
 ## Alias `CrossDomainRouter`
 
-Re-exported from [`parrot.memory.unified.routing.CrossDomainRouter`](ref:parrot.memory.unified.routing).
+Re-exported from [`parrot.memory.unified.routing.CrossDomainRouter`](API-Reference-parrot.memory.unified.routing).
 
 ## Alias `EpisodeCategory`
 
-Re-exported from [`parrot.memory.episodic.models.EpisodeCategory`](ref:parrot.memory.episodic.models).
+Re-exported from [`parrot.memory.episodic.models.EpisodeCategory`](API-Reference-parrot.memory.episodic.models).
 
 ## Alias `EpisodeOutcome`
 
-Re-exported from [`parrot.memory.episodic.models.EpisodeOutcome`](ref:parrot.memory.episodic.models).
+Re-exported from [`parrot.memory.episodic.models.EpisodeOutcome`](API-Reference-parrot.memory.episodic.models).
 
 ## Alias `EpisodicMemoryStore`
 
-Re-exported from [`parrot.memory.episodic.store.EpisodicMemoryStore`](ref:parrot.memory.episodic.store).
+Re-exported from [`parrot.memory.episodic.store.EpisodicMemoryStore`](API-Reference-parrot.memory.episodic.store).
 
 ## Alias `MemoryConfig`
 
-Re-exported from [`parrot.memory.unified.models.MemoryConfig`](ref:parrot.memory.unified.models).
+Re-exported from [`parrot.memory.unified.models.MemoryConfig`](API-Reference-parrot.memory.unified.models).
 
 ## Alias `MemoryContext`
 
-Re-exported from [`parrot.memory.unified.models.MemoryContext`](ref:parrot.memory.unified.models).
+Re-exported from [`parrot.memory.unified.models.MemoryContext`](API-Reference-parrot.memory.unified.models).
 
 ## Alias `MemoryNamespace`
 
-Re-exported from [`parrot.memory.episodic.models.MemoryNamespace`](ref:parrot.memory.episodic.models).
+Re-exported from [`parrot.memory.episodic.models.MemoryNamespace`](API-Reference-parrot.memory.episodic.models).
 
 ## Class `SkillRegistry`
 

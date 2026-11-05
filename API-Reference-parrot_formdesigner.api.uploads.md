@@ -1,6 +1,6 @@
 # parrot_formdesigner.api.uploads
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/api/uploads.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/api/uploads.py)
 
 REST field upload handler for FormDesigner (FEAT-170).
 
@@ -48,47 +48,47 @@ On first request, this module constructs default instances from env vars.
 
 ## Alias `AdditionalArg`
 
-Re-exported from [`parrot_formdesigner.services.rest_field_resolver.AdditionalArg`](ref:parrot_formdesigner.services.rest_field_resolver).
+Re-exported from [`parrot_formdesigner.services.rest_field_resolver.AdditionalArg`](API-Reference-parrot_formdesigner.services.rest_field_resolver).
 
 ## Alias `FieldType`
 
-Re-exported from [`parrot_formdesigner.core.types.FieldType`](ref:parrot_formdesigner.core.types).
+Re-exported from [`parrot_formdesigner.core.types.FieldType`](API-Reference-parrot_formdesigner.core.types).
 
 ## Alias `FormField`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormField`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormField`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `RestCallbackInput`
 
-Re-exported from [`parrot_formdesigner.services.rest_field_resolver.RestCallbackInput`](ref:parrot_formdesigner.services.rest_field_resolver).
+Re-exported from [`parrot_formdesigner.services.rest_field_resolver.RestCallbackInput`](API-Reference-parrot_formdesigner.services.rest_field_resolver).
 
 ## Alias `RestFieldResolver`
 
-Re-exported from [`parrot_formdesigner.services.rest_field_resolver.RestFieldResolver`](ref:parrot_formdesigner.services.rest_field_resolver).
+Re-exported from [`parrot_formdesigner.services.rest_field_resolver.RestFieldResolver`](API-Reference-parrot_formdesigner.services.rest_field_resolver).
 
 ## Alias `RestFieldSpec`
 
-Re-exported from [`parrot_formdesigner.services.rest_field_resolver.RestFieldSpec`](ref:parrot_formdesigner.services.rest_field_resolver).
+Re-exported from [`parrot_formdesigner.services.rest_field_resolver.RestFieldSpec`](API-Reference-parrot_formdesigner.services.rest_field_resolver).
 
 ## Alias `declared_tenant`
 
-Re-exported from [`parrot_formdesigner.api.tenant.declared_tenant`](ref:parrot_formdesigner.api.tenant).
+Re-exported from [`parrot_formdesigner.api.tenant.declared_tenant`](API-Reference-parrot_formdesigner.api.tenant).
 
 ## Alias `extract_form_uid`
 
-Re-exported from [`parrot_formdesigner.api.handlers.extract_form_uid`](ref:parrot_formdesigner.api.handlers).
+Re-exported from [`parrot_formdesigner.api.handlers.extract_form_uid`](API-Reference-parrot_formdesigner.api.handlers).
 
 ## Alias `extract_uid`
 
-Re-exported from [`parrot_formdesigner.api.handlers.extract_uid`](ref:parrot_formdesigner.api.handlers).
+Re-exported from [`parrot_formdesigner.api.handlers.extract_uid`](API-Reference-parrot_formdesigner.api.handlers).
 
 ## Alias `file_type_allowed`
 
-Re-exported from [`parrot_formdesigner.core.mime_match.file_type_allowed`](ref:parrot_formdesigner.core.mime_match).
+Re-exported from [`parrot_formdesigner.core.mime_match.file_type_allowed`](API-Reference-parrot_formdesigner.core.mime_match).
 
 ## Alias `find_field_by_uid`
 
-Re-exported from [`parrot_formdesigner.core.resolution.find_field_by_uid`](ref:parrot_formdesigner.core.resolution).
+Re-exported from [`parrot_formdesigner.core.resolution.find_field_by_uid`](API-Reference-parrot_formdesigner.core.resolution).
 
 ## Function `handle_rest_upload`
 

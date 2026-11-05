@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.sandbox.protocol
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/sandbox/protocol.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/sandbox/protocol.py)
 
 Length-prefixed JSON wire protocol for sandbox workers (FEAT-459 / M8).
 
@@ -11,7 +11,7 @@ stdio. Frames exceeding MAX_FRAME_BYTES are REJECTED, never truncated.
 
 ## Alias `AbortSignal`
 
-Re-exported from [`parrot_formdesigner.core.snippets.AbortSignal`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.AbortSignal`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Class `BrokerRequest`
 
@@ -45,11 +45,11 @@ Raised when a frame's declared or actual size exceeds MAX_FRAME_BYTES.
 
 ## Alias `SandboxContext`
 
-Re-exported from [`parrot_formdesigner.core.snippets.SandboxContext`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.SandboxContext`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Alias `SandboxOutcome`
 
-Re-exported from [`parrot_formdesigner.core.snippets.SandboxOutcome`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.SandboxOutcome`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Function `decode_frame`
 

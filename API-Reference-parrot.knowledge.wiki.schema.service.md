@@ -1,24 +1,24 @@
 # parrot.knowledge.wiki.schema.service
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/schema/service.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/schema/service.py)
 
 Schema-plane application service backed by :class:`SchemaStore`.
 
 ## Alias `BaseWikiStore`
 
-Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `Completeness`
 
-Re-exported from [`parrot.knowledge.wiki.schema.table_metadata.Completeness`](ref:parrot.knowledge.wiki.schema.table_metadata).
+Re-exported from [`parrot.knowledge.wiki.schema.table_metadata.Completeness`](API-Reference-parrot.knowledge.wiki.schema.table_metadata).
 
 ## Alias `LookupResult`
 
-Re-exported from [`parrot.knowledge.wiki.schema.models.LookupResult`](ref:parrot.knowledge.wiki.schema.models).
+Re-exported from [`parrot.knowledge.wiki.schema.models.LookupResult`](API-Reference-parrot.knowledge.wiki.schema.models).
 
 ## Alias `SchemaPlaneConfig`
 
-Re-exported from [`parrot.knowledge.wiki.schema.models.SchemaPlaneConfig`](ref:parrot.knowledge.wiki.schema.models).
+Re-exported from [`parrot.knowledge.wiki.schema.models.SchemaPlaneConfig`](API-Reference-parrot.knowledge.wiki.schema.models).
 
 ## Class `SchemaPlaneReader`
 
@@ -234,78 +234,78 @@ Returns: `list[str]`
 
 ## Alias `SchemaSourceConfig`
 
-Re-exported from [`parrot.knowledge.wiki.schema.models.SchemaSourceConfig`](ref:parrot.knowledge.wiki.schema.models).
+Re-exported from [`parrot.knowledge.wiki.schema.models.SchemaSourceConfig`](API-Reference-parrot.knowledge.wiki.schema.models).
 
 ## Alias `SchemaStore`
 
-Re-exported from [`parrot.knowledge.wiki.schema.store.SchemaStore`](ref:parrot.knowledge.wiki.schema.store).
+Re-exported from [`parrot.knowledge.wiki.schema.store.SchemaStore`](API-Reference-parrot.knowledge.wiki.schema.store).
 
 ## Alias `SyncReport`
 
-Re-exported from [`parrot.knowledge.wiki.schema.models.SyncReport`](ref:parrot.knowledge.wiki.schema.models).
+Re-exported from [`parrot.knowledge.wiki.schema.models.SyncReport`](API-Reference-parrot.knowledge.wiki.schema.models).
 
 ## Alias `TableMetadata`
 
-Re-exported from [`parrot.knowledge.wiki.schema.table_metadata.TableMetadata`](ref:parrot.knowledge.wiki.schema.table_metadata).
+Re-exported from [`parrot.knowledge.wiki.schema.table_metadata.TableMetadata`](API-Reference-parrot.knowledge.wiki.schema.table_metadata).
 
 ## Alias `TableRecord`
 
-Re-exported from [`parrot.knowledge.wiki.schema.models.TableRecord`](ref:parrot.knowledge.wiki.schema.models).
+Re-exported from [`parrot.knowledge.wiki.schema.models.TableRecord`](API-Reference-parrot.knowledge.wiki.schema.models).
 
 ## Alias `content_hash`
 
-Re-exported from [`parrot.knowledge.wiki.schema.render.content_hash`](ref:parrot.knowledge.wiki.schema.render).
+Re-exported from [`parrot.knowledge.wiki.schema.render.content_hash`](API-Reference-parrot.knowledge.wiki.schema.render).
 
 ## Alias `find_shared_root`
 
-Re-exported from [`parrot.knowledge.wiki.project.find_shared_root`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.find_shared_root`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `introspect`
 
-Re-exported from [`parrot.knowledge.wiki.schema.producers.live.introspect`](ref:parrot.knowledge.wiki.schema.producers.live).
+Re-exported from [`parrot.knowledge.wiki.schema.producers.live.introspect`](API-Reference-parrot.knowledge.wiki.schema.producers.live).
 
 ## Alias `load_effective_config`
 
-Re-exported from [`parrot.knowledge.wiki.project.load_effective_config`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.load_effective_config`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Attribute `logger`
 
 ## Alias `normalize_ref`
 
-Re-exported from [`parrot.knowledge.wiki.schema.ids.normalize_ref`](ref:parrot.knowledge.wiki.schema.ids).
+Re-exported from [`parrot.knowledge.wiki.schema.ids.normalize_ref`](API-Reference-parrot.knowledge.wiki.schema.ids).
 
 ## Alias `parse_table_id`
 
-Re-exported from [`parrot.knowledge.wiki.schema.ids.parse_table_id`](ref:parrot.knowledge.wiki.schema.ids).
+Re-exported from [`parrot.knowledge.wiki.schema.ids.parse_table_id`](API-Reference-parrot.knowledge.wiki.schema.ids).
 
 ## Alias `render_page`
 
-Re-exported from [`parrot.knowledge.wiki.schema.render.render_page`](ref:parrot.knowledge.wiki.schema.render).
+Re-exported from [`parrot.knowledge.wiki.schema.render.render_page`](API-Reference-parrot.knowledge.wiki.schema.render).
 
 ## Alias `render_schema_page`
 
-Re-exported from [`parrot.knowledge.wiki.schema.render.render_schema_page`](ref:parrot.knowledge.wiki.schema.render).
+Re-exported from [`parrot.knowledge.wiki.schema.render.render_schema_page`](API-Reference-parrot.knowledge.wiki.schema.render).
 
 ## Alias `render_source_page`
 
-Re-exported from [`parrot.knowledge.wiki.schema.render.render_source_page`](ref:parrot.knowledge.wiki.schema.render).
+Re-exported from [`parrot.knowledge.wiki.schema.render.render_source_page`](API-Reference-parrot.knowledge.wiki.schema.render).
 
 ## Alias `schema_concept_id`
 
-Re-exported from [`parrot.knowledge.wiki.schema.ids.schema_concept_id`](ref:parrot.knowledge.wiki.schema.ids).
+Re-exported from [`parrot.knowledge.wiki.schema.ids.schema_concept_id`](API-Reference-parrot.knowledge.wiki.schema.ids).
 
 ## Alias `source_concept_id`
 
-Re-exported from [`parrot.knowledge.wiki.schema.ids.source_concept_id`](ref:parrot.knowledge.wiki.schema.ids).
+Re-exported from [`parrot.knowledge.wiki.schema.ids.source_concept_id`](API-Reference-parrot.knowledge.wiki.schema.ids).
 
 ## Alias `split_namespaced_id`
 
-Re-exported from [`parrot.knowledge.wiki.context.split_namespaced_id`](ref:parrot.knowledge.wiki.context).
+Re-exported from [`parrot.knowledge.wiki.context.split_namespaced_id`](API-Reference-parrot.knowledge.wiki.context).
 
 ## Alias `sqlite_policy_from_config`
 
-Re-exported from [`parrot.knowledge.wiki.project.sqlite_policy_from_config`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.sqlite_policy_from_config`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `table_concept_id`
 
-Re-exported from [`parrot.knowledge.wiki.schema.ids.table_concept_id`](ref:parrot.knowledge.wiki.schema.ids).
+Re-exported from [`parrot.knowledge.wiki.schema.ids.table_concept_id`](API-Reference-parrot.knowledge.wiki.schema.ids).

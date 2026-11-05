@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.decisions.cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/cli.py)
 
 ``wikitoolkit adr`` — the maintainer surface for the decision plane (FEAT-578).
 
@@ -9,27 +9,27 @@ deliberately absent from every agent-facing surface (spec §2, AC11).
 
 ## Alias `ADR_INVALID_ARGUMENT`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_INVALID_ARGUMENT`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_INVALID_ARGUMENT`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `BaseWikiStore`
 
-Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `CandidateEdit`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.CandidateEdit`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.CandidateEdit`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionError`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionError`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionError`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionRepository`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.repository.DecisionRepository`](ref:parrot.knowledge.wiki.decisions.repository).
+Re-exported from [`parrot.knowledge.wiki.decisions.repository.DecisionRepository`](API-Reference-parrot.knowledge.wiki.decisions.repository).
 
 ## Alias `DecisionService`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.service.DecisionService`](ref:parrot.knowledge.wiki.decisions.service).
+Re-exported from [`parrot.knowledge.wiki.decisions.service.DecisionService`](API-Reference-parrot.knowledge.wiki.decisions.service).
 
 ## Attribute `EXIT_FAILED`
 
@@ -39,11 +39,11 @@ Re-exported from [`parrot.knowledge.wiki.decisions.service.DecisionService`](ref
 
 ## Alias `ReviewRequest`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ReviewRequest`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ReviewRequest`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `WikiProjectConfig`
 
-Re-exported from [`parrot.knowledge.wiki.project.WikiProjectConfig`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.WikiProjectConfig`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Function `adr`
 
@@ -152,12 +152,12 @@ Answer a 'why' question with cited decision excerpts.
 
 ## Alias `as_json_dict`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.as_json_dict`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.as_json_dict`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `render_dossier_text`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.render.render_dossier_text`](ref:parrot.knowledge.wiki.decisions.render).
+Re-exported from [`parrot.knowledge.wiki.decisions.render.render_dossier_text`](API-Reference-parrot.knowledge.wiki.decisions.render).
 
 ## Alias `render_export`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.review.render_export`](ref:parrot.knowledge.wiki.decisions.review).
+Re-exported from [`parrot.knowledge.wiki.decisions.review.render_export`](API-Reference-parrot.knowledge.wiki.decisions.review).

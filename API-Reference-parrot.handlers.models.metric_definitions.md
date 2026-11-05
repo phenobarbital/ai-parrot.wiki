@@ -1,6 +1,6 @@
 # parrot.handlers.models.metric_definitions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/models/metric_definitions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/models/metric_definitions.py)
 
 Postgres store for FEAT-756 metric definitions (``navigator.metric_definitions``).
 
@@ -9,7 +9,7 @@ idempotent DDL with race tolerance, JSONB params passed as native objects.
 
 ## Alias `MetricDefinition`
 
-Re-exported from [`parrot.metrics.MetricDefinition`](ref:parrot.metrics).
+Re-exported from [`parrot.metrics.MetricDefinition`](API-Reference-parrot.metrics).
 
 ## Class `MetricVersionConflict`
 
@@ -105,14 +105,14 @@ Returns: `list[MetricDefinition]`
 
 ## Alias `RequestScope`
 
-Re-exported from [`parrot.handlers.scope.RequestScope`](ref:parrot.handlers.scope).
+Re-exported from [`parrot.handlers.scope.RequestScope`](API-Reference-parrot.handlers.scope).
 
 ## Alias `default_dsn`
 
-Re-exported from [`parrot.conf.default_dsn`](ref:parrot.conf).
+Re-exported from [`parrot.conf.default_dsn`](API-Reference-parrot.conf).
 
 ## Attribute `logger`
 
 ## Alias `scope_grants`
 
-Re-exported from [`parrot.handlers.scope.scope_grants`](ref:parrot.handlers.scope).
+Re-exported from [`parrot.handlers.scope.scope_grants`](API-Reference-parrot.handlers.scope).

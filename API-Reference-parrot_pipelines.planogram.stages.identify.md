@@ -1,32 +1,32 @@
 # parrot_pipelines.planogram.stages.identify
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/stages/identify.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/stages/identify.py)
 
 Shared stage 2: OCR, configured identification, and neutral rule evidence.
 
 ## Alias `CycleContext`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.CycleContext`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.CycleContext`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `IdentificationResult`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.IdentificationResult`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.IdentificationResult`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `IdentifyStrategy`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.IdentifyStrategy`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.IdentifyStrategy`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `PerceptionResult`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.PerceptionResult`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.PerceptionResult`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `collect_rule_evidence`
 
-Re-exported from [`parrot_pipelines.planogram.identification.evidence.collect_rule_evidence`](ref:parrot_pipelines.planogram.identification.evidence).
+Re-exported from [`parrot_pipelines.planogram.identification.evidence.collect_rule_evidence`](API-Reference-parrot_pipelines.planogram.identification.evidence).
 
 ## Alias `identify_full_image`
 
-Re-exported from [`parrot_pipelines.planogram.identification.identify.identify_full_image`](ref:parrot_pipelines.planogram.identification.identify).
+Re-exported from [`parrot_pipelines.planogram.identification.identify.identify_full_image`](API-Reference-parrot_pipelines.planogram.identification.identify).
 
 ## Function `identify_image`
 
@@ -44,17 +44,17 @@ Returns: `IdentificationResult`
 
 ## Alias `identify_slots`
 
-Re-exported from [`parrot_pipelines.planogram.identification.identify.identify_slots`](ref:parrot_pipelines.planogram.identification.identify).
+Re-exported from [`parrot_pipelines.planogram.identification.identify.identify_slots`](API-Reference-parrot_pipelines.planogram.identification.identify).
 
 ## Alias `identify_strips`
 
-Re-exported from [`parrot_pipelines.planogram.identification.identify.identify_strips`](ref:parrot_pipelines.planogram.identification.identify).
+Re-exported from [`parrot_pipelines.planogram.identification.identify.identify_strips`](API-Reference-parrot_pipelines.planogram.identification.identify).
 
 ## Attribute `logger`
 
 ## Alias `read_target_text`
 
-Re-exported from [`parrot_pipelines.planogram.identification.targets.read_target_text`](ref:parrot_pipelines.planogram.identification.targets).
+Re-exported from [`parrot_pipelines.planogram.identification.targets.read_target_text`](API-Reference-parrot_pipelines.planogram.identification.targets).
 
 ## Function `to_bgr`
 

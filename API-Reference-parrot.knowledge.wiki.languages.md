@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.languages
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/languages/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/languages/__init__.py)
 
 Suffix registry for pluggable per-language wiki repo scanners.
 
@@ -11,11 +11,11 @@ suffixes become part of :func:`scanned_suffixes`.
 
 ## Alias `LanguageOutline`
 
-Re-exported from [`parrot.knowledge.wiki.languages.base.LanguageOutline`](ref:parrot.knowledge.wiki.languages.base).
+Re-exported from [`parrot.knowledge.wiki.languages.base.LanguageOutline`](API-Reference-parrot.knowledge.wiki.languages.base).
 
 ## Alias `LanguageScanner`
 
-Re-exported from [`parrot.knowledge.wiki.languages.base.LanguageScanner`](ref:parrot.knowledge.wiki.languages.base).
+Re-exported from [`parrot.knowledge.wiki.languages.base.LanguageScanner`](API-Reference-parrot.knowledge.wiki.languages.base).
 
 ## Function `all_scanners`
 

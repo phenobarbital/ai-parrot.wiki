@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.runners.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/runners/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/runners/registry.py)
 
 Runner registry: built-ins merged with `.parrot/test_runners.toml` (FEAT-709 M1). Stdlib only.
 
@@ -14,11 +14,11 @@ Type: `str`
 
 ## Alias `DEFAULT_TIMEOUTS`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.runners.base.DEFAULT_TIMEOUTS`](ref:parrot.flows.dev_loop.test_scope.runners.base).
+Re-exported from [`parrot.flows.dev_loop.test_scope.runners.base.DEFAULT_TIMEOUTS`](API-Reference-parrot.flows.dev_loop.test_scope.runners.base).
 
 ## Alias `RunnerAdapter`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.runners.base.RunnerAdapter`](ref:parrot.flows.dev_loop.test_scope.runners.base).
+Re-exported from [`parrot.flows.dev_loop.test_scope.runners.base.RunnerAdapter`](API-Reference-parrot.flows.dev_loop.test_scope.runners.base).
 
 ## Class `RunnerRegistry`
 
@@ -112,7 +112,7 @@ Returns: `int`
 
 ## Alias `TIERS`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.policy.TIERS`](ref:parrot.flows.dev_loop.test_scope.policy).
+Re-exported from [`parrot.flows.dev_loop.test_scope.policy.TIERS`](API-Reference-parrot.flows.dev_loop.test_scope.policy).
 
 ## Function `load_registry`
 
@@ -128,4 +128,4 @@ Returns: `RunnerRegistry`
 
 ## Alias `normalize_launcher_argv`
 
-Re-exported from [`parrot.flows.dev_loop.test_scope.runners.base.normalize_launcher_argv`](ref:parrot.flows.dev_loop.test_scope.runners.base).
+Re-exported from [`parrot.flows.dev_loop.test_scope.runners.base.normalize_launcher_argv`](API-Reference-parrot.flows.dev_loop.test_scope.runners.base).

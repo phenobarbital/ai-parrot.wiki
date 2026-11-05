@@ -1,6 +1,6 @@
 # parrot.stores.multimodal_schema
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-embeddings/src/parrot/stores/multimodal_schema.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-embeddings/src/parrot/stores/multimodal_schema.py)
 
 Multimodal Collection Schema for PgVector.
 
@@ -22,11 +22,11 @@ Note: pgvector 0.4.x supports VECTOR, HALFVEC, and BIT column types.
 
 ## Alias `PGVECTOR_TYPE_MAP`
 
-Re-exported from [`parrot.embeddings.multimodal.quantization.PGVECTOR_TYPE_MAP`](ref:parrot.embeddings.multimodal.quantization).
+Re-exported from [`parrot.embeddings.multimodal.quantization.PGVECTOR_TYPE_MAP`](API-Reference-parrot.embeddings.multimodal.quantization).
 
 ## Alias `QuantizationMode`
 
-Re-exported from [`parrot.embeddings.multimodal.quantization.QuantizationMode`](ref:parrot.embeddings.multimodal.quantization).
+Re-exported from [`parrot.embeddings.multimodal.quantization.QuantizationMode`](API-Reference-parrot.embeddings.multimodal.quantization).
 
 ## Function `create_multimodal_table`
 

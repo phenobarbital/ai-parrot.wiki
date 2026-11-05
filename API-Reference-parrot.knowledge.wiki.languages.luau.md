@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.languages.luau
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/languages/luau.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/languages/luau.py)
 
 Luau/Lua plugin for the wiki repo scanner (FEAT-532 TASK-2899).
 
@@ -19,11 +19,11 @@ combined TASK-2896 resource guards (:mod:`parrot.knowledge.wiki.languages.luau_g
 
 ## Alias `LanguageOutline`
 
-Re-exported from [`parrot.knowledge.wiki.languages.base.LanguageOutline`](ref:parrot.knowledge.wiki.languages.base).
+Re-exported from [`parrot.knowledge.wiki.languages.base.LanguageOutline`](API-Reference-parrot.knowledge.wiki.languages.base).
 
 ## Alias `LanguageScanner`
 
-Re-exported from [`parrot.knowledge.wiki.languages.base.LanguageScanner`](ref:parrot.knowledge.wiki.languages.base).
+Re-exported from [`parrot.knowledge.wiki.languages.base.LanguageScanner`](API-Reference-parrot.knowledge.wiki.languages.base).
 
 ## Class `LuauScanner`
 
@@ -89,8 +89,8 @@ Returns: `str | None` — The resolved rel path, or ``None`` when unresolved.
 
 ## Alias `luau_guard`
 
-Re-exported from [`parrot.knowledge.wiki.languages.luau_guard`](ref:parrot.knowledge.wiki.languages).
+Re-exported from [`parrot.knowledge.wiki.languages.luau_guard`](API-Reference-parrot.knowledge.wiki.languages).
 
 ## Alias `treesitter`
 
-Re-exported from [`parrot.knowledge.wiki.languages.treesitter`](ref:parrot.knowledge.wiki.languages).
+Re-exported from [`parrot.knowledge.wiki.languages.treesitter`](API-Reference-parrot.knowledge.wiki.languages).

@@ -1,6 +1,6 @@
 # parrot_tools.multistoresearch
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/multistoresearch/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/multistoresearch/__init__.py)
 
 ``MultiStoreSearch`` package (FEAT-379).
 
@@ -16,4 +16,4 @@ REMOVED — no deprecation shim. Use ``MultiStoreSearchToolkit`` instead.
 
 ## Alias `MultiStoreSearchToolkit`
 
-Re-exported from [`parrot_tools.multistoresearch.toolkit.MultiStoreSearchToolkit`](ref:parrot_tools.multistoresearch.toolkit).
+Re-exported from [`parrot_tools.multistoresearch.toolkit.MultiStoreSearchToolkit`](API-Reference-parrot_tools.multistoresearch.toolkit).

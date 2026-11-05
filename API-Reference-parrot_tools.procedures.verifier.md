@@ -1,6 +1,6 @@
 # parrot_tools.procedures.verifier
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/procedures/verifier.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/procedures/verifier.py)
 
 Blocking completeness + evidence verification for procedure answers (FEAT-601 M10, R2).
 
@@ -9,7 +9,7 @@ an unsupported critical field or an unresolvable citation BLOCKS release: ``answ
 
 ## Alias `AssembledProcedure`
 
-Re-exported from [`parrot_tools.procedures.assembly.AssembledProcedure`](ref:parrot_tools.procedures.assembly).
+Re-exported from [`parrot_tools.procedures.assembly.AssembledProcedure`](API-Reference-parrot_tools.procedures.assembly).
 
 ## Class `EvidenceReader`
 

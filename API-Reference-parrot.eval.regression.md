@@ -1,6 +1,6 @@
 # parrot.eval.regression
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/eval/regression.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/eval/regression.py)
 
 pass^k regression gate over eval_baselines (FEAT-652, Module 6).
 
@@ -33,7 +33,7 @@ Record ``report.pass_k`` under ``""`` and every ``per_tag`` entry under its tag.
 
 ## Alias `EvalReport`
 
-Re-exported from [`parrot.eval.runner.EvalReport`](ref:parrot.eval.runner).
+Re-exported from [`parrot.eval.runner.EvalReport`](API-Reference-parrot.eval.runner).
 
 ## Class `InMemoryBaselineStore`
 
@@ -97,7 +97,7 @@ Insert one baseline row for the overall figure and one per tag.
 
 ## Alias `PostgresEvalSink`
 
-Re-exported from [`parrot.eval.sink.PostgresEvalSink`](ref:parrot.eval.sink).
+Re-exported from [`parrot.eval.sink.PostgresEvalSink`](API-Reference-parrot.eval.sink).
 
 ## Class `RegressionVerdict`
 

@@ -1,6 +1,6 @@
 # parrot_formdesigner.api.file_upload
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/api/file_upload.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/api/file_upload.py)
 
 File-upload handler for the raw upload field types (FEAT-460).
 
@@ -46,61 +46,61 @@ model as ``blob_ref`` itself.
 
 ## Alias `AbstractBlobStorage`
 
-Re-exported from [`parrot_formdesigner.services.blob_storage.AbstractBlobStorage`](ref:parrot_formdesigner.services.blob_storage).
+Re-exported from [`parrot_formdesigner.services.blob_storage.AbstractBlobStorage`](API-Reference-parrot_formdesigner.services.blob_storage).
 
 ## Alias `BlobMetadata`
 
-Re-exported from [`parrot_formdesigner.services.blob_storage.BlobMetadata`](ref:parrot_formdesigner.services.blob_storage).
+Re-exported from [`parrot_formdesigner.services.blob_storage.BlobMetadata`](API-Reference-parrot_formdesigner.services.blob_storage).
 
 ## Attribute `CLIENT_UPLOAD_ID_HEADER`
 
 ## Alias `DEFAULT_MAX_INLINE_SIZE`
 
-Re-exported from [`parrot_formdesigner.core.constraints.DEFAULT_MAX_INLINE_SIZE`](ref:parrot_formdesigner.core.constraints).
+Re-exported from [`parrot_formdesigner.core.constraints.DEFAULT_MAX_INLINE_SIZE`](API-Reference-parrot_formdesigner.core.constraints).
 
 ## Alias `FileEnvelope`
 
-Re-exported from [`parrot_formdesigner.core.file_envelope.FileEnvelope`](ref:parrot_formdesigner.core.file_envelope).
+Re-exported from [`parrot_formdesigner.core.file_envelope.FileEnvelope`](API-Reference-parrot_formdesigner.core.file_envelope).
 
 ## Alias `FormField`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormField`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormField`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `ThumbnailService`
 
-Re-exported from [`parrot_formdesigner.services.thumbnail.ThumbnailService`](ref:parrot_formdesigner.services.thumbnail).
+Re-exported from [`parrot_formdesigner.services.thumbnail.ThumbnailService`](API-Reference-parrot_formdesigner.services.thumbnail).
 
 ## Alias `UPLOAD_FIELD_TYPES`
 
-Re-exported from [`parrot_formdesigner.core.file_envelope.UPLOAD_FIELD_TYPES`](ref:parrot_formdesigner.core.file_envelope).
+Re-exported from [`parrot_formdesigner.core.file_envelope.UPLOAD_FIELD_TYPES`](API-Reference-parrot_formdesigner.core.file_envelope).
 
 ## Alias `declared_tenant`
 
-Re-exported from [`parrot_formdesigner.api.tenant.declared_tenant`](ref:parrot_formdesigner.api.tenant).
+Re-exported from [`parrot_formdesigner.api.tenant.declared_tenant`](API-Reference-parrot_formdesigner.api.tenant).
 
 ## Alias `enforce_membership_unless_public`
 
-Re-exported from [`parrot_formdesigner.api.tenant.enforce_membership_unless_public`](ref:parrot_formdesigner.api.tenant).
+Re-exported from [`parrot_formdesigner.api.tenant.enforce_membership_unless_public`](API-Reference-parrot_formdesigner.api.tenant).
 
 ## Alias `extract_form_uid`
 
-Re-exported from [`parrot_formdesigner.api.handlers.extract_form_uid`](ref:parrot_formdesigner.api.handlers).
+Re-exported from [`parrot_formdesigner.api.handlers.extract_form_uid`](API-Reference-parrot_formdesigner.api.handlers).
 
 ## Alias `extract_uid`
 
-Re-exported from [`parrot_formdesigner.api.handlers.extract_uid`](ref:parrot_formdesigner.api.handlers).
+Re-exported from [`parrot_formdesigner.api.handlers.extract_uid`](API-Reference-parrot_formdesigner.api.handlers).
 
 ## Alias `file_type_allowed`
 
-Re-exported from [`parrot_formdesigner.core.mime_match.file_type_allowed`](ref:parrot_formdesigner.core.mime_match).
+Re-exported from [`parrot_formdesigner.core.mime_match.file_type_allowed`](API-Reference-parrot_formdesigner.core.mime_match).
 
 ## Alias `find_field_by_uid`
 
-Re-exported from [`parrot_formdesigner.core.resolution.find_field_by_uid`](ref:parrot_formdesigner.core.resolution).
+Re-exported from [`parrot_formdesigner.core.resolution.find_field_by_uid`](API-Reference-parrot_formdesigner.core.resolution).
 
 ## Function `handle_file_upload`
 
@@ -162,6 +162,6 @@ referenced blob cannot be read.
 
 ## Alias `is_single_cardinality`
 
-Re-exported from [`parrot_formdesigner.core.file_envelope.is_single_cardinality`](ref:parrot_formdesigner.core.file_envelope).
+Re-exported from [`parrot_formdesigner.core.file_envelope.is_single_cardinality`](API-Reference-parrot_formdesigner.core.file_envelope).
 
 ## Attribute `logger`

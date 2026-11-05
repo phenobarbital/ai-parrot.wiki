@@ -1,18 +1,18 @@
 # parrot.tools.pythonpandas
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/pythonpandas.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/pythonpandas.py)
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Alias `DatasetManager`
 
-Re-exported from [`parrot.tools.dataset_manager.DatasetManager`](ref:parrot.tools.dataset_manager).
+Re-exported from [`parrot.tools.dataset_manager.DatasetManager`](API-Reference-parrot.tools.dataset_manager).
 
 ## Alias `NamespaceTimeoutError`
 
-Re-exported from [`parrot.tools.repl_worker.NamespaceTimeoutError`](ref:parrot.tools.repl_worker).
+Re-exported from [`parrot.tools.repl_worker.NamespaceTimeoutError`](API-Reference-parrot.tools.repl_worker).
 
 ## Class `PythonPandasTool`
 
@@ -202,20 +202,20 @@ Clear execution_results dictionary for new queries.
 
 ## Alias `PythonREPLArgs`
 
-Re-exported from [`parrot.tools.pythonrepl.PythonREPLArgs`](ref:parrot.tools.pythonrepl).
+Re-exported from [`parrot.tools.pythonrepl.PythonREPLArgs`](API-Reference-parrot.tools.pythonrepl).
 
 ## Alias `PythonREPLTool`
 
-Re-exported from [`parrot.tools.pythonrepl.PythonREPLTool`](ref:parrot.tools.pythonrepl).
+Re-exported from [`parrot.tools.pythonrepl.PythonREPLTool`](API-Reference-parrot.tools.pythonrepl).
 
 ## Alias `WorkerBootstrapError`
 
-Re-exported from [`parrot.tools.repl_worker.WorkerBootstrapError`](ref:parrot.tools.repl_worker).
+Re-exported from [`parrot.tools.repl_worker.WorkerBootstrapError`](API-Reference-parrot.tools.repl_worker).
 
 ## Alias `brace_escape`
 
-Re-exported from [`parrot.tools.pythonrepl.brace_escape`](ref:parrot.tools.pythonrepl).
+Re-exported from [`parrot.tools.pythonrepl.brace_escape`](API-Reference-parrot.tools.pythonrepl).
 
 ## Alias `lazy_import`
 
-Re-exported from [`parrot._imports.lazy_import`](ref:parrot._imports).
+Re-exported from [`parrot._imports.lazy_import`](API-Reference-parrot._imports).

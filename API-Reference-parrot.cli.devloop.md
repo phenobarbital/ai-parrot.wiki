@@ -1,6 +1,6 @@
 # parrot.cli.devloop
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/cli/devloop/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/cli/devloop/__init__.py)
 
 ``parrot devloop`` — Interactive CLI console for dev-loop flows.
 
@@ -10,7 +10,7 @@ into command bodies so ``parrot devloop --help`` stays fast.
 
 ## Alias `DevAgentSpec`
 
-Re-exported from [`parrot.flows.dev_loop.models.DevAgentSpec`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.DevAgentSpec`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Function `devloop`
 

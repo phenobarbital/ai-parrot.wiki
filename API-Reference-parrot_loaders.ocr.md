@@ -1,6 +1,6 @@
 # parrot_loaders.ocr
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-loaders/src/parrot_loaders/ocr/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-loaders/src/parrot_loaders/ocr/__init__.py)
 
 OCR subpackage for parrot_loaders.
 
@@ -9,19 +9,19 @@ selecting the best available OCR backend at runtime.
 
 ## Alias `LayoutLine`
 
-Re-exported from [`parrot_loaders.ocr.models.LayoutLine`](ref:parrot_loaders.ocr.models).
+Re-exported from [`parrot_loaders.ocr.models.LayoutLine`](API-Reference-parrot_loaders.ocr.models).
 
 ## Alias `LayoutResult`
 
-Re-exported from [`parrot_loaders.ocr.models.LayoutResult`](ref:parrot_loaders.ocr.models).
+Re-exported from [`parrot_loaders.ocr.models.LayoutResult`](API-Reference-parrot_loaders.ocr.models).
 
 ## Alias `OCRBackend`
 
-Re-exported from [`parrot_loaders.ocr.base.OCRBackend`](ref:parrot_loaders.ocr.base).
+Re-exported from [`parrot_loaders.ocr.base.OCRBackend`](API-Reference-parrot_loaders.ocr.base).
 
 ## Alias `OCRBlock`
 
-Re-exported from [`parrot_loaders.ocr.models.OCRBlock`](ref:parrot_loaders.ocr.models).
+Re-exported from [`parrot_loaders.ocr.models.OCRBlock`](API-Reference-parrot_loaders.ocr.models).
 
 ## Function `get_ocr_backend`
 

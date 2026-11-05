@@ -1,6 +1,6 @@
 # parrot.interagent.handles
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interagent/handles.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interagent/handles.py)
 
 Owner-bound artifact handles for transport-free inter-agent exchange.
 
@@ -31,7 +31,7 @@ Report every failed handle claim without revealing why it failed.
 
 ## Alias `HandleDescriptor`
 
-Re-exported from [`parrot.interagent.descriptors.HandleDescriptor`](ref:parrot.interagent.descriptors).
+Re-exported from [`parrot.interagent.descriptors.HandleDescriptor`](API-Reference-parrot.interagent.descriptors).
 
 ## Class `HandleOwner`
 
@@ -48,7 +48,7 @@ Fields:
 
 ## Alias `HandleProvenance`
 
-Re-exported from [`parrot.interagent.provenance.HandleProvenance`](ref:parrot.interagent.provenance).
+Re-exported from [`parrot.interagent.provenance.HandleProvenance`](API-Reference-parrot.interagent.provenance).
 
 ## Class `HandleStore`
 
@@ -162,7 +162,7 @@ Raises:
 
 ## Alias `MediaType`
 
-Re-exported from [`parrot.interagent.descriptors.MediaType`](ref:parrot.interagent.descriptors).
+Re-exported from [`parrot.interagent.descriptors.MediaType`](API-Reference-parrot.interagent.descriptors).
 
 ## Function `handle_key`
 

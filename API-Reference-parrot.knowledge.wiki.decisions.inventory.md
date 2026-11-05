@@ -1,46 +1,46 @@
 # parrot.knowledge.wiki.decisions.inventory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/inventory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/inventory.py)
 
 Consistent decision inventory snapshot and eligibility predicate (FEAT-784 M5).
 
 ## Alias `APPROVAL_UNVERIFIED`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.APPROVAL_UNVERIFIED`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.APPROVAL_UNVERIFIED`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `ApprovalAdapter`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.approvals.ApprovalAdapter`](ref:parrot.knowledge.wiki.decisions.approvals).
+Re-exported from [`parrot.knowledge.wiki.decisions.approvals.ApprovalAdapter`](API-Reference-parrot.knowledge.wiki.decisions.approvals).
 
 ## Alias `ApprovalManifest`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.approvals.ApprovalManifest`](ref:parrot.knowledge.wiki.decisions.approvals).
+Re-exported from [`parrot.knowledge.wiki.decisions.approvals.ApprovalManifest`](API-Reference-parrot.knowledge.wiki.decisions.approvals).
 
 ## Attribute `BATCH_MARKER_CATEGORY`
 
 ## Alias `BaseWikiStore`
 
-Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `DecisionDiagnostic`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionDiagnostic`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionDiagnostic`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionError`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionError`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionError`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionRecord`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionRecord`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionRecord`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionRef`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionRef`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionRef`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionRepository`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.repository.DecisionRepository`](ref:parrot.knowledge.wiki.decisions.repository).
+Re-exported from [`parrot.knowledge.wiki.decisions.repository.DecisionRepository`](API-Reference-parrot.knowledge.wiki.decisions.repository).
 
 ## Class `InventorySnapshot`
 
@@ -101,11 +101,11 @@ Returns: `list[DecisionRecord]`
 
 ## Alias `SNAPSHOT_UNSTABLE`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.SNAPSHOT_UNSTABLE`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.SNAPSHOT_UNSTABLE`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `SUPERSESSION_INVALID`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.SUPERSESSION_INVALID`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.SUPERSESSION_INVALID`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Class `SnapshotManifest`
 
@@ -124,7 +124,7 @@ Attributes:
 
 ## Alias `Taxonomy`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.taxonomy.Taxonomy`](ref:parrot.knowledge.wiki.decisions.taxonomy).
+Re-exported from [`parrot.knowledge.wiki.decisions.taxonomy.Taxonomy`](API-Reference-parrot.knowledge.wiki.decisions.taxonomy).
 
 ## Function `batch_marker_id`
 
@@ -140,7 +140,7 @@ Returns: `str`
 
 ## Alias `canonical_json`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.codec.canonical_json`](ref:parrot.knowledge.wiki.decisions.codec).
+Re-exported from [`parrot.knowledge.wiki.decisions.codec.canonical_json`](API-Reference-parrot.knowledge.wiki.decisions.codec).
 
 ## Function `is_eligible`
 

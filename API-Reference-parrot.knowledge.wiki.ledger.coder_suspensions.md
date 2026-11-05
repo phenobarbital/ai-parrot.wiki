@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.ledger.coder_suspensions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/coder_suspensions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/coder_suspensions.py)
 
 Durable, execution-scoped coder-model suspension history (FEAT-559 M1).
 
@@ -91,19 +91,19 @@ Returns: `list[SuspensionRecord]`
 
 ## Alias `InsightRecordedPayload`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.events.InsightRecordedPayload`](ref:parrot.knowledge.wiki.ledger.events).
+Re-exported from [`parrot.knowledge.wiki.ledger.events.InsightRecordedPayload`](API-Reference-parrot.knowledge.wiki.ledger.events).
 
 ## Alias `LedgerEvent`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.events.LedgerEvent`](ref:parrot.knowledge.wiki.ledger.events).
+Re-exported from [`parrot.knowledge.wiki.ledger.events.LedgerEvent`](API-Reference-parrot.knowledge.wiki.ledger.events).
 
 ## Alias `LedgerLog`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.log.LedgerLog`](ref:parrot.knowledge.wiki.ledger.log).
+Re-exported from [`parrot.knowledge.wiki.ledger.log.LedgerLog`](API-Reference-parrot.knowledge.wiki.ledger.log).
 
 ## Alias `LedgerService`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.service.LedgerService`](ref:parrot.knowledge.wiki.ledger.service).
+Re-exported from [`parrot.knowledge.wiki.ledger.service.LedgerService`](API-Reference-parrot.knowledge.wiki.ledger.service).
 
 ## Class `ModelKey`
 
@@ -229,7 +229,7 @@ Returns: `bool`
 
 ## Alias `estimate_tokens`
 
-Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Function `iter_events_strict`
 

@@ -1,16 +1,16 @@
 # parrot.integrations.msteams.commands.jira_commands
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/commands/jira_commands.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msteams/commands/jira_commands.py)
 
 Legacy Jira command aliases for generic MS Teams connections.
 
 ## Alias `MSTeamsCommandRouter`
 
-Re-exported from [`parrot.integrations.msteams.commands.MSTeamsCommandRouter`](ref:parrot.integrations.msteams.commands).
+Re-exported from [`parrot.integrations.msteams.commands.MSTeamsCommandRouter`](API-Reference-parrot.integrations.msteams.commands).
 
 ## Alias `TeamsConnector`
 
-Re-exported from [`parrot.integrations.msteams.commands.connect_commands.TeamsConnector`](ref:parrot.integrations.msteams.commands.connect_commands).
+Re-exported from [`parrot.integrations.msteams.commands.connect_commands.TeamsConnector`](API-Reference-parrot.integrations.msteams.commands.connect_commands).
 
 ## Attribute `logger`
 

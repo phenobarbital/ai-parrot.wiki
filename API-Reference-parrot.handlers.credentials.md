@@ -1,6 +1,6 @@
 # parrot.handlers.credentials
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/credentials.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/credentials.py)
 
 CredentialsHandler — CRUD HTTP view for user database credentials.
 
@@ -21,15 +21,15 @@ Routes (registered by :func:`setup_credentials_routes`):
 
 ## Alias `CredentialDocument`
 
-Re-exported from [`parrot.handlers.models.credentials.CredentialDocument`](ref:parrot.handlers.models.credentials).
+Re-exported from [`parrot.handlers.models.credentials.CredentialDocument`](API-Reference-parrot.handlers.models.credentials).
 
 ## Alias `CredentialPayload`
 
-Re-exported from [`parrot.handlers.models.credentials.CredentialPayload`](ref:parrot.handlers.models.credentials).
+Re-exported from [`parrot.handlers.models.credentials.CredentialPayload`](API-Reference-parrot.handlers.models.credentials).
 
 ## Alias `CredentialResponse`
 
-Re-exported from [`parrot.handlers.models.credentials.CredentialResponse`](ref:parrot.handlers.models.credentials).
+Re-exported from [`parrot.handlers.models.credentials.CredentialResponse`](API-Reference-parrot.handlers.models.credentials).
 
 ## Class `CredentialsHandler`
 
@@ -116,23 +116,23 @@ Raises:
 
 ## Alias `DocumentDb`
 
-Re-exported from [`parrot.interfaces.documentdb.DocumentDb`](ref:parrot.interfaces.documentdb).
+Re-exported from [`parrot.interfaces.documentdb.DocumentDb`](API-Reference-parrot.interfaces.documentdb).
 
 ## Alias `credential_context`
 
-Re-exported from [`parrot.handlers.credentials_utils.credential_context`](ref:parrot.handlers.credentials_utils).
+Re-exported from [`parrot.handlers.credentials_utils.credential_context`](API-Reference-parrot.handlers.credentials_utils).
 
 ## Alias `decrypt_credential`
 
-Re-exported from [`parrot.handlers.credentials_utils.decrypt_credential`](ref:parrot.handlers.credentials_utils).
+Re-exported from [`parrot.handlers.credentials_utils.decrypt_credential`](API-Reference-parrot.handlers.credentials_utils).
 
 ## Alias `encrypt_credential`
 
-Re-exported from [`parrot.handlers.credentials_utils.encrypt_credential`](ref:parrot.handlers.credentials_utils).
+Re-exported from [`parrot.handlers.credentials_utils.encrypt_credential`](API-Reference-parrot.handlers.credentials_utils).
 
 ## Alias `get_vault_keyring`
 
-Re-exported from [`parrot.security.vault_utils.get_vault_keyring`](ref:parrot.security.vault_utils).
+Re-exported from [`parrot.security.vault_utils.get_vault_keyring`](API-Reference-parrot.security.vault_utils).
 
 ## Attribute `logger`
 

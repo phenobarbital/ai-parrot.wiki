@@ -1,6 +1,6 @@
 # parrot.a2a.mesh
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/a2a/mesh.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/a2a/mesh.py)
 
 A2A Mesh Discovery - Centralized service for discovering remote A2A agents.
 
@@ -14,7 +14,7 @@ similar to how MCPServerConfig lists available MCP servers. It enables:
 
 ## Alias `A2AClient`
 
-Re-exported from [`parrot.a2a.client.A2AClient`](ref:parrot.a2a.client).
+Re-exported from [`parrot.a2a.client.A2AClient`](API-Reference-parrot.a2a.client).
 
 ## Class `A2AEndpoint`
 
@@ -438,4 +438,4 @@ Strategy for health checking agents.
 
 ## Alias `RegisteredAgent`
 
-Re-exported from [`parrot.a2a.models.RegisteredAgent`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.RegisteredAgent`](API-Reference-parrot.a2a.models).

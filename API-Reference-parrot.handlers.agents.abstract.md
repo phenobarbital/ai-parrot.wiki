@@ -1,18 +1,18 @@
 # parrot.handlers.agents.abstract
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/agents/abstract.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/agents/abstract.py)
 
 ## Alias `AGENTS_DIR`
 
-Re-exported from [`parrot.conf.AGENTS_DIR`](ref:parrot.conf).
+Re-exported from [`parrot.conf.AGENTS_DIR`](API-Reference-parrot.conf).
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.responses.AIMessage`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AIMessage`](API-Reference-parrot.models.responses).
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Class `AgentHandler`
 
@@ -247,11 +247,11 @@ Returns: `Tuple[AgentResponse, AIMessage]`
 
 ## Alias `AgentResponse`
 
-Re-exported from [`parrot.models.responses.AgentResponse`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AgentResponse`](API-Reference-parrot.models.responses).
 
 ## Alias `BasicAgent`
 
-Re-exported from [`parrot.bots.agent.BasicAgent`](ref:parrot.bots.agent).
+Re-exported from [`parrot.bots.agent.BasicAgent`](API-Reference-parrot.bots.agent).
 
 ## Class `JobWSManager`
 
@@ -311,16 +311,16 @@ Returns: `Callable[[Callable[..., Awaitable]], Callable[..., Awaitable]]`
 
 ## Alias `resolve_component_api_key`
 
-Re-exported from [`parrot.llm_defaults.resolve_component_api_key`](ref:parrot.llm_defaults).
+Re-exported from [`parrot.llm_defaults.resolve_component_api_key`](API-Reference-parrot.llm_defaults).
 
 ## Alias `resolve_component_llm`
 
-Re-exported from [`parrot.llm_defaults.resolve_component_llm`](ref:parrot.llm_defaults).
+Re-exported from [`parrot.llm_defaults.resolve_component_llm`](API-Reference-parrot.llm_defaults).
 
 ## Alias `resolve_request_tenant`
 
-Re-exported from [`parrot.handlers.scope.resolve_request_tenant`](ref:parrot.handlers.scope).
+Re-exported from [`parrot.handlers.scope.resolve_request_tenant`](API-Reference-parrot.handlers.scope).
 
 ## Alias `usage_component`
 
-Re-exported from [`parrot.observability.context.usage_component`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.usage_component`](API-Reference-parrot.observability.context).

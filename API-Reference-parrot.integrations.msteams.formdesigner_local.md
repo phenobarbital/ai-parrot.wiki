@@ -1,20 +1,20 @@
 # parrot.integrations.msteams.formdesigner_local
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/formdesigner_local.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msteams/formdesigner_local.py)
 
 In-process FormDesigner reader for mode="local" (FEAT-734): authorize, then FormRegistry + TeamsFormRenderer.
 
 ## Alias `FormDescriptor`
 
-Re-exported from [`parrot.integrations.msteams.formdesigner_client.FormDescriptor`](ref:parrot.integrations.msteams.formdesigner_client).
+Re-exported from [`parrot.integrations.msteams.formdesigner_client.FormDescriptor`](API-Reference-parrot.integrations.msteams.formdesigner_client).
 
 ## Alias `FormDesignerError`
 
-Re-exported from [`parrot.integrations.msteams.formdesigner_client.FormDesignerError`](ref:parrot.integrations.msteams.formdesigner_client).
+Re-exported from [`parrot.integrations.msteams.formdesigner_client.FormDesignerError`](API-Reference-parrot.integrations.msteams.formdesigner_client).
 
 ## Alias `LocalFormAuthorizer`
 
-Re-exported from [`parrot.integrations.msteams.formdesigner_identity.LocalFormAuthorizer`](ref:parrot.integrations.msteams.formdesigner_identity).
+Re-exported from [`parrot.integrations.msteams.formdesigner_identity.LocalFormAuthorizer`](API-Reference-parrot.integrations.msteams.formdesigner_identity).
 
 ## Class `LocalFormReader`
 
@@ -87,4 +87,4 @@ Returns: `RenderedCard`
 
 ## Alias `RenderedCard`
 
-Re-exported from [`parrot.integrations.msteams.formdesigner_client.RenderedCard`](ref:parrot.integrations.msteams.formdesigner_client).
+Re-exported from [`parrot.integrations.msteams.formdesigner_client.RenderedCard`](API-Reference-parrot.integrations.msteams.formdesigner_client).

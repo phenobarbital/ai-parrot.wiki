@@ -1,6 +1,6 @@
 # parrot.auth.oauth2.persistence
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/auth/oauth2/persistence.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/oauth2/persistence.py)
 
 DocumentDB persistence layer for OAuth2 integrations.
 
@@ -13,7 +13,7 @@ The patterns here mirror :mod:`parrot.handlers.mcp_persistence`  — same
 
 ## Alias `DocumentDb`
 
-Re-exported from [`parrot.interfaces.documentdb.DocumentDb`](ref:parrot.interfaces.documentdb).
+Re-exported from [`parrot.interfaces.documentdb.DocumentDb`](API-Reference-parrot.interfaces.documentdb).
 
 ## Attribute `USERS_INTEGRATIONS_COLLECTION`
 
@@ -21,7 +21,7 @@ Type: `str`
 
 ## Alias `UsersIntegrationRow`
 
-Re-exported from [`parrot.auth.oauth2.models.UsersIntegrationRow`](ref:parrot.auth.oauth2.models).
+Re-exported from [`parrot.auth.oauth2.models.UsersIntegrationRow`](API-Reference-parrot.auth.oauth2.models).
 
 ## Function `delete_users_integration`
 

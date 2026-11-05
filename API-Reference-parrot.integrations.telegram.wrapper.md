@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.wrapper
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/wrapper.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/telegram/wrapper.py)
 
 Telegram Agent Wrapper.
 
@@ -13,103 +13,103 @@ Supports:
 
 ## Alias `AbstractAuthStrategy`
 
-Re-exported from [`parrot.integrations.telegram.auth.AbstractAuthStrategy`](ref:parrot.integrations.telegram.auth).
+Re-exported from [`parrot.integrations.telegram.auth.AbstractAuthStrategy`](API-Reference-parrot.integrations.telegram.auth).
 
 ## Alias `AbstractBot`
 
-Re-exported from [`parrot.bots.abstract.AbstractBot`](ref:parrot.bots.abstract).
+Re-exported from [`parrot.bots.abstract.AbstractBot`](API-Reference-parrot.bots.abstract).
 
 ## Alias `AuthRequiredPayload`
 
-Re-exported from [`parrot.auth.credentials.AuthRequiredPayload`](ref:parrot.auth.credentials).
+Re-exported from [`parrot.auth.credentials.AuthRequiredPayload`](API-Reference-parrot.auth.credentials).
 
 ## Alias `AzureAuthStrategy`
 
-Re-exported from [`parrot.integrations.telegram.auth.AzureAuthStrategy`](ref:parrot.integrations.telegram.auth).
+Re-exported from [`parrot.integrations.telegram.auth.AzureAuthStrategy`](API-Reference-parrot.integrations.telegram.auth).
 
 ## Alias `BasicAuthStrategy`
 
-Re-exported from [`parrot.integrations.telegram.auth.BasicAuthStrategy`](ref:parrot.integrations.telegram.auth).
+Re-exported from [`parrot.integrations.telegram.auth.BasicAuthStrategy`](API-Reference-parrot.integrations.telegram.auth).
 
 ## Alias `BotMentionedFilter`
 
-Re-exported from [`parrot.integrations.telegram.filters.BotMentionedFilter`](ref:parrot.integrations.telegram.filters).
+Re-exported from [`parrot.integrations.telegram.filters.BotMentionedFilter`](API-Reference-parrot.integrations.telegram.filters).
 
 ## Alias `CallbackContext`
 
-Re-exported from [`parrot.integrations.telegram.callbacks.CallbackContext`](ref:parrot.integrations.telegram.callbacks).
+Re-exported from [`parrot.integrations.telegram.callbacks.CallbackContext`](API-Reference-parrot.integrations.telegram.callbacks).
 
 ## Alias `CallbackRegistry`
 
-Re-exported from [`parrot.integrations.telegram.callbacks.CallbackRegistry`](ref:parrot.integrations.telegram.callbacks).
+Re-exported from [`parrot.integrations.telegram.callbacks.CallbackRegistry`](API-Reference-parrot.integrations.telegram.callbacks).
 
 ## Alias `CallbackResult`
 
-Re-exported from [`parrot.integrations.telegram.callbacks.CallbackResult`](ref:parrot.integrations.telegram.callbacks).
+Re-exported from [`parrot.integrations.telegram.callbacks.CallbackResult`](API-Reference-parrot.integrations.telegram.callbacks).
 
 ## Alias `CompositeAuthStrategy`
 
-Re-exported from [`parrot.integrations.telegram.auth.CompositeAuthStrategy`](ref:parrot.integrations.telegram.auth).
+Re-exported from [`parrot.integrations.telegram.auth.CompositeAuthStrategy`](API-Reference-parrot.integrations.telegram.auth).
 
 ## Alias `ConversationMemory`
 
-Re-exported from [`parrot.memory.ConversationMemory`](ref:parrot.memory).
+Re-exported from [`parrot.memory.ConversationMemory`](API-Reference-parrot.memory).
 
 ## Alias `GoogleAuthStrategy`
 
-Re-exported from [`parrot.integrations.telegram.auth.GoogleAuthStrategy`](ref:parrot.integrations.telegram.auth).
+Re-exported from [`parrot.integrations.telegram.auth.GoogleAuthStrategy`](API-Reference-parrot.integrations.telegram.auth).
 
 ## Alias `IntegrationStateManager`
 
-Re-exported from [`parrot.integrations.core.state.IntegrationStateManager`](ref:parrot.integrations.core.state).
+Re-exported from [`parrot.integrations.core.state.IntegrationStateManager`](API-Reference-parrot.integrations.core.state).
 
 ## Alias `MediaDownloadRefused`
 
-Re-exported from [`parrot.integrations.media_download.MediaDownloadRefused`](ref:parrot.integrations.media_download).
+Re-exported from [`parrot.integrations.media_download.MediaDownloadRefused`](API-Reference-parrot.integrations.media_download).
 
 ## Alias `OAuth2AuthStrategy`
 
-Re-exported from [`parrot.integrations.telegram.auth.OAuth2AuthStrategy`](ref:parrot.integrations.telegram.auth).
+Re-exported from [`parrot.integrations.telegram.auth.OAuth2AuthStrategy`](API-Reference-parrot.integrations.telegram.auth).
 
 ## Alias `OperatorCommandsMixin`
 
-Re-exported from [`parrot.integrations.telegram.operator_commands.OperatorCommandsMixin`](ref:parrot.integrations.telegram.operator_commands).
+Re-exported from [`parrot.integrations.telegram.operator_commands.OperatorCommandsMixin`](API-Reference-parrot.integrations.telegram.operator_commands).
 
 ## Alias `OutputMode`
 
-Re-exported from [`parrot.models.outputs.OutputMode`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
 ## Alias `ParsedResponse`
 
-Re-exported from [`parrot.integrations.parser.ParsedResponse`](ref:parrot.integrations.parser).
+Re-exported from [`parrot.integrations.parser.ParsedResponse`](API-Reference-parrot.integrations.parser).
 
 ## Alias `PendingLoginAttempt`
 
-Re-exported from [`parrot.integrations.telegram.post_auth_connection.PendingLoginAttempt`](ref:parrot.integrations.telegram.post_auth_connection).
+Re-exported from [`parrot.integrations.telegram.post_auth_connection.PendingLoginAttempt`](API-Reference-parrot.integrations.telegram.post_auth_connection).
 
 ## Alias `PendingLoginCoordinator`
 
-Re-exported from [`parrot.integrations.telegram.post_auth_connection.PendingLoginCoordinator`](ref:parrot.integrations.telegram.post_auth_connection).
+Re-exported from [`parrot.integrations.telegram.post_auth_connection.PendingLoginCoordinator`](API-Reference-parrot.integrations.telegram.post_auth_connection).
 
 ## Alias `PostAuthRegistry`
 
-Re-exported from [`parrot.integrations.core.auth.post_auth.PostAuthRegistry`](ref:parrot.integrations.core.auth.post_auth).
+Re-exported from [`parrot.integrations.core.auth.post_auth.PostAuthRegistry`](API-Reference-parrot.integrations.core.auth.post_auth).
 
 ## Alias `Principal`
 
-Re-exported from [`parrot.auth.principal.Principal`](ref:parrot.auth.principal).
+Re-exported from [`parrot.auth.principal.Principal`](API-Reference-parrot.auth.principal).
 
 ## Alias `SUGGESTION_PREFIX`
 
-Re-exported from [`parrot.integrations.telegram.suggestion_buttons.SUGGESTION_PREFIX`](ref:parrot.integrations.telegram.suggestion_buttons).
+Re-exported from [`parrot.integrations.telegram.suggestion_buttons.SUGGESTION_PREFIX`](API-Reference-parrot.integrations.telegram.suggestion_buttons).
 
 ## Alias `SuggestionButtonStore`
 
-Re-exported from [`parrot.integrations.telegram.suggestion_buttons.SuggestionButtonStore`](ref:parrot.integrations.telegram.suggestion_buttons).
+Re-exported from [`parrot.integrations.telegram.suggestion_buttons.SuggestionButtonStore`](API-Reference-parrot.integrations.telegram.suggestion_buttons).
 
 ## Alias `TelegramAgentConfig`
 
-Re-exported from [`parrot.integrations.telegram.models.TelegramAgentConfig`](ref:parrot.integrations.telegram.models).
+Re-exported from [`parrot.integrations.telegram.models.TelegramAgentConfig`](API-Reference-parrot.integrations.telegram.models).
 
 ## Class `TelegramAgentWrapper`
 
@@ -420,37 +420,37 @@ Returns: `int | None` — Message ID of the sent message, or None on failure.
 
 ## Alias `TelegramUserSession`
 
-Re-exported from [`parrot.integrations.telegram.auth.TelegramUserSession`](ref:parrot.integrations.telegram.auth).
+Re-exported from [`parrot.integrations.telegram.auth.TelegramUserSession`](API-Reference-parrot.integrations.telegram.auth).
 
 ## Alias `UserContext`
 
-Re-exported from [`parrot.auth.context.UserContext`](ref:parrot.auth.context).
+Re-exported from [`parrot.auth.context.UserContext`](API-Reference-parrot.auth.context).
 
 ## Alias `VoiceSynthesizer`
 
-Re-exported from [`parrot.voice.tts.synthesizer.VoiceSynthesizer`](ref:parrot.voice.tts.synthesizer).
+Re-exported from [`parrot.voice.tts.synthesizer.VoiceSynthesizer`](API-Reference-parrot.voice.tts.synthesizer).
 
 ## Alias `VoiceTranscriber`
 
-Re-exported from [`parrot.voice.transcriber.VoiceTranscriber`](ref:parrot.voice.transcriber).
+Re-exported from [`parrot.voice.transcriber.VoiceTranscriber`](API-Reference-parrot.voice.transcriber).
 
 ## Alias `allowed_media_hosts`
 
-Re-exported from [`parrot.integrations.media_download.allowed_media_hosts`](ref:parrot.integrations.media_download).
+Re-exported from [`parrot.integrations.media_download.allowed_media_hosts`](API-Reference-parrot.integrations.media_download).
 
 ## Alias `build_suggestion_keyboard`
 
-Re-exported from [`parrot.integrations.telegram.suggestion_buttons.build_suggestion_keyboard`](ref:parrot.integrations.telegram.suggestion_buttons).
+Re-exported from [`parrot.integrations.telegram.suggestion_buttons.build_suggestion_keyboard`](API-Reference-parrot.integrations.telegram.suggestion_buttons).
 
 ## Alias `extract_query_from_mention`
 
-Re-exported from [`parrot.integrations.telegram.utils.extract_query_from_mention`](ref:parrot.integrations.telegram.utils).
+Re-exported from [`parrot.integrations.telegram.utils.extract_query_from_mention`](API-Reference-parrot.integrations.telegram.utils).
 
 ## Attribute `logger`
 
 ## Alias `parse_response`
 
-Re-exported from [`parrot.integrations.parser.parse_response`](ref:parrot.integrations.parser).
+Re-exported from [`parrot.integrations.parser.parse_response`](API-Reference-parrot.integrations.parser).
 
 ## Function `principal_for_session`
 
@@ -467,12 +467,12 @@ Returns: `Optional[Principal]`
 
 ## Alias `set_active_skill`
 
-Re-exported from [`parrot.skills.tenancy.set_active_skill`](ref:parrot.skills.tenancy).
+Re-exported from [`parrot.skills.tenancy.set_active_skill`](API-Reference-parrot.skills.tenancy).
 
 ## Alias `telegram_chat_scope`
 
-Re-exported from [`parrot.integrations.telegram.context.telegram_chat_scope`](ref:parrot.integrations.telegram.context).
+Re-exported from [`parrot.integrations.telegram.context.telegram_chat_scope`](API-Reference-parrot.integrations.telegram.context).
 
 ## Alias `temp_download`
 
-Re-exported from [`parrot.integrations.media_download.temp_download`](ref:parrot.integrations.media_download).
+Re-exported from [`parrot.integrations.media_download.temp_download`](API-Reference-parrot.integrations.media_download).

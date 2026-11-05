@@ -1,24 +1,24 @@
 # parrot.knowledge.wiki.schema.producers.live
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/schema/producers/live.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/schema/producers/live.py)
 
 Live producer — table records from SQLToolkit dialect hooks (FEAT-600 M2).
 
 ## Alias `SQLToolkit`
 
-Re-exported from [`parrot.bots.database.toolkits.sql.SQLToolkit`](ref:parrot.bots.database.toolkits.sql).
+Re-exported from [`parrot.bots.database.toolkits.sql.SQLToolkit`](API-Reference-parrot.bots.database.toolkits.sql).
 
 ## Alias `SchemaSourceConfig`
 
-Re-exported from [`parrot.knowledge.wiki.schema.models.SchemaSourceConfig`](ref:parrot.knowledge.wiki.schema.models).
+Re-exported from [`parrot.knowledge.wiki.schema.models.SchemaSourceConfig`](API-Reference-parrot.knowledge.wiki.schema.models).
 
 ## Alias `TableRecord`
 
-Re-exported from [`parrot.knowledge.wiki.schema.models.TableRecord`](ref:parrot.knowledge.wiki.schema.models).
+Re-exported from [`parrot.knowledge.wiki.schema.models.TableRecord`](API-Reference-parrot.knowledge.wiki.schema.models).
 
 ## Alias `content_hash`
 
-Re-exported from [`parrot.knowledge.wiki.schema.render.content_hash`](ref:parrot.knowledge.wiki.schema.render).
+Re-exported from [`parrot.knowledge.wiki.schema.render.content_hash`](API-Reference-parrot.knowledge.wiki.schema.render).
 
 ## Function `introspect`
 

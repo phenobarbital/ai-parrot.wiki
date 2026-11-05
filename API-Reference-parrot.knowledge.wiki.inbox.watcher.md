@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.inbox.watcher
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/inbox/watcher.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/inbox/watcher.py)
 
 Source-agnostic folder watcher for the wiki inbox (FEAT-715).
 
@@ -21,23 +21,23 @@ Attributes:
 
 ## Alias `InboxConfig`
 
-Re-exported from [`parrot.knowledge.wiki.project.InboxConfig`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.InboxConfig`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `InboxLockBusy`
 
-Re-exported from [`parrot.knowledge.wiki.inbox.processor.InboxLockBusy`](ref:parrot.knowledge.wiki.inbox.processor).
+Re-exported from [`parrot.knowledge.wiki.inbox.processor.InboxLockBusy`](API-Reference-parrot.knowledge.wiki.inbox.processor).
 
 ## Alias `InboxProcessor`
 
-Re-exported from [`parrot.knowledge.wiki.inbox.processor.InboxProcessor`](ref:parrot.knowledge.wiki.inbox.processor).
+Re-exported from [`parrot.knowledge.wiki.inbox.processor.InboxProcessor`](API-Reference-parrot.knowledge.wiki.inbox.processor).
 
 ## Alias `InboxRunReport`
 
-Re-exported from [`parrot.knowledge.wiki.inbox.models.InboxRunReport`](ref:parrot.knowledge.wiki.inbox.models).
+Re-exported from [`parrot.knowledge.wiki.inbox.models.InboxRunReport`](API-Reference-parrot.knowledge.wiki.inbox.models).
 
 ## Alias `InboxRuntime`
 
-Re-exported from [`parrot.knowledge.wiki.inbox.processor.InboxRuntime`](ref:parrot.knowledge.wiki.inbox.processor).
+Re-exported from [`parrot.knowledge.wiki.inbox.processor.InboxRuntime`](API-Reference-parrot.knowledge.wiki.inbox.processor).
 
 ## Class `InboxWatcher`
 
@@ -170,4 +170,4 @@ Returns: `bool`
 
 ## Alias `validate_inbox_paths`
 
-Re-exported from [`parrot.knowledge.wiki.project.validate_inbox_paths`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.validate_inbox_paths`](API-Reference-parrot.knowledge.wiki.project).

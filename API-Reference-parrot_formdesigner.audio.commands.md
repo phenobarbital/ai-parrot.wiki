@@ -1,16 +1,16 @@
 # parrot_formdesigner.audio.commands
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/audio/commands.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/audio/commands.py)
 
 Hands-free voice command classification (FEAT-649, Module 4).
 
 ## Alias `Lexicon`
 
-Re-exported from [`parrot_formdesigner.audio.narration.lexicon.Lexicon`](ref:parrot_formdesigner.audio.narration.lexicon).
+Re-exported from [`parrot_formdesigner.audio.narration.lexicon.Lexicon`](API-Reference-parrot_formdesigner.audio.narration.lexicon).
 
 ## Alias `Phase`
 
-Re-exported from [`parrot_formdesigner.audio.models.Phase`](ref:parrot_formdesigner.audio.models).
+Re-exported from [`parrot_formdesigner.audio.models.Phase`](API-Reference-parrot_formdesigner.audio.models).
 
 ## Class `VoiceCommand`
 
@@ -46,4 +46,4 @@ Returns: `list[tuple[str, VoiceCommand]]`
 
 ## Alias `normalize`
 
-Re-exported from [`parrot_formdesigner.audio.narration.lexicon.normalize`](ref:parrot_formdesigner.audio.narration.lexicon).
+Re-exported from [`parrot_formdesigner.audio.narration.lexicon.normalize`](API-Reference-parrot_formdesigner.audio.narration.lexicon).

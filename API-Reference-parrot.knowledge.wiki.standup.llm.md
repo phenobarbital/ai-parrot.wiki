@@ -1,16 +1,16 @@
 # parrot.knowledge.wiki.standup.llm
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/standup/llm.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/standup/llm.py)
 
 Bounded optional synthesis with deterministic fallback bullets.
 
 ## Alias `BriefItem`
 
-Re-exported from [`parrot.knowledge.wiki.standup.models.BriefItem`](ref:parrot.knowledge.wiki.standup.models).
+Re-exported from [`parrot.knowledge.wiki.standup.models.BriefItem`](API-Reference-parrot.knowledge.wiki.standup.models).
 
 ## Alias `BriefProjection`
 
-Re-exported from [`parrot.knowledge.wiki.standup.models.BriefProjection`](ref:parrot.knowledge.wiki.standup.models).
+Re-exported from [`parrot.knowledge.wiki.standup.models.BriefProjection`](API-Reference-parrot.knowledge.wiki.standup.models).
 
 ## Attribute `MAX_BULLETS`
 
@@ -18,11 +18,11 @@ Re-exported from [`parrot.knowledge.wiki.standup.models.BriefProjection`](ref:pa
 
 ## Alias `PageIndexLLMAdapter`
 
-Re-exported from [`parrot.knowledge.pageindex.llm_adapter.PageIndexLLMAdapter`](ref:parrot.knowledge.pageindex.llm_adapter).
+Re-exported from [`parrot.knowledge.pageindex.llm_adapter.PageIndexLLMAdapter`](API-Reference-parrot.knowledge.pageindex.llm_adapter).
 
 ## Alias `Period`
 
-Re-exported from [`parrot.knowledge.wiki.standup.models.Period`](ref:parrot.knowledge.wiki.standup.models).
+Re-exported from [`parrot.knowledge.wiki.standup.models.Period`](API-Reference-parrot.knowledge.wiki.standup.models).
 
 ## Function `fallback_bullets`
 

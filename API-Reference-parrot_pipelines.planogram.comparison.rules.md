@@ -1,82 +1,82 @@
 # parrot_pipelines.planogram.comparison.rules
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/comparison/rules.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/comparison/rules.py)
 
 Evidence-only evaluation of bound planogram rules.
 
 ## Alias `APPEARANCE_UNDETERMINED`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.APPEARANCE_UNDETERMINED`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.APPEARANCE_UNDETERMINED`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `CycleContext`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.CycleContext`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.CycleContext`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `FixtureMembership`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.FixtureMembership`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.FixtureMembership`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `Identification`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.Identification`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.Identification`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `IdentificationResult`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.IdentificationResult`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.IdentificationResult`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `ImageRegistration`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.registration.ImageRegistration`](ref:parrot_pipelines.planogram.comparison.registration).
+Re-exported from [`parrot_pipelines.planogram.comparison.registration.ImageRegistration`](API-Reference-parrot_pipelines.planogram.comparison.registration).
 
 ## Alias `ObservationRef`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.ObservationRef`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.ObservationRef`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `ObservationSource`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.ObservationSource`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.ObservationSource`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `PerceptionResult`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.PerceptionResult`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.PerceptionResult`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `RuleBinding`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.definition.RuleBinding`](ref:parrot_pipelines.planogram.comparison.definition).
+Re-exported from [`parrot_pipelines.planogram.comparison.definition.RuleBinding`](API-Reference-parrot_pipelines.planogram.comparison.definition).
 
 ## Alias `RuleObservation`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.RuleObservation`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.RuleObservation`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `RuleOutcome`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.RuleOutcome`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.RuleOutcome`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `Shape`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.Shape`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.Shape`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `ShapeKind`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.ShapeKind`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.ShapeKind`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `Slot`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.Slot`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.Slot`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `SlotsDefinition`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.definition.SlotsDefinition`](ref:parrot_pipelines.planogram.comparison.definition).
+Re-exported from [`parrot_pipelines.planogram.comparison.definition.SlotsDefinition`](API-Reference-parrot_pipelines.planogram.comparison.definition).
 
 ## Attribute `ZONE_REGION_TARGET`
 
 ## Alias `ZoneDefinition`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.definition.ZoneDefinition`](ref:parrot_pipelines.planogram.comparison.definition).
+Re-exported from [`parrot_pipelines.planogram.comparison.definition.ZoneDefinition`](API-Reference-parrot_pipelines.planogram.comparison.definition).
 
 ## Alias `banded_zones`
 
-Re-exported from [`parrot_pipelines.planogram.perception.bands.banded_zones`](ref:parrot_pipelines.planogram.perception.bands).
+Re-exported from [`parrot_pipelines.planogram.perception.bands.banded_zones`](API-Reference-parrot_pipelines.planogram.perception.bands).
 
 ## Function `evaluate_rules`
 
@@ -124,15 +124,15 @@ Returns: `str`
 
 ## Alias `slot_above`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.tags.slot_above`](ref:parrot_pipelines.planogram.comparison.tags).
+Re-exported from [`parrot_pipelines.planogram.comparison.tags.slot_above`](API-Reference-parrot_pipelines.planogram.comparison.tags).
 
 ## Alias `tag_price`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.tags.tag_price`](ref:parrot_pipelines.planogram.comparison.tags).
+Re-exported from [`parrot_pipelines.planogram.comparison.tags.tag_price`](API-Reference-parrot_pipelines.planogram.comparison.tags).
 
 ## Alias `tag_text`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.tags.tag_text`](ref:parrot_pipelines.planogram.comparison.tags).
+Re-exported from [`parrot_pipelines.planogram.comparison.tags.tag_text`](API-Reference-parrot_pipelines.planogram.comparison.tags).
 
 ## Function `visual_feature_match`
 

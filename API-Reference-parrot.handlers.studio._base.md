@@ -1,6 +1,6 @@
 # parrot.handlers.studio._base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/_base/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/_base/__init__.py)
 
 Studio shared base view — session/ownership/PBAC helpers (FEAT-467 TASK-2511).
 
@@ -19,15 +19,15 @@ class lives here; the PBAC and storage/access helper groups are mixins in
 
 ## Alias `AUTH_SESSION_OBJECT`
 
-Re-exported from [`parrot.handlers.studio._base._helpers.AUTH_SESSION_OBJECT`](ref:parrot.handlers.studio._base._helpers).
+Re-exported from [`parrot.handlers.studio._base._helpers.AUTH_SESSION_OBJECT`](API-Reference-parrot.handlers.studio._base._helpers).
 
 ## Alias `STUDIO_SLUG_RE`
 
-Re-exported from [`parrot.handlers.studio._base._helpers.STUDIO_SLUG_RE`](ref:parrot.handlers.studio._base._helpers).
+Re-exported from [`parrot.handlers.studio._base._helpers.STUDIO_SLUG_RE`](API-Reference-parrot.handlers.studio._base._helpers).
 
 ## Alias `SUPERUSER_GROUP`
 
-Re-exported from [`parrot.handlers.studio._base._helpers.SUPERUSER_GROUP`](ref:parrot.handlers.studio._base._helpers).
+Re-exported from [`parrot.handlers.studio._base._helpers.SUPERUSER_GROUP`](API-Reference-parrot.handlers.studio._base._helpers).
 
 ## Class `StudioBaseView`
 
@@ -49,12 +49,12 @@ session explicitly via ``await self.session()``.
 
 ## Alias `StudioUser`
 
-Re-exported from [`parrot.handlers.studio._base._helpers.StudioUser`](ref:parrot.handlers.studio._base._helpers).
+Re-exported from [`parrot.handlers.studio._base._helpers.StudioUser`](API-Reference-parrot.handlers.studio._base._helpers).
 
 ## Alias `is_valid_slug`
 
-Re-exported from [`parrot.handlers.studio._base._helpers.is_valid_slug`](ref:parrot.handlers.studio._base._helpers).
+Re-exported from [`parrot.handlers.studio._base._helpers.is_valid_slug`](API-Reference-parrot.handlers.studio._base._helpers).
 
 ## Alias `resolve_safe_path`
 
-Re-exported from [`parrot.handlers.studio._base._helpers.resolve_safe_path`](ref:parrot.handlers.studio._base._helpers).
+Re-exported from [`parrot.handlers.studio._base._helpers.resolve_safe_path`](API-Reference-parrot.handlers.studio._base._helpers).

@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.question_bank
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/question_bank.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/question_bank.py)
 
 QuestionBankService — tenant-scoped library of reusable field definitions.
 
@@ -14,15 +14,15 @@ FEAT-300 — Module 3.
 
 ## Alias `FieldType`
 
-Re-exported from [`parrot_formdesigner.core.types.FieldType`](ref:parrot_formdesigner.core.types).
+Re-exported from [`parrot_formdesigner.core.types.FieldType`](API-Reference-parrot_formdesigner.core.types).
 
 ## Alias `FormField`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormField`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormField`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormStorage`
 
-Re-exported from [`parrot_formdesigner.services.registry.FormStorage`](ref:parrot_formdesigner.services.registry).
+Re-exported from [`parrot_formdesigner.services.registry.FormStorage`](API-Reference-parrot_formdesigner.services.registry).
 
 ## Class `QuestionBankService`
 
@@ -156,8 +156,8 @@ Fields:
 
 ## Alias `qualified_table`
 
-Re-exported from [`parrot_formdesigner.services._identifiers.qualified_table`](ref:parrot_formdesigner.services._identifiers).
+Re-exported from [`parrot_formdesigner.services._identifiers.qualified_table`](API-Reference-parrot_formdesigner.services._identifiers).
 
 ## Alias `validate_identifier`
 
-Re-exported from [`parrot_formdesigner.services._identifiers.validate_identifier`](ref:parrot_formdesigner.services._identifiers).
+Re-exported from [`parrot_formdesigner.services._identifiers.validate_identifier`](API-Reference-parrot_formdesigner.services._identifiers).

@@ -1,6 +1,6 @@
 # parrot.mcp.filtering
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/mcp/filtering.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/mcp/filtering.py)
 
 Tool filtering module for dynamic, context-aware MCP tool filtering.
 
@@ -11,11 +11,11 @@ This module provides:
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Alias `ReadonlyContext`
 
-Re-exported from [`parrot.mcp.context.ReadonlyContext`](ref:parrot.mcp.context).
+Re-exported from [`parrot.mcp.context.ReadonlyContext`](API-Reference-parrot.mcp.context).
 
 ## Class `ToolPredicate`
 

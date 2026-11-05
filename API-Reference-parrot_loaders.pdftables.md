@@ -1,10 +1,10 @@
 # parrot_loaders.pdftables
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-loaders/src/parrot_loaders/pdftables.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-loaders/src/parrot_loaders/pdftables.py)
 
 ## Alias `BasePDF`
 
-Re-exported from [`parrot_loaders.basepdf.BasePDF`](ref:parrot_loaders.basepdf).
+Re-exported from [`parrot_loaders.basepdf.BasePDF`](API-Reference-parrot_loaders.basepdf).
 
 ## Attribute `ENHANCED_BACKENDS_AVAILABLE`
 

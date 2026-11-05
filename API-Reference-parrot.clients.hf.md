@@ -1,11 +1,11 @@
 # parrot.clients.hf
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-hf/src/parrot/clients/hf/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-hf/src/parrot/clients/hf/__init__.py)
 
 ## Alias `TransformersClient`
 
-Re-exported from [`parrot.clients.hf.client.TransformersClient`](ref:parrot.clients.hf.client).
+Re-exported from [`parrot.clients.hf.client.TransformersClient`](API-Reference-parrot.clients.hf.client).
 
 ## Alias `TransformersModel`
 
-Re-exported from [`parrot.clients.hf.models.TransformersModel`](ref:parrot.clients.hf.models).
+Re-exported from [`parrot.clients.hf.models.TransformersModel`](API-Reference-parrot.clients.hf.models).

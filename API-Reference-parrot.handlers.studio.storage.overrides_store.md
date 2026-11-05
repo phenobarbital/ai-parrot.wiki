@@ -1,6 +1,6 @@
 # parrot.handlers.studio.storage.overrides_store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/storage/overrides_store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/storage/overrides_store.py)
 
 Per-user toolkit overrides in Postgres (spec §2.10, M12): ``TOOLKIT_OVERRIDES_STORE=postgres``.
 
@@ -76,7 +76,7 @@ Returns: `str`
 
 ## Alias `UserToolkitOverride`
 
-Re-exported from [`parrot.handlers.toolkit_persistence.UserToolkitOverride`](ref:parrot.handlers.toolkit_persistence).
+Re-exported from [`parrot.handlers.toolkit_persistence.UserToolkitOverride`](API-Reference-parrot.handlers.toolkit_persistence).
 
 ## Function `get_override_store`
 
@@ -114,4 +114,4 @@ Unregister ``store`` from ``ToolkitConfigService``, but only while it is still t
 
 ## Alias `set_toolkit_override_store`
 
-Re-exported from [`parrot.handlers.toolkit_persistence.set_toolkit_override_store`](ref:parrot.handlers.toolkit_persistence).
+Re-exported from [`parrot.handlers.toolkit_persistence.set_toolkit_override_store`](API-Reference-parrot.handlers.toolkit_persistence).

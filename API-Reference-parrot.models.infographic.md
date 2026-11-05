@@ -1,6 +1,6 @@
 # parrot.models.infographic
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/models/infographic.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/models/infographic.py)
 
 Structured Infographic Output Models.
 
@@ -464,7 +464,7 @@ Fields:
 
 ## Alias `SeriesAxis`
 
-Re-exported from [`parrot.models.outputs.SeriesAxis`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.SeriesAxis`](API-Reference-parrot.models.outputs).
 
 ## Class `StepItem`
 

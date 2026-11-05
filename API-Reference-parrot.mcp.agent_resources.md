@@ -1,6 +1,6 @@
 # parrot.mcp.agent_resources
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/mcp/agent_resources.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/mcp/agent_resources.py)
 
 Agent metadata as MCP resources (FEAT-477, Module 2, OQ8).
 

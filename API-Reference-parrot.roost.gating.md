@@ -1,6 +1,6 @@
 # parrot.roost.gating
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/roost/gating.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/roost/gating.py)
 
 LLM-free gating: decide who wakes from performative, address and protocol state (FEAT-747 M5).
 
@@ -66,7 +66,7 @@ Returns: `Dispatch`
 
 ## Alias `GrantPolicy`
 
-Re-exported from [`parrot.roost.grant.GrantPolicy`](ref:parrot.roost.grant).
+Re-exported from [`parrot.roost.grant.GrantPolicy`](API-Reference-parrot.roost.grant).
 
 ## Class `Handler`
 
@@ -102,24 +102,24 @@ Returns: `Optional[tuple[Handler, bool]]`
 
 ## Alias `InteractionProtocol`
 
-Re-exported from [`parrot.roost.performatives.InteractionProtocol`](ref:parrot.roost.performatives).
+Re-exported from [`parrot.roost.performatives.InteractionProtocol`](API-Reference-parrot.roost.performatives).
 
 ## Alias `Performative`
 
-Re-exported from [`parrot.roost.performatives.Performative`](ref:parrot.roost.performatives).
+Re-exported from [`parrot.roost.performatives.Performative`](API-Reference-parrot.roost.performatives).
 
 ## Alias `ProtocolEngine`
 
-Re-exported from [`parrot.roost.protocols.ProtocolEngine`](ref:parrot.roost.protocols).
+Re-exported from [`parrot.roost.protocols.ProtocolEngine`](API-Reference-parrot.roost.protocols).
 
 ## Alias `RoostAgentConfig`
 
-Re-exported from [`parrot.roost.directory.RoostAgentConfig`](ref:parrot.roost.directory).
+Re-exported from [`parrot.roost.directory.RoostAgentConfig`](API-Reference-parrot.roost.directory).
 
 ## Alias `RoostMessage`
 
-Re-exported from [`parrot.roost.messages.RoostMessage`](ref:parrot.roost.messages).
+Re-exported from [`parrot.roost.messages.RoostMessage`](API-Reference-parrot.roost.messages).
 
 ## Alias `Transition`
 
-Re-exported from [`parrot.roost.protocols.Transition`](ref:parrot.roost.protocols).
+Re-exported from [`parrot.roost.protocols.Transition`](API-Reference-parrot.roost.protocols).

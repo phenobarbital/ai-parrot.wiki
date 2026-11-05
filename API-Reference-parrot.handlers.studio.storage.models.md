@@ -1,22 +1,22 @@
 # parrot.handlers.studio.storage.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/storage/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/storage/models.py)
 
 Agent Studio storage types (spec §2.4). Records are frozen; payloads are Pydantic.
 
 ## Alias `AgentMCPServerSpec`
 
-Re-exported from [`parrot.tools.spec.AgentMCPServerSpec`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.AgentMCPServerSpec`](API-Reference-parrot.tools.spec).
 
 ## Alias `CreateAgentRequest`
 
-Re-exported from [`parrot.handlers.studio.models.CreateAgentRequest`](ref:parrot.handlers.studio.models).
+Re-exported from [`parrot.handlers.studio.models.CreateAgentRequest`](API-Reference-parrot.handlers.studio.models).
 
 ## Attribute `INVALID_CONFIG_MESSAGE`
 
 ## Alias `MCP_SECRET_FIELDS`
 
-Re-exported from [`parrot.tools.spec.MCP_SECRET_FIELDS`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.MCP_SECRET_FIELDS`](API-Reference-parrot.tools.spec).
 
 ## Attribute `RESERVED_CONFIG_KEY_MESSAGE`
 
@@ -485,15 +485,15 @@ Returns: `'StudioAgentHead'`
 
 ## Alias `ToolkitSpec`
 
-Re-exported from [`parrot.tools.spec.ToolkitSpec`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.ToolkitSpec`](API-Reference-parrot.tools.spec).
 
 ## Alias `build_schema_envelope`
 
-Re-exported from [`parrot.tools.config_schema.build_schema_envelope`](ref:parrot.tools.config_schema).
+Re-exported from [`parrot.tools.config_schema.build_schema_envelope`](API-Reference-parrot.tools.config_schema).
 
 ## Alias `is_secret_name`
 
-Re-exported from [`parrot.tools.config_schema.is_secret_name`](ref:parrot.tools.config_schema).
+Re-exported from [`parrot.tools.config_schema.is_secret_name`](API-Reference-parrot.tools.config_schema).
 
 ## Function `model_param_errors`
 
@@ -514,4 +514,4 @@ Returns: `list[dict[str, Any]] | None`
 
 ## Alias `secret_paths`
 
-Re-exported from [`parrot.tools.config_schema.secret_paths`](ref:parrot.tools.config_schema).
+Re-exported from [`parrot.tools.config_schema.secret_paths`](API-Reference-parrot.tools.config_schema).

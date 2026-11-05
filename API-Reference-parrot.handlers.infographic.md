@@ -1,6 +1,6 @@
 # parrot.handlers.infographic
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/infographic.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/infographic.py)
 
 HTTP handler for get_infographic() generation, plus template and theme
 discovery/registration endpoints.
@@ -16,11 +16,11 @@ Routes (registered by BotManager in TASK-651):
 
 ## Alias `AgentTalk`
 
-Re-exported from [`parrot.handlers.agent.AgentTalk`](ref:parrot.handlers.agent).
+Re-exported from [`parrot.handlers.agent.AgentTalk`](API-Reference-parrot.handlers.agent).
 
 ## Alias `INFOGRAPHIC_RENDER_TEMPLATE_DIRS`
 
-Re-exported from [`parrot.conf.INFOGRAPHIC_RENDER_TEMPLATE_DIRS`](ref:parrot.conf).
+Re-exported from [`parrot.conf.INFOGRAPHIC_RENDER_TEMPLATE_DIRS`](API-Reference-parrot.conf).
 
 ## Class `InfographicTalk`
 
@@ -63,68 +63,68 @@ Returns: `web.Response` — aiohttp web.Response with JSON body.
 
 ## Alias `InfographicToolkit`
 
-Re-exported from [`parrot.tools.infographic_toolkit.InfographicToolkit`](ref:parrot.tools.infographic_toolkit).
+Re-exported from [`parrot.tools.infographic_toolkit.InfographicToolkit`](API-Reference-parrot.tools.infographic_toolkit).
 
 ## Alias `RenderBodyTooLargeError`
 
-Re-exported from [`parrot.handlers.infographic_render.RenderBodyTooLargeError`](ref:parrot.handlers.infographic_render).
+Re-exported from [`parrot.handlers.infographic_render.RenderBodyTooLargeError`](API-Reference-parrot.handlers.infographic_render).
 
 ## Alias `RenderJob`
 
-Re-exported from [`parrot.handlers.infographic_render.RenderJob`](ref:parrot.handlers.infographic_render).
+Re-exported from [`parrot.handlers.infographic_render.RenderJob`](API-Reference-parrot.handlers.infographic_render).
 
 ## Alias `RenderJobStore`
 
-Re-exported from [`parrot.handlers.render_jobs.RenderJobStore`](ref:parrot.handlers.render_jobs).
+Re-exported from [`parrot.handlers.render_jobs.RenderJobStore`](API-Reference-parrot.handlers.render_jobs).
 
 ## Alias `RenderPayloadError`
 
-Re-exported from [`parrot.handlers.infographic_render.RenderPayloadError`](ref:parrot.handlers.infographic_render).
+Re-exported from [`parrot.handlers.infographic_render.RenderPayloadError`](API-Reference-parrot.handlers.infographic_render).
 
 ## Alias `RenderRequest`
 
-Re-exported from [`parrot.handlers.infographic_render.RenderRequest`](ref:parrot.handlers.infographic_render).
+Re-exported from [`parrot.handlers.infographic_render.RenderRequest`](API-Reference-parrot.handlers.infographic_render).
 
 ## Alias `RenderResponse`
 
-Re-exported from [`parrot.handlers.infographic_render.RenderResponse`](ref:parrot.handlers.infographic_render).
+Re-exported from [`parrot.handlers.infographic_render.RenderResponse`](API-Reference-parrot.handlers.infographic_render).
 
 ## Alias `decode_inline_datasets`
 
-Re-exported from [`parrot.handlers.infographic_render.decode_inline_datasets`](ref:parrot.handlers.infographic_render).
+Re-exported from [`parrot.handlers.infographic_render.decode_inline_datasets`](API-Reference-parrot.handlers.infographic_render).
 
 ## Alias `get_template`
 
-Re-exported from [`parrot.helpers.infographics.get_template`](ref:parrot.helpers.infographics).
+Re-exported from [`parrot.helpers.infographics.get_template`](API-Reference-parrot.helpers.infographics).
 
 ## Alias `get_theme`
 
-Re-exported from [`parrot.helpers.infographics.get_theme`](ref:parrot.helpers.infographics).
+Re-exported from [`parrot.helpers.infographics.get_theme`](API-Reference-parrot.helpers.infographics).
 
 ## Alias `list_templates`
 
-Re-exported from [`parrot.helpers.infographics.list_templates`](ref:parrot.helpers.infographics).
+Re-exported from [`parrot.helpers.infographics.list_templates`](API-Reference-parrot.helpers.infographics).
 
 ## Alias `list_themes`
 
-Re-exported from [`parrot.helpers.infographics.list_themes`](ref:parrot.helpers.infographics).
+Re-exported from [`parrot.helpers.infographics.list_themes`](API-Reference-parrot.helpers.infographics).
 
 ## Alias `parse_json_render_request`
 
-Re-exported from [`parrot.handlers.infographic_render.parse_json_render_request`](ref:parrot.handlers.infographic_render).
+Re-exported from [`parrot.handlers.infographic_render.parse_json_render_request`](API-Reference-parrot.handlers.infographic_render).
 
 ## Alias `parse_multipart_render_request`
 
-Re-exported from [`parrot.handlers.infographic_render.parse_multipart_render_request`](ref:parrot.handlers.infographic_render).
+Re-exported from [`parrot.handlers.infographic_render.parse_multipart_render_request`](API-Reference-parrot.handlers.infographic_render).
 
 ## Alias `register_template`
 
-Re-exported from [`parrot.helpers.infographics.register_template`](ref:parrot.helpers.infographics).
+Re-exported from [`parrot.helpers.infographics.register_template`](API-Reference-parrot.helpers.infographics).
 
 ## Alias `register_theme`
 
-Re-exported from [`parrot.helpers.infographics.register_theme`](ref:parrot.helpers.infographics).
+Re-exported from [`parrot.helpers.infographics.register_theme`](API-Reference-parrot.helpers.infographics).
 
 ## Alias `render_deterministic`
 
-Re-exported from [`parrot.handlers.infographic_render.render_deterministic`](ref:parrot.handlers.infographic_render).
+Re-exported from [`parrot.handlers.infographic_render.render_deterministic`](API-Reference-parrot.handlers.infographic_render).

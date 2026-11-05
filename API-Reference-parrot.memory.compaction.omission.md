@@ -1,6 +1,6 @@
 # parrot.memory.compaction.omission
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/memory/compaction/omission.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/memory/compaction/omission.py)
 
 Omission store for per-turn conversation compaction (FEAT-525).
 
@@ -146,7 +146,7 @@ Returns: `List[str]`
 
 ## Alias `Omission`
 
-Re-exported from [`parrot.memory.compaction.models.Omission`](ref:parrot.memory.compaction.models).
+Re-exported from [`parrot.memory.compaction.models.Omission`](API-Reference-parrot.memory.compaction.models).
 
 ## Class `OmissionStore`
 

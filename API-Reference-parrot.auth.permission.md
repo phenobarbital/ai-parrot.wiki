@@ -1,6 +1,6 @@
 # parrot.auth.permission
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/auth/permission.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/permission.py)
 
 Permission data models for granular tool/toolkit access control.
 
@@ -73,7 +73,7 @@ Returns: `bool` — True if at least one role is present.
 
 ## Alias `TraceContext`
 
-Re-exported from [`parrot.core.events.lifecycle.TraceContext`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.TraceContext`](API-Reference-parrot.core.events.lifecycle).
 
 ## Class `UserSession`
 

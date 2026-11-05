@@ -1,6 +1,6 @@
 # parrot.bots.guardrails.builtin.secrets
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/guardrails/builtin/secrets.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/guardrails/builtin/secrets.py)
 
 SecretsGuardrail — wraps `OutputScrubber` (FEAT-252) as a guardrail.
 
@@ -24,31 +24,31 @@ rather than the string-only `check()`/pipeline path — see
 
 ## Alias `Guardrail`
 
-Re-exported from [`parrot.bots.guardrails.base.Guardrail`](ref:parrot.bots.guardrails.base).
+Re-exported from [`parrot.bots.guardrails.base.Guardrail`](API-Reference-parrot.bots.guardrails.base).
 
 ## Alias `GuardrailAction`
 
-Re-exported from [`parrot.bots.guardrails.base.GuardrailAction`](ref:parrot.bots.guardrails.base).
+Re-exported from [`parrot.bots.guardrails.base.GuardrailAction`](API-Reference-parrot.bots.guardrails.base).
 
 ## Alias `GuardrailContext`
 
-Re-exported from [`parrot.bots.guardrails.base.GuardrailContext`](ref:parrot.bots.guardrails.base).
+Re-exported from [`parrot.bots.guardrails.base.GuardrailContext`](API-Reference-parrot.bots.guardrails.base).
 
 ## Alias `GuardrailResult`
 
-Re-exported from [`parrot.bots.guardrails.base.GuardrailResult`](ref:parrot.bots.guardrails.base).
+Re-exported from [`parrot.bots.guardrails.base.GuardrailResult`](API-Reference-parrot.bots.guardrails.base).
 
 ## Alias `GuardrailStage`
 
-Re-exported from [`parrot.bots.guardrails.base.GuardrailStage`](ref:parrot.bots.guardrails.base).
+Re-exported from [`parrot.bots.guardrails.base.GuardrailStage`](API-Reference-parrot.bots.guardrails.base).
 
 ## Alias `OutputScrubber`
 
-Re-exported from [`parrot.security.redaction.OutputScrubber`](ref:parrot.security.redaction).
+Re-exported from [`parrot.security.redaction.OutputScrubber`](API-Reference-parrot.security.redaction).
 
 ## Alias `ScrubPolicy`
 
-Re-exported from [`parrot.security.redaction.ScrubPolicy`](ref:parrot.security.redaction).
+Re-exported from [`parrot.security.redaction.ScrubPolicy`](API-Reference-parrot.security.redaction).
 
 ## Class `SecretsGuardrail`
 

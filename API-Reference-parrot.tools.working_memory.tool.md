@@ -1,112 +1,112 @@
 # parrot.tools.working_memory.tool
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/working_memory/tool.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/working_memory/tool.py)
 
 WorkingMemoryToolkit: Intermediate result store for long-running analytical operations.
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](ref:parrot.tools.toolkit).
+Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.tools.toolkit).
 
 ## Alias `AggFunc`
 
-Re-exported from [`parrot.tools.working_memory.models.AggFunc`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.AggFunc`](API-Reference-parrot.tools.working_memory.models).
 
 ## Alias `CatalogEntry`
 
-Re-exported from [`parrot.tools.working_memory.internals.CatalogEntry`](ref:parrot.tools.working_memory.internals).
+Re-exported from [`parrot.tools.working_memory.internals.CatalogEntry`](API-Reference-parrot.tools.working_memory.internals).
 
 ## Alias `ComputeAndStoreInput`
 
-Re-exported from [`parrot.tools.working_memory.models.ComputeAndStoreInput`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.ComputeAndStoreInput`](API-Reference-parrot.tools.working_memory.models).
 
 ## Alias `DropStoredInput`
 
-Re-exported from [`parrot.tools.working_memory.models.DropStoredInput`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.DropStoredInput`](API-Reference-parrot.tools.working_memory.models).
 
 ## Alias `EnabledGetResultInput`
 
-Re-exported from [`parrot.tools.working_memory.models.EnabledGetResultInput`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.EnabledGetResultInput`](API-Reference-parrot.tools.working_memory.models).
 
 ## Alias `EntryType`
 
-Re-exported from [`parrot.tools.working_memory.models.EntryType`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.EntryType`](API-Reference-parrot.tools.working_memory.models).
 
 ## Alias `GenericEntry`
 
-Re-exported from [`parrot.tools.working_memory.internals.GenericEntry`](ref:parrot.tools.working_memory.internals).
+Re-exported from [`parrot.tools.working_memory.internals.GenericEntry`](API-Reference-parrot.tools.working_memory.internals).
 
 ## Alias `GetResultInput`
 
-Re-exported from [`parrot.tools.working_memory.models.GetResultInput`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.GetResultInput`](API-Reference-parrot.tools.working_memory.models).
 
 ## Alias `GetStoredInput`
 
-Re-exported from [`parrot.tools.working_memory.models.GetStoredInput`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.GetStoredInput`](API-Reference-parrot.tools.working_memory.models).
 
 ## Alias `ImportFromToolInput`
 
-Re-exported from [`parrot.tools.working_memory.models.ImportFromToolInput`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.ImportFromToolInput`](API-Reference-parrot.tools.working_memory.models).
 
 ## Alias `ListStoredInput`
 
-Re-exported from [`parrot.tools.working_memory.models.ListStoredInput`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.ListStoredInput`](API-Reference-parrot.tools.working_memory.models).
 
 ## Alias `ListToolDataFramesInput`
 
-Re-exported from [`parrot.tools.working_memory.models.ListToolDataFramesInput`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.ListToolDataFramesInput`](API-Reference-parrot.tools.working_memory.models).
 
 ## Alias `MergeStoredInput`
 
-Re-exported from [`parrot.tools.working_memory.models.MergeStoredInput`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.MergeStoredInput`](API-Reference-parrot.tools.working_memory.models).
 
 ## Alias `OperationExecutor`
 
-Re-exported from [`parrot.tools.working_memory.internals.OperationExecutor`](ref:parrot.tools.working_memory.internals).
+Re-exported from [`parrot.tools.working_memory.internals.OperationExecutor`](API-Reference-parrot.tools.working_memory.internals).
 
 ## Alias `OperationSpecInput`
 
-Re-exported from [`parrot.tools.working_memory.models.OperationSpecInput`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.OperationSpecInput`](API-Reference-parrot.tools.working_memory.models).
 
 ## Alias `RecallInteractionInput`
 
-Re-exported from [`parrot.tools.working_memory.models.RecallInteractionInput`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.RecallInteractionInput`](API-Reference-parrot.tools.working_memory.models).
 
 ## Alias `SaveInteractionInput`
 
-Re-exported from [`parrot.tools.working_memory.models.SaveInteractionInput`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.SaveInteractionInput`](API-Reference-parrot.tools.working_memory.models).
 
 ## Alias `SearchStoredInput`
 
-Re-exported from [`parrot.tools.working_memory.models.SearchStoredInput`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.SearchStoredInput`](API-Reference-parrot.tools.working_memory.models).
 
 ## Alias `ShapeLimit`
 
-Re-exported from [`parrot.tools.working_memory.internals.ShapeLimit`](ref:parrot.tools.working_memory.internals).
+Re-exported from [`parrot.tools.working_memory.internals.ShapeLimit`](API-Reference-parrot.tools.working_memory.internals).
 
 ## Alias `StoreInput`
 
-Re-exported from [`parrot.tools.working_memory.models.StoreInput`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.StoreInput`](API-Reference-parrot.tools.working_memory.models).
 
 ## Alias `StoreResultInput`
 
-Re-exported from [`parrot.tools.working_memory.models.StoreResultInput`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.StoreResultInput`](API-Reference-parrot.tools.working_memory.models).
 
 ## Alias `SummarizeStoredInput`
 
-Re-exported from [`parrot.tools.working_memory.models.SummarizeStoredInput`](ref:parrot.tools.working_memory.models).
+Re-exported from [`parrot.tools.working_memory.models.SummarizeStoredInput`](API-Reference-parrot.tools.working_memory.models).
 
 ## Alias `TASK_TOOL_METHODS`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.tools.TASK_TOOL_METHODS`](ref:parrot.tools.working_memory.task_memory.tools).
+Re-exported from [`parrot.tools.working_memory.task_memory.tools.TASK_TOOL_METHODS`](API-Reference-parrot.tools.working_memory.task_memory.tools).
 
 ## Alias `TaskMemoryToolsMixin`
 
-Re-exported from [`parrot.tools.working_memory.task_memory.tools.TaskMemoryToolsMixin`](ref:parrot.tools.working_memory.task_memory.tools).
+Re-exported from [`parrot.tools.working_memory.task_memory.tools.TaskMemoryToolsMixin`](API-Reference-parrot.tools.working_memory.task_memory.tools).
 
 ## Alias `WorkingMemoryCatalog`
 
-Re-exported from [`parrot.tools.working_memory.internals.WorkingMemoryCatalog`](ref:parrot.tools.working_memory.internals).
+Re-exported from [`parrot.tools.working_memory.internals.WorkingMemoryCatalog`](API-Reference-parrot.tools.working_memory.internals).
 
 ## Class `WorkingMemoryToolkit`
 
@@ -423,4 +423,4 @@ Returns: `dict`
 
 ## Alias `tool_schema`
 
-Re-exported from [`parrot.tools.decorators.tool_schema`](ref:parrot.tools.decorators).
+Re-exported from [`parrot.tools.decorators.tool_schema`](API-Reference-parrot.tools.decorators).

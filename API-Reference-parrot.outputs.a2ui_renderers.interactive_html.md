@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui_renderers.interactive_html
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-visualizations/src/parrot/outputs/a2ui_renderers/interactive_html.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-visualizations/src/parrot/outputs/a2ui_renderers/interactive_html.py)
 
 Interactive-HTML renderer (Module 7, satellite, FEAT-324 spec G7).
 
@@ -72,47 +72,47 @@ TASK-1873's acceptance proof, not part of this implementation).
 
 ## Alias `AbstractA2UIRenderer`
 
-Re-exported from [`parrot.outputs.a2ui.renderers.AbstractA2UIRenderer`](ref:parrot.outputs.a2ui.renderers).
+Re-exported from [`parrot.outputs.a2ui.renderers.AbstractA2UIRenderer`](API-Reference-parrot.outputs.a2ui.renderers).
 
 ## Alias `BASIC_CATALOG_ID`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.basic.BASIC_CATALOG_ID`](ref:parrot.outputs.a2ui.catalog.basic).
+Re-exported from [`parrot.outputs.a2ui.catalog.basic.BASIC_CATALOG_ID`](API-Reference-parrot.outputs.a2ui.catalog.basic).
 
 ## Alias `BasicNode`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.base.BasicNode`](ref:parrot.outputs.a2ui.catalog.base).
+Re-exported from [`parrot.outputs.a2ui.catalog.base.BasicNode`](API-Reference-parrot.outputs.a2ui.catalog.base).
 
 ## Alias `Component`
 
-Re-exported from [`parrot.outputs.a2ui.models.Component`](ref:parrot.outputs.a2ui.models).
+Re-exported from [`parrot.outputs.a2ui.models.Component`](API-Reference-parrot.outputs.a2ui.models).
 
 ## Alias `ComponentMetadata`
 
-Re-exported from [`parrot.outputs.a2ui.models.ComponentMetadata`](ref:parrot.outputs.a2ui.models).
+Re-exported from [`parrot.outputs.a2ui.models.ComponentMetadata`](API-Reference-parrot.outputs.a2ui.models).
 
 ## Alias `CreateSurface`
 
-Re-exported from [`parrot.outputs.a2ui.models.CreateSurface`](ref:parrot.outputs.a2ui.models).
+Re-exported from [`parrot.outputs.a2ui.models.CreateSurface`](API-Reference-parrot.outputs.a2ui.models).
 
 ## Alias `DEFAULT_CATALOG_ID`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.base.DEFAULT_CATALOG_ID`](ref:parrot.outputs.a2ui.catalog.base).
+Re-exported from [`parrot.outputs.a2ui.catalog.base.DEFAULT_CATALOG_ID`](API-Reference-parrot.outputs.a2ui.catalog.base).
 
 ## Alias `DesignSystem`
 
-Re-exported from [`parrot.outputs.formats.assets.design_system.DesignSystem`](ref:parrot.outputs.formats.assets.design_system).
+Re-exported from [`parrot.outputs.formats.assets.design_system.DesignSystem`](API-Reference-parrot.outputs.formats.assets.design_system).
 
 ## Alias `GraphComponent`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.viz_core.graph.GraphComponent`](ref:parrot.outputs.a2ui.catalog.viz_core.graph).
+Re-exported from [`parrot.outputs.a2ui.catalog.viz_core.graph.GraphComponent`](API-Reference-parrot.outputs.a2ui.catalog.viz_core.graph).
 
 ## Alias `GraphSpec`
 
-Re-exported from [`parrot.outputs.a2ui.graph.GraphSpec`](ref:parrot.outputs.a2ui.graph).
+Re-exported from [`parrot.outputs.a2ui.graph.GraphSpec`](API-Reference-parrot.outputs.a2ui.graph).
 
 ## Alias `GraphTooLargeError`
 
-Re-exported from [`parrot.outputs.a2ui.graph.GraphTooLargeError`](ref:parrot.outputs.a2ui.graph).
+Re-exported from [`parrot.outputs.a2ui.graph.GraphTooLargeError`](API-Reference-parrot.outputs.a2ui.graph).
 
 ## Class `InteractiveHTMLRenderer`
 
@@ -138,81 +138,81 @@ Returns: `RenderedArtifact` — A ``RenderedArtifact`` with ``mime_type="text/ht
 
 ## Alias `MAX_STATIC_NODES`
 
-Re-exported from [`parrot.outputs.a2ui.graph.MAX_STATIC_NODES`](ref:parrot.outputs.a2ui.graph).
+Re-exported from [`parrot.outputs.a2ui.graph.MAX_STATIC_NODES`](API-Reference-parrot.outputs.a2ui.graph).
 
 ## Alias `RenderedArtifact`
 
-Re-exported from [`parrot.outputs.a2ui.artifacts.RenderedArtifact`](ref:parrot.outputs.a2ui.artifacts).
+Re-exported from [`parrot.outputs.a2ui.artifacts.RenderedArtifact`](API-Reference-parrot.outputs.a2ui.artifacts).
 
 ## Alias `RendererCapabilities`
 
-Re-exported from [`parrot.outputs.a2ui.renderers.RendererCapabilities`](ref:parrot.outputs.a2ui.renderers).
+Re-exported from [`parrot.outputs.a2ui.renderers.RendererCapabilities`](API-Reference-parrot.outputs.a2ui.renderers).
 
 ## Alias `TabSpec`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.base.TabSpec`](ref:parrot.outputs.a2ui.catalog.base).
+Re-exported from [`parrot.outputs.a2ui.catalog.base.TabSpec`](API-Reference-parrot.outputs.a2ui.catalog.base).
 
 ## Alias `VIZ_CORE_CATALOG_ID`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.viz_core.VIZ_CORE_CATALOG_ID`](ref:parrot.outputs.a2ui.catalog.viz_core).
+Re-exported from [`parrot.outputs.a2ui.catalog.viz_core.VIZ_CORE_CATALOG_ID`](API-Reference-parrot.outputs.a2ui.catalog.viz_core).
 
 ## Alias `bake_envelope`
 
-Re-exported from [`parrot.outputs.a2ui.baking.bake_envelope`](ref:parrot.outputs.a2ui.baking).
+Re-exported from [`parrot.outputs.a2ui.baking.bake_envelope`](API-Reference-parrot.outputs.a2ui.baking).
 
 ## Alias `degradation_record`
 
-Re-exported from [`parrot.outputs.a2ui.renderers.degrade.degradation_record`](ref:parrot.outputs.a2ui.renderers.degrade).
+Re-exported from [`parrot.outputs.a2ui.renderers.degrade.degradation_record`](API-Reference-parrot.outputs.a2ui.renderers.degrade).
 
 ## Alias `degrade`
 
-Re-exported from [`parrot.outputs.a2ui.renderers.degrade.degrade`](ref:parrot.outputs.a2ui.renderers.degrade).
+Re-exported from [`parrot.outputs.a2ui.renderers.degrade.degrade`](API-Reference-parrot.outputs.a2ui.renderers.degrade).
 
 ## Alias `document_shell`
 
-Re-exported from [`parrot.outputs.a2ui_renderers._shell.document_shell`](ref:parrot.outputs.a2ui_renderers._shell).
+Re-exported from [`parrot.outputs.a2ui_renderers._shell.document_shell`](API-Reference-parrot.outputs.a2ui_renderers._shell).
 
 ## Alias `format_cell_html`
 
-Re-exported from [`parrot.outputs.a2ui_renderers._table_format.format_cell_html`](ref:parrot.outputs.a2ui_renderers._table_format).
+Re-exported from [`parrot.outputs.a2ui_renderers._table_format.format_cell_html`](API-Reference-parrot.outputs.a2ui_renderers._table_format).
 
 ## Alias `get_component`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.get_component`](ref:parrot.outputs.a2ui.catalog).
+Re-exported from [`parrot.outputs.a2ui.catalog.get_component`](API-Reference-parrot.outputs.a2ui.catalog).
 
 ## Alias `humanize_key`
 
-Re-exported from [`parrot.outputs.a2ui_renderers._semantics.humanize_key`](ref:parrot.outputs.a2ui_renderers._semantics).
+Re-exported from [`parrot.outputs.a2ui_renderers._semantics.humanize_key`](API-Reference-parrot.outputs.a2ui_renderers._semantics).
 
 ## Alias `intercepts`
 
-Re-exported from [`parrot.outputs.a2ui_renderers._intercept.intercepts`](ref:parrot.outputs.a2ui_renderers._intercept).
+Re-exported from [`parrot.outputs.a2ui_renderers._intercept.intercepts`](API-Reference-parrot.outputs.a2ui_renderers._intercept).
 
 ## Alias `is_kpi_row`
 
-Re-exported from [`parrot.outputs.a2ui_renderers._semantics.is_kpi_row`](ref:parrot.outputs.a2ui_renderers._semantics).
+Re-exported from [`parrot.outputs.a2ui_renderers._semantics.is_kpi_row`](API-Reference-parrot.outputs.a2ui_renderers._semantics).
 
 ## Alias `is_numeric_column`
 
-Re-exported from [`parrot.outputs.a2ui_renderers._table_format.is_numeric_column`](ref:parrot.outputs.a2ui_renderers._table_format).
+Re-exported from [`parrot.outputs.a2ui_renderers._table_format.is_numeric_column`](API-Reference-parrot.outputs.a2ui_renderers._table_format).
 
 ## Alias `kpi_comparison_html`
 
-Re-exported from [`parrot.outputs.a2ui_renderers._semantics.kpi_comparison_html`](ref:parrot.outputs.a2ui_renderers._semantics).
+Re-exported from [`parrot.outputs.a2ui_renderers._semantics.kpi_comparison_html`](API-Reference-parrot.outputs.a2ui_renderers._semantics).
 
 ## Alias `kpi_unit_html`
 
-Re-exported from [`parrot.outputs.a2ui_renderers._semantics.kpi_unit_html`](ref:parrot.outputs.a2ui_renderers._semantics).
+Re-exported from [`parrot.outputs.a2ui_renderers._semantics.kpi_unit_html`](API-Reference-parrot.outputs.a2ui_renderers._semantics).
 
 ## Alias `kpi_value_display`
 
-Re-exported from [`parrot.outputs.a2ui_renderers._semantics.kpi_value_display`](ref:parrot.outputs.a2ui_renderers._semantics).
+Re-exported from [`parrot.outputs.a2ui_renderers._semantics.kpi_value_display`](API-Reference-parrot.outputs.a2ui_renderers._semantics).
 
 ## Attribute `logger`
 
 ## Alias `node_extensions`
 
-Re-exported from [`parrot.outputs.a2ui_renderers._semantics.node_extensions`](ref:parrot.outputs.a2ui_renderers._semantics).
+Re-exported from [`parrot.outputs.a2ui_renderers._semantics.node_extensions`](API-Reference-parrot.outputs.a2ui_renderers._semantics).
 
 ## Alias `parrot`
 
@@ -220,28 +220,28 @@ Re-exported from `parrot`.
 
 ## Alias `register_a2ui_renderer`
 
-Re-exported from [`parrot.outputs.a2ui.renderers.register_a2ui_renderer`](ref:parrot.outputs.a2ui.renderers).
+Re-exported from [`parrot.outputs.a2ui.renderers.register_a2ui_renderer`](API-Reference-parrot.outputs.a2ui.renderers).
 
 ## Alias `render_graph_svg`
 
-Re-exported from [`parrot.outputs.a2ui_renderers._graph_svg.render_graph_svg`](ref:parrot.outputs.a2ui_renderers._graph_svg).
+Re-exported from [`parrot.outputs.a2ui_renderers._graph_svg.render_graph_svg`](API-Reference-parrot.outputs.a2ui_renderers._graph_svg).
 
 ## Alias `semantic_card_class`
 
-Re-exported from [`parrot.outputs.a2ui_renderers._semantics.semantic_card_class`](ref:parrot.outputs.a2ui_renderers._semantics).
+Re-exported from [`parrot.outputs.a2ui_renderers._semantics.semantic_card_class`](API-Reference-parrot.outputs.a2ui_renderers._semantics).
 
 ## Alias `semantic_text_class`
 
-Re-exported from [`parrot.outputs.a2ui_renderers._semantics.semantic_text_class`](ref:parrot.outputs.a2ui_renderers._semantics).
+Re-exported from [`parrot.outputs.a2ui_renderers._semantics.semantic_text_class`](API-Reference-parrot.outputs.a2ui_renderers._semantics).
 
 ## Alias `to_components`
 
-Re-exported from [`parrot.outputs.a2ui.catalog.base.to_components`](ref:parrot.outputs.a2ui.catalog.base).
+Re-exported from [`parrot.outputs.a2ui.catalog.base.to_components`](API-Reference-parrot.outputs.a2ui.catalog.base).
 
 ## Alias `to_mermaid`
 
-Re-exported from [`parrot.outputs.a2ui.graph.to_mermaid`](ref:parrot.outputs.a2ui.graph).
+Re-exported from [`parrot.outputs.a2ui.graph.to_mermaid`](API-Reference-parrot.outputs.a2ui.graph).
 
 ## Alias `trend_attr_html`
 
-Re-exported from [`parrot.outputs.a2ui_renderers._semantics.trend_attr_html`](ref:parrot.outputs.a2ui_renderers._semantics).
+Re-exported from [`parrot.outputs.a2ui_renderers._semantics.trend_attr_html`](API-Reference-parrot.outputs.a2ui_renderers._semantics).

@@ -1,6 +1,6 @@
 # parrot.handlers.jobs.worker
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/jobs/worker.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/jobs/worker.py)
 
 Worker / startup helpers for JobManager configuration.
 
@@ -9,7 +9,7 @@ Redis persistence) into an aiohttp ``Application``.
 
 ## Alias `JobManager`
 
-Re-exported from [`parrot.handlers.jobs.job.JobManager`](ref:parrot.handlers.jobs.job).
+Re-exported from [`parrot.handlers.jobs.job.JobManager`](API-Reference-parrot.handlers.jobs.job).
 
 ## Function `configure_job_manager`
 

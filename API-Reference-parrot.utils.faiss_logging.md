@@ -1,6 +1,6 @@
 # parrot.utils.faiss_logging
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/utils/faiss_logging.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/utils/faiss_logging.py)
 
 Quiet FAISS's own import-time boot chatter.
 
@@ -35,4 +35,4 @@ before ``import faiss`` wins; later calls just re-assert the same level.
 
 ## Alias `resolve_log_level`
 
-Re-exported from [`parrot.utils.log_levels.resolve_log_level`](ref:parrot.utils.log_levels).
+Re-exported from [`parrot.utils.log_levels.resolve_log_level`](API-Reference-parrot.utils.log_levels).

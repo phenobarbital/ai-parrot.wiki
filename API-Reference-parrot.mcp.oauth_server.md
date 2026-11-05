@@ -1,6 +1,6 @@
 # parrot.mcp.oauth_server
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/mcp/oauth_server.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/mcp/oauth_server.py)
 
 OAuth server-side classes for MCP — extracted from parrot.mcp.oauth in FEAT-203.
 
@@ -202,7 +202,7 @@ Clear the token cache.
 
 ## Alias `InMemoryTokenStore`
 
-Re-exported from [`parrot.mcp.oauth.InMemoryTokenStore`](ref:parrot.mcp.oauth).
+Re-exported from [`parrot.mcp.oauth.InMemoryTokenStore`](API-Reference-parrot.mcp.oauth).
 
 ## Class `OAuthAuthorizationServer`
 
@@ -271,14 +271,14 @@ Shared OAuth/DCR utilities for HTTP and SSE transports.
 
 ## Alias `RedisTokenStore`
 
-Re-exported from [`parrot.mcp.oauth.RedisTokenStore`](ref:parrot.mcp.oauth).
+Re-exported from [`parrot.mcp.oauth.RedisTokenStore`](API-Reference-parrot.mcp.oauth).
 
 ## Alias `TokenStore`
 
-Re-exported from [`parrot.mcp.oauth.TokenStore`](ref:parrot.mcp.oauth).
+Re-exported from [`parrot.mcp.oauth.TokenStore`](API-Reference-parrot.mcp.oauth).
 
 ## Alias `VaultTokenStore`
 
-Re-exported from [`parrot.mcp.oauth.VaultTokenStore`](ref:parrot.mcp.oauth).
+Re-exported from [`parrot.mcp.oauth.VaultTokenStore`](API-Reference-parrot.mcp.oauth).
 
 ## Attribute `WELL_KNOWN_PRM_PATH`

@@ -1,6 +1,6 @@
 # parrot.integrations.liveavatar.broadcast.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/broadcast/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/broadcast/models.py)
 
 Broadcast data contracts (FEAT-537 — Module 2 foundation).
 
@@ -27,7 +27,7 @@ Type: `float`
 
 ## Alias `AuthenticatedUser`
 
-Re-exported from [`parrot.core.ws_auth.AuthenticatedUser`](ref:parrot.core.ws_auth).
+Re-exported from [`parrot.core.ws_auth.AuthenticatedUser`](API-Reference-parrot.core.ws_auth).
 
 ## Class `BroadcastAudioFrame`
 
@@ -228,7 +228,7 @@ State of one viewer seat reservation.
 
 ## Alias `LiveKitRoomTokens`
 
-Re-exported from [`parrot.integrations.liveavatar.models.LiveKitRoomTokens`](ref:parrot.integrations.liveavatar.models).
+Re-exported from [`parrot.integrations.liveavatar.models.LiveKitRoomTokens`](API-Reference-parrot.integrations.liveavatar.models).
 
 ## Attribute `MAX_QUEUED_PCM_BYTES`
 

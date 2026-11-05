@@ -1,6 +1,6 @@
 # parrot.experts.policy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/experts/policy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/experts/policy.py)
 
 Expert policy: tier-to-model projection, tool access, and non-delegation (FEAT-778 M10).
 
@@ -10,15 +10,15 @@ Type: `Final[dict[ExpertTier, dict[str, Any]]]`
 
 ## Alias `ExpertManifest`
 
-Re-exported from [`parrot.experts.models.ExpertManifest`](ref:parrot.experts.models).
+Re-exported from [`parrot.experts.models.ExpertManifest`](API-Reference-parrot.experts.models).
 
 ## Alias `ExpertPolicyError`
 
-Re-exported from [`parrot.experts.models.ExpertPolicyError`](ref:parrot.experts.models).
+Re-exported from [`parrot.experts.models.ExpertPolicyError`](API-Reference-parrot.experts.models).
 
 ## Alias `ExpertTier`
 
-Re-exported from [`parrot.experts.models.ExpertTier`](ref:parrot.experts.models).
+Re-exported from [`parrot.experts.models.ExpertTier`](API-Reference-parrot.experts.models).
 
 ## Attribute `MANDATORY_TOOLKITS`
 
@@ -26,7 +26,7 @@ Type: `Final[tuple[str, ...]]`
 
 ## Alias `ModelConfig`
 
-Re-exported from [`parrot.models.basic.ModelConfig`](ref:parrot.models.basic).
+Re-exported from [`parrot.models.basic.ModelConfig`](API-Reference-parrot.models.basic).
 
 ## Attribute `SPAWN_DENY_PRIORITY`
 
@@ -34,7 +34,7 @@ Type: `Final[int]`
 
 ## Alias `SPAWN_TOOL_NAME`
 
-Re-exported from [`parrot.experts.models.SPAWN_TOOL_NAME`](ref:parrot.experts.models).
+Re-exported from [`parrot.experts.models.SPAWN_TOOL_NAME`](API-Reference-parrot.experts.models).
 
 ## Function `effective_allowlist`
 

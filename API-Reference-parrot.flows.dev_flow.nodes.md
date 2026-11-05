@@ -1,6 +1,6 @@
 # parrot.flows.dev_flow.nodes
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_flow/nodes/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_flow/nodes/__init__.py)
 
 Dev-flow node types (FEAT-412).
 
@@ -18,8 +18,8 @@ re-import cycle).
 
 ## Alias `DevIntakeNode`
 
-Re-exported from [`parrot.flows.dev_flow.nodes.dev_intake.DevIntakeNode`](ref:parrot.flows.dev_flow.nodes.dev_intake).
+Re-exported from [`parrot.flows.dev_flow.nodes.dev_intake.DevIntakeNode`](API-Reference-parrot.flows.dev_flow.nodes.dev_intake).
 
 ## Alias `IdeationNode`
 
-Re-exported from [`parrot.flows.dev_flow.nodes.ideation.IdeationNode`](ref:parrot.flows.dev_flow.nodes.ideation).
+Re-exported from [`parrot.flows.dev_flow.nodes.ideation.IdeationNode`](API-Reference-parrot.flows.dev_flow.nodes.ideation).

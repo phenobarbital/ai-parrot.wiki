@@ -1,12 +1,12 @@
 # parrot.interagent.messages
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interagent/messages.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interagent/messages.py)
 
 Pydantic mirrors of the Squawk message set (squawk.capnp lives in the satellite; these are transport-free).
 
 ## Alias `ArtifactHandle`
 
-Re-exported from [`parrot.interagent.handles.ArtifactHandle`](ref:parrot.interagent.handles).
+Re-exported from [`parrot.interagent.handles.ArtifactHandle`](API-Reference-parrot.interagent.handles).
 
 ## Class `Budget`
 
@@ -22,7 +22,7 @@ Fields:
 
 ## Alias `CallCost`
 
-Re-exported from [`parrot.interagent.ledger.CallCost`](ref:parrot.interagent.ledger).
+Re-exported from [`parrot.interagent.ledger.CallCost`](API-Reference-parrot.interagent.ledger).
 
 ## Class `CallMessage`
 
@@ -54,7 +54,7 @@ Attributes:
 
 ## Alias `CallerIdentity`
 
-Re-exported from [`parrot.interagent.ledger.CallerIdentity`](ref:parrot.interagent.ledger).
+Re-exported from [`parrot.interagent.ledger.CallerIdentity`](API-Reference-parrot.interagent.ledger).
 
 ## Class `CancelMessage`
 
@@ -69,15 +69,15 @@ Fields:
 
 ## Alias `CapabilityCategory`
 
-Re-exported from [`parrot.interagent.contract.CapabilityCategory`](ref:parrot.interagent.contract).
+Re-exported from [`parrot.interagent.contract.CapabilityCategory`](API-Reference-parrot.interagent.contract).
 
 ## Alias `ContractDelta`
 
-Re-exported from [`parrot.interagent.contract.ContractDelta`](ref:parrot.interagent.contract).
+Re-exported from [`parrot.interagent.contract.ContractDelta`](API-Reference-parrot.interagent.contract).
 
 ## Alias `HandleProvenance`
 
-Re-exported from [`parrot.interagent.provenance.HandleProvenance`](ref:parrot.interagent.provenance).
+Re-exported from [`parrot.interagent.provenance.HandleProvenance`](API-Reference-parrot.interagent.provenance).
 
 ## Class `HelloMessage`
 
@@ -131,11 +131,11 @@ Fields:
 
 ## Alias `SquawkErrorCode`
 
-Re-exported from [`parrot.interagent.errors.SquawkErrorCode`](ref:parrot.interagent.errors).
+Re-exported from [`parrot.interagent.errors.SquawkErrorCode`](API-Reference-parrot.interagent.errors).
 
 ## Alias `TraceContext`
 
-Re-exported from [`parrot.core.events.lifecycle.TraceContext`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.TraceContext`](API-Reference-parrot.core.events.lifecycle).
 
 ## Class `WelcomeMessage`
 

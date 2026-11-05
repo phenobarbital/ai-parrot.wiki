@@ -1,6 +1,6 @@
 # parrot.mcp.oauth2_storage
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/mcp/oauth2_storage.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/mcp/oauth2_storage.py)
 
 VaultMCPTokenStorage — adapter bridging MCP SDK's TokenStorage protocol to
 AI-Parrot's :class:`~parrot.mcp.oauth.VaultTokenStore`.
@@ -70,4 +70,4 @@ can be updated independently.
 
 ## Alias `VaultTokenStore`
 
-Re-exported from [`parrot.mcp.oauth.VaultTokenStore`](ref:parrot.mcp.oauth).
+Re-exported from [`parrot.mcp.oauth.VaultTokenStore`](API-Reference-parrot.mcp.oauth).

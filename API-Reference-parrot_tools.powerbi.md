@@ -1,22 +1,22 @@
 # parrot_tools.powerbi
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/powerbi.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/powerbi.py)
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot_tools.abstract.AbstractTool`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.AbstractTool`.
 
 ## Alias `AbstractToolArgsSchema`
 
-Re-exported from [`parrot_tools.abstract.AbstractToolArgsSchema`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.AbstractToolArgsSchema`.
 
 ## Alias `ExportStoreUnavailable`
 
-Re-exported from [`parrot_tools._exports.ExportStoreUnavailable`](ref:parrot_tools._exports).
+Re-exported from [`parrot_tools._exports.ExportStoreUnavailable`](API-Reference-parrot_tools._exports).
 
 ## Alias `ExportsToStoreMixin`
 
-Re-exported from [`parrot_tools._exports.ExportsToStoreMixin`](ref:parrot_tools._exports).
+Re-exported from [`parrot_tools._exports.ExportsToStoreMixin`](API-Reference-parrot_tools._exports).
 
 ## Attribute `PBI_SCOPE`
 
@@ -122,4 +122,4 @@ Tool for previewing table info (sample rows) from a Power BI dataset.
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot_tools.abstract.ToolResult`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.ToolResult`.

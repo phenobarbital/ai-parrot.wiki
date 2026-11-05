@@ -1,6 +1,6 @@
 # parrot.flows.thales.nodes.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/thales/nodes/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/thales/nodes/registry.py)
 
 Idempotent ``NODE_REGISTRY`` registration for Thales node types (FEAT-425).
 
@@ -19,17 +19,17 @@ already registered, so re-imports of ``parrot.flows.thales`` never raise.
 
 ## Alias `NODE_REGISTRY`
 
-Re-exported from [`parrot.bots.flows.flow.flow.NODE_REGISTRY`](ref:parrot.bots.flows.flow.flow).
+Re-exported from [`parrot.bots.flows.flow.flow.NODE_REGISTRY`](API-Reference-parrot.bots.flows.flow.flow).
 
 ## Alias `Node`
 
-Re-exported from [`parrot.bots.flows.core.node.Node`](ref:parrot.bots.flows.core.node).
+Re-exported from [`parrot.bots.flows.core.node.Node`](API-Reference-parrot.bots.flows.core.node).
 
 ## Attribute `NodeT`
 
 ## Alias `register_node`
 
-Re-exported from [`parrot.bots.flows.flow.flow.register_node`](ref:parrot.bots.flows.flow.flow).
+Re-exported from [`parrot.bots.flows.flow.flow.register_node`](API-Reference-parrot.bots.flows.flow.flow).
 
 ## Function `register_thales_node`
 

@@ -1,6 +1,6 @@
 # parrot_tools.hooba.bank.manifest
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/hooba/bank/manifest.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/hooba/bank/manifest.py)
 
 Per-statement import manifest for resume and reconciliation (FEAT-602 M8).
 
@@ -21,7 +21,7 @@ Fields:
 
 ## Alias `checkpoint_dir_for`
 
-Re-exported from [`parrot_tools.business_automation.ingest.checkpoint_dir_for`](ref:parrot_tools.business_automation.ingest).
+Re-exported from [`parrot_tools.business_automation.ingest.checkpoint_dir_for`](API-Reference-parrot_tools.business_automation.ingest).
 
 ## Function `load_manifest`
 

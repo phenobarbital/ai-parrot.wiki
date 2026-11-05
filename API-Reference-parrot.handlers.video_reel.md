@@ -1,40 +1,40 @@
 # parrot.handlers.video_reel
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/video_reel.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/video_reel.py)
 
 HTTP handler for video reel generation with background job support.
 
 ## Alias `AspectRatio`
 
-Re-exported from [`parrot.models.google.AspectRatio`](ref:parrot.models.google).
+Re-exported from [`parrot.models.google.AspectRatio`](API-Reference-parrot.models.google).
 
 ## Alias `FileManagerFactory`
 
-Re-exported from [`parrot.tools.filemanager.FileManagerFactory`](ref:parrot.tools.filemanager).
+Re-exported from [`parrot.tools.filemanager.FileManagerFactory`](API-Reference-parrot.tools.filemanager).
 
 ## Alias `FileManagerInterface`
 
-Re-exported from [`parrot.interfaces.file.FileManagerInterface`](ref:parrot.interfaces.file).
+Re-exported from [`parrot.interfaces.file.FileManagerInterface`](API-Reference-parrot.interfaces.file).
 
 ## Alias `Job`
 
-Re-exported from [`parrot.handlers.jobs.models.Job`](ref:parrot.handlers.jobs.models).
+Re-exported from [`parrot.handlers.jobs.models.Job`](API-Reference-parrot.handlers.jobs.models).
 
 ## Alias `JobManager`
 
-Re-exported from [`parrot.handlers.jobs.JobManager`](ref:parrot.handlers.jobs).
+Re-exported from [`parrot.handlers.jobs.JobManager`](API-Reference-parrot.handlers.jobs).
 
 ## Alias `JobStatus`
 
-Re-exported from [`parrot.handlers.jobs.JobStatus`](ref:parrot.handlers.jobs).
+Re-exported from [`parrot.handlers.jobs.JobStatus`](API-Reference-parrot.handlers.jobs).
 
 ## Alias `MusicGenre`
 
-Re-exported from [`parrot.models.google.MusicGenre`](ref:parrot.models.google).
+Re-exported from [`parrot.models.google.MusicGenre`](API-Reference-parrot.models.google).
 
 ## Alias `MusicMood`
 
-Re-exported from [`parrot.models.google.MusicMood`](ref:parrot.models.google).
+Re-exported from [`parrot.models.google.MusicMood`](API-Reference-parrot.models.google).
 
 ## Class `VideoReelHandler`
 
@@ -106,8 +106,8 @@ Returns: `web.Response`
 
 ## Alias `VideoReelRequest`
 
-Re-exported from [`parrot.models.google.VideoReelRequest`](ref:parrot.models.google).
+Re-exported from [`parrot.models.google.VideoReelRequest`](API-Reference-parrot.models.google).
 
 ## Alias `VideoReelScene`
 
-Re-exported from [`parrot.models.google.VideoReelScene`](ref:parrot.models.google).
+Re-exported from [`parrot.models.google.VideoReelScene`](API-Reference-parrot.models.google).

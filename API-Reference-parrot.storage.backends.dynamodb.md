@@ -1,6 +1,6 @@
 # parrot.storage.backends.dynamodb
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/storage/backends/dynamodb.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/storage/backends/dynamodb.py)
 
 DynamoDB backend implementing ConversationBackend.
 
@@ -14,7 +14,7 @@ FEAT-116: dynamodb-fallback-redis — Module 3 (ConversationDynamoDB refactor).
 
 ## Alias `ConversationBackend`
 
-Re-exported from [`parrot.storage.backends.base.ConversationBackend`](ref:parrot.storage.backends.base).
+Re-exported from [`parrot.storage.backends.base.ConversationBackend`](API-Reference-parrot.storage.backends.base).
 
 ## Class `ConversationDynamoDB`
 

@@ -1,6 +1,6 @@
 # parrot.bots.database.toolkits.bigquery
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/database/toolkits/bigquery.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/database/toolkits/bigquery.py)
 
 BigQueryToolkit — BigQuery-specific overrides of ``SQLToolkit``.
 
@@ -35,4 +35,4 @@ driver natively — no SQLAlchemy path.
 
 ## Alias `SQLToolkit`
 
-Re-exported from [`parrot.bots.database.toolkits.sql.SQLToolkit`](ref:parrot.bots.database.toolkits.sql).
+Re-exported from [`parrot.bots.database.toolkits.sql.SQLToolkit`](API-Reference-parrot.bots.database.toolkits.sql).

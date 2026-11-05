@@ -1,6 +1,6 @@
 # parrot.clients.nvidia.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-nvidia/src/parrot/clients/nvidia/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-nvidia/src/parrot/clients/nvidia/client.py)
 
 Nvidia NIM client for AI-Parrot.
 
@@ -20,7 +20,7 @@ from OpenAIBaseClient unchanged. Two Nvidia-specific affordances are added:
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.AIMessage`](ref:parrot.models).
+Re-exported from [`parrot.models.AIMessage`](API-Reference-parrot.models).
 
 ## Attribute `FREE_TIER_RPM`
 
@@ -182,7 +182,7 @@ free-tier slot became available within that budget.
 
 ## Alias `NvidiaModel`
 
-Re-exported from [`parrot.clients.nvidia.models.NvidiaModel`](ref:parrot.clients.nvidia.models).
+Re-exported from [`parrot.clients.nvidia.models.NvidiaModel`](API-Reference-parrot.clients.nvidia.models).
 
 ## Class `NvidiaRateLimitError`
 
@@ -207,11 +207,11 @@ Attributes:
 
 ## Alias `OpenAIBaseClient`
 
-Re-exported from [`parrot.clients.openai_base.OpenAIBaseClient`](ref:parrot.clients.openai_base).
+Re-exported from [`parrot.clients.openai_base.OpenAIBaseClient`](API-Reference-parrot.clients.openai_base).
 
 ## Alias `ParrotError`
 
-Re-exported from [`parrot.exceptions.ParrotError`](ref:parrot.exceptions).
+Re-exported from [`parrot.exceptions.ParrotError`](API-Reference-parrot.exceptions).
 
 ## Attribute `RATE_LIMIT_WINDOW`
 

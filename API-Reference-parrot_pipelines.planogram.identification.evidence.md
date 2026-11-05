@@ -1,12 +1,12 @@
 # parrot_pipelines.planogram.identification.evidence
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/identification/evidence.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/identification/evidence.py)
 
 Neutral, crop-tied rule evidence collected during identification (FEAT-612).
 
 ## Alias `APPEARANCE_UNDETERMINED`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.APPEARANCE_UNDETERMINED`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.APPEARANCE_UNDETERMINED`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Class `ChecklistCount`
 
@@ -21,7 +21,7 @@ Fields:
 
 ## Alias `CycleContext`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.CycleContext`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.CycleContext`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Attribute `EVIDENCE_PROMPT_VERSION`
 
@@ -33,15 +33,15 @@ Type: `str`
 
 ## Alias `FixtureMembership`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.FixtureMembership`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.FixtureMembership`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `ObservationSource`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.ObservationSource`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.ObservationSource`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `PerceptionResult`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.PerceptionResult`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.PerceptionResult`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Class `RegionPresenceAnswer`
 
@@ -57,15 +57,15 @@ Fields:
 
 ## Alias `RuleObservation`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.RuleObservation`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.RuleObservation`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `Shape`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.Shape`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.Shape`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `VisionError`
 
-Re-exported from [`parrot_pipelines.planogram.identification.vision.VisionError`](ref:parrot_pipelines.planogram.identification.vision).
+Re-exported from [`parrot_pipelines.planogram.identification.vision.VisionError`](API-Reference-parrot_pipelines.planogram.identification.vision).
 
 ## Attribute `ZONE_REGION_TARGET`
 
@@ -73,7 +73,7 @@ Type: `str`
 
 ## Alias `ZoneAppearance`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.ZoneAppearance`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.ZoneAppearance`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Class `ZoneEvidenceAnswer`
 
@@ -92,11 +92,11 @@ Fields:
 
 ## Alias `band_box`
 
-Re-exported from [`parrot_pipelines.planogram.perception.bands.band_box`](ref:parrot_pipelines.planogram.perception.bands).
+Re-exported from [`parrot_pipelines.planogram.perception.bands.band_box`](API-Reference-parrot_pipelines.planogram.perception.bands).
 
 ## Alias `banded_zones`
 
-Re-exported from [`parrot_pipelines.planogram.perception.bands.banded_zones`](ref:parrot_pipelines.planogram.perception.bands).
+Re-exported from [`parrot_pipelines.planogram.perception.bands.banded_zones`](API-Reference-parrot_pipelines.planogram.perception.bands).
 
 ## Function `build_region_prompt`
 
@@ -149,10 +149,10 @@ Returns: `List[RuleObservation]` — Neutral observations ordered by observed zo
 
 ## Alias `crop_and_encode`
 
-Re-exported from [`parrot_pipelines.planogram.identification.verify.crop_and_encode`](ref:parrot_pipelines.planogram.identification.verify).
+Re-exported from [`parrot_pipelines.planogram.identification.verify.crop_and_encode`](API-Reference-parrot_pipelines.planogram.identification.verify).
 
 ## Alias `fixture_box`
 
-Re-exported from [`parrot_pipelines.planogram.perception.bands.fixture_box`](ref:parrot_pipelines.planogram.perception.bands).
+Re-exported from [`parrot_pipelines.planogram.perception.bands.fixture_box`](API-Reference-parrot_pipelines.planogram.perception.bands).
 
 ## Attribute `logger`

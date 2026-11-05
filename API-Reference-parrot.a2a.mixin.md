@@ -1,6 +1,6 @@
 # parrot.a2a.mixin
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/a2a/mixin.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/a2a/mixin.py)
 
 A2A Client Mixin - Add A2A client capabilities to AI-Parrot agents.
 
@@ -12,11 +12,11 @@ This mixin enables agents to:
 
 ## Alias `A2AAgentConnection`
 
-Re-exported from [`parrot.a2a.client.A2AAgentConnection`](ref:parrot.a2a.client).
+Re-exported from [`parrot.a2a.client.A2AAgentConnection`](API-Reference-parrot.a2a.client).
 
 ## Alias `A2AClient`
 
-Re-exported from [`parrot.a2a.client.A2AClient`](ref:parrot.a2a.client).
+Re-exported from [`parrot.a2a.client.A2AClient`](API-Reference-parrot.a2a.client).
 
 ## Class `A2AClientMixin`
 
@@ -325,24 +325,24 @@ Override shutdown to cleanup A2A connections.
 
 ## Alias `A2AMeshDiscovery`
 
-Re-exported from [`parrot.a2a.mesh.A2AMeshDiscovery`](ref:parrot.a2a.mesh).
+Re-exported from [`parrot.a2a.mesh.A2AMeshDiscovery`](API-Reference-parrot.a2a.mesh).
 
 ## Alias `A2AOrchestrator`
 
-Re-exported from [`parrot.a2a.orchestrator.A2AOrchestrator`](ref:parrot.a2a.orchestrator).
+Re-exported from [`parrot.a2a.orchestrator.A2AOrchestrator`](API-Reference-parrot.a2a.orchestrator).
 
 ## Alias `A2AProxyRouter`
 
-Re-exported from [`parrot.a2a.router.A2AProxyRouter`](ref:parrot.a2a.router).
+Re-exported from [`parrot.a2a.router.A2AProxyRouter`](API-Reference-parrot.a2a.router).
 
 ## Alias `A2ARemoteAgentTool`
 
-Re-exported from [`parrot.a2a.client.A2ARemoteAgentTool`](ref:parrot.a2a.client).
+Re-exported from [`parrot.a2a.client.A2ARemoteAgentTool`](API-Reference-parrot.a2a.client).
 
 ## Alias `A2ARemoteSkillTool`
 
-Re-exported from [`parrot.a2a.client.A2ARemoteSkillTool`](ref:parrot.a2a.client).
+Re-exported from [`parrot.a2a.client.A2ARemoteSkillTool`](API-Reference-parrot.a2a.client).
 
 ## Alias `TaskState`
 
-Re-exported from [`parrot.a2a.models.TaskState`](ref:parrot.a2a.models).
+Re-exported from [`parrot.a2a.models.TaskState`](API-Reference-parrot.a2a.models).

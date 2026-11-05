@@ -1,6 +1,6 @@
 # parrot.bots.jira_specialist
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/jira_specialist.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/jira_specialist.py)
 
 Jira Specialist Agent with Daily Standup Workflow.
 
@@ -18,19 +18,19 @@ HITL lane (ask_human instead of inline keyboards), fanned out over the
 
 ## Alias `Agent`
 
-Re-exported from [`parrot.bots.Agent`](ref:parrot.bots).
+Re-exported from [`parrot.bots.Agent`](API-Reference-parrot.bots).
 
 ## Alias `AgentDispatcher`
 
-Re-exported from [`parrot.bots._types.AgentDispatcher`](ref:parrot.bots._types).
+Re-exported from [`parrot.bots._types.AgentDispatcher`](API-Reference-parrot.bots._types).
 
 ## Alias `CallbackContext`
 
-Re-exported from [`parrot.integrations.telegram.callbacks.CallbackContext`](ref:parrot.integrations.telegram.callbacks).
+Re-exported from [`parrot.integrations.telegram.callbacks.CallbackContext`](API-Reference-parrot.integrations.telegram.callbacks).
 
 ## Alias `CallbackResult`
 
-Re-exported from [`parrot.integrations.telegram.callbacks.CallbackResult`](ref:parrot.integrations.telegram.callbacks).
+Re-exported from [`parrot.integrations.telegram.callbacks.CallbackResult`](API-Reference-parrot.integrations.telegram.callbacks).
 
 ## Class `DailyStandupConfig`
 
@@ -91,23 +91,23 @@ Fields:
 
 ## Alias `HookEvent`
 
-Re-exported from [`parrot.core.hooks.HookEvent`](ref:parrot.core.hooks).
+Re-exported from [`parrot.core.hooks.HookEvent`](API-Reference-parrot.core.hooks).
 
 ## Alias `JIRA_ALLOWED_REPORTERS`
 
-Re-exported from [`parrot.conf.JIRA_ALLOWED_REPORTERS`](ref:parrot.conf).
+Re-exported from [`parrot.conf.JIRA_ALLOWED_REPORTERS`](API-Reference-parrot.conf).
 
 ## Alias `JIRA_DEFAULT_REPORTER`
 
-Re-exported from [`parrot.conf.JIRA_DEFAULT_REPORTER`](ref:parrot.conf).
+Re-exported from [`parrot.conf.JIRA_DEFAULT_REPORTER`](API-Reference-parrot.conf).
 
 ## Alias `JIRA_TELEGRAM_PUBLIC_CHANNEL_ID`
 
-Re-exported from [`parrot.conf.JIRA_TELEGRAM_PUBLIC_CHANNEL_ID`](ref:parrot.conf).
+Re-exported from [`parrot.conf.JIRA_TELEGRAM_PUBLIC_CHANNEL_ID`](API-Reference-parrot.conf).
 
 ## Alias `JIRA_USERS`
 
-Re-exported from [`parrot.conf.JIRA_USERS`](ref:parrot.conf).
+Re-exported from [`parrot.conf.JIRA_USERS`](API-Reference-parrot.conf).
 
 ## Class `JiraSpecialist`
 
@@ -638,60 +638,60 @@ Fields:
 
 ## Alias `OAuthCredentialResolver`
 
-Re-exported from [`parrot.auth.credentials.OAuthCredentialResolver`](ref:parrot.auth.credentials).
+Re-exported from [`parrot.auth.credentials.OAuthCredentialResolver`](API-Reference-parrot.auth.credentials).
 
 ## Alias `REDIS_URL`
 
-Re-exported from [`parrot.conf.REDIS_URL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.REDIS_URL`](API-Reference-parrot.conf).
 
 ## Alias `ReminderToolkit`
 
-Re-exported from [`parrot.tools.reminder.ReminderToolkit`](ref:parrot.tools.reminder).
+Re-exported from [`parrot.tools.reminder.ReminderToolkit`](API-Reference-parrot.tools.reminder).
 
 ## Alias `ScheduleType`
 
-Re-exported from [`parrot.scheduler.ScheduleType`](ref:parrot.scheduler).
+Re-exported from [`parrot.scheduler.ScheduleType`](API-Reference-parrot.scheduler).
 
 ## Alias `TelegramHumanTool`
 
-Re-exported from [`parrot.integrations.telegram.TelegramHumanTool`](ref:parrot.integrations.telegram).
+Re-exported from [`parrot.integrations.telegram.TelegramHumanTool`](API-Reference-parrot.integrations.telegram).
 
 ## Alias `TransitionAction`
 
-Re-exported from [`parrot.core.hooks.TransitionAction`](ref:parrot.core.hooks).
+Re-exported from [`parrot.core.hooks.TransitionAction`](API-Reference-parrot.core.hooks).
 
 ## Alias `TransitionActionType`
 
-Re-exported from [`parrot.core.hooks.TransitionActionType`](ref:parrot.core.hooks).
+Re-exported from [`parrot.core.hooks.TransitionActionType`](API-Reference-parrot.core.hooks).
 
 ## Alias `UserContext`
 
-Re-exported from [`parrot.auth.context.UserContext`](ref:parrot.auth.context).
+Re-exported from [`parrot.auth.context.UserContext`](API-Reference-parrot.auth.context).
 
 ## Alias `build_inline_keyboard`
 
-Re-exported from [`parrot.integrations.telegram.callbacks.build_inline_keyboard`](ref:parrot.integrations.telegram.callbacks).
+Re-exported from [`parrot.integrations.telegram.callbacks.build_inline_keyboard`](API-Reference-parrot.integrations.telegram.callbacks).
 
 ## Alias `get_current_telegram_chat_id`
 
-Re-exported from [`parrot.integrations.telegram.get_current_telegram_chat_id`](ref:parrot.integrations.telegram).
+Re-exported from [`parrot.integrations.telegram.get_current_telegram_chat_id`](API-Reference-parrot.integrations.telegram).
 
 ## Alias `render_message`
 
-Re-exported from [`parrot.bots.jira_messages.render_message`](ref:parrot.bots.jira_messages).
+Re-exported from [`parrot.bots.jira_messages.render_message`](API-Reference-parrot.bots.jira_messages).
 
 ## Alias `schedule`
 
-Re-exported from [`parrot.scheduler.schedule`](ref:parrot.scheduler).
+Re-exported from [`parrot.scheduler.schedule`](API-Reference-parrot.scheduler).
 
 ## Alias `telegram_callback`
 
-Re-exported from [`parrot.integrations.telegram.callbacks.telegram_callback`](ref:parrot.integrations.telegram.callbacks).
+Re-exported from [`parrot.integrations.telegram.callbacks.telegram_callback`](API-Reference-parrot.integrations.telegram.callbacks).
 
 ## Alias `telegram_chat_scope`
 
-Re-exported from [`parrot.integrations.telegram.telegram_chat_scope`](ref:parrot.integrations.telegram).
+Re-exported from [`parrot.integrations.telegram.telegram_chat_scope`](API-Reference-parrot.integrations.telegram).
 
 ## Alias `telegram_command`
 
-Re-exported from [`parrot.integrations.telegram.telegram_command`](ref:parrot.integrations.telegram).
+Re-exported from [`parrot.integrations.telegram.telegram_command`](API-Reference-parrot.integrations.telegram).

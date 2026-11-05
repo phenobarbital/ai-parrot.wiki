@@ -1,6 +1,6 @@
 # parrot.tools.repl_worker.worker
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/repl_worker/worker.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/repl_worker/worker.py)
 
 REPL worker process entrypoint (FEAT-380 Sandbox Hardening — Module 2).
 
@@ -25,71 +25,71 @@ owns the child side of the control channel.
 
 ## Alias `ErrorResponse`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.ErrorResponse`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.ErrorResponse`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `ExecRequest`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.ExecRequest`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.ExecRequest`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `ExecResult`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.ExecResult`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.ExecResult`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `GetVarRequest`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.GetVarRequest`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.GetVarRequest`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `InjectDfRequest`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.InjectDfRequest`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.InjectDfRequest`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `ListNsRequest`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.ListNsRequest`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.ListNsRequest`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `ListNsResponse`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.ListNsResponse`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.ListNsResponse`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `OkResponse`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.OkResponse`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.OkResponse`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `PingRequest`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.PingRequest`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.PingRequest`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `PongResponse`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.PongResponse`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.PongResponse`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `ReadyResponse`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.ReadyResponse`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.ReadyResponse`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `ResetRequest`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.ResetRequest`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.ResetRequest`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `SetVarRequest`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.SetVarRequest`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.SetVarRequest`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `SnapshotRequest`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.SnapshotRequest`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.SnapshotRequest`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `SnapshotResponse`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.SnapshotResponse`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.SnapshotResponse`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `ValueResponse`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.ValueResponse`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.ValueResponse`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `WorkerConfig`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.WorkerConfig`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.WorkerConfig`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Class `WorkerNamespace`
 
@@ -189,11 +189,11 @@ never hidden).
 
 ## Alias `decode_value`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.decode_value`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.decode_value`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `encode_value`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.encode_value`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.encode_value`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Attribute `logger`
 
@@ -230,7 +230,7 @@ import happens (``WorkerNamespace`` is only constructed inside
 
 ## Alias `read_frame`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.read_frame`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.read_frame`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Function `serve`
 
@@ -266,4 +266,4 @@ where the pool's own shutdown sweep is the (documented) only backstop.
 
 ## Alias `write_frame`
 
-Re-exported from [`parrot.tools.repl_worker.protocol.write_frame`](ref:parrot.tools.repl_worker.protocol).
+Re-exported from [`parrot.tools.repl_worker.protocol.write_frame`](API-Reference-parrot.tools.repl_worker.protocol).

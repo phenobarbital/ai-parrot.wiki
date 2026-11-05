@@ -1,24 +1,24 @@
 # parrot.autonomous.transport.filesystem.transport
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/autonomous/transport/filesystem/transport.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/autonomous/transport/filesystem/transport.py)
 
 FilesystemTransport — top-level orchestrator for filesystem-based multi-agent communication.
 
 ## Alias `AbstractTransport`
 
-Re-exported from [`parrot.autonomous.transport.base.AbstractTransport`](ref:parrot.autonomous.transport.base).
+Re-exported from [`parrot.autonomous.transport.base.AbstractTransport`](API-Reference-parrot.autonomous.transport.base).
 
 ## Alias `ActivityFeed`
 
-Re-exported from [`parrot.autonomous.transport.filesystem.feed.ActivityFeed`](ref:parrot.autonomous.transport.filesystem.feed).
+Re-exported from [`parrot.autonomous.transport.filesystem.feed.ActivityFeed`](API-Reference-parrot.autonomous.transport.filesystem.feed).
 
 ## Alias `AgentRegistry`
 
-Re-exported from [`parrot.autonomous.transport.filesystem.registry.AgentRegistry`](ref:parrot.autonomous.transport.filesystem.registry).
+Re-exported from [`parrot.autonomous.transport.filesystem.registry.AgentRegistry`](API-Reference-parrot.autonomous.transport.filesystem.registry).
 
 ## Alias `ChannelManager`
 
-Re-exported from [`parrot.autonomous.transport.filesystem.channel.ChannelManager`](ref:parrot.autonomous.transport.filesystem.channel).
+Re-exported from [`parrot.autonomous.transport.filesystem.channel.ChannelManager`](API-Reference-parrot.autonomous.transport.filesystem.channel).
 
 ## Class `FilesystemTransport`
 
@@ -165,14 +165,14 @@ Update this agent's status in the registry.
 
 ## Alias `FilesystemTransportConfig`
 
-Re-exported from [`parrot.autonomous.transport.filesystem.config.FilesystemTransportConfig`](ref:parrot.autonomous.transport.filesystem.config).
+Re-exported from [`parrot.autonomous.transport.filesystem.config.FilesystemTransportConfig`](API-Reference-parrot.autonomous.transport.filesystem.config).
 
 ## Alias `InboxManager`
 
-Re-exported from [`parrot.autonomous.transport.filesystem.inbox.InboxManager`](ref:parrot.autonomous.transport.filesystem.inbox).
+Re-exported from [`parrot.autonomous.transport.filesystem.inbox.InboxManager`](API-Reference-parrot.autonomous.transport.filesystem.inbox).
 
 ## Alias `ReservationManager`
 
-Re-exported from [`parrot.autonomous.transport.filesystem.reservation.ReservationManager`](ref:parrot.autonomous.transport.filesystem.reservation).
+Re-exported from [`parrot.autonomous.transport.filesystem.reservation.ReservationManager`](API-Reference-parrot.autonomous.transport.filesystem.reservation).
 
 ## Attribute `logger`

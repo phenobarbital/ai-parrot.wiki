@@ -1,6 +1,6 @@
 # parrot.integrations.msteams.voice.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/voice/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msteams/voice/models.py)
 
 MS Teams Voice Data Models.
 
@@ -36,12 +36,12 @@ Attributes:
 
 ## Alias `TranscriberBackend`
 
-Re-exported from [`parrot.voice.transcriber.models.TranscriberBackend`](ref:parrot.voice.transcriber.models).
+Re-exported from [`parrot.voice.transcriber.models.TranscriberBackend`](API-Reference-parrot.voice.transcriber.models).
 
 ## Alias `TranscriptionResult`
 
-Re-exported from [`parrot.voice.transcriber.models.TranscriptionResult`](ref:parrot.voice.transcriber.models).
+Re-exported from [`parrot.voice.transcriber.models.TranscriptionResult`](API-Reference-parrot.voice.transcriber.models).
 
 ## Alias `VoiceTranscriberConfig`
 
-Re-exported from [`parrot.voice.transcriber.models.VoiceTranscriberConfig`](ref:parrot.voice.transcriber.models).
+Re-exported from [`parrot.voice.transcriber.models.VoiceTranscriberConfig`](API-Reference-parrot.voice.transcriber.models).

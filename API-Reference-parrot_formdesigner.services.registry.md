@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/registry.py)
 
 Form Registry for the forms abstraction layer.
 
@@ -452,7 +452,7 @@ receive ``(form_uid, tenant)`` rather than just ``form_id``.
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Class `FormStorage`
 
@@ -599,14 +599,14 @@ aiohttp application shuts down.
 
 ## Alias `FormValidator`
 
-Re-exported from [`parrot_formdesigner.services.validators.FormValidator`](ref:parrot_formdesigner.services.validators).
+Re-exported from [`parrot_formdesigner.services.validators.FormValidator`](API-Reference-parrot_formdesigner.services.validators).
 
 ## Alias `StyleSchema`
 
-Re-exported from [`parrot_formdesigner.core.style.StyleSchema`](ref:parrot_formdesigner.core.style).
+Re-exported from [`parrot_formdesigner.core.style.StyleSchema`](API-Reference-parrot_formdesigner.core.style).
 
 ## Alias `derive_stable_identities`
 
-Re-exported from [`parrot_formdesigner.core.schema.derive_stable_identities`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.derive_stable_identities`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Attribute `logger`

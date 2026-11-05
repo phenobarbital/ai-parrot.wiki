@@ -1,6 +1,6 @@
 # parrot.clients.vllm.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-vllm/src/parrot/clients/vllm/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-vllm/src/parrot/clients/vllm/models.py)
 
 Pydantic models for vLLM client integration.
 

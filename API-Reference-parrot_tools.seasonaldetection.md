@@ -1,6 +1,6 @@
 # parrot_tools.seasonaldetection
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/seasonaldetection.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/seasonaldetection.py)
 
 SeasonalDetectionTool for detecting stationarity in time series data using ADF and KPSS tests.
 
@@ -13,7 +13,7 @@ ACF/PACF plots (previously `statsmodels.graphics.tsaplots.plot_acf`/
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot_tools.abstract.AbstractTool`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.AbstractTool`.
 
 ## Class `SeasonalDetectionArgs`
 

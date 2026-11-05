@@ -1,6 +1,6 @@
 # parrot.tools.executors.qworker
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/executors/qworker.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/executors/qworker.py)
 
 Qworker-backed remote tool executor.
 
@@ -23,7 +23,7 @@ only the wire details differ.
 
 ## Alias `AbstractToolExecutor`
 
-Re-exported from [`parrot.tools.executors.abstract.AbstractToolExecutor`](ref:parrot.tools.executors.abstract).
+Re-exported from [`parrot.tools.executors.abstract.AbstractToolExecutor`](API-Reference-parrot.tools.executors.abstract).
 
 ## Class `QworkerToolExecutor`
 
@@ -62,11 +62,11 @@ Returns: `'ToolResult'`
 
 ## Alias `ToolExecutionEnvelope`
 
-Re-exported from [`parrot.tools.executors.abstract.ToolExecutionEnvelope`](ref:parrot.tools.executors.abstract).
+Re-exported from [`parrot.tools.executors.abstract.ToolExecutionEnvelope`](API-Reference-parrot.tools.executors.abstract).
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot.tools.abstract.ToolResult`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.ToolResult`](API-Reference-parrot.tools.abstract).
 
 ## Attribute `Transport`
 

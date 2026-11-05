@@ -1,24 +1,24 @@
 # parrot.bots.factory.builders.clone_builder
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/factory/builders/clone_builder.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/factory/builders/clone_builder.py)
 
 Specialist that clones an existing agent definition with mutations.
 
 ## Alias `BaseFactoryBuilder`
 
-Re-exported from [`parrot.bots.factory.builders.base.BaseFactoryBuilder`](ref:parrot.bots.factory.builders.base).
+Re-exported from [`parrot.bots.factory.builders.base.BaseFactoryBuilder`](API-Reference-parrot.bots.factory.builders.base).
 
 ## Alias `BuilderOutput`
 
-Re-exported from [`parrot.bots.factory.contracts.BuilderOutput`](ref:parrot.bots.factory.contracts).
+Re-exported from [`parrot.bots.factory.contracts.BuilderOutput`](API-Reference-parrot.bots.factory.contracts).
 
 ## Alias `BuilderType`
 
-Re-exported from [`parrot.bots.factory.contracts.BuilderType`](ref:parrot.bots.factory.contracts).
+Re-exported from [`parrot.bots.factory.contracts.BuilderType`](API-Reference-parrot.bots.factory.contracts).
 
 ## Alias `COMMON_SCHEMA_NOTES`
 
-Re-exported from [`parrot.bots.factory.builders.base.COMMON_SCHEMA_NOTES`](ref:parrot.bots.factory.builders.base).
+Re-exported from [`parrot.bots.factory.builders.base.COMMON_SCHEMA_NOTES`](API-Reference-parrot.bots.factory.builders.base).
 
 ## Class `CloneAgentBuilder`
 
@@ -44,8 +44,8 @@ Returns: `BuilderOutput`
 
 ## Alias `FactoryRequest`
 
-Re-exported from [`parrot.bots.factory.contracts.FactoryRequest`](ref:parrot.bots.factory.contracts).
+Re-exported from [`parrot.bots.factory.contracts.FactoryRequest`](API-Reference-parrot.bots.factory.contracts).
 
 ## Alias `RouterDecision`
 
-Re-exported from [`parrot.bots.factory.contracts.RouterDecision`](ref:parrot.bots.factory.contracts).
+Re-exported from [`parrot.bots.factory.contracts.RouterDecision`](API-Reference-parrot.bots.factory.contracts).

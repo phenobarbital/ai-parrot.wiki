@@ -1,16 +1,16 @@
 # parrot.knowledge.wiki.remote_cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/remote_cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/remote_cli.py)
 
 Remote-mode plumbing for the wikitoolkit CLI (FEAT-569).
 
 ## Alias `BaseWikiStore`
 
-Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `IngestBatchReport`
 
-Re-exported from [`parrot.knowledge.wiki.tools.IngestBatchReport`](ref:parrot.knowledge.wiki.tools).
+Re-exported from `parrot.knowledge.wiki.tools.IngestBatchReport`.
 
 ## Class `RemoteCliError`
 
@@ -18,27 +18,27 @@ A remote failure surfaced to the shell with exit code 2.
 
 ## Alias `RemoteWikiClient`
 
-Re-exported from [`parrot.knowledge.wiki.remote.RemoteWikiClient`](ref:parrot.knowledge.wiki.remote).
+Re-exported from [`parrot.knowledge.wiki.remote.RemoteWikiClient`](API-Reference-parrot.knowledge.wiki.remote).
 
 ## Alias `RemoteWikiError`
 
-Re-exported from [`parrot.knowledge.wiki.remote.RemoteWikiError`](ref:parrot.knowledge.wiki.remote).
+Re-exported from [`parrot.knowledge.wiki.remote.RemoteWikiError`](API-Reference-parrot.knowledge.wiki.remote).
 
 ## Alias `SourceSlicePayload`
 
-Re-exported from [`parrot.knowledge.wiki.tools.SourceSlicePayload`](ref:parrot.knowledge.wiki.tools).
+Re-exported from `parrot.knowledge.wiki.tools.SourceSlicePayload`.
 
 ## Alias `SyncReport`
 
-Re-exported from [`parrot.knowledge.wiki.sync.SyncReport`](ref:parrot.knowledge.wiki.sync).
+Re-exported from [`parrot.knowledge.wiki.sync.SyncReport`](API-Reference-parrot.knowledge.wiki.sync).
 
 ## Alias `WikiEffectiveConfig`
 
-Re-exported from [`parrot.knowledge.wiki.project.WikiEffectiveConfig`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.WikiEffectiveConfig`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `WikiRemoteConfig`
 
-Re-exported from [`parrot.knowledge.wiki.project.WikiRemoteConfig`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.WikiRemoteConfig`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Function `call_remote`
 
@@ -167,7 +167,7 @@ Returns: `tuple[Path, WikiEffectiveConfig, WikiRemoteConfig | None]`
 
 ## Alias `resolve_remote`
 
-Re-exported from [`parrot.knowledge.wiki.project.resolve_remote`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.resolve_remote`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Function `sync_pull_remote`
 

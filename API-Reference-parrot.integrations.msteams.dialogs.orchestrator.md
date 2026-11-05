@@ -1,6 +1,6 @@
 # parrot.integrations.msteams.dialogs.orchestrator
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/dialogs/orchestrator.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msteams/dialogs/orchestrator.py)
 
 Form Orchestrator - Coordinates form generation, display, and tool execution.
 
@@ -11,15 +11,15 @@ Integrates:
 
 ## Alias `AbstractBot`
 
-Re-exported from [`parrot.bots.abstract.AbstractBot`](ref:parrot.bots.abstract).
+Re-exported from [`parrot.bots.abstract.AbstractBot`](API-Reference-parrot.bots.abstract).
 
 ## Alias `DEFAULT_ADAPTIVE_CARD_VERSION`
 
-Re-exported from [`parrot.outputs.cards.spec.DEFAULT_ADAPTIVE_CARD_VERSION`](ref:parrot.outputs.cards.spec).
+Re-exported from [`parrot.outputs.cards.spec.DEFAULT_ADAPTIVE_CARD_VERSION`](API-Reference-parrot.outputs.cards.spec).
 
 ## Alias `FormCache`
 
-Re-exported from [`parrot.forms.FormCache`](ref:parrot.forms).
+Re-exported from `parrot.forms.FormCache`.
 
 ## Attribute `FormDefinition`
 
@@ -27,7 +27,7 @@ Re-exported from [`parrot.forms.FormCache`](ref:parrot.forms).
 
 ## Alias `FormDialogFactory`
 
-Re-exported from [`parrot.integrations.msteams.dialogs.factory.FormDialogFactory`](ref:parrot.integrations.msteams.dialogs.factory).
+Re-exported from [`parrot.integrations.msteams.dialogs.factory.FormDialogFactory`](API-Reference-parrot.integrations.msteams.dialogs.factory).
 
 ## Class `FormOrchestrator`
 
@@ -123,11 +123,11 @@ Remove stale pending executions.
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot.forms.FormSchema`](ref:parrot.forms).
+Re-exported from `parrot.forms.FormSchema`.
 
 ## Alias `OutputMode`
 
-Re-exported from [`parrot.models.outputs.OutputMode`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
 ## Class `PendingExecution`
 
@@ -186,6 +186,6 @@ Attributes:
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot.tools.abstract.ToolResult`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.ToolResult`](API-Reference-parrot.tools.abstract).
 
 ## Attribute `logger`

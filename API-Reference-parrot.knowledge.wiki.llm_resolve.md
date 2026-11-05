@@ -1,12 +1,12 @@
 # parrot.knowledge.wiki.llm_resolve
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/llm_resolve.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/llm_resolve.py)
 
 Lazy optional wiki model resolution without CLI/store import dependencies.
 
 ## Alias `PageIndexLLMAdapter`
 
-Re-exported from [`parrot.knowledge.pageindex.llm_adapter.PageIndexLLMAdapter`](ref:parrot.knowledge.pageindex.llm_adapter).
+Re-exported from [`parrot.knowledge.pageindex.llm_adapter.PageIndexLLMAdapter`](API-Reference-parrot.knowledge.pageindex.llm_adapter).
 
 ## Function `resolve_optional_llm`
 

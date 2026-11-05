@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.partial_saves
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/partial_saves.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/partial_saves.py)
 
 Redis-backed ephemeral storage for partial form answers.
 
@@ -16,7 +16,7 @@ Design mirrors ``FormCache`` (services/cache.py) with these differences:
 
 ## Alias `PartialFormData`
 
-Re-exported from [`parrot_formdesigner.core.partial.PartialFormData`](ref:parrot_formdesigner.core.partial).
+Re-exported from [`parrot_formdesigner.core.partial.PartialFormData`](API-Reference-parrot_formdesigner.core.partial).
 
 ## Class `PartialSaveStore`
 

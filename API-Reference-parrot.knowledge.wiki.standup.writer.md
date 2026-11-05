@@ -1,24 +1,24 @@
 # parrot.knowledge.wiki.standup.writer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/standup/writer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/standup/writer.py)
 
 Locked local-plane persistence and atomic Markdown output.
 
 ## Alias `BaseWikiStore`
 
-Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `BriefDocument`
 
-Re-exported from [`parrot.knowledge.wiki.standup.models.BriefDocument`](ref:parrot.knowledge.wiki.standup.models).
+Re-exported from [`parrot.knowledge.wiki.standup.models.BriefDocument`](API-Reference-parrot.knowledge.wiki.standup.models).
 
 ## Alias `WikiBookkeeper`
 
-Re-exported from [`parrot.knowledge.wiki.bookkeeper.WikiBookkeeper`](ref:parrot.knowledge.wiki.bookkeeper).
+Re-exported from [`parrot.knowledge.wiki.bookkeeper.WikiBookkeeper`](API-Reference-parrot.knowledge.wiki.bookkeeper).
 
 ## Alias `WikiPageRecord`
 
-Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Class `WriteResult`
 
@@ -34,7 +34,7 @@ Fields:
 
 ## Alias `wiki_write_lock`
 
-Re-exported from [`parrot.knowledge.wiki.project.wiki_write_lock`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.wiki_write_lock`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Function `write`
 

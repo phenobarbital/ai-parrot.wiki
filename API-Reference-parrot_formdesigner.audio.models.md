@@ -1,6 +1,6 @@
 # parrot_formdesigner.audio.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/audio/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/audio/models.py)
 
 Audio form session data models for parrot-formdesigner.
 
@@ -142,7 +142,7 @@ Fields:
 
 ## Alias `FieldVoiceMeta`
 
-Re-exported from [`parrot_formdesigner.core.voice.FieldVoiceMeta`](ref:parrot_formdesigner.core.voice).
+Re-exported from [`parrot_formdesigner.core.voice.FieldVoiceMeta`](API-Reference-parrot_formdesigner.core.voice).
 
 ## Class `NarrationPlan`
 
@@ -175,7 +175,7 @@ Audio session engine phase (FEAT-649). Re-exported by ``audio/events.py``.
 
 ## Alias `PlausibilityReport`
 
-Re-exported from [`parrot_formdesigner.core.llm_validation.PlausibilityReport`](ref:parrot_formdesigner.core.llm_validation).
+Re-exported from [`parrot_formdesigner.core.llm_validation.PlausibilityReport`](API-Reference-parrot_formdesigner.core.llm_validation).
 
 ## Class `ReviewItemData`
 
@@ -195,11 +195,11 @@ Fields:
 
 ## Alias `RuleResolution`
 
-Re-exported from [`parrot_formdesigner.services.rule_evaluator.RuleResolution`](ref:parrot_formdesigner.services.rule_evaluator).
+Re-exported from [`parrot_formdesigner.services.rule_evaluator.RuleResolution`](API-Reference-parrot_formdesigner.services.rule_evaluator).
 
 ## Alias `UiCue`
 
-Re-exported from [`parrot_formdesigner.core.voice.UiCue`](ref:parrot_formdesigner.core.voice).
+Re-exported from [`parrot_formdesigner.core.voice.UiCue`](API-Reference-parrot_formdesigner.core.voice).
 
 ## Class `VoiceMode`
 

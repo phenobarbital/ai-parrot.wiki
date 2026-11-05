@@ -1,6 +1,6 @@
 # parrot_tools.security.cloud_posture_toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/security/cloud_posture_toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/security/cloud_posture_toolkit.py)
 
 Cloud Security Posture Management Toolkit.
 
@@ -9,7 +9,7 @@ All public async methods automatically become agent tools.
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot_tools.toolkit.AbstractToolkit`](ref:parrot_tools.toolkit).
+Re-exported from `parrot_tools.toolkit.AbstractToolkit`.
 
 ## Class `CloudPostureToolkit`
 
@@ -202,28 +202,28 @@ Raises:
 
 ## Alias `ComparisonDelta`
 
-Re-exported from [`parrot_tools.security.models.ComparisonDelta`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.ComparisonDelta`](API-Reference-parrot_tools.security.models).
 
 ## Alias `ProwlerConfig`
 
-Re-exported from [`parrot_tools.security.prowler.config.ProwlerConfig`](ref:parrot_tools.security.prowler.config).
+Re-exported from [`parrot_tools.security.prowler.config.ProwlerConfig`](API-Reference-parrot_tools.security.prowler.config).
 
 ## Alias `ProwlerExecutor`
 
-Re-exported from [`parrot_tools.security.prowler.executor.ProwlerExecutor`](ref:parrot_tools.security.prowler.executor).
+Re-exported from [`parrot_tools.security.prowler.executor.ProwlerExecutor`](API-Reference-parrot_tools.security.prowler.executor).
 
 ## Alias `ProwlerParser`
 
-Re-exported from [`parrot_tools.security.prowler.parser.ProwlerParser`](ref:parrot_tools.security.prowler.parser).
+Re-exported from [`parrot_tools.security.prowler.parser.ProwlerParser`](API-Reference-parrot_tools.security.prowler.parser).
 
 ## Alias `ScanResult`
 
-Re-exported from [`parrot_tools.security.models.ScanResult`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.ScanResult`](API-Reference-parrot_tools.security.models).
 
 ## Alias `SecurityFinding`
 
-Re-exported from [`parrot_tools.security.models.SecurityFinding`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.SecurityFinding`](API-Reference-parrot_tools.security.models).
 
 ## Alias `SeverityLevel`
 
-Re-exported from [`parrot_tools.security.models.SeverityLevel`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.SeverityLevel`](API-Reference-parrot_tools.security.models).

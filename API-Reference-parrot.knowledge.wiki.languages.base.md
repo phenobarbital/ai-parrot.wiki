@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.languages.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/languages/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/languages/base.py)
 
 Pluggable per-language scanner interface for the wiki repo scanner.
 
@@ -95,8 +95,8 @@ Returns: `str | None` — The target file's POSIX-relative path, or ``None`` whe
 
 ## Alias `SymbolRecord`
 
-Re-exported from [`parrot.knowledge.wiki.symbols.SymbolRecord`](ref:parrot.knowledge.wiki.symbols).
+Re-exported from [`parrot.knowledge.wiki.symbols.SymbolRecord`](API-Reference-parrot.knowledge.wiki.symbols).
 
 ## Alias `SymbolRef`
 
-Re-exported from [`parrot.knowledge.wiki.symbols.SymbolRef`](ref:parrot.knowledge.wiki.symbols).
+Re-exported from [`parrot.knowledge.wiki.symbols.SymbolRef`](API-Reference-parrot.knowledge.wiki.symbols).

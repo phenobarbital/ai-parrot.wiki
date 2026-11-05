@@ -1,144 +1,144 @@
 # parrot_tools.odoo.helpdesk
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/odoo/helpdesk.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/odoo/helpdesk.py)
 
 Typed helpdesk tools for Softhealer ``sh_all_in_one_helpdesk`` on Odoo 19.
 
 ## Alias `AbstractOdooTransport`
 
-Re-exported from [`parrot_tools.odoo.transport.base.AbstractOdooTransport`](ref:parrot_tools.odoo.transport.base).
+Re-exported from [`parrot_tools.odoo.transport.base.AbstractOdooTransport`](API-Reference-parrot_tools.odoo.transport.base).
 
 ## Alias `AddTicketCommentInput`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.AddTicketCommentInput`](ref:parrot_tools.odoo.models.helpdesk_inputs).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.AddTicketCommentInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
 
 ## Alias `ApproveTicketInput`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.ApproveTicketInput`](ref:parrot_tools.odoo.models.helpdesk_inputs).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.ApproveTicketInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
 
 ## Alias `AssignTicketInput`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.AssignTicketInput`](ref:parrot_tools.odoo.models.helpdesk_inputs).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.AssignTicketInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
 
 ## Alias `AttachToTicketInput`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.AttachToTicketInput`](ref:parrot_tools.odoo.models.helpdesk_inputs).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.AttachToTicketInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
 
 ## Alias `BinaryFieldResult`
 
-Re-exported from [`parrot_tools.odoo.models.envelopes.BinaryFieldResult`](ref:parrot_tools.odoo.models.envelopes).
+Re-exported from [`parrot_tools.odoo.models.envelopes.BinaryFieldResult`](API-Reference-parrot_tools.odoo.models.envelopes).
 
 ## Alias `CancelTicketInput`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.CancelTicketInput`](ref:parrot_tools.odoo.models.helpdesk_inputs).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.CancelTicketInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
 
 ## Alias `CloseTicketInput`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.CloseTicketInput`](ref:parrot_tools.odoo.models.helpdesk_inputs).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.CloseTicketInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
 
 ## Alias `CreateSlaPolicyInput`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.CreateSlaPolicyInput`](ref:parrot_tools.odoo.models.helpdesk_inputs).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.CreateSlaPolicyInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
 
 ## Alias `CreateTicketInput`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.CreateTicketInput`](ref:parrot_tools.odoo.models.helpdesk_inputs).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.CreateTicketInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
 
 ## Alias `FieldSelectionMetadata`
 
-Re-exported from [`parrot_tools.odoo.models.envelopes.FieldSelectionMetadata`](ref:parrot_tools.odoo.models.envelopes).
+Re-exported from [`parrot_tools.odoo.models.envelopes.FieldSelectionMetadata`](API-Reference-parrot_tools.odoo.models.envelopes).
 
 ## Alias `GetTicketExtraFieldsInput`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.GetTicketExtraFieldsInput`](ref:parrot_tools.odoo.models.helpdesk_inputs).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.GetTicketExtraFieldsInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
 
 ## Alias `GetTicketHistoryInput`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.GetTicketHistoryInput`](ref:parrot_tools.odoo.models.helpdesk_inputs).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.GetTicketHistoryInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
 
 ## Alias `GetTicketInput`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.GetTicketInput`](ref:parrot_tools.odoo.models.helpdesk_inputs).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.GetTicketInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
 
 ## Alias `GetTicketMessagesInput`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.GetTicketMessagesInput`](ref:parrot_tools.odoo.models.helpdesk_inputs).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.GetTicketMessagesInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
 
 ## Alias `GetTicketSlaStatusInput`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.GetTicketSlaStatusInput`](ref:parrot_tools.odoo.models.helpdesk_inputs).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.GetTicketSlaStatusInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
 
 ## Alias `HelpdeskMessage`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_entities.HelpdeskMessage`](ref:parrot_tools.odoo.models.helpdesk_entities).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_entities.HelpdeskMessage`](API-Reference-parrot_tools.odoo.models.helpdesk_entities).
 
 ## Alias `HelpdeskReferenceItem`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.HelpdeskReferenceItem`](ref:parrot_tools.odoo.models.helpdesk_envelopes).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.HelpdeskReferenceItem`](API-Reference-parrot_tools.odoo.models.helpdesk_envelopes).
 
 ## Alias `HelpdeskReferenceResult`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.HelpdeskReferenceResult`](ref:parrot_tools.odoo.models.helpdesk_envelopes).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.HelpdeskReferenceResult`](API-Reference-parrot_tools.odoo.models.helpdesk_envelopes).
 
 ## Alias `HelpdeskSla`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_entities.HelpdeskSla`](ref:parrot_tools.odoo.models.helpdesk_entities).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_entities.HelpdeskSla`](API-Reference-parrot_tools.odoo.models.helpdesk_entities).
 
 ## Alias `HelpdeskSlaStatus`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_entities.HelpdeskSlaStatus`](ref:parrot_tools.odoo.models.helpdesk_entities).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_entities.HelpdeskSlaStatus`](API-Reference-parrot_tools.odoo.models.helpdesk_entities).
 
 ## Alias `HelpdeskStageInfo`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_entities.HelpdeskStageInfo`](ref:parrot_tools.odoo.models.helpdesk_entities).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_entities.HelpdeskStageInfo`](API-Reference-parrot_tools.odoo.models.helpdesk_entities).
 
 ## Alias `HelpdeskTicket`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_entities.HelpdeskTicket`](ref:parrot_tools.odoo.models.helpdesk_entities).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_entities.HelpdeskTicket`](API-Reference-parrot_tools.odoo.models.helpdesk_entities).
 
 ## Alias `HelpdeskTicketAlarm`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_entities.HelpdeskTicketAlarm`](ref:parrot_tools.odoo.models.helpdesk_entities).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_entities.HelpdeskTicketAlarm`](API-Reference-parrot_tools.odoo.models.helpdesk_entities).
 
 ## Alias `ListMyTicketsInput`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.ListMyTicketsInput`](ref:parrot_tools.odoo.models.helpdesk_inputs).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.ListMyTicketsInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
 
 ## Alias `ListReferenceInput`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.ListReferenceInput`](ref:parrot_tools.odoo.models.helpdesk_inputs).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.ListReferenceInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
 
 ## Alias `ListSlaPoliciesInput`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.ListSlaPoliciesInput`](ref:parrot_tools.odoo.models.helpdesk_inputs).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.ListSlaPoliciesInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
 
 ## Alias `ListTicketAlarmsInput`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.ListTicketAlarmsInput`](ref:parrot_tools.odoo.models.helpdesk_inputs).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.ListTicketAlarmsInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
 
 ## Alias `MassUpdateTicketsInput`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.MassUpdateTicketsInput`](ref:parrot_tools.odoo.models.helpdesk_inputs).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.MassUpdateTicketsInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
 
 ## Alias `MergeTicketsInput`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.MergeTicketsInput`](ref:parrot_tools.odoo.models.helpdesk_inputs).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.MergeTicketsInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
 
 ## Alias `ModelInfo`
 
-Re-exported from [`parrot_tools.odoo.models.envelopes.ModelInfo`](ref:parrot_tools.odoo.models.envelopes).
+Re-exported from [`parrot_tools.odoo.models.envelopes.ModelInfo`](API-Reference-parrot_tools.odoo.models.envelopes).
 
 ## Alias `ModelOperations`
 
-Re-exported from [`parrot_tools.odoo.models.envelopes.ModelOperations`](ref:parrot_tools.odoo.models.envelopes).
+Re-exported from [`parrot_tools.odoo.models.envelopes.ModelOperations`](API-Reference-parrot_tools.odoo.models.envelopes).
 
 ## Alias `ModelsResult`
 
-Re-exported from [`parrot_tools.odoo.models.envelopes.ModelsResult`](ref:parrot_tools.odoo.models.envelopes).
+Re-exported from [`parrot_tools.odoo.models.envelopes.ModelsResult`](API-Reference-parrot_tools.odoo.models.envelopes).
 
 ## Alias `MoveTicketToStageInput`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.MoveTicketToStageInput`](ref:parrot_tools.odoo.models.helpdesk_inputs).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.MoveTicketToStageInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
 
 ## Class `OdooHelpdeskToolkit`
 
@@ -692,122 +692,122 @@ Returns: `TicketTimerResult`
 
 ## Alias `OdooToolkit`
 
-Re-exported from [`parrot_tools.odoo.toolkit.OdooToolkit`](ref:parrot_tools.odoo.toolkit).
+Re-exported from [`parrot_tools.odoo.toolkit.OdooToolkit`](API-Reference-parrot_tools.odoo.toolkit).
 
 ## Alias `Protocol`
 
-Re-exported from [`parrot_tools.odoo.transport.detect.Protocol`](ref:parrot_tools.odoo.transport.detect).
+Re-exported from [`parrot_tools.odoo.transport.detect.Protocol`](API-Reference-parrot_tools.odoo.transport.detect).
 
 ## Alias `ReassignTicketInput`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.ReassignTicketInput`](ref:parrot_tools.odoo.models.helpdesk_inputs).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.ReassignTicketInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
 
 ## Alias `ReopenTicketInput`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.ReopenTicketInput`](ref:parrot_tools.odoo.models.helpdesk_inputs).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.ReopenTicketInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
 
 ## Alias `ResolveTicketInput`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.ResolveTicketInput`](ref:parrot_tools.odoo.models.helpdesk_inputs).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.ResolveTicketInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
 
 ## Alias `SearchTicketsInput`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.SearchTicketsInput`](ref:parrot_tools.odoo.models.helpdesk_inputs).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.SearchTicketsInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
 
 ## Alias `SlaPolicyListResult`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.SlaPolicyListResult`](ref:parrot_tools.odoo.models.helpdesk_envelopes).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.SlaPolicyListResult`](API-Reference-parrot_tools.odoo.models.helpdesk_envelopes).
 
 ## Alias `SlaPolicyResult`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.SlaPolicyResult`](ref:parrot_tools.odoo.models.helpdesk_envelopes).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.SlaPolicyResult`](API-Reference-parrot_tools.odoo.models.helpdesk_envelopes).
 
 ## Alias `SlaStatusResult`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.SlaStatusResult`](ref:parrot_tools.odoo.models.helpdesk_envelopes).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.SlaStatusResult`](API-Reference-parrot_tools.odoo.models.helpdesk_envelopes).
 
 ## Alias `StartTicketTimerInput`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.StartTicketTimerInput`](ref:parrot_tools.odoo.models.helpdesk_inputs).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.StartTicketTimerInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
 
 ## Alias `StopTicketTimerInput`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.StopTicketTimerInput`](ref:parrot_tools.odoo.models.helpdesk_inputs).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.StopTicketTimerInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
 
 ## Attribute `TICKET_MODEL`
 
 ## Alias `TakeTicketInput`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.TakeTicketInput`](ref:parrot_tools.odoo.models.helpdesk_inputs).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.TakeTicketInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
 
 ## Alias `TicketAlarmListResult`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.TicketAlarmListResult`](ref:parrot_tools.odoo.models.helpdesk_envelopes).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.TicketAlarmListResult`](API-Reference-parrot_tools.odoo.models.helpdesk_envelopes).
 
 ## Alias `TicketAssignmentResult`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.TicketAssignmentResult`](ref:parrot_tools.odoo.models.helpdesk_envelopes).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.TicketAssignmentResult`](API-Reference-parrot_tools.odoo.models.helpdesk_envelopes).
 
 ## Alias `TicketCommentResult`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.TicketCommentResult`](ref:parrot_tools.odoo.models.helpdesk_envelopes).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.TicketCommentResult`](API-Reference-parrot_tools.odoo.models.helpdesk_envelopes).
 
 ## Alias `TicketExtraFieldsResult`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.TicketExtraFieldsResult`](ref:parrot_tools.odoo.models.helpdesk_envelopes).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.TicketExtraFieldsResult`](API-Reference-parrot_tools.odoo.models.helpdesk_envelopes).
 
 ## Alias `TicketHistoryResult`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.TicketHistoryResult`](ref:parrot_tools.odoo.models.helpdesk_envelopes).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.TicketHistoryResult`](API-Reference-parrot_tools.odoo.models.helpdesk_envelopes).
 
 ## Alias `TicketListResult`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.TicketListResult`](ref:parrot_tools.odoo.models.helpdesk_envelopes).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.TicketListResult`](API-Reference-parrot_tools.odoo.models.helpdesk_envelopes).
 
 ## Alias `TicketMessagesResult`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.TicketMessagesResult`](ref:parrot_tools.odoo.models.helpdesk_envelopes).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.TicketMessagesResult`](API-Reference-parrot_tools.odoo.models.helpdesk_envelopes).
 
 ## Alias `TicketResult`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.TicketResult`](ref:parrot_tools.odoo.models.helpdesk_envelopes).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.TicketResult`](API-Reference-parrot_tools.odoo.models.helpdesk_envelopes).
 
 ## Alias `TicketStatsInput`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.TicketStatsInput`](ref:parrot_tools.odoo.models.helpdesk_inputs).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.TicketStatsInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
 
 ## Alias `TicketStatsResult`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.TicketStatsResult`](ref:parrot_tools.odoo.models.helpdesk_envelopes).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.TicketStatsResult`](API-Reference-parrot_tools.odoo.models.helpdesk_envelopes).
 
 ## Alias `TicketTimerResult`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.TicketTimerResult`](ref:parrot_tools.odoo.models.helpdesk_envelopes).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.TicketTimerResult`](API-Reference-parrot_tools.odoo.models.helpdesk_envelopes).
 
 ## Alias `TicketTransitionResult`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.TicketTransitionResult`](ref:parrot_tools.odoo.models.helpdesk_envelopes).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.TicketTransitionResult`](API-Reference-parrot_tools.odoo.models.helpdesk_envelopes).
 
 ## Alias `UpdateSlaPolicyInput`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.UpdateSlaPolicyInput`](ref:parrot_tools.odoo.models.helpdesk_inputs).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.UpdateSlaPolicyInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
 
 ## Alias `UpdateTicketInput`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.UpdateTicketInput`](ref:parrot_tools.odoo.models.helpdesk_inputs).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.UpdateTicketInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
 
 ## Alias `WizardResult`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.WizardResult`](ref:parrot_tools.odoo.models.helpdesk_envelopes).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.WizardResult`](API-Reference-parrot_tools.odoo.models.helpdesk_envelopes).
 
 ## Alias `extra_fields_to_dict`
 
-Re-exported from [`parrot_tools.odoo.helpdesk_normalize.extra_fields_to_dict`](ref:parrot_tools.odoo.helpdesk_normalize).
+Re-exported from [`parrot_tools.odoo.helpdesk_normalize.extra_fields_to_dict`](API-Reference-parrot_tools.odoo.helpdesk_normalize).
 
 ## Alias `normalize_stats_groups`
 
-Re-exported from [`parrot_tools.odoo.helpdesk_normalize.normalize_stats_groups`](ref:parrot_tools.odoo.helpdesk_normalize).
+Re-exported from [`parrot_tools.odoo.helpdesk_normalize.normalize_stats_groups`](API-Reference-parrot_tools.odoo.helpdesk_normalize).
 
 ## Alias `normalize_ticket`
 
-Re-exported from [`parrot_tools.odoo.helpdesk_normalize.normalize_ticket`](ref:parrot_tools.odoo.helpdesk_normalize).
+Re-exported from [`parrot_tools.odoo.helpdesk_normalize.normalize_ticket`](API-Reference-parrot_tools.odoo.helpdesk_normalize).

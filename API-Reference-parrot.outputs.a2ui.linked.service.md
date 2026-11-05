@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.linked.service
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/outputs/a2ui/linked/service.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/linked/service.py)
 
 LinkedSurfaceService — the ONE persistence/refresh entry point for linked surfaces (FEAT-598 S1/S2/S11).
 
@@ -12,23 +12,23 @@ exposing linked surfaces must ship navigator-auth.
 
 ## Alias `AuthorizationRequired`
 
-Re-exported from [`parrot.auth.exceptions.AuthorizationRequired`](ref:parrot.auth.exceptions).
+Re-exported from [`parrot.auth.exceptions.AuthorizationRequired`](API-Reference-parrot.auth.exceptions).
 
 ## Alias `CreateSurface`
 
-Re-exported from [`parrot.outputs.a2ui.models.CreateSurface`](ref:parrot.outputs.a2ui.models).
+Re-exported from [`parrot.outputs.a2ui.models.CreateSurface`](API-Reference-parrot.outputs.a2ui.models).
 
 ## Alias `DerivedDataSource`
 
-Re-exported from [`parrot.outputs.a2ui.linked.models.DerivedDataSource`](ref:parrot.outputs.a2ui.linked.models).
+Re-exported from [`parrot.outputs.a2ui.linked.models.DerivedDataSource`](API-Reference-parrot.outputs.a2ui.linked.models).
 
 ## Alias `ExecutionOutcome`
 
-Re-exported from [`parrot.outputs.a2ui.linked.executor.ExecutionOutcome`](ref:parrot.outputs.a2ui.linked.executor).
+Re-exported from [`parrot.outputs.a2ui.linked.executor.ExecutionOutcome`](API-Reference-parrot.outputs.a2ui.linked.executor).
 
 ## Alias `LinkedDataSource`
 
-Re-exported from [`parrot.outputs.a2ui.linked.models.LinkedDataSource`](ref:parrot.outputs.a2ui.linked.models).
+Re-exported from [`parrot.outputs.a2ui.linked.models.LinkedDataSource`](API-Reference-parrot.outputs.a2ui.linked.models).
 
 ## Class `LinkedGuardRequired`
 
@@ -36,11 +36,11 @@ A linked envelope reached persistence/refresh with no data-plane guard configure
 
 ## Alias `LinkedSource`
 
-Re-exported from [`parrot.outputs.a2ui.linked.models.LinkedSource`](ref:parrot.outputs.a2ui.linked.models).
+Re-exported from [`parrot.outputs.a2ui.linked.models.LinkedSource`](API-Reference-parrot.outputs.a2ui.linked.models).
 
 ## Alias `LinkedSources`
 
-Re-exported from [`parrot.outputs.a2ui.linked.models.LinkedSources`](ref:parrot.outputs.a2ui.linked.models).
+Re-exported from [`parrot.outputs.a2ui.linked.models.LinkedSources`](API-Reference-parrot.outputs.a2ui.linked.models).
 
 ## Class `LinkedSurfaceService`
 
@@ -120,7 +120,7 @@ Raises:
 
 ## Alias `PermissionContext`
 
-Re-exported from [`parrot.auth.permission.PermissionContext`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.PermissionContext`](API-Reference-parrot.auth.permission).
 
 ## Class `RefreshOutcome`
 
@@ -163,4 +163,4 @@ Fields:
 
 ## Alias `has_data_sources`
 
-Re-exported from [`parrot.outputs.a2ui.linked.has_data_sources`](ref:parrot.outputs.a2ui.linked).
+Re-exported from [`parrot.outputs.a2ui.linked.has_data_sources`](API-Reference-parrot.outputs.a2ui.linked).

@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.snippets.git_loader
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/snippets/git_loader.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/snippets/git_loader.py)
 
 Git-backed snippet loader (FEAT-459 / M4).
 
@@ -24,15 +24,15 @@ matching hash is, by construction, approved (spec §2 point 2).
 
 ## Alias `CapabilityManifest`
 
-Re-exported from [`parrot_formdesigner.core.snippets.CapabilityManifest`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.CapabilityManifest`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Alias `CapabilityTier`
 
-Re-exported from [`parrot_formdesigner.core.snippets.CapabilityTier`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.CapabilityTier`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Alias `ContextProjectorFn`
 
-Re-exported from [`parrot_formdesigner.services.snippets.base.ContextProjectorFn`](ref:parrot_formdesigner.services.snippets.base).
+Re-exported from [`parrot_formdesigner.services.snippets.base.ContextProjectorFn`](API-Reference-parrot_formdesigner.services.snippets.base).
 
 ## Class `GitSnippetLoader`
 
@@ -100,30 +100,30 @@ duplicate (tenant, handler_ref).
 
 ## Alias `SandboxExecutorFn`
 
-Re-exported from [`parrot_formdesigner.services.snippets.base.SandboxExecutorFn`](ref:parrot_formdesigner.services.snippets.base).
+Re-exported from [`parrot_formdesigner.services.snippets.base.SandboxExecutorFn`](API-Reference-parrot_formdesigner.services.snippets.base).
 
 ## Alias `SnippetBundle`
 
-Re-exported from [`parrot_formdesigner.core.snippets.SnippetBundle`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.SnippetBundle`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Alias `SnippetIntegrityError`
 
-Re-exported from [`parrot_formdesigner.core.snippets.SnippetIntegrityError`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.SnippetIntegrityError`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Alias `SnippetSource`
 
-Re-exported from [`parrot_formdesigner.core.snippets.SnippetSource`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.SnippetSource`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Alias `SnippetStatus`
 
-Re-exported from [`parrot_formdesigner.core.snippets.SnippetStatus`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.SnippetStatus`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Alias `SnippetTierUnavailableError`
 
-Re-exported from [`parrot_formdesigner.core.snippets.SnippetTierUnavailableError`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.SnippetTierUnavailableError`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Attribute `logger`
 
 ## Alias `register_resolver`
 
-Re-exported from [`parrot_formdesigner.services.snippets.base.register_resolver`](ref:parrot_formdesigner.services.snippets.base).
+Re-exported from [`parrot_formdesigner.services.snippets.base.register_resolver`](API-Reference-parrot_formdesigner.services.snippets.base).

@@ -1,6 +1,6 @@
 # parrot.bots.flows.core.storage.backends.documentdb
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/flows/core/storage/backends/documentdb.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/flows/core/storage/backends/documentdb.py)
 
 DocumentDbResultStorage — default backend wrapping DocumentDb (FEAT-147).
 
@@ -9,7 +9,7 @@ Preserves today's behaviour exactly: each ``save()`` opens a fresh
 
 ## Alias `DocumentDb`
 
-Re-exported from [`parrot.interfaces.documentdb.DocumentDb`](ref:parrot.interfaces.documentdb).
+Re-exported from [`parrot.interfaces.documentdb.DocumentDb`](API-Reference-parrot.interfaces.documentdb).
 
 ## Class `DocumentDbResultStorage`
 
@@ -124,4 +124,4 @@ Returns: `int` — The number of matching documents, or ``0`` on error.
 
 ## Alias `ResultStorage`
 
-Re-exported from [`parrot.bots.flows.core.storage.backends.base.ResultStorage`](ref:parrot.bots.flows.core.storage.backends.base).
+Re-exported from [`parrot.bots.flows.core.storage.backends.base.ResultStorage`](API-Reference-parrot.bots.flows.core.storage.backends.base).

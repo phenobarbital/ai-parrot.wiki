@@ -1,6 +1,6 @@
 # parrot.bots.database.toolkits.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/database/toolkits/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/database/toolkits/base.py)
 
 DatabaseToolkit — abstract base for all database toolkits.
 
@@ -10,11 +10,11 @@ execute queries, cache integration.
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](ref:parrot.tools.toolkit).
+Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.tools.toolkit).
 
 ## Alias `CachePartition`
 
-Re-exported from [`parrot.bots.database.cache.CachePartition`](ref:parrot.bots.database.cache).
+Re-exported from [`parrot.bots.database.cache.CachePartition`](API-Reference-parrot.bots.database.cache).
 
 ## Class `DatabaseToolkit`
 
@@ -137,12 +137,12 @@ Fields:
 
 ## Alias `QueryExecutionResponse`
 
-Re-exported from [`parrot.bots.database.models.QueryExecutionResponse`](ref:parrot.bots.database.models).
+Re-exported from [`parrot.bots.database.models.QueryExecutionResponse`](API-Reference-parrot.bots.database.models).
 
 ## Alias `QueryRetryConfig`
 
-Re-exported from [`parrot.bots.database.retries.QueryRetryConfig`](ref:parrot.bots.database.retries).
+Re-exported from [`parrot.bots.database.retries.QueryRetryConfig`](API-Reference-parrot.bots.database.retries).
 
 ## Alias `TableMetadata`
 
-Re-exported from [`parrot.bots.database.models.TableMetadata`](ref:parrot.bots.database.models).
+Re-exported from [`parrot.bots.database.models.TableMetadata`](API-Reference-parrot.bots.database.models).

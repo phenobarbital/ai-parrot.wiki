@@ -1,6 +1,6 @@
 # parrot_tools.aws.eks
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/aws/eks.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/aws/eks.py)
 
 AWS EKS Toolkit for AI-Parrot.
 
@@ -8,7 +8,7 @@ Provides inspection of EKS Kubernetes clusters, nodegroups, and pods.
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot_tools.toolkit.AbstractToolkit`](ref:parrot_tools.toolkit).
+Re-exported from `parrot_tools.toolkit.AbstractToolkit`.
 
 ## Class `DescribeClusterInput`
 
@@ -183,4 +183,4 @@ Fields:
 
 ## Alias `tool_schema`
 
-Re-exported from [`parrot_tools.decorators.tool_schema`](ref:parrot_tools.decorators).
+Re-exported from `parrot_tools.decorators.tool_schema`.

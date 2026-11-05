@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.fidelity
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/fidelity.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/fidelity.py)
 
 File-fidelity gate for coder branches (spec G7/AC-7, design research S5).
 
@@ -30,7 +30,7 @@ Type: `float`
 
 ## Alias `SPAWN_FAILED_RC`
 
-Re-exported from [`parrot.flows.dev_loop.procs.SPAWN_FAILED_RC`](ref:parrot.flows.dev_loop.procs).
+Re-exported from [`parrot.flows.dev_loop.procs.SPAWN_FAILED_RC`](API-Reference-parrot.flows.dev_loop.procs).
 
 ## Function `check_banned_imports`
 
@@ -99,4 +99,4 @@ Returns: `List[str]`
 
 ## Alias `run_bounded`
 
-Re-exported from [`parrot.flows.dev_loop.procs.run_bounded`](ref:parrot.flows.dev_loop.procs).
+Re-exported from [`parrot.flows.dev_loop.procs.run_bounded`](API-Reference-parrot.flows.dev_loop.procs).

@@ -1,6 +1,6 @@
 # parrot_tools.scraping.extraction_plan_generator
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/scraping/extraction_plan_generator.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/scraping/extraction_plan_generator.py)
 
 ExtractionPlanGenerator — LLM-based ExtractionPlan generation.
 
@@ -11,7 +11,7 @@ structure.
 
 ## Alias `ExtractionPlan`
 
-Re-exported from [`parrot_tools.scraping.extraction_models.ExtractionPlan`](ref:parrot_tools.scraping.extraction_models).
+Re-exported from [`parrot_tools.scraping.extraction_models.ExtractionPlan`](API-Reference-parrot_tools.scraping.extraction_models).
 
 ## Class `ExtractionPlanGenerator`
 

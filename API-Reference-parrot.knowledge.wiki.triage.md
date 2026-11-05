@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.triage
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/triage.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/triage.py)
 
 Ingest triage cascade + novelty scorer for supervised wiki ingestion (FEAT-402).
 
@@ -36,11 +36,11 @@ Design notes:
 
 ## Alias `Charter`
 
-Re-exported from [`parrot.knowledge.wiki.charter.Charter`](ref:parrot.knowledge.wiki.charter).
+Re-exported from [`parrot.knowledge.wiki.charter.Charter`](API-Reference-parrot.knowledge.wiki.charter).
 
 ## Alias `Claim`
 
-Re-exported from [`parrot.knowledge.wiki.review.Claim`](ref:parrot.knowledge.wiki.review).
+Re-exported from [`parrot.knowledge.wiki.review.Claim`](API-Reference-parrot.knowledge.wiki.review).
 
 ## Attribute `DEFAULT_MAX_CLAIMS_FOR_NOVELTY`
 
@@ -48,11 +48,11 @@ Re-exported from [`parrot.knowledge.wiki.review.Claim`](ref:parrot.knowledge.wik
 
 ## Alias `DimensionScores`
 
-Re-exported from [`parrot.knowledge.wiki.review.DimensionScores`](ref:parrot.knowledge.wiki.review).
+Re-exported from [`parrot.knowledge.wiki.review.DimensionScores`](API-Reference-parrot.knowledge.wiki.review).
 
 ## Alias `GroundingEvaluator`
 
-Re-exported from [`parrot.knowledge.graphindex.grounding.GroundingEvaluator`](ref:parrot.knowledge.graphindex.grounding).
+Re-exported from [`parrot.knowledge.graphindex.grounding.GroundingEvaluator`](API-Reference-parrot.knowledge.graphindex.grounding).
 
 ## Class `IngestTriageRouter`
 
@@ -96,11 +96,11 @@ Returns: `ManifestDocEntry` — class:`ManifestDocEntry` with ``decision=None`` 
 
 ## Alias `LLMCaller`
 
-Re-exported from [`parrot.knowledge.graphindex.protocols.LLMCaller`](ref:parrot.knowledge.graphindex.protocols).
+Re-exported from [`parrot.knowledge.graphindex.protocols.LLMCaller`](API-Reference-parrot.knowledge.graphindex.protocols).
 
 ## Alias `ManifestDocEntry`
 
-Re-exported from [`parrot.knowledge.wiki.review.ManifestDocEntry`](ref:parrot.knowledge.wiki.review).
+Re-exported from [`parrot.knowledge.wiki.review.ManifestDocEntry`](API-Reference-parrot.knowledge.wiki.review).
 
 ## Class `NoveltyScorer`
 
@@ -142,14 +142,14 @@ Returns: `tuple[float, str]` — A ``(novelty, backend)`` tuple, where ``backend
 
 ## Alias `SourceCollectionManager`
 
-Re-exported from [`parrot.knowledge.wiki.sources.SourceCollectionManager`](ref:parrot.knowledge.wiki.sources).
+Re-exported from [`parrot.knowledge.wiki.sources.SourceCollectionManager`](API-Reference-parrot.knowledge.wiki.sources).
 
 ## Alias `TriageOutput`
 
-Re-exported from [`parrot.knowledge.wiki.review.TriageOutput`](ref:parrot.knowledge.wiki.review).
+Re-exported from [`parrot.knowledge.wiki.review.TriageOutput`](API-Reference-parrot.knowledge.wiki.review).
 
 ## Alias `WikiCombinedSearch`
 
-Re-exported from [`parrot.knowledge.wiki.search.WikiCombinedSearch`](ref:parrot.knowledge.wiki.search).
+Re-exported from [`parrot.knowledge.wiki.search.WikiCombinedSearch`](API-Reference-parrot.knowledge.wiki.search).
 
 ## Attribute `logger`

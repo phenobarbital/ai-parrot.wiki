@@ -1,16 +1,16 @@
 # parrot.integrations.msteams.tools.formdesigner
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/tools/formdesigner.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msteams/tools/formdesigner.py)
 
 FormDesigner toolkit (FEAT-734 M6): list and resolve forms; the channel sends the card.
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](ref:parrot.tools.toolkit).
+Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.tools.toolkit).
 
 ## Alias `FormDesignerError`
 
-Re-exported from [`parrot.integrations.msteams.formdesigner_client.FormDesignerError`](ref:parrot.integrations.msteams.formdesigner_client).
+Re-exported from [`parrot.integrations.msteams.formdesigner_client.FormDesignerError`](API-Reference-parrot.integrations.msteams.formdesigner_client).
 
 ## Class `FormDesignerToolkit`
 
@@ -54,8 +54,8 @@ Returns: `dict[str, Any]`
 
 ## Alias `FormReader`
 
-Re-exported from [`parrot.integrations.msteams.formdesigner_client.FormReader`](ref:parrot.integrations.msteams.formdesigner_client).
+Re-exported from [`parrot.integrations.msteams.formdesigner_client.FormReader`](API-Reference-parrot.integrations.msteams.formdesigner_client).
 
 ## Alias `parse_form_ref`
 
-Re-exported from [`parrot.integrations.msteams.formdesigner_client.parse_form_ref`](ref:parrot.integrations.msteams.formdesigner_client).
+Re-exported from [`parrot.integrations.msteams.formdesigner_client.parse_form_ref`](API-Reference-parrot.integrations.msteams.formdesigner_client).

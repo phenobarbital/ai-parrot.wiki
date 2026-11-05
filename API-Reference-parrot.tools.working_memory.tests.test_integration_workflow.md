@@ -1,6 +1,6 @@
 # parrot.tools.working_memory.tests.test_integration_workflow
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/working_memory/tests/test_integration_workflow.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/working_memory/tests/test_integration_workflow.py)
 
 Integration tests for WorkingMemoryToolkit FEAT-074 changes.
 
@@ -9,15 +9,15 @@ the full AnswerMemory bridge roundtrip, and backward compatibility.
 
 ## Alias `AnswerMemory`
 
-Re-exported from [`parrot.memory.AnswerMemory`](ref:parrot.memory).
+Re-exported from [`parrot.memory.AnswerMemory`](API-Reference-parrot.memory).
 
 ## Alias `EntryType`
 
-Re-exported from [`parrot.tools.working_memory.EntryType`](ref:parrot.tools.working_memory).
+Re-exported from [`parrot.tools.working_memory.EntryType`](API-Reference-parrot.tools.working_memory).
 
 ## Alias `GenericEntry`
 
-Re-exported from [`parrot.tools.working_memory.GenericEntry`](ref:parrot.tools.working_memory).
+Re-exported from [`parrot.tools.working_memory.GenericEntry`](API-Reference-parrot.tools.working_memory).
 
 ## Class `TestAnswerMemoryRoundtrip`
 
@@ -65,6 +65,6 @@ Store DataFrame + generic entries together, list, retrieve, drop.
 
 ## Alias `WorkingMemoryToolkit`
 
-Re-exported from [`parrot.tools.working_memory.WorkingMemoryToolkit`](ref:parrot.tools.working_memory).
+Re-exported from [`parrot.tools.working_memory.WorkingMemoryToolkit`](API-Reference-parrot.tools.working_memory).
 
 ## Attribute `pytestmark`

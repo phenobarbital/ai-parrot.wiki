@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.remote_response_resolver
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/remote_response_resolver.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/remote_response_resolver.py)
 
 RemoteResponseResolver service for REMOTE_RESPONSE field type.
 
@@ -13,7 +13,7 @@ idempotency when repeated calls are a concern.
 
 ## Alias `AuthContext`
 
-Re-exported from [`parrot_formdesigner.services.auth_context.AuthContext`](ref:parrot_formdesigner.services.auth_context).
+Re-exported from [`parrot_formdesigner.services.auth_context.AuthContext`](API-Reference-parrot_formdesigner.services.auth_context).
 
 ## Class `RemoteResponseResolver`
 

@@ -1,10 +1,10 @@
 # parrot_loaders.youtube
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-loaders/src/parrot_loaders/youtube.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-loaders/src/parrot_loaders/youtube.py)
 
 ## Alias `VideoLoader`
 
-Re-exported from [`parrot_loaders.video.VideoLoader`](ref:parrot_loaders.video).
+Re-exported from [`parrot_loaders.video.VideoLoader`](API-Reference-parrot_loaders.video).
 
 ## Class `YoutubeLoader`
 

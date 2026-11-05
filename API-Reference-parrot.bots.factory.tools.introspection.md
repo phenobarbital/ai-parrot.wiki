@@ -1,6 +1,6 @@
 # parrot.bots.factory.tools.introspection
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/factory/tools/introspection.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/factory/tools/introspection.py)
 
 Introspection helpers — the catalog the builders show to their LLM.
 
@@ -9,11 +9,11 @@ Every helper has a plain async function (callable from builder code) and a
 
 ## Alias `ToolkitRegistry`
 
-Re-exported from [`parrot.tools.registry.ToolkitRegistry`](ref:parrot.tools.registry).
+Re-exported from [`parrot.tools.registry.ToolkitRegistry`](API-Reference-parrot.tools.registry).
 
 ## Alias `agent_registry`
 
-Re-exported from [`parrot.registry.agent_registry`](ref:parrot.registry).
+Re-exported from [`parrot.registry.agent_registry`](API-Reference-parrot.registry).
 
 ## Function `list_available_toolkits`
 
@@ -74,4 +74,4 @@ Returns: `Optional[Dict[str, Any]]`
 
 ## Alias `tool`
 
-Re-exported from [`parrot.tools.decorators.tool`](ref:parrot.tools.decorators).
+Re-exported from [`parrot.tools.decorators.tool`](API-Reference-parrot.tools.decorators).

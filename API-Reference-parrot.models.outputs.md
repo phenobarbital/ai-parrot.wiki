@@ -1,6 +1,6 @@
 # parrot.models.outputs
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/models/outputs.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/models/outputs.py)
 
 ## Class `BoundingBox`
 
@@ -123,7 +123,7 @@ Fields:
 
 ## Alias `OutputFormat`
 
-Re-exported from [`parrot.models.basic.OutputFormat`](ref:parrot.models.basic).
+Re-exported from [`parrot.models.basic.OutputFormat`](API-Reference-parrot.models.basic).
 
 ## Class `OutputMode`
 

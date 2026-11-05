@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.models.llm
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/models/llm.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/models/llm.py)
 
 Local OpenAI-compatible coding-agent dispatch profile (FEAT-129).
 

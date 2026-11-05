@@ -1,20 +1,20 @@
 # parrot_tools.security.cve.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/security/cve/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/security/cve/toolkit.py)
 
 CVE lookup, package advisory search and advisory download — OSV + NVD 2.0 + EPSS (FEAT-778 M12).
 
 ## Alias `AffectedPackage`
 
-Re-exported from [`parrot_tools.security.cve.models.AffectedPackage`](ref:parrot_tools.security.cve.models).
+Re-exported from [`parrot_tools.security.cve.models.AffectedPackage`](API-Reference-parrot_tools.security.cve.models).
 
 ## Alias `CVENotFoundError`
 
-Re-exported from [`parrot_tools.security.cve.models.CVENotFoundError`](ref:parrot_tools.security.cve.models).
+Re-exported from [`parrot_tools.security.cve.models.CVENotFoundError`](API-Reference-parrot_tools.security.cve.models).
 
 ## Alias `CVERecord`
 
-Re-exported from [`parrot_tools.security.cve.models.CVERecord`](ref:parrot_tools.security.cve.models).
+Re-exported from [`parrot_tools.security.cve.models.CVERecord`](API-Reference-parrot_tools.security.cve.models).
 
 ## Class `CVEResponseError`
 
@@ -25,7 +25,7 @@ degrade on ``ValueError``, treat a bad body like any other provider failure.
 
 ## Alias `CVESearchResult`
 
-Re-exported from [`parrot_tools.security.cve.models.CVESearchResult`](ref:parrot_tools.security.cve.models).
+Re-exported from [`parrot_tools.security.cve.models.CVESearchResult`](API-Reference-parrot_tools.security.cve.models).
 
 ## Class `CVEToolkit`
 
@@ -90,19 +90,19 @@ Returns: `dict[str, Any]`
 
 ## Alias `CVEToolkitError`
 
-Re-exported from [`parrot_tools.security.cve.models.CVEToolkitError`](ref:parrot_tools.security.cve.models).
+Re-exported from [`parrot_tools.security.cve.models.CVEToolkitError`](API-Reference-parrot_tools.security.cve.models).
 
 ## Alias `CVE_ID_RE`
 
-Re-exported from [`parrot_tools.security.cve.models.CVE_ID_RE`](ref:parrot_tools.security.cve.models).
+Re-exported from [`parrot_tools.security.cve.models.CVE_ID_RE`](API-Reference-parrot_tools.security.cve.models).
 
 ## Alias `CVSS`
 
-Re-exported from [`parrot_tools.security.cve.models.CVSS`](ref:parrot_tools.security.cve.models).
+Re-exported from [`parrot_tools.security.cve.models.CVSS`](API-Reference-parrot_tools.security.cve.models).
 
 ## Alias `DownloadReceipt`
 
-Re-exported from [`parrot_tools.security.cve.models.DownloadReceipt`](ref:parrot_tools.security.cve.models).
+Re-exported from [`parrot_tools.security.cve.models.DownloadReceipt`](API-Reference-parrot_tools.security.cve.models).
 
 ## Attribute `EPSS_URL`
 
@@ -118,7 +118,7 @@ Type: `Final[str]`
 
 ## Alias `OSV_ECOSYSTEMS`
 
-Re-exported from [`parrot_tools.security.cve.models.OSV_ECOSYSTEMS`](ref:parrot_tools.security.cve.models).
+Re-exported from [`parrot_tools.security.cve.models.OSV_ECOSYSTEMS`](API-Reference-parrot_tools.security.cve.models).
 
 ## Attribute `OSV_QUERY_URL`
 
@@ -130,12 +130,12 @@ Type: `Final[str]`
 
 ## Alias `cvss3_base_score`
 
-Re-exported from [`parrot_tools.security.cve.models.cvss3_base_score`](ref:parrot_tools.security.cve.models).
+Re-exported from [`parrot_tools.security.cve.models.cvss3_base_score`](API-Reference-parrot_tools.security.cve.models).
 
 ## Alias `severity_from_score`
 
-Re-exported from [`parrot_tools.security.cve.models.severity_from_score`](ref:parrot_tools.security.cve.models).
+Re-exported from [`parrot_tools.security.cve.models.severity_from_score`](API-Reference-parrot_tools.security.cve.models).
 
 ## Alias `validate_cve_id`
 
-Re-exported from [`parrot_tools.security.cve.models.validate_cve_id`](ref:parrot_tools.security.cve.models).
+Re-exported from [`parrot_tools.security.cve.models.validate_cve_id`](API-Reference-parrot_tools.security.cve.models).

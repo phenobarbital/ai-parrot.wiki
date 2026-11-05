@@ -1,6 +1,6 @@
 # parrot.e2e.pytest_plugin
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/e2e/pytest_plugin.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/e2e/pytest_plugin.py)
 
 Pytest bridge that captures exact node and phase evidence (FEAT-581, M5).
 

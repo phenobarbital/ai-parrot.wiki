@@ -1,6 +1,6 @@
 # parrot.handlers.datasets
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/datasets.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/datasets.py)
 
 HTTP handler for managing user's DatasetManager.
 
@@ -14,23 +14,23 @@ Provides REST endpoints for dataset operations:
 
 ## Alias `DatasetAction`
 
-Re-exported from [`parrot.models.datasets.DatasetAction`](ref:parrot.models.datasets).
+Re-exported from [`parrot.models.datasets.DatasetAction`](API-Reference-parrot.models.datasets).
 
 ## Alias `DatasetDeleteResponse`
 
-Re-exported from [`parrot.models.datasets.DatasetDeleteResponse`](ref:parrot.models.datasets).
+Re-exported from [`parrot.models.datasets.DatasetDeleteResponse`](API-Reference-parrot.models.datasets).
 
 ## Alias `DatasetEntry`
 
-Re-exported from [`parrot.tools.dataset_manager.DatasetEntry`](ref:parrot.tools.dataset_manager).
+Re-exported from [`parrot.tools.dataset_manager.DatasetEntry`](API-Reference-parrot.tools.dataset_manager).
 
 ## Alias `DatasetListResponse`
 
-Re-exported from [`parrot.models.datasets.DatasetListResponse`](ref:parrot.models.datasets).
+Re-exported from [`parrot.models.datasets.DatasetListResponse`](API-Reference-parrot.models.datasets).
 
 ## Alias `DatasetManager`
 
-Re-exported from [`parrot.tools.dataset_manager.DatasetManager`](ref:parrot.tools.dataset_manager).
+Re-exported from [`parrot.tools.dataset_manager.DatasetManager`](API-Reference-parrot.tools.dataset_manager).
 
 ## Class `DatasetManagerHandler`
 
@@ -92,22 +92,22 @@ Returns: `web.Response`
 
 ## Alias `DatasetPatchRequest`
 
-Re-exported from [`parrot.models.datasets.DatasetPatchRequest`](ref:parrot.models.datasets).
+Re-exported from [`parrot.models.datasets.DatasetPatchRequest`](API-Reference-parrot.models.datasets).
 
 ## Alias `DatasetQueryRequest`
 
-Re-exported from [`parrot.models.datasets.DatasetQueryRequest`](ref:parrot.models.datasets).
+Re-exported from [`parrot.models.datasets.DatasetQueryRequest`](API-Reference-parrot.models.datasets).
 
 ## Alias `DatasetUploadResponse`
 
-Re-exported from [`parrot.models.datasets.DatasetUploadResponse`](ref:parrot.models.datasets).
+Re-exported from [`parrot.models.datasets.DatasetUploadResponse`](API-Reference-parrot.models.datasets).
 
 ## Attribute `MAX_FILE_SIZE`
 
 ## Alias `UserObjectsHandler`
 
-Re-exported from [`parrot.handlers.user_objects.UserObjectsHandler`](ref:parrot.handlers.user_objects).
+Re-exported from [`parrot.handlers.user_objects.UserObjectsHandler`](API-Reference-parrot.handlers.user_objects).
 
 ## Alias `request_scoped_copy`
 
-Re-exported from [`parrot.tools.dataset_manager.sources.request_scoped_copy`](ref:parrot.tools.dataset_manager.sources).
+Re-exported from [`parrot.tools.dataset_manager.sources.request_scoped_copy`](API-Reference-parrot.tools.dataset_manager.sources).

@@ -1,6 +1,6 @@
 # parrot.bots.studio.tools.introspection
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/studio/tools/introspection.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/studio/tools/introspection.py)
 
 Read-only introspection tools (no confirmation).
 
@@ -30,4 +30,4 @@ Returns: `list`
 
 ## Alias `tool`
 
-Re-exported from [`parrot.tools.tool`](ref:parrot.tools).
+Re-exported from [`parrot.tools.tool`](API-Reference-parrot.tools).

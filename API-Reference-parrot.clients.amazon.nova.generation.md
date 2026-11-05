@@ -1,6 +1,6 @@
 # parrot.clients.amazon.nova.generation
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/nova/generation.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/nova/generation.py)
 
 NovaGeneration — Nova Canvas image + Nova Reel video generation (FEAT-315).
 
@@ -26,23 +26,23 @@ design.
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.responses.AIMessage`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AIMessage`](API-Reference-parrot.models.responses).
 
 ## Alias `AIMessageFactory`
 
-Re-exported from [`parrot.models.responses.AIMessageFactory`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AIMessageFactory`](API-Reference-parrot.models.responses).
 
 ## Alias `AWS_CREDENTIALS`
 
-Re-exported from [`parrot.conf.AWS_CREDENTIALS`](ref:parrot.conf).
+Re-exported from [`parrot.conf.AWS_CREDENTIALS`](API-Reference-parrot.conf).
 
 ## Alias `CompletionUsage`
 
-Re-exported from [`parrot.models.basic.CompletionUsage`](ref:parrot.models.basic).
+Re-exported from [`parrot.models.basic.CompletionUsage`](API-Reference-parrot.models.basic).
 
 ## Alias `InvokeError`
 
-Re-exported from [`parrot.exceptions.InvokeError`](ref:parrot.exceptions).
+Re-exported from [`parrot.exceptions.InvokeError`](API-Reference-parrot.exceptions).
 
 ## Class `NovaGeneration`
 
@@ -110,4 +110,4 @@ does not complete within *timeout*.
 
 ## Alias `translate_bedrock_model`
 
-Re-exported from [`parrot.clients.amazon.models.translate`](ref:parrot.clients.amazon.models).
+Re-exported from [`parrot.clients.amazon.models.translate`](API-Reference-parrot.clients.amazon.models).

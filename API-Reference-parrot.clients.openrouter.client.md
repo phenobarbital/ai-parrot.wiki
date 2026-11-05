@@ -1,6 +1,6 @@
 # parrot.clients.openrouter.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-openrouter/src/parrot/clients/openrouter/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-openrouter/src/parrot/clients/openrouter/client.py)
 
 OpenRouter client for AI-Parrot.
 
@@ -9,7 +9,7 @@ API gateway, providing access to 200+ LLM models via a single endpoint.
 
 ## Alias `OpenAIBaseClient`
 
-Re-exported from [`parrot.clients.openai_base.OpenAIBaseClient`](ref:parrot.clients.openai_base).
+Re-exported from [`parrot.clients.openai_base.OpenAIBaseClient`](API-Reference-parrot.clients.openai_base).
 
 ## Class `OpenRouterClient`
 
@@ -83,14 +83,14 @@ Raises:
 
 ## Alias `OpenRouterModel`
 
-Re-exported from [`parrot.clients.openrouter.models.OpenRouterModel`](ref:parrot.clients.openrouter.models).
+Re-exported from [`parrot.clients.openrouter.models.OpenRouterModel`](API-Reference-parrot.clients.openrouter.models).
 
 ## Alias `OpenRouterUsage`
 
-Re-exported from [`parrot.clients.openrouter.models.OpenRouterUsage`](ref:parrot.clients.openrouter.models).
+Re-exported from [`parrot.clients.openrouter.models.OpenRouterUsage`](API-Reference-parrot.clients.openrouter.models).
 
 ## Alias `ProviderPreferences`
 
-Re-exported from [`parrot.clients.openrouter.models.ProviderPreferences`](ref:parrot.clients.openrouter.models).
+Re-exported from [`parrot.clients.openrouter.models.ProviderPreferences`](API-Reference-parrot.clients.openrouter.models).
 
 ## Attribute `logger`

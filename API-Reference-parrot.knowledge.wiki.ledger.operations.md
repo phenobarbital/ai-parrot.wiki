@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.ledger.operations
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/operations.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/operations.py)
 
 Framework-free ledger operations (FEAT-540 M3).
 
@@ -12,15 +12,15 @@ would have rejected.
 
 ## Alias `IssueKind`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueKind`](ref:parrot.knowledge.wiki.ledger.events).
+Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueKind`](API-Reference-parrot.knowledge.wiki.ledger.events).
 
 ## Alias `IssueSeverity`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueSeverity`](ref:parrot.knowledge.wiki.ledger.events).
+Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueSeverity`](API-Reference-parrot.knowledge.wiki.ledger.events).
 
 ## Alias `IssueStatus`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueStatus`](ref:parrot.knowledge.wiki.ledger.events).
+Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueStatus`](API-Reference-parrot.knowledge.wiki.ledger.events).
 
 ## Class `LedgerClaimInput`
 
@@ -88,7 +88,7 @@ Fields:
 
 ## Alias `LedgerService`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.service.LedgerService`](ref:parrot.knowledge.wiki.ledger.service).
+Re-exported from [`parrot.knowledge.wiki.ledger.service.LedgerService`](API-Reference-parrot.knowledge.wiki.ledger.service).
 
 ## Class `LedgerShowInput`
 
@@ -103,11 +103,11 @@ Fields:
 
 ## Alias `OperationResult`
 
-Re-exported from [`parrot.knowledge.wiki.operations.OperationResult`](ref:parrot.knowledge.wiki.operations).
+Re-exported from [`parrot.knowledge.wiki.operations.OperationResult`](API-Reference-parrot.knowledge.wiki.operations).
 
 ## Alias `current_actor`
 
-Re-exported from [`parrot.knowledge.wiki.actor.current_actor`](ref:parrot.knowledge.wiki.actor).
+Re-exported from [`parrot.knowledge.wiki.actor.current_actor`](API-Reference-parrot.knowledge.wiki.actor).
 
 ## Attribute `logger`
 
@@ -211,4 +211,4 @@ Returns: `OperationResult`
 
 ## Alias `scoped_actor`
 
-Re-exported from [`parrot.knowledge.wiki.actor.scoped_actor`](ref:parrot.knowledge.wiki.actor).
+Re-exported from [`parrot.knowledge.wiki.actor.scoped_actor`](API-Reference-parrot.knowledge.wiki.actor).

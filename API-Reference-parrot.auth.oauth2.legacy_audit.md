@@ -1,20 +1,20 @@
 # parrot.auth.oauth2.legacy_audit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/auth/oauth2/legacy_audit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/oauth2/legacy_audit.py)
 
 Read-only audit of legacy channel-scoped OAuth2 keys (FEAT-773 M10, U3 cutover metric).
 
 ## Alias `OAUTH2_LEGACY_KEYS_UNTIL`
 
-Re-exported from [`parrot.conf.OAUTH2_LEGACY_KEYS_UNTIL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.OAUTH2_LEGACY_KEYS_UNTIL`](API-Reference-parrot.conf).
 
 ## Alias `OAUTH2_REDIS_URL`
 
-Re-exported from [`parrot.conf.OAUTH2_REDIS_URL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.OAUTH2_REDIS_URL`](API-Reference-parrot.conf).
 
 ## Alias `PrincipalResolver`
 
-Re-exported from [`parrot.auth.principal.PrincipalResolver`](ref:parrot.auth.principal).
+Re-exported from [`parrot.auth.principal.PrincipalResolver`](API-Reference-parrot.auth.principal).
 
 ## Function `audit_legacy_keys`
 
@@ -36,7 +36,7 @@ Returns: `Dict[str, Dict[str, Dict[str, int]]]`
 
 ## Alias `get_principal_resolver`
 
-Re-exported from [`parrot.auth.principal.get_principal_resolver`](ref:parrot.auth.principal).
+Re-exported from [`parrot.auth.principal.get_principal_resolver`](API-Reference-parrot.auth.principal).
 
 ## Attribute `logger`
 

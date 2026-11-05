@@ -1,11 +1,11 @@
 # parrot.clients.zai
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-zai/src/parrot/clients/zai/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-zai/src/parrot/clients/zai/__init__.py)
 
 ## Alias `ZaiClient`
 
-Re-exported from [`parrot.clients.zai.client.ZaiClient`](ref:parrot.clients.zai.client).
+Re-exported from [`parrot.clients.zai.client.ZaiClient`](API-Reference-parrot.clients.zai.client).
 
 ## Alias `ZaiModel`
 
-Re-exported from [`parrot.clients.zai.models.ZaiModel`](ref:parrot.clients.zai.models).
+Re-exported from [`parrot.clients.zai.models.ZaiModel`](API-Reference-parrot.clients.zai.models).

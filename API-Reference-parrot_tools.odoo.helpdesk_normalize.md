@@ -1,6 +1,6 @@
 # parrot_tools.odoo.helpdesk_normalize
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/odoo/helpdesk_normalize.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/odoo/helpdesk_normalize.py)
 
 Pure normalisation helpers for the Softhealer helpdesk (no I/O, no async).
 
@@ -9,15 +9,15 @@ aggregation result shapes. Everything here must be safe on malformed tenant data
 
 ## Alias `HelpdeskLifecycle`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_entities.HelpdeskLifecycle`](ref:parrot_tools.odoo.models.helpdesk_entities).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_entities.HelpdeskLifecycle`](API-Reference-parrot_tools.odoo.models.helpdesk_entities).
 
 ## Alias `HelpdeskTicket`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_entities.HelpdeskTicket`](ref:parrot_tools.odoo.models.helpdesk_entities).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_entities.HelpdeskTicket`](API-Reference-parrot_tools.odoo.models.helpdesk_entities).
 
 ## Alias `StatsGroup`
 
-Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.StatsGroup`](ref:parrot_tools.odoo.models.helpdesk_envelopes).
+Re-exported from [`parrot_tools.odoo.models.helpdesk_envelopes.StatsGroup`](API-Reference-parrot_tools.odoo.models.helpdesk_envelopes).
 
 ## Function `extra_fields_to_dict`
 

@@ -1,12 +1,12 @@
 # parrot.bots.suggestions.providers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/suggestions/providers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/suggestions/providers.py)
 
 Built-in deterministic suggestion providers (FEAT-752).
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.responses.AIMessage`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AIMessage`](API-Reference-parrot.models.responses).
 
 ## Class `ExplainSuggestionProvider`
 
@@ -30,7 +30,7 @@ Returns: `Sequence[Suggestion]`
 
 ## Alias `OutputMode`
 
-Re-exported from [`parrot.models.outputs.OutputMode`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
 ## Class `PresentationSuggestionProvider`
 
@@ -81,23 +81,23 @@ Returns: `Sequence[Suggestion]`
 
 ## Alias `Suggestion`
 
-Re-exported from [`parrot.models.suggestions.Suggestion`](ref:parrot.models.suggestions).
+Re-exported from [`parrot.models.suggestions.Suggestion`](API-Reference-parrot.models.suggestions).
 
 ## Alias `SuggestionContext`
 
-Re-exported from [`parrot.bots.suggestions.protocol.SuggestionContext`](ref:parrot.bots.suggestions.protocol).
+Re-exported from [`parrot.bots.suggestions.protocol.SuggestionContext`](API-Reference-parrot.bots.suggestions.protocol).
 
 ## Alias `SuggestionKind`
 
-Re-exported from [`parrot.models.suggestions.SuggestionKind`](ref:parrot.models.suggestions).
+Re-exported from [`parrot.models.suggestions.SuggestionKind`](API-Reference-parrot.models.suggestions).
 
 ## Alias `SuggestionSource`
 
-Re-exported from [`parrot.models.suggestions.SuggestionSource`](ref:parrot.models.suggestions).
+Re-exported from [`parrot.models.suggestions.SuggestionSource`](API-Reference-parrot.models.suggestions).
 
 ## Alias `current_turn_skill`
 
-Re-exported from [`parrot.skills.tenancy.current_turn_skill`](ref:parrot.skills.tenancy).
+Re-exported from [`parrot.skills.tenancy.current_turn_skill`](API-Reference-parrot.skills.tenancy).
 
 ## Function `has_tabular_data`
 
@@ -115,4 +115,4 @@ Returns: `bool`
 
 ## Alias `renderer_available`
 
-Re-exported from [`parrot.bots.suggestions.engine.renderer_available`](ref:parrot.bots.suggestions.engine).
+Re-exported from [`parrot.bots.suggestions.engine.renderer_available`](API-Reference-parrot.bots.suggestions.engine).

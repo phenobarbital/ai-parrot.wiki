@@ -1,6 +1,6 @@
 # parrot.core.events.lifecycle.events.capability
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/core/events/lifecycle/events/capability.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/core/events/lifecycle/events/capability.py)
 
 Capability-call lifecycle event (FEAT-746 M12).
 
@@ -24,4 +24,4 @@ Fields:
 
 ## Alias `CapabilityCallRecord`
 
-Re-exported from [`parrot.observability.recorders.models.CapabilityCallRecord`](ref:parrot.observability.recorders.models).
+Re-exported from [`parrot.observability.recorders.models.CapabilityCallRecord`](API-Reference-parrot.observability.recorders.models).

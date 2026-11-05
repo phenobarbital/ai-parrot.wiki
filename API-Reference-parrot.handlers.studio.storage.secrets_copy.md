@@ -1,6 +1,6 @@
 # parrot.handlers.studio.storage.secrets_copy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/storage/secrets_copy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/storage/secrets_copy.py)
 
 One-shot DocumentDB → Postgres copy of Studio secrets (spec §2.10). Ciphertexts copied verbatim.
 
@@ -17,15 +17,15 @@ as in a real run, so both report the same ``failed`` count. The report holds cou
 
 ## Alias `OVERRIDES_COLLECTION`
 
-Re-exported from [`parrot.handlers.toolkit_persistence.COLLECTION`](ref:parrot.handlers.toolkit_persistence).
+Re-exported from [`parrot.handlers.toolkit_persistence.COLLECTION`](API-Reference-parrot.handlers.toolkit_persistence).
 
 ## Alias `UserToolkitOverride`
 
-Re-exported from [`parrot.handlers.toolkit_persistence.UserToolkitOverride`](ref:parrot.handlers.toolkit_persistence).
+Re-exported from [`parrot.handlers.toolkit_persistence.UserToolkitOverride`](API-Reference-parrot.handlers.toolkit_persistence).
 
 ## Alias `VAULT_CRED_COLLECTION`
 
-Re-exported from [`parrot.security.vault_utils.VAULT_CRED_COLLECTION`](ref:parrot.security.vault_utils).
+Re-exported from [`parrot.security.vault_utils.VAULT_CRED_COLLECTION`](API-Reference-parrot.security.vault_utils).
 
 ## Function `copy_secrets`
 
@@ -52,19 +52,19 @@ Returns: `dict[str, int]`
 
 ## Alias `credential_context`
 
-Re-exported from [`parrot.security.credentials_utils.credential_context`](ref:parrot.security.credentials_utils).
+Re-exported from [`parrot.security.credentials_utils.credential_context`](API-Reference-parrot.security.credentials_utils).
 
 ## Alias `decrypt_credential`
 
-Re-exported from [`parrot.security.credentials_utils.decrypt_credential`](ref:parrot.security.credentials_utils).
+Re-exported from [`parrot.security.credentials_utils.decrypt_credential`](API-Reference-parrot.security.credentials_utils).
 
 ## Alias `get_vault_keyring`
 
-Re-exported from [`parrot.security.vault_utils.get_vault_keyring`](ref:parrot.security.vault_utils).
+Re-exported from [`parrot.security.vault_utils.get_vault_keyring`](API-Reference-parrot.security.vault_utils).
 
 ## Alias `llm_key_context`
 
-Re-exported from [`parrot.security.credentials_utils.llm_key_context`](ref:parrot.security.credentials_utils).
+Re-exported from [`parrot.security.credentials_utils.llm_key_context`](API-Reference-parrot.security.credentials_utils).
 
 ## Attribute `logger`
 

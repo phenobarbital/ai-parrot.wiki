@@ -1,6 +1,6 @@
 # parrot_tools.quant.stress_testing
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/quant/stress_testing.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/quant/stress_testing.py)
 
 Stress Testing Framework for QuantToolkit.
 
@@ -22,7 +22,7 @@ Type: `dict[str, StressScenario]`
 
 ## Alias `StressScenario`
 
-Re-exported from [`parrot_tools.quant.models.StressScenario`](ref:parrot_tools.quant.models).
+Re-exported from [`parrot_tools.quant.models.StressScenario`](API-Reference-parrot_tools.quant.models).
 
 ## Function `create_custom_scenario`
 

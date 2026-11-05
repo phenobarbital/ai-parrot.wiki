@@ -1,12 +1,12 @@
 # parrot_tools.interfaces.workday.parsers.job_requisition_parsers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/parsers/job_requisition_parsers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/parsers/job_requisition_parsers.py)
 
 Job Requisition parsers for Workday Get_Job_Requisitions operation.
 
 ## Alias `extract_by_type`
 
-Re-exported from [`parrot_tools.interfaces.workday.utils.extract_by_type`](ref:parrot_tools.interfaces.workday.utils).
+Re-exported from [`parrot_tools.interfaces.workday.utils.extract_by_type`](API-Reference-parrot_tools.interfaces.workday.utils).
 
 ## Function `parse_compensation_data`
 

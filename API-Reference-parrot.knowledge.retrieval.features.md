@@ -1,6 +1,6 @@
 # parrot.knowledge.retrieval.features
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/retrieval/features.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/retrieval/features.py)
 
 `QueryFeatures` extractor — pure, sub-millisecond feature extraction.
 
@@ -12,19 +12,19 @@ trie §4.2 originally — and incorrectly — assumed already existed).
 
 ## Alias `DEFAULT_COMPILED_LEXICON`
 
-Re-exported from [`parrot.knowledge.retrieval.lexicon.DEFAULT_COMPILED_LEXICON`](ref:parrot.knowledge.retrieval.lexicon).
+Re-exported from [`parrot.knowledge.retrieval.lexicon.DEFAULT_COMPILED_LEXICON`](API-Reference-parrot.knowledge.retrieval.lexicon).
 
 ## Alias `DerivedSymbolIndex`
 
-Re-exported from [`parrot.knowledge.retrieval.symbols.DerivedSymbolIndex`](ref:parrot.knowledge.retrieval.symbols).
+Re-exported from [`parrot.knowledge.retrieval.symbols.DerivedSymbolIndex`](API-Reference-parrot.knowledge.retrieval.symbols).
 
 ## Alias `Interrogative`
 
-Re-exported from [`parrot.knowledge.retrieval.lexicon.Interrogative`](ref:parrot.knowledge.retrieval.lexicon).
+Re-exported from [`parrot.knowledge.retrieval.lexicon.Interrogative`](API-Reference-parrot.knowledge.retrieval.lexicon).
 
 ## Alias `NodeRef`
 
-Re-exported from [`parrot.knowledge.retrieval.models.NodeRef`](ref:parrot.knowledge.retrieval.models).
+Re-exported from [`parrot.knowledge.retrieval.models.NodeRef`](API-Reference-parrot.knowledge.retrieval.models).
 
 ## Class `QueryFeatures`
 
@@ -60,4 +60,4 @@ Returns: `QueryFeatures` — The extracted, deterministic `QueryFeatures`.
 
 ## Alias `normalize_text`
 
-Re-exported from [`parrot.knowledge.retrieval.lexicon.normalize_text`](ref:parrot.knowledge.retrieval.lexicon).
+Re-exported from [`parrot.knowledge.retrieval.lexicon.normalize_text`](API-Reference-parrot.knowledge.retrieval.lexicon).

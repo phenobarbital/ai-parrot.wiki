@@ -1,20 +1,20 @@
 # parrot.knowledge.wiki.standup.periods
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/standup/periods.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/standup/periods.py)
 
 Pure calendar windows for deterministic brief identities.
 
 ## Alias `Period`
 
-Re-exported from [`parrot.knowledge.wiki.standup.models.Period`](ref:parrot.knowledge.wiki.standup.models).
+Re-exported from [`parrot.knowledge.wiki.standup.models.Period`](API-Reference-parrot.knowledge.wiki.standup.models).
 
 ## Alias `PeriodWindow`
 
-Re-exported from [`parrot.knowledge.wiki.standup.models.PeriodWindow`](ref:parrot.knowledge.wiki.standup.models).
+Re-exported from [`parrot.knowledge.wiki.standup.models.PeriodWindow`](API-Reference-parrot.knowledge.wiki.standup.models).
 
 ## Alias `StandupConfig`
 
-Re-exported from [`parrot.knowledge.wiki.project.StandupConfig`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.StandupConfig`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Function `window`
 

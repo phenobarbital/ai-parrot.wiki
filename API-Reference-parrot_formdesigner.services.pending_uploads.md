@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.pending_uploads
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/pending_uploads.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/pending_uploads.py)
 
 Pending-upload registry (FEAT-731).
 
@@ -180,8 +180,8 @@ Returns: `set[str]` — The set of blob refs found; empty when there are none.
 
 ## Alias `qualified_table`
 
-Re-exported from [`parrot_formdesigner.services._identifiers.qualified_table`](ref:parrot_formdesigner.services._identifiers).
+Re-exported from [`parrot_formdesigner.services._identifiers.qualified_table`](API-Reference-parrot_formdesigner.services._identifiers).
 
 ## Alias `validate_identifier`
 
-Re-exported from [`parrot_formdesigner.services._identifiers.validate_identifier`](ref:parrot_formdesigner.services._identifiers).
+Re-exported from [`parrot_formdesigner.services._identifiers.validate_identifier`](API-Reference-parrot_formdesigner.services._identifiers).

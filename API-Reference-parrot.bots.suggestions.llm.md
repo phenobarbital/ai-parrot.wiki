@@ -1,12 +1,12 @@
 # parrot.bots.suggestions.llm
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/suggestions/llm.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/suggestions/llm.py)
 
 LLM follow-up suggestion provider (FEAT-752) — one lightweight invoke() per answer.
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.responses.AIMessage`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AIMessage`](API-Reference-parrot.models.responses).
 
 ## Class `LLMSuggestionProvider`
 
@@ -45,22 +45,22 @@ Type: `Final[str]`
 
 ## Alias `Suggestion`
 
-Re-exported from [`parrot.models.suggestions.Suggestion`](ref:parrot.models.suggestions).
+Re-exported from [`parrot.models.suggestions.Suggestion`](API-Reference-parrot.models.suggestions).
 
 ## Alias `SuggestionBatch`
 
-Re-exported from [`parrot.models.suggestions.SuggestionBatch`](ref:parrot.models.suggestions).
+Re-exported from [`parrot.models.suggestions.SuggestionBatch`](API-Reference-parrot.models.suggestions).
 
 ## Alias `SuggestionContext`
 
-Re-exported from [`parrot.bots.suggestions.protocol.SuggestionContext`](ref:parrot.bots.suggestions.protocol).
+Re-exported from [`parrot.bots.suggestions.protocol.SuggestionContext`](API-Reference-parrot.bots.suggestions.protocol).
 
 ## Alias `SuggestionKind`
 
-Re-exported from [`parrot.models.suggestions.SuggestionKind`](ref:parrot.models.suggestions).
+Re-exported from [`parrot.models.suggestions.SuggestionKind`](API-Reference-parrot.models.suggestions).
 
 ## Alias `SuggestionSource`
 
-Re-exported from [`parrot.models.suggestions.SuggestionSource`](ref:parrot.models.suggestions).
+Re-exported from [`parrot.models.suggestions.SuggestionSource`](API-Reference-parrot.models.suggestions).
 
 ## Attribute `logger`

@@ -1,6 +1,6 @@
 # parrot.handlers.studio.drafts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/drafts/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/drafts/__init__.py)
 
 Studio draft pipeline — save/list/read/activate/delete (FEAT-467 TASK-2513).
 
@@ -19,23 +19,23 @@ legacy filesystem bodies and the database-mode bodies are in ``_models.py`` /
 
 ## Alias `AGENTS_DIR`
 
-Re-exported from [`parrot.conf.AGENTS_DIR`](ref:parrot.conf).
+Re-exported from [`parrot.conf.AGENTS_DIR`](API-Reference-parrot.conf).
 
 ## Alias `ActivateDraftRequest`
 
-Re-exported from [`parrot.handlers.studio.drafts._models.ActivateDraftRequest`](ref:parrot.handlers.studio.drafts._models).
+Re-exported from [`parrot.handlers.studio.drafts._models.ActivateDraftRequest`](API-Reference-parrot.handlers.studio.drafts._models).
 
 ## Alias `DRAFTS_SUBDIR`
 
-Re-exported from [`parrot.handlers.studio.drafts._models.DRAFTS_SUBDIR`](ref:parrot.handlers.studio.drafts._models).
+Re-exported from [`parrot.handlers.studio.drafts._models.DRAFTS_SUBDIR`](API-Reference-parrot.handlers.studio.drafts._models).
 
 ## Alias `SaveDraftRequest`
 
-Re-exported from [`parrot.handlers.studio.drafts._models.SaveDraftRequest`](ref:parrot.handlers.studio.drafts._models).
+Re-exported from [`parrot.handlers.studio.drafts._models.SaveDraftRequest`](API-Reference-parrot.handlers.studio.drafts._models).
 
 ## Alias `StudioDraft`
 
-Re-exported from [`parrot.handlers.models.studio_drafts.StudioDraft`](ref:parrot.handlers.models.studio_drafts).
+Re-exported from [`parrot.handlers.models.studio_drafts.StudioDraft`](API-Reference-parrot.handlers.models.studio_drafts).
 
 ## Class `StudioDraftActivateHandler`
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.okf.lint
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/pageindex/okf/lint.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/okf/lint.py)
 
 Knowledge base lint engine for OKF.
 
@@ -29,7 +29,7 @@ Design notes:
 
 ## Alias `KnowledgeGraph`
 
-Re-exported from [`parrot.knowledge.pageindex.okf.graph.KnowledgeGraph`](ref:parrot.knowledge.pageindex.okf.graph).
+Re-exported from [`parrot.knowledge.pageindex.okf.graph.KnowledgeGraph`](API-Reference-parrot.knowledge.pageindex.okf.graph).
 
 ## Class `LintFinding`
 
@@ -62,7 +62,7 @@ Fields:
 
 ## Alias `NodeContentStore`
 
-Re-exported from [`parrot.knowledge.pageindex.content_store.NodeContentStore`](ref:parrot.knowledge.pageindex.content_store).
+Re-exported from [`parrot.knowledge.pageindex.content_store.NodeContentStore`](API-Reference-parrot.knowledge.pageindex.content_store).
 
 ## Function `lint_knowledge_base`
 

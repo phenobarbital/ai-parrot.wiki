@@ -1,10 +1,10 @@
 # parrot_tools.interfaces.workday.handlers.job_postings
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/job_postings.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/job_postings.py)
 
 ## Alias `JobPosting`
 
-Re-exported from [`parrot_tools.interfaces.workday.models.job_posting.JobPosting`](ref:parrot_tools.interfaces.workday.models.job_posting).
+Re-exported from [`parrot_tools.interfaces.workday.models.job_posting.JobPosting`](API-Reference-parrot_tools.interfaces.workday.models.job_posting).
 
 ## Class `JobPostingType`
 
@@ -33,8 +33,8 @@ Returns: `pd.DataFrame`
 
 ## Alias `WorkdayTypeBase`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.base.WorkdayTypeBase`](ref:parrot_tools.interfaces.workday.handlers.base).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.base.WorkdayTypeBase`](API-Reference-parrot_tools.interfaces.workday.handlers.base).
 
 ## Alias `parse_job_posting_data`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.job_posting_parsers.parse_job_posting_data`](ref:parrot_tools.interfaces.workday.parsers.job_posting_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.job_posting_parsers.parse_job_posting_data`](API-Reference-parrot_tools.interfaces.workday.parsers.job_posting_parsers).

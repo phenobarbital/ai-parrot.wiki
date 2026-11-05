@@ -1,6 +1,6 @@
 # navrules.conditions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/navrules/src/navrules/conditions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/navrules/src/navrules/conditions.py)
 
 Declarative condition DSL: parsing and pure-Python matching.
 
@@ -116,17 +116,17 @@ Returns: `list[dict[str, Any]]`
 
 ## Alias `MISSING`
 
-Re-exported from [`navrules.operators.MISSING`](ref:navrules.operators).
+Re-exported from [`navrules.operators.MISSING`](API-Reference-navrules.operators).
 
 ## Alias `OperatorRegistry`
 
-Re-exported from [`navrules.operators.OperatorRegistry`](ref:navrules.operators).
+Re-exported from [`navrules.operators.OperatorRegistry`](API-Reference-navrules.operators).
 
 ## Attribute `Resolver`
 
 ## Alias `default_operators`
 
-Re-exported from [`navrules.operators.default_operators`](ref:navrules.operators).
+Re-exported from [`navrules.operators.default_operators`](API-Reference-navrules.operators).
 
 ## Function `make_resolver`
 

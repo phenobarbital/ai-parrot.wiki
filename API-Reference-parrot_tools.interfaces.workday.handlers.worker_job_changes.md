@@ -1,32 +1,32 @@
 # parrot_tools.interfaces.workday.handlers.worker_job_changes
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/worker_job_changes.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/worker_job_changes.py)
 
 Worker job-changes handler (FEAT-706): as-of snapshots diffed per job event.
 
 ## Alias `COMPENSATION_EVENT_TYPES`
 
-Re-exported from [`parrot_tools.interfaces.workday.models.worker_event.COMPENSATION_EVENT_TYPES`](ref:parrot_tools.interfaces.workday.models.worker_event).
+Re-exported from [`parrot_tools.interfaces.workday.models.worker_event.COMPENSATION_EVENT_TYPES`](API-Reference-parrot_tools.interfaces.workday.models.worker_event).
 
 ## Alias `FieldChange`
 
-Re-exported from [`parrot_tools.interfaces.workday.models.worker_event.FieldChange`](ref:parrot_tools.interfaces.workday.models.worker_event).
+Re-exported from [`parrot_tools.interfaces.workday.models.worker_event.FieldChange`](API-Reference-parrot_tools.interfaces.workday.models.worker_event).
 
 ## Alias `INVALID_ID_FAULT`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.worker_event_history.INVALID_ID_FAULT`](ref:parrot_tools.interfaces.workday.handlers.worker_event_history).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.worker_event_history.INVALID_ID_FAULT`](API-Reference-parrot_tools.interfaces.workday.handlers.worker_event_history).
 
 ## Alias `JOB_CHANGE_EVENT_TYPES`
 
-Re-exported from [`parrot_tools.interfaces.workday.models.worker_event.JOB_CHANGE_EVENT_TYPES`](ref:parrot_tools.interfaces.workday.models.worker_event).
+Re-exported from [`parrot_tools.interfaces.workday.models.worker_event.JOB_CHANGE_EVENT_TYPES`](API-Reference-parrot_tools.interfaces.workday.models.worker_event).
 
 ## Alias `JobChange`
 
-Re-exported from [`parrot_tools.interfaces.workday.models.worker_event.JobChange`](ref:parrot_tools.interfaces.workday.models.worker_event).
+Re-exported from [`parrot_tools.interfaces.workday.models.worker_event.JobChange`](API-Reference-parrot_tools.interfaces.workday.models.worker_event).
 
 ## Alias `JobSnapshot`
 
-Re-exported from [`parrot_tools.interfaces.workday.models.worker_event.JobSnapshot`](ref:parrot_tools.interfaces.workday.models.worker_event).
+Re-exported from [`parrot_tools.interfaces.workday.models.worker_event.JobSnapshot`](API-Reference-parrot_tools.interfaces.workday.models.worker_event).
 
 ## Attribute `SNAPSHOT_RESPONSE_GROUP`
 
@@ -34,11 +34,11 @@ Type: `dict[str, bool]`
 
 ## Alias `WorkdayTypeBase`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.base.WorkdayTypeBase`](ref:parrot_tools.interfaces.workday.handlers.base).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.base.WorkdayTypeBase`](API-Reference-parrot_tools.interfaces.workday.handlers.base).
 
 ## Alias `WorkerEvent`
 
-Re-exported from [`parrot_tools.interfaces.workday.models.worker_event.WorkerEvent`](ref:parrot_tools.interfaces.workday.models.worker_event).
+Re-exported from [`parrot_tools.interfaces.workday.models.worker_event.WorkerEvent`](API-Reference-parrot_tools.interfaces.workday.models.worker_event).
 
 ## Class `WorkerJobChangesType`
 
@@ -71,11 +71,11 @@ Returns: `pd.DataFrame`
 
 ## Alias `build_event_date_range`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.worker_event_history.build_event_date_range`](ref:parrot_tools.interfaces.workday.handlers.worker_event_history).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.worker_event_history.build_event_date_range`](API-Reference-parrot_tools.interfaces.workday.handlers.worker_event_history).
 
 ## Alias `build_event_history_worker_reference`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.worker_event_history.build_event_history_worker_reference`](ref:parrot_tools.interfaces.workday.handlers.worker_event_history).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.worker_event_history.build_event_history_worker_reference`](API-Reference-parrot_tools.interfaces.workday.handlers.worker_event_history).
 
 ## Function `diff_snapshots`
 
@@ -92,7 +92,7 @@ Returns: `list[FieldChange]` — Typed changes, or an empty list for a hire.
 
 ## Alias `ensure_list`
 
-Re-exported from [`parrot_tools.interfaces.workday.utils.utils.ensure_list`](ref:parrot_tools.interfaces.workday.utils.utils).
+Re-exported from [`parrot_tools.interfaces.workday.utils.utils.ensure_list`](API-Reference-parrot_tools.interfaces.workday.utils.utils).
 
 ## Function `group_job_events`
 
@@ -109,15 +109,15 @@ Returns: `dict[date, list[WorkerEvent]]` — Event groups keyed by ascending eff
 
 ## Alias `parse_business_site`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.worker_parsers.parse_business_site`](ref:parrot_tools.interfaces.workday.parsers.worker_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.worker_parsers.parse_business_site`](API-Reference-parrot_tools.interfaces.workday.parsers.worker_parsers).
 
 ## Alias `parse_compensation_data`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.worker_parsers.parse_compensation_data`](ref:parrot_tools.interfaces.workday.parsers.worker_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.worker_parsers.parse_compensation_data`](API-Reference-parrot_tools.interfaces.workday.parsers.worker_parsers).
 
 ## Alias `parse_employment_data`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.worker_parsers.parse_employment_data`](ref:parrot_tools.interfaces.workday.parsers.worker_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.worker_parsers.parse_employment_data`](API-Reference-parrot_tools.interfaces.workday.parsers.worker_parsers).
 
 ## Function `parse_job_snapshot`
 
@@ -135,16 +135,16 @@ Returns: `JobSnapshot | None` — A snapshot, or ``None`` when the worker has no
 
 ## Alias `parse_management_chain_data`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.worker_parsers.parse_management_chain_data`](ref:parrot_tools.interfaces.workday.parsers.worker_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.worker_parsers.parse_management_chain_data`](API-Reference-parrot_tools.interfaces.workday.parsers.worker_parsers).
 
 ## Alias `parse_worker_organization_data`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.worker_parsers.parse_worker_organization_data`](ref:parrot_tools.interfaces.workday.parsers.worker_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.worker_parsers.parse_worker_organization_data`](API-Reference-parrot_tools.interfaces.workday.parsers.worker_parsers).
 
 ## Alias `parse_worker_status`
 
-Re-exported from [`parrot_tools.interfaces.workday.parsers.worker_parsers.parse_worker_status`](ref:parrot_tools.interfaces.workday.parsers.worker_parsers).
+Re-exported from [`parrot_tools.interfaces.workday.parsers.worker_parsers.parse_worker_status`](API-Reference-parrot_tools.interfaces.workday.parsers.worker_parsers).
 
 ## Alias `resolve_worker_reference`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.worker_event_history.resolve_worker_reference`](ref:parrot_tools.interfaces.workday.handlers.worker_event_history).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.worker_event_history.resolve_worker_reference`](API-Reference-parrot_tools.interfaces.workday.handlers.worker_event_history).

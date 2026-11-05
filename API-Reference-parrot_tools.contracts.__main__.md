@@ -1,6 +1,6 @@
 # parrot_tools.contracts.__main__
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/contracts/__main__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/contracts/__main__.py)
 
 ``python -m parrot_tools.contracts`` entrypoint (FEAT-539 M11).
 
@@ -14,4 +14,4 @@ deployment::
 
 ## Alias `main`
 
-Re-exported from [`parrot_tools.contracts.cli.main`](ref:parrot_tools.contracts.cli).
+Re-exported from [`parrot_tools.contracts.cli.main`](API-Reference-parrot_tools.contracts.cli).

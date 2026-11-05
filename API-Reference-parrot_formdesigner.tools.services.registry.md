@@ -1,6 +1,6 @@
 # parrot_formdesigner.tools.services.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/tools/services/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/tools/services/registry.py)
 
 Form-service registry — name → AbstractFormService subclass.
 
@@ -9,7 +9,7 @@ preserves registration order for stable iteration.
 
 ## Alias `AbstractFormService`
 
-Re-exported from [`parrot_formdesigner.tools.services.abstract.AbstractFormService`](ref:parrot_formdesigner.tools.services.abstract).
+Re-exported from [`parrot_formdesigner.tools.services.abstract.AbstractFormService`](API-Reference-parrot_formdesigner.tools.services.abstract).
 
 ## Function `get_form_service`
 

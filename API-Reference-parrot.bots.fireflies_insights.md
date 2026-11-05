@@ -1,12 +1,12 @@
 # parrot.bots.fireflies_insights
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/fireflies_insights.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/fireflies_insights.py)
 
 FirefliesInsightsAgent — Fireflies meetings to wiki inbox, insights, Telegram and Jira (FEAT-715).
 
 ## Alias `AGENTS_DIR`
 
-Re-exported from [`parrot.conf.AGENTS_DIR`](ref:parrot.conf).
+Re-exported from [`parrot.conf.AGENTS_DIR`](API-Reference-parrot.conf).
 
 ## Class `ActionItem`
 
@@ -23,17 +23,17 @@ Fields:
 
 ## Alias `Agent`
 
-Re-exported from [`parrot.bots.agent.Agent`](ref:parrot.bots.agent).
+Re-exported from [`parrot.bots.agent.Agent`](API-Reference-parrot.bots.agent).
 
 ## Attribute `ChatId`
 
 ## Alias `FIREFLIES_REGISTRY_DIR`
 
-Re-exported from [`parrot.agents.conf.FIREFLIES_REGISTRY_DIR`](ref:parrot.agents.conf).
+Re-exported from [`parrot.agents.conf.FIREFLIES_REGISTRY_DIR`](API-Reference-parrot.agents.conf).
 
 ## Alias `FIREFLIES_SYNC_OVERLAP_DAYS`
 
-Re-exported from [`parrot.agents.conf.FIREFLIES_SYNC_OVERLAP_DAYS`](ref:parrot.agents.conf).
+Re-exported from [`parrot.agents.conf.FIREFLIES_SYNC_OVERLAP_DAYS`](API-Reference-parrot.agents.conf).
 
 ## Class `FirefliesInsightsAgent`
 
@@ -174,7 +174,7 @@ Fields:
 
 ## Alias `FirefliesObsidianAgent`
 
-Re-exported from [`parrot.agents.obsidian.FirefliesObsidianAgent`](ref:parrot.agents.obsidian).
+Re-exported from [`parrot.agents.obsidian.FirefliesObsidianAgent`](API-Reference-parrot.agents.obsidian).
 
 ## Class `InsightRunReport`
 
@@ -192,7 +192,7 @@ Fields:
 
 ## Alias `InvokeResult`
 
-Re-exported from [`parrot.models.responses.InvokeResult`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.InvokeResult`](API-Reference-parrot.models.responses).
 
 ## Class `MeetingInsights`
 
@@ -211,7 +211,7 @@ Fields:
 
 ## Alias `MeetingRegistry`
 
-Re-exported from [`parrot.agents.meeting_registry.MeetingRegistry`](ref:parrot.agents.meeting_registry).
+Re-exported from [`parrot.agents.meeting_registry.MeetingRegistry`](API-Reference-parrot.agents.meeting_registry).
 
 ## Class `PendingApproval`
 
@@ -233,36 +233,36 @@ Fields:
 
 ## Alias `SkillRegistryMixin`
 
-Re-exported from [`parrot.skills.mixin.SkillRegistryMixin`](ref:parrot.skills.mixin).
+Re-exported from [`parrot.skills.mixin.SkillRegistryMixin`](API-Reference-parrot.skills.mixin).
 
 ## Alias `SourceCollectionManager`
 
-Re-exported from [`parrot.knowledge.wiki.sources.SourceCollectionManager`](ref:parrot.knowledge.wiki.sources).
+Re-exported from [`parrot.knowledge.wiki.sources.SourceCollectionManager`](API-Reference-parrot.knowledge.wiki.sources).
 
 ## Alias `WorkingMemoryToolkit`
 
-Re-exported from [`parrot.tools.working_memory.WorkingMemoryToolkit`](ref:parrot.tools.working_memory).
+Re-exported from [`parrot.tools.working_memory.WorkingMemoryToolkit`](API-Reference-parrot.tools.working_memory).
 
 ## Alias `find_project_root`
 
-Re-exported from [`parrot.knowledge.wiki.project.find_project_root`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.find_project_root`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `fingerprint`
 
-Re-exported from [`parrot.agents.meeting_registry.fingerprint`](ref:parrot.agents.meeting_registry).
+Re-exported from [`parrot.agents.meeting_registry.fingerprint`](API-Reference-parrot.agents.meeting_registry).
 
 ## Alias `get_current_telegram_chat_id`
 
-Re-exported from [`parrot.integrations.telegram.context.get_current_telegram_chat_id`](ref:parrot.integrations.telegram.context).
+Re-exported from [`parrot.integrations.telegram.context.get_current_telegram_chat_id`](API-Reference-parrot.integrations.telegram.context).
 
 ## Alias `load_effective_config`
 
-Re-exported from [`parrot.knowledge.wiki.project.load_effective_config`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.load_effective_config`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `register_agent`
 
-Re-exported from [`parrot.registry.register_agent`](ref:parrot.registry).
+Re-exported from [`parrot.registry.register_agent`](API-Reference-parrot.registry).
 
 ## Alias `telegram_command`
 
-Re-exported from [`parrot.integrations.telegram.telegram_command`](ref:parrot.integrations.telegram).
+Re-exported from [`parrot.integrations.telegram.telegram_command`](API-Reference-parrot.integrations.telegram).

@@ -1,12 +1,12 @@
 # parrot.voice.tts.polly_backend
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/voice/tts/polly_backend.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/voice/tts/polly_backend.py)
 
 Amazon Polly text-to-speech backend.
 
 ## Alias `AbstractTTSBackend`
 
-Re-exported from [`parrot.voice.tts.backend.AbstractTTSBackend`](ref:parrot.voice.tts.backend).
+Re-exported from [`parrot.voice.tts.backend.AbstractTTSBackend`](API-Reference-parrot.voice.tts.backend).
 
 ## Class `AmazonPollyTTSBackend`
 
@@ -48,7 +48,7 @@ Release the lazily created aioboto3 session reference.
 
 ## Alias `SynthesisResult`
 
-Re-exported from [`parrot.voice.tts.models.SynthesisResult`](ref:parrot.voice.tts.models).
+Re-exported from [`parrot.voice.tts.models.SynthesisResult`](API-Reference-parrot.voice.tts.models).
 
 ## Function `split_text_for_polly`
 

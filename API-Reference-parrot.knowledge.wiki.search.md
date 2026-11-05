@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.search
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/search.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/search.py)
 
 Combined search for the LLM Wiki (FEAT-260 + WikiStore plane).
 
@@ -25,7 +25,7 @@ the configurable ``search_weights`` dictionary, deduplicated by
 
 ## Alias `BaseWikiStore`
 
-Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Class `WikiCombinedSearch`
 
@@ -88,8 +88,8 @@ Returns: `list[dict[str, Any]]` — A list of neighbour node dicts.  Returns an 
 
 ## Alias `WikiPageCategory`
 
-Re-exported from [`parrot.knowledge.wiki.models.WikiPageCategory`](ref:parrot.knowledge.wiki.models).
+Re-exported from [`parrot.knowledge.wiki.models.WikiPageCategory`](API-Reference-parrot.knowledge.wiki.models).
 
 ## Alias `WikiSearchResult`
 
-Re-exported from [`parrot.knowledge.wiki.models.WikiSearchResult`](ref:parrot.knowledge.wiki.models).
+Re-exported from [`parrot.knowledge.wiki.models.WikiSearchResult`](API-Reference-parrot.knowledge.wiki.models).

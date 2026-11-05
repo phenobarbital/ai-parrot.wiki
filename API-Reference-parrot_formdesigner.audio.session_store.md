@@ -1,6 +1,6 @@
 # parrot_formdesigner.audio.session_store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/audio/session_store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/audio/session_store.py)
 
 Redis snapshot store for resumable audio form sessions (FEAT-649, Module 7).
 
@@ -146,15 +146,15 @@ Fields:
 
 ## Alias `PartialSaveStore`
 
-Re-exported from [`parrot_formdesigner.services.partial_saves.PartialSaveStore`](ref:parrot_formdesigner.services.partial_saves).
+Re-exported from [`parrot_formdesigner.services.partial_saves.PartialSaveStore`](API-Reference-parrot_formdesigner.services.partial_saves).
 
 ## Alias `Phase`
 
-Re-exported from [`parrot_formdesigner.audio.models.Phase`](ref:parrot_formdesigner.audio.models).
+Re-exported from [`parrot_formdesigner.audio.models.Phase`](API-Reference-parrot_formdesigner.audio.models).
 
 ## Alias `PlausibilityReport`
 
-Re-exported from [`parrot_formdesigner.core.llm_validation.PlausibilityReport`](ref:parrot_formdesigner.core.llm_validation).
+Re-exported from [`parrot_formdesigner.core.llm_validation.PlausibilityReport`](API-Reference-parrot_formdesigner.core.llm_validation).
 
 ## Class `ResumeUnavailable`
 
@@ -166,4 +166,4 @@ Stored revision differs from ``expected_revision`` (S5 compare-and-set).
 
 ## Alias `VoiceFormConfig`
 
-Re-exported from [`parrot_formdesigner.core.voice.VoiceFormConfig`](ref:parrot_formdesigner.core.voice).
+Re-exported from [`parrot_formdesigner.core.voice.VoiceFormConfig`](API-Reference-parrot_formdesigner.core.voice).

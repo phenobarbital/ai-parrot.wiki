@@ -1,6 +1,6 @@
 # parrot.clients.google.reel.timeline
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-google/src/parrot/clients/google/reel/timeline.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-google/src/parrot/clients/google/reel/timeline.py)
 
 Pure scene-timeline planning and duration checks (FEAT-564, spec module M6).
 
@@ -12,15 +12,15 @@ placement; nothing here loops, stretches or regenerates a short clip —
 
 ## Alias `ReelError`
 
-Re-exported from [`parrot.clients.google.reel.errors.ReelError`](ref:parrot.clients.google.reel.errors).
+Re-exported from [`parrot.clients.google.reel.errors.ReelError`](API-Reference-parrot.clients.google.reel.errors).
 
 ## Alias `ReelErrorCode`
 
-Re-exported from [`parrot.clients.google.reel.errors.ReelErrorCode`](ref:parrot.clients.google.reel.errors).
+Re-exported from [`parrot.clients.google.reel.errors.ReelErrorCode`](API-Reference-parrot.clients.google.reel.errors).
 
 ## Alias `ReelValidationError`
 
-Re-exported from [`parrot.clients.google.reel.errors.ReelValidationError`](ref:parrot.clients.google.reel.errors).
+Re-exported from [`parrot.clients.google.reel.errors.ReelValidationError`](API-Reference-parrot.clients.google.reel.errors).
 
 ## Class `TimelineEntry`
 

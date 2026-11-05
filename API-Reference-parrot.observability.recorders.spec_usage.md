@@ -1,6 +1,6 @@
 # parrot.observability.recorders.spec_usage
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/observability/recorders/spec_usage.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/observability/recorders/spec_usage.py)
 
 SpecUsageRecorder — durable per-feature usage sink (FEAT-783 M5).
 
@@ -11,7 +11,7 @@ git-common-dir; refused inside the worktree base) so rows outlive ``git worktree
 
 ## Alias `AbstractLogger`
 
-Re-exported from [`parrot.observability.recorders.base.AbstractLogger`](ref:parrot.observability.recorders.base).
+Re-exported from [`parrot.observability.recorders.base.AbstractLogger`](API-Reference-parrot.observability.recorders.base).
 
 ## Attribute `SPEC_USAGE_SUBDIR`
 
@@ -49,7 +49,7 @@ Await in-flight writes. Unlike RunLedgerRecorder.aclose this is not a no-op.
 
 ## Alias `UsageRecord`
 
-Re-exported from [`parrot.observability.recorders.models.UsageRecord`](ref:parrot.observability.recorders.models).
+Re-exported from [`parrot.observability.recorders.models.UsageRecord`](API-Reference-parrot.observability.recorders.models).
 
 ## Function `default_spec_usage_root`
 

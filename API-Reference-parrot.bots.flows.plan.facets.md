@@ -1,6 +1,6 @@
 # parrot.bots.flows.plan.facets
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/flows/plan/facets.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/flows/plan/facets.py)
 
 Facet extraction — the only thing a model ever learns about a payload.
 

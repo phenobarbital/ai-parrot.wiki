@@ -1,6 +1,6 @@
 # parrot.memory.episodic.store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/memory/episodic/store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/memory/episodic/store.py)
 
 EpisodicMemoryStore — main orchestrator for episodic memory.
 
@@ -9,31 +9,31 @@ a unified API for recording, recalling, and maintaining agent episodes.
 
 ## Alias `AbstractEpisodeBackend`
 
-Re-exported from [`parrot.memory.episodic.backends.abstract.AbstractEpisodeBackend`](ref:parrot.memory.episodic.backends.abstract).
+Re-exported from [`parrot.memory.episodic.backends.abstract.AbstractEpisodeBackend`](API-Reference-parrot.memory.episodic.backends.abstract).
 
 ## Alias `EpisodeCategory`
 
-Re-exported from [`parrot.memory.episodic.models.EpisodeCategory`](ref:parrot.memory.episodic.models).
+Re-exported from [`parrot.memory.episodic.models.EpisodeCategory`](API-Reference-parrot.memory.episodic.models).
 
 ## Alias `EpisodeEmbeddingProvider`
 
-Re-exported from [`parrot.memory.episodic.embedding.EpisodeEmbeddingProvider`](ref:parrot.memory.episodic.embedding).
+Re-exported from [`parrot.memory.episodic.embedding.EpisodeEmbeddingProvider`](API-Reference-parrot.memory.episodic.embedding).
 
 ## Alias `EpisodeOutcome`
 
-Re-exported from [`parrot.memory.episodic.models.EpisodeOutcome`](ref:parrot.memory.episodic.models).
+Re-exported from [`parrot.memory.episodic.models.EpisodeOutcome`](API-Reference-parrot.memory.episodic.models).
 
 ## Alias `EpisodeRedisCache`
 
-Re-exported from [`parrot.memory.episodic.cache.EpisodeRedisCache`](ref:parrot.memory.episodic.cache).
+Re-exported from [`parrot.memory.episodic.cache.EpisodeRedisCache`](API-Reference-parrot.memory.episodic.cache).
 
 ## Alias `EpisodeSearchResult`
 
-Re-exported from [`parrot.memory.episodic.models.EpisodeSearchResult`](ref:parrot.memory.episodic.models).
+Re-exported from [`parrot.memory.episodic.models.EpisodeSearchResult`](API-Reference-parrot.memory.episodic.models).
 
 ## Alias `EpisodicMemory`
 
-Re-exported from [`parrot.memory.episodic.models.EpisodicMemory`](ref:parrot.memory.episodic.models).
+Re-exported from [`parrot.memory.episodic.models.EpisodicMemory`](API-Reference-parrot.memory.episodic.models).
 
 ## Class `EpisodicMemoryStore`
 
@@ -313,18 +313,18 @@ Returns: `'EpisodicMemoryStore'` — Configured EpisodicMemoryStore with FAISS b
 
 ## Alias `ImportanceScorer`
 
-Re-exported from [`parrot.memory.episodic.scoring.ImportanceScorer`](ref:parrot.memory.episodic.scoring).
+Re-exported from [`parrot.memory.episodic.scoring.ImportanceScorer`](API-Reference-parrot.memory.episodic.scoring).
 
 ## Alias `MemoryNamespace`
 
-Re-exported from [`parrot.memory.episodic.models.MemoryNamespace`](ref:parrot.memory.episodic.models).
+Re-exported from [`parrot.memory.episodic.models.MemoryNamespace`](API-Reference-parrot.memory.episodic.models).
 
 ## Alias `RecallStrategy`
 
-Re-exported from [`parrot.memory.episodic.recall.RecallStrategy`](ref:parrot.memory.episodic.recall).
+Re-exported from [`parrot.memory.episodic.recall.RecallStrategy`](API-Reference-parrot.memory.episodic.recall).
 
 ## Alias `ReflectionEngine`
 
-Re-exported from [`parrot.memory.episodic.reflection.ReflectionEngine`](ref:parrot.memory.episodic.reflection).
+Re-exported from [`parrot.memory.episodic.reflection.ReflectionEngine`](API-Reference-parrot.memory.episodic.reflection).
 
 ## Attribute `logger`

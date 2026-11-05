@@ -1,12 +1,12 @@
 # parrot.setup.providers.google
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/setup/providers/google.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/setup/providers/google.py)
 
 Google (Gemini) provider wizard for parrot setup.
 
 ## Alias `BaseClientWizard`
 
-Re-exported from [`parrot.setup.wizard.BaseClientWizard`](ref:parrot.setup.wizard).
+Re-exported from [`parrot.setup.wizard.BaseClientWizard`](API-Reference-parrot.setup.wizard).
 
 ## Class `GoogleWizard`
 
@@ -33,4 +33,4 @@ Returns: `ProviderConfig` — ProviderConfig with ``GOOGLE_API_KEY`` and selecte
 
 ## Alias `ProviderConfig`
 
-Re-exported from [`parrot.setup.wizard.ProviderConfig`](ref:parrot.setup.wizard).
+Re-exported from [`parrot.setup.wizard.ProviderConfig`](API-Reference-parrot.setup.wizard).

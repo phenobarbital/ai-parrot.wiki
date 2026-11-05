@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.sandbox.router
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/sandbox/router.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/sandbox/router.py)
 
 Tier router: selects the cheapest executor and applies on_failure (FEAT-459 / M12).
 
@@ -17,31 +17,31 @@ handler.
 
 ## Alias `AbortSignal`
 
-Re-exported from [`parrot_formdesigner.core.snippets.AbortSignal`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.AbortSignal`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Alias `CapabilityTier`
 
-Re-exported from [`parrot_formdesigner.core.snippets.CapabilityTier`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.CapabilityTier`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Alias `EventResolution`
 
-Re-exported from [`parrot_formdesigner.core.events.EventResolution`](ref:parrot_formdesigner.core.events).
+Re-exported from [`parrot_formdesigner.core.events.EventResolution`](API-Reference-parrot_formdesigner.core.events).
 
 ## Alias `FormEventAbort`
 
-Re-exported from [`parrot_formdesigner.core.events.FormEventAbort`](ref:parrot_formdesigner.core.events).
+Re-exported from [`parrot_formdesigner.core.events.FormEventAbort`](API-Reference-parrot_formdesigner.core.events).
 
 ## Alias `SandboxContext`
 
-Re-exported from [`parrot_formdesigner.core.snippets.SandboxContext`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.SandboxContext`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Alias `SandboxOutcome`
 
-Re-exported from [`parrot_formdesigner.core.snippets.SandboxOutcome`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.SandboxOutcome`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Alias `SnippetBundle`
 
-Re-exported from [`parrot_formdesigner.core.snippets.SnippetBundle`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.SnippetBundle`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Class `TierRouter`
 

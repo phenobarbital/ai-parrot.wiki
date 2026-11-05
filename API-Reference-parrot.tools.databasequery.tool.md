@@ -1,12 +1,12 @@
 # parrot.tools.databasequery.tool
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/databasequery/tool.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/databasequery/tool.py)
 
 Database Query Tool migrated to use AbstractTool framework.
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Class `DatabaseQueryArgs`
 
@@ -190,12 +190,12 @@ Returns: `QueryLanguage`
 
 ## Alias `QueryLanguage`
 
-Re-exported from [`parrot.security.QueryLanguage`](ref:parrot.security).
+Re-exported from [`parrot.security.QueryLanguage`](API-Reference-parrot.security).
 
 ## Alias `QueryValidator`
 
-Re-exported from [`parrot.security.QueryValidator`](ref:parrot.security).
+Re-exported from [`parrot.security.QueryValidator`](API-Reference-parrot.security).
 
 ## Alias `normalize_driver`
 
-Re-exported from [`parrot.tools.databasequery.sources.normalize_driver`](ref:parrot.tools.databasequery.sources).
+Re-exported from [`parrot.tools.databasequery.sources.normalize_driver`](API-Reference-parrot.tools.databasequery.sources).

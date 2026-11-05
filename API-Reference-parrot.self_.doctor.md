@@ -1,6 +1,6 @@
 # parrot.self_.doctor
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/self_/doctor.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/self_/doctor.py)
 
 `parrot self doctor` checks (FEAT-633, spec §3 M3; rev 0.2 C14/C15; rev 0.5 C20/C23/C24). Read-only diagnostics.
 
@@ -34,11 +34,11 @@ Type: `dict[str, str]`
 
 ## Alias `InstallRoot`
 
-Re-exported from [`parrot.launcher.InstallRoot`](ref:parrot.launcher).
+Re-exported from [`parrot.launcher.InstallRoot`](API-Reference-parrot.launcher).
 
 ## Alias `MANAGED_PYTHON`
 
-Re-exported from [`parrot.launcher.MANAGED_PYTHON`](ref:parrot.launcher).
+Re-exported from [`parrot.launcher.MANAGED_PYTHON`](API-Reference-parrot.launcher).
 
 ## Attribute `PARROT_MCP_KEYS`
 
@@ -98,11 +98,11 @@ Returns: `str | None`
 
 ## Alias `managed_venv`
 
-Re-exported from [`parrot.self_.components.managed_venv`](ref:parrot.self_.components).
+Re-exported from [`parrot.self_.components.managed_venv`](API-Reference-parrot.self_.components).
 
 ## Alias `parrot_home`
 
-Re-exported from [`parrot.launcher.parrot_home`](ref:parrot.launcher).
+Re-exported from [`parrot.launcher.parrot_home`](API-Reference-parrot.launcher).
 
 ## Function `run_doctor`
 
@@ -124,4 +124,4 @@ Returns: `list[DoctorCheck]`
 
 ## Alias `script_path`
 
-Re-exported from [`parrot.launcher.script_path`](ref:parrot.launcher).
+Re-exported from [`parrot.launcher.script_path`](API-Reference-parrot.launcher).

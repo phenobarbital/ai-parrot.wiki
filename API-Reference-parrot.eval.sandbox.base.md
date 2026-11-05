@@ -1,6 +1,6 @@
 # parrot.eval.sandbox.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/eval/sandbox/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/eval/sandbox/base.py)
 
 Sandbox ABCs and NoopSandbox for the Generic Agent Evaluation Harness.
 
@@ -25,7 +25,7 @@ Key types
 
 ## Alias `AbstractBot`
 
-Re-exported from [`parrot.bots.abstract.AbstractBot`](ref:parrot.bots.abstract).
+Re-exported from [`parrot.bots.abstract.AbstractBot`](API-Reference-parrot.bots.abstract).
 
 ## Attribute `AgentFactory`
 

@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.types.product_counter
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/types/product_counter.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/types/product_counter.py)
 
 ProductCounter — product-on-counter displays on the shared cycle (FEAT-612).
 
@@ -9,35 +9,35 @@ Scores use the shared product/text/visual weighting with the configured ``ShelfC
 
 ## Alias `AbstractPlanogramType`
 
-Re-exported from [`parrot_pipelines.planogram.types.abstract.AbstractPlanogramType`](ref:parrot_pipelines.planogram.types.abstract).
+Re-exported from [`parrot_pipelines.planogram.types.abstract.AbstractPlanogramType`](API-Reference-parrot_pipelines.planogram.types.abstract).
 
 ## Alias `AnchorRule`
 
-Re-exported from [`parrot_pipelines.planogram.perception.slots.AnchorRule`](ref:parrot_pipelines.planogram.perception.slots).
+Re-exported from [`parrot_pipelines.planogram.perception.slots.AnchorRule`](API-Reference-parrot_pipelines.planogram.perception.slots).
 
 ## Alias `ComparisonResult`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.ComparisonResult`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.ComparisonResult`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `CycleContext`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.CycleContext`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.CycleContext`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `IdentificationResult`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.IdentificationResult`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.IdentificationResult`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `IdentifyStrategy`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.IdentifyStrategy`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.IdentifyStrategy`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `LayoutProfile`
 
-Re-exported from [`parrot_pipelines.planogram.layout.LayoutProfile`](ref:parrot_pipelines.planogram.layout).
+Re-exported from [`parrot_pipelines.planogram.layout.LayoutProfile`](API-Reference-parrot_pipelines.planogram.layout).
 
 ## Alias `PerceptionResult`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.PerceptionResult`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.PerceptionResult`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Class `ProductCounter`
 
@@ -106,28 +106,28 @@ Returns: `ComparisonResult`
 
 ## Alias `ReportingPolicy`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.definition.ReportingPolicy`](ref:parrot_pipelines.planogram.comparison.definition).
+Re-exported from [`parrot_pipelines.planogram.comparison.definition.ReportingPolicy`](API-Reference-parrot_pipelines.planogram.comparison.definition).
 
 ## Alias `ShapeKind`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.ShapeKind`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.ShapeKind`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `ShapeProfile`
 
-Re-exported from [`parrot_pipelines.planogram.perception.profiles.ShapeProfile`](ref:parrot_pipelines.planogram.perception.profiles).
+Re-exported from [`parrot_pipelines.planogram.perception.profiles.ShapeProfile`](API-Reference-parrot_pipelines.planogram.perception.profiles).
 
 ## Alias `compare_observations`
 
-Re-exported from [`parrot_pipelines.planogram.stages.compare.compare_observations`](ref:parrot_pipelines.planogram.stages.compare).
+Re-exported from [`parrot_pipelines.planogram.stages.compare.compare_observations`](API-Reference-parrot_pipelines.planogram.stages.compare).
 
 ## Alias `identify_image`
 
-Re-exported from [`parrot_pipelines.planogram.stages.identify.identify_image`](ref:parrot_pipelines.planogram.stages.identify).
+Re-exported from [`parrot_pipelines.planogram.stages.identify.identify_image`](API-Reference-parrot_pipelines.planogram.stages.identify).
 
 ## Alias `perceive_image`
 
-Re-exported from [`parrot_pipelines.planogram.stages.perceive.perceive_image`](ref:parrot_pipelines.planogram.stages.perceive).
+Re-exported from [`parrot_pipelines.planogram.stages.perceive.perceive_image`](API-Reference-parrot_pipelines.planogram.stages.perceive).
 
 ## Alias `resolve_layout_profile`
 
-Re-exported from [`parrot_pipelines.planogram.layout.resolve_layout_profile`](ref:parrot_pipelines.planogram.layout).
+Re-exported from [`parrot_pipelines.planogram.layout.resolve_layout_profile`](API-Reference-parrot_pipelines.planogram.layout).

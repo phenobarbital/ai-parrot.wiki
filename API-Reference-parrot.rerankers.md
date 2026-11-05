@@ -1,6 +1,6 @@
 # parrot.rerankers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/rerankers/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/rerankers/__init__.py)
 
 Reranker subsystem for AI-Parrot.
 
@@ -32,12 +32,12 @@ Lazy imports:
 
 ## Alias `AbstractReranker`
 
-Re-exported from [`parrot.rerankers.abstract.AbstractReranker`](ref:parrot.rerankers.abstract).
+Re-exported from [`parrot.rerankers.abstract.AbstractReranker`](API-Reference-parrot.rerankers.abstract).
 
 ## Alias `RerankedDocument`
 
-Re-exported from [`parrot.rerankers.models.RerankedDocument`](ref:parrot.rerankers.models).
+Re-exported from [`parrot.rerankers.models.RerankedDocument`](API-Reference-parrot.rerankers.models).
 
 ## Alias `RerankerConfig`
 
-Re-exported from [`parrot.rerankers.models.RerankerConfig`](ref:parrot.rerankers.models).
+Re-exported from [`parrot.rerankers.models.RerankerConfig`](API-Reference-parrot.rerankers.models).

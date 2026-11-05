@@ -1,6 +1,6 @@
 # parrot.storage.overflow
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/storage/overflow.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/storage/overflow.py)
 
 Generic artifact overflow store backed by any FileManagerInterface.
 
@@ -13,7 +13,7 @@ See wiki/stores/storage-backends.md for overflow store configuration.
 
 ## Alias `FileManagerInterface`
 
-Re-exported from [`parrot.interfaces.file.abstract.FileManagerInterface`](ref:parrot.interfaces.file.abstract).
+Re-exported from [`parrot.interfaces.file.abstract.FileManagerInterface`](API-Reference-parrot.interfaces.file.abstract).
 
 ## Class `OverflowStore`
 

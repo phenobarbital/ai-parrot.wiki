@@ -1,6 +1,6 @@
 # parrot.handlers.flows.checkpoints
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/flows/checkpoints.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/flows/checkpoints.py)
 
 HTTP ops handlers for AgentsFlow state checkpointing (FEAT-399, TASK-2055).
 
@@ -14,19 +14,19 @@ kind of store-backed record).
 
 ## Alias `AgentsFlow`
 
-Re-exported from [`parrot.bots.flows.flow.flow.AgentsFlow`](ref:parrot.bots.flows.flow.flow).
+Re-exported from [`parrot.bots.flows.flow.flow.AgentsFlow`](API-Reference-parrot.bots.flows.flow.flow).
 
 ## Alias `CheckpointNotFoundError`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.errors.CheckpointNotFoundError`](ref:parrot.bots.flows.core.checkpoint.errors).
+Re-exported from [`parrot.bots.flows.core.checkpoint.errors.CheckpointNotFoundError`](API-Reference-parrot.bots.flows.core.checkpoint.errors).
 
 ## Alias `CheckpointStore`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.store.base.CheckpointStore`](ref:parrot.bots.flows.core.checkpoint.store.base).
+Re-exported from [`parrot.bots.flows.core.checkpoint.store.base.CheckpointStore`](API-Reference-parrot.bots.flows.core.checkpoint.store.base).
 
 ## Alias `FLOW_CHECKPOINT_DURABLE_STORE`
 
-Re-exported from [`parrot.conf.FLOW_CHECKPOINT_DURABLE_STORE`](ref:parrot.conf).
+Re-exported from [`parrot.conf.FLOW_CHECKPOINT_DURABLE_STORE`](API-Reference-parrot.conf).
 
 ## Class `FlowCheckpointHandler`
 
@@ -85,8 +85,8 @@ Delete a flow's checkpoints from both tiers.
 
 ## Alias `FlowLockedError`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.errors.FlowLockedError`](ref:parrot.bots.flows.core.checkpoint.errors).
+Re-exported from [`parrot.bots.flows.core.checkpoint.errors.FlowLockedError`](API-Reference-parrot.bots.flows.core.checkpoint.errors).
 
 ## Alias `get_checkpoint_store`
 
-Re-exported from [`parrot.bots.flows.core.checkpoint.store.factory.get_checkpoint_store`](ref:parrot.bots.flows.core.checkpoint.store.factory).
+Re-exported from [`parrot.bots.flows.core.checkpoint.store.factory.get_checkpoint_store`](API-Reference-parrot.bots.flows.core.checkpoint.store.factory).

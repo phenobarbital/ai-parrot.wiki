@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.sinks.postgres_table
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/sinks/postgres_table.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/sinks/postgres_table.py)
 
 `PostgresTableSink` — an arbitrary Postgres table owned by a single form.
 
@@ -19,19 +19,19 @@ sink_aliases`) and the additive-only rule.
 
 ## Alias `AbstractSubmissionSink`
 
-Re-exported from [`parrot_formdesigner.services.sinks.base.AbstractSubmissionSink`](ref:parrot_formdesigner.services.sinks.base).
+Re-exported from [`parrot_formdesigner.services.sinks.base.AbstractSubmissionSink`](API-Reference-parrot_formdesigner.services.sinks.base).
 
 ## Alias `FieldType`
 
-Re-exported from [`parrot_formdesigner.core.types.FieldType`](ref:parrot_formdesigner.core.types).
+Re-exported from [`parrot_formdesigner.core.types.FieldType`](API-Reference-parrot_formdesigner.core.types).
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSubmission`
 
-Re-exported from [`parrot_formdesigner.services.submissions.FormSubmission`](ref:parrot_formdesigner.services.submissions).
+Re-exported from [`parrot_formdesigner.services.submissions.FormSubmission`](API-Reference-parrot_formdesigner.services.submissions).
 
 ## Class `PostgresTableSink`
 
@@ -118,40 +118,40 @@ Returns: `list[FormSubmission]`
 
 ## Alias `PostgresTableTarget`
 
-Re-exported from [`parrot_formdesigner.core.persistence.PostgresTableTarget`](ref:parrot_formdesigner.core.persistence).
+Re-exported from [`parrot_formdesigner.core.persistence.PostgresTableTarget`](API-Reference-parrot_formdesigner.core.persistence).
 
 ## Alias `SinkAliasRegistry`
 
-Re-exported from [`parrot_formdesigner.services.sink_aliases.SinkAliasRegistry`](ref:parrot_formdesigner.services.sink_aliases).
+Re-exported from [`parrot_formdesigner.services.sink_aliases.SinkAliasRegistry`](API-Reference-parrot_formdesigner.services.sink_aliases).
 
 ## Alias `SinkCapability`
 
-Re-exported from [`parrot_formdesigner.core.persistence.SinkCapability`](ref:parrot_formdesigner.core.persistence).
+Re-exported from [`parrot_formdesigner.core.persistence.SinkCapability`](API-Reference-parrot_formdesigner.core.persistence).
 
 ## Alias `SinkTargetMismatchError`
 
-Re-exported from [`parrot_formdesigner.services.sinks.base.SinkTargetMismatchError`](ref:parrot_formdesigner.services.sinks.base).
+Re-exported from [`parrot_formdesigner.services.sinks.base.SinkTargetMismatchError`](API-Reference-parrot_formdesigner.services.sinks.base).
 
 ## Alias `SinkUnavailableError`
 
-Re-exported from [`parrot_formdesigner.services.sinks.base.SinkUnavailableError`](ref:parrot_formdesigner.services.sinks.base).
+Re-exported from [`parrot_formdesigner.services.sinks.base.SinkUnavailableError`](API-Reference-parrot_formdesigner.services.sinks.base).
 
 ## Alias `column_names_for`
 
-Re-exported from [`parrot_formdesigner.services.sinks.mapper.column_names_for`](ref:parrot_formdesigner.services.sinks.mapper).
+Re-exported from [`parrot_formdesigner.services.sinks.mapper.column_names_for`](API-Reference-parrot_formdesigner.services.sinks.mapper).
 
 ## Alias `field_types_for`
 
-Re-exported from [`parrot_formdesigner.services.sinks.mapper.field_types_for`](ref:parrot_formdesigner.services.sinks.mapper).
+Re-exported from [`parrot_formdesigner.services.sinks.mapper.field_types_for`](API-Reference-parrot_formdesigner.services.sinks.mapper).
 
 ## Alias `qualified_table`
 
-Re-exported from [`parrot_formdesigner.services._identifiers.qualified_table`](ref:parrot_formdesigner.services._identifiers).
+Re-exported from [`parrot_formdesigner.services._identifiers.qualified_table`](API-Reference-parrot_formdesigner.services._identifiers).
 
 ## Alias `validate_identifier`
 
-Re-exported from [`parrot_formdesigner.services._identifiers.validate_identifier`](ref:parrot_formdesigner.services._identifiers).
+Re-exported from [`parrot_formdesigner.services._identifiers.validate_identifier`](API-Reference-parrot_formdesigner.services._identifiers).
 
 ## Alias `voice_capable_columns`
 
-Re-exported from [`parrot_formdesigner.services.sinks.mapper.voice_capable_columns`](ref:parrot_formdesigner.services.sinks.mapper).
+Re-exported from [`parrot_formdesigner.services.sinks.mapper.voice_capable_columns`](API-Reference-parrot_formdesigner.services.sinks.mapper).

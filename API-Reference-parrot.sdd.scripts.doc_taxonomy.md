@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.doc_taxonomy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/sdd/scripts/doc_taxonomy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/scripts/doc_taxonomy.py)
 
 List SDD docs by ``projects``/``tags`` frontmatter (FEAT-576).
 
@@ -69,12 +69,12 @@ Returns: `int`
 
 ## Alias `normalize_project`
 
-Re-exported from [`parrot.sdd.scripts.sdd_meta.normalize_project`](ref:parrot.sdd.scripts.sdd_meta).
+Re-exported from [`parrot.sdd.scripts.sdd_meta.normalize_project`](API-Reference-parrot.sdd.scripts.sdd_meta).
 
 ## Alias `normalize_tag`
 
-Re-exported from [`parrot.sdd.scripts.sdd_meta.normalize_tag`](ref:parrot.sdd.scripts.sdd_meta).
+Re-exported from [`parrot.sdd.scripts.sdd_meta.normalize_tag`](API-Reference-parrot.sdd.scripts.sdd_meta).
 
 ## Alias `parse_taxonomy`
 
-Re-exported from [`parrot.sdd.scripts.sdd_meta.parse_taxonomy`](ref:parrot.sdd.scripts.sdd_meta).
+Re-exported from [`parrot.sdd.scripts.sdd_meta.parse_taxonomy`](API-Reference-parrot.sdd.scripts.sdd_meta).

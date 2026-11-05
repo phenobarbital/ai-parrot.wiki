@@ -1,26 +1,26 @@
 # parrot.knowledge.wiki.schema.render
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/schema/render.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/schema/render.py)
 
 Deterministic projection of schema records into wiki pages (FEAT-600 M1).
 
 ## Alias `ColumnRecord`
 
-Re-exported from [`parrot.knowledge.wiki.schema.models.ColumnRecord`](ref:parrot.knowledge.wiki.schema.models).
+Re-exported from [`parrot.knowledge.wiki.schema.models.ColumnRecord`](API-Reference-parrot.knowledge.wiki.schema.models).
 
 ## Attribute `Edge`
 
 ## Alias `SchemaSourceConfig`
 
-Re-exported from [`parrot.knowledge.wiki.schema.models.SchemaSourceConfig`](ref:parrot.knowledge.wiki.schema.models).
+Re-exported from [`parrot.knowledge.wiki.schema.models.SchemaSourceConfig`](API-Reference-parrot.knowledge.wiki.schema.models).
 
 ## Alias `TableMetadata`
 
-Re-exported from [`parrot.knowledge.wiki.schema.table_metadata.TableMetadata`](ref:parrot.knowledge.wiki.schema.table_metadata).
+Re-exported from [`parrot.knowledge.wiki.schema.table_metadata.TableMetadata`](API-Reference-parrot.knowledge.wiki.schema.table_metadata).
 
 ## Alias `TableRecord`
 
-Re-exported from [`parrot.knowledge.wiki.schema.models.TableRecord`](ref:parrot.knowledge.wiki.schema.models).
+Re-exported from [`parrot.knowledge.wiki.schema.models.TableRecord`](API-Reference-parrot.knowledge.wiki.schema.models).
 
 ## Attribute `VOLATILE_FIELDS`
 
@@ -28,7 +28,7 @@ Type: `tuple[str, ...]`
 
 ## Alias `WikiPageRecord`
 
-Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Function `content_hash`
 
@@ -94,12 +94,12 @@ Returns: `WikiPageRecord` — Source wiki page.
 
 ## Alias `schema_concept_id`
 
-Re-exported from [`parrot.knowledge.wiki.schema.ids.schema_concept_id`](ref:parrot.knowledge.wiki.schema.ids).
+Re-exported from [`parrot.knowledge.wiki.schema.ids.schema_concept_id`](API-Reference-parrot.knowledge.wiki.schema.ids).
 
 ## Alias `source_concept_id`
 
-Re-exported from [`parrot.knowledge.wiki.schema.ids.source_concept_id`](ref:parrot.knowledge.wiki.schema.ids).
+Re-exported from [`parrot.knowledge.wiki.schema.ids.source_concept_id`](API-Reference-parrot.knowledge.wiki.schema.ids).
 
 ## Alias `table_concept_id`
 
-Re-exported from [`parrot.knowledge.wiki.schema.ids.table_concept_id`](ref:parrot.knowledge.wiki.schema.ids).
+Re-exported from [`parrot.knowledge.wiki.schema.ids.table_concept_id`](API-Reference-parrot.knowledge.wiki.schema.ids).

@@ -1,6 +1,6 @@
 # parrot.core.events.lifecycle.legacy_bridge
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/core/events/lifecycle/legacy_bridge.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/core/events/lifecycle/legacy_bridge.py)
 
 _LegacyEventBridge — routes new typed events back to legacy _listeners callbacks.
 
@@ -16,6 +16,6 @@ continues to work unchanged, while new code can subscribe to typed events direct
 
 ## Alias `AgentStatusChangedEvent`
 
-Re-exported from [`parrot.core.events.lifecycle.events.AgentStatusChangedEvent`](ref:parrot.core.events.lifecycle.events).
+Re-exported from [`parrot.core.events.lifecycle.events.AgentStatusChangedEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Attribute `logger`

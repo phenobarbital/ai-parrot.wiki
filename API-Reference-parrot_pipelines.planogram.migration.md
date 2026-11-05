@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.migration
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/migration.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/migration.py)
 
 Offline configuration migration for the perceive → identify → compare cycle (FEAT-574).
 
@@ -38,7 +38,7 @@ Fields:
 
 ## Alias `SlotsDefinitionError`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.definition.SlotsDefinitionError`](ref:parrot_pipelines.planogram.comparison.definition).
+Re-exported from [`parrot_pipelines.planogram.comparison.definition.SlotsDefinitionError`](API-Reference-parrot_pipelines.planogram.comparison.definition).
 
 ## Function `check_row`
 
@@ -71,7 +71,7 @@ Raises:
 
 ## Alias `load_slots_definition`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.definition.load_slots_definition`](ref:parrot_pipelines.planogram.comparison.definition).
+Re-exported from [`parrot_pipelines.planogram.comparison.definition.load_slots_definition`](API-Reference-parrot_pipelines.planogram.comparison.definition).
 
 ## Attribute `logger`
 
@@ -89,4 +89,4 @@ Returns: `List[PreflightRow]` — One PreflightRow per active configuration (unk
 
 ## Alias `validate_bindings`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.definition.validate_bindings`](ref:parrot_pipelines.planogram.comparison.definition).
+Re-exported from [`parrot_pipelines.planogram.comparison.definition.validate_bindings`](API-Reference-parrot_pipelines.planogram.comparison.definition).

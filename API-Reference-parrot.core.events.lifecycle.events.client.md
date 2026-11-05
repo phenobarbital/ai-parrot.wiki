@@ -1,6 +1,6 @@
 # parrot.core.events.lifecycle.events.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/core/events/lifecycle/events/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/core/events/lifecycle/events/client.py)
 
 LLM Client lifecycle events.
 
@@ -242,4 +242,4 @@ Fields:
 
 ## Alias `UsageAttribution`
 
-Re-exported from [`parrot.observability.attribution.UsageAttribution`](ref:parrot.observability.attribution).
+Re-exported from [`parrot.observability.attribution.UsageAttribution`](API-Reference-parrot.observability.attribution).

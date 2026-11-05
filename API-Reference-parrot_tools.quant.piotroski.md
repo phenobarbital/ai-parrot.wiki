@@ -1,6 +1,6 @@
 # parrot_tools.quant.piotroski
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/quant/piotroski.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/quant/piotroski.py)
 
 Piotroski F-Score Calculator for QuantToolkit.
 
@@ -30,7 +30,7 @@ Score Interpretation:
 
 ## Alias `PiotroskiInput`
 
-Re-exported from [`parrot_tools.quant.models.PiotroskiInput`](ref:parrot_tools.quant.models).
+Re-exported from [`parrot_tools.quant.models.PiotroskiInput`](API-Reference-parrot_tools.quant.models).
 
 ## Function `batch_piotroski_scores`
 

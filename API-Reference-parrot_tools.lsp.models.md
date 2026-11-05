@@ -1,6 +1,6 @@
 # parrot_tools.lsp.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/lsp/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/lsp/models.py)
 
 Data models for the LSP research pilot (FEAT-580, M1).
 

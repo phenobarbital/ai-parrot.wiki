@@ -1,6 +1,6 @@
 # parrot.tools.executors.local
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/executors/local.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/executors/local.py)
 
 In-process reference executor.
 
@@ -11,7 +11,7 @@ behaviour stays consistent across runtimes.
 
 ## Alias `AbstractToolExecutor`
 
-Re-exported from [`parrot.tools.executors.abstract.AbstractToolExecutor`](ref:parrot.tools.executors.abstract).
+Re-exported from [`parrot.tools.executors.abstract.AbstractToolExecutor`](API-Reference-parrot.tools.executors.abstract).
 
 ## Class `LocalToolExecutor`
 
@@ -40,12 +40,12 @@ Returns: `'ToolResult'`
 
 ## Alias `ToolExecutionEnvelope`
 
-Re-exported from [`parrot.tools.executors.abstract.ToolExecutionEnvelope`](ref:parrot.tools.executors.abstract).
+Re-exported from [`parrot.tools.executors.abstract.ToolExecutionEnvelope`](API-Reference-parrot.tools.executors.abstract).
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot.tools.abstract.ToolResult`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.ToolResult`](API-Reference-parrot.tools.abstract).
 
 ## Alias `run_envelope_inprocess`
 
-Re-exported from [`parrot.tools.executors.runner.run_envelope_inprocess`](ref:parrot.tools.executors.runner).
+Re-exported from [`parrot.tools.executors.runner.run_envelope_inprocess`](API-Reference-parrot.tools.executors.runner).

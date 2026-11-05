@@ -1,6 +1,6 @@
 # parrot_formdesigner.renderers.telegram.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/renderers/telegram/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/renderers/telegram/models.py)
 
 Data models for the Telegram form renderer.
 
@@ -9,7 +9,7 @@ used by TelegramRenderer and TelegramFormRouter.
 
 ## Alias `FieldType`
 
-Re-exported from [`parrot_formdesigner.core.types.FieldType`](ref:parrot_formdesigner.core.types).
+Re-exported from [`parrot_formdesigner.core.types.FieldType`](API-Reference-parrot_formdesigner.core.types).
 
 ## Class `FormActionCallback`
 

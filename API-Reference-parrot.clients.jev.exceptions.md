@@ -1,6 +1,6 @@
 # parrot.clients.jev.exceptions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-jev/src/parrot/clients/jev/exceptions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-jev/src/parrot/clients/jev/exceptions.py)
 
 Exceptions raised by :class:`~parrot.clients.jev.JevClient`.
 
@@ -68,7 +68,7 @@ The server failed to process the request (5xx).
 
 ## Alias `ParrotError`
 
-Re-exported from [`parrot.exceptions.ParrotError`](ref:parrot.exceptions).
+Re-exported from [`parrot.exceptions.ParrotError`](API-Reference-parrot.exceptions).
 
 ## Attribute `REQUEST_ID_HEADER`
 

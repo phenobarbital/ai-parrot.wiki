@@ -1,6 +1,6 @@
 # parrot.a2a.security
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/a2a/security.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/a2a/security.py)
 
 A2A Security - Authentication and authorization for agent-to-agent communication.
 
@@ -13,7 +13,7 @@ This module provides comprehensive security for A2A networks including:
 
 ## Alias `A2AClient`
 
-Re-exported from [`parrot.a2a.client.A2AClient`](ref:parrot.a2a.client).
+Re-exported from [`parrot.a2a.client.A2AClient`](API-Reference-parrot.a2a.client).
 
 ## Class `A2ASecurityMiddleware`
 

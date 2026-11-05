@@ -1,6 +1,6 @@
 # parrot.memory.compaction.budget
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/memory/compaction/budget.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/memory/compaction/budget.py)
 
 Budget resolution and calibration math for per-turn conversation compaction (FEAT-525).
 
@@ -11,19 +11,19 @@ pure calibration functions that both ``ConversationMemory.add_turn``
 
 ## Alias `CALIBRATION_MAX`
 
-Re-exported from [`parrot.memory.compaction.models.CALIBRATION_MAX`](ref:parrot.memory.compaction.models).
+Re-exported from [`parrot.memory.compaction.models.CALIBRATION_MAX`](API-Reference-parrot.memory.compaction.models).
 
 ## Alias `CALIBRATION_MIN`
 
-Re-exported from [`parrot.memory.compaction.models.CALIBRATION_MIN`](ref:parrot.memory.compaction.models).
+Re-exported from [`parrot.memory.compaction.models.CALIBRATION_MIN`](API-Reference-parrot.memory.compaction.models).
 
 ## Alias `EWMA_ALPHA`
 
-Re-exported from [`parrot.memory.compaction.models.EWMA_ALPHA`](ref:parrot.memory.compaction.models).
+Re-exported from [`parrot.memory.compaction.models.EWMA_ALPHA`](API-Reference-parrot.memory.compaction.models).
 
 ## Alias `FALLBACK_WINDOW`
 
-Re-exported from [`parrot.memory.compaction.models.FALLBACK_WINDOW`](ref:parrot.memory.compaction.models).
+Re-exported from [`parrot.memory.compaction.models.FALLBACK_WINDOW`](API-Reference-parrot.memory.compaction.models).
 
 ## Attribute `MODEL_WINDOWS`
 

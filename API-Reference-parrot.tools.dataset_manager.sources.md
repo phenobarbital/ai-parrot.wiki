@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.sources
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/__init__.py)
 
 DataSource implementations for DatasetManager.
 
@@ -23,56 +23,56 @@ Available source types:
 
 ## Alias `AirtableSource`
 
-Re-exported from [`parrot.tools.dataset_manager.sources.airtable.AirtableSource`](ref:parrot.tools.dataset_manager.sources.airtable).
+Re-exported from [`parrot.tools.dataset_manager.sources.airtable.AirtableSource`](API-Reference-parrot.tools.dataset_manager.sources.airtable).
 
 ## Alias `CompositeDataSource`
 
-Re-exported from [`parrot.tools.dataset_manager.sources.composite.CompositeDataSource`](ref:parrot.tools.dataset_manager.sources.composite).
+Re-exported from [`parrot.tools.dataset_manager.sources.composite.CompositeDataSource`](API-Reference-parrot.tools.dataset_manager.sources.composite).
 
 ## Alias `DataSource`
 
-Re-exported from [`parrot.tools.dataset_manager.sources.base.DataSource`](ref:parrot.tools.dataset_manager.sources.base).
+Re-exported from [`parrot.tools.dataset_manager.sources.base.DataSource`](API-Reference-parrot.tools.dataset_manager.sources.base).
 
 ## Alias `DeltaTableSource`
 
-Re-exported from [`parrot.tools.dataset_manager.sources.deltatable.DeltaTableSource`](ref:parrot.tools.dataset_manager.sources.deltatable).
+Re-exported from [`parrot.tools.dataset_manager.sources.deltatable.DeltaTableSource`](API-Reference-parrot.tools.dataset_manager.sources.deltatable).
 
 ## Alias `IcebergSource`
 
-Re-exported from [`parrot.tools.dataset_manager.sources.iceberg.IcebergSource`](ref:parrot.tools.dataset_manager.sources.iceberg).
+Re-exported from [`parrot.tools.dataset_manager.sources.iceberg.IcebergSource`](API-Reference-parrot.tools.dataset_manager.sources.iceberg).
 
 ## Alias `InMemorySource`
 
-Re-exported from [`parrot.tools.dataset_manager.sources.memory.InMemorySource`](ref:parrot.tools.dataset_manager.sources.memory).
+Re-exported from [`parrot.tools.dataset_manager.sources.memory.InMemorySource`](API-Reference-parrot.tools.dataset_manager.sources.memory).
 
 ## Alias `JoinSpec`
 
-Re-exported from [`parrot.tools.dataset_manager.sources.composite.JoinSpec`](ref:parrot.tools.dataset_manager.sources.composite).
+Re-exported from [`parrot.tools.dataset_manager.sources.composite.JoinSpec`](API-Reference-parrot.tools.dataset_manager.sources.composite).
 
 ## Alias `MongoSource`
 
-Re-exported from [`parrot.tools.dataset_manager.sources.mongo.MongoSource`](ref:parrot.tools.dataset_manager.sources.mongo).
+Re-exported from [`parrot.tools.dataset_manager.sources.mongo.MongoSource`](API-Reference-parrot.tools.dataset_manager.sources.mongo).
 
 ## Alias `MultiQuerySlugSource`
 
-Re-exported from [`parrot.tools.dataset_manager.sources.query_slug.MultiQuerySlugSource`](ref:parrot.tools.dataset_manager.sources.query_slug).
+Re-exported from [`parrot.tools.dataset_manager.sources.query_slug.MultiQuerySlugSource`](API-Reference-parrot.tools.dataset_manager.sources.query_slug).
 
 ## Alias `QuerySlugSource`
 
-Re-exported from [`parrot.tools.dataset_manager.sources.query_slug.QuerySlugSource`](ref:parrot.tools.dataset_manager.sources.query_slug).
+Re-exported from [`parrot.tools.dataset_manager.sources.query_slug.QuerySlugSource`](API-Reference-parrot.tools.dataset_manager.sources.query_slug).
 
 ## Alias `SQLQuerySource`
 
-Re-exported from [`parrot.tools.dataset_manager.sources.sql.SQLQuerySource`](ref:parrot.tools.dataset_manager.sources.sql).
+Re-exported from [`parrot.tools.dataset_manager.sources.sql.SQLQuerySource`](API-Reference-parrot.tools.dataset_manager.sources.sql).
 
 ## Alias `SmartsheetSource`
 
-Re-exported from [`parrot.tools.dataset_manager.sources.smartsheet.SmartsheetSource`](ref:parrot.tools.dataset_manager.sources.smartsheet).
+Re-exported from [`parrot.tools.dataset_manager.sources.smartsheet.SmartsheetSource`](API-Reference-parrot.tools.dataset_manager.sources.smartsheet).
 
 ## Alias `TableSource`
 
-Re-exported from [`parrot.tools.dataset_manager.sources.table.TableSource`](ref:parrot.tools.dataset_manager.sources.table).
+Re-exported from [`parrot.tools.dataset_manager.sources.table.TableSource`](API-Reference-parrot.tools.dataset_manager.sources.table).
 
 ## Alias `request_scoped_copy`
 
-Re-exported from [`parrot.tools.dataset_manager.sources.scoped_copy.request_scoped_copy`](ref:parrot.tools.dataset_manager.sources.scoped_copy).
+Re-exported from [`parrot.tools.dataset_manager.sources.scoped_copy.request_scoped_copy`](API-Reference-parrot.tools.dataset_manager.sources.scoped_copy).

@@ -1,6 +1,6 @@
 # parrot.bots.database.toolkits.sql
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/database/toolkits/sql.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/database/toolkits/sql.py)
 
 SQLToolkit — common SQL operations with overridable dialect hooks.
 
@@ -14,31 +14,31 @@ supported backend. Query builders emit ``$1, $2, …`` positional placeholders.
 
 ## Alias `CachePartition`
 
-Re-exported from [`parrot.bots.database.cache.CachePartition`](ref:parrot.bots.database.cache).
+Re-exported from [`parrot.bots.database.cache.CachePartition`](API-Reference-parrot.bots.database.cache).
 
 ## Alias `Completeness`
 
-Re-exported from [`parrot.bots.database.models.Completeness`](ref:parrot.bots.database.models).
+Re-exported from [`parrot.bots.database.models.Completeness`](API-Reference-parrot.bots.database.models).
 
 ## Alias `DatabaseToolkit`
 
-Re-exported from [`parrot.bots.database.toolkits.base.DatabaseToolkit`](ref:parrot.bots.database.toolkits.base).
+Re-exported from [`parrot.bots.database.toolkits.base.DatabaseToolkit`](API-Reference-parrot.bots.database.toolkits.base).
 
 ## Alias `QueryExecutionResponse`
 
-Re-exported from [`parrot.bots.database.models.QueryExecutionResponse`](ref:parrot.bots.database.models).
+Re-exported from [`parrot.bots.database.models.QueryExecutionResponse`](API-Reference-parrot.bots.database.models).
 
 ## Alias `QueryRetryConfig`
 
-Re-exported from [`parrot.bots.database.retries.QueryRetryConfig`](ref:parrot.bots.database.retries).
+Re-exported from [`parrot.bots.database.retries.QueryRetryConfig`](API-Reference-parrot.bots.database.retries).
 
 ## Alias `RetryContext`
 
-Re-exported from [`parrot.bots.database.retries.RetryContext`](ref:parrot.bots.database.retries).
+Re-exported from [`parrot.bots.database.retries.RetryContext`](API-Reference-parrot.bots.database.retries).
 
 ## Alias `SQLRetryHandler`
 
-Re-exported from [`parrot.bots.database.retries.SQLRetryHandler`](ref:parrot.bots.database.retries).
+Re-exported from [`parrot.bots.database.retries.SQLRetryHandler`](API-Reference-parrot.bots.database.retries).
 
 ## Class `SQLToolkit`
 
@@ -180,4 +180,4 @@ Returns: `Dict[str, Any]` — Dict with ``valid``, ``errors``, and ``referenced_
 
 ## Alias `TableMetadata`
 
-Re-exported from [`parrot.bots.database.models.TableMetadata`](ref:parrot.bots.database.models).
+Re-exported from [`parrot.bots.database.models.TableMetadata`](API-Reference-parrot.bots.database.models).

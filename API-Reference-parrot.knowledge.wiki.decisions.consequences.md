@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.decisions.consequences
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/consequences.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/consequences.py)
 
 Consequence evaluation for spec-declared decisions (FEAT-784 Module 6).
 
@@ -10,35 +10,35 @@ spec canonicalization and the two digests. The evaluator lives below the
 
 ## Alias `ADR_SOURCE_UNAVAILABLE`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_SOURCE_UNAVAILABLE`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_SOURCE_UNAVAILABLE`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `APPROVAL_MANIFEST_INVALID`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.APPROVAL_MANIFEST_INVALID`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.APPROVAL_MANIFEST_INVALID`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `AUDIT_NOT_CONFIGURED`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.AUDIT_NOT_CONFIGURED`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.AUDIT_NOT_CONFIGURED`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `ApprovalAdapter`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.approvals.ApprovalAdapter`](ref:parrot.knowledge.wiki.decisions.approvals).
+Re-exported from [`parrot.knowledge.wiki.decisions.approvals.ApprovalAdapter`](API-Reference-parrot.knowledge.wiki.decisions.approvals).
 
 ## Alias `ApprovalManifest`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.approvals.ApprovalManifest`](ref:parrot.knowledge.wiki.decisions.approvals).
+Re-exported from [`parrot.knowledge.wiki.decisions.approvals.ApprovalManifest`](API-Reference-parrot.knowledge.wiki.decisions.approvals).
 
 ## Alias `BaseWikiStore`
 
-Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `BlastRadiusOutput`
 
-Re-exported from [`parrot.knowledge.wiki.structural.service.BlastRadiusOutput`](ref:parrot.knowledge.wiki.structural.service).
+Re-exported from [`parrot.knowledge.wiki.structural.service.BlastRadiusOutput`](API-Reference-parrot.knowledge.wiki.structural.service).
 
 ## Alias `ConflictWaiver`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.spec_entries.ConflictWaiver`](ref:parrot.knowledge.wiki.decisions.spec_entries).
+Re-exported from [`parrot.knowledge.wiki.decisions.spec_entries.ConflictWaiver`](API-Reference-parrot.knowledge.wiki.decisions.spec_entries).
 
 ## Class `ConsequenceReport`
 
@@ -124,31 +124,31 @@ Attributes:
 
 ## Alias `DECISION_REF_HISTORICAL`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DECISION_REF_HISTORICAL`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DECISION_REF_HISTORICAL`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionConfig`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionConfig`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionConfig`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionDiagnostic`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionDiagnostic`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionDiagnostic`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionError`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionError`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionError`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionRecord`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionRecord`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionRecord`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionRef`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionRef`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionRef`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionRepository`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.repository.DecisionRepository`](ref:parrot.knowledge.wiki.decisions.repository).
+Re-exported from [`parrot.knowledge.wiki.decisions.repository.DecisionRepository`](API-Reference-parrot.knowledge.wiki.decisions.repository).
 
 ## Attribute `EXIT_CODES`
 
@@ -215,81 +215,81 @@ Attributes:
 
 ## Alias `InventorySnapshot`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.inventory.InventorySnapshot`](ref:parrot.knowledge.wiki.decisions.inventory).
+Re-exported from [`parrot.knowledge.wiki.decisions.inventory.InventorySnapshot`](API-Reference-parrot.knowledge.wiki.decisions.inventory).
 
 ## Alias `RULES_VERSION`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.inventory.RULES_VERSION`](ref:parrot.knowledge.wiki.decisions.inventory).
+Re-exported from [`parrot.knowledge.wiki.decisions.inventory.RULES_VERSION`](API-Reference-parrot.knowledge.wiki.decisions.inventory).
 
 ## Alias `ResolvedTarget`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.scope.ResolvedTarget`](ref:parrot.knowledge.wiki.decisions.scope).
+Re-exported from [`parrot.knowledge.wiki.decisions.scope.ResolvedTarget`](API-Reference-parrot.knowledge.wiki.decisions.scope).
 
 ## Alias `SCOPE_INCOMPLETE`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.SCOPE_INCOMPLETE`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.SCOPE_INCOMPLETE`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `SNAPSHOT_UNSTABLE`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.SNAPSHOT_UNSTABLE`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.SNAPSHOT_UNSTABLE`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `SPEC_BLOCK_MISSING`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.SPEC_BLOCK_MISSING`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.SPEC_BLOCK_MISSING`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `SPEC_DANGLING_REF`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.SPEC_DANGLING_REF`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.SPEC_DANGLING_REF`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `SPEC_INVALID_ID`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.SPEC_INVALID_ID`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.SPEC_INVALID_ID`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `SUPERSESSION_INVALID`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.SUPERSESSION_INVALID`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.SUPERSESSION_INVALID`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `SnapshotManifest`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.inventory.SnapshotManifest`](ref:parrot.knowledge.wiki.decisions.inventory).
+Re-exported from [`parrot.knowledge.wiki.decisions.inventory.SnapshotManifest`](API-Reference-parrot.knowledge.wiki.decisions.inventory).
 
 ## Alias `SpecDecisionEntry`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.spec_entries.SpecDecisionEntry`](ref:parrot.knowledge.wiki.decisions.spec_entries).
+Re-exported from [`parrot.knowledge.wiki.decisions.spec_entries.SpecDecisionEntry`](API-Reference-parrot.knowledge.wiki.decisions.spec_entries).
 
 ## Alias `SpecDecisionsBlock`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.spec_entries.SpecDecisionsBlock`](ref:parrot.knowledge.wiki.decisions.spec_entries).
+Re-exported from [`parrot.knowledge.wiki.decisions.spec_entries.SpecDecisionsBlock`](API-Reference-parrot.knowledge.wiki.decisions.spec_entries).
 
 ## Attribute `Status`
 
 ## Alias `StructuralService`
 
-Re-exported from [`parrot.knowledge.wiki.structural.service.StructuralService`](ref:parrot.knowledge.wiki.structural.service).
+Re-exported from [`parrot.knowledge.wiki.structural.service.StructuralService`](API-Reference-parrot.knowledge.wiki.structural.service).
 
 ## Alias `TARGET_FOREIGN`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.TARGET_FOREIGN`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.TARGET_FOREIGN`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `TARGET_UNRESOLVED`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.TARGET_UNRESOLVED`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.TARGET_UNRESOLVED`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `TAXONOMY_INVALID`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.TAXONOMY_INVALID`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.TAXONOMY_INVALID`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `TargetResolver`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.scope.TargetResolver`](ref:parrot.knowledge.wiki.decisions.scope).
+Re-exported from [`parrot.knowledge.wiki.decisions.scope.TargetResolver`](API-Reference-parrot.knowledge.wiki.decisions.scope).
 
 ## Alias `Taxonomy`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.taxonomy.Taxonomy`](ref:parrot.knowledge.wiki.decisions.taxonomy).
+Re-exported from [`parrot.knowledge.wiki.decisions.taxonomy.Taxonomy`](API-Reference-parrot.knowledge.wiki.decisions.taxonomy).
 
 ## Alias `WAIVER_INVALID`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.WAIVER_INVALID`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.WAIVER_INVALID`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Function `audit_configured`
 
@@ -306,7 +306,7 @@ Returns: `bool`
 
 ## Alias `canonical_block_bytes`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.spec_entries.canonical_block_bytes`](ref:parrot.knowledge.wiki.decisions.spec_entries).
+Re-exported from [`parrot.knowledge.wiki.decisions.spec_entries.canonical_block_bytes`](API-Reference-parrot.knowledge.wiki.decisions.spec_entries).
 
 ## Function `canonicalize_spec`
 
@@ -366,11 +366,11 @@ Returns: `str`
 
 ## Alias `parse_spec_decisions`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.spec_entries.parse_spec_decisions`](ref:parrot.knowledge.wiki.decisions.spec_entries).
+Re-exported from [`parrot.knowledge.wiki.decisions.spec_entries.parse_spec_decisions`](API-Reference-parrot.knowledge.wiki.decisions.spec_entries).
 
 ## Alias `spec_decision_id`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.codec.spec_decision_id`](ref:parrot.knowledge.wiki.decisions.codec).
+Re-exported from [`parrot.knowledge.wiki.decisions.codec.spec_decision_id`](API-Reference-parrot.knowledge.wiki.decisions.codec).
 
 ## Function `status_precedence`
 
@@ -386,4 +386,4 @@ Returns: `str`
 
 ## Alias `verify_freshness`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.evidence.verify_freshness`](ref:parrot.knowledge.wiki.decisions.evidence).
+Re-exported from [`parrot.knowledge.wiki.decisions.evidence.verify_freshness`](API-Reference-parrot.knowledge.wiki.decisions.evidence).

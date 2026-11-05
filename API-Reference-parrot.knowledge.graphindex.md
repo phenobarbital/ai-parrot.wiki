@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/graphindex/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/graphindex/__init__.py)
 
 GraphIndex — Structured Knowledge Graph Indexing for AI-Parrot.
 
@@ -18,52 +18,52 @@ The agent-facing toolkit lives in ``parrot_tools.graphindex.toolkit``.
 
 ## Alias `AssertionMeta`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.AssertionMeta`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.AssertionMeta`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `BuildResult`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.BuildResult`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.BuildResult`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `CommitReceipt`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.CommitReceipt`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.CommitReceipt`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `EdgeKind`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.EdgeKind`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.EdgeKind`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `GraphProjectionReport`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.GraphProjectionReport`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.GraphProjectionReport`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `GraphUpdate`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.GraphUpdate`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.GraphUpdate`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `IngestResult`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.IngestResult`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.IngestResult`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `NodeKind`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.NodeKind`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.NodeKind`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `Provenance`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.Provenance`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.Provenance`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `SourceConfig`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.SourceConfig`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.SourceConfig`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `UniversalEdge`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.UniversalEdge`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.UniversalEdge`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `UniversalNode`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `stable_edge_id`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.stable_edge_id`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.stable_edge_id`](API-Reference-parrot.knowledge.graphindex.schema).

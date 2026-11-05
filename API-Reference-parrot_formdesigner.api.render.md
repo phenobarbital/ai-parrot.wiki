@@ -1,6 +1,6 @@
 # parrot_formdesigner.api.render
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/api/render.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/api/render.py)
 
 Render dispatcher for parrot-formdesigner.
 
@@ -23,7 +23,7 @@ not installed. ``GET /api/v1/forms/{id}/render/{unknown}`` returns
 
 ## Alias `AbstractFormRenderer`
 
-Re-exported from [`parrot_formdesigner.renderers.base.AbstractFormRenderer`](ref:parrot_formdesigner.renderers.base).
+Re-exported from [`parrot_formdesigner.renderers.base.AbstractFormRenderer`](API-Reference-parrot_formdesigner.renderers.base).
 
 ## Attribute `TEAMS_FORMAT_KEY`
 
@@ -31,15 +31,15 @@ Type: `str`
 
 ## Alias `declared_tenant`
 
-Re-exported from [`parrot_formdesigner.api.tenant.declared_tenant`](ref:parrot_formdesigner.api.tenant).
+Re-exported from [`parrot_formdesigner.api.tenant.declared_tenant`](API-Reference-parrot_formdesigner.api.tenant).
 
 ## Alias `enforce_membership_unless_public`
 
-Re-exported from [`parrot_formdesigner.api.tenant.enforce_membership_unless_public`](ref:parrot_formdesigner.api.tenant).
+Re-exported from [`parrot_formdesigner.api.tenant.enforce_membership_unless_public`](API-Reference-parrot_formdesigner.api.tenant).
 
 ## Alias `extract_form_uid`
 
-Re-exported from [`parrot_formdesigner.api.handlers.extract_form_uid`](ref:parrot_formdesigner.api.handlers).
+Re-exported from [`parrot_formdesigner.api.handlers.extract_form_uid`](API-Reference-parrot_formdesigner.api.handlers).
 
 ## Function `get_renderer`
 

@@ -1,6 +1,6 @@
 # parrot.bots.flows.core.transition
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/flows/core/transition.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/flows/core/transition.py)
 
 Flow Primitives — FlowTransition.
 
@@ -12,7 +12,7 @@ All activation and prompt-building logic is preserved exactly.
 
 ## Alias `DependencyResults`
 
-Re-exported from [`parrot.bots.flows.core.types.DependencyResults`](ref:parrot.bots.flows.core.types).
+Re-exported from [`parrot.bots.flows.core.types.DependencyResults`](API-Reference-parrot.bots.flows.core.types).
 
 ## Class `FlowTransition`
 
@@ -90,12 +90,12 @@ Returns: `str` — The constructed prompt string.
 
 ## Alias `NodeExecutionInfo`
 
-Re-exported from [`parrot.bots.flows.core.result.NodeExecutionInfo`](ref:parrot.bots.flows.core.result).
+Re-exported from [`parrot.bots.flows.core.result.NodeExecutionInfo`](API-Reference-parrot.bots.flows.core.result).
 
 ## Alias `PromptBuilder`
 
-Re-exported from [`parrot.bots.flows.core.types.PromptBuilder`](ref:parrot.bots.flows.core.types).
+Re-exported from [`parrot.bots.flows.core.types.PromptBuilder`](API-Reference-parrot.bots.flows.core.types).
 
 ## Alias `TransitionCondition`
 
-Re-exported from [`parrot.bots.flows.core.fsm.TransitionCondition`](ref:parrot.bots.flows.core.fsm).
+Re-exported from [`parrot.bots.flows.core.fsm.TransitionCondition`](API-Reference-parrot.bots.flows.core.fsm).

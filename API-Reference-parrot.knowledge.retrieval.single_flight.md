@@ -1,6 +1,6 @@
 # parrot.knowledge.retrieval.single_flight
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/retrieval/single_flight.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/retrieval/single_flight.py)
 
 Single-flight regeneration lock, keyed on `(page_id, section_kind)`.
 
@@ -18,7 +18,7 @@ code for T9, per spec §6.3.
 
 ## Alias `SectionKind`
 
-Re-exported from [`parrot.knowledge.retrieval.sections.SectionKind`](ref:parrot.knowledge.retrieval.sections).
+Re-exported from [`parrot.knowledge.retrieval.sections.SectionKind`](API-Reference-parrot.knowledge.retrieval.sections).
 
 ## Class `SingleFlight`
 

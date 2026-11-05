@@ -1,6 +1,6 @@
 # parrot.flows.thales.rendering
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/thales/rendering/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/thales/rendering/__init__.py)
 
 Deterministic deck renderer for the "Thales" research flow (FEAT-425 Module 4).
 
@@ -13,20 +13,20 @@ static SVG for anything that must survive weasyprint (:mod:`.charts`).
 
 ## Alias `echarts_option_block`
 
-Re-exported from [`parrot.flows.thales.rendering.charts.echarts_option_block`](ref:parrot.flows.thales.rendering.charts).
+Re-exported from [`parrot.flows.thales.rendering.charts.echarts_option_block`](API-Reference-parrot.flows.thales.rendering.charts).
 
 ## Alias `rasterize_pdf`
 
-Re-exported from [`parrot.flows.thales.rendering.document.rasterize_pdf`](ref:parrot.flows.thales.rendering.document).
+Re-exported from [`parrot.flows.thales.rendering.document.rasterize_pdf`](API-Reference-parrot.flows.thales.rendering.document).
 
 ## Alias `render_document`
 
-Re-exported from [`parrot.flows.thales.rendering.document.render_document`](ref:parrot.flows.thales.rendering.document).
+Re-exported from [`parrot.flows.thales.rendering.document.render_document`](API-Reference-parrot.flows.thales.rendering.document).
 
 ## Alias `render_slide`
 
-Re-exported from [`parrot.flows.thales.rendering.slides.render_slide`](ref:parrot.flows.thales.rendering.slides).
+Re-exported from [`parrot.flows.thales.rendering.slides.render_slide`](API-Reference-parrot.flows.thales.rendering.slides).
 
 ## Alias `static_svg_chart`
 
-Re-exported from [`parrot.flows.thales.rendering.charts.static_svg_chart`](ref:parrot.flows.thales.rendering.charts).
+Re-exported from [`parrot.flows.thales.rendering.charts.static_svg_chart`](API-Reference-parrot.flows.thales.rendering.charts).

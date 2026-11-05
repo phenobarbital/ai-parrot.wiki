@@ -1,6 +1,6 @@
 # parrot.cli.devloop.console
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/cli/devloop/console.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/cli/devloop/console.py)
 
 Console engine — session, slash commands, gates for ``parrot devloop``.
 
@@ -10,11 +10,11 @@ one writer at a time (pause/resume Live around prompts).
 
 ## Alias `BackendInfo`
 
-Re-exported from [`parrot.flows.dev_loop.catalog.BackendInfo`](ref:parrot.flows.dev_loop.catalog).
+Re-exported from [`parrot.flows.dev_loop.catalog.BackendInfo`](API-Reference-parrot.flows.dev_loop.catalog).
 
 ## Alias `DevAgentSpec`
 
-Re-exported from [`parrot.flows.dev_loop.models.DevAgentSpec`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.DevAgentSpec`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Class `DevLoopConsole`
 
@@ -43,18 +43,18 @@ Returns: `int` — Exit code (0 = success, 1 = preflight failure or invalid brie
 
 ## Alias `FeatureDraft`
 
-Re-exported from [`parrot.cli.devloop.intake.FeatureDraft`](ref:parrot.cli.devloop.intake).
+Re-exported from [`parrot.cli.devloop.intake.FeatureDraft`](API-Reference-parrot.cli.devloop.intake).
 
 ## Alias `JudgePanelConfig`
 
-Re-exported from [`parrot.flows.dev_loop.models.JudgePanelConfig`](ref:parrot.flows.dev_loop.models).
+Re-exported from [`parrot.flows.dev_loop.models.JudgePanelConfig`](API-Reference-parrot.flows.dev_loop.models).
 
 ## Alias `RunView`
 
-Re-exported from [`parrot.cli.devloop.renderer.RunView`](ref:parrot.cli.devloop.renderer).
+Re-exported from [`parrot.cli.devloop.renderer.RunView`](API-Reference-parrot.cli.devloop.renderer).
 
 ## Alias `get_console`
 
-Re-exported from [`parrot.cli.console.get_console`](ref:parrot.cli.console).
+Re-exported from [`parrot.cli.console.get_console`](API-Reference-parrot.cli.console).
 
 ## Attribute `logger`

@@ -1,6 +1,6 @@
 # parrot.integrations.slack.socket_handler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/slack/socket_handler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/slack/socket_handler.py)
 
 Socket Mode handler for Slack integration.
 
@@ -10,7 +10,7 @@ For production, prefer webhook mode.
 
 ## Alias `SlackAgentWrapper`
 
-Re-exported from [`parrot.integrations.slack.wrapper.SlackAgentWrapper`](ref:parrot.integrations.slack.wrapper).
+Re-exported from [`parrot.integrations.slack.wrapper.SlackAgentWrapper`](API-Reference-parrot.integrations.slack.wrapper).
 
 ## Class `SlackSocketHandler`
 

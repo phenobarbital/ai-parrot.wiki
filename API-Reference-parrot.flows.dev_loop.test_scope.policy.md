@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.policy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/policy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/policy.py)
 
 Tier policy for the test-scope kernel (FEAT-563). Stdlib only — data, not logic.
 

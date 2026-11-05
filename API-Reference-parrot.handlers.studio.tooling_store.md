@@ -1,16 +1,16 @@
 # parrot.handlers.studio.tooling_store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/tooling_store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/tooling_store.py)
 
 Agent-level tooling persistence for Agent Studio (FEAT-593). Single writer.
 
 ## Alias `AGENTS_DIR`
 
-Re-exported from [`parrot.conf.AGENTS_DIR`](ref:parrot.conf).
+Re-exported from [`parrot.conf.AGENTS_DIR`](API-Reference-parrot.conf).
 
 ## Alias `AgentMCPServerSpec`
 
-Re-exported from [`parrot.tools.spec.AgentMCPServerSpec`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.AgentMCPServerSpec`](API-Reference-parrot.tools.spec).
 
 ## Class `AgentToolingStore`
 
@@ -101,19 +101,19 @@ Returns: `list[AgentMCPServerSpec]`
 
 ## Alias `BotModel`
 
-Re-exported from [`parrot.handlers.models.BotModel`](ref:parrot.handlers.models).
+Re-exported from [`parrot.handlers.models.BotModel`](API-Reference-parrot.handlers.models).
 
 ## Alias `MCP_SECRET_FIELDS`
 
-Re-exported from [`parrot.tools.spec.MCP_SECRET_FIELDS`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.MCP_SECRET_FIELDS`](API-Reference-parrot.tools.spec).
 
 ## Alias `NormalizedTooling`
 
-Re-exported from [`parrot.tools.spec.NormalizedTooling`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.NormalizedTooling`](API-Reference-parrot.tools.spec).
 
 ## Alias `SECRET_MASK`
 
-Re-exported from [`parrot.tools.spec.SECRET_MASK`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.SECRET_MASK`](API-Reference-parrot.tools.spec).
 
 ## Class `ServerManagedParamsRejected`
 
@@ -125,15 +125,15 @@ A client supplied constructor parameters the server fills (HTTP 422 ``server_man
 
 ## Alias `StudioStorageUnavailable`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioStorageUnavailable`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioStorageUnavailable`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Alias `StudioTenantRequired`
 
-Re-exported from [`parrot.handlers.studio.access.StudioTenantRequired`](ref:parrot.handlers.studio.access).
+Re-exported from [`parrot.handlers.studio.access.StudioTenantRequired`](API-Reference-parrot.handlers.studio.access).
 
 ## Alias `StudioWriteGuard`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioWriteGuard`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioWriteGuard`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Class `ToolingState`
 
@@ -161,11 +161,11 @@ Fields:
 
 ## Alias `ToolingSubject`
 
-Re-exported from [`parrot.tools.tooling_policy.ToolingSubject`](ref:parrot.tools.tooling_policy).
+Re-exported from [`parrot.tools.tooling_policy.ToolingSubject`](API-Reference-parrot.tools.tooling_policy).
 
 ## Alias `ToolkitSpec`
 
-Re-exported from [`parrot.tools.spec.ToolkitSpec`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.ToolkitSpec`](API-Reference-parrot.tools.spec).
 
 ## Class `VaultWrite`
 
@@ -187,15 +187,15 @@ Fields:
 
 ## Alias `build_schema_envelope`
 
-Re-exported from [`parrot.tools.config_schema.build_schema_envelope`](ref:parrot.tools.config_schema).
+Re-exported from [`parrot.tools.config_schema.build_schema_envelope`](API-Reference-parrot.tools.config_schema).
 
 ## Alias `delete_vault_credential`
 
-Re-exported from [`parrot.security.vault_utils.delete_vault_credential`](ref:parrot.security.vault_utils).
+Re-exported from [`parrot.security.vault_utils.delete_vault_credential`](API-Reference-parrot.security.vault_utils).
 
 ## Alias `enforce_tenant_tooling`
 
-Re-exported from [`parrot.tools.tooling_policy.enforce_tenant_tooling`](ref:parrot.tools.tooling_policy).
+Re-exported from [`parrot.tools.tooling_policy.enforce_tenant_tooling`](API-Reference-parrot.tools.tooling_policy).
 
 ## Function `flush_vault_writes`
 
@@ -209,17 +209,17 @@ Merge every pending write into its vault entry (read-merge-store, as FEAT-593 al
 
 ## Alias `get_toolkit_resolver`
 
-Re-exported from [`parrot.tools.resolver.get_toolkit_resolver`](ref:parrot.tools.resolver).
+Re-exported from [`parrot.tools.resolver.get_toolkit_resolver`](API-Reference-parrot.tools.resolver).
 
 ## Attribute `logger`
 
 ## Alias `mcp_vault_name`
 
-Re-exported from [`parrot.tools.spec.mcp_vault_name`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.mcp_vault_name`](API-Reference-parrot.tools.spec).
 
 ## Alias `normalize_tooling`
 
-Re-exported from [`parrot.tools.spec.normalize_tooling`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.normalize_tooling`](API-Reference-parrot.tools.spec).
 
 ## Function `reject_server_managed`
 
@@ -234,11 +234,11 @@ Reject top-level fields reserved for server construction (``ServerManagedParamsR
 
 ## Alias `retrieve_vault_credential`
 
-Re-exported from [`parrot.security.vault_utils.retrieve_vault_credential`](ref:parrot.security.vault_utils).
+Re-exported from [`parrot.security.vault_utils.retrieve_vault_credential`](API-Reference-parrot.security.vault_utils).
 
 ## Alias `secret_paths`
 
-Re-exported from [`parrot.tools.config_schema.secret_paths`](ref:parrot.tools.config_schema).
+Re-exported from [`parrot.tools.config_schema.secret_paths`](API-Reference-parrot.tools.config_schema).
 
 ## Function `split_mcp_secrets`
 
@@ -275,7 +275,7 @@ Returns: `tuple[ToolkitSpec, list[VaultWrite]]`
 
 ## Alias `store_vault_credential`
 
-Re-exported from [`parrot.security.vault_utils.store_vault_credential`](ref:parrot.security.vault_utils).
+Re-exported from [`parrot.security.vault_utils.store_vault_credential`](API-Reference-parrot.security.vault_utils).
 
 ## Function `toolkit_schema_for`
 
@@ -291,11 +291,11 @@ Returns: `tuple[type, dict[str, Any]]`
 
 ## Alias `toolkit_vault_name`
 
-Re-exported from [`parrot.tools.spec.toolkit_vault_name`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.toolkit_vault_name`](API-Reference-parrot.tools.spec).
 
 ## Alias `unchanged_slugs`
 
-Re-exported from [`parrot.tools.tooling_policy.unchanged_slugs`](ref:parrot.tools.tooling_policy).
+Re-exported from [`parrot.tools.tooling_policy.unchanged_slugs`](API-Reference-parrot.tools.tooling_policy).
 
 ## Function `validate_toolkit_params`
 

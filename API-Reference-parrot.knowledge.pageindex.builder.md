@@ -1,48 +1,48 @@
 # parrot.knowledge.pageindex.builder
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/pageindex/builder.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/builder.py)
 
 PageIndex tree builder — LLM-agnostic port of the page_index pipeline.
 
 ## Alias `ConfigLoader`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.ConfigLoader`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.ConfigLoader`](API-Reference-parrot.knowledge.pageindex.utils).
 
 ## Attribute `DEFAULT_LLM_CONCURRENCY`
 
 ## Alias `PageIndexDetection`
 
-Re-exported from [`parrot.knowledge.pageindex.schemas.PageIndexDetection`](ref:parrot.knowledge.pageindex.schemas).
+Re-exported from [`parrot.knowledge.pageindex.schemas.PageIndexDetection`](API-Reference-parrot.knowledge.pageindex.schemas).
 
 ## Alias `PageIndexLLMAdapter`
 
-Re-exported from [`parrot.knowledge.pageindex.llm_adapter.PageIndexLLMAdapter`](ref:parrot.knowledge.pageindex.llm_adapter).
+Re-exported from [`parrot.knowledge.pageindex.llm_adapter.PageIndexLLMAdapter`](API-Reference-parrot.knowledge.pageindex.llm_adapter).
 
 ## Alias `PhysicalIndexFix`
 
-Re-exported from [`parrot.knowledge.pageindex.schemas.PhysicalIndexFix`](ref:parrot.knowledge.pageindex.schemas).
+Re-exported from [`parrot.knowledge.pageindex.schemas.PhysicalIndexFix`](API-Reference-parrot.knowledge.pageindex.schemas).
 
 ## Attribute `TAGGED_PAGE_TOKEN_OVERHEAD`
 
 ## Alias `TitleAppearanceCheck`
 
-Re-exported from [`parrot.knowledge.pageindex.schemas.TitleAppearanceCheck`](ref:parrot.knowledge.pageindex.schemas).
+Re-exported from [`parrot.knowledge.pageindex.schemas.TitleAppearanceCheck`](API-Reference-parrot.knowledge.pageindex.schemas).
 
 ## Alias `TitleStartCheck`
 
-Re-exported from [`parrot.knowledge.pageindex.schemas.TitleStartCheck`](ref:parrot.knowledge.pageindex.schemas).
+Re-exported from [`parrot.knowledge.pageindex.schemas.TitleStartCheck`](API-Reference-parrot.knowledge.pageindex.schemas).
 
 ## Alias `TocCompletionCheck`
 
-Re-exported from [`parrot.knowledge.pageindex.schemas.TocCompletionCheck`](ref:parrot.knowledge.pageindex.schemas).
+Re-exported from [`parrot.knowledge.pageindex.schemas.TocCompletionCheck`](API-Reference-parrot.knowledge.pageindex.schemas).
 
 ## Alias `TocDetectionResult`
 
-Re-exported from [`parrot.knowledge.pageindex.schemas.TocDetectionResult`](ref:parrot.knowledge.pageindex.schemas).
+Re-exported from [`parrot.knowledge.pageindex.schemas.TocDetectionResult`](API-Reference-parrot.knowledge.pageindex.schemas).
 
 ## Alias `add_node_text`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.add_node_text`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.add_node_text`](API-Reference-parrot.knowledge.pageindex.utils).
 
 ## Function `add_page_number_to_toc`
 
@@ -60,15 +60,15 @@ Returns: `list[dict]`
 
 ## Alias `add_page_offset_to_toc_json`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.add_page_offset_to_toc_json`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.add_page_offset_to_toc_json`](API-Reference-parrot.knowledge.pageindex.utils).
 
 ## Alias `add_preface_if_needed`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.add_preface_if_needed`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.add_preface_if_needed`](API-Reference-parrot.knowledge.pageindex.utils).
 
 ## Alias `build_node_markdown_map`
 
-Re-exported from [`parrot.knowledge.pageindex.pdf_to_markdown.build_node_markdown_map`](ref:parrot.knowledge.pageindex.pdf_to_markdown).
+Re-exported from [`parrot.knowledge.pageindex.pdf_to_markdown.build_node_markdown_map`](API-Reference-parrot.knowledge.pageindex.pdf_to_markdown).
 
 ## Function `build_page_index`
 
@@ -88,7 +88,7 @@ Returns: `dict` — Dictionary with doc_name and structure (the tree).
 
 ## Alias `calculate_page_offset`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.calculate_page_offset`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.calculate_page_offset`](API-Reference-parrot.knowledge.pageindex.utils).
 
 ## Function `check_if_toc_extraction_is_complete`
 
@@ -178,15 +178,15 @@ Returns: `dict[str, Any]`
 
 ## Alias `convert_page_to_int`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.convert_page_to_int`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.convert_page_to_int`](API-Reference-parrot.knowledge.pageindex.utils).
 
 ## Alias `convert_physical_index_to_int`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.convert_physical_index_to_int`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.convert_physical_index_to_int`](API-Reference-parrot.knowledge.pageindex.utils).
 
 ## Alias `create_clean_structure_for_description`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.create_clean_structure_for_description`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.create_clean_structure_for_description`](API-Reference-parrot.knowledge.pageindex.utils).
 
 ## Function `detect_page_index`
 
@@ -203,15 +203,15 @@ Returns: `str`
 
 ## Alias `extract_json`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.extract_json`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.extract_json`](API-Reference-parrot.knowledge.pageindex.utils).
 
 ## Alias `extract_markdown_per_page`
 
-Re-exported from [`parrot.knowledge.pageindex.pdf_to_markdown.extract_markdown_per_page`](ref:parrot.knowledge.pageindex.pdf_to_markdown).
+Re-exported from [`parrot.knowledge.pageindex.pdf_to_markdown.extract_markdown_per_page`](API-Reference-parrot.knowledge.pageindex.pdf_to_markdown).
 
 ## Alias `extract_matching_page_pairs`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.extract_matching_page_pairs`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.extract_matching_page_pairs`](API-Reference-parrot.knowledge.pageindex.utils).
 
 ## Function `extract_toc_content`
 
@@ -353,15 +353,15 @@ Returns: `list[dict]`
 
 ## Alias `get_json_content`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.get_json_content`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.get_json_content`](API-Reference-parrot.knowledge.pageindex.utils).
 
 ## Alias `get_page_tokens`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.get_page_tokens`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.get_page_tokens`](API-Reference-parrot.knowledge.pageindex.utils).
 
 ## Alias `get_pdf_name`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.get_pdf_name`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.get_pdf_name`](API-Reference-parrot.knowledge.pageindex.utils).
 
 ## Attribute `logger`
 
@@ -386,11 +386,11 @@ Returns: `list[dict]`
 
 ## Alias `page_list_to_group_text`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.page_list_to_group_text`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.page_list_to_group_text`](API-Reference-parrot.knowledge.pageindex.utils).
 
 ## Alias `post_processing`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.post_processing`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.post_processing`](API-Reference-parrot.knowledge.pageindex.utils).
 
 ## Function `process_large_node_recursively`
 
@@ -471,11 +471,11 @@ Returns: `list[dict]`
 
 ## Alias `remove_page_number`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.remove_page_number`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.remove_page_number`](API-Reference-parrot.knowledge.pageindex.utils).
 
 ## Alias `remove_structure_text`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.remove_structure_text`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.remove_structure_text`](API-Reference-parrot.knowledge.pageindex.utils).
 
 ## Function `single_toc_item_index_fixer`
 
@@ -562,7 +562,7 @@ Returns: `list[dict]`
 
 ## Alias `validate_and_truncate_physical_indices`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.validate_and_truncate_physical_indices`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.validate_and_truncate_physical_indices`](API-Reference-parrot.knowledge.pageindex.utils).
 
 ## Function `verify_toc`
 
@@ -587,4 +587,4 @@ Returns: `tuple[float, list[dict]]`
 
 ## Alias `write_node_id`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.write_node_id`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.write_node_id`](API-Reference-parrot.knowledge.pageindex.utils).

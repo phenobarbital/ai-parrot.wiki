@@ -1,6 +1,6 @@
 # parrot.integrations.matrix.streaming
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/matrix/streaming.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/matrix/streaming.py)
 
 Matrix streaming handler — edit-based token streaming.
 
@@ -11,7 +11,7 @@ Matrix client (Element, etc.) and persists in room history.
 
 ## Alias `MatrixClientWrapper`
 
-Re-exported from [`parrot.integrations.matrix.client.MatrixClientWrapper`](ref:parrot.integrations.matrix.client).
+Re-exported from [`parrot.integrations.matrix.client.MatrixClientWrapper`](API-Reference-parrot.integrations.matrix.client).
 
 ## Class `MatrixStreamHandler`
 

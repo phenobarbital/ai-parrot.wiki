@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop._subagent_defs
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/_subagent_defs.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/_subagent_defs.py)
 
 Loader for SDD subagent definitions used by the dev-loop dispatcher.
 
@@ -41,15 +41,15 @@ constructing a programmatic ``claude_agent_sdk.AgentDefinition``.
 
 ## Alias `CODER_RULE_NAMES`
 
-Re-exported from [`parrot.flows.conventions.CODER_RULE_NAMES`](ref:parrot.flows.conventions).
+Re-exported from [`parrot.flows.conventions.CODER_RULE_NAMES`](API-Reference-parrot.flows.conventions).
 
 ## Alias `CONVENTIONS_PREAMBLE`
 
-Re-exported from [`parrot.flows.conventions.CONVENTIONS_PREAMBLE`](ref:parrot.flows.conventions).
+Re-exported from [`parrot.flows.conventions.CONVENTIONS_PREAMBLE`](API-Reference-parrot.flows.conventions).
 
 ## Alias `load_project_conventions`
 
-Re-exported from [`parrot.flows.conventions.load_project_conventions`](ref:parrot.flows.conventions).
+Re-exported from [`parrot.flows.conventions.load_project_conventions`](API-Reference-parrot.flows.conventions).
 
 ## Function `load_subagent_definition`
 

@@ -1,21 +1,21 @@
 # navrules.storages
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/navrules/src/navrules/storages/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/navrules/src/navrules/storages/__init__.py)
 
 Storage backends for rule/ruleset definitions.
 
 ## Alias `AbstractStorage`
 
-Re-exported from [`navrules.storages.abstract.AbstractStorage`](ref:navrules.storages.abstract).
+Re-exported from [`navrules.storages.abstract.AbstractStorage`](API-Reference-navrules.storages.abstract).
 
 ## Alias `FileStorage`
 
-Re-exported from [`navrules.storages.file.FileStorage`](ref:navrules.storages.file).
+Re-exported from [`navrules.storages.file.FileStorage`](API-Reference-navrules.storages.file).
 
 ## Alias `MemoryStorage`
 
-Re-exported from [`navrules.storages.memory.MemoryStorage`](ref:navrules.storages.memory).
+Re-exported from [`navrules.storages.memory.MemoryStorage`](API-Reference-navrules.storages.memory).
 
 ## Alias `StorageError`
 
-Re-exported from [`navrules.storages.abstract.StorageError`](ref:navrules.storages.abstract).
+Re-exported from [`navrules.storages.abstract.StorageError`](API-Reference-navrules.storages.abstract).

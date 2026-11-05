@@ -1,6 +1,6 @@
 # parrot.mcp.transports.http
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/mcp/transports/http.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/mcp/transports/http.py)
 
 ## Class `HttpMCPServer`
 
@@ -78,36 +78,36 @@ Disconnect HTTP session.
 
 ## Alias `MCPAuthHandler`
 
-Re-exported from [`parrot.mcp.client.MCPAuthHandler`](ref:parrot.mcp.client).
+Re-exported from [`parrot.mcp.client.MCPAuthHandler`](API-Reference-parrot.mcp.client).
 
 ## Alias `MCPClientConfig`
 
-Re-exported from [`parrot.mcp.client.MCPClientConfig`](ref:parrot.mcp.client).
+Re-exported from [`parrot.mcp.client.MCPClientConfig`](API-Reference-parrot.mcp.client).
 
 ## Alias `MCPConnectionError`
 
-Re-exported from [`parrot.mcp.client.MCPConnectionError`](ref:parrot.mcp.client).
+Re-exported from [`parrot.mcp.client.MCPConnectionError`](API-Reference-parrot.mcp.client).
 
 ## Alias `MCPRateLimitError`
 
-Re-exported from [`parrot.mcp.client.MCPRateLimitError`](ref:parrot.mcp.client).
+Re-exported from [`parrot.mcp.client.MCPRateLimitError`](API-Reference-parrot.mcp.client).
 
 ## Alias `MCPServerConfig`
 
-Re-exported from [`parrot.mcp.config.MCPServerConfig`](ref:parrot.mcp.config).
+Re-exported from [`parrot.mcp.config.MCPServerConfig`](API-Reference-parrot.mcp.config).
 
 ## Alias `OAuthRoutesMixin`
 
-Re-exported from [`parrot.mcp.oauth_server.OAuthRoutesMixin`](ref:parrot.mcp.oauth_server).
+Re-exported from [`parrot.mcp.oauth_server.OAuthRoutesMixin`](API-Reference-parrot.mcp.oauth_server).
 
 ## Alias `RemoteMCPServerBase`
 
-Re-exported from [`parrot.mcp.transports.base.RemoteMCPServerBase`](ref:parrot.mcp.transports.base).
+Re-exported from [`parrot.mcp.transports.base.RemoteMCPServerBase`](API-Reference-parrot.mcp.transports.base).
 
 ## Alias `parse_retry_after`
 
-Re-exported from [`parrot.mcp.client.parse_retry_after`](ref:parrot.mcp.client).
+Re-exported from [`parrot.mcp.client.parse_retry_after`](API-Reference-parrot.mcp.client).
 
 ## Alias `raise_for_jsonrpc_error`
 
-Re-exported from [`parrot.mcp.client.raise_for_jsonrpc_error`](ref:parrot.mcp.client).
+Re-exported from [`parrot.mcp.client.raise_for_jsonrpc_error`](API-Reference-parrot.mcp.client).

@@ -1,6 +1,6 @@
 # parrot.models.infographic_templates
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/models/infographic_templates.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/models/infographic_templates.py)
 
 Infographic Template Definitions.
 
@@ -30,7 +30,7 @@ Fields:
 
 ## Alias `BlockType`
 
-Re-exported from [`parrot.models.infographic.BlockType`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.BlockType`](API-Reference-parrot.models.infographic).
 
 ## Class `InfographicTemplate`
 
@@ -104,7 +104,7 @@ Returns: `List[Dict[str, str]]` — List of dicts with 'name' and 'description' 
 
 ## Alias `JSBundle`
 
-Re-exported from [`parrot.models.infographic.JSBundle`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.JSBundle`](API-Reference-parrot.models.infographic).
 
 ## Attribute `TEMPLATE_BASIC`
 

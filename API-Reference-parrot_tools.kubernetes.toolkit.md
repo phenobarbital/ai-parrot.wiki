@@ -1,6 +1,6 @@
 # parrot_tools.kubernetes.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/kubernetes/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/kubernetes/toolkit.py)
 
 KubernetesToolkit — AbstractToolkit exposing kubectl-like agent tools.
 
@@ -22,19 +22,19 @@ any other tool — no gating occurs. This toolkit only MARKS the metadata.
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot_tools.toolkit.AbstractToolkit`](ref:parrot_tools.toolkit).
+Re-exported from `parrot_tools.toolkit.AbstractToolkit`.
 
 ## Alias `K8sOperationResult`
 
-Re-exported from [`parrot_tools.kubernetes.config.K8sOperationResult`](ref:parrot_tools.kubernetes.config).
+Re-exported from [`parrot_tools.kubernetes.config.K8sOperationResult`](API-Reference-parrot_tools.kubernetes.config).
 
 ## Alias `KubernetesConfig`
 
-Re-exported from [`parrot_tools.kubernetes.config.KubernetesConfig`](ref:parrot_tools.kubernetes.config).
+Re-exported from [`parrot_tools.kubernetes.config.KubernetesConfig`](API-Reference-parrot_tools.kubernetes.config).
 
 ## Alias `KubernetesExecutor`
 
-Re-exported from [`parrot_tools.kubernetes.executor.KubernetesExecutor`](ref:parrot_tools.kubernetes.executor).
+Re-exported from [`parrot_tools.kubernetes.executor.KubernetesExecutor`](API-Reference-parrot_tools.kubernetes.executor).
 
 ## Class `KubernetesToolkit`
 

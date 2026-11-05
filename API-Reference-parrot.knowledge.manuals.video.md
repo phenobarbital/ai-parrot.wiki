@@ -1,6 +1,6 @@
 # parrot.knowledge.manuals.video
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/manuals/video.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/manuals/video.py)
 
 Video segment alignment: whisper blocks to steps (FEAT-601 M7).
 
@@ -89,15 +89,15 @@ Discard all previous judgements for a URI.
 
 ## Alias `ManualCard`
 
-Re-exported from [`parrot.knowledge.manuals.models.ManualCard`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.ManualCard`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Alias `MediaLink`
 
-Re-exported from [`parrot.knowledge.manuals.models.MediaLink`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.MediaLink`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Alias `MediaRef`
 
-Re-exported from [`parrot.knowledge.manuals.models.MediaRef`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.MediaRef`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Attribute `OVERVIEW_COVERAGE_THRESHOLD`
 
@@ -118,7 +118,7 @@ Fields:
 
 ## Alias `Step`
 
-Re-exported from [`parrot.knowledge.manuals.models.Step`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.Step`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Class `TranscriptBlock`
 
@@ -194,6 +194,6 @@ Returns: `list[AlignmentJudgement]` — Only judgements that reference provided 
 
 ## Alias `lazy_import`
 
-Re-exported from [`parrot._imports.lazy_import`](ref:parrot._imports).
+Re-exported from [`parrot._imports.lazy_import`](API-Reference-parrot._imports).
 
 ## Attribute `logger`

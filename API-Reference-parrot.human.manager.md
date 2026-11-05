@@ -1,52 +1,52 @@
 # parrot.human.manager
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/human/manager.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/human/manager.py)
 
 Central engine for human-in-the-loop interactions.
 
 ## Alias `ConsensusMode`
 
-Re-exported from [`parrot.human.models.ConsensusMode`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.ConsensusMode`](API-Reference-parrot.human.models).
 
 ## Alias `ESCALATE_OPTION_KEY`
 
-Re-exported from [`parrot.human.channels.base.ESCALATE_OPTION_KEY`](ref:parrot.human.channels.base).
+Re-exported from [`parrot.human.channels.base.ESCALATE_OPTION_KEY`](API-Reference-parrot.human.channels.base).
 
 ## Alias `EscalationActionType`
 
-Re-exported from [`parrot.human.models.EscalationActionType`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.EscalationActionType`](API-Reference-parrot.human.models).
 
 ## Alias `EscalationPolicy`
 
-Re-exported from [`parrot.human.models.EscalationPolicy`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.EscalationPolicy`](API-Reference-parrot.human.models).
 
 ## Alias `HitlChainExhaustedEvent`
 
-Re-exported from [`parrot.human.events.HitlChainExhaustedEvent`](ref:parrot.human.events).
+Re-exported from [`parrot.human.events.HitlChainExhaustedEvent`](API-Reference-parrot.human.events).
 
 ## Alias `HitlTierActionExecutedEvent`
 
-Re-exported from [`parrot.human.events.HitlTierActionExecutedEvent`](ref:parrot.human.events).
+Re-exported from [`parrot.human.events.HitlTierActionExecutedEvent`](API-Reference-parrot.human.events).
 
 ## Alias `HitlTierActionFailedEvent`
 
-Re-exported from [`parrot.human.events.HitlTierActionFailedEvent`](ref:parrot.human.events).
+Re-exported from [`parrot.human.events.HitlTierActionFailedEvent`](API-Reference-parrot.human.events).
 
 ## Alias `HitlTierAdvancedEvent`
 
-Re-exported from [`parrot.human.events.HitlTierAdvancedEvent`](ref:parrot.human.events).
+Re-exported from [`parrot.human.events.HitlTierAdvancedEvent`](API-Reference-parrot.human.events).
 
 ## Alias `HitlTierEnteredEvent`
 
-Re-exported from [`parrot.human.events.HitlTierEnteredEvent`](ref:parrot.human.events).
+Re-exported from [`parrot.human.events.HitlTierEnteredEvent`](API-Reference-parrot.human.events).
 
 ## Alias `HumanChannel`
 
-Re-exported from [`parrot.human.channels.base.HumanChannel`](ref:parrot.human.channels.base).
+Re-exported from [`parrot.human.channels.base.HumanChannel`](API-Reference-parrot.human.channels.base).
 
 ## Alias `HumanInteraction`
 
-Re-exported from [`parrot.human.models.HumanInteraction`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.HumanInteraction`](API-Reference-parrot.human.models).
 
 ## Class `HumanInteractionManager`
 
@@ -278,32 +278,32 @@ Release resources.
 
 ## Alias `HumanResponse`
 
-Re-exported from [`parrot.human.models.HumanResponse`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.HumanResponse`](API-Reference-parrot.human.models).
 
 ## Alias `InteractionResult`
 
-Re-exported from [`parrot.human.models.InteractionResult`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.InteractionResult`](API-Reference-parrot.human.models).
 
 ## Alias `InteractionStatus`
 
-Re-exported from [`parrot.human.models.InteractionStatus`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.InteractionStatus`](API-Reference-parrot.human.models).
 
 ## Alias `NotifyAction`
 
-Re-exported from [`parrot.human.actions.notify.NotifyAction`](ref:parrot.human.actions.notify).
+Re-exported from `parrot.human.actions.notify.NotifyAction`.
 
 ## Alias `RejectIntentDetector`
 
-Re-exported from [`parrot.human.escalation_intent.RejectIntentDetector`](ref:parrot.human.escalation_intent).
+Re-exported from [`parrot.human.escalation_intent.RejectIntentDetector`](API-Reference-parrot.human.escalation_intent).
 
 ## Alias `Severity`
 
-Re-exported from [`parrot.human.models.Severity`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.Severity`](API-Reference-parrot.human.models).
 
 ## Alias `TicketAction`
 
-Re-exported from [`parrot.human.actions.ticket.TicketAction`](ref:parrot.human.actions.ticket).
+Re-exported from `parrot.human.actions.ticket.TicketAction`.
 
 ## Alias `TimeoutAction`
 
-Re-exported from [`parrot.human.models.TimeoutAction`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.TimeoutAction`](API-Reference-parrot.human.models).

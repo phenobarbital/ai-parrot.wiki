@@ -1,6 +1,6 @@
 # parrot.metrics.loader
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/metrics/loader.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/metrics/loader.py)
 
 metrics.yaml seed lane: agent-level and FEAT-707 tenant trees (FEAT-756 M2).
 
@@ -8,11 +8,11 @@ metrics.yaml seed lane: agent-level and FEAT-707 tenant trees (FEAT-756 M2).
 
 ## Alias `MetricDefinition`
 
-Re-exported from [`parrot.metrics.models.MetricDefinition`](ref:parrot.metrics.models).
+Re-exported from [`parrot.metrics.models.MetricDefinition`](API-Reference-parrot.metrics.models).
 
 ## Alias `MetricStore`
 
-Re-exported from [`parrot.metrics.store.MetricStore`](ref:parrot.metrics.store).
+Re-exported from [`parrot.metrics.store.MetricStore`](API-Reference-parrot.metrics.store).
 
 ## Class `MetricsYamlReport`
 
@@ -30,7 +30,7 @@ Fields:
 
 ## Alias `TENANTS_DIRNAME`
 
-Re-exported from [`parrot.skills.tenancy.TENANTS_DIRNAME`](ref:parrot.skills.tenancy).
+Re-exported from [`parrot.skills.tenancy.TENANTS_DIRNAME`](API-Reference-parrot.skills.tenancy).
 
 ## Function `load_agent_metrics`
 
@@ -61,7 +61,7 @@ Returns: `tuple[list[MetricDefinition], MetricsYamlReport]`
 
 ## Alias `secure_path`
 
-Re-exported from [`parrot.utils.paths.secure_path`](ref:parrot.utils.paths).
+Re-exported from [`parrot.utils.paths.secure_path`](API-Reference-parrot.utils.paths).
 
 ## Function `seed_store`
 
@@ -79,4 +79,4 @@ Returns: `int`
 
 ## Alias `validate_tenant_id`
 
-Re-exported from [`parrot.skills.tenancy.validate_tenant_id`](ref:parrot.skills.tenancy).
+Re-exported from [`parrot.skills.tenancy.validate_tenant_id`](API-Reference-parrot.skills.tenancy).

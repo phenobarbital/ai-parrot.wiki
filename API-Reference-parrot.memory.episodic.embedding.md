@@ -1,6 +1,6 @@
 # parrot.memory.episodic.embedding
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/memory/episodic/embedding.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/memory/episodic/embedding.py)
 
 Embedding provider for episodic memory.
 
@@ -75,10 +75,10 @@ Returns: `str` — Formatted text for embedding.
 
 ## Alias `EpisodicMemory`
 
-Re-exported from [`parrot.memory.episodic.models.EpisodicMemory`](ref:parrot.memory.episodic.models).
+Re-exported from [`parrot.memory.episodic.models.EpisodicMemory`](API-Reference-parrot.memory.episodic.models).
 
 ## Alias `lazy_import`
 
-Re-exported from [`parrot._imports.lazy_import`](ref:parrot._imports).
+Re-exported from [`parrot._imports.lazy_import`](API-Reference-parrot._imports).
 
 ## Attribute `logger`

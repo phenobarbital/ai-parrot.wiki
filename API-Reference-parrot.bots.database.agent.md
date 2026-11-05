@@ -1,6 +1,6 @@
 # parrot.bots.database.agent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/database/agent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/database/agent.py)
 
 DatabaseAgent — LLM-backed unified agent with structured output.
 
@@ -9,27 +9,27 @@ and uses QueryResponse structured output for every ask() call.
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.AIMessage`](ref:parrot.models).
+Re-exported from [`parrot.models.AIMessage`](API-Reference-parrot.models).
 
 ## Alias `AbstractStore`
 
-Re-exported from [`parrot.stores.abstract.AbstractStore`](ref:parrot.stores.abstract).
+Re-exported from [`parrot.stores.abstract.AbstractStore`](API-Reference-parrot.stores.abstract).
 
 ## Alias `BasicAgent`
 
-Re-exported from [`parrot.bots.agent.BasicAgent`](ref:parrot.bots.agent).
+Re-exported from [`parrot.bots.agent.BasicAgent`](API-Reference-parrot.bots.agent).
 
 ## Alias `CacheManager`
 
-Re-exported from [`parrot.bots.database.cache.CacheManager`](ref:parrot.bots.database.cache).
+Re-exported from [`parrot.bots.database.cache.CacheManager`](API-Reference-parrot.bots.database.cache).
 
 ## Alias `CachePartitionConfig`
 
-Re-exported from [`parrot.bots.database.cache.CachePartitionConfig`](ref:parrot.bots.database.cache).
+Re-exported from [`parrot.bots.database.cache.CachePartitionConfig`](API-Reference-parrot.bots.database.cache).
 
 ## Alias `CompletionUsage`
 
-Re-exported from [`parrot.models.CompletionUsage`](ref:parrot.models).
+Re-exported from [`parrot.models.CompletionUsage`](API-Reference-parrot.models).
 
 ## Class `DatabaseAgent`
 
@@ -203,56 +203,56 @@ Streaming ask — yields single response (streaming not yet implemented).
 
 ## Alias `DatabaseAgentToolkit`
 
-Re-exported from [`parrot.bots.database.toolkits.DatabaseAgentToolkit`](ref:parrot.bots.database.toolkits).
+Re-exported from [`parrot.bots.database.toolkits.DatabaseAgentToolkit`](API-Reference-parrot.bots.database.toolkits).
 
 ## Alias `DatabaseToolkit`
 
-Re-exported from [`parrot.bots.database.toolkits.base.DatabaseToolkit`](ref:parrot.bots.database.toolkits.base).
+Re-exported from [`parrot.bots.database.toolkits.base.DatabaseToolkit`](API-Reference-parrot.bots.database.toolkits.base).
 
 ## Alias `OutputComponent`
 
-Re-exported from [`parrot.bots.database.models.OutputComponent`](ref:parrot.bots.database.models).
+Re-exported from [`parrot.bots.database.models.OutputComponent`](API-Reference-parrot.bots.database.models).
 
 ## Alias `OutputMode`
 
-Re-exported from [`parrot.models.outputs.OutputMode`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
 ## Alias `PromptBuilder`
 
-Re-exported from [`parrot.bots.prompts.builder.PromptBuilder`](ref:parrot.bots.prompts.builder).
+Re-exported from [`parrot.bots.prompts.builder.PromptBuilder`](API-Reference-parrot.bots.prompts.builder).
 
 ## Alias `QueryResponse`
 
-Re-exported from [`parrot.bots.database.models.QueryResponse`](ref:parrot.bots.database.models).
+Re-exported from [`parrot.bots.database.models.QueryResponse`](API-Reference-parrot.bots.database.models).
 
 ## Alias `QueryRetryConfig`
 
-Re-exported from [`parrot.bots.database.retries.QueryRetryConfig`](ref:parrot.bots.database.retries).
+Re-exported from [`parrot.bots.database.retries.QueryRetryConfig`](API-Reference-parrot.bots.database.retries).
 
 ## Alias `RetryContext`
 
-Re-exported from [`parrot.bots.database.retries.RetryContext`](ref:parrot.bots.database.retries).
+Re-exported from [`parrot.bots.database.retries.RetryContext`](API-Reference-parrot.bots.database.retries).
 
 ## Alias `SchemaQueryRouter`
 
-Re-exported from [`parrot.bots.database.router.SchemaQueryRouter`](ref:parrot.bots.database.router).
+Re-exported from [`parrot.bots.database.router.SchemaQueryRouter`](API-Reference-parrot.bots.database.router).
 
 ## Alias `StructuredOutputConfig`
 
-Re-exported from [`parrot.models.outputs.StructuredOutputConfig`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.StructuredOutputConfig`](API-Reference-parrot.models.outputs).
 
 ## Alias `UserRole`
 
-Re-exported from [`parrot.bots.database.models.UserRole`](ref:parrot.bots.database.models).
+Re-exported from [`parrot.bots.database.models.UserRole`](API-Reference-parrot.bots.database.models).
 
 ## Alias `attach_structured_artifact`
 
-Re-exported from [`parrot.outputs.a2ui.artifacts.attach_structured_artifact`](ref:parrot.outputs.a2ui.artifacts).
+Re-exported from [`parrot.outputs.a2ui.artifacts.attach_structured_artifact`](API-Reference-parrot.outputs.a2ui.artifacts).
 
 ## Alias `components_from_string`
 
-Re-exported from [`parrot.bots.database.models.components_from_string`](ref:parrot.bots.database.models).
+Re-exported from [`parrot.bots.database.models.components_from_string`](API-Reference-parrot.bots.database.models).
 
 ## Alias `get_default_components`
 
-Re-exported from [`parrot.bots.database.models.get_default_components`](ref:parrot.bots.database.models).
+Re-exported from [`parrot.bots.database.models.get_default_components`](API-Reference-parrot.bots.database.models).

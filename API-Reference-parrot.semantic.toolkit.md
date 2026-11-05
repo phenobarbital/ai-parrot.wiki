@@ -1,96 +1,96 @@
 # parrot.semantic.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-semantic/src/parrot/semantic/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-semantic/src/parrot/semantic/toolkit.py)
 
 Governed semantic tools with trusted host-bound request identity.
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](ref:parrot.tools.toolkit).
+Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.tools.toolkit).
 
 ## Alias `CompileCache`
 
-Re-exported from [`parrot.semantic.cache.CompileCache`](ref:parrot.semantic.cache).
+Re-exported from [`parrot.semantic.cache.CompileCache`](API-Reference-parrot.semantic.cache).
 
 ## Alias `ConnectionResolver`
 
-Re-exported from [`parrot.semantic.execution.ConnectionResolver`](ref:parrot.semantic.execution).
+Re-exported from [`parrot.semantic.execution.ConnectionResolver`](API-Reference-parrot.semantic.execution).
 
 ## Alias `DatabaseQueryToolkit`
 
-Re-exported from [`parrot.tools.databasequery.toolkit.DatabaseQueryToolkit`](ref:parrot.tools.databasequery.toolkit).
+Re-exported from [`parrot.tools.databasequery.toolkit.DatabaseQueryToolkit`](API-Reference-parrot.tools.databasequery.toolkit).
 
 ## Alias `Executor`
 
-Re-exported from [`parrot.semantic.execution.Executor`](ref:parrot.semantic.execution).
+Re-exported from [`parrot.semantic.execution.Executor`](API-Reference-parrot.semantic.execution).
 
 ## Alias `GovernancePipeline`
 
-Re-exported from [`parrot.semantic.governance.pipeline.GovernancePipeline`](ref:parrot.semantic.governance.pipeline).
+Re-exported from [`parrot.semantic.governance.pipeline.GovernancePipeline`](API-Reference-parrot.semantic.governance.pipeline).
 
 ## Alias `GovernedDatasetSink`
 
-Re-exported from [`parrot.semantic.handoff.GovernedDatasetSink`](ref:parrot.semantic.handoff).
+Re-exported from [`parrot.semantic.handoff.GovernedDatasetSink`](API-Reference-parrot.semantic.handoff).
 
 ## Alias `GovernedQuery`
 
-Re-exported from [`parrot.semantic.models.GovernedQuery`](ref:parrot.semantic.models).
+Re-exported from [`parrot.semantic.models.GovernedQuery`](API-Reference-parrot.semantic.models).
 
 ## Alias `GovernedSinkRegistry`
 
-Re-exported from [`parrot.semantic.handoff.GovernedSinkRegistry`](ref:parrot.semantic.handoff).
+Re-exported from [`parrot.semantic.handoff.GovernedSinkRegistry`](API-Reference-parrot.semantic.handoff).
 
 ## Alias `LoadedModel`
 
-Re-exported from [`parrot.semantic.loader.LoadedModel`](ref:parrot.semantic.loader).
+Re-exported from [`parrot.semantic.loader.LoadedModel`](API-Reference-parrot.semantic.loader).
 
 ## Alias `PbacGate`
 
-Re-exported from [`parrot.semantic.governance.pbac.PbacGate`](ref:parrot.semantic.governance.pbac).
+Re-exported from [`parrot.semantic.governance.pbac.PbacGate`](API-Reference-parrot.semantic.governance.pbac).
 
 ## Alias `PhysicalResources`
 
-Re-exported from [`parrot.tools.dataset_manager.sources.resolver.PhysicalResources`](ref:parrot.tools.dataset_manager.sources.resolver).
+Re-exported from [`parrot.tools.dataset_manager.sources.resolver.PhysicalResources`](API-Reference-parrot.tools.dataset_manager.sources.resolver).
 
 ## Alias `ResultHandle`
 
-Re-exported from [`parrot.semantic.results.ResultHandle`](ref:parrot.semantic.results).
+Re-exported from [`parrot.semantic.results.ResultHandle`](API-Reference-parrot.semantic.results).
 
 ## Alias `ResultHandleStore`
 
-Re-exported from [`parrot.semantic.results.ResultHandleStore`](ref:parrot.semantic.results).
+Re-exported from [`parrot.semantic.results.ResultHandleStore`](API-Reference-parrot.semantic.results).
 
 ## Alias `RlsPushdown`
 
-Re-exported from [`parrot.semantic.governance.rls.RlsPushdown`](ref:parrot.semantic.governance.rls).
+Re-exported from [`parrot.semantic.governance.rls.RlsPushdown`](API-Reference-parrot.semantic.governance.rls).
 
 ## Alias `RlsRegistry`
 
-Re-exported from [`parrot.auth.RlsRegistry`](ref:parrot.auth).
+Re-exported from [`parrot.auth.RlsRegistry`](API-Reference-parrot.auth).
 
 ## Alias `RlsRule`
 
-Re-exported from [`parrot.auth.RlsRule`](ref:parrot.auth).
+Re-exported from [`parrot.auth.RlsRule`](API-Reference-parrot.auth).
 
 ## Alias `RoleCatalog`
 
-Re-exported from [`parrot.semantic.catalog.RoleCatalog`](ref:parrot.semantic.catalog).
+Re-exported from [`parrot.semantic.catalog.RoleCatalog`](API-Reference-parrot.semantic.catalog).
 
 ## Alias `SemanticAccessError`
 
-Re-exported from [`parrot.semantic.errors.SemanticAccessError`](ref:parrot.semantic.errors).
+Re-exported from [`parrot.semantic.errors.SemanticAccessError`](API-Reference-parrot.semantic.errors).
 
 ## Alias `SemanticAuditEntry`
 
-Re-exported from [`parrot.semantic.audit.SemanticAuditEntry`](ref:parrot.semantic.audit).
+Re-exported from [`parrot.semantic.audit.SemanticAuditEntry`](API-Reference-parrot.semantic.audit).
 
 ## Alias `SemanticAuditLedger`
 
-Re-exported from [`parrot.semantic.audit.SemanticAuditLedger`](ref:parrot.semantic.audit).
+Re-exported from [`parrot.semantic.audit.SemanticAuditLedger`](API-Reference-parrot.semantic.audit).
 
 ## Alias `SemanticError`
 
-Re-exported from [`parrot.semantic.errors.SemanticError`](ref:parrot.semantic.errors).
+Re-exported from [`parrot.semantic.errors.SemanticError`](API-Reference-parrot.semantic.errors).
 
 ## Class `SemanticLayerToolkit`
 
@@ -252,43 +252,43 @@ claimed, the sink is rejected, or any re-authorization fails.
 
 ## Alias `SemanticModelLoader`
 
-Re-exported from [`parrot.semantic.loader.SemanticModelLoader`](ref:parrot.semantic.loader).
+Re-exported from [`parrot.semantic.loader.SemanticModelLoader`](API-Reference-parrot.semantic.loader).
 
 ## Alias `SemanticPolicyError`
 
-Re-exported from [`parrot.semantic.errors.SemanticPolicyError`](ref:parrot.semantic.errors).
+Re-exported from [`parrot.semantic.errors.SemanticPolicyError`](API-Reference-parrot.semantic.errors).
 
 ## Alias `SemanticQuery`
 
-Re-exported from [`parrot.semantic.models.SemanticQuery`](ref:parrot.semantic.models).
+Re-exported from [`parrot.semantic.models.SemanticQuery`](API-Reference-parrot.semantic.models).
 
 ## Alias `SemanticQueryResult`
 
-Re-exported from [`parrot.semantic.models.SemanticQueryResult`](ref:parrot.semantic.models).
+Re-exported from [`parrot.semantic.models.SemanticQueryResult`](API-Reference-parrot.semantic.models).
 
 ## Alias `SemanticRequestIdentity`
 
-Re-exported from [`parrot.semantic.context.SemanticRequestIdentity`](ref:parrot.semantic.context).
+Re-exported from [`parrot.semantic.context.SemanticRequestIdentity`](API-Reference-parrot.semantic.context).
 
 ## Alias `SemanticResultError`
 
-Re-exported from [`parrot.semantic.errors.SemanticResultError`](ref:parrot.semantic.errors).
+Re-exported from [`parrot.semantic.errors.SemanticResultError`](API-Reference-parrot.semantic.errors).
 
 ## Alias `build_read_authorizer`
 
-Re-exported from [`parrot.semantic.handoff.build_read_authorizer`](ref:parrot.semantic.handoff).
+Re-exported from [`parrot.semantic.handoff.build_read_authorizer`](API-Reference-parrot.semantic.handoff).
 
 ## Alias `compile_query_sql`
 
-Re-exported from [`parrot.semantic.engines.compile`](ref:parrot.semantic.engines).
+Re-exported from [`parrot.semantic.engines.compile`](API-Reference-parrot.semantic.engines).
 
 ## Alias `current_identity`
 
-Re-exported from [`parrot.semantic.context.current_identity`](ref:parrot.semantic.context).
+Re-exported from [`parrot.semantic.context.current_identity`](API-Reference-parrot.semantic.context).
 
 ## Alias `current_pctx`
 
-Re-exported from [`parrot.semantic.context.current_pctx`](ref:parrot.semantic.context).
+Re-exported from [`parrot.semantic.context.current_pctx`](API-Reference-parrot.semantic.context).
 
 ## Function `handle_owner_of`
 
@@ -304,8 +304,8 @@ Returns: `tuple[str, str, str, str]`
 
 ## Alias `require_identity`
 
-Re-exported from [`parrot.semantic.context.require_identity`](ref:parrot.semantic.context).
+Re-exported from [`parrot.semantic.context.require_identity`](API-Reference-parrot.semantic.context).
 
 ## Alias `subject_digest`
 
-Re-exported from [`parrot.semantic.governance.pipeline.subject_digest`](ref:parrot.semantic.governance.pipeline).
+Re-exported from [`parrot.semantic.governance.pipeline.subject_digest`](API-Reference-parrot.semantic.governance.pipeline).

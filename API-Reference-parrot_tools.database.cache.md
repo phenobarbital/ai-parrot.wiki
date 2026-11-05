@@ -1,10 +1,10 @@
 # parrot_tools.database.cache
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/database/cache.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/database/cache.py)
 
 ## Alias `SchemaMetadata`
 
-Re-exported from [`parrot_tools.database.models.SchemaMetadata`](ref:parrot_tools.database.models).
+Re-exported from [`parrot_tools.database.models.SchemaMetadata`](API-Reference-parrot_tools.database.models).
 
 ## Class `SchemaMetadataCache`
 
@@ -87,4 +87,4 @@ Returns: `List[tuple[str, str, int]]`
 
 ## Alias `TableMetadata`
 
-Re-exported from [`parrot_tools.database.models.TableMetadata`](ref:parrot_tools.database.models).
+Re-exported from [`parrot_tools.database.models.TableMetadata`](API-Reference-parrot_tools.database.models).

@@ -1,6 +1,6 @@
 # parrot_tools.research.open_data
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/research/open_data.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/research/open_data.py)
 
 OpenDataToolkit — direct access to free, no-auth open-data REST APIs
 (FEAT-426 Module 2: World Bank Open Data, EU Open Data Portal, OECD SDMX).
@@ -17,17 +17,17 @@ Risks".
 
 ## Alias `BaseResearchToolkit`
 
-Re-exported from [`parrot_tools.research.base.BaseResearchToolkit`](ref:parrot_tools.research.base).
+Re-exported from [`parrot_tools.research.base.BaseResearchToolkit`](API-Reference-parrot_tools.research.base).
 
 ## Alias `DatasetResult`
 
-Re-exported from [`parrot_tools.research.models.DatasetResult`](ref:parrot_tools.research.models).
+Re-exported from [`parrot_tools.research.models.DatasetResult`](API-Reference-parrot_tools.research.models).
 
 ## Attribute `EU_SEARCH_URL`
 
 ## Alias `IndicatorValue`
 
-Re-exported from [`parrot_tools.research.models.IndicatorValue`](ref:parrot_tools.research.models).
+Re-exported from [`parrot_tools.research.models.IndicatorValue`](API-Reference-parrot_tools.research.models).
 
 ## Class `OpenDataToolkit`
 
@@ -136,4 +136,4 @@ Returns: `ResearchResult` — A `ResearchResult` with `result_type="indicators"`
 
 ## Alias `ResearchResult`
 
-Re-exported from [`parrot_tools.research.models.ResearchResult`](ref:parrot_tools.research.models).
+Re-exported from [`parrot_tools.research.models.ResearchResult`](API-Reference-parrot_tools.research.models).

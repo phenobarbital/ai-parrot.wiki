@@ -1,6 +1,6 @@
 # parrot.interfaces.images.plugins.classifybase
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interfaces/images/plugins/classifybase.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/images/plugins/classifybase.py)
 
 ## Class `ClassifyBase`
 
@@ -58,11 +58,11 @@ Dynamically configure filtering parameters.
 
 ## Alias `ImagePlugin`
 
-Re-exported from [`parrot.interfaces.images.plugins.abstract.ImagePlugin`](ref:parrot.interfaces.images.plugins.abstract).
+Re-exported from [`parrot.interfaces.images.plugins.abstract.ImagePlugin`](API-Reference-parrot.interfaces.images.plugins.abstract).
 
 ## Alias `ObjectDetectionResult`
 
-Re-exported from [`parrot.models.ObjectDetectionResult`](ref:parrot.models).
+Re-exported from [`parrot.models.ObjectDetectionResult`](API-Reference-parrot.models).
 
 ## Function `is_model_class`
 

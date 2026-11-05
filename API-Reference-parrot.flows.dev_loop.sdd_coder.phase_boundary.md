@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.phase_boundary
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/phase_boundary.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/phase_boundary.py)
 
 Portable compaction policy; actual host adapters require M0 evidence.
 
@@ -31,11 +31,11 @@ refuses to guess one -- see its `ValueError` below.
 
 ## Alias `CompactionReceipt`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.CompactionReceipt`](ref:parrot.flows.dev_loop.sdd_coder.optimization_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.CompactionReceipt`](API-Reference-parrot.flows.dev_loop.sdd_coder.optimization_models).
 
 ## Alias `ExecutionEvidenceStore`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.evidence.ExecutionEvidenceStore`](ref:parrot.flows.dev_loop.sdd_coder.evidence).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.evidence.ExecutionEvidenceStore`](API-Reference-parrot.flows.dev_loop.sdd_coder.evidence).
 
 ## Class `PhaseBoundaryDriver`
 
@@ -80,7 +80,7 @@ this blocks continuation instead of trusting the driver's own claim.
 
 ## Alias `ReviewCheckpoint`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.ReviewCheckpoint`](ref:parrot.flows.dev_loop.sdd_coder.optimization_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.ReviewCheckpoint`](API-Reference-parrot.flows.dev_loop.sdd_coder.optimization_models).
 
 ## Attribute `logger`
 

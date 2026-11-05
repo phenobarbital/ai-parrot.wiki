@@ -1,6 +1,6 @@
 # parrot.observability.setup
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/observability/setup.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/observability/setup.py)
 
 setup_telemetry() and shutdown_telemetry() — one-call observability boot helpers.
 
@@ -29,15 +29,15 @@ Spec §3 Module 8, §2 Initialization flow.
 
 ## Alias `ConfigurationError`
 
-Re-exported from [`parrot.observability.errors.ConfigurationError`](ref:parrot.observability.errors).
+Re-exported from [`parrot.observability.errors.ConfigurationError`](API-Reference-parrot.observability.errors).
 
 ## Alias `ObservabilityConfig`
 
-Re-exported from [`parrot.observability.config.ObservabilityConfig`](ref:parrot.observability.config).
+Re-exported from [`parrot.observability.config.ObservabilityConfig`](API-Reference-parrot.observability.config).
 
 ## Alias `ParrotTelemetryProvider`
 
-Re-exported from [`parrot.observability.provider.ParrotTelemetryProvider`](ref:parrot.observability.provider).
+Re-exported from [`parrot.observability.provider.ParrotTelemetryProvider`](API-Reference-parrot.observability.provider).
 
 ## Function `drain_lifecycle_events`
 

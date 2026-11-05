@@ -1,6 +1,6 @@
 # parrot.cli.renderer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/cli/renderer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/cli/renderer.py)
 
 Response renderer for AI-Parrot CLI agent REPL.
 
@@ -9,15 +9,15 @@ code blocks, tool call panels, usage stats, and streaming live display.
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.responses.AIMessage`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AIMessage`](API-Reference-parrot.models.responses).
 
 ## Alias `ConversationTurn`
 
-Re-exported from [`parrot.cli.commands.ConversationTurn`](ref:parrot.cli.commands).
+Re-exported from [`parrot.cli.commands.ConversationTurn`](API-Reference-parrot.cli.commands).
 
 ## Alias `LiveRegion`
 
-Re-exported from [`parrot.cli.console.LiveRegion`](ref:parrot.cli.console).
+Re-exported from [`parrot.cli.console.LiveRegion`](API-Reference-parrot.cli.console).
 
 ## Class `ResponseRenderer`
 
@@ -159,36 +159,36 @@ Render a resumed transcript: header, then each turn as ``you> …`` plus its res
 
 ## Alias `TextDelta`
 
-Re-exported from [`parrot.cli.events.TextDelta`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.TextDelta`](API-Reference-parrot.cli.events).
 
 ## Alias `ToolFailed`
 
-Re-exported from [`parrot.cli.events.ToolFailed`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.ToolFailed`](API-Reference-parrot.cli.events).
 
 ## Alias `ToolFinished`
 
-Re-exported from [`parrot.cli.events.ToolFinished`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.ToolFinished`](API-Reference-parrot.cli.events).
 
 ## Alias `ToolStarted`
 
-Re-exported from [`parrot.cli.events.ToolStarted`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.ToolStarted`](API-Reference-parrot.cli.events).
 
 ## Alias `TurnCancelled`
 
-Re-exported from [`parrot.cli.events.TurnCancelled`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.TurnCancelled`](API-Reference-parrot.cli.events).
 
 ## Alias `TurnCompleted`
 
-Re-exported from [`parrot.cli.events.TurnCompleted`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.TurnCompleted`](API-Reference-parrot.cli.events).
 
 ## Alias `TurnEvent`
 
-Re-exported from [`parrot.cli.events.TurnEvent`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.TurnEvent`](API-Reference-parrot.cli.events).
 
 ## Alias `TurnFailed`
 
-Re-exported from [`parrot.cli.events.TurnFailed`](ref:parrot.cli.events).
+Re-exported from [`parrot.cli.events.TurnFailed`](API-Reference-parrot.cli.events).
 
 ## Alias `get_console`
 
-Re-exported from [`parrot.cli.console.get_console`](ref:parrot.cli.console).
+Re-exported from [`parrot.cli.console.get_console`](API-Reference-parrot.cli.console).

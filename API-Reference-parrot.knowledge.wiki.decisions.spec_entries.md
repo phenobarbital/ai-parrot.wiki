@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.decisions.spec_entries
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/spec_entries.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/spec_entries.py)
 
 Spec ``## Decisions`` block parser (FEAT-784 Module 2).
 
@@ -25,53 +25,53 @@ Attributes:
 
 ## Alias `DecisionDiagnostic`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionDiagnostic`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionDiagnostic`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionRecord`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionRecord`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionRecord`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionRef`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionRef`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionRef`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionTarget`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionTarget`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionTarget`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Attribute `SEED_HEADING`
 
 ## Alias `SPEC_BLOCK_INVALID_YAML`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.SPEC_BLOCK_INVALID_YAML`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.SPEC_BLOCK_INVALID_YAML`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `SPEC_BLOCK_MISSING`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.SPEC_BLOCK_MISSING`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.SPEC_BLOCK_MISSING`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `SPEC_DANGLING_REF`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.SPEC_DANGLING_REF`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.SPEC_DANGLING_REF`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `SPEC_DUPLICATE_ENTRY_ID`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.SPEC_DUPLICATE_ENTRY_ID`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.SPEC_DUPLICATE_ENTRY_ID`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `SPEC_EMPTY_ABOUT`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.SPEC_EMPTY_ABOUT`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.SPEC_EMPTY_ABOUT`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `SPEC_EMPTY_TARGETS`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.SPEC_EMPTY_TARGETS`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.SPEC_EMPTY_TARGETS`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `SPEC_INVALID_ID`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.SPEC_INVALID_ID`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.SPEC_INVALID_ID`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `SPEC_UNKNOWN_FIELD`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.SPEC_UNKNOWN_FIELD`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.SPEC_UNKNOWN_FIELD`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Class `SpecDecisionEntry`
 
@@ -168,4 +168,4 @@ Returns: `tuple[SpecDecisionsBlock | None, list[ConflictWaiver], list[DecisionDi
 
 ## Alias `spec_decision_id`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.codec.spec_decision_id`](ref:parrot.knowledge.wiki.decisions.codec).
+Re-exported from [`parrot.knowledge.wiki.decisions.codec.spec_decision_id`](API-Reference-parrot.knowledge.wiki.decisions.codec).

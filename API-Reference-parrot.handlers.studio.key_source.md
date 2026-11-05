@@ -1,6 +1,6 @@
 # parrot.handlers.studio.key_source
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/key_source.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/key_source.py)
 
 Which key serves an LLM call: the server's own or the caller's stored personal (BYOK) one (PA-2).
 
@@ -13,11 +13,11 @@ Neither key material nor environment-variable names ever leave this module.
 
 ## Alias `AbstractClient`
 
-Re-exported from [`parrot.clients.base.AbstractClient`](ref:parrot.clients.base).
+Re-exported from [`parrot.clients.base.AbstractClient`](API-Reference-parrot.clients.base).
 
 ## Alias `DocumentDb`
 
-Re-exported from [`parrot.interfaces.documentdb.DocumentDb`](ref:parrot.interfaces.documentdb).
+Re-exported from [`parrot.interfaces.documentdb.DocumentDb`](API-Reference-parrot.interfaces.documentdb).
 
 ## Attribute `KEY_SOURCES`
 
@@ -36,7 +36,7 @@ A refusal to pick a key: ``status``/``code``/``message`` plus structured ``detai
 
 ## Alias `LLMFactory`
 
-Re-exported from [`parrot.clients.factory.LLMFactory`](ref:parrot.clients.factory).
+Re-exported from [`parrot.clients.factory.LLMFactory`](API-Reference-parrot.clients.factory).
 
 ## Attribute `STUDIO_CATALOG_USABLE_ONLY`
 
@@ -50,7 +50,7 @@ Host opt-in (``app[STUDIO_KEY_SOURCE_CHOICE] = True``): with BOTH a server and a
 
 ## Alias `byok_store_setting`
 
-Re-exported from [`parrot.auth.broker.byok_store_setting`](ref:parrot.auth.broker).
+Re-exported from [`parrot.auth.broker.byok_store_setting`](API-Reference-parrot.auth.broker).
 
 ## Function `choose_key_source`
 

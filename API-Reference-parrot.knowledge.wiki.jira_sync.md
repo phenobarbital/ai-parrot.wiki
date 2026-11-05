@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.jira_sync
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/jira_sync.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/jira_sync.py)
 
 Jira sweep: scope/watermark resolution, render, write, orphans (FEAT-454, M4).
 
@@ -31,15 +31,15 @@ client and no model config.
 
 ## Alias `EXTRACTOR_VERSION`
 
-Re-exported from [`parrot.knowledge.wiki.jira_render.EXTRACTOR_VERSION`](ref:parrot.knowledge.wiki.jira_render).
+Re-exported from [`parrot.knowledge.wiki.jira_render.EXTRACTOR_VERSION`](API-Reference-parrot.knowledge.wiki.jira_render).
 
 ## Alias `JiraInterface`
 
-Re-exported from [`parrot.interfaces.jira.JiraInterface`](ref:parrot.interfaces.jira).
+Re-exported from [`parrot.interfaces.jira.JiraInterface`](API-Reference-parrot.interfaces.jira).
 
 ## Alias `JiraPerson`
 
-Re-exported from [`parrot.interfaces.jira.JiraPerson`](ref:parrot.interfaces.jira).
+Re-exported from [`parrot.interfaces.jira.JiraPerson`](API-Reference-parrot.interfaces.jira).
 
 ## Class `JiraScopeState`
 
@@ -75,7 +75,7 @@ Fields:
 
 ## Alias `SYNC_MARKER`
 
-Re-exported from [`parrot.knowledge.wiki.jira_render.SYNC_MARKER`](ref:parrot.knowledge.wiki.jira_render).
+Re-exported from [`parrot.knowledge.wiki.jira_render.SYNC_MARKER`](API-Reference-parrot.knowledge.wiki.jira_render).
 
 ## Class `SweepReport`
 
@@ -99,11 +99,11 @@ Fields:
 
 ## Alias `group_slug`
 
-Re-exported from [`parrot.knowledge.wiki.jira_render.group_slug`](ref:parrot.knowledge.wiki.jira_render).
+Re-exported from [`parrot.knowledge.wiki.jira_render.group_slug`](API-Reference-parrot.knowledge.wiki.jira_render).
 
 ## Alias `issue_filename`
 
-Re-exported from [`parrot.knowledge.wiki.jira_render.issue_filename`](ref:parrot.knowledge.wiki.jira_render).
+Re-exported from [`parrot.knowledge.wiki.jira_render.issue_filename`](API-Reference-parrot.knowledge.wiki.jira_render).
 
 ## Function `jql_fingerprint`
 
@@ -137,23 +137,23 @@ Returns: `JiraSyncState` — The parsed :class:`JiraSyncState`, or a default ins
 
 ## Alias `parrot_home`
 
-Re-exported from [`parrot.knowledge.wiki.project.parrot_home`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.parrot_home`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `person_slug`
 
-Re-exported from [`parrot.knowledge.wiki.jira_render.person_slug`](ref:parrot.knowledge.wiki.jira_render).
+Re-exported from [`parrot.knowledge.wiki.jira_render.person_slug`](API-Reference-parrot.knowledge.wiki.jira_render).
 
 ## Alias `render_group_note`
 
-Re-exported from [`parrot.knowledge.wiki.jira_render.render_group_note`](ref:parrot.knowledge.wiki.jira_render).
+Re-exported from [`parrot.knowledge.wiki.jira_render.render_group_note`](API-Reference-parrot.knowledge.wiki.jira_render).
 
 ## Alias `render_issue_document`
 
-Re-exported from [`parrot.knowledge.wiki.jira_render.render_issue_document`](ref:parrot.knowledge.wiki.jira_render).
+Re-exported from [`parrot.knowledge.wiki.jira_render.render_issue_document`](API-Reference-parrot.knowledge.wiki.jira_render).
 
 ## Alias `render_person_note`
 
-Re-exported from [`parrot.knowledge.wiki.jira_render.render_person_note`](ref:parrot.knowledge.wiki.jira_render).
+Re-exported from [`parrot.knowledge.wiki.jira_render.render_person_note`](API-Reference-parrot.knowledge.wiki.jira_render).
 
 ## Function `resolve_issues_dir`
 
@@ -187,7 +187,7 @@ Persist the sync state to ``<issues_dir>/.parrot/jira_sync.json``.
 
 ## Alias `split_at_marker`
 
-Re-exported from [`parrot.knowledge.wiki.jira_render.split_at_marker`](ref:parrot.knowledge.wiki.jira_render).
+Re-exported from [`parrot.knowledge.wiki.jira_render.split_at_marker`](API-Reference-parrot.knowledge.wiki.jira_render).
 
 ## Function `sweep_jira_issues`
 
@@ -215,4 +215,4 @@ Returns: `SweepReport` — class:`SweepReport` summarizing the run.
 
 ## Alias `wiki_write_lock`
 
-Re-exported from [`parrot.knowledge.wiki.project.wiki_write_lock`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.wiki_write_lock`](API-Reference-parrot.knowledge.wiki.project).

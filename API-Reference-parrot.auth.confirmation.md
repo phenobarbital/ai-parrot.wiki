@@ -1,16 +1,16 @@
 # parrot.auth.confirmation
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/auth/confirmation.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/confirmation.py)
 
 Confirmation subsystem for per-call HITL tool-call review (FEAT-235).
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Alias `AbstractToolArgsSchema`
 
-Re-exported from [`parrot.tools.abstract.AbstractToolArgsSchema`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractToolArgsSchema`](API-Reference-parrot.tools.abstract).
 
 ## Class `ConfirmationConfig`
 
@@ -113,7 +113,7 @@ re-ask behaviour).
 
 ## Alias `HumanInteractionManager`
 
-Re-exported from [`parrot.human.manager.HumanInteractionManager`](ref:parrot.human.manager).
+Re-exported from [`parrot.human.manager.HumanInteractionManager`](API-Reference-parrot.human.manager).
 
 ## Class `InMemoryConfirmationWindowStore`
 
@@ -152,11 +152,11 @@ Record a confirmed call; noop when ``window_seconds == 0``.
 
 ## Alias `PermissionContext`
 
-Re-exported from [`parrot.auth.permission.PermissionContext`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.PermissionContext`](API-Reference-parrot.auth.permission).
 
 ## Alias `WaitStrategy`
 
-Re-exported from [`parrot.human.models.WaitStrategy`](ref:parrot.human.models).
+Re-exported from [`parrot.human.models.WaitStrategy`](API-Reference-parrot.human.models).
 
 ## Function `build_form_schema`
 
@@ -196,15 +196,15 @@ Returns: `str` — Hex-encoded SHA-256 digest of the canonical parameter seriali
 
 ## Alias `consume_confirmed_call`
 
-Re-exported from [`parrot.auth.approval_token.consume_confirmed_call`](ref:parrot.auth.approval_token).
+Re-exported from [`parrot.auth.approval_token.consume_confirmed_call`](API-Reference-parrot.auth.approval_token).
 
 ## Alias `current_confirmed_call`
 
-Re-exported from [`parrot.auth.approval_token.current_confirmed_call`](ref:parrot.auth.approval_token).
+Re-exported from [`parrot.auth.approval_token.current_confirmed_call`](API-Reference-parrot.auth.approval_token).
 
 ## Alias `is_enforced_write_class`
 
-Re-exported from [`parrot.auth.approval_token.is_enforced_write_class`](ref:parrot.auth.approval_token).
+Re-exported from [`parrot.auth.approval_token.is_enforced_write_class`](API-Reference-parrot.auth.approval_token).
 
 ## Function `render_briefing`
 

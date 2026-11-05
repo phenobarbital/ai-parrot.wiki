@@ -1,6 +1,6 @@
 # parrot.auth.oauth2.local_cache
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/auth/oauth2/local_cache.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/oauth2/local_cache.py)
 
 AES-GCM local cache of provider access tokens + remote resolver (FEAT-774 M4). Never stores refresh tokens.
 
@@ -72,19 +72,19 @@ Delete one provider, or the whole file when ``provider`` is None.
 
 ## Alias `CredentialBroker`
 
-Re-exported from [`parrot.auth.broker.core.CredentialBroker`](ref:parrot.auth.broker.core).
+Re-exported from [`parrot.auth.broker.core.CredentialBroker`](API-Reference-parrot.auth.broker.core).
 
 ## Alias `CredentialResolver`
 
-Re-exported from [`parrot.auth.credentials.CredentialResolver`](ref:parrot.auth.credentials).
+Re-exported from [`parrot.auth.credentials.CredentialResolver`](API-Reference-parrot.auth.credentials).
 
 ## Alias `LoginStore`
 
-Re-exported from [`parrot.cli.login.LoginStore`](ref:parrot.cli.login).
+Re-exported from [`parrot.cli.login.LoginStore`](API-Reference-parrot.cli.login).
 
 ## Alias `NotConnected`
 
-Re-exported from [`parrot.auth.oauth2.remote_client.NotConnected`](ref:parrot.auth.oauth2.remote_client).
+Re-exported from [`parrot.auth.oauth2.remote_client.NotConnected`](API-Reference-parrot.auth.oauth2.remote_client).
 
 ## Class `RemoteConnectionResolver`
 
@@ -125,7 +125,7 @@ Returns: `str`
 
 ## Alias `ServerConnectionsClient`
 
-Re-exported from [`parrot.auth.oauth2.remote_client.ServerConnectionsClient`](ref:parrot.auth.oauth2.remote_client).
+Re-exported from [`parrot.auth.oauth2.remote_client.ServerConnectionsClient`](API-Reference-parrot.auth.oauth2.remote_client).
 
 ## Function `build_cli_broker`
 

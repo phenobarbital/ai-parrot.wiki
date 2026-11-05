@@ -1,6 +1,6 @@
 # parrot_tools.breakeven
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/breakeven.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/breakeven.py)
 
 BreakEvenAnalysisTool — threshold and root-finding analysis.
 
@@ -9,7 +9,7 @@ Uses scipy.optimize.brentq for root finding.
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot_tools.abstract.AbstractTool`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.AbstractTool`.
 
 ## Class `BreakEvenAnalysisTool`
 
@@ -46,12 +46,12 @@ Fields:
 
 ## Alias `DerivedMetric`
 
-Re-exported from [`parrot_tools.whatif.DerivedMetric`](ref:parrot_tools.whatif).
+Re-exported from [`parrot_tools.whatif.DerivedMetric`](API-Reference-parrot_tools.whatif).
 
 ## Alias `MetricsCalculator`
 
-Re-exported from [`parrot_tools.whatif.MetricsCalculator`](ref:parrot_tools.whatif).
+Re-exported from [`parrot_tools.whatif.MetricsCalculator`](API-Reference-parrot_tools.whatif).
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot_tools.abstract.ToolResult`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.ToolResult`.

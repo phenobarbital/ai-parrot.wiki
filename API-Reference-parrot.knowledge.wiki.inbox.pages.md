@@ -1,16 +1,16 @@
 # parrot.knowledge.wiki.inbox.pages
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/inbox/pages.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/inbox/pages.py)
 
 Stable document pages and their asserted graph neighbourhood.
 
 ## Alias `AcquiredDocument`
 
-Re-exported from [`parrot.knowledge.wiki.documents.AcquiredDocument`](ref:parrot.knowledge.wiki.documents).
+Re-exported from [`parrot.knowledge.wiki.documents.AcquiredDocument`](API-Reference-parrot.knowledge.wiki.documents).
 
 ## Alias `BaseWikiStore`
 
-Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Class `DocPageWriter`
 
@@ -75,7 +75,7 @@ Returns: `tuple[str | None, bool]`
 
 ## Alias `ManifestDocEntry`
 
-Re-exported from [`parrot.knowledge.wiki.review.ManifestDocEntry`](ref:parrot.knowledge.wiki.review).
+Re-exported from [`parrot.knowledge.wiki.review.ManifestDocEntry`](API-Reference-parrot.knowledge.wiki.review).
 
 ## Attribute `REL_PART_OF`
 
@@ -83,37 +83,37 @@ Re-exported from [`parrot.knowledge.wiki.review.ManifestDocEntry`](ref:parrot.kn
 
 ## Alias `ResolvedClassification`
 
-Re-exported from [`parrot.knowledge.wiki.inbox.models.ResolvedClassification`](ref:parrot.knowledge.wiki.inbox.models).
+Re-exported from [`parrot.knowledge.wiki.inbox.models.ResolvedClassification`](API-Reference-parrot.knowledge.wiki.inbox.models).
 
 ## Alias `SourceCollectionManager`
 
-Re-exported from [`parrot.knowledge.wiki.sources.SourceCollectionManager`](ref:parrot.knowledge.wiki.sources).
+Re-exported from [`parrot.knowledge.wiki.sources.SourceCollectionManager`](API-Reference-parrot.knowledge.wiki.sources).
 
 ## Attribute `TAG_CATEGORY`
 
 ## Alias `TriageProvenance`
 
-Re-exported from [`parrot.knowledge.wiki.documents.TriageProvenance`](ref:parrot.knowledge.wiki.documents).
+Re-exported from [`parrot.knowledge.wiki.documents.TriageProvenance`](API-Reference-parrot.knowledge.wiki.documents).
 
 ## Alias `VerifiedLink`
 
-Re-exported from [`parrot.knowledge.wiki.inbox.models.VerifiedLink`](ref:parrot.knowledge.wiki.inbox.models).
+Re-exported from [`parrot.knowledge.wiki.inbox.models.VerifiedLink`](API-Reference-parrot.knowledge.wiki.inbox.models).
 
 ## Alias `WikiBookkeeper`
 
-Re-exported from [`parrot.knowledge.wiki.bookkeeper.WikiBookkeeper`](ref:parrot.knowledge.wiki.bookkeeper).
+Re-exported from [`parrot.knowledge.wiki.bookkeeper.WikiBookkeeper`](API-Reference-parrot.knowledge.wiki.bookkeeper).
 
 ## Alias `WikiPageRecord`
 
-Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `WikiProjectConfig`
 
-Re-exported from [`parrot.knowledge.wiki.project.WikiProjectConfig`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.WikiProjectConfig`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `estimate_tokens`
 
-Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Function `render_doc_body`
 
@@ -133,7 +133,7 @@ Returns: `str`
 
 ## Alias `render_frontmatter`
 
-Re-exported from [`parrot.knowledge.wiki.documents.render_frontmatter`](ref:parrot.knowledge.wiki.documents).
+Re-exported from [`parrot.knowledge.wiki.documents.render_frontmatter`](API-Reference-parrot.knowledge.wiki.documents).
 
 ## Function `tag_page_id`
 

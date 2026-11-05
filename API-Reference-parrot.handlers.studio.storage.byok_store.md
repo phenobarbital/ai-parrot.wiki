@@ -1,6 +1,6 @@
 # parrot.handlers.studio.storage.byok_store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/storage/byok_store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/storage/byok_store.py)
 
 BYOK keys in Postgres (spec §2.10, M11). Same AAD as DocumentDB, so ciphertexts copy verbatim.
 
@@ -64,17 +64,17 @@ Returns: `list[dict[str, Any]]`
 
 ## Alias `QUARANTINE_MARK`
 
-Re-exported from [`parrot.handlers.studio.storage.vault_targets.QUARANTINE_MARK`](ref:parrot.handlers.studio.storage.vault_targets).
+Re-exported from [`parrot.handlers.studio.storage.vault_targets.QUARANTINE_MARK`](API-Reference-parrot.handlers.studio.storage.vault_targets).
 
 ## Attribute `STUDIO_BYOK_STORE_APP_KEY`
 
 ## Alias `decrypt_credential`
 
-Re-exported from [`parrot.security.credentials_utils.decrypt_credential`](ref:parrot.security.credentials_utils).
+Re-exported from [`parrot.security.credentials_utils.decrypt_credential`](API-Reference-parrot.security.credentials_utils).
 
 ## Alias `encrypt_credential`
 
-Re-exported from [`parrot.security.credentials_utils.encrypt_credential`](ref:parrot.security.credentials_utils).
+Re-exported from [`parrot.security.credentials_utils.encrypt_credential`](API-Reference-parrot.security.credentials_utils).
 
 ## Function `get_byok_store`
 
@@ -90,7 +90,7 @@ Returns: `PgUserLLMKeyStore`
 
 ## Alias `get_vault_keyring`
 
-Re-exported from [`parrot.security.vault_utils.get_vault_keyring`](ref:parrot.security.vault_utils).
+Re-exported from [`parrot.security.vault_utils.get_vault_keyring`](API-Reference-parrot.security.vault_utils).
 
 ## Function `install_byok_store`
 
@@ -107,7 +107,7 @@ Returns: `PgUserLLMKeyStore`
 
 ## Alias `llm_key_context`
 
-Re-exported from [`parrot.security.credentials_utils.llm_key_context`](ref:parrot.security.credentials_utils).
+Re-exported from [`parrot.security.credentials_utils.llm_key_context`](API-Reference-parrot.security.credentials_utils).
 
 ## Attribute `logger`
 
@@ -133,4 +133,4 @@ Unregister ``store`` from the core resolver, but only while it is still the regi
 
 ## Alias `set_user_llm_key_store`
 
-Re-exported from [`parrot.auth.broker.set_user_llm_key_store`](ref:parrot.auth.broker).
+Re-exported from [`parrot.auth.broker.set_user_llm_key_store`](API-Reference-parrot.auth.broker).

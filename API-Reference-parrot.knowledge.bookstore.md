@@ -1,6 +1,6 @@
 # parrot.knowledge.bookstore
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/bookstore/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/bookstore/__init__.py)
 
 Bookstore — a personal indexed library of books over PageIndex.
 
@@ -28,60 +28,60 @@ chains at module import time (stdout purity for the MCP server).
 
 ## Alias `BookCard`
 
-Re-exported from [`parrot.knowledge.bookstore.models.BookCard`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.BookCard`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Alias `BookCommunity`
 
-Re-exported from [`parrot.knowledge.bookstore.models.BookCommunity`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.BookCommunity`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Alias `BookRelation`
 
-Re-exported from [`parrot.knowledge.bookstore.models.BookRelation`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.BookRelation`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Alias `CardDraft`
 
-Re-exported from [`parrot.knowledge.bookstore.models.CardDraft`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.CardDraft`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Alias `CommunityLabelDraft`
 
-Re-exported from [`parrot.knowledge.bookstore.models.CommunityLabelDraft`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.CommunityLabelDraft`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Alias `Genre`
 
-Re-exported from [`parrot.knowledge.bookstore.models.Genre`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.Genre`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Alias `LibraryLocation`
 
-Re-exported from [`parrot.knowledge.bookstore.config.LibraryLocation`](ref:parrot.knowledge.bookstore.config).
+Re-exported from [`parrot.knowledge.bookstore.config.LibraryLocation`](API-Reference-parrot.knowledge.bookstore.config).
 
 ## Alias `REL_WEIGHTS`
 
-Re-exported from [`parrot.knowledge.bookstore.models.REL_WEIGHTS`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.REL_WEIGHTS`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Alias `RelateSummary`
 
-Re-exported from [`parrot.knowledge.bookstore.models.RelateSummary`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.RelateSummary`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Alias `RelationDraft`
 
-Re-exported from [`parrot.knowledge.bookstore.models.RelationDraft`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.RelationDraft`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Alias `RelationJudgement`
 
-Re-exported from [`parrot.knowledge.bookstore.models.RelationJudgement`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.RelationJudgement`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Alias `RelationKind`
 
-Re-exported from [`parrot.knowledge.bookstore.models.RelationKind`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.RelationKind`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Alias `SYMMETRIC_RELS`
 
-Re-exported from [`parrot.knowledge.bookstore.models.SYMMETRIC_RELS`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.SYMMETRIC_RELS`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Alias `TocEntry`
 
-Re-exported from [`parrot.knowledge.bookstore.models.TocEntry`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.TocEntry`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Alias `resolve_locations`
 
-Re-exported from [`parrot.knowledge.bookstore.config.resolve_locations`](ref:parrot.knowledge.bookstore.config).
+Re-exported from [`parrot.knowledge.bookstore.config.resolve_locations`](API-Reference-parrot.knowledge.bookstore.config).

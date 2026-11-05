@@ -1,6 +1,6 @@
 # parrot.bots.database.prompts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/database/prompts.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/database/prompts.py)
 
 Database agent prompt layers and builder factory.
 
@@ -17,19 +17,19 @@ Module 2 of FEAT-164 (database-agent-homologation).
 
 ## Alias `LayerPriority`
 
-Re-exported from [`parrot.bots.prompts.layers.LayerPriority`](ref:parrot.bots.prompts.layers).
+Re-exported from [`parrot.bots.prompts.layers.LayerPriority`](API-Reference-parrot.bots.prompts.layers).
 
 ## Alias `PromptBuilder`
 
-Re-exported from [`parrot.bots.prompts.builder.PromptBuilder`](ref:parrot.bots.prompts.builder).
+Re-exported from [`parrot.bots.prompts.builder.PromptBuilder`](API-Reference-parrot.bots.prompts.builder).
 
 ## Alias `PromptLayer`
 
-Re-exported from [`parrot.bots.prompts.layers.PromptLayer`](ref:parrot.bots.prompts.layers).
+Re-exported from [`parrot.bots.prompts.layers.PromptLayer`](API-Reference-parrot.bots.prompts.layers).
 
 ## Alias `RenderPhase`
 
-Re-exported from [`parrot.bots.prompts.layers.RenderPhase`](ref:parrot.bots.prompts.layers).
+Re-exported from [`parrot.bots.prompts.layers.RenderPhase`](API-Reference-parrot.bots.prompts.layers).
 
 ## Attribute `SCHEMA_GROUNDING_LAYER`
 
@@ -37,8 +37,8 @@ Re-exported from [`parrot.bots.prompts.layers.RenderPhase`](ref:parrot.bots.prom
 
 ## Alias `SQL_DIALECT_LAYER`
 
-Re-exported from [`parrot.bots.prompts.domain_layers.SQL_DIALECT_LAYER`](ref:parrot.bots.prompts.domain_layers).
+Re-exported from [`parrot.bots.prompts.domain_layers.SQL_DIALECT_LAYER`](API-Reference-parrot.bots.prompts.domain_layers).
 
 ## Alias `STRICT_GROUNDING_LAYER`
 
-Re-exported from [`parrot.bots.prompts.domain_layers.STRICT_GROUNDING_LAYER`](ref:parrot.bots.prompts.domain_layers).
+Re-exported from [`parrot.bots.prompts.domain_layers.STRICT_GROUNDING_LAYER`](API-Reference-parrot.bots.prompts.domain_layers).

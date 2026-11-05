@@ -1,6 +1,6 @@
 # parrot.services.connection_authorization
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/services/connection_authorization.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/services/connection_authorization.py)
 
 navigator-auth PDP adapter for request-independent connection operations (FEAT-777 M2, AC-14).
 
@@ -10,7 +10,7 @@ request (Slack). Uses ``PDP._get_tenant_evaluator`` (private navigator-auth 0.28
 
 ## Alias `ConnectionAuthorizer`
 
-Re-exported from [`parrot.auth.oauth2.authorization.ConnectionAuthorizer`](ref:parrot.auth.oauth2.authorization).
+Re-exported from [`parrot.auth.oauth2.authorization.ConnectionAuthorizer`](API-Reference-parrot.auth.oauth2.authorization).
 
 ## Class `NavigatorConnectionAuthorizer`
 
@@ -37,20 +37,20 @@ Returns: `bool`
 
 ## Alias `PermissionContext`
 
-Re-exported from [`parrot.auth.permission.PermissionContext`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.PermissionContext`](API-Reference-parrot.auth.permission).
 
 ## Alias `Principal`
 
-Re-exported from [`parrot.auth.principal.Principal`](ref:parrot.auth.principal).
+Re-exported from [`parrot.auth.principal.Principal`](API-Reference-parrot.auth.principal).
 
 ## Alias `UserSession`
 
-Re-exported from [`parrot.auth.permission.UserSession`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.UserSession`](API-Reference-parrot.auth.permission).
 
 ## Alias `resolve_principal`
 
-Re-exported from [`parrot.auth.principal.resolve_principal`](ref:parrot.auth.principal).
+Re-exported from [`parrot.auth.principal.resolve_principal`](API-Reference-parrot.auth.principal).
 
 ## Alias `to_eval_context`
 
-Re-exported from [`parrot.auth.permission.to_eval_context`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.to_eval_context`](API-Reference-parrot.auth.permission).

@@ -1,16 +1,16 @@
 # parrot_pipelines.planogram.identification.identify
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/identification/identify.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/identification/identify.py)
 
 Stage 2 — structured-input / structured-output identification (full image or Set-of-Marks strips).
 
 ## Alias `AddedShape`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.AddedShape`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.AddedShape`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `CycleContext`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.CycleContext`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.CycleContext`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Attribute `DUPLICATE_IOU`
 
@@ -18,7 +18,7 @@ Type: `float`
 
 ## Alias `Descriptors`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.definition.Descriptors`](ref:parrot_pipelines.planogram.comparison.definition).
+Re-exported from [`parrot_pipelines.planogram.comparison.definition.Descriptors`](API-Reference-parrot_pipelines.planogram.comparison.definition).
 
 ## Attribute `IDENTIFY_PROMPT_VERSION`
 
@@ -30,23 +30,23 @@ Type: `str`
 
 ## Alias `Identification`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.Identification`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.Identification`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `IdentificationResponse`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.IdentificationResponse`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.IdentificationResponse`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `IdentificationResult`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.IdentificationResult`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.IdentificationResult`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `ObservationSource`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.ObservationSource`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.ObservationSource`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `PerceptionResult`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.PerceptionResult`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.PerceptionResult`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Attribute `PixelBox`
 
@@ -56,15 +56,15 @@ Type: `float`
 
 ## Alias `Shape`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.Shape`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.Shape`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `ShapeKind`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.ShapeKind`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.ShapeKind`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `Slot`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.Slot`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.Slot`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Attribute `Target`
 
@@ -74,11 +74,11 @@ Type: `Type[BaseModel]`
 
 ## Alias `VisionError`
 
-Re-exported from [`parrot_pipelines.planogram.identification.vision.VisionError`](ref:parrot_pipelines.planogram.identification.vision).
+Re-exported from [`parrot_pipelines.planogram.identification.vision.VisionError`](API-Reference-parrot_pipelines.planogram.identification.vision).
 
 ## Alias `assign_membership`
 
-Re-exported from [`parrot_pipelines.planogram.perception.membership.assign_membership`](ref:parrot_pipelines.planogram.perception.membership).
+Re-exported from [`parrot_pipelines.planogram.perception.membership.assign_membership`](API-Reference-parrot_pipelines.planogram.perception.membership).
 
 ## Function `build_identify_prompt`
 
@@ -96,11 +96,11 @@ Returns: `str` — Prompt text that never names placement expectations or catalo
 
 ## Alias `encode_png`
 
-Re-exported from [`parrot_pipelines.planogram.identification.vision.encode_png`](ref:parrot_pipelines.planogram.identification.vision).
+Re-exported from [`parrot_pipelines.planogram.identification.vision.encode_png`](API-Reference-parrot_pipelines.planogram.identification.vision).
 
 ## Alias `from_strip_norm`
 
-Re-exported from [`parrot_pipelines.planogram.perception.slots.from_strip_norm`](ref:parrot_pipelines.planogram.perception.slots).
+Re-exported from [`parrot_pipelines.planogram.perception.slots.from_strip_norm`](API-Reference-parrot_pipelines.planogram.perception.slots).
 
 ## Function `identify_full_image`
 
@@ -172,19 +172,19 @@ Returns: `bytes` — PNG bytes of the (marked) crop.
 
 ## Alias `select_references`
 
-Re-exported from [`parrot_pipelines.planogram.identification.references.select_references`](ref:parrot_pipelines.planogram.identification.references).
+Re-exported from [`parrot_pipelines.planogram.identification.references.select_references`](API-Reference-parrot_pipelines.planogram.identification.references).
 
 ## Alias `strip_box`
 
-Re-exported from [`parrot_pipelines.planogram.perception.slots.strip_box`](ref:parrot_pipelines.planogram.perception.slots).
+Re-exported from [`parrot_pipelines.planogram.perception.slots.strip_box`](API-Reference-parrot_pipelines.planogram.perception.slots).
 
 ## Alias `to_strip_norm`
 
-Re-exported from [`parrot_pipelines.planogram.perception.slots.to_strip_norm`](ref:parrot_pipelines.planogram.perception.slots).
+Re-exported from [`parrot_pipelines.planogram.perception.slots.to_strip_norm`](API-Reference-parrot_pipelines.planogram.perception.slots).
 
 ## Alias `usable_shapes`
 
-Re-exported from [`parrot_pipelines.planogram.perception.membership.usable_shapes`](ref:parrot_pipelines.planogram.perception.membership).
+Re-exported from [`parrot_pipelines.planogram.perception.membership.usable_shapes`](API-Reference-parrot_pipelines.planogram.perception.membership).
 
 ## Function `validate_response`
 

@@ -1,6 +1,6 @@
 # parrot.handlers.mcp_helper
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/mcp_helper.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/mcp_helper.py)
 
 MCP Helper HTTP Handler — discovery, activation, and management of MCP servers.
 
@@ -23,7 +23,7 @@ The activation flow:
 
 ## Alias `ActivateMCPServerRequest`
 
-Re-exported from [`parrot.mcp.registry.ActivateMCPServerRequest`](ref:parrot.mcp.registry).
+Re-exported from [`parrot.mcp.registry.ActivateMCPServerRequest`](API-Reference-parrot.mcp.registry).
 
 ## Class `MCPActiveHandler`
 
@@ -71,11 +71,11 @@ Returns: `web.Response` — 200 JSON with registered tool names. 400 if params v
 
 ## Alias `MCPParamType`
 
-Re-exported from [`parrot.mcp.registry.MCPParamType`](ref:parrot.mcp.registry).
+Re-exported from [`parrot.mcp.registry.MCPParamType`](API-Reference-parrot.mcp.registry).
 
 ## Alias `MCPPersistenceService`
 
-Re-exported from [`parrot.handlers.mcp_persistence.MCPPersistenceService`](ref:parrot.handlers.mcp_persistence).
+Re-exported from [`parrot.handlers.mcp_persistence.MCPPersistenceService`](API-Reference-parrot.handlers.mcp_persistence).
 
 ## Class `MCPServerItemHandler`
 
@@ -96,27 +96,27 @@ Returns: `web.Response` — 200 JSON confirmation message. 500 on database error
 
 ## Alias `MCPServerRegistry`
 
-Re-exported from [`parrot.mcp.registry.MCPServerRegistry`](ref:parrot.mcp.registry).
+Re-exported from [`parrot.mcp.registry.MCPServerRegistry`](API-Reference-parrot.mcp.registry).
 
 ## Alias `ToolManager`
 
-Re-exported from [`parrot.tools.manager.ToolManager`](ref:parrot.tools.manager).
+Re-exported from [`parrot.tools.manager.ToolManager`](API-Reference-parrot.tools.manager).
 
 ## Alias `UserMCPServerConfig`
 
-Re-exported from [`parrot.mcp.registry.UserMCPServerConfig`](ref:parrot.mcp.registry).
+Re-exported from [`parrot.mcp.registry.UserMCPServerConfig`](API-Reference-parrot.mcp.registry).
 
 ## Alias `agent_tooling_ref`
 
-Re-exported from [`parrot.tools.spec.agent_tooling_ref`](ref:parrot.tools.spec).
+Re-exported from [`parrot.tools.spec.agent_tooling_ref`](API-Reference-parrot.tools.spec).
 
 ## Alias `delete_vault_credential`
 
-Re-exported from [`parrot.handlers.vault_utils.delete_vault_credential`](ref:parrot.handlers.vault_utils).
+Re-exported from [`parrot.handlers.vault_utils.delete_vault_credential`](API-Reference-parrot.handlers.vault_utils).
 
 ## Alias `get_factory_map`
 
-Re-exported from [`parrot.mcp.registry.get_factory_map`](ref:parrot.mcp.registry).
+Re-exported from [`parrot.mcp.registry.get_factory_map`](API-Reference-parrot.mcp.registry).
 
 ## Attribute `logger`
 
@@ -142,4 +142,4 @@ Registers four routes:
 
 ## Alias `store_vault_credential`
 
-Re-exported from [`parrot.handlers.vault_utils.store_vault_credential`](ref:parrot.handlers.vault_utils).
+Re-exported from [`parrot.handlers.vault_utils.store_vault_credential`](API-Reference-parrot.handlers.vault_utils).

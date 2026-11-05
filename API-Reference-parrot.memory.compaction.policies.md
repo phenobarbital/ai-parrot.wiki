@@ -1,6 +1,6 @@
 # parrot.memory.compaction.policies
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/memory/compaction/policies.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/memory/compaction/policies.py)
 
 Per-tool prune policies for per-turn conversation compaction (FEAT-525).
 
@@ -17,7 +17,7 @@ render time.
 
 ## Alias `ConversationTurn`
 
-Re-exported from [`parrot.memory.abstract.ConversationTurn`](ref:parrot.memory.abstract).
+Re-exported from [`parrot.memory.abstract.ConversationTurn`](API-Reference-parrot.memory.abstract).
 
 ## Class `DefaultPolicy`
 
@@ -69,11 +69,11 @@ Returns: `PrunedInvocation`
 
 ## Alias `Limit`
 
-Re-exported from [`parrot.memory.compaction.models.Limit`](ref:parrot.memory.compaction.models).
+Re-exported from [`parrot.memory.compaction.models.Limit`](API-Reference-parrot.memory.compaction.models).
 
 ## Alias `Omission`
 
-Re-exported from [`parrot.memory.compaction.models.Omission`](ref:parrot.memory.compaction.models).
+Re-exported from [`parrot.memory.compaction.models.Omission`](API-Reference-parrot.memory.compaction.models).
 
 ## Attribute `POLICY_VERSION`
 
@@ -169,15 +169,15 @@ Returns: `PrunedInvocation`
 
 ## Alias `ToolInvocation`
 
-Re-exported from [`parrot.memory.compaction.models.ToolInvocation`](ref:parrot.memory.compaction.models).
+Re-exported from [`parrot.memory.compaction.models.ToolInvocation`](API-Reference-parrot.memory.compaction.models).
 
 ## Alias `ToolStatus`
 
-Re-exported from [`parrot.memory.compaction.models.ToolStatus`](ref:parrot.memory.compaction.models).
+Re-exported from [`parrot.memory.compaction.models.ToolStatus`](API-Reference-parrot.memory.compaction.models).
 
 ## Alias `content_id`
 
-Re-exported from [`parrot.memory.compaction.omission.content_id`](ref:parrot.memory.compaction.omission).
+Re-exported from [`parrot.memory.compaction.omission.content_id`](API-Reference-parrot.memory.compaction.omission).
 
 ## Function `format_invocation_line`
 

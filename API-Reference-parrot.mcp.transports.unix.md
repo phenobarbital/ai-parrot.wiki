@@ -1,22 +1,22 @@
 # parrot.mcp.transports.unix
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/mcp/transports/unix.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/mcp/transports/unix.py)
 
 ## Alias `MCPClientConfig`
 
-Re-exported from [`parrot.mcp.client.MCPClientConfig`](ref:parrot.mcp.client).
+Re-exported from [`parrot.mcp.client.MCPClientConfig`](API-Reference-parrot.mcp.client).
 
 ## Alias `MCPConnectionError`
 
-Re-exported from [`parrot.mcp.client.MCPConnectionError`](ref:parrot.mcp.client).
+Re-exported from [`parrot.mcp.client.MCPConnectionError`](API-Reference-parrot.mcp.client).
 
 ## Alias `MCPServerConfig`
 
-Re-exported from [`parrot.mcp.config.MCPServerConfig`](ref:parrot.mcp.config).
+Re-exported from [`parrot.mcp.config.MCPServerConfig`](API-Reference-parrot.mcp.config).
 
 ## Alias `RemoteMCPServerBase`
 
-Re-exported from [`parrot.mcp.transports.base.RemoteMCPServerBase`](ref:parrot.mcp.transports.base).
+Re-exported from [`parrot.mcp.transports.base.RemoteMCPServerBase`](API-Reference-parrot.mcp.transports.base).
 
 ## Class `UnixMCPServer`
 

@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.plausibility
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/plausibility.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/plausibility.py)
 
 LLM-assisted answer plausibility checker (FEAT-649 Module 8).
 
@@ -38,27 +38,27 @@ Returns: `PlausibilityReport`
 
 ## Alias `FieldType`
 
-Re-exported from [`parrot_formdesigner.core.types.FieldType`](ref:parrot_formdesigner.core.types).
+Re-exported from [`parrot_formdesigner.core.types.FieldType`](API-Reference-parrot_formdesigner.core.types).
 
 ## Alias `FormField`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormField`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormField`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](ref:parrot_formdesigner.core.schema).
+Re-exported from [`parrot_formdesigner.core.schema.FormSchema`](API-Reference-parrot_formdesigner.core.schema).
 
 ## Alias `LLMValidationConfig`
 
-Re-exported from [`parrot_formdesigner.core.llm_validation.LLMValidationConfig`](ref:parrot_formdesigner.core.llm_validation).
+Re-exported from [`parrot_formdesigner.core.llm_validation.LLMValidationConfig`](API-Reference-parrot_formdesigner.core.llm_validation).
 
 ## Alias `NOT_EXAMINED_MAX_FIELDS`
 
-Re-exported from [`parrot_formdesigner.core.llm_validation.NOT_EXAMINED_MAX_FIELDS`](ref:parrot_formdesigner.core.llm_validation).
+Re-exported from [`parrot_formdesigner.core.llm_validation.NOT_EXAMINED_MAX_FIELDS`](API-Reference-parrot_formdesigner.core.llm_validation).
 
 ## Alias `NOT_EXAMINED_UNRENDERABLE`
 
-Re-exported from [`parrot_formdesigner.core.llm_validation.NOT_EXAMINED_UNRENDERABLE`](ref:parrot_formdesigner.core.llm_validation).
+Re-exported from [`parrot_formdesigner.core.llm_validation.NOT_EXAMINED_UNRENDERABLE`](API-Reference-parrot_formdesigner.core.llm_validation).
 
 ## Class `PlausibilityBatch`
 
@@ -93,11 +93,11 @@ Fields:
 
 ## Alias `PlausibilityReport`
 
-Re-exported from [`parrot_formdesigner.core.llm_validation.PlausibilityReport`](ref:parrot_formdesigner.core.llm_validation).
+Re-exported from [`parrot_formdesigner.core.llm_validation.PlausibilityReport`](API-Reference-parrot_formdesigner.core.llm_validation).
 
 ## Alias `PlausibilityVerdict`
 
-Re-exported from [`parrot_formdesigner.core.llm_validation.PlausibilityVerdict`](ref:parrot_formdesigner.core.llm_validation).
+Re-exported from [`parrot_formdesigner.core.llm_validation.PlausibilityVerdict`](API-Reference-parrot_formdesigner.core.llm_validation).
 
 ## Function `build_items`
 
@@ -138,11 +138,11 @@ Returns: `list[FormField]`
 
 ## Alias `is_sensitive`
 
-Re-exported from [`parrot_formdesigner.core.voice.is_sensitive`](ref:parrot_formdesigner.core.voice).
+Re-exported from [`parrot_formdesigner.core.voice.is_sensitive`](API-Reference-parrot_formdesigner.core.voice).
 
 ## Alias `llm_validation_enabled`
 
-Re-exported from [`parrot_formdesigner.core.llm_validation.llm_validation_enabled`](ref:parrot_formdesigner.core.llm_validation).
+Re-exported from [`parrot_formdesigner.core.llm_validation.llm_validation_enabled`](API-Reference-parrot_formdesigner.core.llm_validation).
 
 ## Function `select_fields`
 

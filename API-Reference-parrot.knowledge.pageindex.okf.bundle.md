@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.okf.bundle
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/pageindex/okf/bundle.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/okf/bundle.py)
 
 OKF v0.1 bundle import/export for PageIndex.
 
@@ -29,7 +29,7 @@ Design notes (spec §2, §3 Modules 3 & 4):
 
 ## Alias `ConceptType`
 
-Re-exported from [`parrot.knowledge.pageindex.okf.ontology.ConceptType`](ref:parrot.knowledge.pageindex.okf.ontology).
+Re-exported from [`parrot.knowledge.pageindex.okf.ontology.ConceptType`](API-Reference-parrot.knowledge.pageindex.okf.ontology).
 
 ## Class `ExportReport`
 
@@ -62,23 +62,23 @@ Fields:
 
 ## Alias `JSONTreeStore`
 
-Re-exported from [`parrot.knowledge.pageindex.store.JSONTreeStore`](ref:parrot.knowledge.pageindex.store).
+Re-exported from [`parrot.knowledge.pageindex.store.JSONTreeStore`](API-Reference-parrot.knowledge.pageindex.store).
 
 ## Alias `NodeContentStore`
 
-Re-exported from [`parrot.knowledge.pageindex.content_store.NodeContentStore`](ref:parrot.knowledge.pageindex.content_store).
+Re-exported from [`parrot.knowledge.pageindex.content_store.NodeContentStore`](API-Reference-parrot.knowledge.pageindex.content_store).
 
 ## Alias `RelatesTo`
 
-Re-exported from [`parrot.knowledge.pageindex.okf.ontology.RelatesTo`](ref:parrot.knowledge.pageindex.okf.ontology).
+Re-exported from [`parrot.knowledge.pageindex.okf.ontology.RelatesTo`](API-Reference-parrot.knowledge.pageindex.okf.ontology).
 
 ## Alias `RelationType`
 
-Re-exported from [`parrot.knowledge.pageindex.okf.ontology.RelationType`](ref:parrot.knowledge.pageindex.okf.ontology).
+Re-exported from [`parrot.knowledge.pageindex.okf.ontology.RelationType`](API-Reference-parrot.knowledge.pageindex.okf.ontology).
 
 ## Alias `derive_concept_id`
 
-Re-exported from [`parrot.knowledge.pageindex.okf.concept_id.derive_concept_id`](ref:parrot.knowledge.pageindex.okf.concept_id).
+Re-exported from [`parrot.knowledge.pageindex.okf.concept_id.derive_concept_id`](API-Reference-parrot.knowledge.pageindex.okf.concept_id).
 
 ## Function `export_okf_bundle`
 
@@ -105,11 +105,11 @@ Returns: `ExportReport` — class:`ExportReport` with counts of files written an
 
 ## Alias `flatten_concept_id_for_filename`
 
-Re-exported from [`parrot.knowledge.pageindex.okf.projection.flatten_concept_id_for_filename`](ref:parrot.knowledge.pageindex.okf.projection).
+Re-exported from [`parrot.knowledge.pageindex.okf.projection.flatten_concept_id_for_filename`](API-Reference-parrot.knowledge.pageindex.okf.projection).
 
 ## Alias `generate_index_md`
 
-Re-exported from [`parrot.knowledge.pageindex.okf.projection.generate_index_md`](ref:parrot.knowledge.pageindex.okf.projection).
+Re-exported from [`parrot.knowledge.pageindex.okf.projection.generate_index_md`](API-Reference-parrot.knowledge.pageindex.okf.projection).
 
 ## Function `import_okf_bundle`
 
@@ -147,8 +147,8 @@ Returns: `ImportReport` — class:`ImportReport` with counts of nodes and edges 
 
 ## Alias `parse_markdown_links`
 
-Re-exported from [`parrot.knowledge.pageindex.okf.graph.parse_markdown_links`](ref:parrot.knowledge.pageindex.okf.graph).
+Re-exported from [`parrot.knowledge.pageindex.okf.graph.parse_markdown_links`](API-Reference-parrot.knowledge.pageindex.okf.graph).
 
 ## Alias `structure_to_list`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.structure_to_list`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.structure_to_list`](API-Reference-parrot.knowledge.pageindex.utils).

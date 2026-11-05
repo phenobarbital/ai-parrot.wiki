@@ -1,6 +1,6 @@
 # parrot_tools.docker
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/docker/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/docker/__init__.py)
 
 Docker Toolkit — manage containers and compose stacks.
 
@@ -18,60 +18,60 @@ Provides agent tools for Docker operations:
 
 ## Alias `ComposeGenerateInput`
 
-Re-exported from [`parrot_tools.docker.models.ComposeGenerateInput`](ref:parrot_tools.docker.models).
+Re-exported from [`parrot_tools.docker.models.ComposeGenerateInput`](API-Reference-parrot_tools.docker.models).
 
 ## Alias `ComposeGenerator`
 
-Re-exported from [`parrot_tools.docker.compose.ComposeGenerator`](ref:parrot_tools.docker.compose).
+Re-exported from [`parrot_tools.docker.compose.ComposeGenerator`](API-Reference-parrot_tools.docker.compose).
 
 ## Alias `ComposeServiceDef`
 
-Re-exported from [`parrot_tools.docker.models.ComposeServiceDef`](ref:parrot_tools.docker.models).
+Re-exported from [`parrot_tools.docker.models.ComposeServiceDef`](API-Reference-parrot_tools.docker.models).
 
 ## Alias `ContainerInfo`
 
-Re-exported from [`parrot_tools.docker.models.ContainerInfo`](ref:parrot_tools.docker.models).
+Re-exported from [`parrot_tools.docker.models.ContainerInfo`](API-Reference-parrot_tools.docker.models).
 
 ## Alias `ContainerRunInput`
 
-Re-exported from [`parrot_tools.docker.models.ContainerRunInput`](ref:parrot_tools.docker.models).
+Re-exported from [`parrot_tools.docker.models.ContainerRunInput`](API-Reference-parrot_tools.docker.models).
 
 ## Alias `DockerBuildInput`
 
-Re-exported from [`parrot_tools.docker.models.DockerBuildInput`](ref:parrot_tools.docker.models).
+Re-exported from [`parrot_tools.docker.models.DockerBuildInput`](API-Reference-parrot_tools.docker.models).
 
 ## Alias `DockerConfig`
 
-Re-exported from [`parrot_tools.docker.config.DockerConfig`](ref:parrot_tools.docker.config).
+Re-exported from [`parrot_tools.docker.config.DockerConfig`](API-Reference-parrot_tools.docker.config).
 
 ## Alias `DockerExecInput`
 
-Re-exported from [`parrot_tools.docker.models.DockerExecInput`](ref:parrot_tools.docker.models).
+Re-exported from [`parrot_tools.docker.models.DockerExecInput`](API-Reference-parrot_tools.docker.models).
 
 ## Alias `DockerExecutor`
 
-Re-exported from [`parrot_tools.docker.executor.DockerExecutor`](ref:parrot_tools.docker.executor).
+Re-exported from [`parrot_tools.docker.executor.DockerExecutor`](API-Reference-parrot_tools.docker.executor).
 
 ## Alias `DockerOperationResult`
 
-Re-exported from [`parrot_tools.docker.models.DockerOperationResult`](ref:parrot_tools.docker.models).
+Re-exported from [`parrot_tools.docker.models.DockerOperationResult`](API-Reference-parrot_tools.docker.models).
 
 ## Alias `DockerToolkit`
 
-Re-exported from [`parrot_tools.docker.toolkit.DockerToolkit`](ref:parrot_tools.docker.toolkit).
+Re-exported from [`parrot_tools.docker.toolkit.DockerToolkit`](API-Reference-parrot_tools.docker.toolkit).
 
 ## Alias `ImageInfo`
 
-Re-exported from [`parrot_tools.docker.models.ImageInfo`](ref:parrot_tools.docker.models).
+Re-exported from [`parrot_tools.docker.models.ImageInfo`](API-Reference-parrot_tools.docker.models).
 
 ## Alias `PortMapping`
 
-Re-exported from [`parrot_tools.docker.models.PortMapping`](ref:parrot_tools.docker.models).
+Re-exported from [`parrot_tools.docker.models.PortMapping`](API-Reference-parrot_tools.docker.models).
 
 ## Alias `PruneResult`
 
-Re-exported from [`parrot_tools.docker.models.PruneResult`](ref:parrot_tools.docker.models).
+Re-exported from [`parrot_tools.docker.models.PruneResult`](API-Reference-parrot_tools.docker.models).
 
 ## Alias `VolumeMapping`
 
-Re-exported from [`parrot_tools.docker.models.VolumeMapping`](ref:parrot_tools.docker.models).
+Re-exported from [`parrot_tools.docker.models.VolumeMapping`](API-Reference-parrot_tools.docker.models).

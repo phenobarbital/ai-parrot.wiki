@@ -1,6 +1,6 @@
 # parrot.clients.detection
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/clients/detection.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/clients/detection.py)
 
 Safe, non-invasive detection of a usable coding-agent CLI LLM.
 
@@ -10,7 +10,7 @@ and ``shutil.which()`` on the CLI binary.
 
 ## Alias `LLMFactory`
 
-Re-exported from [`parrot.clients.factory.LLMFactory`](ref:parrot.clients.factory).
+Re-exported from [`parrot.clients.factory.LLMFactory`](API-Reference-parrot.clients.factory).
 
 ## Function `detect_coding_agent_llm`
 

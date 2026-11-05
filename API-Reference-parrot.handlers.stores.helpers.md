@@ -1,12 +1,12 @@
 # parrot.handlers.stores.helpers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/stores/helpers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/stores/helpers.py)
 
 Vector Store Helper — public metadata endpoints for vector store configuration.
 
 ## Alias `DistanceStrategy`
 
-Re-exported from [`parrot.stores.models.DistanceStrategy`](ref:parrot.stores.models).
+Re-exported from [`parrot.stores.models.DistanceStrategy`](API-Reference-parrot.stores.models).
 
 ## Class `VectorStoreHelper`
 
@@ -80,16 +80,16 @@ Returns: `list` — List of DistanceStrategy enum values as strings.
 
 ## Alias `get_embedding_models`
 
-Re-exported from [`parrot.embeddings.get_embedding_models`](ref:parrot.embeddings).
+Re-exported from [`parrot.embeddings.get_embedding_models`](API-Reference-parrot.embeddings).
 
 ## Alias `get_use_cases`
 
-Re-exported from [`parrot.embeddings.get_use_cases`](ref:parrot.embeddings).
+Re-exported from [`parrot.embeddings.get_use_cases`](API-Reference-parrot.embeddings).
 
 ## Alias `supported_embeddings`
 
-Re-exported from [`parrot.embeddings.supported_embeddings`](ref:parrot.embeddings).
+Re-exported from [`parrot.embeddings.supported_embeddings`](API-Reference-parrot.embeddings).
 
 ## Alias `supported_stores`
 
-Re-exported from [`parrot.stores.supported_stores`](ref:parrot.stores).
+Re-exported from [`parrot.stores.supported_stores`](API-Reference-parrot.stores).

@@ -1,20 +1,20 @@
 # parrot.knowledge.pageindex.md_builder
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/pageindex/md_builder.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/md_builder.py)
 
 PageIndex tree builder for Markdown documents.
 
 ## Alias `PageIndexLLMAdapter`
 
-Re-exported from [`parrot.knowledge.pageindex.llm_adapter.PageIndexLLMAdapter`](ref:parrot.knowledge.pageindex.llm_adapter).
+Re-exported from [`parrot.knowledge.pageindex.llm_adapter.PageIndexLLMAdapter`](API-Reference-parrot.knowledge.pageindex.llm_adapter).
 
 ## Alias `count_tokens`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.count_tokens`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.count_tokens`](API-Reference-parrot.knowledge.pageindex.utils).
 
 ## Alias `create_clean_structure_for_description`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.create_clean_structure_for_description`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.create_clean_structure_for_description`](API-Reference-parrot.knowledge.pageindex.utils).
 
 ## Function `generate_node_summary_md`
 
@@ -107,4 +107,4 @@ Returns: `list[dict]`
 
 ## Alias `write_node_id`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.write_node_id`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.write_node_id`](API-Reference-parrot.knowledge.pageindex.utils).

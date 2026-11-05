@@ -1,6 +1,6 @@
 # parrot_tools.aws.cloudwatch
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/aws/cloudwatch.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/aws/cloudwatch.py)
 
 AWS CloudWatch Toolkit for AI-Parrot.
 
@@ -8,7 +8,7 @@ Provides querying of CloudWatch logs, metrics, alarms, and custom metric publish
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot_tools.toolkit.AbstractToolkit`](ref:parrot_tools.toolkit).
+Re-exported from `parrot_tools.toolkit.AbstractToolkit`.
 
 ## Class `CloudWatchToolkit`
 
@@ -263,4 +263,4 @@ Fields:
 
 ## Alias `tool_schema`
 
-Re-exported from [`parrot_tools.decorators.tool_schema`](ref:parrot_tools.decorators).
+Re-exported from `parrot_tools.decorators.tool_schema`.

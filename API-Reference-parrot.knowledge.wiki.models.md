@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/models.py)
 
 Pydantic data models for the LLM Wiki feature (FEAT-260).
 
@@ -90,7 +90,7 @@ from 1.0 by more than 0.01.
 
 ## Alias `WikiLintReport`
 
-Re-exported from [`parrot.knowledge.lint.models.LintReport`](ref:parrot.knowledge.lint.models).
+Re-exported from [`parrot.knowledge.lint.models.LintReport`](API-Reference-parrot.knowledge.lint.models).
 
 ## Class `WikiPageCategory`
 

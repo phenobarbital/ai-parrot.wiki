@@ -1,6 +1,6 @@
 # parrot.memory.episodic.recall
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/memory/episodic/recall.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/memory/episodic/recall.py)
 
 Pluggable recall strategy protocol and implementations for episodic memory.
 
@@ -10,15 +10,15 @@ Defines the RecallStrategy protocol and provides two implementations:
 
 ## Alias `AbstractEpisodeBackend`
 
-Re-exported from [`parrot.memory.episodic.backends.abstract.AbstractEpisodeBackend`](ref:parrot.memory.episodic.backends.abstract).
+Re-exported from [`parrot.memory.episodic.backends.abstract.AbstractEpisodeBackend`](API-Reference-parrot.memory.episodic.backends.abstract).
 
 ## Alias `EpisodeSearchResult`
 
-Re-exported from [`parrot.memory.episodic.models.EpisodeSearchResult`](ref:parrot.memory.episodic.models).
+Re-exported from [`parrot.memory.episodic.models.EpisodeSearchResult`](API-Reference-parrot.memory.episodic.models).
 
 ## Alias `EpisodicMemory`
 
-Re-exported from [`parrot.memory.episodic.models.EpisodicMemory`](ref:parrot.memory.episodic.models).
+Re-exported from [`parrot.memory.episodic.models.EpisodicMemory`](API-Reference-parrot.memory.episodic.models).
 
 ## Class `HybridBM25Strategy`
 
@@ -127,6 +127,6 @@ Returns: `list[EpisodeSearchResult]` — List of episodes ranked by vector simil
 
 ## Alias `lazy_import`
 
-Re-exported from [`parrot._imports.lazy_import`](ref:parrot._imports).
+Re-exported from [`parrot._imports.lazy_import`](API-Reference-parrot._imports).
 
 ## Attribute `logger`

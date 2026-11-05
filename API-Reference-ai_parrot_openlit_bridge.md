@@ -1,6 +1,6 @@
 # ai_parrot_openlit_bridge
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-openlit-bridge/src/ai_parrot_openlit_bridge/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-openlit-bridge/src/ai_parrot_openlit_bridge/__init__.py)
 
 ai_parrot_openlit_bridge — minimal OpenLIT OTLP endpoint helper.
 
@@ -17,8 +17,8 @@ OTLP export) and ``OpenLitUsageRecorder`` (usage-only spans).
 
 ## Alias `EndpointStatus`
 
-Re-exported from [`ai_parrot_openlit_bridge.probe.EndpointStatus`](ref:ai_parrot_openlit_bridge.probe).
+Re-exported from [`ai_parrot_openlit_bridge.probe.EndpointStatus`](API-Reference-ai_parrot_openlit_bridge.probe).
 
 ## Alias `validate_endpoint`
 
-Re-exported from [`ai_parrot_openlit_bridge.probe.validate_endpoint`](ref:ai_parrot_openlit_bridge.probe).
+Re-exported from [`ai_parrot_openlit_bridge.probe.validate_endpoint`](API-Reference-ai_parrot_openlit_bridge.probe).

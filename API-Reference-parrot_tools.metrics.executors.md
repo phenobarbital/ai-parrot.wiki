@@ -1,6 +1,6 @@
 # parrot_tools.metrics.executors
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/metrics/executors.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/metrics/executors.py)
 
 Source executors: MetricDefinition + period → rows (spec §3 M6).
 
@@ -43,7 +43,7 @@ Returns: `dict[str, Any]`
 
 ## Alias `QuerysourceToolkit`
 
-Re-exported from [`parrot_tools.querysource.QuerysourceToolkit`](ref:parrot_tools.querysource).
+Re-exported from [`parrot_tools.querysource.QuerysourceToolkit`](API-Reference-parrot_tools.querysource).
 
 ## Class `RecipeExecutor`
 

@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog.parrot.form
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/form.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/form.py)
 
 ``build_form()`` — v1.0 form composition helper (Module 5, FEAT-470 TASK-2540).
 

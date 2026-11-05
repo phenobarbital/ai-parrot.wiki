@@ -1,6 +1,6 @@
 # parrot.self_.components
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/self_/components.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/self_/components.py)
 
 Component install engine for ``parrot self`` (FEAT-633, spec §3 M3).
 
@@ -91,7 +91,7 @@ Raises:
 
 ## Alias `find_project_root`
 
-Re-exported from [`parrot.launcher.find_project_root`](ref:parrot.launcher).
+Re-exported from [`parrot.launcher.find_project_root`](API-Reference-parrot.launcher).
 
 ## Function `install_component`
 
@@ -116,7 +116,7 @@ Raises:
 
 ## Alias `load_template`
 
-Re-exported from [`parrot.mcp.toolkit_seed.load_template`](ref:parrot.mcp.toolkit_seed).
+Re-exported from [`parrot.mcp.toolkit_seed.load_template`](API-Reference-parrot.mcp.toolkit_seed).
 
 ## Attribute `logger`
 
@@ -141,11 +141,11 @@ Returns: `Path`
 
 ## Alias `parrot_home`
 
-Re-exported from [`parrot.launcher.parrot_home`](ref:parrot.launcher).
+Re-exported from [`parrot.launcher.parrot_home`](API-Reference-parrot.launcher).
 
 ## Alias `script_path`
 
-Re-exported from [`parrot.launcher.script_path`](ref:parrot.launcher).
+Re-exported from [`parrot.launcher.script_path`](API-Reference-parrot.launcher).
 
 ## Function `uninstall_runtime`
 

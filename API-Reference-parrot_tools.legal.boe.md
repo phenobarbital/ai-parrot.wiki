@@ -1,6 +1,6 @@
 # parrot_tools.legal.boe
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/legal/boe/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/legal/boe/__init__.py)
 
 BOE (Boletin Oficial del Estado) integration for the Legal Norms Graph.
 
@@ -15,28 +15,28 @@ factory modification.
 
 ## Alias `ArticleHit`
 
-Re-exported from [`parrot_tools.legal.boe.models.ArticleHit`](ref:parrot_tools.legal.boe.models).
+Re-exported from [`parrot_tools.legal.boe.models.ArticleHit`](API-Reference-parrot_tools.legal.boe.models).
 
 ## Alias `BOEDataSource`
 
-Re-exported from [`parrot_tools.legal.boe.datasource.BOEDataSource`](ref:parrot_tools.legal.boe.datasource).
+Re-exported from [`parrot_tools.legal.boe.datasource.BOEDataSource`](API-Reference-parrot_tools.legal.boe.datasource).
 
 ## Alias `HASH_NORM_VERSION`
 
-Re-exported from [`parrot_tools.legal.boe.hashing.HASH_NORM_VERSION`](ref:parrot_tools.legal.boe.hashing).
+Re-exported from [`parrot_tools.legal.boe.hashing.HASH_NORM_VERSION`](API-Reference-parrot_tools.legal.boe.hashing).
 
 ## Alias `normalize_for_hash`
 
-Re-exported from [`parrot_tools.legal.boe.hashing.normalize_for_hash`](ref:parrot_tools.legal.boe.hashing).
+Re-exported from [`parrot_tools.legal.boe.hashing.normalize_for_hash`](API-Reference-parrot_tools.legal.boe.hashing).
 
 ## Alias `seal_hash`
 
-Re-exported from [`parrot_tools.legal.boe.hashing.seal_hash`](ref:parrot_tools.legal.boe.hashing).
+Re-exported from [`parrot_tools.legal.boe.hashing.seal_hash`](API-Reference-parrot_tools.legal.boe.hashing).
 
 ## Alias `search_articles`
 
-Re-exported from [`parrot_tools.legal.boe.queries.search_articles`](ref:parrot_tools.legal.boe.queries).
+Re-exported from [`parrot_tools.legal.boe.queries.search_articles`](API-Reference-parrot_tools.legal.boe.queries).
 
 ## Alias `sync_boe`
 
-Re-exported from [`parrot_tools.legal.boe.sync.sync_boe`](ref:parrot_tools.legal.boe.sync).
+Re-exported from [`parrot_tools.legal.boe.sync.sync_boe`](API-Reference-parrot_tools.legal.boe.sync).

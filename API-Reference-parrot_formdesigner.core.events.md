@@ -1,6 +1,6 @@
 # parrot_formdesigner.core.events
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/core/events.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/core/events.py)
 
 Form lifecycle event models for parrot-formdesigner.
 

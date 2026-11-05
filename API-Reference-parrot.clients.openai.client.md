@@ -1,44 +1,44 @@
 # parrot.clients.openai.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-openai/src/parrot/clients/openai/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-openai/src/parrot/clients/openai/client.py)
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.AIMessage`](ref:parrot.models).
+Re-exported from [`parrot.models.AIMessage`](API-Reference-parrot.models).
 
 ## Alias `AIMessageFactory`
 
-Re-exported from [`parrot.models.AIMessageFactory`](ref:parrot.models).
+Re-exported from [`parrot.models.AIMessageFactory`](API-Reference-parrot.models).
 
 ## Alias `CompletionUsage`
 
-Re-exported from [`parrot.models.CompletionUsage`](ref:parrot.models).
+Re-exported from [`parrot.models.CompletionUsage`](API-Reference-parrot.models).
 
 ## Attribute `DEFAULT_STRUCTURED_OUTPUT_MODEL`
 
 ## Alias `DEPRECATIONS`
 
-Re-exported from [`parrot.clients.openai.models.DEPRECATIONS`](ref:parrot.clients.openai.models).
+Re-exported from [`parrot.clients.openai.models.DEPRECATIONS`](API-Reference-parrot.clients.openai.models).
 
 ## Alias `DetectionBox`
 
-Re-exported from [`parrot.models.detections.DetectionBox`](ref:parrot.models.detections).
+Re-exported from [`parrot.models.detections.DetectionBox`](API-Reference-parrot.models.detections).
 
 ## Alias `HistoryMessage`
 
-Re-exported from [`parrot.memory.render.HistoryMessage`](ref:parrot.memory.render).
+Re-exported from [`parrot.memory.render.HistoryMessage`](API-Reference-parrot.memory.render).
 
 ## Alias `IdentifiedProduct`
 
-Re-exported from [`parrot.models.detections.IdentifiedProduct`](ref:parrot.models.detections).
+Re-exported from [`parrot.models.detections.IdentifiedProduct`](API-Reference-parrot.models.detections).
 
 ## Alias `InvokeError`
 
-Re-exported from [`parrot.exceptions.InvokeError`](ref:parrot.exceptions).
+Re-exported from [`parrot.exceptions.InvokeError`](API-Reference-parrot.exceptions).
 
 ## Alias `OpenAIBaseClient`
 
-Re-exported from [`parrot.clients.openai_base.OpenAIBaseClient`](ref:parrot.clients.openai_base).
+Re-exported from [`parrot.clients.openai_base.OpenAIBaseClient`](API-Reference-parrot.clients.openai_base).
 
 ## Class `OpenAIClient`
 
@@ -284,15 +284,15 @@ Notes:
 
 ## Alias `OpenAIModel`
 
-Re-exported from [`parrot.clients.openai.models.OpenAIModel`](ref:parrot.clients.openai.models).
+Re-exported from [`parrot.clients.openai.models.OpenAIModel`](API-Reference-parrot.clients.openai.models).
 
 ## Alias `OutputFormat`
 
-Re-exported from [`parrot.models.OutputFormat`](ref:parrot.models).
+Re-exported from [`parrot.models.OutputFormat`](API-Reference-parrot.models).
 
 ## Alias `ProductReview`
 
-Re-exported from [`parrot.models.outputs.ProductReview`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.ProductReview`](API-Reference-parrot.models.outputs).
 
 ## Attribute `RESPONSES_ONLY_MODELS`
 
@@ -300,36 +300,36 @@ Re-exported from [`parrot.models.outputs.ProductReview`](ref:parrot.models.outpu
 
 ## Alias `ShelfRegion`
 
-Re-exported from [`parrot.models.detections.ShelfRegion`](ref:parrot.models.detections).
+Re-exported from [`parrot.models.detections.ShelfRegion`](API-Reference-parrot.models.detections).
 
 ## Alias `StructuredOutputConfig`
 
-Re-exported from [`parrot.models.StructuredOutputConfig`](ref:parrot.models).
+Re-exported from [`parrot.models.StructuredOutputConfig`](API-Reference-parrot.models).
 
 ## Alias `ToolCall`
 
-Re-exported from [`parrot.models.ToolCall`](ref:parrot.models).
+Re-exported from [`parrot.models.ToolCall`](API-Reference-parrot.models).
 
 ## Alias `current_session_id`
 
-Re-exported from [`parrot.observability.context.current_session_id`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_session_id`](API-Reference-parrot.observability.context).
 
 ## Alias `current_user_id`
 
-Re-exported from [`parrot.observability.context.current_user_id`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_user_id`](API-Reference-parrot.observability.context).
 
 ## Alias `get_shutoff_date`
 
-Re-exported from [`parrot.clients.openai.models.get_shutoff_date`](ref:parrot.clients.openai.models).
+Re-exported from [`parrot.clients.openai.models.get_shutoff_date`](API-Reference-parrot.clients.openai.models).
 
 ## Alias `is_deprecated`
 
-Re-exported from [`parrot.clients.openai.models.is_deprecated`](ref:parrot.clients.openai.models).
+Re-exported from [`parrot.clients.openai.models.is_deprecated`](API-Reference-parrot.clients.openai.models).
 
 ## Alias `lazy_import`
 
-Re-exported from [`parrot._imports.lazy_import`](ref:parrot._imports).
+Re-exported from [`parrot._imports.lazy_import`](API-Reference-parrot._imports).
 
 ## Alias `resolve_alias`
 
-Re-exported from [`parrot.clients.openai.models.resolve_alias`](ref:parrot.clients.openai.models).
+Re-exported from [`parrot.clients.openai.models.resolve_alias`](API-Reference-parrot.clients.openai.models).

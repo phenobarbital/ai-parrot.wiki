@@ -1,115 +1,115 @@
 # parrot_tools.interfaces.workday.handlers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/__init__.py)
 
 ## Alias `ApplicantType`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.applicants.ApplicantType`](ref:parrot_tools.interfaces.workday.handlers.applicants).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.applicants.ApplicantType`](API-Reference-parrot_tools.interfaces.workday.handlers.applicants).
 
 ## Alias `CandidateType`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.candidates.CandidateType`](ref:parrot_tools.interfaces.workday.handlers.candidates).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.candidates.CandidateType`](API-Reference-parrot_tools.interfaces.workday.handlers.candidates).
 
 ## Alias `CompanyPaymentDatesType`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.payroll.CompanyPaymentDatesType`](ref:parrot_tools.interfaces.workday.handlers.payroll).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.payroll.CompanyPaymentDatesType`](API-Reference-parrot_tools.interfaces.workday.handlers.payroll).
 
 ## Alias `CostCenterType`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.cost_centers.CostCenterType`](ref:parrot_tools.interfaces.workday.handlers.cost_centers).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.cost_centers.CostCenterType`](API-Reference-parrot_tools.interfaces.workday.handlers.cost_centers).
 
 ## Alias `CustomPunchFieldReportRestType`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.custom_punch_field_report_rest.CustomPunchFieldReportRestType`](ref:parrot_tools.interfaces.workday.handlers.custom_punch_field_report_rest).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.custom_punch_field_report_rest.CustomPunchFieldReportRestType`](API-Reference-parrot_tools.interfaces.workday.handlers.custom_punch_field_report_rest).
 
 ## Alias `CustomPunchFieldReportType`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.custom_punch_field_report.CustomPunchFieldReportType`](ref:parrot_tools.interfaces.workday.handlers.custom_punch_field_report).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.custom_punch_field_report.CustomPunchFieldReportType`](API-Reference-parrot_tools.interfaces.workday.handlers.custom_punch_field_report).
 
 ## Alias `CustomReportType`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.custom_report.CustomReportType`](ref:parrot_tools.interfaces.workday.handlers.custom_report).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.custom_report.CustomReportType`](API-Reference-parrot_tools.interfaces.workday.handlers.custom_report).
 
 ## Alias `ImportReportedTimeBlocksType`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.import_reported_time_blocks.ImportReportedTimeBlocksType`](ref:parrot_tools.interfaces.workday.handlers.import_reported_time_blocks).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.import_reported_time_blocks.ImportReportedTimeBlocksType`](API-Reference-parrot_tools.interfaces.workday.handlers.import_reported_time_blocks).
 
 ## Alias `ImportTimeClockEventsType`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.import_time_clock_events.ImportTimeClockEventsType`](ref:parrot_tools.interfaces.workday.handlers.import_time_clock_events).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.import_time_clock_events.ImportTimeClockEventsType`](API-Reference-parrot_tools.interfaces.workday.handlers.import_time_clock_events).
 
 ## Alias `JobPostingSiteType`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.job_posting_sites.JobPostingSiteType`](ref:parrot_tools.interfaces.workday.handlers.job_posting_sites).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.job_posting_sites.JobPostingSiteType`](API-Reference-parrot_tools.interfaces.workday.handlers.job_posting_sites).
 
 ## Alias `JobPostingType`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.job_postings.JobPostingType`](ref:parrot_tools.interfaces.workday.handlers.job_postings).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.job_postings.JobPostingType`](API-Reference-parrot_tools.interfaces.workday.handlers.job_postings).
 
 ## Alias `JobRequisitionType`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.job_requisitions.JobRequisitionType`](ref:parrot_tools.interfaces.workday.handlers.job_requisitions).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.job_requisitions.JobRequisitionType`](API-Reference-parrot_tools.interfaces.workday.handlers.job_requisitions).
 
 ## Alias `LocationType`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.locations.LocationType`](ref:parrot_tools.interfaces.workday.handlers.locations).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.locations.LocationType`](API-Reference-parrot_tools.interfaces.workday.handlers.locations).
 
 ## Alias `OrganizationType`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.organizations.OrganizationType`](ref:parrot_tools.interfaces.workday.handlers.organizations).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.organizations.OrganizationType`](API-Reference-parrot_tools.interfaces.workday.handlers.organizations).
 
 ## Alias `PayrollBalancesType`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.payroll.PayrollBalancesType`](ref:parrot_tools.interfaces.workday.handlers.payroll).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.payroll.PayrollBalancesType`](API-Reference-parrot_tools.interfaces.workday.handlers.payroll).
 
 ## Alias `PayrollResultsType`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.payroll.PayrollResultsType`](ref:parrot_tools.interfaces.workday.handlers.payroll).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.payroll.PayrollResultsType`](API-Reference-parrot_tools.interfaces.workday.handlers.payroll).
 
 ## Alias `PutTimeClockEventsType`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.put_time_clock_events.PutTimeClockEventsType`](ref:parrot_tools.interfaces.workday.handlers.put_time_clock_events).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.put_time_clock_events.PutTimeClockEventsType`](API-Reference-parrot_tools.interfaces.workday.handlers.put_time_clock_events).
 
 ## Alias `RecruitingAgencyUsersType`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.recruiting_agency_users.RecruitingAgencyUsersType`](ref:parrot_tools.interfaces.workday.handlers.recruiting_agency_users).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.recruiting_agency_users.RecruitingAgencyUsersType`](API-Reference-parrot_tools.interfaces.workday.handlers.recruiting_agency_users).
 
 ## Alias `ReferencesType`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.references.ReferencesType`](ref:parrot_tools.interfaces.workday.handlers.references).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.references.ReferencesType`](API-Reference-parrot_tools.interfaces.workday.handlers.references).
 
 ## Alias `RequestTimeOffType`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.time_off_request.RequestTimeOffType`](ref:parrot_tools.interfaces.workday.handlers.time_off_request).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.time_off_request.RequestTimeOffType`](API-Reference-parrot_tools.interfaces.workday.handlers.time_off_request).
 
 ## Alias `TimeBlockReportType`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.time_block_report.TimeBlockReportType`](ref:parrot_tools.interfaces.workday.handlers.time_block_report).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.time_block_report.TimeBlockReportType`](API-Reference-parrot_tools.interfaces.workday.handlers.time_block_report).
 
 ## Alias `TimeBlockType`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.time_blocks.TimeBlockType`](ref:parrot_tools.interfaces.workday.handlers.time_blocks).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.time_blocks.TimeBlockType`](API-Reference-parrot_tools.interfaces.workday.handlers.time_blocks).
 
 ## Alias `TimeOffBalanceType`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.time_off_balances.TimeOffBalanceType`](ref:parrot_tools.interfaces.workday.handlers.time_off_balances).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.time_off_balances.TimeOffBalanceType`](API-Reference-parrot_tools.interfaces.workday.handlers.time_off_balances).
 
 ## Alias `TimeOffEligibilityType`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.time_off_eligibility.TimeOffEligibilityType`](ref:parrot_tools.interfaces.workday.handlers.time_off_eligibility).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.time_off_eligibility.TimeOffEligibilityType`](API-Reference-parrot_tools.interfaces.workday.handlers.time_off_eligibility).
 
 ## Alias `TimeRequestType`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.time_requests.TimeRequestType`](ref:parrot_tools.interfaces.workday.handlers.time_requests).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.time_requests.TimeRequestType`](API-Reference-parrot_tools.interfaces.workday.handlers.time_requests).
 
 ## Alias `WorkerEventHistoryType`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.worker_event_history.WorkerEventHistoryType`](ref:parrot_tools.interfaces.workday.handlers.worker_event_history).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.worker_event_history.WorkerEventHistoryType`](API-Reference-parrot_tools.interfaces.workday.handlers.worker_event_history).
 
 ## Alias `WorkerJobChangesType`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.worker_job_changes.WorkerJobChangesType`](ref:parrot_tools.interfaces.workday.handlers.worker_job_changes).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.worker_job_changes.WorkerJobChangesType`](API-Reference-parrot_tools.interfaces.workday.handlers.worker_job_changes).
 
 ## Alias `WorkerType`
 
-Re-exported from [`parrot_tools.interfaces.workday.handlers.workers.WorkerType`](ref:parrot_tools.interfaces.workday.handlers.workers).
+Re-exported from [`parrot_tools.interfaces.workday.handlers.workers.WorkerType`](API-Reference-parrot_tools.interfaces.workday.handlers.workers).

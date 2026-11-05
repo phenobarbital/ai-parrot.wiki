@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.analytics
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/graphindex/analytics.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/graphindex/analytics.py)
 
 Analytics + Report stage for GraphIndex.
 
@@ -39,7 +39,7 @@ Fields:
 
 ## Alias `CommunitiesResult`
 
-Re-exported from [`parrot.knowledge.graphindex.communities.CommunitiesResult`](ref:parrot.knowledge.graphindex.communities).
+Re-exported from [`parrot.knowledge.graphindex.communities.CommunitiesResult`](API-Reference-parrot.knowledge.graphindex.communities).
 
 ## Class `DismissedInsights`
 
@@ -65,11 +65,11 @@ Returns: `list[str]`
 
 ## Alias `EdgeKind`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.EdgeKind`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.EdgeKind`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `InterCommunityGraph`
 
-Re-exported from [`parrot.knowledge.graphindex.inter_community.InterCommunityGraph`](ref:parrot.knowledge.graphindex.inter_community).
+Re-exported from [`parrot.knowledge.graphindex.inter_community.InterCommunityGraph`](API-Reference-parrot.knowledge.graphindex.inter_community).
 
 ## Class `KnowledgeGaps`
 
@@ -85,11 +85,11 @@ Fields:
 
 ## Alias `NodeKind`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.NodeKind`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.NodeKind`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `Provenance`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.Provenance`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.Provenance`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Attribute `REPORT_FILENAME`
 
@@ -111,11 +111,11 @@ Fields:
 
 ## Alias `UniversalEdge`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.UniversalEdge`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.UniversalEdge`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `UniversalNode`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Function `compute_analytics`
 

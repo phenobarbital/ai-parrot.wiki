@@ -1,16 +1,16 @@
 # parrot.integrations.msteams.auth
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/auth.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msteams/auth.py)
 
 MS Teams per-user session and its store.
 
 ## Alias `AbstractBot`
 
-Re-exported from [`parrot.bots.abstract.AbstractBot`](ref:parrot.bots.abstract).
+Re-exported from [`parrot.bots.abstract.AbstractBot`](API-Reference-parrot.bots.abstract).
 
 ## Alias `InMemoryStateStore`
 
-Re-exported from [`parrot.integrations.core.state.InMemoryStateStore`](ref:parrot.integrations.core.state).
+Re-exported from [`parrot.integrations.core.state.InMemoryStateStore`](API-Reference-parrot.integrations.core.state).
 
 ## Class `MSTeamsAuthStrategy`
 
@@ -217,11 +217,11 @@ Mark the session authenticated with Navigator credentials.
 
 ## Alias `TokenExchangeClient`
 
-Re-exported from [`parrot.auth.token_exchange.TokenExchangeClient`](ref:parrot.auth.token_exchange).
+Re-exported from [`parrot.auth.token_exchange.TokenExchangeClient`](API-Reference-parrot.auth.token_exchange).
 
 ## Alias `ToolManager`
 
-Re-exported from [`parrot.tools.ToolManager`](ref:parrot.tools).
+Re-exported from [`parrot.tools.ToolManager`](API-Reference-parrot.tools).
 
 ## Attribute `logger`
 

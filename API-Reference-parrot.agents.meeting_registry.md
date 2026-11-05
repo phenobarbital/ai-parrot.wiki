@@ -1,6 +1,6 @@
 # parrot.agents.meeting_registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/agents/meeting_registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/agents/meeting_registry.py)
 
 Meeting registry facade for the Fireflies → Obsidian → Wiki sync (FEAT-472).
 
@@ -65,11 +65,11 @@ Fields:
 
 ## Alias `FIREFLIES_RECHECK_DAYS`
 
-Re-exported from [`parrot.agents.conf.FIREFLIES_RECHECK_DAYS`](ref:parrot.agents.conf).
+Re-exported from [`parrot.agents.conf.FIREFLIES_RECHECK_DAYS`](API-Reference-parrot.agents.conf).
 
 ## Alias `FirefliesObsidianAgent`
 
-Re-exported from [`parrot.agents.obsidian.FirefliesObsidianAgent`](ref:parrot.agents.obsidian).
+Re-exported from [`parrot.agents.obsidian.FirefliesObsidianAgent`](API-Reference-parrot.agents.obsidian).
 
 ## Class `MeetingRecord`
 
@@ -338,7 +338,7 @@ Fields:
 
 ## Alias `ObsidianToolkit`
 
-Re-exported from [`parrot.tools.obsidian.ObsidianToolkit`](ref:parrot.tools.obsidian).
+Re-exported from [`parrot.tools.obsidian.ObsidianToolkit`](API-Reference-parrot.tools.obsidian).
 
 ## Class `RepairResult`
 
@@ -355,11 +355,11 @@ Fields:
 
 ## Alias `SourceCollectionManager`
 
-Re-exported from [`parrot.knowledge.wiki.sources.SourceCollectionManager`](ref:parrot.knowledge.wiki.sources).
+Re-exported from [`parrot.knowledge.wiki.sources.SourceCollectionManager`](API-Reference-parrot.knowledge.wiki.sources).
 
 ## Alias `SourceManifestEntry`
 
-Re-exported from [`parrot.knowledge.wiki.models.SourceManifestEntry`](ref:parrot.knowledge.wiki.models).
+Re-exported from [`parrot.knowledge.wiki.models.SourceManifestEntry`](API-Reference-parrot.knowledge.wiki.models).
 
 ## Function `fingerprint`
 

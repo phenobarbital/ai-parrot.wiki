@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.file_store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/file_store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/file_store.py)
 
 In-memory wiki retrieval plane persisted as an OKF markdown bundle.
 
@@ -29,7 +29,7 @@ affected page files plus ``index.md``.
 
 ## Alias `BaseWikiStore`
 
-Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Class `InMemoryWikiStore`
 
@@ -329,34 +329,34 @@ Returns: `list[str]`
 
 ## Alias `OKF_TYPE_TO_CATEGORY`
 
-Re-exported from [`parrot.knowledge.wiki.export.OKF_TYPE_TO_CATEGORY`](ref:parrot.knowledge.wiki.export).
+Re-exported from [`parrot.knowledge.wiki.export.OKF_TYPE_TO_CATEGORY`](API-Reference-parrot.knowledge.wiki.export).
 
 ## Alias `WikiPageRecord`
 
-Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `category_dir`
 
-Re-exported from [`parrot.knowledge.wiki.export.category_dir`](ref:parrot.knowledge.wiki.export).
+Re-exported from [`parrot.knowledge.wiki.export.category_dir`](API-Reference-parrot.knowledge.wiki.export).
 
 ## Alias `estimate_tokens`
 
-Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `flatten_concept_id_for_filename`
 
-Re-exported from [`parrot.knowledge.okf.utils.flatten_concept_id_for_filename`](ref:parrot.knowledge.okf.utils).
+Re-exported from [`parrot.knowledge.okf.utils.flatten_concept_id_for_filename`](API-Reference-parrot.knowledge.okf.utils).
 
 ## Alias `generate_index`
 
-Re-exported from [`parrot.knowledge.wiki.export.generate_index`](ref:parrot.knowledge.wiki.export).
+Re-exported from [`parrot.knowledge.wiki.export.generate_index`](API-Reference-parrot.knowledge.wiki.export).
 
 ## Attribute `logger`
 
 ## Alias `page_frontmatter`
 
-Re-exported from [`parrot.knowledge.wiki.export.page_frontmatter`](ref:parrot.knowledge.wiki.export).
+Re-exported from [`parrot.knowledge.wiki.export.page_frontmatter`](API-Reference-parrot.knowledge.wiki.export).
 
 ## Alias `rank_by_cosine`
 
-Re-exported from [`parrot.knowledge.wiki.store.rank_by_cosine`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.rank_by_cosine`](API-Reference-parrot.knowledge.wiki.store).

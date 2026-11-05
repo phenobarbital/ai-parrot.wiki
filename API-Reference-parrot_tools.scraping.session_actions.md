@@ -1,6 +1,6 @@
 # parrot_tools.scraping.session_actions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/scraping/session_actions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/scraping/session_actions.py)
 
 Session-identity browser actions — authenticate, cookies, file transfer,
 human-in-the-loop waits, and browser events.
@@ -20,23 +20,23 @@ function here returns ``False`` (never ``True``) on a failure path.
 
 ## Alias `AbstractDriver`
 
-Re-exported from [`parrot_tools.scraping.drivers.abstract.AbstractDriver`](ref:parrot_tools.scraping.drivers.abstract).
+Re-exported from [`parrot_tools.scraping.drivers.abstract.AbstractDriver`](API-Reference-parrot_tools.scraping.drivers.abstract).
 
 ## Alias `Authenticate`
 
-Re-exported from [`parrot_tools.scraping.models.Authenticate`](ref:parrot_tools.scraping.models).
+Re-exported from [`parrot_tools.scraping.models.Authenticate`](API-Reference-parrot_tools.scraping.models).
 
 ## Alias `AwaitBrowserEvent`
 
-Re-exported from [`parrot_tools.scraping.models.AwaitBrowserEvent`](ref:parrot_tools.scraping.models).
+Re-exported from [`parrot_tools.scraping.models.AwaitBrowserEvent`](API-Reference-parrot_tools.scraping.models).
 
 ## Alias `AwaitHuman`
 
-Re-exported from [`parrot_tools.scraping.models.AwaitHuman`](ref:parrot_tools.scraping.models).
+Re-exported from [`parrot_tools.scraping.models.AwaitHuman`](API-Reference-parrot_tools.scraping.models).
 
 ## Alias `AwaitKeyPress`
 
-Re-exported from [`parrot_tools.scraping.models.AwaitKeyPress`](ref:parrot_tools.scraping.models).
+Re-exported from [`parrot_tools.scraping.models.AwaitKeyPress`](API-Reference-parrot_tools.scraping.models).
 
 ## Attribute `CredentialResolverFn`
 
@@ -44,27 +44,27 @@ Re-exported from [`parrot_tools.scraping.models.AwaitKeyPress`](ref:parrot_tools
 
 ## Alias `GetCookies`
 
-Re-exported from [`parrot_tools.scraping.models.GetCookies`](ref:parrot_tools.scraping.models).
+Re-exported from [`parrot_tools.scraping.models.GetCookies`](API-Reference-parrot_tools.scraping.models).
 
 ## Alias `PathConfinementError`
 
-Re-exported from [`parrot_tools.scraping.confine.PathConfinementError`](ref:parrot_tools.scraping.confine).
+Re-exported from [`parrot_tools.scraping.confine.PathConfinementError`](API-Reference-parrot_tools.scraping.confine).
 
 ## Alias `ScrapingStep`
 
-Re-exported from [`parrot_tools.scraping.models.ScrapingStep`](ref:parrot_tools.scraping.models).
+Re-exported from [`parrot_tools.scraping.models.ScrapingStep`](API-Reference-parrot_tools.scraping.models).
 
 ## Alias `SetCookies`
 
-Re-exported from [`parrot_tools.scraping.models.SetCookies`](ref:parrot_tools.scraping.models).
+Re-exported from [`parrot_tools.scraping.models.SetCookies`](API-Reference-parrot_tools.scraping.models).
 
 ## Alias `UploadFile`
 
-Re-exported from [`parrot_tools.scraping.models.UploadFile`](ref:parrot_tools.scraping.models).
+Re-exported from [`parrot_tools.scraping.models.UploadFile`](API-Reference-parrot_tools.scraping.models).
 
 ## Alias `WaitForDownload`
 
-Re-exported from [`parrot_tools.scraping.models.WaitForDownload`](ref:parrot_tools.scraping.models).
+Re-exported from [`parrot_tools.scraping.models.WaitForDownload`](API-Reference-parrot_tools.scraping.models).
 
 ## Function `exec_authenticate`
 
@@ -211,4 +211,4 @@ Returns: `bool` — ``True`` once a matching, stable download is found (and move
 
 ## Alias `within_root`
 
-Re-exported from [`parrot_tools.scraping.confine.within_root`](ref:parrot_tools.scraping.confine).
+Re-exported from [`parrot_tools.scraping.confine.within_root`](API-Reference-parrot_tools.scraping.confine).

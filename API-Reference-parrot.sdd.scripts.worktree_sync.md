@@ -1,12 +1,12 @@
 # parrot.sdd.scripts.worktree_sync
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/sdd/scripts/worktree_sync.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/scripts/worktree_sync.py)
 
 Safely integrate base commits into a registered SDD linked worktree.
 
 ## Alias `BACKEND_ENV`
 
-Re-exported from [`parrot.sdd.scripts.native_claude_sandbox.BACKEND_ENV`](ref:parrot.sdd.scripts.native_claude_sandbox).
+Re-exported from [`parrot.sdd.scripts.native_claude_sandbox.BACKEND_ENV`](API-Reference-parrot.sdd.scripts.native_claude_sandbox).
 
 ## Class `SyncError`
 
@@ -60,7 +60,7 @@ directory, so untracked entries there are not the operator's work. Ignoring them
 
 ## Alias `discover`
 
-Re-exported from [`parrot.sdd.scripts.remove_worktree.discover`](ref:parrot.sdd.scripts.remove_worktree).
+Re-exported from [`parrot.sdd.scripts.remove_worktree.discover`](API-Reference-parrot.sdd.scripts.remove_worktree).
 
 ## Function `in_sandbox`
 
@@ -72,7 +72,7 @@ Returns: `bool`
 
 ## Alias `live_processes_in`
 
-Re-exported from [`parrot.sdd.scripts.remove_worktree.live_processes_in`](ref:parrot.sdd.scripts.remove_worktree).
+Re-exported from [`parrot.sdd.scripts.remove_worktree.live_processes_in`](API-Reference-parrot.sdd.scripts.remove_worktree).
 
 ## Attribute `logger`
 
@@ -118,7 +118,7 @@ Returns: `str`
 
 ## Alias `parse`
 
-Re-exported from [`parrot.sdd.scripts.sdd_meta.parse`](ref:parrot.sdd.scripts.sdd_meta).
+Re-exported from [`parrot.sdd.scripts.sdd_meta.parse`](API-Reference-parrot.sdd.scripts.sdd_meta).
 
 ## Function `push_protection_ok`
 

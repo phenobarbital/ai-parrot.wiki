@@ -1,10 +1,10 @@
 # parrot_loaders.videolocal
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-loaders/src/parrot_loaders/videolocal.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-loaders/src/parrot_loaders/videolocal.py)
 
 ## Alias `BaseVideoLoader`
 
-Re-exported from [`parrot_loaders.basevideo.BaseVideoLoader`](ref:parrot_loaders.basevideo).
+Re-exported from [`parrot_loaders.basevideo.BaseVideoLoader`](API-Reference-parrot_loaders.basevideo).
 
 ## Class `VideoLocalLoader`
 

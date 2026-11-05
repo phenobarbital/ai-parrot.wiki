@@ -1,6 +1,6 @@
 # parrot.memory.dream.runner
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/memory/dream/runner.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/memory/dream/runner.py)
 
 DreamCycleRunner — episodic -> wiki brain distillation pipeline (FEAT-390).
 
@@ -10,21 +10,21 @@ collect -> cluster -> distill -> archive -> mark -> promote.
 
 ## Alias `BrainStore`
 
-Re-exported from [`parrot.memory.dream.brain.BrainStore`](ref:parrot.memory.dream.brain).
+Re-exported from [`parrot.memory.dream.brain.BrainStore`](API-Reference-parrot.memory.dream.brain).
 
 ## Attribute `DISTILL_PROMPT`
 
 ## Alias `DistilledKnowledge`
 
-Re-exported from [`parrot.memory.dream.models.DistilledKnowledge`](ref:parrot.memory.dream.models).
+Re-exported from [`parrot.memory.dream.models.DistilledKnowledge`](API-Reference-parrot.memory.dream.models).
 
 ## Alias `DreamConfig`
 
-Re-exported from [`parrot.memory.dream.models.DreamConfig`](ref:parrot.memory.dream.models).
+Re-exported from [`parrot.memory.dream.models.DreamConfig`](API-Reference-parrot.memory.dream.models).
 
 ## Alias `DreamCycleReport`
 
-Re-exported from [`parrot.memory.dream.models.DreamCycleReport`](ref:parrot.memory.dream.models).
+Re-exported from [`parrot.memory.dream.models.DreamCycleReport`](API-Reference-parrot.memory.dream.models).
 
 ## Class `DreamCycleRunner`
 
@@ -62,18 +62,18 @@ Returns: `DreamCycleReport` — A structured report of what happened this cycle.
 
 ## Alias `DreamState`
 
-Re-exported from [`parrot.memory.dream.models.DreamState`](ref:parrot.memory.dream.models).
+Re-exported from [`parrot.memory.dream.models.DreamState`](API-Reference-parrot.memory.dream.models).
 
 ## Alias `EpisodicMemory`
 
-Re-exported from [`parrot.memory.episodic.models.EpisodicMemory`](ref:parrot.memory.episodic.models).
+Re-exported from [`parrot.memory.episodic.models.EpisodicMemory`](API-Reference-parrot.memory.episodic.models).
 
 ## Alias `EpisodicMemoryStore`
 
-Re-exported from [`parrot.memory.episodic.store.EpisodicMemoryStore`](ref:parrot.memory.episodic.store).
+Re-exported from [`parrot.memory.episodic.store.EpisodicMemoryStore`](API-Reference-parrot.memory.episodic.store).
 
 ## Alias `MemoryNamespace`
 
-Re-exported from [`parrot.memory.episodic.models.MemoryNamespace`](ref:parrot.memory.episodic.models).
+Re-exported from [`parrot.memory.episodic.models.MemoryNamespace`](API-Reference-parrot.memory.episodic.models).
 
 ## Attribute `logger`

@@ -1,6 +1,6 @@
 # parrot.advisors.catalog.loaders
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-advisors/src/parrot/advisors/catalog/loaders.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-advisors/src/parrot/advisors/catalog/loaders.py)
 
 Loaders for ingesting product data into ProductCatalog.
 
@@ -43,7 +43,7 @@ Returns: `LoadResult`
 
 ## Alias `FeatureType`
 
-Re-exported from [`parrot.advisors.models.FeatureType`](ref:parrot.advisors.models).
+Re-exported from [`parrot.advisors.models.FeatureType`](API-Reference-parrot.advisors.models).
 
 ## Class `JSONMarkdownLoader`
 
@@ -83,11 +83,11 @@ Fields:
 
 ## Alias `ProductDimensions`
 
-Re-exported from [`parrot.advisors.models.ProductDimensions`](ref:parrot.advisors.models).
+Re-exported from [`parrot.advisors.models.ProductDimensions`](API-Reference-parrot.advisors.models).
 
 ## Alias `ProductFeature`
 
-Re-exported from [`parrot.advisors.models.ProductFeature`](ref:parrot.advisors.models).
+Re-exported from [`parrot.advisors.models.ProductFeature`](API-Reference-parrot.advisors.models).
 
 ## Class `ProductLoader`
 
@@ -127,7 +127,7 @@ Returns: `LoadResult`
 
 ## Alias `ProductSpec`
 
-Re-exported from [`parrot.advisors.models.ProductSpec`](ref:parrot.advisors.models).
+Re-exported from [`parrot.advisors.models.ProductSpec`](API-Reference-parrot.advisors.models).
 
 ## Class `SeparateMarkdownLoader`
 

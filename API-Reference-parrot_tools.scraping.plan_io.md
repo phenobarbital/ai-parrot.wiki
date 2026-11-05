@@ -1,6 +1,6 @@
 # parrot_tools.scraping.plan_io
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/scraping/plan_io.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/scraping/plan_io.py)
 
 Plan File I/O Helpers.
 
@@ -9,7 +9,7 @@ following the {plans_dir}/{domain}/{name}_v{version}_{fingerprint}.json layout.
 
 ## Alias `ScrapingPlan`
 
-Re-exported from [`parrot_tools.scraping.plan.ScrapingPlan`](ref:parrot_tools.scraping.plan).
+Re-exported from [`parrot_tools.scraping.plan.ScrapingPlan`](API-Reference-parrot_tools.scraping.plan).
 
 ## Function `is_within`
 

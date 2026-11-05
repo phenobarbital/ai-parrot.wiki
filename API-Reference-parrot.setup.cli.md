@@ -1,12 +1,12 @@
 # parrot.setup.cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/setup/cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/setup/cli.py)
 
 CLI entry point for the parrot setup wizard.
 
 ## Alias `WizardRunner`
 
-Re-exported from [`parrot.setup.wizard.WizardRunner`](ref:parrot.setup.wizard).
+Re-exported from [`parrot.setup.wizard.WizardRunner`](API-Reference-parrot.setup.wizard).
 
 ## Function `setup`
 

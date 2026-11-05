@@ -1,6 +1,6 @@
 # parrot.mcp.toolkit_install
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/mcp/toolkit_install.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/mcp/toolkit_install.py)
 
 Host-agnostic orchestration for `parrot toolkits` (FEAT-570, spec §3 M6).
 
@@ -22,15 +22,15 @@ Fields:
 
 ## Alias `HostEntryState`
 
-Re-exported from [`parrot.mcp.hosts.HostEntryState`](ref:parrot.mcp.hosts).
+Re-exported from [`parrot.mcp.hosts.HostEntryState`](API-Reference-parrot.mcp.hosts).
 
 ## Alias `HostKind`
 
-Re-exported from [`parrot.mcp.hosts.HostKind`](ref:parrot.mcp.hosts).
+Re-exported from [`parrot.mcp.hosts.HostKind`](API-Reference-parrot.mcp.hosts).
 
 ## Alias `REPO_ROOT_PLACEHOLDER`
 
-Re-exported from [`parrot.mcp.toolkit_seed.REPO_ROOT_PLACEHOLDER`](ref:parrot.mcp.toolkit_seed).
+Re-exported from [`parrot.mcp.toolkit_seed.REPO_ROOT_PLACEHOLDER`](API-Reference-parrot.mcp.toolkit_seed).
 
 ## Class `ToolkitRow`
 
@@ -57,11 +57,11 @@ Fields:
 
 ## Alias `available_templates`
 
-Re-exported from [`parrot.mcp.toolkit_seed.available_templates`](ref:parrot.mcp.toolkit_seed).
+Re-exported from [`parrot.mcp.toolkit_seed.available_templates`](API-Reference-parrot.mcp.toolkit_seed).
 
 ## Alias `detect_hosts`
 
-Re-exported from [`parrot.mcp.hosts.detect_hosts`](ref:parrot.mcp.hosts).
+Re-exported from [`parrot.mcp.hosts.detect_hosts`](API-Reference-parrot.mcp.hosts).
 
 ## Function `dist_available`
 
@@ -81,7 +81,7 @@ Returns: `bool`
 
 ## Alias `get_adapter`
 
-Re-exported from [`parrot.mcp.hosts.get_adapter`](ref:parrot.mcp.hosts).
+Re-exported from [`parrot.mcp.hosts.get_adapter`](API-Reference-parrot.mcp.hosts).
 
 ## Function `install_toolkits`
 
@@ -122,27 +122,27 @@ Returns: `list[ToolkitRow]`
 
 ## Alias `load_template`
 
-Re-exported from [`parrot.mcp.toolkit_seed.load_template`](ref:parrot.mcp.toolkit_seed).
+Re-exported from [`parrot.mcp.toolkit_seed.load_template`](API-Reference-parrot.mcp.toolkit_seed).
 
 ## Alias `load_toolkits_config`
 
-Re-exported from [`parrot.mcp.toolkit_config.load_toolkits_config`](ref:parrot.mcp.toolkit_config).
+Re-exported from [`parrot.mcp.toolkit_config.load_toolkits_config`](API-Reference-parrot.mcp.toolkit_config).
 
 ## Alias `preflight_seed`
 
-Re-exported from [`parrot.mcp.toolkit_seed.preflight_seed`](ref:parrot.mcp.toolkit_seed).
+Re-exported from [`parrot.mcp.toolkit_seed.preflight_seed`](API-Reference-parrot.mcp.toolkit_seed).
 
 ## Alias `remove_section`
 
-Re-exported from [`parrot.mcp.toolkit_seed.remove_section`](ref:parrot.mcp.toolkit_seed).
+Re-exported from [`parrot.mcp.toolkit_seed.remove_section`](API-Reference-parrot.mcp.toolkit_seed).
 
 ## Alias `seed_toolkit_sections`
 
-Re-exported from [`parrot.mcp.toolkit_seed.seed_toolkit_sections`](ref:parrot.mcp.toolkit_seed).
+Re-exported from [`parrot.mcp.toolkit_seed.seed_toolkit_sections`](API-Reference-parrot.mcp.toolkit_seed).
 
 ## Alias `set_section_enabled`
 
-Re-exported from [`parrot.mcp.toolkit_seed.set_section_enabled`](ref:parrot.mcp.toolkit_seed).
+Re-exported from [`parrot.mcp.toolkit_seed.set_section_enabled`](API-Reference-parrot.mcp.toolkit_seed).
 
 ## Function `set_toolkits_enabled`
 
@@ -162,7 +162,7 @@ Returns: `ActionReport`
 
 ## Alias `template_drift`
 
-Re-exported from [`parrot.mcp.toolkit_seed.template_drift`](ref:parrot.mcp.toolkit_seed).
+Re-exported from [`parrot.mcp.toolkit_seed.template_drift`](API-Reference-parrot.mcp.toolkit_seed).
 
 ## Function `uninstall_toolkits`
 

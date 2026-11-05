@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.worktree_status
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/sdd/scripts/worktree_status.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/scripts/worktree_status.py)
 
 Discover SDD worktrees and report their task state and health.
 
@@ -42,7 +42,7 @@ Fields:
 
 ## Alias `WORKTREE_ROOT`
 
-Re-exported from [`parrot.sdd.scripts.sdd_meta.WORKTREE_ROOT`](ref:parrot.sdd.scripts.sdd_meta).
+Re-exported from [`parrot.sdd.scripts.sdd_meta.WORKTREE_ROOT`](API-Reference-parrot.sdd.scripts.sdd_meta).
 
 ## Class `WorktreeHealth`
 

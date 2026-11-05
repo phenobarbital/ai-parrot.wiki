@@ -1,6 +1,6 @@
 # parrot_tools.research.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/research/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/research/base.py)
 
 BaseResearchToolkit — cooperative mixin shared by every research toolkit
 (FEAT-426).
@@ -35,12 +35,12 @@ Attributes:
 
 ## Alias `Citation`
 
-Re-exported from [`parrot_tools.research.models.Citation`](ref:parrot_tools.research.models).
+Re-exported from [`parrot_tools.research.models.Citation`](API-Reference-parrot_tools.research.models).
 
 ## Alias `ResearchResult`
 
-Re-exported from [`parrot_tools.research.models.ResearchResult`](ref:parrot_tools.research.models).
+Re-exported from [`parrot_tools.research.models.ResearchResult`](API-Reference-parrot_tools.research.models).
 
 ## Alias `ToolCache`
 
-Re-exported from [`parrot_tools.cache.ToolCache`](ref:parrot_tools.cache).
+Re-exported from [`parrot_tools.cache.ToolCache`](API-Reference-parrot_tools.cache).

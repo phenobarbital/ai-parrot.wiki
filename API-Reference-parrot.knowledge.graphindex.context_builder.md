@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.context_builder
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/graphindex/context_builder.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/graphindex/context_builder.py)
 
 Task-scoped context construction from a knowledge graph.
 
@@ -18,7 +18,7 @@ assertion-aware ranking, conflict surfacing, and citation serialization.
 
 ## Alias `BudgetConfig`
 
-Re-exported from [`parrot.knowledge.graphindex.retriever.BudgetConfig`](ref:parrot.knowledge.graphindex.retriever).
+Re-exported from [`parrot.knowledge.graphindex.retriever.BudgetConfig`](API-Reference-parrot.knowledge.graphindex.retriever).
 
 ## Class `ContextBuildConfig`
 
@@ -38,7 +38,7 @@ Fields:
 
 ## Alias `ExpansionConfig`
 
-Re-exported from [`parrot.knowledge.graphindex.retriever.ExpansionConfig`](ref:parrot.knowledge.graphindex.retriever).
+Re-exported from [`parrot.knowledge.graphindex.retriever.ExpansionConfig`](API-Reference-parrot.knowledge.graphindex.retriever).
 
 ## Class `GraphContext`
 
@@ -80,18 +80,18 @@ Returns: `GraphContext` — class:`GraphContext` with citable relations.
 
 ## Alias `GraphExpandedRetriever`
 
-Re-exported from [`parrot.knowledge.graphindex.retriever.GraphExpandedRetriever`](ref:parrot.knowledge.graphindex.retriever).
+Re-exported from [`parrot.knowledge.graphindex.retriever.GraphExpandedRetriever`](API-Reference-parrot.knowledge.graphindex.retriever).
 
 ## Alias `ScoredNode`
 
-Re-exported from [`parrot.knowledge.graphindex.retriever.ScoredNode`](ref:parrot.knowledge.graphindex.retriever).
+Re-exported from [`parrot.knowledge.graphindex.retriever.ScoredNode`](API-Reference-parrot.knowledge.graphindex.retriever).
 
 ## Alias `UniversalNode`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Attribute `logger`
 
 ## Alias `stable_edge_id`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.stable_edge_id`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.stable_edge_id`](API-Reference-parrot.knowledge.graphindex.schema).

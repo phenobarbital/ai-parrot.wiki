@@ -1,6 +1,6 @@
 # parrot.voice.transcriber.openai_backend
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/voice/transcriber/openai_backend.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/voice/transcriber/openai_backend.py)
 
 OpenAI Whisper Backend for Voice Transcription.
 
@@ -13,7 +13,7 @@ refactored to shared location for FEAT-039.
 
 ## Alias `AbstractTranscriberBackend`
 
-Re-exported from [`parrot.voice.transcriber.backend.AbstractTranscriberBackend`](ref:parrot.voice.transcriber.backend).
+Re-exported from [`parrot.voice.transcriber.backend.AbstractTranscriberBackend`](API-Reference-parrot.voice.transcriber.backend).
 
 ## Class `OpenAIWhisperBackend`
 
@@ -67,4 +67,4 @@ to properly release HTTP connection resources.
 
 ## Alias `TranscriptionResult`
 
-Re-exported from [`parrot.voice.transcriber.models.TranscriptionResult`](ref:parrot.voice.transcriber.models).
+Re-exported from [`parrot.voice.transcriber.models.TranscriptionResult`](API-Reference-parrot.voice.transcriber.models).

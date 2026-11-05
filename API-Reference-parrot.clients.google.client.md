@@ -1,48 +1,48 @@
 # parrot.clients.google.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-google/src/parrot/clients/google/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-google/src/parrot/clients/google/client.py)
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.AIMessage`](ref:parrot.models).
+Re-exported from [`parrot.models.AIMessage`](API-Reference-parrot.models).
 
 ## Alias `AIMessageFactory`
 
-Re-exported from [`parrot.models.AIMessageFactory`](ref:parrot.models).
+Re-exported from [`parrot.models.AIMessageFactory`](API-Reference-parrot.models).
 
 ## Alias `ALL_VOICE_PROFILES`
 
-Re-exported from [`parrot.models.google.ALL_VOICE_PROFILES`](ref:parrot.models.google).
+Re-exported from [`parrot.models.google.ALL_VOICE_PROFILES`](API-Reference-parrot.models.google).
 
 ## Alias `AbstractClient`
 
-Re-exported from [`parrot.clients.base.AbstractClient`](ref:parrot.clients.base).
+Re-exported from [`parrot.clients.base.AbstractClient`](API-Reference-parrot.clients.base).
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Alias `CompletionUsage`
 
-Re-exported from [`parrot.models.CompletionUsage`](ref:parrot.models).
+Re-exported from [`parrot.models.CompletionUsage`](API-Reference-parrot.models).
 
 ## Attribute `ComputerUseVocabulary`
 
 ## Alias `CredentialRequired`
 
-Re-exported from [`parrot.auth.credentials.CredentialRequired`](ref:parrot.auth.credentials).
+Re-exported from [`parrot.auth.credentials.CredentialRequired`](API-Reference-parrot.auth.credentials).
 
 ## Alias `GenerationBudget`
 
-Re-exported from [`parrot.clients.google.budget.GenerationBudget`](ref:parrot.clients.google.budget).
+Re-exported from [`parrot.clients.google.budget.GenerationBudget`](API-Reference-parrot.clients.google.budget).
 
 ## Alias `GenerationBudgetExceeded`
 
-Re-exported from [`parrot.clients.google.budget.GenerationBudgetExceeded`](ref:parrot.clients.google.budget).
+Re-exported from [`parrot.clients.google.budget.GenerationBudgetExceeded`](API-Reference-parrot.clients.google.budget).
 
 ## Alias `GoogleAnalysis`
 
-Re-exported from [`parrot.clients.google.analysis.GoogleAnalysis`](ref:parrot.clients.google.analysis).
+Re-exported from [`parrot.clients.google.analysis.GoogleAnalysis`](API-Reference-parrot.clients.google.analysis).
 
 ## Class `GoogleGenAIClient`
 
@@ -379,74 +379,74 @@ Raises:
 
 ## Alias `GoogleGeneration`
 
-Re-exported from [`parrot.clients.google.generation.GoogleGeneration`](ref:parrot.clients.google.generation).
+Re-exported from [`parrot.clients.google.generation.GoogleGeneration`](API-Reference-parrot.clients.google.generation).
 
 ## Alias `GoogleModel`
 
-Re-exported from [`parrot.clients.google.models.GoogleModel`](ref:parrot.clients.google.models).
+Re-exported from [`parrot.clients.google.models.GoogleModel`](API-Reference-parrot.clients.google.models).
 
 ## Alias `HistoryMessage`
 
-Re-exported from [`parrot.memory.render.HistoryMessage`](ref:parrot.memory.render).
+Re-exported from [`parrot.memory.render.HistoryMessage`](API-Reference-parrot.memory.render).
 
 ## Alias `HumanInteractionInterrupt`
 
-Re-exported from [`parrot.core.exceptions.HumanInteractionInterrupt`](ref:parrot.core.exceptions).
+Re-exported from [`parrot.core.exceptions.HumanInteractionInterrupt`](API-Reference-parrot.core.exceptions).
 
 ## Alias `InvokeError`
 
-Re-exported from [`parrot.exceptions.InvokeError`](ref:parrot.exceptions).
+Re-exported from [`parrot.exceptions.InvokeError`](API-Reference-parrot.exceptions).
 
 ## Alias `InvokeResult`
 
-Re-exported from [`parrot.models.responses.InvokeResult`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.InvokeResult`](API-Reference-parrot.models.responses).
 
 ## Attribute `LLM_NO_FINAL_ANSWER`
 
 ## Alias `ObjectDetectionResult`
 
-Re-exported from [`parrot.models.ObjectDetectionResult`](ref:parrot.models).
+Re-exported from [`parrot.models.ObjectDetectionResult`](API-Reference-parrot.models).
 
 ## Alias `OutputFormat`
 
-Re-exported from [`parrot.models.OutputFormat`](ref:parrot.models).
+Re-exported from [`parrot.models.OutputFormat`](API-Reference-parrot.models).
 
 ## Alias `OutputScrubber`
 
-Re-exported from [`parrot.security.redaction.OutputScrubber`](ref:parrot.security.redaction).
+Re-exported from [`parrot.security.redaction.OutputScrubber`](API-Reference-parrot.security.redaction).
 
 ## Alias `ScrubPolicy`
 
-Re-exported from [`parrot.security.redaction.ScrubPolicy`](ref:parrot.security.redaction).
+Re-exported from [`parrot.security.redaction.ScrubPolicy`](API-Reference-parrot.security.redaction).
 
 ## Alias `StreamingRetryConfig`
 
-Re-exported from [`parrot.clients.base.StreamingRetryConfig`](ref:parrot.clients.base).
+Re-exported from [`parrot.clients.base.StreamingRetryConfig`](API-Reference-parrot.clients.base).
 
 ## Alias `StructuredOutputConfig`
 
-Re-exported from [`parrot.models.StructuredOutputConfig`](ref:parrot.models).
+Re-exported from [`parrot.models.StructuredOutputConfig`](API-Reference-parrot.models).
 
 ## Alias `ToolCall`
 
-Re-exported from [`parrot.models.ToolCall`](ref:parrot.models).
+Re-exported from [`parrot.models.ToolCall`](API-Reference-parrot.models).
 
 ## Alias `ToolDefinition`
 
-Re-exported from [`parrot.clients.base.ToolDefinition`](ref:parrot.clients.base).
+Re-exported from [`parrot.clients.base.ToolDefinition`](API-Reference-parrot.clients.base).
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot.tools.abstract.ToolResult`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.ToolResult`](API-Reference-parrot.tools.abstract).
 
 ## Alias `VoiceRegistry`
 
-Re-exported from [`parrot.models.google.VoiceRegistry`](ref:parrot.models.google).
+Re-exported from [`parrot.models.google.VoiceRegistry`](API-Reference-parrot.models.google).
 
 ## Alias `current_session_id`
 
-Re-exported from [`parrot.observability.context.current_session_id`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_session_id`](API-Reference-parrot.observability.context).
 
 ## Alias `current_user_id`
 
-Re-exported from [`parrot.observability.context.current_user_id`](ref:parrot.observability.context).
+Re-exported from [`parrot.observability.context.current_user_id`](API-Reference-parrot.observability.context).

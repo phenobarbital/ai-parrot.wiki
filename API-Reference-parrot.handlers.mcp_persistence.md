@@ -1,6 +1,6 @@
 # parrot.handlers.mcp_persistence
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/mcp_persistence.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/mcp_persistence.py)
 
 MCP Persistence Service — DocumentDB CRUD for user MCP server configs.
 
@@ -26,7 +26,7 @@ Type: `str`
 
 ## Alias `DocumentDb`
 
-Re-exported from [`parrot.interfaces.documentdb.DocumentDb`](ref:parrot.interfaces.documentdb).
+Re-exported from [`parrot.interfaces.documentdb.DocumentDb`](API-Reference-parrot.interfaces.documentdb).
 
 ## Class `MCPPersistenceService`
 
@@ -85,6 +85,6 @@ Returns: `bool` — ``True`` if a matching document was found and deactivated. `
 
 ## Alias `UserMCPServerConfig`
 
-Re-exported from [`parrot.mcp.registry.UserMCPServerConfig`](ref:parrot.mcp.registry).
+Re-exported from [`parrot.mcp.registry.UserMCPServerConfig`](API-Reference-parrot.mcp.registry).
 
 ## Attribute `logger`

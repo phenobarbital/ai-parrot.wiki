@@ -1,6 +1,6 @@
 # parrot.knowledge.lint.packs.plane_fix
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/lint/packs/plane_fix.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/lint/packs/plane_fix.py)
 
 Fixable plane rules: bidirectional related + FTS index drift (FEAT-625).
 
@@ -35,11 +35,11 @@ Returns: `FixResult`
 
 ## Alias `Finding`
 
-Re-exported from [`parrot.knowledge.lint.models.Finding`](ref:parrot.knowledge.lint.models).
+Re-exported from [`parrot.knowledge.lint.models.Finding`](API-Reference-parrot.knowledge.lint.models).
 
 ## Alias `FixResult`
 
-Re-exported from [`parrot.knowledge.lint.models.FixResult`](ref:parrot.knowledge.lint.models).
+Re-exported from [`parrot.knowledge.lint.models.FixResult`](API-Reference-parrot.knowledge.lint.models).
 
 ## Class `FtsIndexDriftRule`
 
@@ -76,7 +76,7 @@ Type: `dict[str, str]`
 
 ## Alias `LintContext`
 
-Re-exported from [`parrot.knowledge.lint.context.LintContext`](ref:parrot.knowledge.lint.context).
+Re-exported from [`parrot.knowledge.lint.context.LintContext`](API-Reference-parrot.knowledge.lint.context).
 
 ## Attribute `PLANE_FIX_RULES`
 
@@ -84,4 +84,4 @@ Re-exported from [`parrot.knowledge.lint.context.LintContext`](ref:parrot.knowle
 
 ## Alias `make_fingerprint`
 
-Re-exported from [`parrot.knowledge.lint.rule.make_fingerprint`](ref:parrot.knowledge.lint.rule).
+Re-exported from [`parrot.knowledge.lint.rule.make_fingerprint`](API-Reference-parrot.knowledge.lint.rule).

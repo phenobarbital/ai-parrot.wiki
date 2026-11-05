@@ -1,6 +1,6 @@
 # parrot.tools.spec
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/spec.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/spec.py)
 
 Agent tooling specs (FEAT-593): the one shape for toolkit / MCP configuration.
 
@@ -158,7 +158,7 @@ Returns: `NormalizedTooling`
 
 ## Alias `retrieve_vault_credential`
 
-Re-exported from [`parrot.security.vault_utils.retrieve_vault_credential`](ref:parrot.security.vault_utils).
+Re-exported from [`parrot.security.vault_utils.retrieve_vault_credential`](API-Reference-parrot.security.vault_utils).
 
 ## Function `tooling_revision`
 

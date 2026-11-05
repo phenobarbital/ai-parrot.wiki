@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.merger
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/merger.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/ontology/merger.py)
 
 Multi-layer YAML ontology composition engine.
 
@@ -10,27 +10,27 @@ traversal pattern overrides.
 
 ## Alias `EntityDef`
 
-Re-exported from [`parrot.knowledge.ontology.schema.EntityDef`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.EntityDef`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `FrameworkOverrideError`
 
-Re-exported from [`parrot.knowledge.ontology.exceptions.FrameworkOverrideError`](ref:parrot.knowledge.ontology.exceptions).
+Re-exported from [`parrot.knowledge.ontology.exceptions.FrameworkOverrideError`](API-Reference-parrot.knowledge.ontology.exceptions).
 
 ## Alias `MergedOntology`
 
-Re-exported from [`parrot.knowledge.ontology.schema.MergedOntology`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.MergedOntology`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `OntologyDefinition`
 
-Re-exported from [`parrot.knowledge.ontology.schema.OntologyDefinition`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.OntologyDefinition`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `OntologyIntegrityError`
 
-Re-exported from [`parrot.knowledge.ontology.exceptions.OntologyIntegrityError`](ref:parrot.knowledge.ontology.exceptions).
+Re-exported from [`parrot.knowledge.ontology.exceptions.OntologyIntegrityError`](API-Reference-parrot.knowledge.ontology.exceptions).
 
 ## Alias `OntologyMergeError`
 
-Re-exported from [`parrot.knowledge.ontology.exceptions.OntologyMergeError`](ref:parrot.knowledge.ontology.exceptions).
+Re-exported from [`parrot.knowledge.ontology.exceptions.OntologyMergeError`](API-Reference-parrot.knowledge.ontology.exceptions).
 
 ## Class `OntologyMerger`
 
@@ -116,22 +116,22 @@ entity, relation, or traversal pattern.
 
 ## Alias `OntologyParser`
 
-Re-exported from [`parrot.knowledge.ontology.parser.OntologyParser`](ref:parrot.knowledge.ontology.parser).
+Re-exported from [`parrot.knowledge.ontology.parser.OntologyParser`](API-Reference-parrot.knowledge.ontology.parser).
 
 ## Alias `RelationDef`
 
-Re-exported from [`parrot.knowledge.ontology.schema.RelationDef`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.RelationDef`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `SearchViewDef`
 
-Re-exported from [`parrot.knowledge.ontology.schema.SearchViewDef`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.SearchViewDef`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `TraversalPattern`
 
-Re-exported from [`parrot.knowledge.ontology.schema.TraversalPattern`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.TraversalPattern`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Attribute `logger`
 
 ## Alias `merge_link_field`
 
-Re-exported from [`parrot.knowledge.ontology.schema.merge_link_field`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.merge_link_field`](API-Reference-parrot.knowledge.ontology.schema).

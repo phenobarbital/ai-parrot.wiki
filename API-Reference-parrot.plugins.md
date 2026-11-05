@@ -1,18 +1,18 @@
 # parrot.plugins
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/plugins/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/plugins/__init__.py)
 
 ## Alias `AGENTS_DIR`
 
-Re-exported from [`parrot.conf.AGENTS_DIR`](ref:parrot.conf).
+Re-exported from [`parrot.conf.AGENTS_DIR`](API-Reference-parrot.conf).
 
 ## Alias `PLUGINS_DIR`
 
-Re-exported from [`parrot.conf.PLUGINS_DIR`](ref:parrot.conf).
+Re-exported from [`parrot.conf.PLUGINS_DIR`](API-Reference-parrot.conf).
 
 ## Alias `PluginImporter`
 
-Re-exported from [`parrot.plugins.importer.PluginImporter`](ref:parrot.plugins.importer).
+Re-exported from [`parrot.plugins.importer.PluginImporter`](API-Reference-parrot.plugins.importer).
 
 ## Attribute `agents_dir`
 

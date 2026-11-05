@@ -1,24 +1,24 @@
 # parrot.integrations.slack.devloop.blocks
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/slack/devloop/blocks.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/slack/devloop/blocks.py)
 
 Block Kit builders for the Slack dev-loop adapter (FEAT-555 M10). Pure functions, no I/O.
 
 ## Alias `GateView`
 
-Re-exported from [`parrot.integrations.devloop.models.GateView`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.GateView`](API-Reference-parrot.integrations.devloop.models).
 
 ## Alias `RequestType`
 
-Re-exported from [`parrot.integrations.devloop.models.RequestType`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.RequestType`](API-Reference-parrot.integrations.devloop.models).
 
 ## Alias `RunEvent`
 
-Re-exported from [`parrot.integrations.devloop.models.RunEvent`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.RunEvent`](API-Reference-parrot.integrations.devloop.models).
 
 ## Alias `RunRecord`
 
-Re-exported from [`parrot.integrations.devloop.models.RunRecord`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.RunRecord`](API-Reference-parrot.integrations.devloop.models).
 
 ## Function `answers_modal`
 

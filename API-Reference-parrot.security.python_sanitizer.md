@@ -1,6 +1,6 @@
 # parrot.security.python_sanitizer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/security/python_sanitizer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/security/python_sanitizer.py)
 
 Allowlist-first AST gate for Python code executed in the REPL sandbox.
 
@@ -12,7 +12,7 @@ existing ``PythonREPLTool._check_ast_security`` denylist.
 
 ## Alias `CommandVerdict`
 
-Re-exported from [`parrot.security.command_sanitizer.CommandVerdict`](ref:parrot.security.command_sanitizer).
+Re-exported from [`parrot.security.command_sanitizer.CommandVerdict`](API-Reference-parrot.security.command_sanitizer).
 
 ## Class `PythonCodeSanitizer`
 
@@ -75,11 +75,11 @@ Fields:
 
 ## Alias `SecurityLevel`
 
-Re-exported from [`parrot.security.command_sanitizer.SecurityLevel`](ref:parrot.security.command_sanitizer).
+Re-exported from [`parrot.security.command_sanitizer.SecurityLevel`](API-Reference-parrot.security.command_sanitizer).
 
 ## Alias `ValidationResult`
 
-Re-exported from [`parrot.security.command_sanitizer.ValidationResult`](ref:parrot.security.command_sanitizer).
+Re-exported from [`parrot.security.command_sanitizer.ValidationResult`](API-Reference-parrot.security.command_sanitizer).
 
 ## Function `data_analysis_profile`
 

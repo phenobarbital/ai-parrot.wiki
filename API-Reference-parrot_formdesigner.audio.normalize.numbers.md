@@ -1,6 +1,6 @@
 # parrot_formdesigner.audio.normalize.numbers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/audio/normalize/numbers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/audio/normalize/numbers.py)
 
 Spoken/written number parsing shared by every typed post-processor (FEAT-653).
 
@@ -8,15 +8,15 @@ Spoken/written number parsing shared by every typed post-processor (FEAT-653).
 
 ## Alias `NormalizeContext`
 
-Re-exported from [`parrot_formdesigner.audio.normalize.base.NormalizeContext`](ref:parrot_formdesigner.audio.normalize.base).
+Re-exported from [`parrot_formdesigner.audio.normalize.base.NormalizeContext`](API-Reference-parrot_formdesigner.audio.normalize.base).
 
 ## Alias `NormalizeResult`
 
-Re-exported from [`parrot_formdesigner.audio.normalize.base.NormalizeResult`](ref:parrot_formdesigner.audio.normalize.base).
+Re-exported from [`parrot_formdesigner.audio.normalize.base.NormalizeResult`](API-Reference-parrot_formdesigner.audio.normalize.base).
 
 ## Alias `SpokenLexicon`
 
-Re-exported from [`parrot_formdesigner.audio.narration.lexicon.SpokenLexicon`](ref:parrot_formdesigner.audio.narration.lexicon).
+Re-exported from [`parrot_formdesigner.audio.narration.lexicon.SpokenLexicon`](API-Reference-parrot_formdesigner.audio.narration.lexicon).
 
 ## Attribute `UNHANDLED_FRACTION`
 

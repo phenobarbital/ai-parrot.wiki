@@ -1,12 +1,12 @@
 # parrot.cli.tui.adapter
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/cli/tui/adapter.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/cli/tui/adapter.py)
 
 TUI adapters: renderer, command context and log handler (spec §3 Module 12).
 
 ## Alias `ConversationTurn`
 
-Re-exported from [`parrot.cli.commands.ConversationTurn`](ref:parrot.cli.commands).
+Re-exported from [`parrot.cli.commands.ConversationTurn`](API-Reference-parrot.cli.commands).
 
 ## Class `DrawerLogHandler`
 
@@ -27,15 +27,15 @@ Route log records into the ``LogDrawer`` without touching other handlers' levels
 
 ## Alias `LogDrawer`
 
-Re-exported from [`parrot.cli.tui.widgets.LogDrawer`](ref:parrot.cli.tui.widgets).
+Re-exported from [`parrot.cli.tui.widgets.LogDrawer`](API-Reference-parrot.cli.tui.widgets).
 
 ## Alias `REPLConfig`
 
-Re-exported from [`parrot.cli.repl.REPLConfig`](ref:parrot.cli.repl).
+Re-exported from [`parrot.cli.repl.REPLConfig`](API-Reference-parrot.cli.repl).
 
 ## Alias `SlashCommandDispatcher`
 
-Re-exported from [`parrot.cli.commands.SlashCommandDispatcher`](ref:parrot.cli.commands).
+Re-exported from [`parrot.cli.commands.SlashCommandDispatcher`](API-Reference-parrot.cli.commands).
 
 ## Class `TUICommandContext`
 
@@ -132,10 +132,10 @@ Resumed transcript header + one user/assistant pair per turn (spec §3 M6 render
 
 ## Alias `TranscriptView`
 
-Re-exported from [`parrot.cli.tui.widgets.TranscriptView`](ref:parrot.cli.tui.widgets).
+Re-exported from [`parrot.cli.tui.widgets.TranscriptView`](API-Reference-parrot.cli.tui.widgets).
 
 ## Alias `TurnRunner`
 
-Re-exported from [`parrot.cli.session.TurnRunner`](ref:parrot.cli.session).
+Re-exported from [`parrot.cli.session.TurnRunner`](API-Reference-parrot.cli.session).
 
 ## Attribute `logger`

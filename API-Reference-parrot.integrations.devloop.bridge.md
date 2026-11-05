@@ -1,16 +1,16 @@
 # parrot.integrations.devloop.bridge
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/devloop/bridge.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/devloop/bridge.py)
 
 Command channel to a headless child (spec §3 Module 6; S4 token in both modes).
 
 ## Alias `BridgeResult`
 
-Re-exported from [`parrot.integrations.devloop.models.BridgeResult`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.BridgeResult`](API-Reference-parrot.integrations.devloop.models).
 
 ## Alias `CancelRunRequest`
 
-Re-exported from [`parrot.flows.dev_loop.commands.CancelRunRequest`](ref:parrot.flows.dev_loop.commands).
+Re-exported from [`parrot.flows.dev_loop.commands.CancelRunRequest`](API-Reference-parrot.flows.dev_loop.commands).
 
 ## Class `LoopbackRestChannel`
 
@@ -62,7 +62,7 @@ Returns: `bool` — ``True`` when the endpoint answers at all; ``False`` on a co
 
 ## Alias `ResolveGateRequest`
 
-Re-exported from [`parrot.flows.dev_loop.commands.ResolveGateRequest`](ref:parrot.flows.dev_loop.commands).
+Re-exported from [`parrot.flows.dev_loop.commands.ResolveGateRequest`](API-Reference-parrot.flows.dev_loop.commands).
 
 ## Class `RunCommandChannel`
 

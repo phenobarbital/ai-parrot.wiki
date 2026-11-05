@@ -1,6 +1,6 @@
 # parrot.skills.parsers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/skills/parsers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/skills/parsers.py)
 
 Skill file parser for .md files with YAML frontmatter.
 
@@ -17,11 +17,11 @@ source: authored
 
 ## Alias `SkillDefinition`
 
-Re-exported from [`parrot.skills.models.SkillDefinition`](ref:parrot.skills.models).
+Re-exported from [`parrot.skills.models.SkillDefinition`](API-Reference-parrot.skills.models).
 
 ## Alias `SkillSource`
 
-Re-exported from [`parrot.skills.models.SkillSource`](ref:parrot.skills.models).
+Re-exported from [`parrot.skills.models.SkillSource`](API-Reference-parrot.skills.models).
 
 ## Function `discover_skills_in_dir`
 

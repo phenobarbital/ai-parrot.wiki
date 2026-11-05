@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.entity_cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/entity_cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/entity_cli.py)
 
 Typed entity authoring, listing and deterministic local back-fill.
 
@@ -10,33 +10,33 @@ project, store and federation through the underlying primitives directly.
 
 ## Alias `BaseWikiStore`
 
-Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `DOC_SUFFIXES`
 
-Re-exported from [`parrot.knowledge.wiki.file_suffixes.DOC_SUFFIXES`](ref:parrot.knowledge.wiki.file_suffixes).
+Re-exported from [`parrot.knowledge.wiki.file_suffixes.DOC_SUFFIXES`](API-Reference-parrot.knowledge.wiki.file_suffixes).
 
 ## Alias `EntityValidationError`
 
-Re-exported from [`parrot.knowledge.wiki.entities.EntityValidationError`](ref:parrot.knowledge.wiki.entities).
+Re-exported from [`parrot.knowledge.wiki.entities.EntityValidationError`](API-Reference-parrot.knowledge.wiki.entities).
 
 ## Alias `FederatedWikiStore`
 
-Re-exported from [`parrot.knowledge.wiki.federation.FederatedWikiStore`](ref:parrot.knowledge.wiki.federation).
+Re-exported from [`parrot.knowledge.wiki.federation.FederatedWikiStore`](API-Reference-parrot.knowledge.wiki.federation).
 
 ## Attribute `REINDEX_BATCH_SIZE`
 
 ## Alias `WikiConfigError`
 
-Re-exported from [`parrot.knowledge.wiki.project.WikiConfigError`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.WikiConfigError`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `WikiPageRecord`
 
-Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `WikiProjectConfig`
 
-Re-exported from [`parrot.knowledge.wiki.project.WikiProjectConfig`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.WikiProjectConfig`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Function `add_entity`
 
@@ -64,11 +64,11 @@ Create a strictly validated authored entity and optional asserted links.
 
 ## Alias `authoring_identity`
 
-Re-exported from [`parrot.knowledge.wiki.identity.authoring_identity`](ref:parrot.knowledge.wiki.identity).
+Re-exported from [`parrot.knowledge.wiki.identity.authoring_identity`](API-Reference-parrot.knowledge.wiki.identity).
 
 ## Alias `create_wiki_store`
 
-Re-exported from [`parrot.knowledge.wiki.store.create_wiki_store`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.create_wiki_store`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Function `entity`
 
@@ -78,7 +78,7 @@ Typed entities: add, list and reindex page attributes.
 
 ## Alias `find_project_root`
 
-Re-exported from [`parrot.knowledge.wiki.project.find_project_root`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.find_project_root`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Function `list_entities`
 
@@ -102,25 +102,25 @@ List matching entity stubs from selected readable planes.
 
 ## Alias `load_effective_config`
 
-Re-exported from [`parrot.knowledge.wiki.project.load_effective_config`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.load_effective_config`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `load_global_registry`
 
-Re-exported from [`parrot.knowledge.wiki.project.load_global_registry`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.load_global_registry`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Attribute `logger`
 
 ## Alias `merge_namespaces`
 
-Re-exported from [`parrot.knowledge.wiki.project.merge_namespaces`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.merge_namespaces`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `normalize_frontmatter`
 
-Re-exported from [`parrot.knowledge.wiki.entities.normalize_frontmatter`](ref:parrot.knowledge.wiki.entities).
+Re-exported from [`parrot.knowledge.wiki.entities.normalize_frontmatter`](API-Reference-parrot.knowledge.wiki.entities).
 
 ## Alias `parse_leading_yaml`
 
-Re-exported from [`parrot.knowledge.wiki.entities.parse_leading_yaml`](ref:parrot.knowledge.wiki.entities).
+Re-exported from [`parrot.knowledge.wiki.entities.parse_leading_yaml`](API-Reference-parrot.knowledge.wiki.entities).
 
 ## Function `reindex_entities`
 
@@ -139,16 +139,16 @@ Back-fill preserved source frontmatter in one writable local plane.
 
 ## Alias `resolve_namespaces`
 
-Re-exported from [`parrot.knowledge.wiki.federation.resolve_namespaces`](ref:parrot.knowledge.wiki.federation).
+Re-exported from [`parrot.knowledge.wiki.federation.resolve_namespaces`](API-Reference-parrot.knowledge.wiki.federation).
 
 ## Alias `sqlite_policy_from_config`
 
-Re-exported from [`parrot.knowledge.wiki.project.sqlite_policy_from_config`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.sqlite_policy_from_config`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Alias `wiki_backend_names`
 
-Re-exported from [`parrot.knowledge.wiki.store.wiki_backend_names`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.wiki_backend_names`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `wiki_write_lock`
 
-Re-exported from [`parrot.knowledge.wiki.project.wiki_write_lock`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.wiki_write_lock`](API-Reference-parrot.knowledge.wiki.project).

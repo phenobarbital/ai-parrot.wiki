@@ -1,12 +1,12 @@
 # parrot.auth.broker.factory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/auth/broker/factory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/broker/factory.py)
 
 Strategy factory for the CredentialBroker (FEAT-264) and its vault-backed fallback resolvers.
 
 ## Alias `CredentialResolver`
 
-Re-exported from [`parrot.auth.credentials.CredentialResolver`](ref:parrot.auth.credentials).
+Re-exported from [`parrot.auth.credentials.CredentialResolver`](API-Reference-parrot.auth.credentials).
 
 ## Class `CredentialResolverFactory`
 
@@ -78,4 +78,4 @@ Returns: `CredentialResolver` — A stateless :class:`_UserLLMKeyResolver` insta
 
 ## Alias `ProviderCredentialConfig`
 
-Re-exported from [`parrot.auth.credentials.ProviderCredentialConfig`](ref:parrot.auth.credentials).
+Re-exported from [`parrot.auth.credentials.ProviderCredentialConfig`](API-Reference-parrot.auth.credentials).

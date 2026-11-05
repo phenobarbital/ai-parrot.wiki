@@ -1,6 +1,6 @@
 # parrot.voice.tts.supertonic_backend
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/voice/tts/supertonic_backend.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/voice/tts/supertonic_backend.py)
 
 Supertonic TTS Backend.
 
@@ -25,7 +25,7 @@ Added by FEAT-231 (AgentTalk Voice Support).
 
 ## Alias `AbstractTTSBackend`
 
-Re-exported from [`parrot.voice.tts.backend.AbstractTTSBackend`](ref:parrot.voice.tts.backend).
+Re-exported from [`parrot.voice.tts.backend.AbstractTTSBackend`](API-Reference-parrot.voice.tts.backend).
 
 ## Class `SupertonicTTSBackend`
 
@@ -87,4 +87,4 @@ the loaded model.
 
 ## Alias `SynthesisResult`
 
-Re-exported from [`parrot.voice.tts.models.SynthesisResult`](ref:parrot.voice.tts.models).
+Re-exported from [`parrot.voice.tts.models.SynthesisResult`](API-Reference-parrot.voice.tts.models).

@@ -1,12 +1,12 @@
 # parrot.outputs.cards.inputs
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/outputs/cards/inputs.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/outputs/cards/inputs.py)
 
 Pydantic models for AC 1.5 input elements.
 
 ## Alias `ACElement`
 
-Re-exported from [`parrot.outputs.cards.elements.ACElement`](ref:parrot.outputs.cards.elements).
+Re-exported from [`parrot.outputs.cards.elements.ACElement`](API-Reference-parrot.outputs.cards.elements).
 
 ## Class `InputChoice`
 

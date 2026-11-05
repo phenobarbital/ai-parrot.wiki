@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.identification.detector
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/identification/detector.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/identification/detector.py)
 
 LLM detector: fixture ROI, then box proposals inside it, through the vision adapter (detection_source="llm").
 
@@ -10,7 +10,7 @@ Type: `str`
 
 ## Alias `CycleContext`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.CycleContext`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.CycleContext`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Attribute `DETECT_PROMPT_VERSION`
 
@@ -66,7 +66,7 @@ Type: `int`
 
 ## Alias `ObservationSource`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.ObservationSource`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.ObservationSource`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Attribute `PixelBox`
 
@@ -128,11 +128,11 @@ Fields:
 
 ## Alias `Shape`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.Shape`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.Shape`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `ShapeKind`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.ShapeKind`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.ShapeKind`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Attribute `TIERED_DETECTION_HINT`
 
@@ -156,11 +156,11 @@ Type: `float`
 
 ## Alias `VisionError`
 
-Re-exported from [`parrot_pipelines.planogram.identification.vision.VisionError`](ref:parrot_pipelines.planogram.identification.vision).
+Re-exported from [`parrot_pipelines.planogram.identification.vision.VisionError`](API-Reference-parrot_pipelines.planogram.identification.vision).
 
 ## Alias `assign_membership`
 
-Re-exported from [`parrot_pipelines.planogram.perception.membership.assign_membership`](ref:parrot_pipelines.planogram.perception.membership).
+Re-exported from [`parrot_pipelines.planogram.perception.membership.assign_membership`](API-Reference-parrot_pipelines.planogram.perception.membership).
 
 ## Function `detect_roi`
 
@@ -191,7 +191,7 @@ Returns: `bytes` — PNG bytes.
 
 ## Alias `encode_png`
 
-Re-exported from [`parrot_pipelines.planogram.identification.vision.encode_png`](ref:parrot_pipelines.planogram.identification.vision).
+Re-exported from [`parrot_pipelines.planogram.identification.vision.encode_png`](API-Reference-parrot_pipelines.planogram.identification.vision).
 
 ## Function `llm_detect_shapes`
 

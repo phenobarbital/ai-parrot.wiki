@@ -1,6 +1,6 @@
 # parrot.integrations.matrix.crew.tunnel
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/tunnel.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/tunnel.py)
 
 Private agent-to-agent tunnels for the Matrix agent swarm (FEAT-463).
 
@@ -14,7 +14,7 @@ periodic sweeper after ``ttl_minutes`` (``0`` = keep forever).
 
 ## Alias `AgentAnswer`
 
-Re-exported from [`parrot.integrations.matrix.events.AgentAnswer`](ref:parrot.integrations.matrix.events).
+Re-exported from [`parrot.integrations.matrix.events.AgentAnswer`](API-Reference-parrot.integrations.matrix.events).
 
 ## Class `AgentTunnel`
 
@@ -71,31 +71,31 @@ Returns: `str` — The id of the feedback event that was sent.
 
 ## Alias `ChannelManager`
 
-Re-exported from [`parrot.integrations.matrix.crew.channels.ChannelManager`](ref:parrot.integrations.matrix.crew.channels).
+Re-exported from [`parrot.integrations.matrix.crew.channels.ChannelManager`](API-Reference-parrot.integrations.matrix.crew.channels).
 
 ## Alias `FeedbackEventContent`
 
-Re-exported from [`parrot.integrations.matrix.events.FeedbackEventContent`](ref:parrot.integrations.matrix.events).
+Re-exported from [`parrot.integrations.matrix.events.FeedbackEventContent`](API-Reference-parrot.integrations.matrix.events).
 
 ## Alias `MatrixAppService`
 
-Re-exported from [`parrot.integrations.matrix.appservice.MatrixAppService`](ref:parrot.integrations.matrix.appservice).
+Re-exported from [`parrot.integrations.matrix.appservice.MatrixAppService`](API-Reference-parrot.integrations.matrix.appservice).
 
 ## Alias `ParrotEventType`
 
-Re-exported from [`parrot.integrations.matrix.events.ParrotEventType`](ref:parrot.integrations.matrix.events).
+Re-exported from [`parrot.integrations.matrix.events.ParrotEventType`](API-Reference-parrot.integrations.matrix.events).
 
 ## Alias `ResultEventContent`
 
-Re-exported from [`parrot.integrations.matrix.events.ResultEventContent`](ref:parrot.integrations.matrix.events).
+Re-exported from [`parrot.integrations.matrix.events.ResultEventContent`](API-Reference-parrot.integrations.matrix.events).
 
 ## Alias `TaskEventContent`
 
-Re-exported from [`parrot.integrations.matrix.events.TaskEventContent`](ref:parrot.integrations.matrix.events).
+Re-exported from [`parrot.integrations.matrix.events.TaskEventContent`](API-Reference-parrot.integrations.matrix.events).
 
 ## Alias `TunnelConfig`
 
-Re-exported from [`parrot.integrations.matrix.crew.config.TunnelConfig`](ref:parrot.integrations.matrix.crew.config).
+Re-exported from [`parrot.integrations.matrix.crew.config.TunnelConfig`](API-Reference-parrot.integrations.matrix.crew.config).
 
 ## Class `TunnelRegistry`
 
@@ -219,6 +219,6 @@ Stop the periodic sweeper, if running.
 
 ## Alias `TunnelStateContent`
 
-Re-exported from [`parrot.integrations.matrix.events.TunnelStateContent`](ref:parrot.integrations.matrix.events).
+Re-exported from [`parrot.integrations.matrix.events.TunnelStateContent`](API-Reference-parrot.integrations.matrix.events).
 
 ## Attribute `logger`

@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.loader
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/pageindex/loader.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/loader.py)
 
 PageIndexLoader — :class:`AbstractLoader` wrapper around PageIndex.
 
@@ -26,19 +26,19 @@ toolkit so it is immediately searchable afterwards.
 
 ## Alias `AbstractLoader`
 
-Re-exported from [`parrot.loaders.abstract.AbstractLoader`](ref:parrot.loaders.abstract).
+Re-exported from [`parrot.loaders.abstract.AbstractLoader`](API-Reference-parrot.loaders.abstract).
 
 ## Alias `Document`
 
-Re-exported from [`parrot.stores.models.Document`](ref:parrot.stores.models).
+Re-exported from [`parrot.stores.models.Document`](API-Reference-parrot.stores.models).
 
 ## Alias `NodeContentStore`
 
-Re-exported from [`parrot.knowledge.pageindex.content_store.NodeContentStore`](ref:parrot.knowledge.pageindex.content_store).
+Re-exported from [`parrot.knowledge.pageindex.content_store.NodeContentStore`](API-Reference-parrot.knowledge.pageindex.content_store).
 
 ## Alias `PageIndexLLMAdapter`
 
-Re-exported from [`parrot.knowledge.pageindex.llm_adapter.PageIndexLLMAdapter`](ref:parrot.knowledge.pageindex.llm_adapter).
+Re-exported from [`parrot.knowledge.pageindex.llm_adapter.PageIndexLLMAdapter`](API-Reference-parrot.knowledge.pageindex.llm_adapter).
 
 ## Class `PageIndexLoader`
 
@@ -97,12 +97,12 @@ Returns: `dict` — The raw tree dict (``{"doc_name", "structure": [...]}``). It
 
 ## Alias `PageIndexToolkit`
 
-Re-exported from [`parrot.knowledge.pageindex.toolkit.PageIndexToolkit`](ref:parrot.knowledge.pageindex.toolkit).
+Re-exported from [`parrot.knowledge.pageindex.toolkit.PageIndexToolkit`](API-Reference-parrot.knowledge.pageindex.toolkit).
 
 ## Alias `PageIndexTree`
 
-Re-exported from [`parrot.knowledge.pageindex.schemas.PageIndexTree`](ref:parrot.knowledge.pageindex.schemas).
+Re-exported from [`parrot.knowledge.pageindex.schemas.PageIndexTree`](API-Reference-parrot.knowledge.pageindex.schemas).
 
 ## Alias `find_node_by_id`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.find_node_by_id`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.find_node_by_id`](API-Reference-parrot.knowledge.pageindex.utils).

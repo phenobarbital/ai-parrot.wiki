@@ -1,20 +1,20 @@
 # parrot.outputs.cards.spec
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/outputs/cards/spec.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/outputs/cards/spec.py)
 
 CardSpec — top-level Adaptive Card specification.
 
 ## Alias `ACAction`
 
-Re-exported from [`parrot.outputs.cards.actions.ACAction`](ref:parrot.outputs.cards.actions).
+Re-exported from [`parrot.outputs.cards.actions.ACAction`](API-Reference-parrot.outputs.cards.actions).
 
 ## Alias `AutoCollapsePolicy`
 
-Re-exported from [`parrot.outputs.cards.toggle.AutoCollapsePolicy`](ref:parrot.outputs.cards.toggle).
+Re-exported from [`parrot.outputs.cards.toggle.AutoCollapsePolicy`](API-Reference-parrot.outputs.cards.toggle).
 
 ## Alias `CardSection`
 
-Re-exported from [`parrot.outputs.cards.sections.CardSection`](ref:parrot.outputs.cards.sections).
+Re-exported from [`parrot.outputs.cards.sections.CardSection`](API-Reference-parrot.outputs.cards.sections).
 
 ## Class `CardSpec`
 

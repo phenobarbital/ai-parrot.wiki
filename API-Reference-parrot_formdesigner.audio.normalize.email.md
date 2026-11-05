@@ -1,24 +1,24 @@
 # parrot_formdesigner.audio.normalize.email
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/audio/normalize/email.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/audio/normalize/email.py)
 
 EMAIL post-processor: spoken or written email → lowercase address matching the submit gate (FEAT-653).
 
 ## Alias `EMAIL_PATTERN`
 
-Re-exported from [`parrot_formdesigner.services.validators.EMAIL_PATTERN`](ref:parrot_formdesigner.services.validators).
+Re-exported from [`parrot_formdesigner.services.validators.EMAIL_PATTERN`](API-Reference-parrot_formdesigner.services.validators).
 
 ## Alias `NormalizeContext`
 
-Re-exported from [`parrot_formdesigner.audio.normalize.base.NormalizeContext`](ref:parrot_formdesigner.audio.normalize.base).
+Re-exported from [`parrot_formdesigner.audio.normalize.base.NormalizeContext`](API-Reference-parrot_formdesigner.audio.normalize.base).
 
 ## Alias `NormalizeResult`
 
-Re-exported from [`parrot_formdesigner.audio.normalize.base.NormalizeResult`](ref:parrot_formdesigner.audio.normalize.base).
+Re-exported from [`parrot_formdesigner.audio.normalize.base.NormalizeResult`](API-Reference-parrot_formdesigner.audio.normalize.base).
 
 ## Alias `SpokenLexicon`
 
-Re-exported from [`parrot_formdesigner.audio.narration.lexicon.SpokenLexicon`](ref:parrot_formdesigner.audio.narration.lexicon).
+Re-exported from [`parrot_formdesigner.audio.narration.lexicon.SpokenLexicon`](API-Reference-parrot_formdesigner.audio.narration.lexicon).
 
 ## Attribute `logger`
 
@@ -38,8 +38,8 @@ Returns: `NormalizeResult`
 
 ## Alias `parse_numbers`
 
-Re-exported from [`parrot_formdesigner.audio.normalize.numbers.parse_numbers`](ref:parrot_formdesigner.audio.normalize.numbers).
+Re-exported from [`parrot_formdesigner.audio.normalize.numbers.parse_numbers`](API-Reference-parrot_formdesigner.audio.normalize.numbers).
 
 ## Alias `tokenize`
 
-Re-exported from [`parrot_formdesigner.audio.normalize.numbers.tokenize`](ref:parrot_formdesigner.audio.normalize.numbers).
+Re-exported from [`parrot_formdesigner.audio.normalize.numbers.tokenize`](API-Reference-parrot_formdesigner.audio.normalize.numbers).

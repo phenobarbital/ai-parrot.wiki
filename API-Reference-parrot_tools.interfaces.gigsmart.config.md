@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.gigsmart.config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/gigsmart/config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/interfaces/gigsmart/config.py)
 
 GigSmart configuration — credentials and API settings.
 
@@ -50,4 +50,4 @@ than 1.
 
 ## Alias `GigSmartError`
 
-Re-exported from [`parrot_tools.interfaces.gigsmart.exceptions.GigSmartError`](ref:parrot_tools.interfaces.gigsmart.exceptions).
+Re-exported from [`parrot_tools.interfaces.gigsmart.exceptions.GigSmartError`](API-Reference-parrot_tools.interfaces.gigsmart.exceptions).

@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.linked.manifest
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/outputs/a2ui/linked/manifest.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/linked/manifest.py)
 
 Signed manifest of catalogued ``transform.ref`` modules (FEAT-598 M9, S6, AC9).
 
@@ -32,7 +32,7 @@ Fields:
 
 ## Alias `TransformRef`
 
-Re-exported from [`parrot.outputs.a2ui.linked.models.TransformRef`](ref:parrot.outputs.a2ui.linked.models).
+Re-exported from [`parrot.outputs.a2ui.linked.models.TransformRef`](API-Reference-parrot.outputs.a2ui.linked.models).
 
 ## Function `canonical_entries`
 

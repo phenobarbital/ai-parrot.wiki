@@ -1,16 +1,16 @@
 # parrot_pipelines.planogram.perception.shapes
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/perception/shapes.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/perception/shapes.py)
 
 Profile-driven classical-CV shape proposer (FEAT-574). Pure and picklable.
 
 ## Alias `ShapeCandidate`
 
-Re-exported from [`parrot_pipelines.planogram.perception.profiles.ShapeCandidate`](ref:parrot_pipelines.planogram.perception.profiles).
+Re-exported from [`parrot_pipelines.planogram.perception.profiles.ShapeCandidate`](API-Reference-parrot_pipelines.planogram.perception.profiles).
 
 ## Alias `ShapeProfile`
 
-Re-exported from [`parrot_pipelines.planogram.perception.profiles.ShapeProfile`](ref:parrot_pipelines.planogram.perception.profiles).
+Re-exported from [`parrot_pipelines.planogram.perception.profiles.ShapeProfile`](API-Reference-parrot_pipelines.planogram.perception.profiles).
 
 ## Attribute `logger`
 

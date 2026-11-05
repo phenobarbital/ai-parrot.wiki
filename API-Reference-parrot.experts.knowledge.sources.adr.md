@@ -1,6 +1,6 @@
 # parrot.experts.knowledge.sources.adr
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/experts/knowledge/sources/adr.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/experts/knowledge/sources/adr.py)
 
 Accepted ADRs as inline knowledge (FEAT-778 M5, consumer side).
 
@@ -33,32 +33,32 @@ Returns: `list[KnowledgeLayer]` — Accepted ADR layers matching the optional li
 
 ## Alias `DecisionService`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.service.DecisionService`](ref:parrot.knowledge.wiki.decisions.service).
+Re-exported from [`parrot.knowledge.wiki.decisions.service.DecisionService`](API-Reference-parrot.knowledge.wiki.decisions.service).
 
 ## Alias `ExpertBundle`
 
-Re-exported from [`parrot.experts.models.ExpertBundle`](ref:parrot.experts.models).
+Re-exported from [`parrot.experts.models.ExpertBundle`](API-Reference-parrot.experts.models).
 
 ## Alias `KnowledgeLayer`
 
-Re-exported from [`parrot.experts.models.KnowledgeLayer`](ref:parrot.experts.models).
+Re-exported from [`parrot.experts.models.KnowledgeLayer`](API-Reference-parrot.experts.models).
 
 ## Alias `KnowledgeMode`
 
-Re-exported from [`parrot.experts.models.KnowledgeMode`](ref:parrot.experts.models).
+Re-exported from [`parrot.experts.models.KnowledgeMode`](API-Reference-parrot.experts.models).
 
 ## Alias `KnowledgeSourceKind`
 
-Re-exported from [`parrot.experts.models.KnowledgeSourceKind`](ref:parrot.experts.models).
+Re-exported from [`parrot.experts.models.KnowledgeSourceKind`](API-Reference-parrot.experts.models).
 
 ## Alias `KnowledgeSourceSpec`
 
-Re-exported from [`parrot.experts.models.KnowledgeSourceSpec`](ref:parrot.experts.models).
+Re-exported from [`parrot.experts.models.KnowledgeSourceSpec`](API-Reference-parrot.experts.models).
 
 ## Alias `TokenCounter`
 
-Re-exported from [`parrot.memory.compaction.tokens.TokenCounter`](ref:parrot.memory.compaction.tokens).
+Re-exported from [`parrot.memory.compaction.tokens.TokenCounter`](API-Reference-parrot.memory.compaction.tokens).
 
 ## Alias `sha256_revision`
 
-Re-exported from [`parrot.experts.knowledge.budget.sha256_revision`](ref:parrot.experts.knowledge.budget).
+Re-exported from [`parrot.experts.knowledge.budget.sha256_revision`](API-Reference-parrot.experts.knowledge.budget).

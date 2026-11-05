@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.spatial.compiler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/dataset_manager/spatial/compiler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/dataset_manager/spatial/compiler.py)
 
 SpatialCompiler — compile and execute spatial filter queries (FEAT-219).
 
@@ -72,7 +72,7 @@ Fields:
 
 ## Alias `DatasetSpatialProfile`
 
-Re-exported from [`parrot.tools.dataset_manager.spatial.contracts.DatasetSpatialProfile`](ref:parrot.tools.dataset_manager.spatial.contracts).
+Re-exported from [`parrot.tools.dataset_manager.spatial.contracts.DatasetSpatialProfile`](API-Reference-parrot.tools.dataset_manager.spatial.contracts).
 
 ## Class `SpatialCompiler`
 
@@ -119,6 +119,6 @@ Returns: `Tuple[List[dict], int]` — Tuple of (features, true_count) where true
 
 ## Alias `SpatialFilterSpec`
 
-Re-exported from [`parrot.tools.dataset_manager.spatial.contracts.SpatialFilterSpec`](ref:parrot.tools.dataset_manager.spatial.contracts).
+Re-exported from [`parrot.tools.dataset_manager.spatial.contracts.SpatialFilterSpec`](API-Reference-parrot.tools.dataset_manager.spatial.contracts).
 
 ## Attribute `logger`

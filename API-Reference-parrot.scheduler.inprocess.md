@@ -1,6 +1,6 @@
 # parrot.scheduler.inprocess
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/scheduler/inprocess.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/scheduler/inprocess.py)
 
 InProcessScheduler — lightweight APScheduler wrapper for agent processes.
 
@@ -30,7 +30,7 @@ runtime, to avoid a reverse/circular package dependency.
 
 ## Alias `HumanChannel`
 
-Re-exported from [`parrot.human.channels.base.HumanChannel`](ref:parrot.human.channels.base).
+Re-exported from [`parrot.human.channels.base.HumanChannel`](API-Reference-parrot.human.channels.base).
 
 ## Class `InProcessScheduler`
 

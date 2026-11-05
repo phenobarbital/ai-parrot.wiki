@@ -1,26 +1,26 @@
 # parrot.knowledge.wiki.standup.grouping
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/standup/grouping.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/standup/grouping.py)
 
 Deterministic project lookup, sections and activity ordering.
 
 ## Alias `BriefItem`
 
-Re-exported from [`parrot.knowledge.wiki.standup.models.BriefItem`](ref:parrot.knowledge.wiki.standup.models).
+Re-exported from [`parrot.knowledge.wiki.standup.models.BriefItem`](API-Reference-parrot.knowledge.wiki.standup.models).
 
 ## Alias `BriefSection`
 
-Re-exported from [`parrot.knowledge.wiki.standup.models.BriefSection`](ref:parrot.knowledge.wiki.standup.models).
+Re-exported from [`parrot.knowledge.wiki.standup.models.BriefSection`](API-Reference-parrot.knowledge.wiki.standup.models).
 
 ## Alias `CollectContext`
 
-Re-exported from [`parrot.knowledge.wiki.standup.collectors.CollectContext`](ref:parrot.knowledge.wiki.standup.collectors).
+Re-exported from [`parrot.knowledge.wiki.standup.collectors.CollectContext`](API-Reference-parrot.knowledge.wiki.standup.collectors).
 
 ## Attribute `INTERNAL`
 
 ## Alias `ProjectSlice`
 
-Re-exported from [`parrot.knowledge.wiki.standup.models.ProjectSlice`](ref:parrot.knowledge.wiki.standup.models).
+Re-exported from [`parrot.knowledge.wiki.standup.models.ProjectSlice`](API-Reference-parrot.knowledge.wiki.standup.models).
 
 ## Attribute `SECTION_ORDER`
 

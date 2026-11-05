@@ -1,6 +1,6 @@
 # parrot_tools.security.cve.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/security/cve/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/security/cve/models.py)
 
 CVE records, search results and download receipts (FEAT-778 M12).
 
@@ -99,7 +99,7 @@ Type: `Final[tuple[str, ...]]`
 
 ## Alias `SeverityLevel`
 
-Re-exported from [`parrot_tools.security.models.SeverityLevel`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.SeverityLevel`](API-Reference-parrot_tools.security.models).
 
 ## Function `cvss3_base_score`
 

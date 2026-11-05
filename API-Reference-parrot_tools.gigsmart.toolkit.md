@@ -1,6 +1,6 @@
 # parrot_tools.gigsmart.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/gigsmart/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/gigsmart/toolkit.py)
 
 GigSmartToolkit — AbstractToolkit exposing GigSmart API surfaces as LLM tools.
 
@@ -20,91 +20,91 @@ the optional ``WorkingMemoryToolkit`` composition.
 
 ## Alias `ADD_ORGANIZATION_LOCATION`
 
-Re-exported from [`parrot_tools.interfaces.gigsmart.queries.locations.ADD_ORGANIZATION_LOCATION`](ref:parrot_tools.interfaces.gigsmart.queries.locations).
+Re-exported from [`parrot_tools.interfaces.gigsmart.queries.locations.ADD_ORGANIZATION_LOCATION`](API-Reference-parrot_tools.interfaces.gigsmart.queries.locations).
 
 ## Alias `ADD_ORGANIZATION_POSITION`
 
-Re-exported from [`parrot_tools.interfaces.gigsmart.queries.positions.ADD_ORGANIZATION_POSITION`](ref:parrot_tools.interfaces.gigsmart.queries.positions).
+Re-exported from [`parrot_tools.interfaces.gigsmart.queries.positions.ADD_ORGANIZATION_POSITION`](API-Reference-parrot_tools.interfaces.gigsmart.queries.positions).
 
 ## Alias `ADD_USER_MESSAGE`
 
-Re-exported from [`parrot_tools.interfaces.gigsmart.queries.messages.ADD_USER_MESSAGE`](ref:parrot_tools.interfaces.gigsmart.queries.messages).
+Re-exported from [`parrot_tools.interfaces.gigsmart.queries.messages.ADD_USER_MESSAGE`](API-Reference-parrot_tools.interfaces.gigsmart.queries.messages).
 
 ## Alias `APPROVE_ENGAGEMENT_TIMESHEET`
 
-Re-exported from [`parrot_tools.interfaces.gigsmart.queries.timesheets.APPROVE_ENGAGEMENT_TIMESHEET`](ref:parrot_tools.interfaces.gigsmart.queries.timesheets).
+Re-exported from [`parrot_tools.interfaces.gigsmart.queries.timesheets.APPROVE_ENGAGEMENT_TIMESHEET`](API-Reference-parrot_tools.interfaces.gigsmart.queries.timesheets).
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot_tools.toolkit.AbstractToolkit`](ref:parrot_tools.toolkit).
+Re-exported from `parrot_tools.toolkit.AbstractToolkit`.
 
 ## Alias `AddConversationMessageInput`
 
-Re-exported from [`parrot_tools.gigsmart.schemas.AddConversationMessageInput`](ref:parrot_tools.gigsmart.schemas).
+Re-exported from [`parrot_tools.gigsmart.schemas.AddConversationMessageInput`](API-Reference-parrot_tools.gigsmart.schemas).
 
 ## Alias `AddOrganizationLocationInput`
 
-Re-exported from [`parrot_tools.gigsmart.schemas.AddOrganizationLocationInput`](ref:parrot_tools.gigsmart.schemas).
+Re-exported from [`parrot_tools.gigsmart.schemas.AddOrganizationLocationInput`](API-Reference-parrot_tools.gigsmart.schemas).
 
 ## Alias `AddOrganizationPositionInput`
 
-Re-exported from [`parrot_tools.gigsmart.schemas.AddOrganizationPositionInput`](ref:parrot_tools.gigsmart.schemas).
+Re-exported from [`parrot_tools.gigsmart.schemas.AddOrganizationPositionInput`](API-Reference-parrot_tools.gigsmart.schemas).
 
 ## Alias `ApproveTimesheetInput`
 
-Re-exported from [`parrot_tools.gigsmart.schemas.ApproveTimesheetInput`](ref:parrot_tools.gigsmart.schemas).
+Re-exported from [`parrot_tools.gigsmart.schemas.ApproveTimesheetInput`](API-Reference-parrot_tools.gigsmart.schemas).
 
 ## Alias `GET_ENGAGEMENT`
 
-Re-exported from [`parrot_tools.interfaces.gigsmart.queries.engagements.GET_ENGAGEMENT`](ref:parrot_tools.interfaces.gigsmart.queries.engagements).
+Re-exported from [`parrot_tools.interfaces.gigsmart.queries.engagements.GET_ENGAGEMENT`](API-Reference-parrot_tools.interfaces.gigsmart.queries.engagements).
 
 ## Alias `GET_GIG`
 
-Re-exported from [`parrot_tools.interfaces.gigsmart.queries.gigs.GET_GIG`](ref:parrot_tools.interfaces.gigsmart.queries.gigs).
+Re-exported from [`parrot_tools.interfaces.gigsmart.queries.gigs.GET_GIG`](API-Reference-parrot_tools.interfaces.gigsmart.queries.gigs).
 
 ## Alias `GET_GIG_SUMMARY`
 
-Re-exported from [`parrot_tools.interfaces.gigsmart.queries.gigs.GET_GIG_SUMMARY`](ref:parrot_tools.interfaces.gigsmart.queries.gigs).
+Re-exported from [`parrot_tools.interfaces.gigsmart.queries.gigs.GET_GIG_SUMMARY`](API-Reference-parrot_tools.interfaces.gigsmart.queries.gigs).
 
 ## Alias `GET_POSITION`
 
-Re-exported from [`parrot_tools.interfaces.gigsmart.queries.positions.GET_POSITION`](ref:parrot_tools.interfaces.gigsmart.queries.positions).
+Re-exported from [`parrot_tools.interfaces.gigsmart.queries.positions.GET_POSITION`](API-Reference-parrot_tools.interfaces.gigsmart.queries.positions).
 
 ## Alias `GET_TIMESHEET`
 
-Re-exported from [`parrot_tools.interfaces.gigsmart.queries.timesheets.GET_TIMESHEET`](ref:parrot_tools.interfaces.gigsmart.queries.timesheets).
+Re-exported from [`parrot_tools.interfaces.gigsmart.queries.timesheets.GET_TIMESHEET`](API-Reference-parrot_tools.interfaces.gigsmart.queries.timesheets).
 
 ## Alias `GetEngagementInput`
 
-Re-exported from [`parrot_tools.gigsmart.schemas.GetEngagementInput`](ref:parrot_tools.gigsmart.schemas).
+Re-exported from [`parrot_tools.gigsmart.schemas.GetEngagementInput`](API-Reference-parrot_tools.gigsmart.schemas).
 
 ## Alias `GetGigInput`
 
-Re-exported from [`parrot_tools.gigsmart.schemas.GetGigInput`](ref:parrot_tools.gigsmart.schemas).
+Re-exported from [`parrot_tools.gigsmart.schemas.GetGigInput`](API-Reference-parrot_tools.gigsmart.schemas).
 
 ## Alias `GetGigSummaryInput`
 
-Re-exported from [`parrot_tools.gigsmart.schemas.GetGigSummaryInput`](ref:parrot_tools.gigsmart.schemas).
+Re-exported from [`parrot_tools.gigsmart.schemas.GetGigSummaryInput`](API-Reference-parrot_tools.gigsmart.schemas).
 
 ## Alias `GetOrganizationInput`
 
-Re-exported from [`parrot_tools.gigsmart.schemas.GetOrganizationInput`](ref:parrot_tools.gigsmart.schemas).
+Re-exported from [`parrot_tools.gigsmart.schemas.GetOrganizationInput`](API-Reference-parrot_tools.gigsmart.schemas).
 
 ## Alias `GetPositionInput`
 
-Re-exported from [`parrot_tools.gigsmart.schemas.GetPositionInput`](ref:parrot_tools.gigsmart.schemas).
+Re-exported from [`parrot_tools.gigsmart.schemas.GetPositionInput`](API-Reference-parrot_tools.gigsmart.schemas).
 
 ## Alias `GetTimesheetInput`
 
-Re-exported from [`parrot_tools.gigsmart.schemas.GetTimesheetInput`](ref:parrot_tools.gigsmart.schemas).
+Re-exported from [`parrot_tools.gigsmart.schemas.GetTimesheetInput`](API-Reference-parrot_tools.gigsmart.schemas).
 
 ## Alias `GigSmartClient`
 
-Re-exported from [`parrot_tools.interfaces.gigsmart.client.GigSmartClient`](ref:parrot_tools.interfaces.gigsmart.client).
+Re-exported from [`parrot_tools.interfaces.gigsmart.client.GigSmartClient`](API-Reference-parrot_tools.interfaces.gigsmart.client).
 
 ## Alias `GigSmartConfig`
 
-Re-exported from [`parrot_tools.interfaces.gigsmart.config.GigSmartConfig`](ref:parrot_tools.interfaces.gigsmart.config).
+Re-exported from [`parrot_tools.interfaces.gigsmart.config.GigSmartConfig`](API-Reference-parrot_tools.interfaces.gigsmart.config).
 
 ## Class `GigSmartToolkit`
 
@@ -530,104 +530,104 @@ Returns: `dict` — Enriched gig dict with id, name, dates, state, and engagemen
 
 ## Alias `LIST_ENGAGEMENTS`
 
-Re-exported from [`parrot_tools.interfaces.gigsmart.queries.engagements.LIST_ENGAGEMENTS`](ref:parrot_tools.interfaces.gigsmart.queries.engagements).
+Re-exported from [`parrot_tools.interfaces.gigsmart.queries.engagements.LIST_ENGAGEMENTS`](API-Reference-parrot_tools.interfaces.gigsmart.queries.engagements).
 
 ## Alias `LIST_ENGAGEMENT_STATES`
 
-Re-exported from [`parrot_tools.interfaces.gigsmart.queries.engagements.LIST_ENGAGEMENT_STATES`](ref:parrot_tools.interfaces.gigsmart.queries.engagements).
+Re-exported from [`parrot_tools.interfaces.gigsmart.queries.engagements.LIST_ENGAGEMENT_STATES`](API-Reference-parrot_tools.interfaces.gigsmart.queries.engagements).
 
 ## Alias `LIST_GIGS`
 
-Re-exported from [`parrot_tools.interfaces.gigsmart.queries.gigs.LIST_GIGS`](ref:parrot_tools.interfaces.gigsmart.queries.gigs).
+Re-exported from [`parrot_tools.interfaces.gigsmart.queries.gigs.LIST_GIGS`](API-Reference-parrot_tools.interfaces.gigsmart.queries.gigs).
 
 ## Alias `LIST_LOCATIONS`
 
-Re-exported from [`parrot_tools.interfaces.gigsmart.queries.locations.LIST_LOCATIONS`](ref:parrot_tools.interfaces.gigsmart.queries.locations).
+Re-exported from [`parrot_tools.interfaces.gigsmart.queries.locations.LIST_LOCATIONS`](API-Reference-parrot_tools.interfaces.gigsmart.queries.locations).
 
 ## Alias `LIST_POSITIONS`
 
-Re-exported from [`parrot_tools.interfaces.gigsmart.queries.positions.LIST_POSITIONS`](ref:parrot_tools.interfaces.gigsmart.queries.positions).
+Re-exported from [`parrot_tools.interfaces.gigsmart.queries.positions.LIST_POSITIONS`](API-Reference-parrot_tools.interfaces.gigsmart.queries.positions).
 
 ## Alias `LIST_TIMESHEETS`
 
-Re-exported from [`parrot_tools.interfaces.gigsmart.queries.timesheets.LIST_TIMESHEETS`](ref:parrot_tools.interfaces.gigsmart.queries.timesheets).
+Re-exported from [`parrot_tools.interfaces.gigsmart.queries.timesheets.LIST_TIMESHEETS`](API-Reference-parrot_tools.interfaces.gigsmart.queries.timesheets).
 
 ## Alias `ListEngagementStatesInput`
 
-Re-exported from [`parrot_tools.gigsmart.schemas.ListEngagementStatesInput`](ref:parrot_tools.gigsmart.schemas).
+Re-exported from [`parrot_tools.gigsmart.schemas.ListEngagementStatesInput`](API-Reference-parrot_tools.gigsmart.schemas).
 
 ## Alias `ListEngagementsInput`
 
-Re-exported from [`parrot_tools.gigsmart.schemas.ListEngagementsInput`](ref:parrot_tools.gigsmart.schemas).
+Re-exported from [`parrot_tools.gigsmart.schemas.ListEngagementsInput`](API-Reference-parrot_tools.gigsmart.schemas).
 
 ## Alias `ListGigsInput`
 
-Re-exported from [`parrot_tools.gigsmart.schemas.ListGigsInput`](ref:parrot_tools.gigsmart.schemas).
+Re-exported from [`parrot_tools.gigsmart.schemas.ListGigsInput`](API-Reference-parrot_tools.gigsmart.schemas).
 
 ## Alias `ListLocationsInput`
 
-Re-exported from [`parrot_tools.gigsmart.schemas.ListLocationsInput`](ref:parrot_tools.gigsmart.schemas).
+Re-exported from [`parrot_tools.gigsmart.schemas.ListLocationsInput`](API-Reference-parrot_tools.gigsmart.schemas).
 
 ## Alias `ListOrganizationsInput`
 
-Re-exported from [`parrot_tools.gigsmart.schemas.ListOrganizationsInput`](ref:parrot_tools.gigsmart.schemas).
+Re-exported from [`parrot_tools.gigsmart.schemas.ListOrganizationsInput`](API-Reference-parrot_tools.gigsmart.schemas).
 
 ## Alias `ListPositionsInput`
 
-Re-exported from [`parrot_tools.gigsmart.schemas.ListPositionsInput`](ref:parrot_tools.gigsmart.schemas).
+Re-exported from [`parrot_tools.gigsmart.schemas.ListPositionsInput`](API-Reference-parrot_tools.gigsmart.schemas).
 
 ## Alias `ListTimesheetsInput`
 
-Re-exported from [`parrot_tools.gigsmart.schemas.ListTimesheetsInput`](ref:parrot_tools.gigsmart.schemas).
+Re-exported from [`parrot_tools.gigsmart.schemas.ListTimesheetsInput`](API-Reference-parrot_tools.gigsmart.schemas).
 
 ## Alias `PLACE_AUTOCOMPLETE`
 
-Re-exported from [`parrot_tools.interfaces.gigsmart.queries.locations.PLACE_AUTOCOMPLETE`](ref:parrot_tools.interfaces.gigsmart.queries.locations).
+Re-exported from [`parrot_tools.interfaces.gigsmart.queries.locations.PLACE_AUTOCOMPLETE`](API-Reference-parrot_tools.interfaces.gigsmart.queries.locations).
 
 ## Alias `POST_SHIFT`
 
-Re-exported from [`parrot_tools.interfaces.gigsmart.queries.gigs.POST_SHIFT`](ref:parrot_tools.interfaces.gigsmart.queries.gigs).
+Re-exported from [`parrot_tools.interfaces.gigsmart.queries.gigs.POST_SHIFT`](API-Reference-parrot_tools.interfaces.gigsmart.queries.gigs).
 
 ## Alias `PlaceAutocompleteInput`
 
-Re-exported from [`parrot_tools.gigsmart.schemas.PlaceAutocompleteInput`](ref:parrot_tools.gigsmart.schemas).
+Re-exported from [`parrot_tools.gigsmart.schemas.PlaceAutocompleteInput`](API-Reference-parrot_tools.gigsmart.schemas).
 
 ## Alias `PostShiftInput`
 
-Re-exported from [`parrot_tools.gigsmart.schemas.PostShiftInput`](ref:parrot_tools.gigsmart.schemas).
+Re-exported from [`parrot_tools.gigsmart.schemas.PostShiftInput`](API-Reference-parrot_tools.gigsmart.schemas).
 
 ## Alias `REMOVE_ENGAGEMENT_TIMESHEET`
 
-Re-exported from [`parrot_tools.interfaces.gigsmart.queries.timesheets.REMOVE_ENGAGEMENT_TIMESHEET`](ref:parrot_tools.interfaces.gigsmart.queries.timesheets).
+Re-exported from [`parrot_tools.interfaces.gigsmart.queries.timesheets.REMOVE_ENGAGEMENT_TIMESHEET`](API-Reference-parrot_tools.interfaces.gigsmart.queries.timesheets).
 
 ## Alias `RemoveTimesheetDisputeInput`
 
-Re-exported from [`parrot_tools.gigsmart.schemas.RemoveTimesheetDisputeInput`](ref:parrot_tools.gigsmart.schemas).
+Re-exported from [`parrot_tools.gigsmart.schemas.RemoveTimesheetDisputeInput`](API-Reference-parrot_tools.gigsmart.schemas).
 
 ## Alias `SEARCH_GIGS`
 
-Re-exported from [`parrot_tools.interfaces.gigsmart.queries.gigs.SEARCH_GIGS`](ref:parrot_tools.interfaces.gigsmart.queries.gigs).
+Re-exported from [`parrot_tools.interfaces.gigsmart.queries.gigs.SEARCH_GIGS`](API-Reference-parrot_tools.interfaces.gigsmart.queries.gigs).
 
 ## Alias `SearchGigsInput`
 
-Re-exported from [`parrot_tools.gigsmart.schemas.SearchGigsInput`](ref:parrot_tools.gigsmart.schemas).
+Re-exported from [`parrot_tools.gigsmart.schemas.SearchGigsInput`](API-Reference-parrot_tools.gigsmart.schemas).
 
 ## Alias `TRANSITION_ENGAGEMENT`
 
-Re-exported from [`parrot_tools.interfaces.gigsmart.queries.engagements.TRANSITION_ENGAGEMENT`](ref:parrot_tools.interfaces.gigsmart.queries.engagements).
+Re-exported from [`parrot_tools.interfaces.gigsmart.queries.engagements.TRANSITION_ENGAGEMENT`](API-Reference-parrot_tools.interfaces.gigsmart.queries.engagements).
 
 ## Alias `TRANSITION_GIG`
 
-Re-exported from [`parrot_tools.interfaces.gigsmart.queries.gigs.TRANSITION_GIG`](ref:parrot_tools.interfaces.gigsmart.queries.gigs).
+Re-exported from [`parrot_tools.interfaces.gigsmart.queries.gigs.TRANSITION_GIG`](API-Reference-parrot_tools.interfaces.gigsmart.queries.gigs).
 
 ## Alias `TransitionEngagementInput`
 
-Re-exported from [`parrot_tools.gigsmart.schemas.TransitionEngagementInput`](ref:parrot_tools.gigsmart.schemas).
+Re-exported from [`parrot_tools.gigsmart.schemas.TransitionEngagementInput`](API-Reference-parrot_tools.gigsmart.schemas).
 
 ## Alias `TransitionGigInput`
 
-Re-exported from [`parrot_tools.gigsmart.schemas.TransitionGigInput`](ref:parrot_tools.gigsmart.schemas).
+Re-exported from [`parrot_tools.gigsmart.schemas.TransitionGigInput`](API-Reference-parrot_tools.gigsmart.schemas).
 
 ## Alias `tool_schema`
 
-Re-exported from [`parrot_tools.decorators.tool_schema`](ref:parrot_tools.decorators).
+Re-exported from `parrot_tools.decorators.tool_schema`.

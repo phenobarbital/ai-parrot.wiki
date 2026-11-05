@@ -1,10 +1,10 @@
 # parrot.integrations.msteams.dialogs.factory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/dialogs/factory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msteams/dialogs/factory.py)
 
 ## Alias `ConversationalFormDialog`
 
-Re-exported from [`parrot.integrations.msteams.dialogs.presets.ConversationalFormDialog`](ref:parrot.integrations.msteams.dialogs.presets).
+Re-exported from [`parrot.integrations.msteams.dialogs.presets.ConversationalFormDialog`](API-Reference-parrot.integrations.msteams.dialogs.presets).
 
 ## Class `FormDialogFactory`
 
@@ -39,24 +39,24 @@ Returns: `ComponentDialog` — ComponentDialog for the form
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot.forms.FormSchema`](ref:parrot.forms).
+Re-exported from `parrot.forms.FormSchema`.
 
 ## Alias `LayoutType`
 
-Re-exported from [`parrot.forms.LayoutType`](ref:parrot.forms).
+Re-exported from `parrot.forms.LayoutType`.
 
 ## Alias `SimpleFormDialog`
 
-Re-exported from [`parrot.integrations.msteams.dialogs.presets.SimpleFormDialog`](ref:parrot.integrations.msteams.dialogs.presets).
+Re-exported from [`parrot.integrations.msteams.dialogs.presets.SimpleFormDialog`](API-Reference-parrot.integrations.msteams.dialogs.presets).
 
 ## Alias `StyleSchema`
 
-Re-exported from [`parrot.forms.StyleSchema`](ref:parrot.forms).
+Re-exported from `parrot.forms.StyleSchema`.
 
 ## Alias `WizardFormDialog`
 
-Re-exported from [`parrot.integrations.msteams.dialogs.presets.WizardFormDialog`](ref:parrot.integrations.msteams.dialogs.presets).
+Re-exported from [`parrot.integrations.msteams.dialogs.presets.WizardFormDialog`](API-Reference-parrot.integrations.msteams.dialogs.presets).
 
 ## Alias `WizardWithSummaryDialog`
 
-Re-exported from [`parrot.integrations.msteams.dialogs.presets.WizardWithSummaryDialog`](ref:parrot.integrations.msteams.dialogs.presets).
+Re-exported from [`parrot.integrations.msteams.dialogs.presets.WizardWithSummaryDialog`](API-Reference-parrot.integrations.msteams.dialogs.presets).

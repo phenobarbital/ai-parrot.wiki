@@ -1,6 +1,6 @@
 # parrot.roost.squawk_bridge
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/roost/squawk_bridge.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/roost/squawk_bridge.py)
 
 The ONLY Roost module that names the Squawk satellite (FEAT-747 M11, resolved Q1).
 
@@ -8,23 +8,23 @@ Every satellite import is inside a function body; without the satellite Roost de
 
 ## Alias `CapabilityMatch`
 
-Re-exported from [`parrot.roost.directory.CapabilityMatch`](ref:parrot.roost.directory).
+Re-exported from [`parrot.roost.directory.CapabilityMatch`](API-Reference-parrot.roost.directory).
 
 ## Alias `EnvelopeCodec`
 
-Re-exported from [`parrot.roost.codec.EnvelopeCodec`](ref:parrot.roost.codec).
+Re-exported from [`parrot.roost.codec.EnvelopeCodec`](API-Reference-parrot.roost.codec).
 
 ## Alias `JsonEnvelopeCodec`
 
-Re-exported from [`parrot.roost.codec.JsonEnvelopeCodec`](ref:parrot.roost.codec).
+Re-exported from [`parrot.roost.codec.JsonEnvelopeCodec`](API-Reference-parrot.roost.codec).
 
 ## Alias `LocalEnvelope`
 
-Re-exported from [`parrot.roost.messages.LocalEnvelope`](ref:parrot.roost.messages).
+Re-exported from [`parrot.roost.messages.LocalEnvelope`](API-Reference-parrot.roost.messages).
 
 ## Alias `RoostMessage`
 
-Re-exported from [`parrot.roost.messages.RoostMessage`](ref:parrot.roost.messages).
+Re-exported from [`parrot.roost.messages.RoostMessage`](API-Reference-parrot.roost.messages).
 
 ## Attribute `SQUAWK_MODULE`
 
@@ -64,11 +64,11 @@ A satellite feature was required but ``parrot.squawk`` is not installed.
 
 ## Alias `ToolManager`
 
-Re-exported from [`parrot.tools.manager.ToolManager`](ref:parrot.tools.manager).
+Re-exported from [`parrot.tools.manager.ToolManager`](API-Reference-parrot.tools.manager).
 
 ## Alias `TraceContext`
 
-Re-exported from [`parrot.core.events.lifecycle.TraceContext`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.TraceContext`](API-Reference-parrot.core.events.lifecycle).
 
 ## Function `load_codec`
 

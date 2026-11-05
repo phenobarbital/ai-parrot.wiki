@@ -1,6 +1,6 @@
 # parrot.tools.execution_gates
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/execution_gates.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/execution_gates.py)
 
 Execution gates of :class:`AbstractTool` (FEAT-622 M3b/M4/M8) — kept out of ``abstract.py`` on purpose.
 
@@ -10,7 +10,7 @@ helpers; the public import paths (``parrot.tools.abstract``, ``parrot.auth.confi
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Class `ServerManagedToolkit`
 
@@ -24,15 +24,15 @@ Attributes:
 
 ## Alias `ServerParam`
 
-Re-exported from [`parrot.tools.server_params.ServerParam`](ref:parrot.tools.server_params).
+Re-exported from [`parrot.tools.server_params.ServerParam`](API-Reference-parrot.tools.server_params).
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot.tools.abstract.ToolResult`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.ToolResult`](API-Reference-parrot.tools.abstract).
 
 ## Alias `ToolScopeUnavailable`
 
-Re-exported from [`parrot.tools.scope.ToolScopeUnavailable`](ref:parrot.tools.scope).
+Re-exported from [`parrot.tools.scope.ToolScopeUnavailable`](API-Reference-parrot.tools.scope).
 
 ## Function `check_approval`
 
@@ -135,7 +135,7 @@ Returns: `Dict[str, Any]`
 
 ## Alias `is_tenant_bound`
 
-Re-exported from [`parrot.tools.scope.is_tenant_bound`](ref:parrot.tools.scope).
+Re-exported from [`parrot.tools.scope.is_tenant_bound`](API-Reference-parrot.tools.scope).
 
 ## Function `mark_host_write`
 
@@ -149,7 +149,7 @@ Host standalone write tools are strictly confirmed and approvable via ToolManage
 
 ## Alias `method_server_params`
 
-Re-exported from [`parrot.tools.server_params.method_server_params`](ref:parrot.tools.server_params).
+Re-exported from [`parrot.tools.server_params.method_server_params`](API-Reference-parrot.tools.server_params).
 
 ## Function `pre_execute_refusal`
 
@@ -195,7 +195,7 @@ Raises:
 
 ## Alias `require_tool_scope`
 
-Re-exported from [`parrot.tools.scope.require_tool_scope`](ref:parrot.tools.scope).
+Re-exported from [`parrot.tools.scope.require_tool_scope`](API-Reference-parrot.tools.scope).
 
 ## Function `scope_metadata`
 
@@ -249,11 +249,11 @@ Returns: `Dict[str, ServerParam]`
 
 ## Alias `validate_custom_args_schema`
 
-Re-exported from [`parrot.tools.server_params.validate_custom_args_schema`](ref:parrot.tools.server_params).
+Re-exported from [`parrot.tools.server_params.validate_custom_args_schema`](API-Reference-parrot.tools.server_params).
 
 ## Alias `validate_server_params`
 
-Re-exported from [`parrot.tools.server_params.validate_server_params`](ref:parrot.tools.server_params).
+Re-exported from [`parrot.tools.server_params.validate_server_params`](API-Reference-parrot.tools.server_params).
 
 ## Function `validate_tool_subclass`
 

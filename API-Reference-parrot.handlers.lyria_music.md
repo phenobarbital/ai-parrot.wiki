@@ -1,12 +1,12 @@
 # parrot.handlers.lyria_music
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/lyria_music.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/lyria_music.py)
 
 HTTP handler for Lyria music generation.
 
 ## Alias `GoogleGenAIClient`
 
-Re-exported from [`parrot.clients.google.GoogleGenAIClient`](ref:parrot.clients.google).
+Re-exported from [`parrot.clients.google.GoogleGenAIClient`](API-Reference-parrot.clients.google).
 
 ## Class `LyriaMusicHandler`
 
@@ -39,12 +39,12 @@ Returns: `web.Response`
 
 ## Alias `MusicGenerationRequest`
 
-Re-exported from [`parrot.models.google.MusicGenerationRequest`](ref:parrot.models.google).
+Re-exported from [`parrot.models.google.MusicGenerationRequest`](API-Reference-parrot.models.google).
 
 ## Alias `MusicGenre`
 
-Re-exported from [`parrot.models.google.MusicGenre`](ref:parrot.models.google).
+Re-exported from [`parrot.models.google.MusicGenre`](API-Reference-parrot.models.google).
 
 ## Alias `MusicMood`
 
-Re-exported from [`parrot.models.google.MusicMood`](ref:parrot.models.google).
+Re-exported from [`parrot.models.google.MusicMood`](API-Reference-parrot.models.google).

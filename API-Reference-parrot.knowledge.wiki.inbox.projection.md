@@ -1,12 +1,12 @@
 # parrot.knowledge.wiki.inbox.projection
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/inbox/projection.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/inbox/projection.py)
 
 Write-only deterministic OKF projection of inbox document pages.
 
 ## Alias `category_dir`
 
-Re-exported from [`parrot.knowledge.wiki.export.category_dir`](ref:parrot.knowledge.wiki.export).
+Re-exported from [`parrot.knowledge.wiki.export.category_dir`](API-Reference-parrot.knowledge.wiki.export).
 
 ## Function `doc_markdown_path`
 
@@ -23,15 +23,15 @@ Returns: `Path`
 
 ## Alias `flatten_concept_id_for_filename`
 
-Re-exported from [`parrot.knowledge.okf.utils.flatten_concept_id_for_filename`](ref:parrot.knowledge.okf.utils).
+Re-exported from [`parrot.knowledge.okf.utils.flatten_concept_id_for_filename`](API-Reference-parrot.knowledge.okf.utils).
 
 ## Alias `generate_index`
 
-Re-exported from [`parrot.knowledge.wiki.export.generate_index`](ref:parrot.knowledge.wiki.export).
+Re-exported from [`parrot.knowledge.wiki.export.generate_index`](API-Reference-parrot.knowledge.wiki.export).
 
 ## Alias `page_frontmatter`
 
-Re-exported from [`parrot.knowledge.wiki.export.page_frontmatter`](ref:parrot.knowledge.wiki.export).
+Re-exported from [`parrot.knowledge.wiki.export.page_frontmatter`](API-Reference-parrot.knowledge.wiki.export).
 
 ## Function `render_doc_markdown`
 

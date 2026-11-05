@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.ledger.outbox
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/outbox.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/outbox.py)
 
 Durable ledger outbox: sealed batches of journal events awaiting delivery.
 
@@ -62,7 +62,7 @@ Fields:
 
 ## Alias `LedgerEvent`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.events.LedgerEvent`](ref:parrot.knowledge.wiki.ledger.events).
+Re-exported from [`parrot.knowledge.wiki.ledger.events.LedgerEvent`](API-Reference-parrot.knowledge.wiki.ledger.events).
 
 ## Class `LedgerOutbox`
 
@@ -188,15 +188,15 @@ Fields:
 
 ## Alias `canonical_json_dumps`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.events.canonical_json_dumps`](ref:parrot.knowledge.wiki.ledger.events).
+Re-exported from [`parrot.knowledge.wiki.ledger.events.canonical_json_dumps`](API-Reference-parrot.knowledge.wiki.ledger.events).
 
 ## Alias `compute_event_id`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.events.compute_event_id`](ref:parrot.knowledge.wiki.ledger.events).
+Re-exported from [`parrot.knowledge.wiki.ledger.events.compute_event_id`](API-Reference-parrot.knowledge.wiki.ledger.events).
 
 ## Alias `is_shareable`
 
-Re-exported from [`parrot.knowledge.wiki.ledger.shared_log.is_shareable`](ref:parrot.knowledge.wiki.ledger.shared_log).
+Re-exported from [`parrot.knowledge.wiki.ledger.shared_log.is_shareable`](API-Reference-parrot.knowledge.wiki.ledger.shared_log).
 
 ## Attribute `logger`
 

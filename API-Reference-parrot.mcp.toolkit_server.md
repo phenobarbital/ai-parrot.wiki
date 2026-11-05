@@ -1,6 +1,6 @@
 # parrot.mcp.toolkit_server
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/mcp/toolkit_server.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/mcp/toolkit_server.py)
 
 Toolkit MCP server factory for local stdio servers.
 
@@ -9,15 +9,15 @@ with optional LLM wiring and tool filtering (include/exclude/llm_dependent).
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](ref:parrot.tools.toolkit).
+Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.tools.toolkit).
 
 ## Alias `LocalServerConfig`
 
-Re-exported from [`parrot.mcp.server_base.LocalServerConfig`](ref:parrot.mcp.server_base).
+Re-exported from [`parrot.mcp.server_base.LocalServerConfig`](API-Reference-parrot.mcp.server_base).
 
 ## Alias `StdioMCPServer`
 
-Re-exported from [`parrot.mcp.local_server.StdioMCPServer`](ref:parrot.mcp.local_server).
+Re-exported from [`parrot.mcp.local_server.StdioMCPServer`](API-Reference-parrot.mcp.local_server).
 
 ## Function `create_toolkit_mcp_server`
 
@@ -51,6 +51,6 @@ extra of ai-parrot-tools); the error names the extra to install.
 
 ## Alias `load_toolkits_config`
 
-Re-exported from [`parrot.mcp.toolkit_config.load_toolkits_config`](ref:parrot.mcp.toolkit_config).
+Re-exported from [`parrot.mcp.toolkit_config.load_toolkits_config`](API-Reference-parrot.mcp.toolkit_config).
 
 ## Attribute `logger`

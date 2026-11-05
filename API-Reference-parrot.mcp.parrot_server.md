@@ -1,16 +1,16 @@
 # parrot.mcp.parrot_server
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/mcp/parrot_server.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/mcp/parrot_server.py)
 
 Utilities for starting the MCP server inside the aiohttp application.
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.abstract.AbstractTool`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](ref:parrot.tools.toolkit).
+Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.tools.toolkit).
 
 ## Attribute `HTTP_LIKE_TRANSPORTS`
 
@@ -18,43 +18,43 @@ Type: `frozenset[str]`
 
 ## Alias `HttpMCPServer`
 
-Re-exported from [`parrot.mcp.server.HttpMCPServer`](ref:parrot.mcp.server).
+Re-exported from [`parrot.mcp.server.HttpMCPServer`](API-Reference-parrot.mcp.server).
 
 ## Alias `MCPServer`
 
-Re-exported from [`parrot.mcp.server.MCPServer`](ref:parrot.mcp.server).
+Re-exported from [`parrot.mcp.server.MCPServer`](API-Reference-parrot.mcp.server).
 
 ## Alias `MCPServerConfig`
 
-Re-exported from [`parrot.mcp.server.MCPServerConfig`](ref:parrot.mcp.server).
+Re-exported from [`parrot.mcp.server.MCPServerConfig`](API-Reference-parrot.mcp.server).
 
 ## Alias `MCP_SERVER_DESCRIPTION`
 
-Re-exported from [`parrot.conf.MCP_SERVER_DESCRIPTION`](ref:parrot.conf).
+Re-exported from [`parrot.conf.MCP_SERVER_DESCRIPTION`](API-Reference-parrot.conf).
 
 ## Alias `MCP_SERVER_HOST`
 
-Re-exported from [`parrot.conf.MCP_SERVER_HOST`](ref:parrot.conf).
+Re-exported from [`parrot.conf.MCP_SERVER_HOST`](API-Reference-parrot.conf).
 
 ## Alias `MCP_SERVER_LOG_LEVEL`
 
-Re-exported from [`parrot.conf.MCP_SERVER_LOG_LEVEL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.MCP_SERVER_LOG_LEVEL`](API-Reference-parrot.conf).
 
 ## Alias `MCP_SERVER_NAME`
 
-Re-exported from [`parrot.conf.MCP_SERVER_NAME`](ref:parrot.conf).
+Re-exported from [`parrot.conf.MCP_SERVER_NAME`](API-Reference-parrot.conf).
 
 ## Alias `MCP_SERVER_PORT`
 
-Re-exported from [`parrot.conf.MCP_SERVER_PORT`](ref:parrot.conf).
+Re-exported from [`parrot.conf.MCP_SERVER_PORT`](API-Reference-parrot.conf).
 
 ## Alias `MCP_SERVER_TRANSPORT`
 
-Re-exported from [`parrot.conf.MCP_SERVER_TRANSPORT`](ref:parrot.conf).
+Re-exported from [`parrot.conf.MCP_SERVER_TRANSPORT`](API-Reference-parrot.conf).
 
 ## Alias `MCP_STARTED_TOOLS`
 
-Re-exported from [`parrot.conf.MCP_STARTED_TOOLS`](ref:parrot.conf).
+Re-exported from [`parrot.conf.MCP_STARTED_TOOLS`](API-Reference-parrot.conf).
 
 ## Class `ParrotMCPServer`
 
@@ -114,12 +114,12 @@ Type: `frozenset[str]`
 
 ## Alias `SseMCPServer`
 
-Re-exported from [`parrot.mcp.server.SseMCPServer`](ref:parrot.mcp.server).
+Re-exported from [`parrot.mcp.server.SseMCPServer`](API-Reference-parrot.mcp.server).
 
 ## Alias `StreamableHttpMCPServer`
 
-Re-exported from [`parrot.mcp.server.StreamableHttpMCPServer`](ref:parrot.mcp.server).
+Re-exported from [`parrot.mcp.server.StreamableHttpMCPServer`](API-Reference-parrot.mcp.server).
 
 ## Alias `TransportConfig`
 
-Re-exported from [`parrot.mcp.config.TransportConfig`](ref:parrot.mcp.config).
+Re-exported from [`parrot.mcp.config.TransportConfig`](API-Reference-parrot.mcp.config).

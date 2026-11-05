@@ -1,6 +1,6 @@
 # parrot_tools.security.scoutsuite.config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/security/scoutsuite/config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/security/scoutsuite/config.py)
 
 ScoutSuite-specific configuration.
 
@@ -8,7 +8,7 @@ ScoutSuite is an open source multi-cloud security-auditing tool.
 
 ## Alias `BaseExecutorConfig`
 
-Re-exported from [`parrot_tools.security.base_executor.BaseExecutorConfig`](ref:parrot_tools.security.base_executor).
+Re-exported from [`parrot_tools.security.base_executor.BaseExecutorConfig`](API-Reference-parrot_tools.security.base_executor).
 
 ## Class `ScoutSuiteConfig`
 

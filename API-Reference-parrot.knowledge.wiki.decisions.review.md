@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.decisions.review
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/review.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/review.py)
 
 Attributed, revision-checked review transforms (FEAT-578 Module 5).
 
@@ -14,37 +14,37 @@ provenance. It stays ``origin='inferred'`` with
 
 ## Alias `ADR_INVALID_ARGUMENT`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_INVALID_ARGUMENT`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_INVALID_ARGUMENT`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `ADR_REVISION_CONFLICT`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_REVISION_CONFLICT`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ADR_REVISION_CONFLICT`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `CandidateEdit`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.CandidateEdit`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.CandidateEdit`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionError`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionError`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionError`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionLink`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionLink`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionLink`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `DecisionRecord`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionRecord`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionRecord`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Attribute `IMMUTABLE_FIELDS`
 
 ## Alias `ReviewEvent`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ReviewEvent`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ReviewEvent`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Alias `ReviewRequest`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.models.ReviewRequest`](ref:parrot.knowledge.wiki.decisions.models).
+Re-exported from [`parrot.knowledge.wiki.decisions.models.ReviewRequest`](API-Reference-parrot.knowledge.wiki.decisions.models).
 
 ## Function `apply_review`
 
@@ -103,11 +103,11 @@ Returns: `str`
 
 ## Alias `render_markdown`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.codec.render_markdown`](ref:parrot.knowledge.wiki.decisions.codec).
+Re-exported from [`parrot.knowledge.wiki.decisions.codec.render_markdown`](API-Reference-parrot.knowledge.wiki.decisions.codec).
 
 ## Alias `review_fingerprint`
 
-Re-exported from [`parrot.knowledge.wiki.decisions.codec.review_fingerprint`](ref:parrot.knowledge.wiki.decisions.codec).
+Re-exported from [`parrot.knowledge.wiki.decisions.codec.review_fingerprint`](API-Reference-parrot.knowledge.wiki.decisions.codec).
 
 ## Function `validate_link_target`
 

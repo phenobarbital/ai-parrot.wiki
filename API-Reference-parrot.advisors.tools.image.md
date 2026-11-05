@@ -1,6 +1,6 @@
 # parrot.advisors.tools.image
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-advisors/src/parrot/advisors/tools/image.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-advisors/src/parrot/advisors/tools/image.py)
 
 ShowProductImageTool - Show product image on explicit request.
 
@@ -11,11 +11,11 @@ Triggered when user says:
 
 ## Alias `BaseAdvisorTool`
 
-Re-exported from [`parrot.advisors.tools.base.BaseAdvisorTool`](ref:parrot.advisors.tools.base).
+Re-exported from [`parrot.advisors.tools.base.BaseAdvisorTool`](API-Reference-parrot.advisors.tools.base).
 
 ## Alias `ProductAdvisorToolArgs`
 
-Re-exported from [`parrot.advisors.tools.base.ProductAdvisorToolArgs`](ref:parrot.advisors.tools.base).
+Re-exported from [`parrot.advisors.tools.base.ProductAdvisorToolArgs`](API-Reference-parrot.advisors.tools.base).
 
 ## Class `ShowProductImageArgs`
 
@@ -40,4 +40,4 @@ Attributes:
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot.tools.abstract.ToolResult`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.ToolResult`](API-Reference-parrot.tools.abstract).

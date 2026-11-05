@@ -1,12 +1,12 @@
 # parrot.knowledge.wiki.standup.identity
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/standup/identity.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/standup/identity.py)
 
 Resolve wiki ownership and G9-safe Jira identity.
 
 ## Alias `StandupConfig`
 
-Re-exported from [`parrot.knowledge.wiki.project.StandupConfig`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.StandupConfig`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Class `StandupIdentity`
 
@@ -24,11 +24,11 @@ Fields:
 
 ## Alias `authoring_identity`
 
-Re-exported from [`parrot.knowledge.wiki.identity.authoring_identity`](ref:parrot.knowledge.wiki.identity).
+Re-exported from [`parrot.knowledge.wiki.identity.authoring_identity`](API-Reference-parrot.knowledge.wiki.identity).
 
 ## Alias `parrot_home`
 
-Re-exported from [`parrot.knowledge.wiki.project.parrot_home`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.parrot_home`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Function `resolve_identity`
 

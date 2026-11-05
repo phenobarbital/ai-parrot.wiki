@@ -1,24 +1,24 @@
 # parrot.integrations.msteams.dialogs.presets.wizard_summary
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/dialogs/presets/wizard_summary.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msteams/dialogs/presets/wizard_summary.py)
 
 Wizard with Summary Dialog - Multi-step form with confirmation.
 
 ## Alias `AbstractBot`
 
-Re-exported from [`parrot.integrations.bots.abstract.AbstractBot`](ref:parrot.integrations.bots.abstract).
+Re-exported from `parrot.integrations.bots.abstract.AbstractBot`.
 
 ## Alias `FormSchema`
 
-Re-exported from [`parrot.forms.FormSchema`](ref:parrot.forms).
+Re-exported from `parrot.forms.FormSchema`.
 
 ## Alias `StyleSchema`
 
-Re-exported from [`parrot.forms.StyleSchema`](ref:parrot.forms).
+Re-exported from `parrot.forms.StyleSchema`.
 
 ## Alias `WizardFormDialog`
 
-Re-exported from [`parrot.integrations.msteams.dialogs.presets.wizard.WizardFormDialog`](ref:parrot.integrations.msteams.dialogs.presets.wizard).
+Re-exported from [`parrot.integrations.msteams.dialogs.presets.wizard.WizardFormDialog`](API-Reference-parrot.integrations.msteams.dialogs.presets.wizard).
 
 ## Class `WizardWithSummaryDialog`
 

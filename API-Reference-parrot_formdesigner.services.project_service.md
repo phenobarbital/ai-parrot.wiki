@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.project_service
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/project_service.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/project_service.py)
 
 ProjectService — CRUD sobre ``fieldsync.projects`` + mapping Workday.
 
@@ -191,6 +191,6 @@ Fields:
 
 ## Alias `is_unique_violation`
 
-Re-exported from [`parrot_formdesigner.services._db_utils.is_unique_violation`](ref:parrot_formdesigner.services._db_utils).
+Re-exported from [`parrot_formdesigner.services._db_utils.is_unique_violation`](API-Reference-parrot_formdesigner.services._db_utils).
 
 ## Attribute `logger`

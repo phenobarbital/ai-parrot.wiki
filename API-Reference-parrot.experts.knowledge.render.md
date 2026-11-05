@@ -1,28 +1,28 @@
 # parrot.experts.knowledge.render
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/experts/knowledge/render.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/experts/knowledge/render.py)
 
 Render a KnowledgeContext into literal prompt layers (FEAT-778 M6).
 
 ## Alias `EXPERT_KNOWLEDGE_LAYER`
 
-Re-exported from [`parrot.bots.prompts.layers.EXPERT_KNOWLEDGE_LAYER`](ref:parrot.bots.prompts.layers).
+Re-exported from [`parrot.bots.prompts.layers.EXPERT_KNOWLEDGE_LAYER`](API-Reference-parrot.bots.prompts.layers).
 
 ## Alias `EXPERT_RULES_LAYER`
 
-Re-exported from [`parrot.bots.prompts.layers.EXPERT_RULES_LAYER`](ref:parrot.bots.prompts.layers).
+Re-exported from [`parrot.bots.prompts.layers.EXPERT_RULES_LAYER`](API-Reference-parrot.bots.prompts.layers).
 
 ## Alias `KnowledgeContext`
 
-Re-exported from [`parrot.experts.models.KnowledgeContext`](ref:parrot.experts.models).
+Re-exported from [`parrot.experts.models.KnowledgeContext`](API-Reference-parrot.experts.models).
 
 ## Alias `KnowledgeMode`
 
-Re-exported from [`parrot.experts.models.KnowledgeMode`](ref:parrot.experts.models).
+Re-exported from [`parrot.experts.models.KnowledgeMode`](API-Reference-parrot.experts.models).
 
 ## Alias `PromptBuilder`
 
-Re-exported from [`parrot.bots.prompts.builder.PromptBuilder`](ref:parrot.bots.prompts.builder).
+Re-exported from [`parrot.bots.prompts.builder.PromptBuilder`](API-Reference-parrot.bots.prompts.builder).
 
 ## Function `install_layers`
 

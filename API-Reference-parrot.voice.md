@@ -1,6 +1,6 @@
 # parrot.voice
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/voice/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/voice/__init__.py)
 
 Shared Voice Module.
 
@@ -35,4 +35,4 @@ Completion Note for the full analysis.
 
 ## Alias `VoiceSynthesizer`
 
-Re-exported from [`parrot.voice.tts.VoiceSynthesizer`](ref:parrot.voice.tts).
+Re-exported from [`parrot.voice.tts.VoiceSynthesizer`](API-Reference-parrot.voice.tts).

@@ -1,6 +1,6 @@
 # parrot.observability.provider
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/observability/provider.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/observability/provider.py)
 
 ParrotTelemetryProvider — EventProvider bundle for parrot.observability.
 
@@ -17,15 +17,15 @@ Spec §3 Module 6, §2 Component Diagram.
 
 ## Alias `EventRegistry`
 
-Re-exported from [`parrot.core.events.lifecycle.EventRegistry`](ref:parrot.core.events.lifecycle).
+Re-exported from [`parrot.core.events.lifecycle.EventRegistry`](API-Reference-parrot.core.events.lifecycle).
 
 ## Alias `GenAIOpenTelemetrySubscriber`
 
-Re-exported from [`parrot.observability.subscribers.trace.GenAIOpenTelemetrySubscriber`](ref:parrot.observability.subscribers.trace).
+Re-exported from [`parrot.observability.subscribers.trace.GenAIOpenTelemetrySubscriber`](API-Reference-parrot.observability.subscribers.trace).
 
 ## Alias `MetricsSubscriber`
 
-Re-exported from [`parrot.observability.subscribers.metrics.MetricsSubscriber`](ref:parrot.observability.subscribers.metrics).
+Re-exported from [`parrot.observability.subscribers.metrics.MetricsSubscriber`](API-Reference-parrot.observability.subscribers.metrics).
 
 ## Class `ParrotTelemetryProvider`
 

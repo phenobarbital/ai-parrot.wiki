@@ -1,12 +1,12 @@
 # parrot_tools.ddgsearch
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/ddgsearch.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/ddgsearch.py)
 
 DuckDuckGo Search Tool for AI-Parrot.
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot_tools.abstract.AbstractTool`](ref:parrot_tools.abstract).
+Re-exported from `parrot_tools.abstract.AbstractTool`.
 
 ## Class `DdgSearchTool`
 
@@ -27,8 +27,8 @@ Attributes:
 
 ## Alias `DuckDuckGoToolkit`
 
-Re-exported from [`parrot_tools.ddgo.DuckDuckGoToolkit`](ref:parrot_tools.ddgo).
+Re-exported from [`parrot_tools.ddgo.DuckDuckGoToolkit`](API-Reference-parrot_tools.ddgo).
 
 ## Alias `WebSearchArgs`
 
-Re-exported from [`parrot_tools.ddgo.WebSearchArgs`](ref:parrot_tools.ddgo).
+Re-exported from [`parrot_tools.ddgo.WebSearchArgs`](API-Reference-parrot_tools.ddgo).

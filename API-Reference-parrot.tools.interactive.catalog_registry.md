@@ -1,6 +1,6 @@
 # parrot.tools.interactive.catalog_registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/interactive/catalog_registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/interactive/catalog_registry.py)
 
 On-disk loader for the interactive HTML artifact catalog.
 
@@ -111,17 +111,17 @@ Returns: `str`
 
 ## Alias `JSBundle`
 
-Re-exported from [`parrot.models.infographic.JSBundle`](ref:parrot.models.infographic).
+Re-exported from [`parrot.models.infographic.JSBundle`](API-Reference-parrot.models.infographic).
 
 ## Alias `LibraryEntry`
 
-Re-exported from [`parrot.models.interactive.LibraryEntry`](ref:parrot.models.interactive).
+Re-exported from [`parrot.models.interactive.LibraryEntry`](API-Reference-parrot.models.interactive).
 
 ## Attribute `PLACEHOLDER_SRI_PREFIX`
 
 ## Alias `ScaffoldTemplate`
 
-Re-exported from [`parrot.models.interactive.ScaffoldTemplate`](ref:parrot.models.interactive).
+Re-exported from [`parrot.models.interactive.ScaffoldTemplate`](API-Reference-parrot.models.interactive).
 
 ## Attribute `THEMES`
 

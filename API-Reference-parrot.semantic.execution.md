@@ -1,6 +1,6 @@
 # parrot.semantic.execution
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-semantic/src/parrot/semantic/execution.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-semantic/src/parrot/semantic/execution.py)
 
 Named-connection credential resolution and governed-SQL execution (spec §3 Module 9).
 
@@ -31,7 +31,7 @@ Raises:
 
 ## Alias `DatabaseQueryToolkit`
 
-Re-exported from [`parrot.tools.databasequery.toolkit.DatabaseQueryToolkit`](ref:parrot.tools.databasequery.toolkit).
+Re-exported from [`parrot.tools.databasequery.toolkit.DatabaseQueryToolkit`](API-Reference-parrot.tools.databasequery.toolkit).
 
 ## Class `Executor`
 
@@ -74,12 +74,12 @@ Returns: `tuple[list[dict], int, bool, int]`
 
 ## Alias `GovernedQuery`
 
-Re-exported from [`parrot.semantic.models.GovernedQuery`](ref:parrot.semantic.models).
+Re-exported from [`parrot.semantic.models.GovernedQuery`](API-Reference-parrot.semantic.models).
 
 ## Alias `SemanticExecutionError`
 
-Re-exported from [`parrot.semantic.errors.SemanticExecutionError`](ref:parrot.semantic.errors).
+Re-exported from [`parrot.semantic.errors.SemanticExecutionError`](API-Reference-parrot.semantic.errors).
 
 ## Alias `get_default_credentials`
 
-Re-exported from [`parrot.interfaces.database.get_default_credentials`](ref:parrot.interfaces.database).
+Re-exported from [`parrot.interfaces.database.get_default_credentials`](API-Reference-parrot.interfaces.database).

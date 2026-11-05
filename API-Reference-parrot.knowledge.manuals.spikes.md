@@ -1,6 +1,6 @@
 # parrot.knowledge.manuals.spikes
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/manuals/spikes.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/manuals/spikes.py)
 
 Spike harness for FEAT-601's validation gate (M0 / AC1).
 
@@ -13,7 +13,7 @@ builds the repeatable, testable measurement harness (spec §3 Module 0).
 
 ## Alias `AnswerRecord`
 
-Re-exported from [`parrot.knowledge.manuals.catalog.AnswerRecord`](ref:parrot.knowledge.manuals.catalog).
+Re-exported from [`parrot.knowledge.manuals.catalog.AnswerRecord`](API-Reference-parrot.knowledge.manuals.catalog).
 
 ## Attribute `CHANNEL_SENDERS`
 
@@ -21,41 +21,41 @@ Type: `dict[str, ChannelSender]`
 
 ## Alias `CatalogConflictError`
 
-Re-exported from [`parrot.knowledge.manuals.catalog.CatalogConflictError`](ref:parrot.knowledge.manuals.catalog).
+Re-exported from [`parrot.knowledge.manuals.catalog.CatalogConflictError`](API-Reference-parrot.knowledge.manuals.catalog).
 
 ## Attribute `ChannelSender`
 
 ## Alias `JudgementLog`
 
-Re-exported from [`parrot.knowledge.manuals.video.JudgementLog`](ref:parrot.knowledge.manuals.video).
+Re-exported from [`parrot.knowledge.manuals.video.JudgementLog`](API-Reference-parrot.knowledge.manuals.video).
 
 ## Alias `ManualCard`
 
-Re-exported from [`parrot.knowledge.manuals.models.ManualCard`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.ManualCard`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Alias `ManualCatalogStore`
 
-Re-exported from [`parrot.knowledge.manuals.catalog.ManualCatalogStore`](ref:parrot.knowledge.manuals.catalog).
+Re-exported from [`parrot.knowledge.manuals.catalog.ManualCatalogStore`](API-Reference-parrot.knowledge.manuals.catalog).
 
 ## Alias `ManualGraphLoader`
 
-Re-exported from [`parrot.knowledge.manuals.graph_loader.ManualGraphLoader`](ref:parrot.knowledge.manuals.graph_loader).
+Re-exported from [`parrot.knowledge.manuals.graph_loader.ManualGraphLoader`](API-Reference-parrot.knowledge.manuals.graph_loader).
 
 ## Alias `ManualLibrary`
 
-Re-exported from [`parrot.knowledge.manuals.library.ManualLibrary`](ref:parrot.knowledge.manuals.library).
+Re-exported from [`parrot.knowledge.manuals.library.ManualLibrary`](API-Reference-parrot.knowledge.manuals.library).
 
 ## Alias `ManualVersion`
 
-Re-exported from [`parrot.knowledge.manuals.models.ManualVersion`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.ManualVersion`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Alias `ProcedureAnswer`
 
-Re-exported from [`parrot.knowledge.manuals.models.ProcedureAnswer`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.ProcedureAnswer`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Alias `PublicationRecord`
 
-Re-exported from [`parrot.knowledge.manuals.catalog.PublicationRecord`](ref:parrot.knowledge.manuals.catalog).
+Re-exported from [`parrot.knowledge.manuals.catalog.PublicationRecord`](API-Reference-parrot.knowledge.manuals.catalog).
 
 ## Attribute `REPORT_ROOT`
 
@@ -81,7 +81,7 @@ Fields:
 
 ## Alias `Step`
 
-Re-exported from [`parrot.knowledge.manuals.models.Step`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.Step`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Attribute `THRESHOLDS`
 
@@ -89,15 +89,15 @@ Type: `dict[str, dict[str, float]]`
 
 ## Alias `UpsertResult`
 
-Re-exported from [`parrot.knowledge.manuals.catalog.UpsertResult`](ref:parrot.knowledge.manuals.catalog).
+Re-exported from [`parrot.knowledge.manuals.catalog.UpsertResult`](API-Reference-parrot.knowledge.manuals.catalog).
 
 ## Alias `add_tip`
 
-Re-exported from [`parrot.knowledge.manuals.tips.add_tip`](ref:parrot.knowledge.manuals.tips).
+Re-exported from [`parrot.knowledge.manuals.tips.add_tip`](API-Reference-parrot.knowledge.manuals.tips).
 
 ## Alias `align_video`
 
-Re-exported from [`parrot.knowledge.manuals.video.align_video`](ref:parrot.knowledge.manuals.video).
+Re-exported from [`parrot.knowledge.manuals.video.align_video`](API-Reference-parrot.knowledge.manuals.video).
 
 ## Function `corpus_dir_from_env`
 
@@ -111,11 +111,11 @@ Returns: `Path`
 
 ## Alias `manual_snapshot_payload`
 
-Re-exported from [`parrot.knowledge.manuals.models.manual_snapshot_payload`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.manual_snapshot_payload`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Alias `queue_entries_for`
 
-Re-exported from [`parrot.knowledge.manuals.catalog.queue_entries_for`](ref:parrot.knowledge.manuals.catalog).
+Re-exported from [`parrot.knowledge.manuals.catalog.queue_entries_for`](API-Reference-parrot.knowledge.manuals.catalog).
 
 ## Function `register_channel_sender`
 

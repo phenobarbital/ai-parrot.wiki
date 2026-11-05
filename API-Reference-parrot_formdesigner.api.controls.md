@@ -1,6 +1,6 @@
 # parrot_formdesigner.api.controls
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/api/controls.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/api/controls.py)
 
 HTTP handler for ``GET /api/v1/form-controls``.
 
@@ -10,7 +10,7 @@ The registry is seeded by ``parrot_formdesigner.controls.builtin`` on
 
 ## Alias `get_controls`
 
-Re-exported from [`parrot_formdesigner.controls.get_controls`](ref:parrot_formdesigner.controls).
+Re-exported from [`parrot_formdesigner.controls.get_controls`](API-Reference-parrot_formdesigner.controls).
 
 ## Function `handle_form_controls`
 

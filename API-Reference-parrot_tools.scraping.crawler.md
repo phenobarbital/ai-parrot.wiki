@@ -1,6 +1,6 @@
 # parrot_tools.scraping.crawler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/scraping/crawler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/scraping/crawler.py)
 
 CrawlEngine — multi-page crawl orchestrator for the WebScrapingToolkit.
 
@@ -14,7 +14,7 @@ This module is not exposed as a standalone tool; the public interface is
 
 ## Alias `BFSStrategy`
 
-Re-exported from [`parrot_tools.scraping.crawl_strategy.BFSStrategy`](ref:parrot_tools.scraping.crawl_strategy).
+Re-exported from [`parrot_tools.scraping.crawl_strategy.BFSStrategy`](API-Reference-parrot_tools.scraping.crawl_strategy).
 
 ## Class `CrawlEngine`
 
@@ -47,20 +47,20 @@ Returns: `CrawlResult` — A ``CrawlResult`` summarising the crawl session.
 
 ## Alias `CrawlGraph`
 
-Re-exported from [`parrot_tools.scraping.crawl_graph.CrawlGraph`](ref:parrot_tools.scraping.crawl_graph).
+Re-exported from [`parrot_tools.scraping.crawl_graph.CrawlGraph`](API-Reference-parrot_tools.scraping.crawl_graph).
 
 ## Alias `CrawlNode`
 
-Re-exported from [`parrot_tools.scraping.crawl_graph.CrawlNode`](ref:parrot_tools.scraping.crawl_graph).
+Re-exported from [`parrot_tools.scraping.crawl_graph.CrawlNode`](API-Reference-parrot_tools.scraping.crawl_graph).
 
 ## Alias `CrawlResult`
 
-Re-exported from [`parrot_tools.scraping.crawl_graph.CrawlResult`](ref:parrot_tools.scraping.crawl_graph).
+Re-exported from [`parrot_tools.scraping.crawl_graph.CrawlResult`](API-Reference-parrot_tools.scraping.crawl_graph).
 
 ## Alias `CrawlStrategy`
 
-Re-exported from [`parrot_tools.scraping.crawl_strategy.CrawlStrategy`](ref:parrot_tools.scraping.crawl_strategy).
+Re-exported from [`parrot_tools.scraping.crawl_strategy.CrawlStrategy`](API-Reference-parrot_tools.scraping.crawl_strategy).
 
 ## Alias `LinkDiscoverer`
 
-Re-exported from [`parrot_tools.scraping.link_discoverer.LinkDiscoverer`](ref:parrot_tools.scraping.link_discoverer).
+Re-exported from [`parrot_tools.scraping.link_discoverer.LinkDiscoverer`](API-Reference-parrot_tools.scraping.link_discoverer).

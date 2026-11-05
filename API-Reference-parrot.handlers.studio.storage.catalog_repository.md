@@ -1,6 +1,6 @@
 # parrot.handlers.studio.storage.catalog_repository
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/storage/catalog_repository.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/storage/catalog_repository.py)
 
 Agent Studio skills-catalogue repository (spec §2.5): partitioned access to ``navigator.ai_skills_catalog``.
 
@@ -9,11 +9,11 @@ write bumps ``version`` and ``updated_at`` here.
 
 ## Alias `NAVIGATOR_SCHEMA`
 
-Re-exported from [`parrot.handlers.studio.storage.repositories.NAVIGATOR_SCHEMA`](ref:parrot.handlers.studio.storage.repositories).
+Re-exported from [`parrot.handlers.studio.storage.repositories.NAVIGATOR_SCHEMA`](API-Reference-parrot.handlers.studio.storage.repositories).
 
 ## Alias `StudioPartition`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioPartition`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioPartition`](API-Reference-parrot.handlers.studio.storage.models).
 
 ## Class `StudioSkillCatalogRepository`
 
@@ -164,4 +164,4 @@ Returns: `list[StudioSkillRecord]`
 
 ## Alias `StudioSkillRecord`
 
-Re-exported from [`parrot.handlers.studio.storage.models.StudioSkillRecord`](ref:parrot.handlers.studio.storage.models).
+Re-exported from [`parrot.handlers.studio.storage.models.StudioSkillRecord`](API-Reference-parrot.handlers.studio.storage.models).

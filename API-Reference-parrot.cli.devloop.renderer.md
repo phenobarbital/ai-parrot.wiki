@@ -1,6 +1,6 @@
 # parrot.cli.devloop.renderer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/cli/devloop/renderer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/cli/devloop/renderer.py)
 
 Run renderer — Rich Live envelope painter for ``parrot devloop``.
 
@@ -10,7 +10,7 @@ relationship with the host — never calls ``apply`` or ``resolve_gate``.
 
 ## Alias `LiveRegion`
 
-Re-exported from [`parrot.cli.console.LiveRegion`](ref:parrot.cli.console).
+Re-exported from [`parrot.cli.console.LiveRegion`](API-Reference-parrot.cli.console).
 
 ## Class `RunView`
 
@@ -74,6 +74,6 @@ Run the Rich Live display loop, polling for new envelopes.
 
 ## Alias `get_console`
 
-Re-exported from [`parrot.cli.console.get_console`](ref:parrot.cli.console).
+Re-exported from [`parrot.cli.console.get_console`](API-Reference-parrot.cli.console).
 
 ## Attribute `logger`

@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.effort
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/effort.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/effort.py)
 
 Per-seat reasoning-effort resolution for sdd-coder attempts (pure, leaf module).
 
@@ -16,11 +16,11 @@ Type: `Tuple[str, ...]`
 
 ## Alias `RosterSeat`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.RosterSeat`](ref:parrot.flows.dev_loop.sdd_coder.models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.RosterSeat`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `StrongModelIdentity`
 
-Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.StrongModelIdentity`](ref:parrot.flows.dev_loop.sdd_coder.complexity_models).
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.StrongModelIdentity`](API-Reference-parrot.flows.dev_loop.sdd_coder.complexity_models).
 
 ## Function `apply_effort_to_profile`
 

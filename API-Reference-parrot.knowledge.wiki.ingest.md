@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.ingest
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/ingest.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/ingest.py)
 
 Wiki ingest orchestrator for the LLM Wiki feature (FEAT-260).
 
@@ -46,23 +46,23 @@ given:
 
 ## Alias `AcquiredDocument`
 
-Re-exported from [`parrot.knowledge.wiki.documents.AcquiredDocument`](ref:parrot.knowledge.wiki.documents).
+Re-exported from [`parrot.knowledge.wiki.documents.AcquiredDocument`](API-Reference-parrot.knowledge.wiki.documents).
 
 ## Alias `BaseWikiStore`
 
-Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.BaseWikiStore`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `DocumentAcquirer`
 
-Re-exported from [`parrot.knowledge.wiki.documents.DocumentAcquirer`](ref:parrot.knowledge.wiki.documents).
+Re-exported from [`parrot.knowledge.wiki.documents.DocumentAcquirer`](API-Reference-parrot.knowledge.wiki.documents).
 
 ## Alias `DocumentAcquisitionError`
 
-Re-exported from [`parrot.knowledge.wiki.documents.DocumentAcquisitionError`](ref:parrot.knowledge.wiki.documents).
+Re-exported from [`parrot.knowledge.wiki.documents.DocumentAcquisitionError`](API-Reference-parrot.knowledge.wiki.documents).
 
 ## Alias `DocumentRef`
 
-Re-exported from [`parrot.knowledge.wiki.documents.DocumentRef`](ref:parrot.knowledge.wiki.documents).
+Re-exported from [`parrot.knowledge.wiki.documents.DocumentRef`](API-Reference-parrot.knowledge.wiki.documents).
 
 ## Class `IngestReport`
 
@@ -83,23 +83,23 @@ Fields:
 
 ## Alias `ManifestDocEntry`
 
-Re-exported from [`parrot.knowledge.wiki.review.ManifestDocEntry`](ref:parrot.knowledge.wiki.review).
+Re-exported from [`parrot.knowledge.wiki.review.ManifestDocEntry`](API-Reference-parrot.knowledge.wiki.review).
 
 ## Alias `SourceCollectionManager`
 
-Re-exported from [`parrot.knowledge.wiki.sources.SourceCollectionManager`](ref:parrot.knowledge.wiki.sources).
+Re-exported from [`parrot.knowledge.wiki.sources.SourceCollectionManager`](API-Reference-parrot.knowledge.wiki.sources).
 
 ## Alias `TriageProvenance`
 
-Re-exported from [`parrot.knowledge.wiki.documents.TriageProvenance`](ref:parrot.knowledge.wiki.documents).
+Re-exported from [`parrot.knowledge.wiki.documents.TriageProvenance`](API-Reference-parrot.knowledge.wiki.documents).
 
 ## Alias `WikiBookkeeper`
 
-Re-exported from [`parrot.knowledge.wiki.bookkeeper.WikiBookkeeper`](ref:parrot.knowledge.wiki.bookkeeper).
+Re-exported from [`parrot.knowledge.wiki.bookkeeper.WikiBookkeeper`](API-Reference-parrot.knowledge.wiki.bookkeeper).
 
 ## Alias `WikiConfig`
 
-Re-exported from [`parrot.knowledge.wiki.models.WikiConfig`](ref:parrot.knowledge.wiki.models).
+Re-exported from [`parrot.knowledge.wiki.models.WikiConfig`](API-Reference-parrot.knowledge.wiki.models).
 
 ## Class `WikiIngestOrchestrator`
 
@@ -212,20 +212,20 @@ Returns: `IngestReport` — class:`IngestReport` — ``pages_created`` counts en
 
 ## Alias `WikiPageCategory`
 
-Re-exported from [`parrot.knowledge.wiki.models.WikiPageCategory`](ref:parrot.knowledge.wiki.models).
+Re-exported from [`parrot.knowledge.wiki.models.WikiPageCategory`](API-Reference-parrot.knowledge.wiki.models).
 
 ## Alias `WikiPageRecord`
 
-Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `estimate_tokens`
 
-Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](ref:parrot.knowledge.wiki.store).
+Re-exported from [`parrot.knowledge.wiki.store.estimate_tokens`](API-Reference-parrot.knowledge.wiki.store).
 
 ## Alias `format_decision_log_details`
 
-Re-exported from [`parrot.knowledge.wiki.sources.format_decision_log_details`](ref:parrot.knowledge.wiki.sources).
+Re-exported from [`parrot.knowledge.wiki.sources.format_decision_log_details`](API-Reference-parrot.knowledge.wiki.sources).
 
 ## Alias `render_frontmatter`
 
-Re-exported from [`parrot.knowledge.wiki.documents.render_frontmatter`](ref:parrot.knowledge.wiki.documents).
+Re-exported from [`parrot.knowledge.wiki.documents.render_frontmatter`](API-Reference-parrot.knowledge.wiki.documents).

@@ -1,6 +1,6 @@
 # parrot.knowledge.bookstore.library
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/bookstore/library.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/bookstore/library.py)
 
 The Bookstore manager — catalogs + PageIndex trees per scope.
 
@@ -19,15 +19,15 @@ back to deterministic carding and searches run BM25-only.
 
 ## Alias `BookCard`
 
-Re-exported from [`parrot.knowledge.bookstore.models.BookCard`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.BookCard`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Alias `BookCommunity`
 
-Re-exported from [`parrot.knowledge.bookstore.models.BookCommunity`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.BookCommunity`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Alias `BookRelation`
 
-Re-exported from [`parrot.knowledge.bookstore.models.BookRelation`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.BookRelation`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Class `Bookstore`
 
@@ -387,59 +387,59 @@ User-facing bookstore failure (bad input, missing book, no LLM…).
 
 ## Alias `CardDraft`
 
-Re-exported from [`parrot.knowledge.bookstore.models.CardDraft`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.CardDraft`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Alias `CatalogStore`
 
-Re-exported from [`parrot.knowledge.bookstore.catalog.CatalogStore`](ref:parrot.knowledge.bookstore.catalog).
+Re-exported from [`parrot.knowledge.bookstore.catalog.CatalogStore`](API-Reference-parrot.knowledge.bookstore.catalog).
 
 ## Alias `LibraryLocation`
 
-Re-exported from [`parrot.knowledge.bookstore.config.LibraryLocation`](ref:parrot.knowledge.bookstore.config).
+Re-exported from [`parrot.knowledge.bookstore.config.LibraryLocation`](API-Reference-parrot.knowledge.bookstore.config).
 
 ## Alias `NodeContentStore`
 
-Re-exported from [`parrot.knowledge.pageindex.content_store.NodeContentStore`](ref:parrot.knowledge.pageindex.content_store).
+Re-exported from [`parrot.knowledge.pageindex.content_store.NodeContentStore`](API-Reference-parrot.knowledge.pageindex.content_store).
 
 ## Alias `PageIndexToolkit`
 
-Re-exported from [`parrot.knowledge.pageindex.toolkit.PageIndexToolkit`](ref:parrot.knowledge.pageindex.toolkit).
+Re-exported from [`parrot.knowledge.pageindex.toolkit.PageIndexToolkit`](API-Reference-parrot.knowledge.pageindex.toolkit).
 
 ## Alias `REL_WEIGHTS`
 
-Re-exported from [`parrot.knowledge.bookstore.models.REL_WEIGHTS`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.REL_WEIGHTS`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Alias `REPLACED_MARKER`
 
-Re-exported from [`parrot.knowledge.pageindex.toolkit.REPLACED_MARKER`](ref:parrot.knowledge.pageindex.toolkit).
+Re-exported from [`parrot.knowledge.pageindex.toolkit.REPLACED_MARKER`](API-Reference-parrot.knowledge.pageindex.toolkit).
 
 ## Alias `RelateSummary`
 
-Re-exported from [`parrot.knowledge.bookstore.models.RelateSummary`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.RelateSummary`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Alias `candidate_pairs`
 
-Re-exported from [`parrot.knowledge.bookstore.relations.candidate_pairs`](ref:parrot.knowledge.bookstore.relations).
+Re-exported from [`parrot.knowledge.bookstore.relations.candidate_pairs`](API-Reference-parrot.knowledge.bookstore.relations).
 
 ## Alias `communities_from_result`
 
-Re-exported from [`parrot.knowledge.bookstore.relations.communities_from_result`](ref:parrot.knowledge.bookstore.relations).
+Re-exported from [`parrot.knowledge.bookstore.relations.communities_from_result`](API-Reference-parrot.knowledge.bookstore.relations).
 
 ## Alias `derive_toc`
 
-Re-exported from [`parrot.knowledge.bookstore.carding.derive_toc`](ref:parrot.knowledge.bookstore.carding).
+Re-exported from [`parrot.knowledge.bookstore.carding.derive_toc`](API-Reference-parrot.knowledge.bookstore.carding).
 
 ## Alias `detect_book_communities`
 
-Re-exported from [`parrot.knowledge.bookstore.relations.detect_book_communities`](ref:parrot.knowledge.bookstore.relations).
+Re-exported from [`parrot.knowledge.bookstore.relations.detect_book_communities`](API-Reference-parrot.knowledge.bookstore.relations).
 
 ## Alias `deterministic_relations`
 
-Re-exported from [`parrot.knowledge.bookstore.relations.deterministic_relations`](ref:parrot.knowledge.bookstore.relations).
+Re-exported from [`parrot.knowledge.bookstore.relations.deterministic_relations`](API-Reference-parrot.knowledge.bookstore.relations).
 
 ## Alias `disambiguate_title`
 
-Re-exported from [`parrot.knowledge.bookstore.carding.disambiguate_title`](ref:parrot.knowledge.bookstore.carding).
+Re-exported from [`parrot.knowledge.bookstore.carding.disambiguate_title`](API-Reference-parrot.knowledge.bookstore.carding).
 
 ## Function `docx_to_markdown`
 
@@ -468,54 +468,54 @@ document has no readable content.
 
 ## Alias `fallback_card_fields`
 
-Re-exported from [`parrot.knowledge.bookstore.carding.fallback_card_fields`](ref:parrot.knowledge.bookstore.carding).
+Re-exported from [`parrot.knowledge.bookstore.carding.fallback_card_fields`](API-Reference-parrot.knowledge.bookstore.carding).
 
 ## Alias `fallback_label`
 
-Re-exported from [`parrot.knowledge.bookstore.relations.fallback_label`](ref:parrot.knowledge.bookstore.relations).
+Re-exported from [`parrot.knowledge.bookstore.relations.fallback_label`](API-Reference-parrot.knowledge.bookstore.relations).
 
 ## Alias `generate_card_fields`
 
-Re-exported from [`parrot.knowledge.bookstore.carding.generate_card_fields`](ref:parrot.knowledge.bookstore.carding).
+Re-exported from [`parrot.knowledge.bookstore.carding.generate_card_fields`](API-Reference-parrot.knowledge.bookstore.carding).
 
 ## Alias `judge_relations`
 
-Re-exported from [`parrot.knowledge.bookstore.relations.judge_relations`](ref:parrot.knowledge.bookstore.relations).
+Re-exported from [`parrot.knowledge.bookstore.relations.judge_relations`](API-Reference-parrot.knowledge.bookstore.relations).
 
 ## Alias `label_community`
 
-Re-exported from [`parrot.knowledge.bookstore.relations.label_community`](ref:parrot.knowledge.bookstore.relations).
+Re-exported from [`parrot.knowledge.bookstore.relations.label_community`](API-Reference-parrot.knowledge.bookstore.relations).
 
 ## Alias `llm_relations_from_draft`
 
-Re-exported from [`parrot.knowledge.bookstore.relations.llm_relations_from_draft`](ref:parrot.knowledge.bookstore.relations).
+Re-exported from [`parrot.knowledge.bookstore.relations.llm_relations_from_draft`](API-Reference-parrot.knowledge.bookstore.relations).
 
 ## Attribute `logger`
 
 ## Alias `merged_cards`
 
-Re-exported from [`parrot.knowledge.bookstore.catalog.merged_cards`](ref:parrot.knowledge.bookstore.catalog).
+Re-exported from [`parrot.knowledge.bookstore.catalog.merged_cards`](API-Reference-parrot.knowledge.bookstore.catalog).
 
 ## Alias `merged_communities`
 
-Re-exported from [`parrot.knowledge.bookstore.catalog.merged_communities`](ref:parrot.knowledge.bookstore.catalog).
+Re-exported from [`parrot.knowledge.bookstore.catalog.merged_communities`](API-Reference-parrot.knowledge.bookstore.catalog).
 
 ## Alias `merged_relations`
 
-Re-exported from [`parrot.knowledge.bookstore.catalog.merged_relations`](ref:parrot.knowledge.bookstore.catalog).
+Re-exported from [`parrot.knowledge.bookstore.catalog.merged_relations`](API-Reference-parrot.knowledge.bookstore.catalog).
 
 ## Alias `merged_search`
 
-Re-exported from [`parrot.knowledge.bookstore.catalog.merged_search`](ref:parrot.knowledge.bookstore.catalog).
+Re-exported from [`parrot.knowledge.bookstore.catalog.merged_search`](API-Reference-parrot.knowledge.bookstore.catalog).
 
 ## Alias `sample_sections`
 
-Re-exported from [`parrot.knowledge.bookstore.carding.sample_sections`](ref:parrot.knowledge.bookstore.carding).
+Re-exported from [`parrot.knowledge.bookstore.carding.sample_sections`](API-Reference-parrot.knowledge.bookstore.carding).
 
 ## Alias `slugify`
 
-Re-exported from [`parrot.knowledge.bookstore.carding.slugify`](ref:parrot.knowledge.bookstore.carding).
+Re-exported from [`parrot.knowledge.bookstore.carding.slugify`](API-Reference-parrot.knowledge.bookstore.carding).
 
 ## Alias `unique_slug`
 
-Re-exported from [`parrot.knowledge.bookstore.carding.unique_slug`](ref:parrot.knowledge.bookstore.carding).
+Re-exported from [`parrot.knowledge.bookstore.carding.unique_slug`](API-Reference-parrot.knowledge.bookstore.carding).

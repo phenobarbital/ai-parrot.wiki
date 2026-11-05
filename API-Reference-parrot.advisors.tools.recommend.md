@@ -1,16 +1,16 @@
 # parrot.advisors.tools.recommend
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-advisors/src/parrot/advisors/tools/recommend.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-advisors/src/parrot/advisors/tools/recommend.py)
 
 RecommendProductTool - Generates a final product recommendation.
 
 ## Alias `BaseAdvisorTool`
 
-Re-exported from [`parrot.advisors.tools.base.BaseAdvisorTool`](ref:parrot.advisors.tools.base).
+Re-exported from [`parrot.advisors.tools.base.BaseAdvisorTool`](API-Reference-parrot.advisors.tools.base).
 
 ## Alias `ProductAdvisorToolArgs`
 
-Re-exported from [`parrot.advisors.tools.base.ProductAdvisorToolArgs`](ref:parrot.advisors.tools.base).
+Re-exported from [`parrot.advisors.tools.base.ProductAdvisorToolArgs`](API-Reference-parrot.advisors.tools.base).
 
 ## Class `RecommendProductArgs`
 
@@ -45,4 +45,4 @@ Attributes:
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot.tools.abstract.ToolResult`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.ToolResult`](API-Reference-parrot.tools.abstract).

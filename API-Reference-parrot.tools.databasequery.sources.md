@@ -1,6 +1,6 @@
 # parrot.tools.databasequery.sources
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/databasequery/sources/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/databasequery/sources/__init__.py)
 
 DatabaseToolkit — Source Registry & Driver Alias Resolution.
 
@@ -13,7 +13,7 @@ Part of FEAT-062 — DatabaseToolkit.
 
 ## Alias `AbstractDatabaseSource`
 
-Re-exported from [`parrot.tools.databasequery.base.AbstractDatabaseSource`](ref:parrot.tools.databasequery.base).
+Re-exported from [`parrot.tools.databasequery.base.AbstractDatabaseSource`](API-Reference-parrot.tools.databasequery.base).
 
 ## Function `get_source_class`
 

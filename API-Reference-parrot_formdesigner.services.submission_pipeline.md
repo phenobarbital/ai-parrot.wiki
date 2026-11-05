@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.submission_pipeline
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/submission_pipeline.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/submission_pipeline.py)
 
 Shared submission pipeline for HTTP, A2UI and audio (FEAT-649 Module 9).
 
@@ -27,7 +27,7 @@ Attributes:
 
 ## Alias `PlausibilityBlocked`
 
-Re-exported from [`parrot_formdesigner.services.plausibility.PlausibilityBlocked`](ref:parrot_formdesigner.services.plausibility).
+Re-exported from [`parrot_formdesigner.services.plausibility.PlausibilityBlocked`](API-Reference-parrot_formdesigner.services.plausibility).
 
 ## Class `PlausibilityRateLimited`
 

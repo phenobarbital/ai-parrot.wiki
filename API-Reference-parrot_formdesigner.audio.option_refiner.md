@@ -1,6 +1,6 @@
 # parrot_formdesigner.audio.option_refiner
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/audio/option_refiner.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/audio/option_refiner.py)
 
 Opt-in LLM option refiner (FEAT-649, Module 4) — results always go through confirm_request.
 
@@ -29,7 +29,7 @@ Returns: `OptionMatch | None`
 
 ## Alias `OptionMatch`
 
-Re-exported from [`parrot_formdesigner.audio.models.OptionMatch`](ref:parrot_formdesigner.audio.models).
+Re-exported from [`parrot_formdesigner.audio.models.OptionMatch`](API-Reference-parrot_formdesigner.audio.models).
 
 ## Class `OptionRefiner`
 

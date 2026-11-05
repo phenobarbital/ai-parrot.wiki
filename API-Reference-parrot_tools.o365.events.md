@@ -1,6 +1,6 @@
 # parrot_tools.o365.events
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/o365/events.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/o365/events.py)
 
 Office365 Tools Implementation.
 
@@ -101,15 +101,15 @@ Attributes:
 
 ## Alias `O365Client`
 
-Re-exported from [`parrot_tools.o365.base.O365Client`](ref:parrot_tools.o365.base).
+Re-exported from [`parrot_tools.o365.base.O365Client`](API-Reference-parrot_tools.o365.base).
 
 ## Alias `O365Tool`
 
-Re-exported from [`parrot_tools.o365.base.O365Tool`](ref:parrot_tools.o365.base).
+Re-exported from [`parrot_tools.o365.base.O365Tool`](API-Reference-parrot_tools.o365.base).
 
 ## Alias `O365ToolArgsSchema`
 
-Re-exported from [`parrot_tools.o365.base.O365ToolArgsSchema`](ref:parrot_tools.o365.base).
+Re-exported from [`parrot_tools.o365.base.O365ToolArgsSchema`](API-Reference-parrot_tools.o365.base).
 
 ## Class `UpdateEventArgs`
 

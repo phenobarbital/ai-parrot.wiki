@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.suggestion_buttons
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/suggestion_buttons.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/telegram/suggestion_buttons.py)
 
 Telegram inline-keyboard rendering of follow-up suggestion chips (FEAT-752).
 
@@ -11,11 +11,11 @@ store keyed by that token. Only non-action chips are rendered (Telegram has no e
 
 ## Alias `CallbackData`
 
-Re-exported from [`parrot.integrations.telegram.callbacks.CallbackData`](ref:parrot.integrations.telegram.callbacks).
+Re-exported from [`parrot.integrations.telegram.callbacks.CallbackData`](API-Reference-parrot.integrations.telegram.callbacks).
 
 ## Alias `InMemoryStateStore`
 
-Re-exported from [`parrot.integrations.core.state.InMemoryStateStore`](ref:parrot.integrations.core.state).
+Re-exported from [`parrot.integrations.core.state.InMemoryStateStore`](API-Reference-parrot.integrations.core.state).
 
 ## Attribute `MAX_BUTTONS`
 
@@ -61,7 +61,7 @@ Returns: `Optional[dict]`
 
 ## Alias `build_inline_keyboard`
 
-Re-exported from [`parrot.integrations.telegram.callbacks.build_inline_keyboard`](ref:parrot.integrations.telegram.callbacks).
+Re-exported from [`parrot.integrations.telegram.callbacks.build_inline_keyboard`](API-Reference-parrot.integrations.telegram.callbacks).
 
 ## Function `build_suggestion_keyboard`
 

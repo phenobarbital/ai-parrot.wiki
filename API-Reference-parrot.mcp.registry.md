@@ -1,6 +1,6 @@
 # parrot.mcp.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/mcp/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/mcp/registry.py)
 
 MCP Server Registry — declarative catalog of pre-built MCP server helpers.
 

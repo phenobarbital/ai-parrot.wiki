@@ -1,28 +1,28 @@
 # parrot.bots.product
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/bots/product.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/product.py)
 
 ## Alias `AbstractTool`
 
-Re-exported from [`parrot.tools.AbstractTool`](ref:parrot.tools).
+Re-exported from [`parrot.tools.AbstractTool`](API-Reference-parrot.tools).
 
 ## Alias `AgentResponse`
 
-Re-exported from [`parrot.models.responses.AgentResponse`](ref:parrot.models.responses).
+Re-exported from [`parrot.models.responses.AgentResponse`](API-Reference-parrot.models.responses).
 
 ## Alias `BasicAgent`
 
-Re-exported from [`parrot.bots.agent.BasicAgent`](ref:parrot.bots.agent).
+Re-exported from [`parrot.bots.agent.BasicAgent`](API-Reference-parrot.bots.agent).
 
 ## Attribute `PRODUCT_PROMPT`
 
 ## Alias `ProductInfoTool`
 
-Re-exported from [`parrot.tools.products.ProductInfoTool`](ref:parrot.tools.products).
+Re-exported from `parrot.tools.products.ProductInfoTool`.
 
 ## Alias `ProductListTool`
 
-Re-exported from [`parrot.tools.products.ProductListTool`](ref:parrot.tools.products).
+Re-exported from `parrot.tools.products.ProductListTool`.
 
 ## Class `ProductReport`
 
@@ -68,12 +68,12 @@ Returns: `List[ProductResponse]` — List of ProductResponse objects with genera
 
 ## Alias `ProductResponse`
 
-Re-exported from [`parrot.tools.products.ProductResponse`](ref:parrot.tools.products).
+Re-exported from `parrot.tools.products.ProductResponse`.
 
 ## Alias `STATIC_DIR`
 
-Re-exported from [`parrot.conf.STATIC_DIR`](ref:parrot.conf).
+Re-exported from [`parrot.conf.STATIC_DIR`](API-Reference-parrot.conf).
 
 ## Alias `lazy_import`
 
-Re-exported from [`parrot._imports.lazy_import`](ref:parrot._imports).
+Re-exported from [`parrot._imports.lazy_import`](API-Reference-parrot._imports).

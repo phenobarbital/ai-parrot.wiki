@@ -1,20 +1,20 @@
 # parrot_tools.procedures.agent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/procedures/agent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/procedures/agent.py)
 
 ProceduresAgent — a gated transport adapter over ProceduresAnswerService (FEAT-601 M11, R3).
 
 ## Alias `AnswerOutcome`
 
-Re-exported from [`parrot_tools.procedures.service.AnswerOutcome`](ref:parrot_tools.procedures.service).
+Re-exported from [`parrot_tools.procedures.service.AnswerOutcome`](API-Reference-parrot_tools.procedures.service).
 
 ## Alias `AuthorizationDenied`
 
-Re-exported from [`parrot_tools.procedures.retrieval.AuthorizationDenied`](ref:parrot_tools.procedures.retrieval).
+Re-exported from [`parrot_tools.procedures.retrieval.AuthorizationDenied`](API-Reference-parrot_tools.procedures.retrieval).
 
 ## Alias `Clarification`
 
-Re-exported from [`parrot_tools.procedures.retrieval.Clarification`](ref:parrot_tools.procedures.retrieval).
+Re-exported from [`parrot_tools.procedures.retrieval.Clarification`](API-Reference-parrot_tools.procedures.retrieval).
 
 ## Attribute `PROCEDURES_SYSTEM_PROMPT`
 
@@ -97,15 +97,15 @@ Returns: `str` — Chat-safe text constructed exclusively from released fields.
 
 ## Alias `ProceduresAnswerService`
 
-Re-exported from [`parrot_tools.procedures.service.ProceduresAnswerService`](ref:parrot_tools.procedures.service).
+Re-exported from [`parrot_tools.procedures.service.ProceduresAnswerService`](API-Reference-parrot_tools.procedures.service).
 
 ## Alias `ProceduresToolkit`
 
-Re-exported from [`parrot_tools.procedures.toolkit.ProceduresToolkit`](ref:parrot_tools.procedures.toolkit).
+Re-exported from [`parrot_tools.procedures.toolkit.ProceduresToolkit`](API-Reference-parrot_tools.procedures.toolkit).
 
 ## Alias `RequestContext`
 
-Re-exported from [`parrot_tools.procedures.retrieval.RequestContext`](ref:parrot_tools.procedures.retrieval).
+Re-exported from [`parrot_tools.procedures.retrieval.RequestContext`](API-Reference-parrot_tools.procedures.retrieval).
 
 ## Class `UngatedAnswerRefused`
 

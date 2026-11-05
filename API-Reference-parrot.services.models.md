@@ -1,6 +1,6 @@
 # parrot.services.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/services/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/services/models.py)
 
 Pydantic models and configuration for AgentService.
 

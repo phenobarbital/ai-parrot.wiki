@@ -1,12 +1,12 @@
 # parrot.handlers.stores.handler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/stores/handler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/stores/handler.py)
 
 Vector Store Handler — REST API for vector store lifecycle management.
 
 ## Alias `AbstractStore`
 
-Re-exported from [`parrot.stores.AbstractStore`](ref:parrot.stores).
+Re-exported from [`parrot.stores.AbstractStore`](API-Reference-parrot.stores).
 
 ## Attribute `DEFAULT_IMAGE_PROMPT`
 
@@ -14,33 +14,33 @@ Re-exported from [`parrot.stores.AbstractStore`](ref:parrot.stores).
 
 ## Alias `Document`
 
-Re-exported from [`parrot.stores.models.Document`](ref:parrot.stores.models).
+Re-exported from [`parrot.stores.models.Document`](API-Reference-parrot.stores.models).
 
 ## Attribute `IMAGE_EXTENSIONS`
 
 ## Alias `JobManager`
 
-Re-exported from [`parrot.handlers.jobs.JobManager`](ref:parrot.handlers.jobs).
+Re-exported from [`parrot.handlers.jobs.JobManager`](API-Reference-parrot.handlers.jobs).
 
 ## Alias `JobStatus`
 
-Re-exported from [`parrot.handlers.jobs.JobStatus`](ref:parrot.handlers.jobs).
+Re-exported from [`parrot.handlers.jobs.JobStatus`](API-Reference-parrot.handlers.jobs).
 
 ## Alias `SearchResult`
 
-Re-exported from [`parrot.models.stores.SearchResult`](ref:parrot.models.stores).
+Re-exported from [`parrot.models.stores.SearchResult`](API-Reference-parrot.models.stores).
 
 ## Alias `StoreConfig`
 
-Re-exported from [`parrot.models.stores.StoreConfig`](ref:parrot.models.stores).
+Re-exported from [`parrot.models.stores.StoreConfig`](API-Reference-parrot.models.stores).
 
 ## Alias `TempFileManager`
 
-Re-exported from [`parrot.interfaces.file.tmp.TempFileManager`](ref:parrot.interfaces.file.tmp).
+Re-exported from [`parrot.interfaces.file.tmp.TempFileManager`](API-Reference-parrot.interfaces.file.tmp).
 
 ## Alias `VECTOR_HANDLER_MAX_FILE_SIZE`
 
-Re-exported from [`parrot.conf.VECTOR_HANDLER_MAX_FILE_SIZE`](ref:parrot.conf).
+Re-exported from [`parrot.conf.VECTOR_HANDLER_MAX_FILE_SIZE`](API-Reference-parrot.conf).
 
 ## Attribute `VIDEO_EXTENSIONS`
 
@@ -107,12 +107,12 @@ Returns: `web.Response` — JSON response with job_id (background) or document c
 
 ## Alias `VectorStoreHelper`
 
-Re-exported from [`parrot.handlers.stores.helpers.VectorStoreHelper`](ref:parrot.handlers.stores.helpers).
+Re-exported from [`parrot.handlers.stores.helpers.VectorStoreHelper`](API-Reference-parrot.handlers.stores.helpers).
 
 ## Alias `async_default_dsn`
 
-Re-exported from [`parrot.conf.async_default_dsn`](ref:parrot.conf).
+Re-exported from [`parrot.conf.async_default_dsn`](API-Reference-parrot.conf).
 
 ## Alias `supported_stores`
 
-Re-exported from [`parrot.stores.supported_stores`](ref:parrot.stores).
+Re-exported from [`parrot.stores.supported_stores`](API-Reference-parrot.stores).

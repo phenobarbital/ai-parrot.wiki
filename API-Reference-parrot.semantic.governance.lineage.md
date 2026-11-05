@@ -1,6 +1,6 @@
 # parrot.semantic.governance.lineage
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-semantic/src/parrot/semantic/governance/lineage.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-semantic/src/parrot/semantic/governance/lineage.py)
 
 Column-usage lineage: projection rights are distinct from usage rights.
 
@@ -18,15 +18,15 @@ Fields:
 
 ## Alias `ModelPolicy`
 
-Re-exported from [`parrot.semantic.policy.ModelPolicy`](ref:parrot.semantic.policy).
+Re-exported from [`parrot.semantic.policy.ModelPolicy`](API-Reference-parrot.semantic.policy).
 
 ## Alias `PhysicalSchema`
 
-Re-exported from [`parrot.semantic.loader.PhysicalSchema`](ref:parrot.semantic.loader).
+Re-exported from [`parrot.semantic.loader.PhysicalSchema`](API-Reference-parrot.semantic.loader).
 
 ## Alias `SemanticAccessError`
 
-Re-exported from [`parrot.semantic.errors.SemanticAccessError`](ref:parrot.semantic.errors).
+Re-exported from [`parrot.semantic.errors.SemanticAccessError`](API-Reference-parrot.semantic.errors).
 
 ## Function `enforce_usage_rights`
 

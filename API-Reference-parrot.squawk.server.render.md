@@ -1,32 +1,32 @@
 # parrot.squawk.server.render
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-squawk/src/parrot/squawk/server/render.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-squawk/src/parrot/squawk/server/render.py)
 
 The only human-readable view of Squawk traffic (D2): ledger entries and stored bus envelopes.
 
 ## Alias `BusPayloadSerializer`
 
-Re-exported from [`parrot.interagent.BusPayloadSerializer`](ref:parrot.interagent).
+Re-exported from [`parrot.interagent.BusPayloadSerializer`](API-Reference-parrot.interagent).
 
 ## Alias `CallMessage`
 
-Re-exported from [`parrot.interagent.CallMessage`](ref:parrot.interagent).
+Re-exported from [`parrot.interagent.CallMessage`](API-Reference-parrot.interagent).
 
 ## Alias `CancelMessage`
 
-Re-exported from [`parrot.interagent.CancelMessage`](ref:parrot.interagent).
+Re-exported from [`parrot.interagent.CancelMessage`](API-Reference-parrot.interagent).
 
 ## Alias `ProgressMessage`
 
-Re-exported from [`parrot.interagent.ProgressMessage`](ref:parrot.interagent).
+Re-exported from [`parrot.interagent.ProgressMessage`](API-Reference-parrot.interagent).
 
 ## Alias `ResultMessage`
 
-Re-exported from [`parrot.interagent.ResultMessage`](ref:parrot.interagent).
+Re-exported from [`parrot.interagent.ResultMessage`](API-Reference-parrot.interagent).
 
 ## Alias `ServedLedgerEntry`
 
-Re-exported from [`parrot.interagent.ServedLedgerEntry`](ref:parrot.interagent).
+Re-exported from [`parrot.interagent.ServedLedgerEntry`](API-Reference-parrot.interagent).
 
 ## Function `render_entry`
 

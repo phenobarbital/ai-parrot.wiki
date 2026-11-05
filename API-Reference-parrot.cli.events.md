@@ -1,6 +1,6 @@
 # parrot.cli.events
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/cli/events.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/cli/events.py)
 
 Presentation-neutral turn lifecycle events for the Parrot agent CLI (FEAT-573 M4).
 
@@ -22,11 +22,11 @@ Fields:
 
 ## Alias `CommandContext`
 
-Re-exported from [`parrot.cli.commands.CommandContext`](ref:parrot.cli.commands).
+Re-exported from [`parrot.cli.commands.CommandContext`](API-Reference-parrot.cli.commands).
 
 ## Alias `ConversationTurn`
 
-Re-exported from [`parrot.cli.commands.ConversationTurn`](ref:parrot.cli.commands).
+Re-exported from [`parrot.cli.commands.ConversationTurn`](API-Reference-parrot.cli.commands).
 
 ## Attribute `PostTurnHook`
 

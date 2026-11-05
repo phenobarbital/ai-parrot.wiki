@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.snippets.conformance
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/snippets/conformance.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/snippets/conformance.py)
 
 Tier conformance + equivalence gate for snippet bundles (FEAT-459 / M15).
 
@@ -19,7 +19,7 @@ run the SAME checks as git PRs (spec's explicit cross-source requirement).
 
 ## Alias `CapabilityTier`
 
-Re-exported from [`parrot_formdesigner.core.snippets.CapabilityTier`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.CapabilityTier`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Class `ConformanceResult`
 
@@ -59,7 +59,7 @@ Fields:
 
 ## Alias `SnippetBundle`
 
-Re-exported from [`parrot_formdesigner.core.snippets.SnippetBundle`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.SnippetBundle`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Function `check_equivalence`
 

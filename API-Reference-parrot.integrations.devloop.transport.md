@@ -1,6 +1,6 @@
 # parrot.integrations.devloop.transport
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/devloop/transport.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/devloop/transport.py)
 
 Transport protocol the dispatch service renders through (spec §3 Module 8).
 
@@ -118,7 +118,7 @@ Post the terminal summary.
 
 ## Alias `GateView`
 
-Re-exported from [`parrot.integrations.devloop.models.GateView`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.GateView`](API-Reference-parrot.integrations.devloop.models).
 
 ## Class `NullTransport`
 
@@ -219,16 +219,16 @@ Returns: `str`
 
 ## Alias `RequestType`
 
-Re-exported from [`parrot.integrations.devloop.models.RequestType`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.RequestType`](API-Reference-parrot.integrations.devloop.models).
 
 ## Alias `Requester`
 
-Re-exported from [`parrot.integrations.devloop.models.Requester`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.Requester`](API-Reference-parrot.integrations.devloop.models).
 
 ## Alias `RunEvent`
 
-Re-exported from [`parrot.integrations.devloop.models.RunEvent`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.RunEvent`](API-Reference-parrot.integrations.devloop.models).
 
 ## Alias `RunRecord`
 
-Re-exported from [`parrot.integrations.devloop.models.RunRecord`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.RunRecord`](API-Reference-parrot.integrations.devloop.models).

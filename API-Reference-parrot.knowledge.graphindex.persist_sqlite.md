@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.persist_sqlite
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/graphindex/persist_sqlite.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/graphindex/persist_sqlite.py)
 
 SQLite persistence backend for GraphIndex (FEAT-240).
 
@@ -16,15 +16,15 @@ Public API mirrors ``ArangoPersistence``:
 
 ## Alias `AssertionMeta`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.AssertionMeta`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.AssertionMeta`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `CommitReceipt`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.CommitReceipt`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.CommitReceipt`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `GraphUpdate`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.GraphUpdate`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.GraphUpdate`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Class `SQLitePersistence`
 
@@ -202,18 +202,18 @@ Returns: `dict[str, Any]` — ``{"status": "reverted", ...}`` on success or ``{"
 
 ## Alias `TenantContext`
 
-Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `UniversalEdge`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.UniversalEdge`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.UniversalEdge`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `UniversalNode`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `edge_key`
 
-Re-exported from [`parrot.knowledge.graphindex.protocols.edge_key`](ref:parrot.knowledge.graphindex.protocols).
+Re-exported from [`parrot.knowledge.graphindex.protocols.edge_key`](API-Reference-parrot.knowledge.graphindex.protocols).
 
 ## Attribute `logger`

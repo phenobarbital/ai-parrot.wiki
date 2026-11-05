@@ -1,32 +1,32 @@
 # parrot.outputs.cards.markdown
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/outputs/cards/markdown.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/outputs/cards/markdown.py)
 
 Markdown text → list[CardSection] parser.
 
 ## Alias `CardSection`
 
-Re-exported from [`parrot.outputs.cards.sections.CardSection`](ref:parrot.outputs.cards.sections).
+Re-exported from [`parrot.outputs.cards.sections.CardSection`](API-Reference-parrot.outputs.cards.sections).
 
 ## Alias `CodeSection`
 
-Re-exported from [`parrot.outputs.cards.sections.CodeSection`](ref:parrot.outputs.cards.sections).
+Re-exported from [`parrot.outputs.cards.sections.CodeSection`](API-Reference-parrot.outputs.cards.sections).
 
 ## Alias `ImageEntry`
 
-Re-exported from [`parrot.outputs.cards.sections.ImageEntry`](ref:parrot.outputs.cards.sections).
+Re-exported from [`parrot.outputs.cards.sections.ImageEntry`](API-Reference-parrot.outputs.cards.sections).
 
 ## Alias `ImageSection`
 
-Re-exported from [`parrot.outputs.cards.sections.ImageSection`](ref:parrot.outputs.cards.sections).
+Re-exported from [`parrot.outputs.cards.sections.ImageSection`](API-Reference-parrot.outputs.cards.sections).
 
 ## Alias `TableSection`
 
-Re-exported from [`parrot.outputs.cards.sections.TableSection`](ref:parrot.outputs.cards.sections).
+Re-exported from [`parrot.outputs.cards.sections.TableSection`](API-Reference-parrot.outputs.cards.sections).
 
 ## Alias `TextSection`
 
-Re-exported from [`parrot.outputs.cards.sections.TextSection`](ref:parrot.outputs.cards.sections).
+Re-exported from [`parrot.outputs.cards.sections.TextSection`](API-Reference-parrot.outputs.cards.sections).
 
 ## Function `markdown_to_sections`
 

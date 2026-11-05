@@ -1,6 +1,6 @@
 # parrot.handlers.avatar_fullmode
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/avatar_fullmode.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/avatar_fullmode.py)
 
 FULL Mode avatar endpoint — start/stop sessions and list avatars/voices (FEAT-248).
 
@@ -92,7 +92,7 @@ Returns: `web.Response`
 
 ## Alias `avatar_upstream_error_response`
 
-Re-exported from [`parrot.handlers.avatar.avatar_upstream_error_response`](ref:parrot.handlers.avatar).
+Re-exported from [`parrot.handlers.avatar.avatar_upstream_error_response`](API-Reference-parrot.handlers.avatar).
 
 ## Function `close_all_fullmode_sessions`
 

@@ -1,28 +1,28 @@
 # parrot.integrations.knowledge_upload.targets.wiki
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/knowledge_upload/targets/wiki.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/knowledge_upload/targets/wiki.py)
 
 LLM-wiki ingest target (``/ingest_wiki``) — FEAT-402 triage, admit-only.
 
 ## Alias `IngestTarget`
 
-Re-exported from [`parrot.integrations.knowledge_upload.targets.base.IngestTarget`](ref:parrot.integrations.knowledge_upload.targets.base).
+Re-exported from [`parrot.integrations.knowledge_upload.targets.base.IngestTarget`](API-Reference-parrot.integrations.knowledge_upload.targets.base).
 
 ## Alias `UploadOutcome`
 
-Re-exported from [`parrot.integrations.knowledge_upload.models.UploadOutcome`](ref:parrot.integrations.knowledge_upload.models).
+Re-exported from [`parrot.integrations.knowledge_upload.models.UploadOutcome`](API-Reference-parrot.integrations.knowledge_upload.models).
 
 ## Alias `UploadRequest`
 
-Re-exported from [`parrot.integrations.knowledge_upload.models.UploadRequest`](ref:parrot.integrations.knowledge_upload.models).
+Re-exported from [`parrot.integrations.knowledge_upload.models.UploadRequest`](API-Reference-parrot.integrations.knowledge_upload.models).
 
 ## Alias `UploadStatus`
 
-Re-exported from [`parrot.integrations.knowledge_upload.models.UploadStatus`](ref:parrot.integrations.knowledge_upload.models).
+Re-exported from [`parrot.integrations.knowledge_upload.models.UploadStatus`](API-Reference-parrot.integrations.knowledge_upload.models).
 
 ## Alias `UploadTargetKind`
 
-Re-exported from [`parrot.integrations.knowledge_upload.models.UploadTargetKind`](ref:parrot.integrations.knowledge_upload.models).
+Re-exported from [`parrot.integrations.knowledge_upload.models.UploadTargetKind`](API-Reference-parrot.integrations.knowledge_upload.models).
 
 ## Class `WikiTarget`
 
@@ -63,4 +63,4 @@ Returns: `UploadOutcome`
 
 ## Alias `WikiTargetConfig`
 
-Re-exported from [`parrot.integrations.knowledge_upload.models.WikiTargetConfig`](ref:parrot.integrations.knowledge_upload.models).
+Re-exported from [`parrot.integrations.knowledge_upload.models.WikiTargetConfig`](API-Reference-parrot.integrations.knowledge_upload.models).

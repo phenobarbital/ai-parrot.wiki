@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.schema.ids
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/schema/ids.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/schema/ids.py)
 
 Kind-first id grammar for the schema plane (FEAT-600 M1).
 
@@ -10,7 +10,7 @@ Type: `tuple[str, ...]`
 
 ## Alias `SchemaSourceConfig`
 
-Re-exported from [`parrot.knowledge.wiki.schema.models.SchemaSourceConfig`](ref:parrot.knowledge.wiki.schema.models).
+Re-exported from [`parrot.knowledge.wiki.schema.models.SchemaSourceConfig`](API-Reference-parrot.knowledge.wiki.schema.models).
 
 ## Function `normalize_ref`
 

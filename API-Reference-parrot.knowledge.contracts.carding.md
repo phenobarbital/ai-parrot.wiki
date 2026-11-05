@@ -1,6 +1,6 @@
 # parrot.knowledge.contracts.carding
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/contracts/carding.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/contracts/carding.py)
 
 Bounded, evidenced contract carding (FEAT-539 M3).
 
@@ -247,7 +247,7 @@ Returns: `str` — The prompt string; document text is fenced as untrusted data.
 
 ## Alias `load_bodies`
 
-Re-exported from [`parrot.knowledge.common.validation.load_bodies`](ref:parrot.knowledge.common.validation).
+Re-exported from [`parrot.knowledge.common.validation.load_bodies`](API-Reference-parrot.knowledge.common.validation).
 
 ## Function `normalize_party_name`
 
@@ -356,11 +356,11 @@ Raises:
 
 ## Alias `slugify`
 
-Re-exported from [`parrot.knowledge.bookstore.carding.slugify`](ref:parrot.knowledge.bookstore.carding).
+Re-exported from [`parrot.knowledge.bookstore.carding.slugify`](API-Reference-parrot.knowledge.bookstore.carding).
 
 ## Alias `unique_slug`
 
-Re-exported from [`parrot.knowledge.bookstore.carding.unique_slug`](ref:parrot.knowledge.bookstore.carding).
+Re-exported from [`parrot.knowledge.bookstore.carding.unique_slug`](API-Reference-parrot.knowledge.bookstore.carding).
 
 ## Function `validate_header_evidence`
 

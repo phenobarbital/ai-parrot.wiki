@@ -1,6 +1,6 @@
 # parrot.handlers.models.recipes
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/models/recipes.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/models/recipes.py)
 
 PgRecipeStore — relational AbstractRecipeStore beside PgUISurfaceStore (FEAT-528).
 
@@ -16,11 +16,11 @@ so ``list()`` never has to deserialise the full ``recipe`` JSONB payload.
 
 ## Alias `AbstractRecipeStore`
 
-Re-exported from [`parrot.outputs.a2ui.recipes.store.AbstractRecipeStore`](ref:parrot.outputs.a2ui.recipes.store).
+Re-exported from [`parrot.outputs.a2ui.recipes.store.AbstractRecipeStore`](API-Reference-parrot.outputs.a2ui.recipes.store).
 
 ## Alias `InfographicRecipe`
 
-Re-exported from [`parrot.outputs.a2ui.recipes.models.InfographicRecipe`](ref:parrot.outputs.a2ui.recipes.models).
+Re-exported from [`parrot.outputs.a2ui.recipes.models.InfographicRecipe`](API-Reference-parrot.outputs.a2ui.recipes.models).
 
 ## Class `PgRecipeStore`
 
@@ -98,10 +98,10 @@ Raises:
 
 ## Alias `RecipeNotFoundError`
 
-Re-exported from [`parrot.outputs.a2ui.recipes.store.RecipeNotFoundError`](ref:parrot.outputs.a2ui.recipes.store).
+Re-exported from [`parrot.outputs.a2ui.recipes.store.RecipeNotFoundError`](API-Reference-parrot.outputs.a2ui.recipes.store).
 
 ## Alias `default_dsn`
 
-Re-exported from [`parrot.conf.default_dsn`](ref:parrot.conf).
+Re-exported from [`parrot.conf.default_dsn`](API-Reference-parrot.conf).
 
 ## Attribute `logger`

@@ -1,10 +1,10 @@
 # parrot_tools.interfaces.workday.parsers.organization_parsers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/parsers/organization_parsers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/parsers/organization_parsers.py)
 
 ## Alias `Organization`
 
-Re-exported from [`parrot_tools.interfaces.workday.models.organizations.Organization`](ref:parrot_tools.interfaces.workday.models.organizations).
+Re-exported from [`parrot_tools.interfaces.workday.models.organizations.Organization`](API-Reference-parrot_tools.interfaces.workday.models.organizations).
 
 ## Attribute `logger`
 
@@ -40,4 +40,4 @@ Returns: `List[Organization]`
 
 ## Alias `safe_serialize`
 
-Re-exported from [`parrot_tools.interfaces.workday.utils.safe_serialize`](ref:parrot_tools.interfaces.workday.utils).
+Re-exported from [`parrot_tools.interfaces.workday.utils.safe_serialize`](API-Reference-parrot_tools.interfaces.workday.utils).

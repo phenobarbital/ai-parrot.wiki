@@ -1,6 +1,6 @@
 # parrot_tools.security.compliance_report_toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/security/compliance_report_toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/security/compliance_report_toolkit.py)
 
 Compliance Report Toolkit — Multi-scanner orchestration and reporting.
 
@@ -12,31 +12,31 @@ All public async methods automatically become agent tools.
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot_tools.toolkit.AbstractToolkit`](ref:parrot_tools.toolkit).
+Re-exported from `parrot_tools.toolkit.AbstractToolkit`.
 
 ## Alias `CheckovConfig`
 
-Re-exported from [`parrot_tools.security.checkov.config.CheckovConfig`](ref:parrot_tools.security.checkov.config).
+Re-exported from [`parrot_tools.security.checkov.config.CheckovConfig`](API-Reference-parrot_tools.security.checkov.config).
 
 ## Alias `CheckovExecutor`
 
-Re-exported from [`parrot_tools.security.checkov.executor.CheckovExecutor`](ref:parrot_tools.security.checkov.executor).
+Re-exported from [`parrot_tools.security.checkov.executor.CheckovExecutor`](API-Reference-parrot_tools.security.checkov.executor).
 
 ## Alias `CheckovParser`
 
-Re-exported from [`parrot_tools.security.checkov.parser.CheckovParser`](ref:parrot_tools.security.checkov.parser).
+Re-exported from [`parrot_tools.security.checkov.parser.CheckovParser`](API-Reference-parrot_tools.security.checkov.parser).
 
 ## Alias `ComparisonDelta`
 
-Re-exported from [`parrot_tools.security.models.ComparisonDelta`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.ComparisonDelta`](API-Reference-parrot_tools.security.models).
 
 ## Alias `ComplianceFramework`
 
-Re-exported from [`parrot_tools.security.models.ComplianceFramework`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.ComplianceFramework`](API-Reference-parrot_tools.security.models).
 
 ## Alias `ComplianceMapper`
 
-Re-exported from [`parrot_tools.security.reports.compliance_mapper.ComplianceMapper`](ref:parrot_tools.security.reports.compliance_mapper).
+Re-exported from [`parrot_tools.security.reports.compliance_mapper.ComplianceMapper`](API-Reference-parrot_tools.security.reports.compliance_mapper).
 
 ## Class `ComplianceReportToolkit`
 
@@ -237,66 +237,66 @@ Returns: `str` — Path to the exported file.
 
 ## Alias `ConsolidatedReport`
 
-Re-exported from [`parrot_tools.security.models.ConsolidatedReport`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.ConsolidatedReport`](API-Reference-parrot_tools.security.models).
 
 ## Alias `ProwlerConfig`
 
-Re-exported from [`parrot_tools.security.prowler.config.ProwlerConfig`](ref:parrot_tools.security.prowler.config).
+Re-exported from [`parrot_tools.security.prowler.config.ProwlerConfig`](API-Reference-parrot_tools.security.prowler.config).
 
 ## Alias `ProwlerExecutor`
 
-Re-exported from [`parrot_tools.security.prowler.executor.ProwlerExecutor`](ref:parrot_tools.security.prowler.executor).
+Re-exported from [`parrot_tools.security.prowler.executor.ProwlerExecutor`](API-Reference-parrot_tools.security.prowler.executor).
 
 ## Alias `ProwlerParser`
 
-Re-exported from [`parrot_tools.security.prowler.parser.ProwlerParser`](ref:parrot_tools.security.prowler.parser).
+Re-exported from [`parrot_tools.security.prowler.parser.ProwlerParser`](API-Reference-parrot_tools.security.prowler.parser).
 
 ## Alias `ReportGenerator`
 
-Re-exported from [`parrot_tools.security.reports.generator.ReportGenerator`](ref:parrot_tools.security.reports.generator).
+Re-exported from [`parrot_tools.security.reports.generator.ReportGenerator`](API-Reference-parrot_tools.security.reports.generator).
 
 ## Alias `ReportPersistenceMixin`
 
-Re-exported from [`parrot_tools.security.persistence.ReportPersistenceMixin`](ref:parrot_tools.security.persistence).
+Re-exported from [`parrot_tools.security.persistence.ReportPersistenceMixin`](API-Reference-parrot_tools.security.persistence).
 
 ## Attribute `SEVERITY_PRIORITY`
 
 ## Alias `ScanResult`
 
-Re-exported from [`parrot_tools.security.models.ScanResult`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.ScanResult`](API-Reference-parrot_tools.security.models).
 
 ## Alias `ScoutSuiteConfig`
 
-Re-exported from [`parrot_tools.security.scoutsuite.config.ScoutSuiteConfig`](ref:parrot_tools.security.scoutsuite.config).
+Re-exported from [`parrot_tools.security.scoutsuite.config.ScoutSuiteConfig`](API-Reference-parrot_tools.security.scoutsuite.config).
 
 ## Alias `ScoutSuiteExecutor`
 
-Re-exported from [`parrot_tools.security.scoutsuite.executor.ScoutSuiteExecutor`](ref:parrot_tools.security.scoutsuite.executor).
+Re-exported from [`parrot_tools.security.scoutsuite.executor.ScoutSuiteExecutor`](API-Reference-parrot_tools.security.scoutsuite.executor).
 
 ## Alias `ScoutSuiteParser`
 
-Re-exported from [`parrot_tools.security.scoutsuite.parser.ScoutSuiteParser`](ref:parrot_tools.security.scoutsuite.parser).
+Re-exported from [`parrot_tools.security.scoutsuite.parser.ScoutSuiteParser`](API-Reference-parrot_tools.security.scoutsuite.parser).
 
 ## Alias `SecurityFinding`
 
-Re-exported from [`parrot_tools.security.models.SecurityFinding`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.SecurityFinding`](API-Reference-parrot_tools.security.models).
 
 ## Alias `SeverityLevel`
 
-Re-exported from [`parrot_tools.security.models.SeverityLevel`](ref:parrot_tools.security.models).
+Re-exported from [`parrot_tools.security.models.SeverityLevel`](API-Reference-parrot_tools.security.models).
 
 ## Alias `TrivyConfig`
 
-Re-exported from [`parrot_tools.security.trivy.config.TrivyConfig`](ref:parrot_tools.security.trivy.config).
+Re-exported from [`parrot_tools.security.trivy.config.TrivyConfig`](API-Reference-parrot_tools.security.trivy.config).
 
 ## Alias `TrivyExecutor`
 
-Re-exported from [`parrot_tools.security.trivy.executor.TrivyExecutor`](ref:parrot_tools.security.trivy.executor).
+Re-exported from [`parrot_tools.security.trivy.executor.TrivyExecutor`](API-Reference-parrot_tools.security.trivy.executor).
 
 ## Alias `TrivyParser`
 
-Re-exported from [`parrot_tools.security.trivy.parser.TrivyParser`](ref:parrot_tools.security.trivy.parser).
+Re-exported from [`parrot_tools.security.trivy.parser.TrivyParser`](API-Reference-parrot_tools.security.trivy.parser).
 
 ## Alias `pop_persistence_kwargs`
 
-Re-exported from [`parrot_tools.security.persistence.pop_persistence_kwargs`](ref:parrot_tools.security.persistence).
+Re-exported from [`parrot_tools.security.persistence.pop_persistence_kwargs`](API-Reference-parrot_tools.security.persistence).

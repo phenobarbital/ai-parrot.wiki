@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.operator_commands
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/operator_commands.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/telegram/operator_commands.py)
 
 Operator-only Telegram commands for the autonomous harness (FEAT-210).
 
@@ -24,15 +24,15 @@ features have not been merged or installed.
 
 ## Alias `ConversationMemory`
 
-Re-exported from [`parrot.memory.abstract.ConversationMemory`](ref:parrot.memory.abstract).
+Re-exported from [`parrot.memory.abstract.ConversationMemory`](API-Reference-parrot.memory.abstract).
 
 ## Alias `HeartbeatManager`
 
-Re-exported from [`parrot.autonomous.heartbeat.HeartbeatManager`](ref:parrot.autonomous.heartbeat).
+Re-exported from [`parrot.autonomous.heartbeat.HeartbeatManager`](API-Reference-parrot.autonomous.heartbeat).
 
 ## Alias `HeartbeatState`
 
-Re-exported from [`parrot.autonomous.heartbeat.HeartbeatState`](ref:parrot.autonomous.heartbeat).
+Re-exported from [`parrot.autonomous.heartbeat.HeartbeatState`](API-Reference-parrot.autonomous.heartbeat).
 
 ## Class `OperatorCommandsMixin`
 

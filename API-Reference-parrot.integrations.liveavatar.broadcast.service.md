@@ -1,6 +1,6 @@
 # parrot.integrations.liveavatar.broadcast.service
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/broadcast/service.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/broadcast/service.py)
 
 Broadcast facade and owner reconciliation watchdog (FEAT-537 — Module 4/5).
 

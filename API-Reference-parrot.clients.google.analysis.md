@@ -1,22 +1,22 @@
 # parrot.clients.google.analysis
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-google/src/parrot/clients/google/analysis.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-google/src/parrot/clients/google/analysis.py)
 
 ## Alias `AIMessage`
 
-Re-exported from [`parrot.models.AIMessage`](ref:parrot.models).
+Re-exported from [`parrot.models.AIMessage`](API-Reference-parrot.models).
 
 ## Alias `AIMessageFactory`
 
-Re-exported from [`parrot.models.AIMessageFactory`](ref:parrot.models).
+Re-exported from [`parrot.models.AIMessageFactory`](API-Reference-parrot.models).
 
 ## Alias `CompletionUsage`
 
-Re-exported from [`parrot.models.CompletionUsage`](ref:parrot.models).
+Re-exported from [`parrot.models.CompletionUsage`](API-Reference-parrot.models).
 
 ## Alias `DetectionBox`
 
-Re-exported from [`parrot.models.detections.DetectionBox`](ref:parrot.models.detections).
+Re-exported from [`parrot.models.detections.DetectionBox`](API-Reference-parrot.models.detections).
 
 ## Class `GoogleAnalysis`
 
@@ -252,36 +252,36 @@ Returns: `List[Dict[str, Any]]`
 
 ## Alias `GoogleModel`
 
-Re-exported from [`parrot.clients.google.models.GoogleModel`](ref:parrot.clients.google.models).
+Re-exported from [`parrot.clients.google.models.GoogleModel`](API-Reference-parrot.clients.google.models).
 
 ## Alias `HistoryMessage`
 
-Re-exported from [`parrot.memory.render.HistoryMessage`](ref:parrot.memory.render).
+Re-exported from [`parrot.memory.render.HistoryMessage`](API-Reference-parrot.memory.render).
 
 ## Alias `IdentificationResponse`
 
-Re-exported from [`parrot.models.detections.IdentificationResponse`](ref:parrot.models.detections).
+Re-exported from [`parrot.models.detections.IdentificationResponse`](API-Reference-parrot.models.detections).
 
 ## Alias `IdentifiedProduct`
 
-Re-exported from [`parrot.models.detections.IdentifiedProduct`](ref:parrot.models.detections).
+Re-exported from [`parrot.models.detections.IdentifiedProduct`](API-Reference-parrot.models.detections).
 
 ## Alias `InvokeError`
 
-Re-exported from [`parrot.exceptions.InvokeError`](ref:parrot.exceptions).
+Re-exported from [`parrot.exceptions.InvokeError`](API-Reference-parrot.exceptions).
 
 ## Alias `ProductReview`
 
-Re-exported from [`parrot.models.outputs.ProductReview`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.ProductReview`](API-Reference-parrot.models.outputs).
 
 ## Alias `SentimentAnalysis`
 
-Re-exported from [`parrot.models.outputs.SentimentAnalysis`](ref:parrot.models.outputs).
+Re-exported from [`parrot.models.outputs.SentimentAnalysis`](API-Reference-parrot.models.outputs).
 
 ## Alias `ShelfRegion`
 
-Re-exported from [`parrot.models.detections.ShelfRegion`](ref:parrot.models.detections).
+Re-exported from [`parrot.models.detections.ShelfRegion`](API-Reference-parrot.models.detections).
 
 ## Alias `StructuredOutputConfig`
 
-Re-exported from [`parrot.models.StructuredOutputConfig`](ref:parrot.models).
+Re-exported from [`parrot.models.StructuredOutputConfig`](API-Reference-parrot.models).

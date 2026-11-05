@@ -1,36 +1,36 @@
 # parrot_pipelines.planogram.stages.compare
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/stages/compare.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/stages/compare.py)
 
 Shared deterministic comparison stage for planogram observations.
 
 ## Alias `ComparisonResult`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.ComparisonResult`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.ComparisonResult`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `CycleContext`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.CycleContext`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.CycleContext`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `FixtureMembership`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.FixtureMembership`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.FixtureMembership`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `Identification`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.Identification`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.Identification`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `IdentificationResult`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.IdentificationResult`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.IdentificationResult`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `ImageRegistration`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.registration.ImageRegistration`](ref:parrot_pipelines.planogram.comparison.registration).
+Re-exported from [`parrot_pipelines.planogram.comparison.registration.ImageRegistration`](API-Reference-parrot_pipelines.planogram.comparison.registration).
 
 ## Alias `PerceptionResult`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.PerceptionResult`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.PerceptionResult`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Attribute `REFERENCE_EVIDENCE_PREFIX`
 
@@ -38,21 +38,21 @@ Re-exported from [`parrot_pipelines.planogram.contracts.PerceptionResult`](ref:p
 
 ## Alias `Shape`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.Shape`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.Shape`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `Slot`
 
-Re-exported from [`parrot_pipelines.planogram.contracts.Slot`](ref:parrot_pipelines.planogram.contracts).
+Re-exported from [`parrot_pipelines.planogram.contracts.Slot`](API-Reference-parrot_pipelines.planogram.contracts).
 
 ## Alias `SlotsDefinition`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.definition.SlotsDefinition`](ref:parrot_pipelines.planogram.comparison.definition).
+Re-exported from [`parrot_pipelines.planogram.comparison.definition.SlotsDefinition`](API-Reference-parrot_pipelines.planogram.comparison.definition).
 
 ## Attribute `TEXT_EVIDENCE_PREFIX`
 
 ## Alias `build_slot_presence`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.presence.build_slot_presence`](ref:parrot_pipelines.planogram.comparison.presence).
+Re-exported from [`parrot_pipelines.planogram.comparison.presence.build_slot_presence`](API-Reference-parrot_pipelines.planogram.comparison.presence).
 
 ## Function `canonicalise`
 
@@ -87,33 +87,33 @@ Returns: `ComparisonResult`
 
 ## Alias `effective_reporting`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.definition.effective_reporting`](ref:parrot_pipelines.planogram.comparison.definition).
+Re-exported from [`parrot_pipelines.planogram.comparison.definition.effective_reporting`](API-Reference-parrot_pipelines.planogram.comparison.definition).
 
 ## Alias `evaluate_rules`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.rules.evaluate_rules`](ref:parrot_pipelines.planogram.comparison.rules).
+Re-exported from [`parrot_pipelines.planogram.comparison.rules.evaluate_rules`](API-Reference-parrot_pipelines.planogram.comparison.rules).
 
 ## Alias `finalize_comparison`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.projection.finalize_comparison`](ref:parrot_pipelines.planogram.comparison.projection).
+Re-exported from [`parrot_pipelines.planogram.comparison.projection.finalize_comparison`](API-Reference-parrot_pipelines.planogram.comparison.projection).
 
 ## Attribute `logger`
 
 ## Alias `merge_positions`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.scoring.merge_positions`](ref:parrot_pipelines.planogram.comparison.scoring).
+Re-exported from [`parrot_pipelines.planogram.comparison.scoring.merge_positions`](API-Reference-parrot_pipelines.planogram.comparison.scoring).
 
 ## Alias `names_product`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.identity.names_product`](ref:parrot_pipelines.planogram.comparison.identity).
+Re-exported from [`parrot_pipelines.planogram.comparison.identity.names_product`](API-Reference-parrot_pipelines.planogram.comparison.identity).
 
 ## Alias `project_compliance`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.projection.project_compliance`](ref:parrot_pipelines.planogram.comparison.projection).
+Re-exported from [`parrot_pipelines.planogram.comparison.projection.project_compliance`](API-Reference-parrot_pipelines.planogram.comparison.projection).
 
 ## Alias `register_image`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.registration.register_image`](ref:parrot_pipelines.planogram.comparison.registration).
+Re-exported from [`parrot_pipelines.planogram.comparison.registration.register_image`](API-Reference-parrot_pipelines.planogram.comparison.registration).
 
 ## Function `registrable_slots`
 
@@ -132,12 +132,12 @@ Returns: `List[Slot]`
 
 ## Alias `resolve_identity`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.identity.resolve_identity`](ref:parrot_pipelines.planogram.comparison.identity).
+Re-exported from [`parrot_pipelines.planogram.comparison.identity.resolve_identity`](API-Reference-parrot_pipelines.planogram.comparison.identity).
 
 ## Alias `score_shelves`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.scoring.score_shelves`](ref:parrot_pipelines.planogram.comparison.scoring).
+Re-exported from [`parrot_pipelines.planogram.comparison.scoring.score_shelves`](API-Reference-parrot_pipelines.planogram.comparison.scoring).
 
 ## Alias `summarize`
 
-Re-exported from [`parrot_pipelines.planogram.comparison.scoring.summarize`](ref:parrot_pipelines.planogram.comparison.scoring).
+Re-exported from [`parrot_pipelines.planogram.comparison.scoring.summarize`](API-Reference-parrot_pipelines.planogram.comparison.scoring).

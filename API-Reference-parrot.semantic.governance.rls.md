@@ -1,20 +1,20 @@
 # parrot.semantic.governance.rls
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-semantic/src/parrot/semantic/governance/rls.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-semantic/src/parrot/semantic/governance/rls.py)
 
 RLS push-down: filtered base scans below aggregation, typed literals, fail closed.
 
 ## Alias `PermissionContext`
 
-Re-exported from [`parrot.auth.PermissionContext`](ref:parrot.auth).
+Re-exported from [`parrot.auth.PermissionContext`](API-Reference-parrot.auth).
 
 ## Alias `PhysicalSchema`
 
-Re-exported from [`parrot.semantic.loader.PhysicalSchema`](ref:parrot.semantic.loader).
+Re-exported from [`parrot.semantic.loader.PhysicalSchema`](API-Reference-parrot.semantic.loader).
 
 ## Alias `RlsPredicate`
 
-Re-exported from [`parrot.auth.RlsPredicate`](ref:parrot.auth).
+Re-exported from [`parrot.auth.RlsPredicate`](API-Reference-parrot.auth).
 
 ## Class `RlsPushdown`
 
@@ -45,8 +45,8 @@ fails, or a source cannot be rewritten deterministically.
 
 ## Alias `RlsRegistry`
 
-Re-exported from [`parrot.auth.RlsRegistry`](ref:parrot.auth).
+Re-exported from [`parrot.auth.RlsRegistry`](API-Reference-parrot.auth).
 
 ## Alias `SemanticAccessError`
 
-Re-exported from [`parrot.semantic.errors.SemanticAccessError`](ref:parrot.semantic.errors).
+Re-exported from [`parrot.semantic.errors.SemanticAccessError`](API-Reference-parrot.semantic.errors).

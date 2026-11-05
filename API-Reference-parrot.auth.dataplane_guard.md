@@ -1,6 +1,6 @@
 # parrot.auth.dataplane_guard
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/auth/dataplane_guard.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/dataplane_guard.py)
 
 DataPlanePolicyGuard for FEAT-228 Data-Plane Authorization.
 
@@ -34,7 +34,7 @@ Usage::
 
 ## Alias `AuthorizationRequired`
 
-Re-exported from [`parrot.auth.exceptions.AuthorizationRequired`](ref:parrot.auth.exceptions).
+Re-exported from [`parrot.auth.exceptions.AuthorizationRequired`](API-Reference-parrot.auth.exceptions).
 
 ## Class `DataPlanePolicyGuard`
 
@@ -146,20 +146,20 @@ Returns: `'list[RlsPredicate]'` — List of rendered :class:`~parrot.auth.rls_re
 
 ## Alias `PermissionContext`
 
-Re-exported from [`parrot.auth.permission.PermissionContext`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.PermissionContext`](API-Reference-parrot.auth.permission).
 
 ## Alias `PhysicalResources`
 
-Re-exported from [`parrot.tools.dataset_manager.sources.resolver.PhysicalResources`](ref:parrot.tools.dataset_manager.sources.resolver).
+Re-exported from [`parrot.tools.dataset_manager.sources.resolver.PhysicalResources`](API-Reference-parrot.tools.dataset_manager.sources.resolver).
 
 ## Alias `RlsPredicate`
 
-Re-exported from [`parrot.auth.rls_registry.RlsPredicate`](ref:parrot.auth.rls_registry).
+Re-exported from [`parrot.auth.rls_registry.RlsPredicate`](API-Reference-parrot.auth.rls_registry).
 
 ## Alias `RlsRegistry`
 
-Re-exported from [`parrot.auth.rls_registry.RlsRegistry`](ref:parrot.auth.rls_registry).
+Re-exported from [`parrot.auth.rls_registry.RlsRegistry`](API-Reference-parrot.auth.rls_registry).
 
 ## Alias `to_eval_context`
 
-Re-exported from [`parrot.auth.permission.to_eval_context`](ref:parrot.auth.permission).
+Re-exported from [`parrot.auth.permission.to_eval_context`](API-Reference-parrot.auth.permission).

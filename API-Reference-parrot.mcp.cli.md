@@ -1,22 +1,22 @@
 # parrot.mcp.cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/mcp/cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/mcp/cli.py)
 
 ## Alias `MCPServer`
 
-Re-exported from [`parrot.mcp.server.MCPServer`](ref:parrot.mcp.server).
+Re-exported from [`parrot.mcp.server.MCPServer`](API-Reference-parrot.mcp.server).
 
 ## Alias `MCPServerConfig`
 
-Re-exported from [`parrot.mcp.server.MCPServerConfig`](ref:parrot.mcp.server).
+Re-exported from [`parrot.mcp.server.MCPServerConfig`](API-Reference-parrot.mcp.server).
 
 ## Alias `ParrotMCPServer`
 
-Re-exported from [`parrot.mcp.parrot_server.ParrotMCPServer`](ref:parrot.mcp.parrot_server).
+Re-exported from [`parrot.mcp.parrot_server.ParrotMCPServer`](API-Reference-parrot.mcp.parrot_server).
 
 ## Alias `TransportConfig`
 
-Re-exported from [`parrot.mcp.parrot_server.TransportConfig`](ref:parrot.mcp.parrot_server).
+Re-exported from [`parrot.mcp.parrot_server.TransportConfig`](API-Reference-parrot.mcp.parrot_server).
 
 ## Function `mcp`
 

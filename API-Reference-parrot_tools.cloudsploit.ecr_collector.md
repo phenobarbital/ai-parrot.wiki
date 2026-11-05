@@ -1,6 +1,6 @@
 # parrot_tools.cloudsploit.ecr_collector
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/cloudsploit/ecr_collector.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/cloudsploit/ecr_collector.py)
 
 ECR image-scan collector for CloudSploit toolkit (FEAT-165).
 
@@ -9,23 +9,23 @@ with bounded concurrency via ``asyncio.Semaphore``.
 
 ## Alias `ECRToolkit`
 
-Re-exported from [`parrot_tools.aws.ecr.ECRToolkit`](ref:parrot_tools.aws.ecr).
+Re-exported from [`parrot_tools.aws.ecr.ECRToolkit`](API-Reference-parrot_tools.aws.ecr).
 
 ## Alias `EcrCollectionPlan`
 
-Re-exported from [`parrot_tools.cloudsploit.models.EcrCollectionPlan`](ref:parrot_tools.cloudsploit.models).
+Re-exported from [`parrot_tools.cloudsploit.models.EcrCollectionPlan`](API-Reference-parrot_tools.cloudsploit.models).
 
 ## Alias `EcrCollectionResult`
 
-Re-exported from [`parrot_tools.cloudsploit.models.EcrCollectionResult`](ref:parrot_tools.cloudsploit.models).
+Re-exported from [`parrot_tools.cloudsploit.models.EcrCollectionResult`](API-Reference-parrot_tools.cloudsploit.models).
 
 ## Alias `EcrRepoFindings`
 
-Re-exported from [`parrot_tools.cloudsploit.models.EcrRepoFindings`](ref:parrot_tools.cloudsploit.models).
+Re-exported from [`parrot_tools.cloudsploit.models.EcrRepoFindings`](API-Reference-parrot_tools.cloudsploit.models).
 
 ## Alias `EcrRepoPlan`
 
-Re-exported from [`parrot_tools.cloudsploit.models.EcrRepoPlan`](ref:parrot_tools.cloudsploit.models).
+Re-exported from [`parrot_tools.cloudsploit.models.EcrRepoPlan`](API-Reference-parrot_tools.cloudsploit.models).
 
 ## Class `EcrScanCollector`
 
@@ -71,8 +71,8 @@ Returns: `EcrCollectionResult` — ``EcrCollectionResult`` with per-repo finding
 
 ## Alias `EcrScanFinding`
 
-Re-exported from [`parrot_tools.cloudsploit.models.EcrScanFinding`](ref:parrot_tools.cloudsploit.models).
+Re-exported from [`parrot_tools.cloudsploit.models.EcrScanFinding`](API-Reference-parrot_tools.cloudsploit.models).
 
 ## Alias `EcrSeverity`
 
-Re-exported from [`parrot_tools.cloudsploit.models.EcrSeverity`](ref:parrot_tools.cloudsploit.models).
+Re-exported from [`parrot_tools.cloudsploit.models.EcrSeverity`](API-Reference-parrot_tools.cloudsploit.models).

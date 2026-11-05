@@ -1,6 +1,6 @@
 # parrot.knowledge.manuals.carding
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/manuals/carding.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/manuals/carding.py)
 
 Manual carding: bounded 1 + N structured extraction with verbatim evidence (FEAT-601 M5).
 
@@ -14,7 +14,7 @@ instructions.
 
 ## Alias `Applicability`
 
-Re-exported from [`parrot.knowledge.manuals.models.Applicability`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.Applicability`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Class `CardingDraft`
 
@@ -36,15 +36,15 @@ Fields:
 
 ## Alias `EquipmentRef`
 
-Re-exported from [`parrot.knowledge.manuals.models.EquipmentRef`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.EquipmentRef`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Alias `Evidence`
 
-Re-exported from [`parrot.knowledge.common.provenance.Evidence`](ref:parrot.knowledge.common.provenance).
+Re-exported from [`parrot.knowledge.common.provenance.Evidence`](API-Reference-parrot.knowledge.common.provenance).
 
 ## Alias `Extracted`
 
-Re-exported from [`parrot.knowledge.common.provenance.Extracted`](ref:parrot.knowledge.common.provenance).
+Re-exported from [`parrot.knowledge.common.provenance.Extracted`](API-Reference-parrot.knowledge.common.provenance).
 
 ## Attribute `FALLBACK_CONFIDENCE`
 
@@ -52,11 +52,11 @@ Re-exported from [`parrot.knowledge.common.provenance.Extracted`](ref:parrot.kno
 
 ## Alias `FieldProvenance`
 
-Re-exported from [`parrot.knowledge.common.provenance.FieldProvenance`](ref:parrot.knowledge.common.provenance).
+Re-exported from [`parrot.knowledge.common.provenance.FieldProvenance`](API-Reference-parrot.knowledge.common.provenance).
 
 ## Alias `FigureCandidate`
 
-Re-exported from [`parrot.knowledge.manuals.figures.FigureCandidate`](ref:parrot.knowledge.manuals.figures).
+Re-exported from [`parrot.knowledge.manuals.figures.FigureCandidate`](API-Reference-parrot.knowledge.manuals.figures).
 
 ## Attribute `HEADER_CATEGORIES`
 
@@ -66,7 +66,7 @@ Type: `dict[str, tuple[str, ...]]`
 
 ## Alias `Hazard`
 
-Re-exported from [`parrot.knowledge.manuals.models.Hazard`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.Hazard`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Attribute `IMPERATIVE_MARKERS`
 
@@ -74,7 +74,7 @@ Type: `tuple[str, ...]`
 
 ## Alias `ManualCard`
 
-Re-exported from [`parrot.knowledge.manuals.models.ManualCard`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.ManualCard`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Class `ManualHeaderDraft`
 
@@ -92,11 +92,11 @@ Fields:
 
 ## Alias `MediaLink`
 
-Re-exported from [`parrot.knowledge.manuals.models.MediaLink`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.MediaLink`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Alias `MediaRef`
 
-Re-exported from [`parrot.knowledge.manuals.models.MediaRef`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.MediaRef`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Attribute `PART_SIMILARITY_THRESHOLD`
 
@@ -106,11 +106,11 @@ Type: `tuple[str, ...]`
 
 ## Alias `PartRef`
 
-Re-exported from [`parrot.knowledge.manuals.models.PartRef`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.PartRef`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Alias `Procedure`
 
-Re-exported from [`parrot.knowledge.manuals.models.Procedure`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.Procedure`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Class `ProcedureDraft`
 
@@ -127,7 +127,7 @@ Fields:
 
 ## Alias `ProcedureKind`
 
-Re-exported from [`parrot.knowledge.manuals.models.ProcedureKind`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.ProcedureKind`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Class `ProcedureStepsDraft`
 
@@ -145,7 +145,7 @@ Fields:
 
 ## Alias `SerialRange`
 
-Re-exported from [`parrot.knowledge.manuals.models.SerialRange`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.SerialRange`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Class `SourceInfo`
 
@@ -168,7 +168,7 @@ Fields:
 
 ## Alias `Step`
 
-Re-exported from [`parrot.knowledge.manuals.models.Step`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.Step`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Class `StepDraft`
 
@@ -194,15 +194,15 @@ Fields:
 
 ## Alias `StepIdentity`
 
-Re-exported from [`parrot.knowledge.manuals.models.StepIdentity`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.StepIdentity`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Alias `TocEntry`
 
-Re-exported from [`parrot.knowledge.bookstore.models.TocEntry`](ref:parrot.knowledge.bookstore.models).
+Re-exported from [`parrot.knowledge.bookstore.models.TocEntry`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Alias `ToolRef`
 
-Re-exported from [`parrot.knowledge.manuals.models.ToolRef`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.ToolRef`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Function `assemble_card`
 
@@ -227,7 +227,7 @@ Returns: `ManualCard`
 
 ## Alias `content_hash`
 
-Re-exported from [`parrot.knowledge.manuals.models.content_hash`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.content_hash`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Function `draft_manual`
 
@@ -295,21 +295,21 @@ Returns: `int` — The number of numbered-list lines plus the number of lines wh
 
 ## Alias `load_bodies`
 
-Re-exported from [`parrot.knowledge.common.validation.load_bodies`](ref:parrot.knowledge.common.validation).
+Re-exported from [`parrot.knowledge.common.validation.load_bodies`](API-Reference-parrot.knowledge.common.validation).
 
 ## Attribute `logger`
 
 ## Alias `mint_step_id`
 
-Re-exported from [`parrot.knowledge.manuals.models.mint_step_id`](ref:parrot.knowledge.manuals.models).
+Re-exported from [`parrot.knowledge.manuals.models.mint_step_id`](API-Reference-parrot.knowledge.manuals.models).
 
 ## Alias `normalize_whitespace`
 
-Re-exported from [`parrot.knowledge.common.validation.normalize_whitespace`](ref:parrot.knowledge.common.validation).
+Re-exported from [`parrot.knowledge.common.validation.normalize_whitespace`](API-Reference-parrot.knowledge.common.validation).
 
 ## Alias `pair_figures`
 
-Re-exported from [`parrot.knowledge.manuals.figures.pair_figures`](ref:parrot.knowledge.manuals.figures).
+Re-exported from [`parrot.knowledge.manuals.figures.pair_figures`](API-Reference-parrot.knowledge.manuals.figures).
 
 ## Function `parse_serial_qualifier`
 
@@ -339,7 +339,7 @@ Returns: `str` — The prompt string; document text is fenced as untrusted data.
 
 ## Alias `quote_supported`
 
-Re-exported from [`parrot.knowledge.common.validation.quote_supported`](ref:parrot.knowledge.common.validation).
+Re-exported from [`parrot.knowledge.common.validation.quote_supported`](API-Reference-parrot.knowledge.common.validation).
 
 ## Function `select_header_nodes`
 
@@ -380,15 +380,15 @@ Returns: `list[str]` — At most ``limit`` node ids, deterministically ordered.
 
 ## Alias `slugify`
 
-Re-exported from [`parrot.knowledge.bookstore.carding.slugify`](ref:parrot.knowledge.bookstore.carding).
+Re-exported from [`parrot.knowledge.bookstore.carding.slugify`](API-Reference-parrot.knowledge.bookstore.carding).
 
 ## Alias `unique_slug`
 
-Re-exported from [`parrot.knowledge.bookstore.carding.unique_slug`](ref:parrot.knowledge.bookstore.carding).
+Re-exported from [`parrot.knowledge.bookstore.carding.unique_slug`](API-Reference-parrot.knowledge.bookstore.carding).
 
 ## Alias `validate_extracted`
 
-Re-exported from [`parrot.knowledge.common.validation.validate_extracted`](ref:parrot.knowledge.common.validation).
+Re-exported from [`parrot.knowledge.common.validation.validate_extracted`](API-Reference-parrot.knowledge.common.validation).
 
 ## Function `validate_header_evidence`
 

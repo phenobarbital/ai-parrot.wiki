@@ -1,6 +1,6 @@
 # parrot.storage.backends.postgres
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/storage/backends/postgres.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/storage/backends/postgres.py)
 
 PostgreSQL conversation backend using asyncpg via asyncdb[pg].
 
@@ -11,7 +11,7 @@ FEAT-116: dynamodb-fallback-redis — Module 5 (Postgres backend).
 
 ## Alias `ConversationBackend`
 
-Re-exported from [`parrot.storage.backends.base.ConversationBackend`](ref:parrot.storage.backends.base).
+Re-exported from [`parrot.storage.backends.base.ConversationBackend`](API-Reference-parrot.storage.backends.base).
 
 ## Class `ConversationPostgresBackend`
 

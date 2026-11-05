@@ -1,6 +1,6 @@
 # parrot_tools.computer.backend
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/computer/backend.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/computer/backend.py)
 
 AsyncComputerBackend — async Playwright wrapper for computer-use actions.
 
@@ -333,6 +333,6 @@ Returns: `bytes` — PDF bytes.
 
 ## Alias `EnvState`
 
-Re-exported from [`parrot_tools.computer.models.EnvState`](ref:parrot_tools.computer.models).
+Re-exported from [`parrot_tools.computer.models.EnvState`](API-Reference-parrot_tools.computer.models).
 
 ## Attribute `logger`

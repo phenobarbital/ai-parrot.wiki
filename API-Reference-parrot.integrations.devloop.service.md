@@ -1,16 +1,16 @@
 # parrot.integrations.devloop.service
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-integrations/src/parrot/integrations/devloop/service.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/devloop/service.py)
 
 Channel-neutral dispatch service (spec §3 Module 8, FEAT-555).
 
 ## Alias `BridgeResult`
 
-Re-exported from [`parrot.integrations.devloop.models.BridgeResult`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.BridgeResult`](API-Reference-parrot.integrations.devloop.models).
 
 ## Alias `DevLoopCommand`
 
-Re-exported from [`parrot.integrations.devloop.models.DevLoopCommand`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.DevLoopCommand`](API-Reference-parrot.integrations.devloop.models).
 
 ## Class `DevLoopDispatchService`
 
@@ -203,98 +203,98 @@ Returns: `Optional[GateView]`
 
 ## Alias `DevLoopError`
 
-Re-exported from [`parrot.integrations.devloop.models.DevLoopError`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.DevLoopError`](API-Reference-parrot.integrations.devloop.models).
 
 ## Alias `DevLoopIntegrationConfig`
 
-Re-exported from [`parrot.integrations.devloop.models.DevLoopIntegrationConfig`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.DevLoopIntegrationConfig`](API-Reference-parrot.integrations.devloop.models).
 
 ## Alias `DevLoopTransport`
 
-Re-exported from [`parrot.integrations.devloop.transport.DevLoopTransport`](ref:parrot.integrations.devloop.transport).
+Re-exported from [`parrot.integrations.devloop.transport.DevLoopTransport`](API-Reference-parrot.integrations.devloop.transport).
 
 ## Alias `DevRequestBrief`
 
-Re-exported from [`parrot.flows.dev_flow.models.DevRequestBrief`](ref:parrot.flows.dev_flow.models).
+Re-exported from [`parrot.flows.dev_flow.models.DevRequestBrief`](API-Reference-parrot.flows.dev_flow.models).
 
 ## Alias `GateView`
 
-Re-exported from [`parrot.integrations.devloop.models.GateView`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.GateView`](API-Reference-parrot.integrations.devloop.models).
 
 ## Alias `HeadlessRunProcess`
 
-Re-exported from [`parrot.integrations.devloop.process.HeadlessRunProcess`](ref:parrot.integrations.devloop.process).
+Re-exported from [`parrot.integrations.devloop.process.HeadlessRunProcess`](API-Reference-parrot.integrations.devloop.process).
 
 ## Attribute `IdentityResolver`
 
 ## Alias `LoopbackRestChannel`
 
-Re-exported from [`parrot.integrations.devloop.bridge.LoopbackRestChannel`](ref:parrot.integrations.devloop.bridge).
+Re-exported from [`parrot.integrations.devloop.bridge.LoopbackRestChannel`](API-Reference-parrot.integrations.devloop.bridge).
 
 ## Alias `NotRunOwnerError`
 
-Re-exported from [`parrot.integrations.devloop.models.NotRunOwnerError`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.NotRunOwnerError`](API-Reference-parrot.integrations.devloop.models).
 
 ## Alias `PendingConfirmation`
 
-Re-exported from [`parrot.integrations.devloop.models.PendingConfirmation`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.PendingConfirmation`](API-Reference-parrot.integrations.devloop.models).
 
 ## Alias `RequestType`
 
-Re-exported from [`parrot.integrations.devloop.models.RequestType`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.RequestType`](API-Reference-parrot.integrations.devloop.models).
 
 ## Alias `Requester`
 
-Re-exported from [`parrot.integrations.devloop.models.Requester`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.Requester`](API-Reference-parrot.integrations.devloop.models).
 
 ## Alias `RunCommandChannel`
 
-Re-exported from [`parrot.integrations.devloop.bridge.RunCommandChannel`](ref:parrot.integrations.devloop.bridge).
+Re-exported from [`parrot.integrations.devloop.bridge.RunCommandChannel`](API-Reference-parrot.integrations.devloop.bridge).
 
 ## Alias `RunEvent`
 
-Re-exported from [`parrot.integrations.devloop.models.RunEvent`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.RunEvent`](API-Reference-parrot.integrations.devloop.models).
 
 ## Alias `RunNotFoundError`
 
-Re-exported from [`parrot.integrations.devloop.models.RunNotFoundError`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.RunNotFoundError`](API-Reference-parrot.integrations.devloop.models).
 
 ## Alias `RunRecord`
 
-Re-exported from [`parrot.integrations.devloop.models.RunRecord`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.RunRecord`](API-Reference-parrot.integrations.devloop.models).
 
 ## Alias `RunRegistry`
 
-Re-exported from [`parrot.integrations.devloop.registry.RunRegistry`](ref:parrot.integrations.devloop.registry).
+Re-exported from [`parrot.integrations.devloop.registry.RunRegistry`](API-Reference-parrot.integrations.devloop.registry).
 
 ## Alias `RunStateTail`
 
-Re-exported from [`parrot.integrations.devloop.tail.RunStateTail`](ref:parrot.integrations.devloop.tail).
+Re-exported from [`parrot.integrations.devloop.tail.RunStateTail`](API-Reference-parrot.integrations.devloop.tail).
 
 ## Alias `SpawnError`
 
-Re-exported from [`parrot.integrations.devloop.models.SpawnError`](ref:parrot.integrations.devloop.models).
+Re-exported from [`parrot.integrations.devloop.models.SpawnError`](API-Reference-parrot.integrations.devloop.models).
 
 ## Alias `WorkBrief`
 
-Re-exported from [`parrot.flows.dev_loop.WorkBrief`](ref:parrot.flows.dev_loop).
+Re-exported from [`parrot.flows.dev_loop.WorkBrief`](API-Reference-parrot.flows.dev_loop).
 
 ## Alias `brief_summary_fields`
 
-Re-exported from [`parrot.integrations.devloop.briefs.brief_summary_fields`](ref:parrot.integrations.devloop.briefs).
+Re-exported from [`parrot.integrations.devloop.briefs.brief_summary_fields`](API-Reference-parrot.integrations.devloop.briefs).
 
 ## Alias `brief_to_file`
 
-Re-exported from [`parrot.integrations.devloop.briefs.brief_to_file`](ref:parrot.integrations.devloop.briefs).
+Re-exported from [`parrot.integrations.devloop.briefs.brief_to_file`](API-Reference-parrot.integrations.devloop.briefs).
 
 ## Alias `build_bug_brief`
 
-Re-exported from [`parrot.integrations.devloop.briefs.build_bug_brief`](ref:parrot.integrations.devloop.briefs).
+Re-exported from [`parrot.integrations.devloop.briefs.build_bug_brief`](API-Reference-parrot.integrations.devloop.briefs).
 
 ## Alias `build_feature_brief`
 
-Re-exported from [`parrot.integrations.devloop.briefs.build_feature_brief`](ref:parrot.integrations.devloop.briefs).
+Re-exported from [`parrot.integrations.devloop.briefs.build_feature_brief`](API-Reference-parrot.integrations.devloop.briefs).
 
 ## Alias `default_identities`
 
-Re-exported from [`parrot.cli.devloop.bootstrap.default_identities`](ref:parrot.cli.devloop.bootstrap).
+Re-exported from [`parrot.cli.devloop.bootstrap.default_identities`](API-Reference-parrot.cli.devloop.bootstrap).

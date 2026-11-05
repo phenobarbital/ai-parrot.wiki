@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.communities
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/graphindex/communities.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/graphindex/communities.py)
 
 Community detection for GraphIndex (FEAT-191, Leiden added FEAT-401).
 
@@ -69,11 +69,11 @@ Fields:
 
 ## Alias `SignalRelevanceConfig`
 
-Re-exported from [`parrot.knowledge.graphindex.signals.SignalRelevanceConfig`](ref:parrot.knowledge.graphindex.signals).
+Re-exported from [`parrot.knowledge.graphindex.signals.SignalRelevanceConfig`](API-Reference-parrot.knowledge.graphindex.signals).
 
 ## Alias `UniversalNode`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Function `cohesion_for_community`
 

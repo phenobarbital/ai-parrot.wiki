@@ -1,16 +1,16 @@
 # parrot.stores.kb.local
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/stores/kb/local.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/stores/kb/local.py)
 
 LocalKB: Knowledge Base from local text and markdown files with FAISS vector store.
 
 ## Alias `AbstractKnowledgeBase`
 
-Re-exported from [`parrot.stores.kb.abstract.AbstractKnowledgeBase`](ref:parrot.stores.kb.abstract).
+Re-exported from [`parrot.stores.kb.abstract.AbstractKnowledgeBase`](API-Reference-parrot.stores.kb.abstract).
 
 ## Alias `Document`
 
-Re-exported from [`parrot.stores.models.Document`](ref:parrot.stores.models).
+Re-exported from [`parrot.stores.models.Document`](API-Reference-parrot.stores.models).
 
 ## Class `LocalKB`
 
@@ -104,4 +104,4 @@ Cleanup resources.
 
 ## Alias `RequestContext`
 
-Re-exported from [`parrot.utils.helpers.RequestContext`](ref:parrot.utils.helpers).
+Re-exported from [`parrot.utils.helpers.RequestContext`](API-Reference-parrot.utils.helpers).

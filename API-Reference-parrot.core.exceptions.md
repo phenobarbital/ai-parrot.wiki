@@ -1,6 +1,6 @@
 # parrot.core.exceptions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/core/exceptions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/core/exceptions.py)
 
 Exception Definitions for Parrot Core.
 
@@ -76,4 +76,4 @@ a chat integration.
 
 ## Alias `ParrotError`
 
-Re-exported from [`parrot.exceptions.ParrotError`](ref:parrot.exceptions).
+Re-exported from [`parrot.exceptions.ParrotError`](API-Reference-parrot.exceptions).

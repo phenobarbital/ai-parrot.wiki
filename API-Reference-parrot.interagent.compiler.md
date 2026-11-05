@@ -1,24 +1,24 @@
 # parrot.interagent.compiler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/interagent/compiler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interagent/compiler.py)
 
 Compile Squawk capabilities into provider-neutral core tool definitions.
 
 ## Alias `CAP_ID_PATTERN`
 
-Re-exported from [`parrot.interagent.contract.CAP_ID_PATTERN`](ref:parrot.interagent.contract).
+Re-exported from [`parrot.interagent.contract.CAP_ID_PATTERN`](API-Reference-parrot.interagent.contract).
 
 ## Alias `MediaType`
 
-Re-exported from [`parrot.interagent.descriptors.MediaType`](ref:parrot.interagent.descriptors).
+Re-exported from [`parrot.interagent.descriptors.MediaType`](API-Reference-parrot.interagent.descriptors).
 
 ## Alias `SquawkCapability`
 
-Re-exported from [`parrot.interagent.contract.SquawkCapability`](ref:parrot.interagent.contract).
+Re-exported from [`parrot.interagent.contract.SquawkCapability`](API-Reference-parrot.interagent.contract).
 
 ## Alias `ToolDefinition`
 
-Re-exported from [`parrot.tools.manager.ToolDefinition`](ref:parrot.tools.manager).
+Re-exported from [`parrot.tools.manager.ToolDefinition`](API-Reference-parrot.tools.manager).
 
 ## Function `affordances_for`
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/pageindex/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/toolkit.py)
 
 Agent-facing toolkit for PageIndex.
 
@@ -21,35 +21,35 @@ a hierarchical index, with bodies fetched on demand by node_id.
 
 ## Alias `AbstractToolkit`
 
-Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](ref:parrot.tools.toolkit).
+Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.tools.toolkit).
 
 ## Alias `HybridPageIndexSearch`
 
-Re-exported from [`parrot.knowledge.pageindex.hybrid_search.HybridPageIndexSearch`](ref:parrot.knowledge.pageindex.hybrid_search).
+Re-exported from [`parrot.knowledge.pageindex.hybrid_search.HybridPageIndexSearch`](API-Reference-parrot.knowledge.pageindex.hybrid_search).
 
 ## Alias `IngestedMarkdown`
 
-Re-exported from [`parrot.knowledge.pageindex.ingest.IngestedMarkdown`](ref:parrot.knowledge.pageindex.ingest).
+Re-exported from [`parrot.knowledge.pageindex.ingest.IngestedMarkdown`](API-Reference-parrot.knowledge.pageindex.ingest).
 
 ## Alias `JSONTreeStore`
 
-Re-exported from [`parrot.knowledge.pageindex.store.JSONTreeStore`](ref:parrot.knowledge.pageindex.store).
+Re-exported from [`parrot.knowledge.pageindex.store.JSONTreeStore`](API-Reference-parrot.knowledge.pageindex.store).
 
 ## Alias `NodeContentStore`
 
-Re-exported from [`parrot.knowledge.pageindex.content_store.NodeContentStore`](ref:parrot.knowledge.pageindex.content_store).
+Re-exported from [`parrot.knowledge.pageindex.content_store.NodeContentStore`](API-Reference-parrot.knowledge.pageindex.content_store).
 
 ## Alias `NodeEmbeddingStore`
 
-Re-exported from [`parrot.knowledge.pageindex.embedding_store.NodeEmbeddingStore`](ref:parrot.knowledge.pageindex.embedding_store).
+Re-exported from [`parrot.knowledge.pageindex.embedding_store.NodeEmbeddingStore`](API-Reference-parrot.knowledge.pageindex.embedding_store).
 
 ## Alias `PageIndexLLMAdapter`
 
-Re-exported from [`parrot.knowledge.pageindex.llm_adapter.PageIndexLLMAdapter`](ref:parrot.knowledge.pageindex.llm_adapter).
+Re-exported from [`parrot.knowledge.pageindex.llm_adapter.PageIndexLLMAdapter`](API-Reference-parrot.knowledge.pageindex.llm_adapter).
 
 ## Alias `PageIndexRetriever`
 
-Re-exported from [`parrot.knowledge.pageindex.retriever.PageIndexRetriever`](ref:parrot.knowledge.pageindex.retriever).
+Re-exported from [`parrot.knowledge.pageindex.retriever.PageIndexRetriever`](API-Reference-parrot.knowledge.pageindex.retriever).
 
 ## Class `PageIndexToolkit`
 
@@ -475,26 +475,26 @@ Raises:
 
 ## Alias `TwoStepIngester`
 
-Re-exported from [`parrot.knowledge.pageindex.ingest.TwoStepIngester`](ref:parrot.knowledge.pageindex.ingest).
+Re-exported from [`parrot.knowledge.pageindex.ingest.TwoStepIngester`](API-Reference-parrot.knowledge.pageindex.ingest).
 
 ## Alias `build_page_index`
 
-Re-exported from [`parrot.knowledge.pageindex.builder.build_page_index`](ref:parrot.knowledge.pageindex.builder).
+Re-exported from [`parrot.knowledge.pageindex.builder.build_page_index`](API-Reference-parrot.knowledge.pageindex.builder).
 
 ## Alias `find_node_by_id`
 
-Re-exported from [`parrot.knowledge.pageindex.utils.find_node_by_id`](ref:parrot.knowledge.pageindex.utils).
+Re-exported from [`parrot.knowledge.pageindex.utils.find_node_by_id`](API-Reference-parrot.knowledge.pageindex.utils).
 
 ## Attribute `logger`
 
 ## Alias `make_folder_node`
 
-Re-exported from [`parrot.knowledge.pageindex.tree_ops.make_folder_node`](ref:parrot.knowledge.pageindex.tree_ops).
+Re-exported from [`parrot.knowledge.pageindex.tree_ops.make_folder_node`](API-Reference-parrot.knowledge.pageindex.tree_ops).
 
 ## Alias `md_to_tree`
 
-Re-exported from [`parrot.knowledge.pageindex.md_builder.md_to_tree`](ref:parrot.knowledge.pageindex.md_builder).
+Re-exported from [`parrot.knowledge.pageindex.md_builder.md_to_tree`](API-Reference-parrot.knowledge.pageindex.md_builder).
 
 ## Alias `splice_subtree`
 
-Re-exported from [`parrot.knowledge.pageindex.tree_ops.splice_subtree`](ref:parrot.knowledge.pageindex.tree_ops).
+Re-exported from [`parrot.knowledge.pageindex.tree_ops.splice_subtree`](API-Reference-parrot.knowledge.pageindex.tree_ops).

@@ -1,32 +1,32 @@
 # parrot_tools.interfaces.workday.parsers.location_hierarchy_assignments_parsers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/parsers/location_hierarchy_assignments_parsers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/parsers/location_hierarchy_assignments_parsers.py)
 
 Parsers for Location Hierarchy Organization Assignments data.
 
 ## Alias `LocationHierarchyAssignment`
 
-Re-exported from [`parrot_tools.interfaces.workday.models.location_hierarchy_assignments.LocationHierarchyAssignment`](ref:parrot_tools.interfaces.workday.models.location_hierarchy_assignments).
+Re-exported from [`parrot_tools.interfaces.workday.models.location_hierarchy_assignments.LocationHierarchyAssignment`](API-Reference-parrot_tools.interfaces.workday.models.location_hierarchy_assignments).
 
 ## Alias `LocationHierarchyReference`
 
-Re-exported from [`parrot_tools.interfaces.workday.models.location_hierarchy_assignments.LocationHierarchyReference`](ref:parrot_tools.interfaces.workday.models.location_hierarchy_assignments).
+Re-exported from [`parrot_tools.interfaces.workday.models.location_hierarchy_assignments.LocationHierarchyReference`](API-Reference-parrot_tools.interfaces.workday.models.location_hierarchy_assignments).
 
 ## Alias `OrganizationAssignment`
 
-Re-exported from [`parrot_tools.interfaces.workday.models.location_hierarchy_assignments.OrganizationAssignment`](ref:parrot_tools.interfaces.workday.models.location_hierarchy_assignments).
+Re-exported from [`parrot_tools.interfaces.workday.models.location_hierarchy_assignments.OrganizationAssignment`](API-Reference-parrot_tools.interfaces.workday.models.location_hierarchy_assignments).
 
 ## Alias `OrganizationReference`
 
-Re-exported from [`parrot_tools.interfaces.workday.models.location_hierarchy_assignments.OrganizationReference`](ref:parrot_tools.interfaces.workday.models.location_hierarchy_assignments).
+Re-exported from [`parrot_tools.interfaces.workday.models.location_hierarchy_assignments.OrganizationReference`](API-Reference-parrot_tools.interfaces.workday.models.location_hierarchy_assignments).
 
 ## Alias `OrganizationTypeReference`
 
-Re-exported from [`parrot_tools.interfaces.workday.models.location_hierarchy_assignments.OrganizationTypeReference`](ref:parrot_tools.interfaces.workday.models.location_hierarchy_assignments).
+Re-exported from [`parrot_tools.interfaces.workday.models.location_hierarchy_assignments.OrganizationTypeReference`](API-Reference-parrot_tools.interfaces.workday.models.location_hierarchy_assignments).
 
 ## Alias `ensure_list`
 
-Re-exported from [`parrot_tools.interfaces.workday.utils.ensure_list`](ref:parrot_tools.interfaces.workday.utils).
+Re-exported from [`parrot_tools.interfaces.workday.utils.ensure_list`](API-Reference-parrot_tools.interfaces.workday.utils).
 
 ## Attribute `logger`
 

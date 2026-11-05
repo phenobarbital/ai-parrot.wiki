@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.backfill_taxonomy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/sdd/scripts/backfill_taxonomy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/scripts/backfill_taxonomy.py)
 
 Infer ``projects`` frontmatter for existing SDD docs (FEAT-576). Dry-run by default.
 
@@ -11,7 +11,7 @@ Usage::
 
 ## Alias `KNOWN_PROJECTS`
 
-Re-exported from [`parrot.sdd.scripts.sdd_meta.KNOWN_PROJECTS`](ref:parrot.sdd.scripts.sdd_meta).
+Re-exported from [`parrot.sdd.scripts.sdd_meta.KNOWN_PROJECTS`](API-Reference-parrot.sdd.scripts.sdd_meta).
 
 ## Function `infer_projects`
 
@@ -43,7 +43,7 @@ Returns: `int`
 
 ## Alias `parse_taxonomy`
 
-Re-exported from [`parrot.sdd.scripts.sdd_meta.parse_taxonomy`](ref:parrot.sdd.scripts.sdd_meta).
+Re-exported from [`parrot.sdd.scripts.sdd_meta.parse_taxonomy`](API-Reference-parrot.sdd.scripts.sdd_meta).
 
 ## Function `plan_edit`
 

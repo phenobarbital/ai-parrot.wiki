@@ -1,16 +1,16 @@
 # parrot_tools.cloudsploit.executor
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/cloudsploit/executor.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/cloudsploit/executor.py)
 
 CloudSploit executor for running scans via Docker or direct CLI.
 
 ## Alias `CloudProvider`
 
-Re-exported from [`parrot_tools.cloudsploit.models.CloudProvider`](ref:parrot_tools.cloudsploit.models).
+Re-exported from [`parrot_tools.cloudsploit.models.CloudProvider`](API-Reference-parrot_tools.cloudsploit.models).
 
 ## Alias `CloudSploitConfig`
 
-Re-exported from [`parrot_tools.cloudsploit.models.CloudSploitConfig`](ref:parrot_tools.cloudsploit.models).
+Re-exported from [`parrot_tools.cloudsploit.models.CloudSploitConfig`](API-Reference-parrot_tools.cloudsploit.models).
 
 ## Class `CloudSploitExecutor`
 
@@ -77,4 +77,4 @@ Returns: `tuple[str, str, str, str, int]` — Tuple of ``(results_json, collecti
 
 ## Alias `ComplianceFramework`
 
-Re-exported from [`parrot_tools.cloudsploit.models.ComplianceFramework`](ref:parrot_tools.cloudsploit.models).
+Re-exported from [`parrot_tools.cloudsploit.models.ComplianceFramework`](API-Reference-parrot_tools.cloudsploit.models).

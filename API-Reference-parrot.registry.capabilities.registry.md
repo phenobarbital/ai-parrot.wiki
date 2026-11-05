@@ -1,6 +1,6 @@
 # parrot.registry.capabilities.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/registry/capabilities/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/registry/capabilities/registry.py)
 
 CapabilityRegistry — semantic resource index for intent routing.
 
@@ -10,7 +10,7 @@ for a given user query.
 
 ## Alias `CapabilityEntry`
 
-Re-exported from [`parrot.registry.capabilities.models.CapabilityEntry`](ref:parrot.registry.capabilities.models).
+Re-exported from [`parrot.registry.capabilities.models.CapabilityEntry`](API-Reference-parrot.registry.capabilities.models).
 
 ## Class `CapabilityRegistry`
 
@@ -170,8 +170,8 @@ Returns: `list[RouterCandidate]` — Ranked list of ``RouterCandidate`` objects,
 
 ## Alias `ResourceType`
 
-Re-exported from [`parrot.registry.capabilities.models.ResourceType`](ref:parrot.registry.capabilities.models).
+Re-exported from [`parrot.registry.capabilities.models.ResourceType`](API-Reference-parrot.registry.capabilities.models).
 
 ## Alias `RouterCandidate`
 
-Re-exported from [`parrot.registry.capabilities.models.RouterCandidate`](ref:parrot.registry.capabilities.models).
+Re-exported from [`parrot.registry.capabilities.models.RouterCandidate`](API-Reference-parrot.registry.capabilities.models).

@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.concept_catalog.reconcile
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/concept_catalog/reconcile.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/ontology/concept_catalog/reconcile.py)
 
 Concept Catalog Reconciliation Job (FEAT-159 TASK-1091).
 
@@ -20,7 +20,7 @@ processing.
 
 ## Alias `ArangoOntologyGraphStore`
 
-Re-exported from [`parrot.knowledge.ontology.graph_store.ArangoOntologyGraphStore`](ref:parrot.knowledge.ontology.graph_store).
+Re-exported from [`parrot.knowledge.ontology.graph_store.ArangoOntologyGraphStore`](API-Reference-parrot.knowledge.ontology.graph_store).
 
 ## Class `ConceptCatalogReconciler`
 
@@ -85,6 +85,6 @@ Attributes:
 
 ## Alias `TenantContext`
 
-Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](ref:parrot.knowledge.ontology.schema).
+Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Attribute `logger`

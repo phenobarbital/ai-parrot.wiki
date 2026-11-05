@@ -1,12 +1,12 @@
 # parrot_loaders.extractors.factory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-loaders/src/parrot_loaders/extractors/factory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-loaders/src/parrot_loaders/extractors/factory.py)
 
 Factory for resolving source names to ExtractDataSource implementations.
 
 ## Alias `CSVDataSource`
 
-Re-exported from [`parrot_loaders.extractors.csv_source.CSVDataSource`](ref:parrot_loaders.extractors.csv_source).
+Re-exported from [`parrot_loaders.extractors.csv_source.CSVDataSource`](API-Reference-parrot_loaders.extractors.csv_source).
 
 ## Class `DataSourceFactory`
 
@@ -45,16 +45,16 @@ Raises:
 
 ## Alias `ExtractDataSource`
 
-Re-exported from [`parrot_loaders.extractors.base.ExtractDataSource`](ref:parrot_loaders.extractors.base).
+Re-exported from [`parrot_loaders.extractors.base.ExtractDataSource`](API-Reference-parrot_loaders.extractors.base).
 
 ## Alias `JSONDataSource`
 
-Re-exported from [`parrot_loaders.extractors.json_source.JSONDataSource`](ref:parrot_loaders.extractors.json_source).
+Re-exported from [`parrot_loaders.extractors.json_source.JSONDataSource`](API-Reference-parrot_loaders.extractors.json_source).
 
 ## Alias `RecordsDataSource`
 
-Re-exported from [`parrot_loaders.extractors.records_source.RecordsDataSource`](ref:parrot_loaders.extractors.records_source).
+Re-exported from [`parrot_loaders.extractors.records_source.RecordsDataSource`](API-Reference-parrot_loaders.extractors.records_source).
 
 ## Alias `SQLDataSource`
 
-Re-exported from [`parrot_loaders.extractors.sql_source.SQLDataSource`](ref:parrot_loaders.extractors.sql_source).
+Re-exported from [`parrot_loaders.extractors.sql_source.SQLDataSource`](API-Reference-parrot_loaders.extractors.sql_source).

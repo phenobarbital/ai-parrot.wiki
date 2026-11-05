@@ -1,6 +1,6 @@
 # parrot_tools.jira_kb
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/jira_kb.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/jira_kb.py)
 
 Jira site knowledge base — YAML-backed structural cache (FEAT-696 M6).
 

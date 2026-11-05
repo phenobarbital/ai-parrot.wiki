@@ -1,6 +1,6 @@
 # parrot.knowledge.retrieval.policies.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/retrieval/policies/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/retrieval/policies/base.py)
 
 The four-stage retrieval policy protocol (spec §5).
 
@@ -13,19 +13,19 @@ would force edits across every policy.
 
 ## Alias `ContextBundle`
 
-Re-exported from [`parrot.knowledge.retrieval.models.ContextBundle`](ref:parrot.knowledge.retrieval.models).
+Re-exported from [`parrot.knowledge.retrieval.models.ContextBundle`](API-Reference-parrot.knowledge.retrieval.models).
 
 ## Alias `EdgeRef`
 
-Re-exported from [`parrot.knowledge.retrieval.models.EdgeRef`](ref:parrot.knowledge.retrieval.models).
+Re-exported from [`parrot.knowledge.retrieval.models.EdgeRef`](API-Reference-parrot.knowledge.retrieval.models).
 
 ## Alias `NodeRef`
 
-Re-exported from [`parrot.knowledge.retrieval.models.NodeRef`](ref:parrot.knowledge.retrieval.models).
+Re-exported from [`parrot.knowledge.retrieval.models.NodeRef`](API-Reference-parrot.knowledge.retrieval.models).
 
 ## Alias `RetrievalBudget`
 
-Re-exported from [`parrot.knowledge.retrieval.models.RetrievalBudget`](ref:parrot.knowledge.retrieval.models).
+Re-exported from [`parrot.knowledge.retrieval.models.RetrievalBudget`](API-Reference-parrot.knowledge.retrieval.models).
 
 ## Class `RetrievalPolicyProtocol`
 
@@ -86,7 +86,7 @@ Returns: `ContextBundle`
 
 ## Alias `RetrievalRequest`
 
-Re-exported from [`parrot.knowledge.retrieval.models.RetrievalRequest`](ref:parrot.knowledge.retrieval.models).
+Re-exported from [`parrot.knowledge.retrieval.models.RetrievalRequest`](API-Reference-parrot.knowledge.retrieval.models).
 
 ## Class `Seed`
 

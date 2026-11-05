@@ -1,6 +1,6 @@
 # parrot.handlers.studio
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/__init__.py)
 
 Agent Studio — ``/api/v1/astudio/*`` route registration (FEAT-467).
 
@@ -21,17 +21,17 @@ routes (agent lifecycle).
 
 ## Alias `STUDIO_CATALOG_DECORATOR`
 
-Re-exported from [`parrot.handlers.studio.hooks.STUDIO_CATALOG_DECORATOR`](ref:parrot.handlers.studio.hooks).
+Re-exported from [`parrot.handlers.studio.hooks.STUDIO_CATALOG_DECORATOR`](API-Reference-parrot.handlers.studio.hooks).
 
 ## Attribute `STUDIO_PREFIX`
 
 ## Alias `STUDIO_TOOLKIT_PARAM_HOOK`
 
-Re-exported from [`parrot.handlers.studio.hooks.STUDIO_TOOLKIT_PARAM_HOOK`](ref:parrot.handlers.studio.hooks).
+Re-exported from [`parrot.handlers.studio.hooks.STUDIO_TOOLKIT_PARAM_HOOK`](API-Reference-parrot.handlers.studio.hooks).
 
 ## Alias `STUDIO_TOOL_CALL_GUARDRAILS`
 
-Re-exported from [`parrot.handlers.studio.hooks.STUDIO_TOOL_CALL_GUARDRAILS`](ref:parrot.handlers.studio.hooks).
+Re-exported from [`parrot.handlers.studio.hooks.STUDIO_TOOL_CALL_GUARDRAILS`](API-Reference-parrot.handlers.studio.hooks).
 
 ## Attribute `ViewWrapper`
 

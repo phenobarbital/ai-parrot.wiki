@@ -1,10 +1,10 @@
 # parrot_loaders.pdfmark
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-loaders/src/parrot_loaders/pdfmark.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-loaders/src/parrot_loaders/pdfmark.py)
 
 ## Alias `BasePDF`
 
-Re-exported from [`parrot_loaders.basepdf.BasePDF`](ref:parrot_loaders.basepdf).
+Re-exported from [`parrot_loaders.basepdf.BasePDF`](API-Reference-parrot_loaders.basepdf).
 
 ## Attribute `MARKITDOWN_AVAILABLE`
 

@@ -1,6 +1,6 @@
 # parrot.handlers.studio.byok
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/byok.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/byok.py)
 
 BYOK — per-user LLM API keys (FEAT-467 TASK-2516).
 
@@ -13,27 +13,27 @@ returned in plaintext — GET only ever returns a masked preview.
 
 ## Alias `ByokKeyRequest`
 
-Re-exported from [`parrot.handlers.studio.models.ByokKeyRequest`](ref:parrot.handlers.studio.models).
+Re-exported from [`parrot.handlers.studio.models.ByokKeyRequest`](API-Reference-parrot.handlers.studio.models).
 
 ## Attribute `COLLECTION`
 
 ## Alias `DocumentDb`
 
-Re-exported from [`parrot.interfaces.documentdb.DocumentDb`](ref:parrot.interfaces.documentdb).
+Re-exported from [`parrot.interfaces.documentdb.DocumentDb`](API-Reference-parrot.interfaces.documentdb).
 
 ## Attribute `SESSION_PREFIX`
 
 ## Alias `SUPPORTED_CLIENTS`
 
-Re-exported from [`parrot.clients.factory.SUPPORTED_CLIENTS`](ref:parrot.clients.factory).
+Re-exported from [`parrot.clients.factory.SUPPORTED_CLIENTS`](API-Reference-parrot.clients.factory).
 
 ## Alias `StudioBaseView`
 
-Re-exported from [`parrot.handlers.studio._base.StudioBaseView`](ref:parrot.handlers.studio._base).
+Re-exported from [`parrot.handlers.studio._base.StudioBaseView`](API-Reference-parrot.handlers.studio._base).
 
 ## Alias `StudioError`
 
-Re-exported from [`parrot.handlers.studio.models.StudioError`](ref:parrot.handlers.studio.models).
+Re-exported from [`parrot.handlers.studio.models.StudioError`](API-Reference-parrot.handlers.studio.models).
 
 ## Class `StudioKeysHandler`
 
@@ -56,23 +56,23 @@ dual-write), DELETE (remove both copies).
 
 ## Alias `byok_store_setting`
 
-Re-exported from [`parrot.auth.broker.byok_store_setting`](ref:parrot.auth.broker).
+Re-exported from [`parrot.auth.broker.byok_store_setting`](API-Reference-parrot.auth.broker).
 
 ## Alias `decrypt_credential`
 
-Re-exported from [`parrot.security.credentials_utils.decrypt_credential`](ref:parrot.security.credentials_utils).
+Re-exported from [`parrot.security.credentials_utils.decrypt_credential`](API-Reference-parrot.security.credentials_utils).
 
 ## Alias `encrypt_credential`
 
-Re-exported from [`parrot.security.credentials_utils.encrypt_credential`](ref:parrot.security.credentials_utils).
+Re-exported from [`parrot.security.credentials_utils.encrypt_credential`](API-Reference-parrot.security.credentials_utils).
 
 ## Alias `get_vault_keyring`
 
-Re-exported from [`parrot.security.vault_utils.get_vault_keyring`](ref:parrot.security.vault_utils).
+Re-exported from [`parrot.security.vault_utils.get_vault_keyring`](API-Reference-parrot.security.vault_utils).
 
 ## Alias `llm_key_context`
 
-Re-exported from [`parrot.security.credentials_utils.llm_key_context`](ref:parrot.security.credentials_utils).
+Re-exported from [`parrot.security.credentials_utils.llm_key_context`](API-Reference-parrot.security.credentials_utils).
 
 ## Function `resolve_user_api_key`
 

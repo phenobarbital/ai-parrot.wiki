@@ -1,16 +1,16 @@
 # parrot.stores.kb.redis
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/stores/kb/redis.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/stores/kb/redis.py)
 
 Redis-backed knowledge base primitives.
 
 ## Alias `AbstractKnowledgeBase`
 
-Re-exported from [`parrot.stores.kb.abstract.AbstractKnowledgeBase`](ref:parrot.stores.kb.abstract).
+Re-exported from [`parrot.stores.kb.abstract.AbstractKnowledgeBase`](API-Reference-parrot.stores.kb.abstract).
 
 ## Alias `REDIS_HISTORY_URL`
 
-Re-exported from [`parrot.conf.REDIS_HISTORY_URL`](ref:parrot.conf).
+Re-exported from [`parrot.conf.REDIS_HISTORY_URL`](API-Reference-parrot.conf).
 
 ## Class `RedisKnowledgeBase`
 

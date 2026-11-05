@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.agent_builder
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/agent_builder.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/agent_builder.py)
 
 Reusable dev-agent dispatcher builder + pool env parsing (FEAT-323).
 
@@ -18,19 +18,19 @@ the single-agent path keeps byte-identical observable behaviour.
 
 ## Alias `ClaudeCodeDispatchProfile`
 
-Re-exported from [`parrot.flows.dev_loop.ClaudeCodeDispatchProfile`](ref:parrot.flows.dev_loop).
+Re-exported from [`parrot.flows.dev_loop.ClaudeCodeDispatchProfile`](API-Reference-parrot.flows.dev_loop).
 
 ## Alias `ClaudeCodeDispatcher`
 
-Re-exported from [`parrot.flows.dev_loop.ClaudeCodeDispatcher`](ref:parrot.flows.dev_loop).
+Re-exported from [`parrot.flows.dev_loop.ClaudeCodeDispatcher`](API-Reference-parrot.flows.dev_loop).
 
 ## Alias `CodexCodeDispatchProfile`
 
-Re-exported from [`parrot.flows.dev_loop.CodexCodeDispatchProfile`](ref:parrot.flows.dev_loop).
+Re-exported from [`parrot.flows.dev_loop.CodexCodeDispatchProfile`](API-Reference-parrot.flows.dev_loop).
 
 ## Alias `CodexCodeDispatcher`
 
-Re-exported from [`parrot.flows.dev_loop.CodexCodeDispatcher`](ref:parrot.flows.dev_loop).
+Re-exported from [`parrot.flows.dev_loop.CodexCodeDispatcher`](API-Reference-parrot.flows.dev_loop).
 
 ## Attribute `ConfigGetter`
 
@@ -44,15 +44,15 @@ Type: `int`
 
 ## Alias `DevAgentPoolConfig`
 
-Re-exported from [`parrot.flows.dev_loop.DevAgentPoolConfig`](ref:parrot.flows.dev_loop).
+Re-exported from [`parrot.flows.dev_loop.DevAgentPoolConfig`](API-Reference-parrot.flows.dev_loop).
 
 ## Alias `DevAgentSpec`
 
-Re-exported from [`parrot.flows.dev_loop.DevAgentSpec`](ref:parrot.flows.dev_loop).
+Re-exported from [`parrot.flows.dev_loop.DevAgentSpec`](API-Reference-parrot.flows.dev_loop).
 
 ## Alias `DevLoopCodeDispatcher`
 
-Re-exported from [`parrot.flows.dev_loop.DevLoopCodeDispatcher`](ref:parrot.flows.dev_loop).
+Re-exported from [`parrot.flows.dev_loop.DevLoopCodeDispatcher`](API-Reference-parrot.flows.dev_loop).
 
 ## Attribute `ENV_LLM_MAX_TURNS`
 
@@ -64,43 +64,43 @@ Type: `str`
 
 ## Alias `GeminiCodeDispatchProfile`
 
-Re-exported from [`parrot.flows.dev_loop.GeminiCodeDispatchProfile`](ref:parrot.flows.dev_loop).
+Re-exported from [`parrot.flows.dev_loop.GeminiCodeDispatchProfile`](API-Reference-parrot.flows.dev_loop).
 
 ## Alias `GeminiCodeDispatcher`
 
-Re-exported from [`parrot.flows.dev_loop.GeminiCodeDispatcher`](ref:parrot.flows.dev_loop).
+Re-exported from [`parrot.flows.dev_loop.GeminiCodeDispatcher`](API-Reference-parrot.flows.dev_loop).
 
 ## Alias `GoogleCodingDispatchProfile`
 
-Re-exported from [`parrot.flows.dev_loop.GoogleCodingDispatchProfile`](ref:parrot.flows.dev_loop).
+Re-exported from [`parrot.flows.dev_loop.GoogleCodingDispatchProfile`](API-Reference-parrot.flows.dev_loop).
 
 ## Alias `GoogleCodingDispatcher`
 
-Re-exported from [`parrot.flows.dev_loop.GoogleCodingDispatcher`](ref:parrot.flows.dev_loop).
+Re-exported from [`parrot.flows.dev_loop.GoogleCodingDispatcher`](API-Reference-parrot.flows.dev_loop).
 
 ## Alias `GoogleCompatCodeDispatchProfile`
 
-Re-exported from [`parrot.flows.dev_loop.GoogleCompatCodeDispatchProfile`](ref:parrot.flows.dev_loop).
+Re-exported from [`parrot.flows.dev_loop.GoogleCompatCodeDispatchProfile`](API-Reference-parrot.flows.dev_loop).
 
 ## Alias `GoogleCompatCodeDispatcher`
 
-Re-exported from [`parrot.flows.dev_loop.GoogleCompatCodeDispatcher`](ref:parrot.flows.dev_loop).
+Re-exported from [`parrot.flows.dev_loop.GoogleCompatCodeDispatcher`](API-Reference-parrot.flows.dev_loop).
 
 ## Alias `GrokCodeDispatchProfile`
 
-Re-exported from [`parrot.flows.dev_loop.GrokCodeDispatchProfile`](ref:parrot.flows.dev_loop).
+Re-exported from [`parrot.flows.dev_loop.GrokCodeDispatchProfile`](API-Reference-parrot.flows.dev_loop).
 
 ## Alias `GrokCodeDispatcher`
 
-Re-exported from [`parrot.flows.dev_loop.GrokCodeDispatcher`](ref:parrot.flows.dev_loop).
+Re-exported from [`parrot.flows.dev_loop.GrokCodeDispatcher`](API-Reference-parrot.flows.dev_loop).
 
 ## Alias `LLMCodeDispatchProfile`
 
-Re-exported from [`parrot.flows.dev_loop.LLMCodeDispatchProfile`](ref:parrot.flows.dev_loop).
+Re-exported from [`parrot.flows.dev_loop.LLMCodeDispatchProfile`](API-Reference-parrot.flows.dev_loop).
 
 ## Alias `LLMCodeDispatcher`
 
-Re-exported from [`parrot.flows.dev_loop.LLMCodeDispatcher`](ref:parrot.flows.dev_loop).
+Re-exported from [`parrot.flows.dev_loop.LLMCodeDispatcher`](API-Reference-parrot.flows.dev_loop).
 
 ## Attribute `LLM_TURNS_CEILING`
 
@@ -112,27 +112,27 @@ Type: `int`
 
 ## Alias `MoonshotCodeDispatchProfile`
 
-Re-exported from [`parrot.flows.dev_loop.MoonshotCodeDispatchProfile`](ref:parrot.flows.dev_loop).
+Re-exported from [`parrot.flows.dev_loop.MoonshotCodeDispatchProfile`](API-Reference-parrot.flows.dev_loop).
 
 ## Alias `MoonshotCodeDispatcher`
 
-Re-exported from [`parrot.flows.dev_loop.MoonshotCodeDispatcher`](ref:parrot.flows.dev_loop).
+Re-exported from [`parrot.flows.dev_loop.MoonshotCodeDispatcher`](API-Reference-parrot.flows.dev_loop).
 
 ## Alias `NovaCodeDispatchProfile`
 
-Re-exported from [`parrot.flows.dev_loop.NovaCodeDispatchProfile`](ref:parrot.flows.dev_loop).
+Re-exported from [`parrot.flows.dev_loop.NovaCodeDispatchProfile`](API-Reference-parrot.flows.dev_loop).
 
 ## Alias `NovaCodeDispatcher`
 
-Re-exported from [`parrot.flows.dev_loop.NovaCodeDispatcher`](ref:parrot.flows.dev_loop).
+Re-exported from [`parrot.flows.dev_loop.NovaCodeDispatcher`](API-Reference-parrot.flows.dev_loop).
 
 ## Alias `ZaiCodeDispatchProfile`
 
-Re-exported from [`parrot.flows.dev_loop.ZaiCodeDispatchProfile`](ref:parrot.flows.dev_loop).
+Re-exported from [`parrot.flows.dev_loop.ZaiCodeDispatchProfile`](API-Reference-parrot.flows.dev_loop).
 
 ## Alias `ZaiCodeDispatcher`
 
-Re-exported from [`parrot.flows.dev_loop.ZaiCodeDispatcher`](ref:parrot.flows.dev_loop).
+Re-exported from [`parrot.flows.dev_loop.ZaiCodeDispatcher`](API-Reference-parrot.flows.dev_loop).
 
 ## Function `build_dispatcher`
 

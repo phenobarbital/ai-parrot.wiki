@@ -1,6 +1,6 @@
 # parrot.models.conference
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/models/conference.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/models/conference.py)
 
 Data models for multi-party conferencing (FEAT-223).
 

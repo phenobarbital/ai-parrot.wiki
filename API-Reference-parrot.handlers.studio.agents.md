@@ -1,6 +1,6 @@
 # parrot.handlers.studio.agents
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/agents/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/agents/__init__.py)
 
 Studio agent lifecycle endpoints (FEAT-467 TASK-2512).
 
@@ -24,7 +24,7 @@ filesystem bodies, the database-mode bodies and the reload paths are mixins in
 
 ## Alias `AGENTS_DIR`
 
-Re-exported from [`parrot.conf.AGENTS_DIR`](ref:parrot.conf).
+Re-exported from [`parrot.conf.AGENTS_DIR`](API-Reference-parrot.conf).
 
 ## Class `StudioAgentReloadHandler`
 

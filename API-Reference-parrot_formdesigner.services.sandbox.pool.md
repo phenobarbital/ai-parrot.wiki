@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.sandbox.pool
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/sandbox/pool.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/sandbox/pool.py)
 
 Warm asyncio.subprocess worker pool for tiers 1-2 (FEAT-459 / M9).
 
@@ -28,11 +28,11 @@ Raised by acquire() when no worker becomes available within the queue timeout.
 
 ## Alias `SandboxContext`
 
-Re-exported from [`parrot_formdesigner.core.snippets.SandboxContext`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.SandboxContext`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Alias `SandboxOutcome`
 
-Re-exported from [`parrot_formdesigner.core.snippets.SandboxOutcome`](ref:parrot_formdesigner.core.snippets).
+Re-exported from [`parrot_formdesigner.core.snippets.SandboxOutcome`](API-Reference-parrot_formdesigner.core.snippets).
 
 ## Class `SubprocessWorkerPool`
 

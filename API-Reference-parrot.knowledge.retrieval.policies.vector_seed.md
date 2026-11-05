@@ -1,6 +1,6 @@
 # parrot.knowledge.retrieval.policies.vector_seed
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/retrieval/policies/vector_seed.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/retrieval/policies/vector_seed.py)
 
 `VectorSeedPolicy` — hybrid BM25 ∥ dense seeding, fused with RRF.
 
@@ -27,63 +27,63 @@ Fused with the existing `HybridPageIndexSearch._rrf_fuse` formula
 
 ## Alias `ContextBundle`
 
-Re-exported from [`parrot.knowledge.retrieval.models.ContextBundle`](ref:parrot.knowledge.retrieval.models).
+Re-exported from [`parrot.knowledge.retrieval.models.ContextBundle`](API-Reference-parrot.knowledge.retrieval.models).
 
 ## Alias `ContextUnit`
 
-Re-exported from [`parrot.knowledge.retrieval.models.ContextUnit`](ref:parrot.knowledge.retrieval.models).
+Re-exported from [`parrot.knowledge.retrieval.models.ContextUnit`](API-Reference-parrot.knowledge.retrieval.models).
 
 ## Alias `DerivedSymbolIndex`
 
-Re-exported from [`parrot.knowledge.retrieval.symbols.DerivedSymbolIndex`](ref:parrot.knowledge.retrieval.symbols).
+Re-exported from [`parrot.knowledge.retrieval.symbols.DerivedSymbolIndex`](API-Reference-parrot.knowledge.retrieval.symbols).
 
 ## Alias `EdgeKind`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.EdgeKind`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.EdgeKind`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `EdgeRef`
 
-Re-exported from [`parrot.knowledge.retrieval.models.EdgeRef`](ref:parrot.knowledge.retrieval.models).
+Re-exported from [`parrot.knowledge.retrieval.models.EdgeRef`](API-Reference-parrot.knowledge.retrieval.models).
 
 ## Alias `Evidence`
 
-Re-exported from [`parrot.knowledge.retrieval.models.Evidence`](ref:parrot.knowledge.retrieval.models).
+Re-exported from [`parrot.knowledge.retrieval.models.Evidence`](API-Reference-parrot.knowledge.retrieval.models).
 
 ## Alias `EvidenceOrigin`
 
-Re-exported from [`parrot.knowledge.retrieval.models.EvidenceOrigin`](ref:parrot.knowledge.retrieval.models).
+Re-exported from [`parrot.knowledge.retrieval.models.EvidenceOrigin`](API-Reference-parrot.knowledge.retrieval.models).
 
 ## Alias `HybridPageIndexSearch`
 
-Re-exported from [`parrot.knowledge.pageindex.hybrid_search.HybridPageIndexSearch`](ref:parrot.knowledge.pageindex.hybrid_search).
+Re-exported from [`parrot.knowledge.pageindex.hybrid_search.HybridPageIndexSearch`](API-Reference-parrot.knowledge.pageindex.hybrid_search).
 
 ## Alias `NodeKind`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.NodeKind`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.NodeKind`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Alias `NodeRef`
 
-Re-exported from [`parrot.knowledge.retrieval.models.NodeRef`](ref:parrot.knowledge.retrieval.models).
+Re-exported from [`parrot.knowledge.retrieval.models.NodeRef`](API-Reference-parrot.knowledge.retrieval.models).
 
 ## Alias `RetrievalBudget`
 
-Re-exported from [`parrot.knowledge.retrieval.models.RetrievalBudget`](ref:parrot.knowledge.retrieval.models).
+Re-exported from [`parrot.knowledge.retrieval.models.RetrievalBudget`](API-Reference-parrot.knowledge.retrieval.models).
 
 ## Alias `RetrievalRequest`
 
-Re-exported from [`parrot.knowledge.retrieval.models.RetrievalRequest`](ref:parrot.knowledge.retrieval.models).
+Re-exported from [`parrot.knowledge.retrieval.models.RetrievalRequest`](API-Reference-parrot.knowledge.retrieval.models).
 
 ## Alias `Seed`
 
-Re-exported from [`parrot.knowledge.retrieval.policies.base.Seed`](ref:parrot.knowledge.retrieval.policies.base).
+Re-exported from [`parrot.knowledge.retrieval.policies.base.Seed`](API-Reference-parrot.knowledge.retrieval.policies.base).
 
 ## Alias `Subgraph`
 
-Re-exported from [`parrot.knowledge.retrieval.policies.base.Subgraph`](ref:parrot.knowledge.retrieval.policies.base).
+Re-exported from [`parrot.knowledge.retrieval.policies.base.Subgraph`](API-Reference-parrot.knowledge.retrieval.policies.base).
 
 ## Alias `UniversalNode`
 
-Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](ref:parrot.knowledge.graphindex.schema).
+Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](API-Reference-parrot.knowledge.graphindex.schema).
 
 ## Class `VectorSeedPolicy`
 
@@ -163,14 +163,14 @@ Returns: `ContextBundle` — The final `ContextBundle`.
 
 ## Alias `derive_digest`
 
-Re-exported from [`parrot.knowledge.retrieval.digest.derive_digest`](ref:parrot.knowledge.retrieval.digest).
+Re-exported from [`parrot.knowledge.retrieval.digest.derive_digest`](API-Reference-parrot.knowledge.retrieval.digest).
 
 ## Attribute `logger`
 
 ## Alias `read_at_rev`
 
-Re-exported from [`parrot.knowledge.retrieval.pin.read_at_rev`](ref:parrot.knowledge.retrieval.pin).
+Re-exported from [`parrot.knowledge.retrieval.pin.read_at_rev`](API-Reference-parrot.knowledge.retrieval.pin).
 
 ## Alias `read_file_sha1`
 
-Re-exported from [`parrot.knowledge.retrieval.policies.direct_symbol.read_file_sha1`](ref:parrot.knowledge.retrieval.policies.direct_symbol).
+Re-exported from [`parrot.knowledge.retrieval.policies.direct_symbol.read_file_sha1`](API-Reference-parrot.knowledge.retrieval.policies.direct_symbol).

@@ -1,6 +1,6 @@
 # parrot.outputs.formats
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/outputs/formats/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/outputs/formats/__init__.py)
 
 ## Attribute `RENDERERS`
 
@@ -8,11 +8,11 @@ Type: `dict[OutputMode, type[Renderer]]`
 
 ## Alias `RenderError`
 
-Re-exported from [`parrot.outputs.formats.base.RenderError`](ref:parrot.outputs.formats.base).
+Re-exported from [`parrot.outputs.formats.base.RenderError`](API-Reference-parrot.outputs.formats.base).
 
 ## Alias `RenderResult`
 
-Re-exported from [`parrot.outputs.formats.base.RenderResult`](ref:parrot.outputs.formats.base).
+Re-exported from [`parrot.outputs.formats.base.RenderResult`](API-Reference-parrot.outputs.formats.base).
 
 ## Class `Renderer`
 

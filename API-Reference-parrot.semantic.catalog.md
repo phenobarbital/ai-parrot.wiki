@@ -1,24 +1,24 @@
 # parrot.semantic.catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-semantic/src/parrot/semantic/catalog.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-semantic/src/parrot/semantic/catalog.py)
 
 Role-filtered catalog, member-right checks and saved-query expansion (spec §3 Module 7).
 
 ## Alias `FilterGroup`
 
-Re-exported from [`parrot.semantic.models.FilterGroup`](ref:parrot.semantic.models).
+Re-exported from [`parrot.semantic.models.FilterGroup`](API-Reference-parrot.semantic.models).
 
 ## Alias `FilterLeaf`
 
-Re-exported from [`parrot.semantic.models.FilterLeaf`](ref:parrot.semantic.models).
+Re-exported from [`parrot.semantic.models.FilterLeaf`](API-Reference-parrot.semantic.models).
 
 ## Alias `LoadedModel`
 
-Re-exported from [`parrot.semantic.loader.LoadedModel`](ref:parrot.semantic.loader).
+Re-exported from [`parrot.semantic.loader.LoadedModel`](API-Reference-parrot.semantic.loader).
 
 ## Alias `ModelMember`
 
-Re-exported from [`parrot.semantic.models.ModelMember`](ref:parrot.semantic.models).
+Re-exported from [`parrot.semantic.models.ModelMember`](API-Reference-parrot.semantic.models).
 
 ## Class `RoleCatalog`
 
@@ -96,12 +96,12 @@ Returns: `list[dict]`
 
 ## Alias `SemanticAccessError`
 
-Re-exported from [`parrot.semantic.errors.SemanticAccessError`](ref:parrot.semantic.errors).
+Re-exported from [`parrot.semantic.errors.SemanticAccessError`](API-Reference-parrot.semantic.errors).
 
 ## Alias `SemanticQuery`
 
-Re-exported from [`parrot.semantic.models.SemanticQuery`](ref:parrot.semantic.models).
+Re-exported from [`parrot.semantic.models.SemanticQuery`](API-Reference-parrot.semantic.models).
 
 ## Alias `SemanticValidationError`
 
-Re-exported from [`parrot.semantic.errors.SemanticValidationError`](ref:parrot.semantic.errors).
+Re-exported from [`parrot.semantic.errors.SemanticValidationError`](API-Reference-parrot.semantic.errors).

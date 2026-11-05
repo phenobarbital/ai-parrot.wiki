@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.roblox.generations
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/roblox/generations.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/roblox/generations.py)
 
 Atomic active-generation metadata and writer coordination (FEAT-532 TASK-2902).
 
@@ -116,7 +116,7 @@ Returns: `Path`
 
 ## Alias `parrot_home`
 
-Re-exported from [`parrot.knowledge.wiki.project.parrot_home`](ref:parrot.knowledge.wiki.project).
+Re-exported from [`parrot.knowledge.wiki.project.parrot_home`](API-Reference-parrot.knowledge.wiki.project).
 
 ## Function `publish_generation_cas`
 

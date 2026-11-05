@@ -1,6 +1,6 @@
 # parrot.embeddings.multimodal.uform
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/embeddings/multimodal/uform.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/embeddings/multimodal/uform.py)
 
 UForm Embedding Provider.
 
@@ -15,23 +15,23 @@ External dependency: ``uform>=3.1`` (install with ``uform[torch]`` for GPU).
 
 ## Alias `EmbeddingBackend`
 
-Re-exported from [`parrot.embeddings.multimodal.base.EmbeddingBackend`](ref:parrot.embeddings.multimodal.base).
+Re-exported from [`parrot.embeddings.multimodal.base.EmbeddingBackend`](API-Reference-parrot.embeddings.multimodal.base).
 
 ## Alias `EmbeddingResult`
 
-Re-exported from [`parrot.embeddings.multimodal.base.EmbeddingResult`](ref:parrot.embeddings.multimodal.base).
+Re-exported from [`parrot.embeddings.multimodal.base.EmbeddingResult`](API-Reference-parrot.embeddings.multimodal.base).
 
 ## Alias `ImageInput`
 
-Re-exported from [`parrot.embeddings.multimodal.base.ImageInput`](ref:parrot.embeddings.multimodal.base).
+Re-exported from [`parrot.embeddings.multimodal.base.ImageInput`](API-Reference-parrot.embeddings.multimodal.base).
 
 ## Alias `MultimodalEmbedding`
 
-Re-exported from [`parrot.embeddings.multimodal.base.MultimodalEmbedding`](ref:parrot.embeddings.multimodal.base).
+Re-exported from [`parrot.embeddings.multimodal.base.MultimodalEmbedding`](API-Reference-parrot.embeddings.multimodal.base).
 
 ## Alias `QuantizationMode`
 
-Re-exported from [`parrot.embeddings.multimodal.base.QuantizationMode`](ref:parrot.embeddings.multimodal.base).
+Re-exported from [`parrot.embeddings.multimodal.base.QuantizationMode`](API-Reference-parrot.embeddings.multimodal.base).
 
 ## Class `UFormEmbedding`
 
@@ -118,4 +118,4 @@ Release model resources and clear caches.
 
 ## Alias `resolve_image`
 
-Re-exported from [`parrot.embeddings.multimodal.base.resolve_image`](ref:parrot.embeddings.multimodal.base).
+Re-exported from [`parrot.embeddings.multimodal.base.resolve_image`](API-Reference-parrot.embeddings.multimodal.base).

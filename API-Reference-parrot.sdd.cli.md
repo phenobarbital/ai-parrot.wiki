@@ -1,17 +1,17 @@
 # parrot.sdd.cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/sdd/cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/cli.py)
 
 ``parrot sdd`` — install the SDD flow (commands, agents, rules, templates) into a repository,
 and expose its packaged helpers as ``parrot sdd <noun> <verb>`` (C30) inside the venv the launcher resolved.
 
 ## Alias `LinkedWorktreeError`
 
-Re-exported from [`parrot.launcher.LinkedWorktreeError`](ref:parrot.launcher).
+Re-exported from [`parrot.launcher.LinkedWorktreeError`](API-Reference-parrot.launcher).
 
 ## Alias `SUPPORTED_HOSTS`
 
-Re-exported from [`parrot.sdd.installer.SUPPORTED_HOSTS`](ref:parrot.sdd.installer).
+Re-exported from [`parrot.sdd.installer.SUPPORTED_HOSTS`](API-Reference-parrot.sdd.installer).
 
 ## Attribute `VERBS`
 
@@ -39,11 +39,11 @@ Deploy the packaged SDD assets into the repository, replacing older or edited co
 
 ## Alias `install_root`
 
-Re-exported from [`parrot.launcher.install_root`](ref:parrot.launcher).
+Re-exported from [`parrot.launcher.install_root`](API-Reference-parrot.launcher).
 
 ## Alias `install_sdd_integration`
 
-Re-exported from [`parrot.sdd.installer.install_sdd_integration`](ref:parrot.sdd.installer).
+Re-exported from [`parrot.sdd.installer.install_sdd_integration`](API-Reference-parrot.sdd.installer).
 
 ## Function `mounted_modules`
 
@@ -55,11 +55,11 @@ Returns: `set[str]`
 
 ## Alias `remove_stale_sdd_files`
 
-Re-exported from [`parrot.sdd.installer.remove_stale_sdd_files`](ref:parrot.sdd.installer).
+Re-exported from [`parrot.sdd.installer.remove_stale_sdd_files`](API-Reference-parrot.sdd.installer).
 
 ## Alias `require_primary_checkout`
 
-Re-exported from [`parrot.launcher.require_primary_checkout`](ref:parrot.launcher).
+Re-exported from [`parrot.launcher.require_primary_checkout`](API-Reference-parrot.launcher).
 
 ## Function `sdd`
 
@@ -69,7 +69,7 @@ Spec-Driven Development flow: install / uninstall / status, <noun> <verb>.
 
 ## Alias `sdd_status`
 
-Re-exported from [`parrot.sdd.installer.sdd_status`](ref:parrot.sdd.installer).
+Re-exported from [`parrot.sdd.installer.sdd_status`](API-Reference-parrot.sdd.installer).
 
 ## Function `status`
 
@@ -101,4 +101,4 @@ With --stalled, remove only stale files and stale MCP entries instead.
 
 ## Alias `uninstall_sdd_integration`
 
-Re-exported from [`parrot.sdd.installer.uninstall_sdd_integration`](ref:parrot.sdd.installer).
+Re-exported from [`parrot.sdd.installer.uninstall_sdd_integration`](API-Reference-parrot.sdd.installer).

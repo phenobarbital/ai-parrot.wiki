@@ -1,6 +1,6 @@
 # parrot.security.vault_utils
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/security/vault_utils.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/security/vault_utils.py)
 
 Vault CRUD helpers — shared encrypted-credential storage for handlers.
 
@@ -23,7 +23,7 @@ Usage::
 
 ## Alias `DocumentDb`
 
-Re-exported from [`parrot.interfaces.documentdb.DocumentDb`](ref:parrot.interfaces.documentdb).
+Re-exported from [`parrot.interfaces.documentdb.DocumentDb`](API-Reference-parrot.interfaces.documentdb).
 
 ## Attribute `VAULT_CRED_COLLECTION`
 
@@ -31,11 +31,11 @@ Type: `str`
 
 ## Alias `credential_context`
 
-Re-exported from [`parrot.security.credentials_utils.credential_context`](ref:parrot.security.credentials_utils).
+Re-exported from [`parrot.security.credentials_utils.credential_context`](API-Reference-parrot.security.credentials_utils).
 
 ## Alias `decrypt_credential`
 
-Re-exported from [`parrot.security.credentials_utils.decrypt_credential`](ref:parrot.security.credentials_utils).
+Re-exported from [`parrot.security.credentials_utils.decrypt_credential`](API-Reference-parrot.security.credentials_utils).
 
 ## Function `delete_vault_credential`
 
@@ -50,7 +50,7 @@ Hard-delete a Vault credential from DocumentDB.
 
 ## Alias `encrypt_credential`
 
-Re-exported from [`parrot.security.credentials_utils.encrypt_credential`](ref:parrot.security.credentials_utils).
+Re-exported from [`parrot.security.credentials_utils.encrypt_credential`](API-Reference-parrot.security.credentials_utils).
 
 ## Function `get_vault_keyring`
 

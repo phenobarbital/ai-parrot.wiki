@@ -1,6 +1,6 @@
 # parrot.clients.openai.codex_tool_bridge
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-client-openai/src/parrot/clients/openai/codex_tool_bridge.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-openai/src/parrot/clients/openai/codex_tool_bridge.py)
 
 ## Class `CodexMCPBridgeConfig`
 
@@ -88,12 +88,12 @@ Returns: `types.CallToolResult`
 
 ## Alias `ToolFormat`
 
-Re-exported from [`parrot.tools.manager.ToolFormat`](ref:parrot.tools.manager).
+Re-exported from [`parrot.tools.manager.ToolFormat`](API-Reference-parrot.tools.manager).
 
 ## Alias `ToolManager`
 
-Re-exported from [`parrot.tools.manager.ToolManager`](ref:parrot.tools.manager).
+Re-exported from [`parrot.tools.manager.ToolManager`](API-Reference-parrot.tools.manager).
 
 ## Alias `ToolResult`
 
-Re-exported from [`parrot.tools.abstract.ToolResult`](ref:parrot.tools.abstract).
+Re-exported from [`parrot.tools.abstract.ToolResult`](API-Reference-parrot.tools.abstract).

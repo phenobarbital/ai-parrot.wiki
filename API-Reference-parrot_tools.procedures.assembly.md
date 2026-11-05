@@ -1,6 +1,6 @@
 # parrot_tools.procedures.assembly
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/procedures/assembly.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/procedures/assembly.py)
 
 Pure, deterministic assembly of one procedure answer (FEAT-601 M10).
 
@@ -30,11 +30,11 @@ Fields:
 
 ## Alias `RequestContext`
 
-Re-exported from [`parrot_tools.procedures.retrieval.RequestContext`](ref:parrot_tools.procedures.retrieval).
+Re-exported from [`parrot_tools.procedures.retrieval.RequestContext`](API-Reference-parrot_tools.procedures.retrieval).
 
 ## Alias `RetrievalResult`
 
-Re-exported from [`parrot_tools.procedures.retrieval.RetrievalResult`](ref:parrot_tools.procedures.retrieval).
+Re-exported from [`parrot_tools.procedures.retrieval.RetrievalResult`](API-Reference-parrot_tools.procedures.retrieval).
 
 ## Function `assemble_procedure`
 

@@ -1,6 +1,6 @@
 # parrot_formdesigner.core.tenant
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/core/tenant.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/core/tenant.py)
 
 Tenant declaration and authorization shared by the API and UI layers.
 
@@ -19,15 +19,15 @@ Public API:
 
 ## Alias `TenantConflictError`
 
-Re-exported from [`parrot_formdesigner.core.tenant_errors.TenantConflictError`](ref:parrot_formdesigner.core.tenant_errors).
+Re-exported from [`parrot_formdesigner.core.tenant_errors.TenantConflictError`](API-Reference-parrot_formdesigner.core.tenant_errors).
 
 ## Alias `TenantForbiddenError`
 
-Re-exported from [`parrot_formdesigner.core.tenant_errors.TenantForbiddenError`](ref:parrot_formdesigner.core.tenant_errors).
+Re-exported from [`parrot_formdesigner.core.tenant_errors.TenantForbiddenError`](API-Reference-parrot_formdesigner.core.tenant_errors).
 
 ## Alias `TenantNotDeclaredError`
 
-Re-exported from [`parrot_formdesigner.core.tenant_errors.TenantNotDeclaredError`](ref:parrot_formdesigner.core.tenant_errors).
+Re-exported from [`parrot_formdesigner.core.tenant_errors.TenantNotDeclaredError`](API-Reference-parrot_formdesigner.core.tenant_errors).
 
 ## Function `assert_body_tenant_matches`
 

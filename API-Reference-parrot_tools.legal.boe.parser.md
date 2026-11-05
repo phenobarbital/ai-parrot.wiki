@@ -1,6 +1,6 @@
 # parrot_tools.legal.boe.parser
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot-tools/src/parrot_tools/legal/boe/parser.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/legal/boe/parser.py)
 
 BOE (Boletin Oficial del Estado) consolidated-legislation XML parser.
 
@@ -56,33 +56,33 @@ Tolerant: on parse failure, the error is collected in ``ParsedNorm.errors``
 
 ## Alias `ArticleVersion`
 
-Re-exported from [`parrot_tools.legal.boe.models.ArticleVersion`](ref:parrot_tools.legal.boe.models).
+Re-exported from [`parrot_tools.legal.boe.models.ArticleVersion`](API-Reference-parrot_tools.legal.boe.models).
 
 ## Alias `HASH_NORM_VERSION`
 
-Re-exported from [`parrot_tools.legal.boe.hashing.HASH_NORM_VERSION`](ref:parrot_tools.legal.boe.hashing).
+Re-exported from [`parrot_tools.legal.boe.hashing.HASH_NORM_VERSION`](API-Reference-parrot_tools.legal.boe.hashing).
 
 ## Alias `ParsedNorm`
 
-Re-exported from [`parrot_tools.legal.boe.models.ParsedNorm`](ref:parrot_tools.legal.boe.models).
+Re-exported from [`parrot_tools.legal.boe.models.ParsedNorm`](API-Reference-parrot_tools.legal.boe.models).
 
 ## Alias `article_key`
 
-Re-exported from [`parrot_tools.legal.ids.article_key`](ref:parrot_tools.legal.ids).
+Re-exported from [`parrot_tools.legal.ids.article_key`](API-Reference-parrot_tools.legal.ids).
 
 ## Alias `is_valid_boe_id`
 
-Re-exported from [`parrot_tools.legal.ids.is_valid_boe_id`](ref:parrot_tools.legal.ids).
+Re-exported from [`parrot_tools.legal.ids.is_valid_boe_id`](API-Reference-parrot_tools.legal.ids).
 
 ## Attribute `logger`
 
 ## Alias `normalize_boe_id`
 
-Re-exported from [`parrot_tools.legal.ids.normalize_boe_id`](ref:parrot_tools.legal.ids).
+Re-exported from [`parrot_tools.legal.ids.normalize_boe_id`](API-Reference-parrot_tools.legal.ids).
 
 ## Alias `normalize_for_hash`
 
-Re-exported from [`parrot_tools.legal.boe.hashing.normalize_for_hash`](ref:parrot_tools.legal.boe.hashing).
+Re-exported from [`parrot_tools.legal.boe.hashing.normalize_for_hash`](API-Reference-parrot_tools.legal.boe.hashing).
 
 ## Function `parse_consolidated`
 
@@ -98,4 +98,4 @@ Returns: `ParsedNorm` — A ``ParsedNorm`` with the norma record, articulo recor
 
 ## Alias `seal_hash`
 
-Re-exported from [`parrot_tools.legal.boe.hashing.seal_hash`](ref:parrot_tools.legal.boe.hashing).
+Re-exported from [`parrot_tools.legal.boe.hashing.seal_hash`](API-Reference-parrot_tools.legal.boe.hashing).

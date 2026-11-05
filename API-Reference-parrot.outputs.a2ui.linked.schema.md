@@ -1,12 +1,12 @@
 # parrot.outputs.a2ui.linked.schema
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/outputs/a2ui/linked/schema.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/linked/schema.py)
 
 JSON Schema of ``parrot_data_sources`` (FEAT-598 M1, S7) — the published renderer contract.
 
 ## Alias `LinkedSources`
 
-Re-exported from [`parrot.outputs.a2ui.linked.models.LinkedSources`](ref:parrot.outputs.a2ui.linked.models).
+Re-exported from [`parrot.outputs.a2ui.linked.models.LinkedSources`](API-Reference-parrot.outputs.a2ui.linked.models).
 
 ## Attribute `SCHEMA_DRAFT`
 

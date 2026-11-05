@@ -1,6 +1,6 @@
 # parrot.tools.compression.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.0/packages/ai-parrot/src/parrot/tools/compression/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/compression/registry.py)
 
 Multi-source, immutable compressor configuration registry.
 
@@ -12,11 +12,11 @@ returned instance.
 
 ## Alias `CompressorConfig`
 
-Re-exported from [`parrot.tools.compression.config.CompressorConfig`](ref:parrot.tools.compression.config).
+Re-exported from [`parrot.tools.compression.config.CompressorConfig`](API-Reference-parrot.tools.compression.config).
 
 ## Alias `CompressorEntry`
 
-Re-exported from [`parrot.tools.compression.config.CompressorEntry`](ref:parrot.tools.compression.config).
+Re-exported from [`parrot.tools.compression.config.CompressorEntry`](API-Reference-parrot.tools.compression.config).
 
 ## Class `CompressorRegistry`
 
@@ -86,6 +86,6 @@ Type: `tuple[str, ...]`
 
 ## Alias `known_codecs`
 
-Re-exported from [`parrot.tools.compression.protocol.known_codecs`](ref:parrot.tools.compression.protocol).
+Re-exported from [`parrot.tools.compression.protocol.known_codecs`](API-Reference-parrot.tools.compression.protocol).
 
 ## Attribute `logger`
