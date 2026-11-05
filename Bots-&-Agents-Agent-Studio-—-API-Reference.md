@@ -928,8 +928,8 @@ agent's instance from its current on-disk/registry definition:
 > partitioning of the assistant, registry-only lifecycle and the scope plumbing for tools. A release is
 > still **not declared tenant-ready** until the release gate below is met across FEAT-605, FEAT-621 and
 > FEAT-622: a host keeps `studio_enabled=False` for its tenants until then. Companion guides:
-> [[Bots-&-Agents-Agent-Studio-—-database-storage-(host-guide)]] (storage, migrations, runtime) and
-> [[Tools-&-Toolkits-Host-toolkits-for-Agent-Studio]] (host toolkits, tenant tooling policy).
+> [`wiki/bots/agentstudio/db-storage.md`](Bots-%26-Agents-Agent-Studio-%E2%80%94-database-storage-%28host-guide%29) (storage, migrations, runtime) and
+> [`wiki/tools/toolkits/host-toolkits.md`](Tools-%26-Toolkits-Host-toolkits-for-Agent-Studio) (host toolkits, tenant tooling policy).
 
 An **opted-in host** is one where `app["scope_resolver"]` (or the legacy
 `app["ui_surfaces_scope_resolver"]`) is installed. The **tenant path** is an opted-in host. Resolver

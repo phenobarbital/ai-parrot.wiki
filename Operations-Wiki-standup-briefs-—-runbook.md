@@ -2,7 +2,7 @@
 
 Operational procedures for `wikitoolkit standup` (FEAT-627). The command
 reference covers options, sections, identity, configuration and the MCP tool:
-see [[LLM-Wiki-wikitoolkit-standup]]. Run every command inside an
+see [wiki/wiki/standup.md](LLM-Wiki-wikitoolkit-standup). Run every command inside an
 activated virtual environment.
 
 ## Generate a brief

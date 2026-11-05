@@ -4,8 +4,8 @@ title: "9. Ontologic RAG — graph first retrieval, intent routing & multi tenan
 
 # 9. Ontologic RAG — graph-first retrieval, intent routing & multi-tenant knowledge
 
-> Part of the [[Architecture-AI-Parrot-—-Exposure,-Interoperability-&-Hardening-Architecture]] set.
-> Previous: [[Architecture-8.-AgentsFlow-—-DAG-first-orchestration-with-per-node-FSM]]
+> Part of the [Exposure, Interoperability & Hardening](Architecture-AI-Parrot-%E2%80%94-Exposure%2C-Interoperability-%26-Hardening-Architecture) set.
+> Previous: [AgentsFlow](Architecture-8.-AgentsFlow-%E2%80%94-DAG-first-orchestration-with-per-node-FSM)
 >
 > Ontologic RAG solves a class of problems that pure vector search cannot:
 > structural reasoning over typed relationships.  "Who reports to Jesús?"

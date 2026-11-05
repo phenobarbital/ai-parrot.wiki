@@ -206,7 +206,7 @@ pytest tests/knowledge/wiki/test_repo_scan.py \
 
 ## Read next
 
-- [[LLM-Wiki-LLM-Wiki-—-an-agent-maintained-knowledge-repository]] — the 3-layer architecture and agent-side
+- [LLM Wiki](LLM-Wiki-LLM-Wiki-%E2%80%94-an-agent-maintained-knowledge-repository) — the 3-layer architecture and agent-side
   `LLMWikiToolkit`.
-- [[Knowledge-PageIndex-—-Tree-Based-RAG-for-Document-Retrieval]] — the writable page tree used by the
+- [PageIndex](Knowledge-PageIndex-%E2%80%94-Tree-Based-RAG-for-Document-Retrieval) — the writable page tree used by the
   LLM ingest path.

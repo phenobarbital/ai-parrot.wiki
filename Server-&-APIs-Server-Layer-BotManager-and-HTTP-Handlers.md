@@ -32,14 +32,14 @@ an `AbstractBot`.
 ## Public API
 
 - `parrot.manager` — package facade. Lazily exports `BotManager`, `EphemeralRegistry` and `EphemeralAgentStatus` (raises an install hint if `ai-parrot-server` is missing).
-- [[API-Reference-parrot.manager.manager]] — defines `BotManager`, `ReloadResult`, `AgentNotFoundError` and `AgentReloadError`.
+- [`parrot.manager.manager`](API-Reference-parrot.manager.manager) — defines `BotManager`, `ReloadResult`, `AgentNotFoundError` and `AgentReloadError`.
 - `parrot.handlers` — package with lazy exports such as `ChatbotHandler`, `BotConfigHandler`, `DatasetManagerHandler`, `VectorStoreHandler`.
-- [[API-Reference-parrot.handlers.chat]] — `ChatHandler` (chat with a named chatbot), `BotHandler`, `BotManagement`.
-- [[API-Reference-parrot.handlers.agent]] — `AgentTalk`, the universal agent conversation handler (POST chat, PATCH tool configuration).
-- [[API-Reference-parrot.handlers.infographic]] — `InfographicTalk(AgentTalk)`: infographic generation, templates, themes, render jobs.
-- [[API-Reference-parrot.handlers.crew]] — `CrewHandler`, `CrewExecutionHandler`, `CrewExecutionHistoryHandler`, `CrewToolCatalogHandler`, `CrewSpecialNodeCatalogHandler`.
-- [[API-Reference-parrot.handlers.studio]] — Agent Studio route registration: `setup_studio_routes`, `STUDIO_PREFIX`.
-- [[API-Reference-parrot.handlers.scope]] — `RequestScope`, `ScopeResolver`, `SessionScopeResolver`, `get_scope_resolver`, `resolve_request_tenant`.
+- [`parrot.handlers.chat`](API-Reference-parrot.handlers.chat) — `ChatHandler` (chat with a named chatbot), `BotHandler`, `BotManagement`.
+- [`parrot.handlers.agent`](API-Reference-parrot.handlers.agent) — `AgentTalk`, the universal agent conversation handler (POST chat, PATCH tool configuration).
+- [`parrot.handlers.infographic`](API-Reference-parrot.handlers.infographic) — `InfographicTalk(AgentTalk)`: infographic generation, templates, themes, render jobs.
+- [`parrot.handlers.crew`](API-Reference-parrot.handlers.crew) — `CrewHandler`, `CrewExecutionHandler`, `CrewExecutionHistoryHandler`, `CrewToolCatalogHandler`, `CrewSpecialNodeCatalogHandler`.
+- [`parrot.handlers.studio`](API-Reference-parrot.handlers.studio) — Agent Studio route registration: `setup_studio_routes`, `STUDIO_PREFIX`.
+- [`parrot.handlers.scope`](API-Reference-parrot.handlers.scope) — `RequestScope`, `ScopeResolver`, `SessionScopeResolver`, `get_scope_resolver`, `resolve_request_tenant`.
 - `parrot.server` — distribution metadata only (`__version__`).
 
 Key `BotManager` methods (all verified in `manager/manager.py`):
@@ -184,6 +184,6 @@ returned; `AgentAccessDenied` propagates.
 
 ## Related
 
-- [[Server-&-APIs-Infographic-Handler-—-Frontend-API-Contract]] — full endpoint map for `InfographicTalk`.
-- [[Server-&-APIs-Admin-UI-(FEAT-468)]] — the web UI that consumes these endpoints.
-- [[Server-&-APIs-API-Endpoints-Reference]] — HTTP endpoint notes for the server.
+- [Infographic Handler Frontend API Contract](Server-%26-APIs-Infographic-Handler-%E2%80%94-Frontend-API-Contract) — full endpoint map for `InfographicTalk`.
+- [Admin UI](Server-%26-APIs-Admin-UI-%28FEAT-468%29) — the web UI that consumes these endpoints.
+- [API Endpoints](Server-%26-APIs-API-Endpoints-Reference) — HTTP endpoint notes for the server.

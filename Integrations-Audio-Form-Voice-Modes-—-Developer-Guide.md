@@ -4,7 +4,7 @@
 **Package**: `parrot-formdesigner`
 **Min version**: 1.x
 
-> **Prerequisites**: read [[Outputs-&-A2UI-FormDesigner-Audio-Renderer]]
+> **Prerequisites**: read [`formdesigner-audio-renderer.md`](Outputs-%26-A2UI-FormDesigner-Audio-Renderer)
 > for the baseline FEAT-224 architecture. This guide documents the FEAT-236
 > extensions: SuperTonic TTS, the VoiceMode taxonomy, hybrid answer flows, and the
 > low-confidence STT confirmation gate.
@@ -2810,4 +2810,4 @@ Yes. The typical flow is:
 ---
 
 *Documentation for parrot-formdesigner — FEAT-236 Audio Renderer Form (Voice Modes).*
-*See also: [[Outputs-&-A2UI-FormDesigner-Audio-Renderer]] (FEAT-224 baseline).*
+*See also: [`formdesigner-audio-renderer.md`](Outputs-%26-A2UI-FormDesigner-Audio-Renderer) (FEAT-224 baseline).*

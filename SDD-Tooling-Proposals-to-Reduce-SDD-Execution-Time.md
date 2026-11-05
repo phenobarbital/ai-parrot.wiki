@@ -210,7 +210,7 @@ Every change must be able to be disabled through policy/configuration. Roll back
 
 - [Worker: orchestration and closeout cycle](https://github.com/phenobarbital/ai-parrot/blob/main/.claude/agents/sdd-worker.md): waiting, consolidation, feedback, adversarial review and SDD state.
 - [Coder contract](https://github.com/phenobarbital/ai-parrot/blob/main/.claude/agents/sdd-coder.md): scope, validation and delivery.
-- [[SDD-Tooling-sdd-worker-as-orchestrator-of-parallel-sdd-coder-seats-(FEAT-549)]]: routing, suspensions, telemetry and test selection. Some general examples may differ from the updated prompt; verify the effective contract before implementing.
+- [Orchestrator documentation](SDD-Tooling-sdd-worker-as-orchestrator-of-parallel-sdd-coder-seats-%28FEAT-549%29): routing, suspensions, telemetry and test selection. Some general examples may differ from the updated prompt; verify the effective contract before implementing.
 - [Job wait](https://github.com/phenobarbital/ai-parrot/blob/main/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/jobs.py): return on completion or timeout.
 - [Toolkit](https://github.com/phenobarbital/ai-parrot/blob/main/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/toolkit.py): `coder_wait` interface and per-seat summary.
 - [Seat summary](https://github.com/phenobarbital/ai-parrot/blob/main/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/summary.py) and [telemetry](https://github.com/phenobarbital/ai-parrot/blob/main/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/telemetry.py): aggregation and projection of attempts.

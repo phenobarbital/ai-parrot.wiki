@@ -418,6 +418,6 @@ claimed anywhere in this repository.
 
 ## Related
 
-- [[Tools-&-Toolkits-Expose-Toolkits-as-Local-MCP-(`parrot-mcp-local`)]] — the configuration and
+- [Local MCP toolkits](Tools-%26-Toolkits-Expose-Toolkits-as-Local-MCP-%28%60parrot-mcp-local%60%29) — the configuration and
   serving machinery this feature plugs into.
 - `sdd/specs/tool-optimizations.spec.md` — the authoritative specification.

@@ -1,7 +1,7 @@
 # 4. Interaction surface — WebSockets, audio, integrations
 
-> Part of the [[Architecture-AI-Parrot-—-Exposure,-Interoperability-&-Hardening-Architecture]] set.
-> Previous: [[Architecture-3.-Toolkits-for-third-party-services-and-Cloud-Security-composition]] · Next: [[Architecture-5.-Hardening-—-anti-prompt-injection,-PBAC-and-tool-gating]]
+> Part of the [Exposure, Interoperability & Hardening](Architecture-AI-Parrot-%E2%80%94-Exposure%2C-Interoperability-%26-Hardening-Architecture) set.
+> Previous: [Toolkits](Architecture-3.-Toolkits-for-third-party-services-and-Cloud-Security-composition) · Next: [Hardening](Architecture-5.-Hardening-%E2%80%94-anti-prompt-injection%2C-PBAC-and-tool-gating)
 
 AI-Parrot speaks to humans through a deliberately polyglot front. Every
 channel resolves down to the same agent / chatbot abstractions; the

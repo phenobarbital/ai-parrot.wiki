@@ -37,7 +37,7 @@ PageIndex stores a document as a *lean tree*: a JSON table-of-contents (titles,
 summaries, metadata) plus per-node markdown sidecars. It is **writable** — an
 agent authors durable pages with `add_node`, `insert_content`, `tag_node`, and
 `update_node_content`, and retrieves them with hybrid BM25 + LLM-walk search
-that returns citable section titles. See [[Knowledge-PageIndex-—-Tree-Based-RAG-for-Document-Retrieval]].
+that returns citable section titles. See [PageIndex](Knowledge-PageIndex-%E2%80%94-Tree-Based-RAG-for-Document-Retrieval).
 
 ### GraphIndex — the knowledge graph the agent grows
 
@@ -121,12 +121,12 @@ pytest examples/knowledge_wiki/ -v
 
 ## Read next
 
-- [[LLM-Wiki-WikiToolkit-as-Claude-Code-infrastructure]] —
+- [WikiToolkit as Claude Code infrastructure](LLM-Wiki-WikiToolkit-as-Claude-Code-infrastructure) —
   `wikitoolkit build` + `parrot claude install`: the wiki as a
   codebase knowledge graph for coding assistants.
-- [[Memory-Dream-Cycle-—-episodic-→-wiki-brain-consolidation]] — an offline consolidation pipeline that
+- [Dream Cycle](Memory-Dream-Cycle-%E2%80%94-episodic-%E2%86%92-wiki-brain-consolidation) — an offline consolidation pipeline that
   distills an agent's episodic memories into wiki pages on its own
   personal brain, reusing this same `wiki.db` storage format.
-- [[Knowledge-PageIndex-—-Tree-Based-RAG-for-Document-Retrieval]]
+- [PageIndex](Knowledge-PageIndex-%E2%80%94-Tree-Based-RAG-for-Document-Retrieval)
 - [Memory & Knowledge](https://phenobarbital.github.io/ai-parrot/docs/chapters/memory-knowledge/)
-- [[Stores-&-Loaders-Parent-Child-Retrieval-(Small-to-Big)]]
+- [Parent-Child Retrieval](Stores-%26-Loaders-Parent-Child-Retrieval-%28Small-to-Big%29)

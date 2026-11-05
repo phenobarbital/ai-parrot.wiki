@@ -114,7 +114,7 @@ decides what to say on its own (restricted mode).
 > LITE. Always use `livekit_url` + `livekit_client_token`.
 
 This guide covers **FULL Mode only**. Phase C (LiveKit Agents worker) was removed
-in FEAT-249; see the [[Server-&-APIs-Avatar-Technical-Guide-(LiveAvatar-Phase-A)-for-Frontend]]
+in FEAT-249; see the [Mode A / B / C / D taxonomy](Server-%26-APIs-Avatar-Technical-Guide-%28LiveAvatar-Phase-A%29-for-Frontend)
 for the updated map of voice modes.
 
 ---
@@ -704,5 +704,5 @@ Frontend                      ai-parrot
 
 **Related documents**:
 - Backend specification: `sdd/specs/liveavatar-fullmode-speaktext.spec.md` (FEAT-248)
-- Native voice (Phase C): ~~[[Server-&-APIs-DEPRECATED-Native-Voice-Avatar-(LiveAvatar-Phase-C)-Technical-Guide-for-Frontend]]~~ *(removed in FEAT-249)*
-- LITE (Phase A): [[Server-&-APIs-Avatar-Technical-Guide-(LiveAvatar-Phase-A)-for-Frontend]]
+- Native voice (Phase C): ~~[`liveavatar-phase-c-frontend-guide.md`](Server-%26-APIs-DEPRECATED-Native-Voice-Avatar-%28LiveAvatar-Phase-C%29-Technical-Guide-for-Frontend)~~ *(removed in FEAT-249)*
+- LITE (Phase A): [`liveavatar-frontend-guide.md`](Server-%26-APIs-Avatar-Technical-Guide-%28LiveAvatar-Phase-A%29-for-Frontend)

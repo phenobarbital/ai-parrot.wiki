@@ -74,7 +74,7 @@ which `AbstractBot._configure_prompt_builder()` fills from `GROUNDING_SENTINELS`
 
 The phrases are **assertion targets**: `test_jira_grounding_layer.py` and
 `test_jira_specialist_grounding.py` read them from `GROUNDING_SENTINELS`, so change them only
-there. To add a language see [[Prompts-Output-Language-(FEAT-638)]].
+there. To add a language see [`prompts/output-language.md`](Prompts-Output-Language-%28FEAT-638%29).
 
 ---
 

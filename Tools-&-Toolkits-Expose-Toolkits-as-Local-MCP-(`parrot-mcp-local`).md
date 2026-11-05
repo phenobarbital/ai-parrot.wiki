@@ -254,7 +254,7 @@ MCP host's caller (the model) must pass `confirm: true` explicitly.
 
 ## Related
 
-- [[Tools-&-Toolkits-Tool-optimizations-for-Claude-Code-and-Codex-(FEAT-543)]] — the
+- [Tool optimizations (FEAT-543)](Tools-%26-Toolkits-Tool-optimizations-for-Claude-Code-and-Codex-%28FEAT-543%29) — the
   `local-git`, `bounded-source` and `targeted-writer` toolkits configured
   through this machinery, including the `llm_kwargs` example and the
   opt-in host read guards.
@@ -290,7 +290,7 @@ parrot mcp-local sdd-coder --config examples/sdd-coder-mcp.yaml   # serve straig
 The roster (which models fill which seat, and their fallbacks) lives
 entirely in the yaml's `kwargs.roster` — nothing is hardcoded in Python or
 in the `sdd-worker`/`sdd-coder` prompts. See
-[[SDD-Tooling-sdd-worker-as-orchestrator-of-parallel-sdd-coder-seats-(FEAT-549)]]
+[`wiki/sdd-tooling/dev_loop/sdd-coder-orchestrator.md`](SDD-Tooling-sdd-worker-as-orchestrator-of-parallel-sdd-coder-seats-%28FEAT-549%29)
 for the full install steps, roster semantics, the orchestrator loop, and
 known gotchas (the Gemini 3 `thought_signature` echo requirement,
 `GEMINI_API_KEY` resolution via `navconfig`).

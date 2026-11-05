@@ -137,7 +137,7 @@ requirements is instead a `422` (validation gate — see below).
 `descriptor` is the FEAT-326 `SectionDescriptor` (`parrot.tools.infographic_sections`) —
 it declares which data fills each template section, and drives **fail-fast,
 aggregating** validation (§ below) before anything renders. See
-[[Tools-&-Toolkits-InfographicToolkit-—-Reference]]
+[`wiki/tools/toolkits/infographic_toolkit.md`](Tools-%26-Toolkits-InfographicToolkit-%E2%80%94-Reference)
 for the full model reference; it is imported here unchanged.
 
 **Payload assembly (v1 scope)**: a section may name at most ONE dataset
@@ -297,6 +297,6 @@ cross-cutting concern.
 
 ## See Also
 
-- [[Tools-&-Toolkits-InfographicToolkit-—-Reference]] —
+- [`wiki/tools/toolkits/infographic_toolkit.md`](Tools-%26-Toolkits-InfographicToolkit-%E2%80%94-Reference) —
   `InfographicToolkit` / `SectionDescriptor` reference (FEAT-197/326).
 - `sdd/specs/infographic-render-endpoint.spec.md` — full design record (FEAT-327).

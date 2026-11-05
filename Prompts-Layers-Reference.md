@@ -5,9 +5,9 @@ available in AI-Parrot's composable prompt system. Each layer is an immutable
 `PromptLayer` dataclass that renders one semantic section of the system prompt.
 
 For the user guide (how to compose layers into a builder), see the
-[[Prompts-PromptBuilder-User-Guide]].
+[PromptBuilder User Guide](Prompts-PromptBuilder-User-Guide).
 For customization of variables, see the
-[[Prompts-PromptBuilder-—-User-Modifiable-Variables]].
+[Variables Reference](Prompts-PromptBuilder-%E2%80%94-User-Modifiable-Variables).
 
 ---
 
@@ -444,7 +444,7 @@ language; replies follow the user; identifiers and quoted content stay verbatim.
 | **Condition** | None — when `language` is unset the layer is **removed** at configure time |
 | **Variables** | `$output_language` (display name from `SUPPORTED_LANGUAGES`) |
 
-See [[Prompts-Output-Language-(FEAT-638)]].
+See [`output-language.md`](Prompts-Output-Language-%28FEAT-638%29).
 
 ---
 

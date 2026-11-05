@@ -45,7 +45,7 @@ pipeline against a **dialect** that declared itself A2UI v1.0
 (`google/A2UI` `specification/v1_0`). **FEAT-470** closes that gap: every
 message this codebase emits is now the genuine v1.0 wire (envelope-by-key,
 `version: "v1.0"`, top-level component props). Full technical reference:
-[[Outputs-&-A2UI-A2UI-v1.0-Wire-(FEAT-470)]].
+[`wiki/outputs/a2ui-v1.md`](Outputs-%26-A2UI-A2UI-v1.0-Wire-%28FEAT-470%29).
 
 ### Envelope shape
 
@@ -122,7 +122,7 @@ changed. Tool/toolkit call sites do not need to change.
 
 FEAT-469 adds the runtime that dispatches `callAgentFunction`/`action`/
 `callRendererFunction`/`rendererFunctionResponse` — see
-[[Bots-&-Agents-A2UI-Agent-Functions-Runtime-—-the-v1.0-RPC-leg-(FEAT-469)]]
+[`wiki/bots/outputs/a2ui-agent-functions.md`](Bots-%26-Agents-A2UI-Agent-Functions-Runtime-%E2%80%94-the-v1.0-RPC-leg-%28FEAT-469%29)
 for the full picture. Additive only; no dialect/wire shape changes. What
 existing callers need to know:
 

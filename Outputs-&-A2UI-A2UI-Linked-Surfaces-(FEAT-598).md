@@ -70,7 +70,7 @@ one of three data origins:
    `{"kind": "derived", "from": "rows", "transform": {"ops": [{"op": "group_by", …}]}}` — a categorical aggregation of
    those same rows computed on the client, with no second call).
 
-`qs_build_linked_dashboard` (see [[Tools-&-Toolkits-QuerysourceToolkit]]) emits this shape from a
+`qs_build_linked_dashboard` (see [querysource-toolkit.md](Tools-%26-Toolkits-QuerysourceToolkit)) emits this shape from a
 `sources` map plus widgets with `source` / `slug` / `data`. The [Polestar example](https://github.com/phenobarbital/ai-parrot/blob/main/examples/a2ui/README.md) loads
 with 4 QuerySource calls instead of the 8 per-widget calls of its first version.
 

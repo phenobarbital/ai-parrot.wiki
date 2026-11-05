@@ -2,7 +2,7 @@
 
 > **Feature**: FEAT-732
 > **Package**: `parrot-formdesigner` >= 1.3.0
-> **Builds on**: FEAT-728 ([[Outputs-&-A2UI-FormBuilder-—-LLM-answer-plausibility-enforcement]])
+> **Builds on**: FEAT-728 ([`formdesigner-llm-validation-enforcement.md`](Outputs-%26-A2UI-FormBuilder-%E2%80%94-LLM-answer-plausibility-enforcement))
 
 This document describes the validation audit trail in `parrot-formdesigner`. The audit trail provides deterministic, tamper-evident evidence of validation checks executed during form submissions, recorded per submission in PostgreSQL.
 

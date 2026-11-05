@@ -127,7 +127,7 @@ FTS/hybrid — proven directly in
 and again at end-to-end scope in `test_lancedb_store.py::TestNoNetwork`.
 But **storage locality alone does not make an agent offline** — a remote
 embedding provider or a remote LLM still dials out. See
-[[Stores-&-Loaders-Fully-offline-local-agent-with-LanceDB-(FEAT-542)]] for the
+[`wiki/stores/lancedb-offline-profile.md`](Stores-%26-Loaders-Fully-offline-local-agent-with-LanceDB-%28FEAT-542%29) for the
 fully offline local-agent profile (local embedding model + local LLM,
 egress denied end to end) and its provisioning/failure-mode documentation.
 

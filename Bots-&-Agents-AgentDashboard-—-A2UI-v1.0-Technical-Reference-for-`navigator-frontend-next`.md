@@ -671,7 +671,7 @@ theme schema has no `--accent-*`/`--neutral-muted` of its own):
 Lowered fallback (any lane without viz-core support, or without a graph
 engine): `Card{Column[Text description, Text title?, Text caption, Column
 edge-list, Text graph-source]}`, `parrot_variant: "graph"` — see
-[`wiki/outputs/a2ui-v1.md`](Outputs-&-A2UI-A2UI-v1.0-Wire-(FEAT-470)#graph--the-viz-core-workflowstate-machine-component-feat-529)
+[`wiki/outputs/a2ui-v1.md`](Outputs-%26-A2UI-A2UI-v1.0-Wire-%28FEAT-470%29#graph--the-viz-core-workflowstate-machine-component-feat-529)
 for the exhaustive lowering-role table, the mermaid codec subset, and the
 layout/degradation contract (force → layered, oversize → truncated edge
 list, both recorded).
@@ -821,7 +821,7 @@ The renderer lane fetches data using the viewer's JWT authentication, applying D
 
 Route rule: a single query-slug is fetched from `POST /api/v2/services/queries/{slug}` (the optimised single-query handler); a descriptor with a `tenant` uses `/api/v1/{tenant}/queries/{slug}`; only `is_multiquery` descriptors go to `/api/v3/queries/{slug}` (the MultiQS pipeline handler). Tool-built envelopes are definition-only by default (`rows: []`, `snapshot_at: null`), so the lane's on-mount fetch is the only execution of each query.
 
-Loading states include active fetch indicators, "unavailable" for denied requests, and "data as of" timestamps for share-token views. See [[Outputs-&-A2UI-A2UI-Linked-Surfaces-(FEAT-598)]] for complete details.
+Loading states include active fetch indicators, "unavailable" for denied requests, and "data as of" timestamps for share-token views. See [../outputs/a2ui-linked-surfaces.md](Outputs-%26-A2UI-A2UI-Linked-Surfaces-%28FEAT-598%29) for complete details.
 
 **Linked dashboards — `kind: "derived"`.** Every `parrot_data_sources` entry carries a `kind`: `query_slug` (fetched; a descriptor without `kind` is one) or `derived` (`{"kind": "derived", "from": "<sibling key>", "transform": {"ops": […]}, "target": "/<key>/rows"}`). The dashboard owns its sources: fetch each `query_slug` source **once per pass** however many components bind `/<key>/rows` or `/<key>/rows/0/<col>` (six KPICards over one `kpis` query), and compute a `derived` view locally from its parent's full fetched frame with the DSL — never POST it, never schedule it, never send it params; recompute it whenever its parent produces a new frame, refresh its parent when the user refreshes it, and mark it `error` when the parent fails (keep the snapshot). `contract/fixtures/parity/derived_dashboard.json` is the executable contract (order, fetched keys, ignored params, rows).
 

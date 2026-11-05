@@ -113,7 +113,7 @@ credentials retain their previous behavior. A tool that needs an unconnected
 provider returns an MCP error result rather than writing guidance outside the
 JSON-RPC stream. The result contains `isError`, a text item, and the complete
 `AuthRequiredPayload` in `structuredContent`; see
-[Credentials and identity](Tools-&-Toolkits-Expose-Toolkits-as-Local-MCP-(`parrot-mcp-local`)#credentials-and-identity)
+[Credentials and identity](Tools-%26-Toolkits-Expose-Toolkits-as-Local-MCP-%28%60parrot-mcp-local%60%29#credentials-and-identity)
 for an example.
 
 ## agentd

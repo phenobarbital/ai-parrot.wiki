@@ -20,7 +20,7 @@ Two ways of working:
   returns a structured `QAReport` with a CI exit code and JUnit XML.
 
 If you want deterministic, catalogued navigation on top of your own Chrome
-profile instead, see [[Bots-&-Agents-WebNavigatorAgent-—-Catalogued-Web-Navigation-on-Your-Chrome-Profile]].
+profile instead, see [WebNavigatorAgent](Bots-%26-Agents-WebNavigatorAgent-%E2%80%94-Catalogued-Web-Navigation-on-Your-Chrome-Profile).
 
 ## Architecture
 
@@ -109,7 +109,7 @@ user-data directory, then point `WebAgent` at it.
 !!! warning "Chrome ≥ 136 requires an explicit `--user-data-dir`"
     Chrome refuses `--remote-debugging-port` on the default profile. Use a
     dedicated directory — a copy of your real profile works well (see
-    [copying the profile](Bots-&-Agents-WebNavigatorAgent-—-Catalogued-Web-Navigation-on-Your-Chrome-Profile#copying-your-chrome-profile)).
+    [copying the profile](Bots-%26-Agents-WebNavigatorAgent-%E2%80%94-Catalogued-Web-Navigation-on-Your-Chrome-Profile#copying-your-chrome-profile)).
 
 === "Linux"
 
@@ -266,7 +266,7 @@ snippet, and `examples/qa-tests-sample.json` for the file format
 
 ## See also
 
-- [[Bots-&-Agents-WebNavigatorAgent-—-Catalogued-Web-Navigation-on-Your-Chrome-Profile]] — catalogued, deterministic
+- [WebNavigatorAgent](Bots-%26-Agents-WebNavigatorAgent-%E2%80%94-Catalogued-Web-Navigation-on-Your-Chrome-Profile) — catalogued, deterministic
   navigation with `WebBrowsingToolkit` on a real Chrome profile.
 - [Design note — WebAgent Chrome DevTools MCP](https://phenobarbital.github.io/ai-parrot/docs/superpowers/specs/2026-08-04-web-agent-chrome-devtools-design/)
-- [[MCP-&-A2A-Create-and-configure-agent]]
+- [MCP Sessions](MCP-%26-A2A-Create-and-configure-agent)

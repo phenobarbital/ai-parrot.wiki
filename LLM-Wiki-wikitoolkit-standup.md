@@ -6,7 +6,7 @@
 It reads work items from the wiki knowledge graph and, optionally, adds a short
 model summary on top. The same brief is available to agents through the
 `wiki_standup` MCP tool. Cron schedules and recovery steps are in the
-[[Operations-Wiki-standup-briefs-—-runbook]].
+[standup runbook](Operations-Wiki-standup-briefs-%E2%80%94-runbook).
 
 ```bash
 wikitoolkit standup                               # daily brief: stores a page + writes a file

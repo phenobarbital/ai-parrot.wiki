@@ -57,11 +57,11 @@ derives from `BedrockConverseBase`, itself an `AbstractClient`.
 
 ## Public API
 
-- [[API-Reference-parrot.clients.base]] — `AbstractClient`, `LLM_PRESETS`, `StreamingRetryConfig`, `RetryConfig`, `TokenRetryMixin`, `MessageResponse`.
-- [[API-Reference-parrot.clients.factory]] — `LLMFactory` and the lazily populated `SUPPORTED_CLIENTS` registry.
-- [[API-Reference-parrot.clients.openai_base]] — `OpenAIBaseClient`, the shared base of OpenAI-compatible providers.
-- [[API-Reference-parrot.clients.protocols]] — `VoiceCapable`, a `runtime_checkable` Protocol for clients with `stream_voice()`.
-- [[API-Reference-parrot.clients.budget]] — cumulative question-budget ledger (see the token budgets page).
+- [`parrot.clients.base`](API-Reference-parrot.clients.base) — `AbstractClient`, `LLM_PRESETS`, `StreamingRetryConfig`, `RetryConfig`, `TokenRetryMixin`, `MessageResponse`.
+- [`parrot.clients.factory`](API-Reference-parrot.clients.factory) — `LLMFactory` and the lazily populated `SUPPORTED_CLIENTS` registry.
+- [`parrot.clients.openai_base`](API-Reference-parrot.clients.openai_base) — `OpenAIBaseClient`, the shared base of OpenAI-compatible providers.
+- [`parrot.clients.protocols`](API-Reference-parrot.clients.protocols) — `VoiceCapable`, a `runtime_checkable` Protocol for clients with `stream_voice()`.
+- [`parrot.clients.budget`](API-Reference-parrot.clients.budget) — cumulative question-budget ledger (see the token budgets page).
 
 The package `parrot.clients` re-exports `LLM_PRESETS`, `AbstractClient`,
 `OpenAIBaseClient` and `StreamingRetryConfig`.
@@ -251,7 +251,7 @@ distribution's `pyproject.toml`, the same way the satellite packages do.
 
 ## Related
 
-- [[Clients-Per-Loop-LLM-Client-Cache]] — how `_ensure_client()` caches one SDK client per loop.
-- [[Clients-OpenAI-Compatible-Client-Base-(`OpenAIBaseClient`)]] — the shared base for OpenAI-compatible providers.
-- [[Clients-Question-Token-Budgets-(Bedrock-Converse,-Nova-text,-Bedrock-Mantle)]] — cumulative budgets enforced on public text methods.
-- [[Memory-Conversation-History-Ownership]] — why `AbstractBot` owns history and clients stay memory-less.
+- [Per Loop LLM Client Cache](Clients-Per-Loop-LLM-Client-Cache) — how `_ensure_client()` caches one SDK client per loop.
+- [OpenAI Compatible Client Base](Clients-OpenAI-Compatible-Client-Base-%28%60OpenAIBaseClient%60%29) — the shared base for OpenAI-compatible providers.
+- [Question Token Budgets](Clients-Question-Token-Budgets-%28Bedrock-Converse%2C-Nova-text%2C-Bedrock-Mantle%29) — cumulative budgets enforced on public text methods.
+- [Conversation History Ownership](Memory-Conversation-History-Ownership) — why `AbstractBot` owns history and clients stay memory-less.

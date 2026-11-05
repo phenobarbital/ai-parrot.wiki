@@ -300,4 +300,4 @@ toolkit = MultiStoreSearchToolkit(origins=[
 - `parrot.models.SearchOriginKind`, `OriginHit`, `OriginSection`,
   `MultiSearchResponse`, `MultiSearch`
 
-See also: [[Knowledge-PageIndex-—-Tree-Based-RAG-for-Document-Retrieval]], [[LLM-Wiki-LLM-Wiki-—-an-agent-maintained-knowledge-repository]].
+See also: [PageIndex](Knowledge-PageIndex-%E2%80%94-Tree-Based-RAG-for-Document-Retrieval), [LLM Wiki](LLM-Wiki-LLM-Wiki-%E2%80%94-an-agent-maintained-knowledge-repository).

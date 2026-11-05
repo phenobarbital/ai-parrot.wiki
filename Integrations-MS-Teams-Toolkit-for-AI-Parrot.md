@@ -404,7 +404,7 @@ FormDesigner can export any form as an MS Teams Adaptive Card (`GET …/forms/{f
 The bot receives the card's Submit, verifies the `_formdesigner` envelope and forwards the answers to
 `POST …/forms/{form_uid}/data`. Configure `formdesigner_allowed_hosts` (and optionally
 `formdesigner_submit_token` / `formdesigner_submit_secret`) on the bot. Full guide:
-[[Integrations-FormDesigner-→-MS-Teams-Adaptive-Card-renderer-and-bot-submit-path-(FEAT-551)]].
+[wiki/integrations/formdesigner-msteams-renderer.md](Integrations-FormDesigner-%E2%86%92-MS-Teams-Adaptive-Card-renderer-and-bot-submit-path-%28FEAT-551%29).
 
 ## Troubleshooting
 

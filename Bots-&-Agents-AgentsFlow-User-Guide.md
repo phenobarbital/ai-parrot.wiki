@@ -7,9 +7,9 @@ specify conditions for each edge, and attach custom predicates or CEL
 expressions for conditional routing.
 
 For a reference of every node type you can use in a flow, see the
-[[Flows-Node-Types-Reference]].  
+[Node Types Reference](Flows-Node-Types-Reference).  
 For a higher-level orchestrator with built-in pipeline/parallel/loop modes
-and synthesis, see the [[Bots-&-Agents-AgentCrew-User-Guide]].
+and synthesis, see the [AgentCrew User Guide](Bots-%26-Agents-AgentCrew-User-Guide).
 
 ---
 
@@ -416,7 +416,7 @@ in the next wave, once both complete.
     one branch fires, the unvisited `EndNode` may block the flow from
     completing cleanly. Use a `SynthesisNode` or a shared convergence node
     to merge branches before reaching `__end__`. See the
-    [[Flows-DecisionFlowNode-Usage-Guide]] for documented
+    [Decision Node Usage Guide](Flows-DecisionFlowNode-Usage-Guide) for documented
     workarounds.
 
 ---
@@ -681,6 +681,6 @@ kill-and-resume + re-fork example (Redis only — no LLM API key needed).
 
 ## See Also
 
-- [[Flows-Node-Types-Reference]] — all node types, registry, custom nodes
-- [[Bots-&-Agents-AgentCrew-User-Guide]] — sequential/parallel/flow/loop orchestration
-- [[Flows-DecisionFlowNode-Usage-Guide]] — deep dive on decision nodes
+- [Node Types Reference](Flows-Node-Types-Reference) — all node types, registry, custom nodes
+- [AgentCrew User Guide](Bots-%26-Agents-AgentCrew-User-Guide) — sequential/parallel/flow/loop orchestration
+- [Decision Node Usage Guide](Flows-DecisionFlowNode-Usage-Guide) — deep dive on decision nodes

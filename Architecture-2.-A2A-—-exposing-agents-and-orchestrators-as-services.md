@@ -1,7 +1,7 @@
 # 2. A2A — exposing agents and orchestrators as services
 
-> Part of the [[Architecture-AI-Parrot-—-Exposure,-Interoperability-&-Hardening-Architecture]] set.
-> Previous: [[Architecture-1.-MCP-Server-—-exposing-tools-as-a-service]] · Next: [[Architecture-3.-Toolkits-for-third-party-services-and-Cloud-Security-composition]]
+> Part of the [Exposure, Interoperability & Hardening](Architecture-AI-Parrot-%E2%80%94-Exposure%2C-Interoperability-%26-Hardening-Architecture) set.
+> Previous: [MCP Server](Architecture-1.-MCP-Server-%E2%80%94-exposing-tools-as-a-service) · Next: [Toolkits](Architecture-3.-Toolkits-for-third-party-services-and-Cloud-Security-composition)
 
 Where MCP exposes **tools**, A2A (Agent-to-Agent) exposes **agents**:
 self-describing services that accept goals, run reasoning loops, and
@@ -148,7 +148,7 @@ durable store.
 implements `ask_stream()` (`server.py:396`), tokens are forwarded
 verbatim; otherwise the server falls back to a single chunked
 non-streaming response (`server.py:400`). Streaming combines naturally
-with the WebSocket voice handler ([[Architecture-4.-Interaction-surface-—-WebSockets,-audio,-integrations]])
+with the WebSocket voice handler ([chapter 4](Architecture-4.-Interaction-surface-%E2%80%94-WebSockets%2C-audio%2C-integrations))
 — an A2A agent can be the *brain* behind a real-time voice session.
 
 ## 2.6 Orchestration over A2A

@@ -1,6 +1,6 @@
 # Delegated OAuth2 connections on the web channel — deployment recipe and live harness
 
-Companion to [[Security-Delegated-OAuth2-connections]]. That guide describes the model
+Companion to [connections.md](Security-Delegated-OAuth2-connections). That guide describes the model
 (principals, Identity Vault, PBAC, SSE). This page is the **operational**
 side, written from the first live end-to-end run of FEAT-773 (core),
 FEAT-774 (CLI/MCP), FEAT-775 (Teams), FEAT-776 (Telegram) and FEAT-777

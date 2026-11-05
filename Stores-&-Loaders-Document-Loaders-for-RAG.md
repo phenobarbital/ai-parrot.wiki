@@ -26,15 +26,15 @@ the explicit `parrot_loaders.<x>` in new code.
 
 ## Public API
 
-- [[API-Reference-parrot.loaders]] — package exporting `AbstractLoader` and `Document`; any other attribute is
+- [`parrot.loaders`](API-Reference-parrot.loaders) — package exporting `AbstractLoader` and `Document`; any other attribute is
   resolved lazily from `parrot_loaders`, `plugins.loaders`, then `LOADER_REGISTRY`.
-- [[API-Reference-parrot.loaders.abstract]] — `AbstractLoader`, the base class (an `ABC`).
-- [[API-Reference-parrot.loaders.splitters]] — `BaseTextSplitter`, `MarkdownTextSplitter`,
+- [`parrot.loaders.abstract`](API-Reference-parrot.loaders.abstract) — `AbstractLoader`, the base class (an `ABC`).
+- [`parrot.loaders.splitters`](API-Reference-parrot.loaders.splitters) — `BaseTextSplitter`, `MarkdownTextSplitter`,
   `TokenTextSplitter`, `SemanticTextSplitter`.
-- [[API-Reference-parrot_loaders]] — `LOADER_REGISTRY: dict[str, str]` mapping class names to dotted paths.
-- [[API-Reference-parrot_loaders.factory]] — `LOADER_MAPPING` (extension to `(module, class)`) and
+- [`parrot_loaders`](API-Reference-parrot_loaders) — `LOADER_REGISTRY: dict[str, str]` mapping class names to dotted paths.
+- [`parrot_loaders.factory`](API-Reference-parrot_loaders.factory) — `LOADER_MAPPING` (extension to `(module, class)`) and
   `get_loader_class(extension)`.
-- [[API-Reference-parrot_loaders.pdf]] — `PDFLoader`, a representative concrete loader.
+- [`parrot_loaders.pdf`](API-Reference-parrot_loaders.pdf) — `PDFLoader`, a representative concrete loader.
 
 ### The contract
 
@@ -122,14 +122,14 @@ code (by extension such as `.py` or `.js`) are split with a `TokenTextSplitter` 
 `jsonld-*` kinds) pass through unsplit with `splitter_type="passthrough"`. Every chunk carries `chunk_id`,
 `token_count`, `start_position`, `end_position`, `content_type`, `splitter_type`, `is_chunk` and `parent_document_id`
 in its metadata. With `late_chunking=True` a `vector_store` is mandatory and chunking is delegated to the late
-chunking path; see [[Stores-&-Loaders-Parent-Child-Retrieval-(Small-to-Big)]].
+chunking path; see [Parent Child Retrieval](Stores-%26-Loaders-Parent-Child-Retrieval-%28Small-to-Big%29).
 
 ### Metadata
 
 Every `Document.metadata` follows the canonical shape: top level `url`, `source`, `filename`, `type`, `source_type`,
 `created_at`, `category`, plus a closed `document_meta` sub dict with exactly `source_type`, `category`, `type`,
 `language` and `title`. Extras always go at the top level. The full standard and the rules for writing a new loader
-are in [[Stores-&-Loaders-Loader-Metadata-Standard]].
+are in [Loader Metadata Standard](Stores-%26-Loaders-Loader-Metadata-Standard).
 
 ## Usage Examples
 
@@ -218,6 +218,6 @@ class NotesLoader(AbstractLoader):
 
 ## Related
 
-- [[Stores-&-Loaders-Loader-Metadata-Standard]] — canonical `Document.metadata` shape and `create_metadata()`.
-- [[Stores-&-Loaders-Parent-Child-Retrieval-(Small-to-Big)]] — the late chunking path that `load(late_chunking=True)` feeds.
-- [[Stores-&-Loaders-Contextual-Embedding-Headers]] — embedding headers built from the loader metadata.
+- [Loader Metadata Standard](Stores-%26-Loaders-Loader-Metadata-Standard) — canonical `Document.metadata` shape and `create_metadata()`.
+- [Parent Child Retrieval](Stores-%26-Loaders-Parent-Child-Retrieval-%28Small-to-Big%29) — the late chunking path that `load(late_chunking=True)` feeds.
+- [Contextual Embedding](Stores-%26-Loaders-Contextual-Embedding-Headers) — embedding headers built from the loader metadata.

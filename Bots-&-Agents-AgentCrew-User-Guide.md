@@ -6,9 +6,9 @@ sequential pipeline, parallel fan-out, DAG flow, or iterative loop — with a
 single, consistent API.
 
 For node-level details used by the flow mode, see the
-[[Flows-Node-Types-Reference]].  
+[Node Types Reference](Flows-Node-Types-Reference).  
 For AI-Parrot's lower-level DAG executor with explicit edge control, see the
-[[Bots-&-Agents-AgentsFlow-User-Guide]].
+[AgentsFlow User Guide](Bots-%26-Agents-AgentsFlow-User-Guide).
 
 ---
 
@@ -584,5 +584,5 @@ researcher
 
 ## See Also
 
-- [[Bots-&-Agents-AgentsFlow-User-Guide]] — DAG-first flow construction
-- [[Flows-Node-Types-Reference]] — node types used in `run_flow()` mode
+- [AgentsFlow User Guide](Bots-%26-Agents-AgentsFlow-User-Guide) — DAG-first flow construction
+- [Node Types Reference](Flows-Node-Types-Reference) — node types used in `run_flow()` mode

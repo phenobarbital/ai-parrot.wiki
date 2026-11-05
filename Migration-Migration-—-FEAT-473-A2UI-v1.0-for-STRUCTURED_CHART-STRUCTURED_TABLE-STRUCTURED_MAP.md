@@ -80,7 +80,7 @@ A new top-level `response.a2ui_envelope` also appears for these three modes:
 {"version": "v1.0", "createSurface": {"surfaceId": "...", "components": [...], "dataModel": {...}}}
 ```
 
-See the [frontend guide §2.6](Server-&-APIs-Technical-Guide-to-Structured-Artifacts-for-Frontend#26-envelope-a2ui-v10-feat-473--dual-emit)
+See the [frontend guide §2.6](Server-%26-APIs-Technical-Guide-to-Structured-Artifacts-for-Frontend#26-envelope-a2ui-v10-feat-473--dual-emit)
 for the full contract, consumption examples, and validated payload samples.
 
 ## Shim window: 0.30 → 0.32

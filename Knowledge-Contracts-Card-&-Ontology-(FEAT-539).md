@@ -429,14 +429,14 @@ Run the two packages as separate invocations — both test trees are rooted at
 its own suite and **does not** count as acceptance.
 
 Benchmark procedure and measured results:
-[[Knowledge-Contracts-catalog-performance-(FEAT-539,-AC14)]].
+[`contracts-performance.md`](Knowledge-Contracts-catalog-performance-%28FEAT-539%2C-AC14%29).
 
 ### Pilot signoff
 
 Automated tests do not close the pilot. Acceptance is Bob's review of the
 twelve agreed question/answer cases (the two client questions plus his ten
 common ones), each with citations and explicit handoffs, recorded in
-[[Knowledge-Contracts-pilot-acceptance-—-Bob's-twelve-cases-(FEAT-539,-AC15)]].
+[`contracts-pilot-acceptance.md`](Knowledge-Contracts-pilot-acceptance-%E2%80%94-Bob%27s-twelve-cases-%28FEAT-539%2C-AC15%29).
 
 ---
 

@@ -357,7 +357,7 @@ merged code:
 
 ## See also
 
-- [[Tools-&-Toolkits-AI-Parrot-Tools-Documentation]] — the general tool reference this
+- [Tools documentation](Tools-%26-Toolkits-AI-Parrot-Tools-Documentation) — the general tool reference this
   page is cross-linked from (`ToolManager` section).
 - `sdd/specs/tool-result-compression.spec.md` — the design spec (FEAT-380),
   authoritative for the decision trail; this page is authoritative for

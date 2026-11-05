@@ -8,7 +8,7 @@ remotely and through which executor.
 > generated code runs in a dedicated, resource-limited worker **process**
 > per tool instance (rlimits, deadline enforcement, no in-process fallback),
 > independent of whether an `executor=` is configured here. See
-> [[Tools-&-Toolkits-PythonREPLTool-Sandbox-Worker-Process-Execution-Model]] for that model.
+> [`wiki/tools/repl-worker-sandbox.md`](Tools-%26-Toolkits-PythonREPLTool-Sandbox-Worker-Process-Execution-Model) for that model.
 > The two layers are complementary: `executor=` relocates the *whole* tool
 > call to another runtime (this document); the worker-process model
 > describes what happens *within* `PythonREPLTool._execute()` regardless of

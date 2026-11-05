@@ -10,7 +10,7 @@
 accumulates raw evidence of what an agent did and what happened — but that
 evidence is eventually pruned by TTL/compaction, and nothing turns recurring
 experience into durable, reusable knowledge. The **LLM Wiki**
-(`parrot.knowledge.wiki`, see [[LLM-Wiki-LLM-Wiki-—-an-agent-maintained-knowledge-repository]]) can hold durable
+(`parrot.knowledge.wiki`, see [LLM Wiki](LLM-Wiki-LLM-Wiki-%E2%80%94-an-agent-maintained-knowledge-repository)) can hold durable
 pages, but it only grows when an agent explicitly calls `wiki_remember`.
 
 The dream cycle is the missing consolidation stage — working → episodic →
@@ -150,7 +150,7 @@ WARNING is logged and the agent boots without a brain.
 
 ## Read next
 
-- [[LLM-Wiki-LLM-Wiki-—-an-agent-maintained-knowledge-repository]] — the underlying wiki architecture the brain
+- [LLM Wiki](LLM-Wiki-LLM-Wiki-%E2%80%94-an-agent-maintained-knowledge-repository) — the underlying wiki architecture the brain
   wiki reuses.
 - [Memory & Knowledge](https://phenobarbital.github.io/ai-parrot/docs/chapters/memory-knowledge/) — episodic memory
   and the unified long-term memory layer this feature extends.

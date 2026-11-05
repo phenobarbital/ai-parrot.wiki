@@ -1,7 +1,7 @@
 # 1. MCP Server — exposing tools as a service
 
-> Part of the [[Architecture-AI-Parrot-—-Exposure,-Interoperability-&-Hardening-Architecture]] set.
-> Previous: [[Architecture-AI-Parrot-—-Exposure,-Interoperability-&-Hardening-Architecture]] · Next: [[Architecture-2.-A2A-—-exposing-agents-and-orchestrators-as-services]]
+> Part of the [Exposure, Interoperability & Hardening](Architecture-AI-Parrot-%E2%80%94-Exposure%2C-Interoperability-%26-Hardening-Architecture) set.
+> Previous: [Index](Architecture-AI-Parrot-%E2%80%94-Exposure%2C-Interoperability-%26-Hardening-Architecture) · Next: [A2A](Architecture-2.-A2A-%E2%80%94-exposing-agents-and-orchestrators-as-services)
 
 AI-Parrot can act as an **MCP server** so that any MCP-compatible client
 (Claude Desktop, ChatGPT, Cursor, internal agents, custom apps) consumes
@@ -138,7 +138,7 @@ Registration is done via `MCPServerBase.register_tool()` /
 `register_tools()` (`base.py:156` / `base.py:177`). Both honour
 `allowed_tools` / `blocked_tools` filters declared on the server config —
 this is the **first gate** in the hardening chain (see
-[chapter 5](Architecture-5.-Hardening-—-anti-prompt-injection,-PBAC-and-tool-gating#54-tool-and-resource-access-control)).
+[chapter 5](Architecture-5.-Hardening-%E2%80%94-anti-prompt-injection%2C-PBAC-and-tool-gating#54-tool-and-resource-access-control)).
 
 ## 1.5 Resources and prompts
 
@@ -155,7 +155,7 @@ The prompts dispatcher (`base.py:97`) is currently a stub returning
 
 MCP authentication is encoded in `AuthMethod` (`parrot/mcp/config.py:6`).
 Mode is selected per-server, not per-tool, but tool gating is delegated
-to PBAC (see [[Architecture-5.-Hardening-—-anti-prompt-injection,-PBAC-and-tool-gating]]).
+to PBAC (see [chapter 5](Architecture-5.-Hardening-%E2%80%94-anti-prompt-injection%2C-PBAC-and-tool-gating)).
 
 | Mode             | Mechanism                                                                                                                                              |
 |------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------|

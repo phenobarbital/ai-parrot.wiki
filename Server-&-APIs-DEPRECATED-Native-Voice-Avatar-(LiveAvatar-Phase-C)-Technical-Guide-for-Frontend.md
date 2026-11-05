@@ -7,9 +7,9 @@ title: "DEPRECATED: Native Voice Avatar (LiveAvatar Phase C) Technical Guide for
 > **DEPRECATED (FEAT-249, 2026-06-19)**
 > Phase C (LiveKit Agents worker stack) was removed from the codebase.
 > All voice modes are now documented under the **Mode A / B / C / D taxonomy**.
-> See [[Server-&-APIs-Avatar-Technical-Guide-(LiveAvatar-Phase-A)-for-Frontend]] for the
+> See [`liveavatar-frontend-guide.md`](Server-%26-APIs-Avatar-Technical-Guide-%28LiveAvatar-Phase-A%29-for-Frontend) for the
 > current LITE (Mode A) guide, and
-> [[Server-&-APIs-Frontend-Guide-for-SvelteKit-LiveAvatar-FULL-Mode-and-VoiceBot-(FEAT-248)]]
+> [`liveavatar-fullmode-sveltekit-guide.md`](Server-%26-APIs-Frontend-Guide-for-SvelteKit-LiveAvatar-FULL-Mode-and-VoiceBot-%28FEAT-248%29)
 > for FULL (Mode B).  This document is preserved for historical reference only —
 > do **not** use the APIs described here; they no longer exist.
 

@@ -4,8 +4,8 @@ title: "5. Hardening — anti prompt injection, PBAC and tool gating"
 
 # 5. Hardening — anti-prompt-injection, PBAC and tool gating
 
-> Part of the [[Architecture-AI-Parrot-—-Exposure,-Interoperability-&-Hardening-Architecture]] set.
-> Previous: [[Architecture-4.-Interaction-surface-—-WebSockets,-audio,-integrations]] · Next: [[Architecture-6.-Cross-cutting-concerns-and-reference-deployment]]
+> Part of the [Exposure, Interoperability & Hardening](Architecture-AI-Parrot-%E2%80%94-Exposure%2C-Interoperability-%26-Hardening-Architecture) set.
+> Previous: [Interaction surface](Architecture-4.-Interaction-surface-%E2%80%94-WebSockets%2C-audio%2C-integrations) · Next: [Cross-cutting](Architecture-6.-Cross-cutting-concerns-and-reference-deployment)
 
 Hardening is layered: every request crosses **transport auth → user
 session → PBAC policy → tool-level resolver → injection scanner →

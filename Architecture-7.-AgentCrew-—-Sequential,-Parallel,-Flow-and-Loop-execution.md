@@ -1,7 +1,7 @@
 # 7. AgentCrew — Sequential, Parallel, Flow and Loop execution
 
-> Part of the [[Architecture-AI-Parrot-—-Exposure,-Interoperability-&-Hardening-Architecture]] set.
-> Previous: [[Architecture-6.-Cross-cutting-concerns-and-reference-deployment]] · Next: [[Architecture-8.-AgentsFlow-—-DAG-first-orchestration-with-per-node-FSM]]
+> Part of the [Exposure, Interoperability & Hardening](Architecture-AI-Parrot-%E2%80%94-Exposure%2C-Interoperability-%26-Hardening-Architecture) set.
+> Previous: [Cross-cutting](Architecture-6.-Cross-cutting-concerns-and-reference-deployment) · Next: [AgentsFlow](Architecture-8.-AgentsFlow-%E2%80%94-DAG-first-orchestration-with-per-node-FSM)
 
 `AgentCrew` is the multi-mode orchestrator that sits one level above
 `Agent` / `Chatbot`. Where a single agent reasons about a single

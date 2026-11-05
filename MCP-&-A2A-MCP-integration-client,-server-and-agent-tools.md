@@ -35,10 +35,10 @@ Core resolves most names lazily through a module `__getattr__`, so importing `pa
 
 Client side (core):
 
-- [[API-Reference-parrot.mcp.client]] — `AuthScheme` (enum: `none`, `bearer`, `api_key`, `basic`,
+- [`parrot.mcp.client`](API-Reference-parrot.mcp.client) — `AuthScheme` (enum: `none`, `bearer`, `api_key`, `basic`,
   `oauth2`, `mtls`, `aws_sig_v4`), `AuthCredential` (validated credential container with
   `get_auth_headers()`), and `MCPClientConfig` (the dataclass describing one external server).
-- [[API-Reference-parrot.mcp.integration]] — `MCPClient` (`connect()`, `call_tool()`,
+- [`parrot.mcp.integration`](API-Reference-parrot.mcp.integration) — `MCPClient` (`connect()`, `call_tool()`,
   `get_available_tools()`, `get_tools()`, `disconnect()`, usable as `async with`), `MCPToolProxy` (an
   `AbstractTool` wrapping one remote tool), the `create_*_mcp_server` config factories
   (`create_local_mcp_server`, `create_http_mcp_server`, `create_oauth_mcp_server`,
@@ -46,41 +46,41 @@ Client side (core):
   `create_quic_mcp_server`, plus provider presets such as `create_fireflies_mcp_server`), and
   `MCPEnabledMixin`, which adds `add_mcp_server()`, `add_http_mcp_server()`, `add_local_mcp_server()`,
   `add_oauth_mcp_server()`, `remove_mcp_server()` and `shutdown()` to an agent.
-- [[API-Reference-parrot.mcp.oauth2_config]] — `MCPOAuth2Config` (client id, `auth_url`,
+- [`parrot.mcp.oauth2_config`](API-Reference-parrot.mcp.oauth2_config) — `MCPOAuth2Config` (client id, `auth_url`,
   `token_url`, `scopes`, ...) for the MCP SDK OAuth2 flow, with RFC 7591 dynamic registration when
   `client_id` is `None`.
-- [[API-Reference-parrot.mcp.registry]] — `MCPServerRegistry` (`list_servers()`, `get_server()`,
+- [`parrot.mcp.registry`](API-Reference-parrot.mcp.registry) — `MCPServerRegistry` (`list_servers()`, `get_server()`,
   `validate_params()`) and the descriptor models `MCPServerDescriptor`, `MCPServerParam`,
   `UserMCPServerConfig`, `ActivateMCPServerRequest`.
 
 Local servers and agent exposure (core):
 
-- [[API-Reference-parrot.mcp.server_base]] — `LocalServerConfig` and `MCPServerBase`
+- [`parrot.mcp.server_base`](API-Reference-parrot.mcp.server_base) — `LocalServerConfig` and `MCPServerBase`
   (`register_tool()`, `register_tools()`).
-- [[API-Reference-parrot.mcp.local_server]] — `LocalMCPServerBase` and `StdioMCPServer`, a
+- [`parrot.mcp.local_server`](API-Reference-parrot.mcp.local_server) — `LocalMCPServerBase` and `StdioMCPServer`, a
   stdin/stdout JSON-RPC server with no aiohttp dependency.
-- [[API-Reference-parrot.mcp.agent_tools]] — `mcp_tool` decorator, `MCPToolDeclaration`,
+- [`parrot.mcp.agent_tools`](API-Reference-parrot.mcp.agent_tools) — `mcp_tool` decorator, `MCPToolDeclaration`,
   `AgentMethodTool`, `build_exposure_set()`, and the `MCP_TOOL_ATTR` marker.
 
 Server side (`ai-parrot-server`):
 
-- [[API-Reference-parrot.mcp.config]] — `MCPServerConfig` (server settings), `AuthMethod`,
+- [`parrot.mcp.config`](API-Reference-parrot.mcp.config) — `MCPServerConfig` (server settings), `AuthMethod`,
   `AgentMCPMountConfig`, `TransportConfig`.
-- [[API-Reference-parrot.mcp.server]] — `MCPServer` (picks the transport from
+- [`parrot.mcp.server`](API-Reference-parrot.mcp.server) — `MCPServer` (picks the transport from
   `config.transport`; `start()`, `stop()`, async context manager) and the factories
   `create_stdio_mcp_server`, `create_http_mcp_server`, `create_streamable_http_mcp_server`,
   `create_sse_mcp_server`, `create_unix_mcp_server`.
-- [[API-Reference-parrot.mcp.simple_server]] — `SimpleMCPServer`, a one-call wrapper that
+- [`parrot.mcp.simple_server`](API-Reference-parrot.mcp.simple_server) — `SimpleMCPServer`, a one-call wrapper that
   serves a tool, toolkit or list of tools.
-- [[API-Reference-parrot.mcp.parrot_server]] — `ParrotMCPServer`, multi-transport lifecycle
+- [`parrot.mcp.parrot_server`](API-Reference-parrot.mcp.parrot_server) — `ParrotMCPServer`, multi-transport lifecycle
   attached to an aiohttp app (`on_startup` / `on_shutdown`).
-- [[API-Reference-parrot.mcp.agent_mount]] — `AgentMCPMount`, one Streamable HTTP endpoint
+- [`parrot.mcp.agent_mount`](API-Reference-parrot.mcp.agent_mount) — `AgentMCPMount`, one Streamable HTTP endpoint
   per configured agent.
 
 Related protocol (A2A):
 
-- [[API-Reference-parrot.a2a.client]] — `A2AClient`, `A2ARemoteAgentTool` (consume remote agents).
-- [[API-Reference-parrot.a2a.server]] — `A2AServer`, `A2AEnabledMixin` (publish agents over A2A).
+- [`parrot.a2a.client`](API-Reference-parrot.a2a.client) — `A2AClient`, `A2ARemoteAgentTool` (consume remote agents).
+- [`parrot.a2a.server`](API-Reference-parrot.a2a.server) — `A2AServer`, `A2AEnabledMixin` (publish agents over A2A).
 
 ## Configuration & Parameters
 
@@ -214,7 +214,7 @@ class MyAgent:
 
 ## Related
 
-- [[Architecture-1.-MCP-Server-—-exposing-tools-as-a-service]] — architecture walkthrough of the server side.
-- [[Architecture-2.-A2A-—-exposing-agents-and-orchestrators-as-services]] — the agent-to-agent protocol; MCP exposes tools, A2A exposes whole agents.
-- [[Architecture-3.-Toolkits-for-third-party-services-and-Cloud-Security-composition]] — the `AbstractToolkit` collections that MCP servers publish.
-- [[MCP-&-A2A-Roost-—-local-inter-agent-sub-protocol]] — local inter-agent sub-protocol that builds on MCP transports.
+- [MCP Server: exposing tools as a service](Architecture-1.-MCP-Server-%E2%80%94-exposing-tools-as-a-service) — architecture walkthrough of the server side.
+- [A2A](Architecture-2.-A2A-%E2%80%94-exposing-agents-and-orchestrators-as-services) — the agent-to-agent protocol; MCP exposes tools, A2A exposes whole agents.
+- [Toolkits](Architecture-3.-Toolkits-for-third-party-services-and-Cloud-Security-composition) — the `AbstractToolkit` collections that MCP servers publish.
+- [Roost README](MCP-%26-A2A-Roost-%E2%80%94-local-inter-agent-sub-protocol) — local inter-agent sub-protocol that builds on MCP transports.

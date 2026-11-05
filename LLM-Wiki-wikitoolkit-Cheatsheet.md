@@ -509,8 +509,8 @@ wikitoolkit entity list                          # list entities
 wikitoolkit entity reindex --store <path>        # reindex a foreign plane
 ```
 
-Full reference: [[LLM-Wiki-wikitoolkit-standup]] (FEAT-627). For cron and back-fill, see the [[Operations-Wiki-standup-briefs-—-runbook]].
-Lint reference: [[LLM-Wiki-wikitoolkit-lint]] (FEAT-625). Inbox pipeline reference: [[LLM-Wiki-wikitoolkit-inbox]] (FEAT-626).
+Full reference: [standup.md](LLM-Wiki-wikitoolkit-standup) (FEAT-627). For cron and back-fill, see the [standup runbook](Operations-Wiki-standup-briefs-%E2%80%94-runbook).
+Lint reference: [lint.md](LLM-Wiki-wikitoolkit-lint) (FEAT-625). Inbox pipeline reference: [inbox.md](LLM-Wiki-wikitoolkit-inbox) (FEAT-626).
 
 ---
 

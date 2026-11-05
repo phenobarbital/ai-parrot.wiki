@@ -7,7 +7,7 @@ title: "gVisor Installation Guide for AI Parrot Secure Sandbox"
 > **Note:** `PythonREPLTool`'s actually-implemented sandboxing (as of
 > FEAT-380) is a resource-limited **worker process** per tool instance
 > (rlimits + deadline enforcement, no gVisor/kernel-level isolation) — see
-> [[Tools-&-Toolkits-PythonREPLTool-Sandbox-Worker-Process-Execution-Model]]. It explicitly
+> [`wiki/tools/repl-worker-sandbox.md`](Tools-%26-Toolkits-PythonREPLTool-Sandbox-Worker-Process-Execution-Model). It explicitly
 > shares the kernel/network/filesystem with the host; it does not provide
 > the adversarial containment gVisor would. Container-per-session isolation
 > (which this guide's gVisor approach would be one path toward) is

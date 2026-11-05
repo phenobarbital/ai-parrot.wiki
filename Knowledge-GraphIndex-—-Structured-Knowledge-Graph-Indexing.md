@@ -2,7 +2,7 @@
 
 GraphIndex turns code, documents and skills into a **single typed knowledge
 graph** that agents can search, traverse, explain and *write back to*. Where
-[[Knowledge-PageIndex-—-Tree-Based-RAG-for-Document-Retrieval]] gives one document a hierarchical tree, GraphIndex
+[PageIndex](Knowledge-PageIndex-%E2%80%94-Tree-Based-RAG-for-Document-Retrieval) gives one document a hierarchical tree, GraphIndex
 spans **many sources at once** and links them with typed edges — including
 edges it *infers* across domains (a design doc that explains a class, a skill
 that references a module).
@@ -127,7 +127,7 @@ Every node and edge is a Pydantic model from
 | `CONCEPT` | Abstract concept extracted from content. |
 | `RATIONALE` | Design rationale from a docstring or tagged comment. |
 | `SKILL` | Skill definition parsed from a `SKILL.md`. |
-| `WIKI_PAGE` | LLM-generated wiki page (see [[LLM-Wiki-LLM-Wiki-—-an-agent-maintained-knowledge-repository]]). |
+| `WIKI_PAGE` | LLM-generated wiki page (see [LLM Wiki](LLM-Wiki-LLM-Wiki-%E2%80%94-an-agent-maintained-knowledge-repository)). |
 | `RUN` | An agent/crew execution — work lineage. |
 | `CLAIM` | A discrete assertion produced by a run. |
 
@@ -246,7 +246,7 @@ The SQLite backend tracks `mtime`/`sha1` per file in a `files` table, so
 |---|---|---|---|---|
 | **SQLite** | `SQLitePersistence` | No (`t = now()` only) | No | Local-first, single file per tenant. WAL journal mode, FTS5/BM25 lexical search over nodes, incremental staleness tracking. This is what agent graph memory uses. |
 | **ArangoDB + pgvector** | `GraphIndexPersistence` | No (`t = now()` only) | No | Multi-tenant server deployments where the graph is shared, and embeddings live in pgvector. |
-| **Postgres** (FEAT-520) | `PostgresPersistence` | **Yes** — engine-enforced (`tstzrange` + `EXCLUDE`) | **Yes** — `hybrid_retrieve` | One shared `graphindex.*` schema serving BOTH the graph plane (`PostgresPersistence`) and the wiki retrieval plane (`PostgresWikiStore`, see [[LLM-Wiki-LLM-Wiki-—-an-agent-maintained-knowledge-repository]]). The only backend with temporal queries and one-pass hybrid retrieval. |
+| **Postgres** (FEAT-520) | `PostgresPersistence` | **Yes** — engine-enforced (`tstzrange` + `EXCLUDE`) | **Yes** — `hybrid_retrieve` | One shared `graphindex.*` schema serving BOTH the graph plane (`PostgresPersistence`) and the wiki retrieval plane (`PostgresWikiStore`, see [LLM Wiki](LLM-Wiki-LLM-Wiki-%E2%80%94-an-agent-maintained-knowledge-repository)). The only backend with temporal queries and one-pass hybrid retrieval. |
 
 All three expose the same core surface — `persist_graph()`,
 `replace_document_slice()`, `is_stale()`, `load_graph()` — so the builder is
@@ -506,11 +506,11 @@ These three are layers of the same knowledge story, not competitors:
 
 | Layer | Unit of work | Answers |
 |---|---|---|
-| **[[Knowledge-PageIndex-—-Tree-Based-RAG-for-Document-Retrieval]]** | One document | *Where inside this document is the answer?* — hierarchical, vectorless tree navigation. |
+| **[PageIndex](Knowledge-PageIndex-%E2%80%94-Tree-Based-RAG-for-Document-Retrieval)** | One document | *Where inside this document is the answer?* — hierarchical, vectorless tree navigation. |
 | **GraphIndex** | A whole corpus | *How do these things relate?* — typed nodes and edges across code, docs and skills. |
-| **[[LLM-Wiki-LLM-Wiki-—-an-agent-maintained-knowledge-repository]]** | A durable page set | *What have we already established?* — agent-authored, cross-linked pages that survive the session. |
+| **[LLM Wiki](LLM-Wiki-LLM-Wiki-%E2%80%94-an-agent-maintained-knowledge-repository)** | A durable page set | *What have we already established?* — agent-authored, cross-linked pages that survive the session. |
 
-The [[LLM-Wiki-LLM-Wiki-—-an-agent-maintained-knowledge-repository]] composes all three, and the
+The [LLM Wiki](LLM-Wiki-LLM-Wiki-%E2%80%94-an-agent-maintained-knowledge-repository) composes all three, and the
 [complete guide](https://phenobarbital.github.io/ai-parrot/docs/guides/llm-wiki-guide/) walks through building, querying,
 federating and wiring it into coding assistants.
 
@@ -559,9 +559,9 @@ dev venv if you had them. Retrieval/MCP usage keeps working either way
 
 ## See also
 
-- [[Knowledge-PageIndex-—-Tree-Based-RAG-for-Document-Retrieval]]
-- [[LLM-Wiki-LLM-Wiki-—-an-agent-maintained-knowledge-repository]]
+- [PageIndex — Tree-Based RAG](Knowledge-PageIndex-%E2%80%94-Tree-Based-RAG-for-Document-Retrieval)
+- [LLM Wiki — an agent-maintained knowledge repository](LLM-Wiki-LLM-Wiki-%E2%80%94-an-agent-maintained-knowledge-repository)
 - [LLM Wiki — Complete Guide](https://phenobarbital.github.io/ai-parrot/docs/guides/llm-wiki-guide/)
-- [[LLM-Wiki-WikiToolkit-as-Claude-Code-infrastructure]]
-- [[Architecture-9.-Ontologic-RAG-—-graph-first-retrieval,-intent-routing-&-multi-tenant-knowledge]]
+- [WikiToolkit as Claude Code infrastructure](LLM-Wiki-WikiToolkit-as-Claude-Code-infrastructure)
+- [Architecture — Ontologic RAG](Architecture-9.-Ontologic-RAG-%E2%80%94-graph-first-retrieval%2C-intent-routing-%26-multi-tenant-knowledge)
 - Runnable example: `examples/graphindex/`

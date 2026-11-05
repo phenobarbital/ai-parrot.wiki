@@ -67,7 +67,7 @@ Generated tool names use the `qs` prefix (`tool_prefix="qs"`). Nine tools are al
   component's axes/columns and dtypes against the real columns, and returns a definition-only envelope
   (`rows: []`, `snapshot_at: null`) that the renderer fills on mount. Pass `snapshot=True` only when viewers
   cannot fetch for themselves (share links, offline export): it then runs the full query and embeds ≤ 500 rows.
-  Returns `{a2ui_envelope, artifacts}`. See [[Outputs-&-A2UI-A2UI-Linked-Surfaces-(FEAT-598)]].
+  Returns `{a2ui_envelope, artifacts}`. See [A2UI linked surfaces](Outputs-%26-A2UI-A2UI-Linked-Surfaces-%28FEAT-598%29).
 
   The `transform` field supports three forms: inline DSL (`ops`), catalogued renderer modules (`ref`), and
   server-side python transformers (`python`). When using `transform.python`, specify the registered transformer

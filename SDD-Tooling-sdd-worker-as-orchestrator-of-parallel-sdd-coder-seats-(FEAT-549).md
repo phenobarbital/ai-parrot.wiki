@@ -222,7 +222,7 @@ After settlement: persist checkpoint; request at most one supported between-turn
 
 `pre_review_compaction="auto"` is a policy request, not a host/context capability assertion. Record `skipped`, `unsupported`, `failed`, or unsettled `in_progress` explicitly; never blindly retry an unsettled receipt. Check installation diagnostics against the actual worktree, but never treat them as a capability handshake. Parent compaction is not evidence of native-child compaction.
 
-The [[SDD-Tooling-SDD-execution-optimization-—-operation-and-rollout]] guide records the current no-default decision. API defaults and host limits above remain unchanged until the concrete host driver, real receipt/review continuation, and controlled pilot provide sufficient evidence.
+The [SDD execution optimization](SDD-Tooling-SDD-execution-optimization-%E2%80%94-operation-and-rollout) guide records the current no-default decision. API defaults and host limits above remain unchanged until the concrete host driver, real receipt/review continuation, and controlled pilot provide sufficient evidence.
 
 ## Outcomes
 

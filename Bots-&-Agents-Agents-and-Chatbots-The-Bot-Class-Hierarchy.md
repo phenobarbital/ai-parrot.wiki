@@ -35,13 +35,13 @@ are memory-less.
 
 ## Public API
 
-- [[API-Reference-parrot.bots.abstract]] — `AbstractBot`, the ABC every bot derives from. Defines `configure()`, `get_client()`, `register_tools()`, `conversation()`, `invoke()`, `shutdown()`, `cleanup()` and the abstract `ask()` / `ask_stream()` signatures.
-- [[API-Reference-parrot.bots.base]] — `BaseBot`, the concrete implementation of `ask()`, `ask_stream()`, `invoke()`, `conversation()` and the `chat()` alias.
-- [[API-Reference-parrot.bots.chatbot]] — `Chatbot`, which resolves its configuration from the database (`from_database=True`) or manually (`from_manual_config()`).
-- [[API-Reference-parrot.bots.agent]] — `BasicAgent` and `Agent`: tool-using bots with MCP support, answer memory and notification capabilities.
-- [[API-Reference-parrot.bots]] — package facade exporting `AbstractBot`, `BaseBot`, `BasicAgent`, `Agent` and the lazy `Chatbot`, `BasicBot`, `WebAgent`, `WebSearchAgent`, `VoiceBot`, `InfoAgent`.
-- [[API-Reference-parrot.registry]] — the global `agent_registry`, the `register_agent` decorator, `AgentRegistry`, `BotConfig`, `BotMetadata`, `AgentKind`.
-- [[API-Reference-parrot.registry.registry]] — implementation of `AgentRegistry` (`register`, `register_instance`, `get_instance`, `register_bot_decorator`, `instantiate_startup_agents`).
+- [`parrot.bots.abstract`](API-Reference-parrot.bots.abstract) — `AbstractBot`, the ABC every bot derives from. Defines `configure()`, `get_client()`, `register_tools()`, `conversation()`, `invoke()`, `shutdown()`, `cleanup()` and the abstract `ask()` / `ask_stream()` signatures.
+- [`parrot.bots.base`](API-Reference-parrot.bots.base) — `BaseBot`, the concrete implementation of `ask()`, `ask_stream()`, `invoke()`, `conversation()` and the `chat()` alias.
+- [`parrot.bots.chatbot`](API-Reference-parrot.bots.chatbot) — `Chatbot`, which resolves its configuration from the database (`from_database=True`) or manually (`from_manual_config()`).
+- [`parrot.bots.agent`](API-Reference-parrot.bots.agent) — `BasicAgent` and `Agent`: tool-using bots with MCP support, answer memory and notification capabilities.
+- [`parrot.bots`](API-Reference-parrot.bots) — package facade exporting `AbstractBot`, `BaseBot`, `BasicAgent`, `Agent` and the lazy `Chatbot`, `BasicBot`, `WebAgent`, `WebSearchAgent`, `VoiceBot`, `InfoAgent`.
+- [`parrot.registry`](API-Reference-parrot.registry) — the global `agent_registry`, the `register_agent` decorator, `AgentRegistry`, `BotConfig`, `BotMetadata`, `AgentKind`.
+- [`parrot.registry.registry`](API-Reference-parrot.registry.registry) — implementation of `AgentRegistry` (`register`, `register_instance`, `get_instance`, `register_bot_decorator`, `instantiate_startup_agents`).
 
 Key methods on `AbstractBot` / `BaseBot`:
 
@@ -88,7 +88,7 @@ Extra `**kwargs` are consumed by subclasses.
 
 ### Configuration lifecycle
 
-`configure(app=None)` is idempotent per instance: a repeat call with the same app object is a no-op. `Chatbot.configure()` first tries `bot_exists(...)` and `from_database(bot)`; if the database is unavailable or the bot is not stored, it logs a message, sets `_from_database = False` and calls `from_manual_config()`, which fills defaults for `description`, `role`, `goal`, `rationale`, `backstory`, `capabilities`, LLM temperature/tokens and tool thresholds from class attributes. `BasicAgent.configure()` calls `super().configure(app)` and then wires REPL/pandas namespaces into any registered `WorkingMemoryToolkit`. The full contract (guards, `configure_is_noop`, `configure_skipped`) is documented in [[Bots-&-Agents-Agent-Configure-Lifecycle]].
+`configure(app=None)` is idempotent per instance: a repeat call with the same app object is a no-op. `Chatbot.configure()` first tries `bot_exists(...)` and `from_database(bot)`; if the database is unavailable or the bot is not stored, it logs a message, sets `_from_database = False` and calls `from_manual_config()`, which fills defaults for `description`, `role`, `goal`, `rationale`, `backstory`, `capabilities`, LLM temperature/tokens and tool thresholds from class attributes. `BasicAgent.configure()` calls `super().configure(app)` and then wires REPL/pandas namespaces into any registered `WorkingMemoryToolkit`. The full contract (guards, `configure_is_noop`, `configure_skipped`) is documented in [Agent configure lifecycle](Bots-%26-Agents-Agent-Configure-Lifecycle).
 
 ### Request flow
 
@@ -166,9 +166,9 @@ async for chunk in bot.ask_stream("Summarise the incident report", session_id="s
 
 ## Related
 
-- [[Bots-&-Agents-Agent-Configure-Lifecycle]] — idempotent `configure()` contract and subclass guards.
-- [[Bots-&-Agents-AgentTalk-Integration-Guide]] — deeper notes on the agent class.
-- [[Bots-&-Agents-AgentCrew-User-Guide]] — running several agents sequentially, in parallel, or as a DAG.
-- [[Bots-&-Agents-AgentsFlow-User-Guide]] — event-driven DAG orchestration of agents.
-- [[Bots-&-Agents-Exposing-an-AI-Parrot-Agent-as-an-MCP-Server]] — publishing a bot over MCP.
-- [[Bots-&-Agents-Agent-Security-Guardrails-(FEAT-761)]] — the guardrail pipelines that bots consult.
+- [Agent configure lifecycle](Bots-%26-Agents-Agent-Configure-Lifecycle) — idempotent `configure()` contract and subclass guards.
+- [Agent](Bots-%26-Agents-AgentTalk-Integration-Guide) — deeper notes on the agent class.
+- [AgentCrew](Bots-%26-Agents-AgentCrew-User-Guide) — running several agents sequentially, in parallel, or as a DAG.
+- [AgentsFlow](Bots-%26-Agents-AgentsFlow-User-Guide) — event-driven DAG orchestration of agents.
+- [Exposing an agent as an MCP server](Bots-%26-Agents-Exposing-an-AI-Parrot-Agent-as-an-MCP-Server) — publishing a bot over MCP.
+- [Agent security guardrails](Bots-%26-Agents-Agent-Security-Guardrails-%28FEAT-761%29) — the guardrail pipelines that bots consult.

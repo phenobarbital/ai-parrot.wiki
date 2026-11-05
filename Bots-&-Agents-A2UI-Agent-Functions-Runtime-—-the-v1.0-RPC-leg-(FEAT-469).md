@@ -8,7 +8,7 @@ title: "A2UI Agent Functions Runtime — the v1.0 RPC leg (FEAT 469)"
 protocol: a renderer can now ask an agent to run a function
 (`callAgentFunction`), the agent can ask the renderer to run one back
 (`callRendererFunction`), and a surface's live `dataModel` can be persisted
-and exposed to the agent/tools (`sendDataModel`). [[Outputs-&-A2UI-A2UI-v1.0-Wire-(FEAT-470)]]
+and exposed to the agent/tools (`sendDataModel`). [`a2ui-v1.md`](Outputs-%26-A2UI-A2UI-v1.0-Wire-%28FEAT-470%29)
 (FEAT-470) covers the wire and the **display-only** surfaces this feature
 builds on; this page covers what's new here.
 
@@ -247,9 +247,9 @@ concurrent multi-session invocation of a shared tool instance.
 
 ## See also
 
-- [[Outputs-&-A2UI-A2UI-v1.0-Wire-(FEAT-470)]] — the wire protocol and display-only surfaces
+- [`a2ui-v1.md`](Outputs-%26-A2UI-A2UI-v1.0-Wire-%28FEAT-470%29) — the wire protocol and display-only surfaces
   this feature builds on.
-- [[Migration-FEAT-273-—-Legacy-output-mode-deprecations-→-A2UI]]
+- [`wiki/migration/feat-273-a2ui-deprecations.md`](Migration-FEAT-273-%E2%80%94-Legacy-output-mode-deprecations-%E2%86%92-A2UI)
   — the FEAT-469 section covers what changed for existing callers.
 - `sdd/specs/a2ui-agent-functions.spec.md` (FEAT-469) — the full design spec
   this page summarizes.

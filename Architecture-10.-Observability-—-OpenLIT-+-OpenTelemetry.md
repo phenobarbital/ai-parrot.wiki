@@ -1,7 +1,7 @@
 # 10. Observability — OpenLIT + OpenTelemetry
 
-> Part of the [[Architecture-AI-Parrot-—-Exposure,-Interoperability-&-Hardening-Architecture]] set.
-> Previous: [[Architecture-9.-Ontologic-RAG-—-graph-first-retrieval,-intent-routing-&-multi-tenant-knowledge]]
+> Part of the [Exposure, Interoperability & Hardening](Architecture-AI-Parrot-%E2%80%94-Exposure%2C-Interoperability-%26-Hardening-Architecture) set.
+> Previous: [Ontologic RAG](Architecture-9.-Ontologic-RAG-%E2%80%94-graph-first-retrieval%2C-intent-routing-%26-multi-tenant-knowledge)
 
 AI-Parrot ships a first-class observability subsystem that turns every LLM
 request into OpenTelemetry traces + metrics and an itemised USD cost, with an

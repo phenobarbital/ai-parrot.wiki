@@ -347,7 +347,7 @@ root_submission_id, revision, context, extra_data
 ```
 
 `extra_data` was added by FEAT-458 (Unknown-Field Capture) — see
-[[Outputs-&-A2UI-Form-Designer-—-Unknown-Field-Capture-Policy-for-Form-Submissions]].
+[`formdesigner-unknown-fields-capture.md`](Outputs-%26-A2UI-Form-Designer-%E2%80%94-Unknown-Field-Capture-Policy-for-Form-Submissions).
 
 Document targets (`asyncdb` with `driver: mongo` or `driver: arango`)
 skip this check entirely — nesting has no column namespace to collide

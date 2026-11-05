@@ -12,8 +12,8 @@ Two independent adoption paths ship together:
 - **The `"identity"` preset** — just the `capabilities` rendering, for
   builder-savvy agents that don't want file loading.
 
-See also: [[Prompts-PromptBuilder-User-Guide]] and the
-[[Prompts-Layers-Reference]].
+See also: [PromptBuilder User Guide](Prompts-PromptBuilder-User-Guide) and the
+[Layers Reference](Prompts-Layers-Reference).
 
 ---
 

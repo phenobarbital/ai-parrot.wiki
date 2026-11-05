@@ -17,16 +17,16 @@ title: "AI Parrot — Exposure, Interoperability & Hardening Architecture"
 
 | #  | Topic                                                          | File                                       |
 |----|----------------------------------------------------------------|--------------------------------------------|
-| 1  | MCP Server — exposing tools as a service                       | [[Architecture-1.-MCP-Server-—-exposing-tools-as-a-service]]       |
-| 2  | A2A — exposing agents and orchestrators as services            | [[Architecture-2.-A2A-—-exposing-agents-and-orchestrators-as-services]]                     |
-| 3  | Toolkits for third-party services and Cloud-Security composition| [[Architecture-3.-Toolkits-for-third-party-services-and-Cloud-Security-composition]]          |
-| 4  | Interaction surface — WebSockets, audio, integrations          | [[Architecture-4.-Interaction-surface-—-WebSockets,-audio,-integrations]] |
-| 5  | Hardening — anti-prompt-injection, PBAC and tool gating        | [[Architecture-5.-Hardening-—-anti-prompt-injection,-PBAC-and-tool-gating]]         |
-| 6  | Cross-cutting concerns and reference deployment                | [[Architecture-6.-Cross-cutting-concerns-and-reference-deployment]] |
-| 7  | AgentCrew — sequential, parallel, flow and loop execution      | [[Architecture-7.-AgentCrew-—-Sequential,-Parallel,-Flow-and-Loop-execution]]         |
-| 8  | AgentsFlow — DAG-first orchestration with per-node FSM         | [[Architecture-8.-AgentsFlow-—-DAG-first-orchestration-with-per-node-FSM]] |
-| 9  | Ontologic RAG — graph-first retrieval, intent routing & multi-tenant knowledge | [[Architecture-9.-Ontologic-RAG-—-graph-first-retrieval,-intent-routing-&-multi-tenant-knowledge]] |
-| 10 | Observability — OpenLIT + OpenTelemetry traces, metrics & cost  | [[Architecture-10.-Observability-—-OpenLIT-+-OpenTelemetry]] |
+| 1  | MCP Server — exposing tools as a service                       | [01-mcp-server.md](Architecture-1.-MCP-Server-%E2%80%94-exposing-tools-as-a-service)       |
+| 2  | A2A — exposing agents and orchestrators as services            | [02-a2a.md](Architecture-2.-A2A-%E2%80%94-exposing-agents-and-orchestrators-as-services)                     |
+| 3  | Toolkits for third-party services and Cloud-Security composition| [03-toolkits.md](Architecture-3.-Toolkits-for-third-party-services-and-Cloud-Security-composition)          |
+| 4  | Interaction surface — WebSockets, audio, integrations          | [04-interaction-surface.md](Architecture-4.-Interaction-surface-%E2%80%94-WebSockets%2C-audio%2C-integrations) |
+| 5  | Hardening — anti-prompt-injection, PBAC and tool gating        | [05-hardening.md](Architecture-5.-Hardening-%E2%80%94-anti-prompt-injection%2C-PBAC-and-tool-gating)         |
+| 6  | Cross-cutting concerns and reference deployment                | [06-cross-cutting.md](Architecture-6.-Cross-cutting-concerns-and-reference-deployment) |
+| 7  | AgentCrew — sequential, parallel, flow and loop execution      | [07-agentcrew.md](Architecture-7.-AgentCrew-%E2%80%94-Sequential%2C-Parallel%2C-Flow-and-Loop-execution)         |
+| 8  | AgentsFlow — DAG-first orchestration with per-node FSM         | [08-agentsflow-dag.md](Architecture-8.-AgentsFlow-%E2%80%94-DAG-first-orchestration-with-per-node-FSM) |
+| 9  | Ontologic RAG — graph-first retrieval, intent routing & multi-tenant knowledge | [09-ontologic-rag.md](Architecture-9.-Ontologic-RAG-%E2%80%94-graph-first-retrieval%2C-intent-routing-%26-multi-tenant-knowledge) |
+| 10 | Observability — OpenLIT + OpenTelemetry traces, metrics & cost  | [10-observability.md](Architecture-10.-Observability-%E2%80%94-OpenLIT-%2B-OpenTelemetry) |
 
 All file references in the chapters use the `package/path/file.py:line`
 convention so the reader can jump directly to the source of truth.

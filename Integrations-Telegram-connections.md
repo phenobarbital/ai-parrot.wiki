@@ -1,7 +1,7 @@
 # Telegram connections
 
 Telegram bots expose the delegated OAuth2 connections of
-[[Security-Delegated-OAuth2-connections]] to the user's linked
+[`wiki/security/auth/connections.md`](Security-Delegated-OAuth2-connections) to the user's linked
 Navigator principal. Grants are owned by the principal, not by the Telegram
 chat. Code: `parrot/integrations/telegram/connection_commands.py`,
 `connection_notifier.py`, `post_auth_connection.py`, `wrapper.py`, and the

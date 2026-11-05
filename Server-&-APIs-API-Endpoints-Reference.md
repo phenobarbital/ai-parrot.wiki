@@ -164,7 +164,7 @@ Notes:
 Base: `/api/v1/astudio` (registered by `setup_studio_routes`, called
 from `BotManager.setup()`). Unified surface for building, configuring,
 testing, and scheduling agents. Full reference:
-[[Bots-&-Agents-Agent-Studio-—-API-Reference]].
+[`wiki/bots/agent_studio_api.md`](Bots-%26-Agents-Agent-Studio-%E2%80%94-API-Reference).
 
 - GET/POST `/api/v1/astudio/agents[/{name}]`, POST `.../reload`, DELETE
   `/{name}` — agent lifecycle (registry + DB merged listing, hot reload,

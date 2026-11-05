@@ -29,41 +29,41 @@ works whether the module comes from core or from the satellite.
 
 Store layer:
 
-- [[API-Reference-parrot.stores]] — package `__init__`: the `supported_stores` dict and a lazy
+- [`parrot.stores`](API-Reference-parrot.stores) — package `__init__`: the `supported_stores` dict and a lazy
   `AbstractStore` export (resolved through module `__getattr__` to avoid importing `navconfig` early).
-- [[API-Reference-parrot.stores.abstract]] — `AbstractStore`, the ABC every backend subclasses.
-- [[API-Reference-parrot.stores.models]] — `Document`, `DistanceStrategy`, and re-exports of `SearchResult` and `StoreConfig`.
-- [[API-Reference-parrot.models.stores]] — canonical home of `SearchResult`, `StoreConfig`, `StoreType`, and the multi search models, kept dependency free.
+- [`parrot.stores.abstract`](API-Reference-parrot.stores.abstract) — `AbstractStore`, the ABC every backend subclasses.
+- [`parrot.stores.models`](API-Reference-parrot.stores.models) — `Document`, `DistanceStrategy`, and re-exports of `SearchResult` and `StoreConfig`.
+- [`parrot.models.stores`](API-Reference-parrot.models.stores) — canonical home of `SearchResult`, `StoreConfig`, `StoreType`, and the multi search models, kept dependency free.
 
 Concrete backends (ai-parrot-embeddings):
 
-- [[API-Reference-parrot.stores.postgres]] — `PgVectorStore` (the primary store). `parrot/stores/pgvector.py` is only a shim that re-exports it.
-- [[API-Reference-parrot.stores.milvus]] — `MilvusStore`.
-- [[API-Reference-parrot.stores.faiss_store]] — `FAISSStore`.
-- [[API-Reference-parrot.stores.arango]] — `ArangoDBStore`.
-- [[API-Reference-parrot.stores.bigquery]] — `BigQueryStore`.
-- [[API-Reference-parrot.stores.lancedb]] — `LanceDBStore` (see the LanceDB pages linked below).
+- [`parrot.stores.postgres`](API-Reference-parrot.stores.postgres) — `PgVectorStore` (the primary store). `parrot/stores/pgvector.py` is only a shim that re-exports it.
+- [`parrot.stores.milvus`](API-Reference-parrot.stores.milvus) — `MilvusStore`.
+- [`parrot.stores.faiss_store`](API-Reference-parrot.stores.faiss_store) — `FAISSStore`.
+- [`parrot.stores.arango`](API-Reference-parrot.stores.arango) — `ArangoDBStore`.
+- [`parrot.stores.bigquery`](API-Reference-parrot.stores.bigquery) — `BigQueryStore`.
+- [`parrot.stores.lancedb`](API-Reference-parrot.stores.lancedb) — `LanceDBStore` (see the LanceDB pages linked below).
 
 Embedding layer:
 
-- [[API-Reference-parrot.embeddings]] — `supported_embeddings`, `EmbeddingRegistry`, catalog helpers, `MatryoshkaConfig`.
-- [[API-Reference-parrot.embeddings.base]] — `EmbeddingModel` ABC.
-- [[API-Reference-parrot.embeddings.registry]] — `EmbeddingRegistry`, a process wide cache of loaded models.
-- [[API-Reference-parrot.embeddings.catalog]] — `EMBEDDING_MODELS`, `get_embedding_models()`, `get_use_cases()`, `get_model_recommendations()`.
-- [[API-Reference-parrot.embeddings.matryoshka]] — `MatryoshkaConfig` and `validate_against_catalog()`.
-- [[API-Reference-parrot.embeddings.huggingface]] — `SentenceTransformerModel`.
-- [[API-Reference-parrot.embeddings.google]] — `GoogleEmbeddingModel`.
-- [[API-Reference-parrot.embeddings.openai]] — `OpenAIEmbeddingModel`.
-- [[API-Reference-parrot.embeddings.multimodal]] — text and image embeddings (`MultimodalEmbedding`, `UFormEmbedding`).
+- [`parrot.embeddings`](API-Reference-parrot.embeddings) — `supported_embeddings`, `EmbeddingRegistry`, catalog helpers, `MatryoshkaConfig`.
+- [`parrot.embeddings.base`](API-Reference-parrot.embeddings.base) — `EmbeddingModel` ABC.
+- [`parrot.embeddings.registry`](API-Reference-parrot.embeddings.registry) — `EmbeddingRegistry`, a process wide cache of loaded models.
+- [`parrot.embeddings.catalog`](API-Reference-parrot.embeddings.catalog) — `EMBEDDING_MODELS`, `get_embedding_models()`, `get_use_cases()`, `get_model_recommendations()`.
+- [`parrot.embeddings.matryoshka`](API-Reference-parrot.embeddings.matryoshka) — `MatryoshkaConfig` and `validate_against_catalog()`.
+- [`parrot.embeddings.huggingface`](API-Reference-parrot.embeddings.huggingface) — `SentenceTransformerModel`.
+- [`parrot.embeddings.google`](API-Reference-parrot.embeddings.google) — `GoogleEmbeddingModel`.
+- [`parrot.embeddings.openai`](API-Reference-parrot.embeddings.openai) — `OpenAIEmbeddingModel`.
+- [`parrot.embeddings.multimodal`](API-Reference-parrot.embeddings.multimodal) — text and image embeddings (`MultimodalEmbedding`, `UFormEmbedding`).
 
 Rerankers:
 
-- [[API-Reference-parrot.rerankers]] — package exports; `LocalCrossEncoderReranker` and `LLMReranker` are lazy.
-- [[API-Reference-parrot.rerankers.abstract]] — `AbstractReranker`.
-- [[API-Reference-parrot.rerankers.models]] — `RerankedDocument`, `RerankerConfig`.
-- [[API-Reference-parrot.rerankers.factory]] — `create_reranker()` and the `RERANKER_TYPES` registry.
-- [[API-Reference-parrot.rerankers.local]] — `LocalCrossEncoderReranker`.
-- [[API-Reference-parrot.rerankers.llm]] — `LLMReranker`.
+- [`parrot.rerankers`](API-Reference-parrot.rerankers) — package exports; `LocalCrossEncoderReranker` and `LLMReranker` are lazy.
+- [`parrot.rerankers.abstract`](API-Reference-parrot.rerankers.abstract) — `AbstractReranker`.
+- [`parrot.rerankers.models`](API-Reference-parrot.rerankers.models) — `RerankedDocument`, `RerankerConfig`.
+- [`parrot.rerankers.factory`](API-Reference-parrot.rerankers.factory) — `create_reranker()` and the `RERANKER_TYPES` registry.
+- [`parrot.rerankers.local`](API-Reference-parrot.rerankers.local) — `LocalCrossEncoderReranker`.
+- [`parrot.rerankers.llm`](API-Reference-parrot.rerankers.llm) — `LLMReranker`.
 
 ### The dispatch table
 
@@ -293,9 +293,9 @@ async def rerank(query: str, hits: list) -> list:
 
 ## Related
 
-- [[Stores-&-Loaders-Matryoshka-Embedding-Truncation]] — truncation configuration in depth.
-- [[Stores-&-Loaders-Contextual-Embedding-Headers]] — the `contextual_embedding` header step on `AbstractStore`.
-- [[Stores-&-Loaders-Parent-Child-Retrieval-(Small-to-Big)]] — parent rows, `include_parents`, small to big search.
-- [[Stores-&-Loaders-LanceDB-vector,-full-text-and-hybrid-store-(FEAT-542)]] — the `LanceDBStore` backend.
-- [[Stores-&-Loaders-Storage-Backends-Guide]] — conversation storage, a separate concern from vector stores.
-- [[Stores-&-Loaders-Vector-Store-Handler-—-API-Reference]] — HTTP handler that uses `supported_stores`.
+- [Matryoshka embeddings](Stores-%26-Loaders-Matryoshka-Embedding-Truncation) — truncation configuration in depth.
+- [Contextual embedding](Stores-%26-Loaders-Contextual-Embedding-Headers) — the `contextual_embedding` header step on `AbstractStore`.
+- [Parent child retrieval](Stores-%26-Loaders-Parent-Child-Retrieval-%28Small-to-Big%29) — parent rows, `include_parents`, small to big search.
+- [LanceDB vector store](Stores-%26-Loaders-LanceDB-vector%2C-full-text-and-hybrid-store-%28FEAT-542%29) — the `LanceDBStore` backend.
+- [Storage backends](Stores-%26-Loaders-Storage-Backends-Guide) — conversation storage, a separate concern from vector stores.
+- [Vector store handler API](Stores-%26-Loaders-Vector-Store-Handler-%E2%80%94-API-Reference) — HTTP handler that uses `supported_stores`.

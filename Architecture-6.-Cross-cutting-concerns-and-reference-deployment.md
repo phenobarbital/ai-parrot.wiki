@@ -4,8 +4,8 @@ title: "6. Cross cutting concerns and reference deployment"
 
 # 6. Cross-cutting concerns and reference deployment
 
-> Part of the [[Architecture-AI-Parrot-—-Exposure,-Interoperability-&-Hardening-Architecture]] set.
-> Previous: [[Architecture-5.-Hardening-—-anti-prompt-injection,-PBAC-and-tool-gating]] · Next: [[Architecture-7.-AgentCrew-—-Sequential,-Parallel,-Flow-and-Loop-execution]]
+> Part of the [Exposure, Interoperability & Hardening](Architecture-AI-Parrot-%E2%80%94-Exposure%2C-Interoperability-%26-Hardening-Architecture) set.
+> Previous: [Hardening](Architecture-5.-Hardening-%E2%80%94-anti-prompt-injection%2C-PBAC-and-tool-gating) · Next: [AgentCrew](Architecture-7.-AgentCrew-%E2%80%94-Sequential%2C-Parallel%2C-Flow-and-Loop-execution)
 
 ## 6.1 End-to-end request path
 

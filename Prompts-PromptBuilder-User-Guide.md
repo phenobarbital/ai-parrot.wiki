@@ -7,9 +7,9 @@ an independent, immutable `PromptLayer` — ordered by priority, resolved in two
 phases, and chainable via a fluent API.
 
 For a complete reference of every built-in and domain layer, see the
-[[Prompts-Layers-Reference]].
+[Layers Reference](Prompts-Layers-Reference).
 For the variable customization guide (what to set, where, and how), see the
-[[Prompts-PromptBuilder-—-User-Modifiable-Variables]].
+[Variables Reference](Prompts-PromptBuilder-%E2%80%94-User-Modifiable-Variables).
 
 ---
 

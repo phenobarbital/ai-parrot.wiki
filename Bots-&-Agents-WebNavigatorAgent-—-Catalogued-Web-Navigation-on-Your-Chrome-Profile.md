@@ -19,7 +19,7 @@ The reference implementation lives in
 (targeting the public sandbox [quotes.toscrape.com](https://quotes.toscrape.com))
 lives in `examples/webbrowsing/`.
 
-Compare with [[Bots-&-Agents-WebAgent-—-Browser-Interaction-via-Chrome-DevTools]], which lets the LLM drive Chrome
+Compare with [WebAgent](Bots-%26-Agents-WebAgent-%E2%80%94-Browser-Interaction-via-Chrome-DevTools), which lets the LLM drive Chrome
 freely through the Chrome DevTools Protocol.
 
 ## Architecture
@@ -183,7 +183,7 @@ cookie/history databases may be copied mid-write) and skip the caches.
 - Re-run the `rsync` to refresh the copy with new sessions.
 
 Use `$DST` both as `CHROME_USER_DATA` here and as `--user-data-dir` when
-[starting Chrome with remote debugging](Bots-&-Agents-WebAgent-—-Browser-Interaction-via-Chrome-DevTools#attaching-to-your-own-chrome-remote-debugging)
+[starting Chrome with remote debugging](Bots-%26-Agents-WebAgent-%E2%80%94-Browser-Interaction-via-Chrome-DevTools#attaching-to-your-own-chrome-remote-debugging)
 for `WebAgent`.
 
 ## The action catalog
@@ -300,5 +300,5 @@ structured-output schema.
 
 - `examples/agents/webbrowser/README.md` — runnable walkthrough (ES).
 - `examples/webbrowsing/README.md` — catalog reference and offline demo.
-- [[Bots-&-Agents-WebAgent-—-Browser-Interaction-via-Chrome-DevTools]]
-- [[Tools-&-Toolkits-AI-Parrot-Tools-Documentation]]
+- [WebAgent](Bots-%26-Agents-WebAgent-%E2%80%94-Browser-Interaction-via-Chrome-DevTools)
+- [Tools Reference](Tools-%26-Toolkits-AI-Parrot-Tools-Documentation)

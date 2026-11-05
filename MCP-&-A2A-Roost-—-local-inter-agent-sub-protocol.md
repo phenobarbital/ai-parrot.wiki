@@ -22,14 +22,14 @@ Roost never imports `parrot.squawk` at module level: only `parrot/roost/squawk_b
 
 ## Building blocks
 
-- **Performatives and protocols** — see [[MCP-&-A2A-Roost-performatives,-protocols-and-obligations]].
+- **Performatives and protocols** — see [performatives.md](MCP-%26-A2A-Roost-performatives%2C-protocols-and-obligations).
 - **Gating** — grants and policy gates decide who may message whom and which capabilities may be mounted; the
   serving endpoint resolves authority from `auth_token` when present, else from the serialized `PermissionContext`;
   with neither, PBAC fails closed.
 - **Directory** — agents register capabilities; `find_agents` / `find_and_mount` search it (grant-filtered).
 - **Blackboard** — shared keyed state with one writer per key and compare-and-set versions. In process it is a
   dict; on Matrix it is room state (`m.parrot.blackboard`), replaced on every write, never appended.
-- **Carriers** — four ways to move messages, see [[MCP-&-A2A-Roost-carriers]].
+- **Carriers** — four ways to move messages, see [carriers.md](MCP-%26-A2A-Roost-carriers).
 
 ## Quick start
 

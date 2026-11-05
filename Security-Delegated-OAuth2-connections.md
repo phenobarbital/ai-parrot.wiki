@@ -4,7 +4,7 @@ This guide describes the principal-keyed OAuth2 connection model introduced by
 FEAT-773. A connection belongs to a Navigator principal, not to the channel
 through which it was created.
 
-See also [[Security-Delegated-OAuth2-connections-on-the-web-channel-—-deployment-recipe-and-live-harness]] for the
+See also [delegated-auth-web-deployment.md](Security-Delegated-OAuth2-connections-on-the-web-channel-%E2%80%94-deployment-recipe-and-live-harness) for the
 web-channel deployment recipe, the live E2E harness and the gaps found on the first live run.
 
 ## Principal and key layout
@@ -72,7 +72,7 @@ cross-process fallback.
 
 | Channel | Notifier | Commands | Guide |
 |---|---|---|---|
-| Telegram | generic `TelegramConnectionNotifier` | `/connect [<provider>]`, `/disconnect <provider>`, `/connections` (+ Jira / Office365 aliases) | [[Integrations-Telegram-connections]] |
+| Telegram | generic `TelegramConnectionNotifier` | `/connect [<provider>]`, `/disconnect <provider>`, `/connections` (+ Jira / Office365 aliases) | [Telegram connections](Integrations-Telegram-connections) |
 
 ## Needs-auth contract
 

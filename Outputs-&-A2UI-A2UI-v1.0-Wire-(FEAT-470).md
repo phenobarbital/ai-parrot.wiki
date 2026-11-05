@@ -14,7 +14,7 @@ catalog layered on top, and six static/interactive renderers in the
 This page documents the wire as implemented in this codebase. For the
 dialect → v1.0 migration story (breaking changes, `Card`→`InfoCard`, recipe
 schema bump), see
-[[Migration-FEAT-273-—-Legacy-output-mode-deprecations-→-A2UI]].
+[`wiki/migration/feat-273-a2ui-deprecations.md`](Migration-FEAT-273-%E2%80%94-Legacy-output-mode-deprecations-%E2%86%92-A2UI).
 
 ## The envelope
 
@@ -160,7 +160,7 @@ is reserved for official extensions, so this codebase's own keys are always
 | `parrot_component_id` | The original (pre-lowering) Parrot component's own id, when a lowered subtree needs to remember it |
 | `parrot_optional` | A list of pointers (`baking.bake_envelope` reads this off a component's own metadata) that may fail to resolve at bake time WITHOUT raising `BakeError` — the key is simply omitted from the baked output |
 | `parrot_unit`, `parrot_trend`, `parrot_series_data`, ... | Component-specific presentation hints (KPICard's unit/trend, a lowered Chart series' original binding, ...) |
-| `parrot_data_sources` | **Surface-level** (`createSurface.metadata.extensions`, FEAT-598): linked data-source descriptors keyed by `dataModel` root key — see [[Outputs-&-A2UI-A2UI-Linked-Surfaces-(FEAT-598)]]. TOOL-origin only (`DATA_SOURCES_NOT_ALLOWED_FOR_LLM`) |
+| `parrot_data_sources` | **Surface-level** (`createSurface.metadata.extensions`, FEAT-598): linked data-source descriptors keyed by `dataModel` root key — see [a2ui-linked-surfaces.md](Outputs-%26-A2UI-A2UI-Linked-Surfaces-%28FEAT-598%29). TOOL-origin only (`DATA_SOURCES_NOT_ALLOWED_FOR_LLM`) |
 | `parrot_param` | On a `FilterBar` filter / its lowered `ChoicePicker` (FEAT-598): `{"source": "<key>", "name": "<param>"}` — changing the filter re-fetches that source instead of filtering locally |
 | `parrot_presentation` | **Surface-level** (`createSurface.metadata.extensions`, FEAT-755): how the surface was produced — `{"kind": "widget", "inline": true, "origin": "chat_turn", "component": "KPICard"}`. Set by the inline emitter so renderers stop inferring widget-vs-dashboard from the root component; overrides the `inferSurfaceKind()` heuristic |
 
@@ -459,7 +459,7 @@ dispatches `Graph` NATIVELY — but only when the component resolves (its own
 `catalogId`, else the surface default) to the viz-core catalog id; a bare
 `Graph` on a Parrot-default surface falls through to the same unsupported
 placeholder any other unknown component gets. See
-[[Bots-&-Agents-AgentDashboard-—-A2UI-v1.0-Technical-Reference-for-`navigator-frontend-next`]]
+[`wiki/bots/frontend/agentdashboard-a2ui-reference.md`](Bots-%26-Agents-AgentDashboard-%E2%80%94-A2UI-v1.0-Technical-Reference-for-%60navigator-frontend-next%60)
 §5.4 for the frontend-facing reference.
 
 ## Infographics: dual emission (FEAT-527)
@@ -634,7 +634,7 @@ The runtime RPC loop this submit flow ultimately feeds — `callAgentFunction`
 dispatch to tools, `agentFunctionResponse` correlation, `agent_capabilities`
 on the Agent Card — now ships as **FEAT-469**
 (`a2ui-agent-functions`); see
-[[Bots-&-Agents-A2UI-Agent-Functions-Runtime-—-the-v1.0-RPC-leg-(FEAT-469)]]. The Teams/
+[`wiki/bots/outputs/a2ui-agent-functions.md`](Bots-%26-Agents-A2UI-Agent-Functions-Runtime-%E2%80%94-the-v1.0-RPC-leg-%28FEAT-469%29). The Teams/
 Telegram/deep-link-resume paths described above are unchanged by it — an
 Adaptive Card submit is still received as a structured bot turn through
 that same machinery, now additionally routed through
@@ -652,7 +652,7 @@ response shapes.
 
 ## See also
 
-- [[Bots-&-Agents-A2UI-Agent-Functions-Runtime-—-the-v1.0-RPC-leg-(FEAT-469)]] (FEAT-469) — the RPC
+- [`a2ui-agent-functions.md`](Bots-%26-Agents-A2UI-Agent-Functions-Runtime-%E2%80%94-the-v1.0-RPC-leg-%28FEAT-469%29) (FEAT-469) — the RPC
   leg: `callAgentFunction`/`callRendererFunction` dispatch, `sendDataModel`,
   and the HTTP/A2A/deep-link transports built on this wire.
 - `wiki/migration/feat-273-a2ui-deprecations.md` — dialect → v1.0 migration,

@@ -747,7 +747,7 @@ REPL worker pid=31958 did not become ready within 30000 ms
 
 - `sdd/specs/sandbox-hardening.spec.md` — the full feature spec (design
   rationale, brainstorm decisions, acceptance criteria).
-- [[Flows-Docker-Tool-Executor-&-Execution-Policy]] — a
+- [`wiki/flows/executors/docker-executor.md`](Flows-Docker-Tool-Executor-%26-Execution-Policy) — a
   **different, complementary** isolation layer: routes an entire tool
   call (`_execute()`) to a remote Docker/K8s runtime via the
   `parrot.tools.executors` framework. That mechanism relocates *where*

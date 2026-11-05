@@ -4,8 +4,8 @@ title: "8. AgentsFlow — DAG first orchestration with per node FSM"
 
 # 8. AgentsFlow — DAG-first orchestration with per-node FSM
 
-> Part of the [[Architecture-AI-Parrot-—-Exposure,-Interoperability-&-Hardening-Architecture]] set.
-> Previous: [[Architecture-7.-AgentCrew-—-Sequential,-Parallel,-Flow-and-Loop-execution]] · Next: [[Architecture-9.-Ontologic-RAG-—-graph-first-retrieval,-intent-routing-&-multi-tenant-knowledge]]
+> Part of the [Exposure, Interoperability & Hardening](Architecture-AI-Parrot-%E2%80%94-Exposure%2C-Interoperability-%26-Hardening-Architecture) set.
+> Previous: [AgentCrew](Architecture-7.-AgentCrew-%E2%80%94-Sequential%2C-Parallel%2C-Flow-and-Loop-execution) · Next: [Ontologic RAG](Architecture-9.-Ontologic-RAG-%E2%80%94-graph-first-retrieval%2C-intent-routing-%26-multi-tenant-knowledge)
 
 `AgentsFlow` (`packages/ai-parrot/src/parrot/bots/flow/fsm.py:278`) is
 AI-Parrot's dedicated **Directed Acyclic Graph executor**. Where

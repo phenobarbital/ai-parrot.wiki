@@ -247,7 +247,7 @@ automatically — no extra configuration needed. Subscribed clients
 (`events.subscribe`) receive `event.job_executed`/`event.job_error`
 notifications as jobs run.
 
-Multi-worker coordination, fail-closed behaviour and the 0.28.0 listener change: see [[Flows-Scheduler-backends-in-multi-worker-deployments]].
+Multi-worker coordination, fail-closed behaviour and the 0.28.0 listener change: see [scheduler/multi-worker.md](Flows-Scheduler-backends-in-multi-worker-deployments).
 
 ---
 
@@ -282,7 +282,7 @@ as an in-process `mcp__parrot__<tool>` MCP server. Tools keep their open
 connections, auth context, `working_memory` and toolkit lifecycle; every
 bridged call still goes through the exact same TOOL_CALL guardrails →
 `GrantGuard` → `ConfirmationGuard` → compression pipeline as a native
-tool call (see [[Tools-&-Toolkits-AI-Parrot-Tools-Documentation]] "Claude Agent Tool Bridge" for
+tool call (see [`wiki/tools/tools.md`](Tools-%26-Toolkits-AI-Parrot-Tools-Documentation) "Claude Agent Tool Bridge" for
 the full design).
 
 ```yaml
@@ -308,7 +308,7 @@ bridge directly. The bridge's actual, dedicated toggle is
 wired through this daemon YAML's `agent.kwargs` shape today — set it when
 constructing `ClaudeAgentClient(run_options=...)` programmatically, or
 via the per-call `ask(..., use_tools=False)` override (see
-[[Tools-&-Toolkits-AI-Parrot-Tools-Documentation]]). In practice, setting `agent.kwargs.
+[`wiki/tools/tools.md`](Tools-%26-Toolkits-AI-Parrot-Tools-Documentation)). In practice, setting `agent.kwargs.
 use_tools: false` here *also* suppresses bridging as a side effect (the
 agent's own per-question `use_tools` decision is threaded through to the
 client's `ask()`, whose `use_tools=False` disables the bridge for that
@@ -324,7 +324,7 @@ dropped is logged (count + names), never silently truncated.
 
 **Confirming tools.** A tool requiring confirmation still parks the turn
 for a real human — never a self-granted switch the sub-agent could flip
-itself. See [[Integrations-HITL-Tool-Call-Confirmation-(FEAT-235)]] "Bridged
+itself. See [`wiki/integrations/hitl-confirmation.md`](Integrations-HITL-Tool-Call-Confirmation-%28FEAT-235%29) "Bridged
 tools (Claude Code sub-agents)" for the full HITL wiring.
 
 **Auth caveat (already shipped, worth repeating here):** the daemon

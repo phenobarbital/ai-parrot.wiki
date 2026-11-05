@@ -127,7 +127,7 @@ Every `AbstractPlanogramType` implements all four members:
 4. `compare()` composes `compare_observations()` with deterministic projection.
 
 `validate_contract()` rejects a missing member with `TypeError` and rejects a missing
-`slots_definition` with a `ValueError` that points to the [[Flows-Planogram-compliance-—-migrating-configurations-to-the-new-cycle-(FEAT-574,-FEAT-612)]].
+`slots_definition` with a `ValueError` that points to the [migration runbook](Flows-Planogram-compliance-%E2%80%94-migrating-configurations-to-the-new-cycle-%28FEAT-574%2C-FEAT-612%29).
 There is no alternative pipeline contract.
 
 ## Adding a planogram type
@@ -205,5 +205,5 @@ Additive keys are `detections`, `identifications`, `position_results`, `products
 `errors`. New runs report `cv`, `llm`, or `mixed` detection provenance; older serialized
 historical values remain parseable.
 
-For conversion and deployment, read the [[Flows-Planogram-compliance-—-migrating-configurations-to-the-new-cycle-(FEAT-574,-FEAT-612)]]. For
+For conversion and deployment, read the [migration runbook](Flows-Planogram-compliance-%E2%80%94-migrating-configurations-to-the-new-cycle-%28FEAT-574%2C-FEAT-612%29). For
 opt-in live validation, see the [live E2E harness](https://github.com/phenobarbital/ai-parrot/blob/main/examples/planogram/e2e/README.md).

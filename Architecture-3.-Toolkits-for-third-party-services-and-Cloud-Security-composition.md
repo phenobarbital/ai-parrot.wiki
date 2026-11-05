@@ -4,8 +4,8 @@ title: "3. Toolkits for third party services and Cloud Security composition"
 
 # 3. Toolkits for third-party services and Cloud-Security composition
 
-> Part of the [[Architecture-AI-Parrot-—-Exposure,-Interoperability-&-Hardening-Architecture]] set.
-> Previous: [[Architecture-2.-A2A-—-exposing-agents-and-orchestrators-as-services]] · Next: [[Architecture-4.-Interaction-surface-—-WebSockets,-audio,-integrations]]
+> Part of the [Exposure, Interoperability & Hardening](Architecture-AI-Parrot-%E2%80%94-Exposure%2C-Interoperability-%26-Hardening-Architecture) set.
+> Previous: [A2A](Architecture-2.-A2A-%E2%80%94-exposing-agents-and-orchestrators-as-services) · Next: [Interaction surface](Architecture-4.-Interaction-surface-%E2%80%94-WebSockets%2C-audio%2C-integrations)
 
 This chapter is a curated catalogue of toolkits in
 `packages/ai-parrot-tools/src/parrot_tools/` that are most useful as
@@ -192,7 +192,7 @@ container image analysis, and unified compliance reporting:
 A cloud-security agent is built by registering all five plus the
 relevant `aws/*` toolkits, exposing the composite as an MCP server, and
 gating the destructive actions through PBAC
-([chapter 5](Architecture-5.-Hardening-—-anti-prompt-injection,-PBAC-and-tool-gating#54-tool-and-resource-access-control)).
+([chapter 5](Architecture-5.-Hardening-%E2%80%94-anti-prompt-injection%2C-PBAC-and-tool-gating#54-tool-and-resource-access-control)).
 
 ## 3.6 Microsoft 365 and Google
 

@@ -8,8 +8,8 @@ AI-Parrot's app-wide event fabric: one envelope contract, fire-and-forget
 queued dispatch, severity-based alerting, pluggable transports, and
 first-class ingress/egress adapters.
 
-Spec: `sdd/specs/eventbus-v2.spec.md` · Config: [[Server-&-APIs-EventBus-v2-Configuration-Reference-(`[bus]`-`[bus.alerts]`)]] ·
-Migration: [[Server-&-APIs-EventBus-v2-Migration-Notes-(FEAT-310)]]
+Spec: `sdd/specs/eventbus-v2.spec.md` · Config: [eventbus-config.md](Server-%26-APIs-EventBus-v2-Configuration-Reference-%28%60%5Bbus%5D%60-%60%5Bbus.alerts%5D%60%29) ·
+Migration: [eventbus-migration.md](Server-%26-APIs-EventBus-v2-Migration-Notes-%28FEAT-310%29)
 
 ## Architecture
 

@@ -745,5 +745,5 @@ pytest packages/ai-parrot-tools/tests/test_whatif.py \
 ## See also
 
 - `examples/data/whatif_scenario_e2e.py` — executable verification of everything above.
-- [[Tools-&-Toolkits-DatasetManager-Implementation-Walkthrough]] — the catalog scenarios read from and write to.
-- [[Bots-&-Agents-Capabilities-of-an-AI-Parrot-Analytical-Agent-(PandasAgent)]] — the agent this toolkit most often plugs into.
+- [DatasetManager design](Tools-%26-Toolkits-DatasetManager-Implementation-Walkthrough) — the catalog scenarios read from and write to.
+- [PandasAgent capabilities](Bots-%26-Agents-Capabilities-of-an-AI-Parrot-Analytical-Agent-%28PandasAgent%29) — the agent this toolkit most often plugs into.

@@ -26,7 +26,7 @@
 >   turn before being stored.
 >
 > **→ Full FEAT-236 guide:**
-> [[Integrations-Audio-Form-Voice-Modes-—-Developer-Guide]]
+> [`audio-form-voice-modes.md`](Integrations-Audio-Form-Voice-Modes-%E2%80%94-Developer-Guide)
 
 ---
 
@@ -155,7 +155,7 @@ class AudioFormRenderer(AbstractFormRenderer):
   > instead they are classified as `VoiceMode.VISUAL_FALLBACK` and
   > delivered with an inline `fallback_html` so the user can complete them
   > visually within the session. No required field is lost.
-  > See [§5 of the FEAT-236 guide](Integrations-Audio-Form-Voice-Modes-—-Developer-Guide#5-voicemode-taxonomy).
+  > See [§5 of the FEAT-236 guide](Integrations-Audio-Form-Voice-Modes-%E2%80%94-Developer-Guide#5-voicemode-taxonomy).
 - `GROUP` fields are expanded: their children are added as independent
   questions.
 - `SELECT`, `MULTI_SELECT` and `DYNAMIC_SELECT` fields include the list
@@ -279,7 +279,7 @@ class AudioSessionState(BaseModel):
 >   answer awaiting confirmation).
 >
 > Full definitions:
-> [`audio-form-voice-modes.md §4`](Integrations-Audio-Form-Voice-Modes-—-Developer-Guide#4-rest-endpoint-audio-manifest)
+> [`audio-form-voice-modes.md §4`](Integrations-Audio-Form-Voice-Modes-%E2%80%94-Developer-Guide#4-rest-endpoint-audio-manifest)
 
 ---
 
@@ -394,7 +394,7 @@ Accept-Language: es   (optional, determines the locale of the questions)
 > `render_mode` (`"voice"` | `"select"` | `"visual"`), `sensitive`
 > (boolean), and `fallback_html` (inline HTML for complex fields).
 > See the full payload:
-> [`audio-form-voice-modes.md §4`](Integrations-Audio-Form-Voice-Modes-—-Developer-Guide#42-response-full-payload-with-voicemode)
+> [`audio-form-voice-modes.md §4`](Integrations-Audio-Form-Voice-Modes-%E2%80%94-Developer-Guide#42-response-full-payload-with-voicemode)
 
 ---
 
@@ -458,7 +458,7 @@ All text messages are JSON with a `"type"` field.
 >   transcript after receiving `confirm_request`.
 >
 > See the full reference:
-> [`audio-form-voice-modes.md §7.1`](Integrations-Audio-Form-Voice-Modes-—-Developer-Guide#71-client-server-messages)
+> [`audio-form-voice-modes.md §7.1`](Integrations-Audio-Form-Voice-Modes-%E2%80%94-Developer-Guide#71-client-server-messages)
 
 #### `start_session`
 
@@ -481,7 +481,7 @@ after authenticating.
 > **🆕 FEAT-236** — `start_session` accepts six additional optional
 > fields: `tts_backend`, `tts_voice`, `tts_mime_format`,
 > `auto_advance`, `enumerate_options`, `stt_confirm_threshold`.
-> See [`audio-form-voice-modes.md §6`](Integrations-Audio-Form-Voice-Modes-—-Developer-Guide#6-start_session-extended-payload).
+> See [`audio-form-voice-modes.md §6`](Integrations-Audio-Form-Voice-Modes-%E2%80%94-Developer-Guide#6-start_session-extended-payload).
 
 ---
 
@@ -637,7 +637,7 @@ synthesizer is available.
 > rendering logic on `render_mode`: `"voice"` → text/microphone input;
 > `"select"` → radio/checkbox; `"visual"` → inject
 > `fallback_html`.
-> See [`audio-form-voice-modes.md §7.2`](Integrations-Audio-Form-Voice-Modes-—-Developer-Guide#72-server-client-messages).
+> See [`audio-form-voice-modes.md §7.2`](Integrations-Audio-Form-Voice-Modes-%E2%80%94-Developer-Guide#72-server-client-messages).
 
 **Playing the TTS audio** (example):
 
@@ -714,7 +714,7 @@ Reply with `confirm_answer { confirmed: true }` to accept, or
 `{ confirmed: false }` to discard and resend the same question.
 
 See the full flow:
-[`audio-form-voice-modes.md §8.4`](Integrations-Audio-Form-Voice-Modes-—-Developer-Guide#84-stt-confidence-gate)
+[`audio-form-voice-modes.md §8.4`](Integrations-Audio-Form-Voice-Modes-%E2%80%94-Developer-Guide#84-stt-confidence-gate)
 
 ---
 
@@ -1330,7 +1330,7 @@ document.addEventListener("audio-recorded", async (e) => {
 > `confirm_request`), `FIELD_MISMATCH` (`confirm_answer.field_id` does not match
 > the pending answer), and `WRONG_FIELD` (an answer was sent for a field
 > other than the active question's). See the full table in
-> [`audio-form-voice-modes.md §10`](Integrations-Audio-Form-Voice-Modes-—-Developer-Guide#10-error-codes).
+> [`audio-form-voice-modes.md §10`](Integrations-Audio-Form-Voice-Modes-%E2%80%94-Developer-Guide#10-error-codes).
 
 ---
 
@@ -1418,11 +1418,11 @@ service layer and connect its callbacks to the component state.
 
 | Document | Description |
 |-----------|-------------|
-| [[Integrations-Audio-Form-Voice-Modes-—-Developer-Guide]] | **Full FEAT-236 guide** — SuperTonic TTS, VoiceMode taxonomy, hybrid flows, extended WebSocket protocol, JS reference client and React/TypeScript component |
-| [[Integrations-🦜-AI-Parrot-Voice-Chat]] | Conversational voice integration (FEAT-231 AgentTalk) — different from form mode |
-| [[Integrations-WhisperX-Setup-Guide-for-AI-Parrot]] | STT backend configuration (WhisperX / FasterWhisper) |
+| [`audio-form-voice-modes.md`](Integrations-Audio-Form-Voice-Modes-%E2%80%94-Developer-Guide) | **Full FEAT-236 guide** — SuperTonic TTS, VoiceMode taxonomy, hybrid flows, extended WebSocket protocol, JS reference client and React/TypeScript component |
+| [`voice_chat.md`](Integrations-%F0%9F%A6%9C-AI-Parrot-Voice-Chat) | Conversational voice integration (FEAT-231 AgentTalk) — different from form mode |
+| [`whisperx.md`](Integrations-WhisperX-Setup-Guide-for-AI-Parrot) | STT backend configuration (WhisperX / FasterWhisper) |
 
 ---
 
 *Document generated for parrot-formdesigner — FEAT-224 Audio Renderer.*  
-*See [[Integrations-Audio-Form-Voice-Modes-—-Developer-Guide]] for the FEAT-236 extensions.*
+*See [`audio-form-voice-modes.md`](Integrations-Audio-Form-Voice-Modes-%E2%80%94-Developer-Guide) for the FEAT-236 extensions.*

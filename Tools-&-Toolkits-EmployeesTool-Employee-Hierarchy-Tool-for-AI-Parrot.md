@@ -509,7 +509,7 @@ class FormattedEmployeesTool(EmployeesTool):
 - AbstractTool Documentation
 - EmployeeHierarchyManager Interface
 - BasicAgent Documentation
-- [[Bots-&-Agents-AgentCrew-User-Guide]]
+- [AgentCrew Documentation](Bots-%26-Agents-AgentCrew-User-Guide)
 
 ## 🤝 Contributing
 

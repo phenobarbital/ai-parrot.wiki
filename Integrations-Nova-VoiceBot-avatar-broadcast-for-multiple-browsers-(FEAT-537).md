@@ -11,12 +11,12 @@ server-enforced moderator and a single exclusive speaking floor.
 
 - Specification: [`sdd/specs/voicebot-multiroom-heygen-avatar.spec.md`](https://github.com/phenobarbital/ai-parrot/blob/main/sdd/specs/voicebot-multiroom-heygen-avatar.spec.md)
 - Runnable example and setup: [`examples/clients/voice/README.md`](https://github.com/phenobarbital/ai-parrot/blob/main/examples/clients/voice/README.md)
-- Prerequisite feature (FEAT-536): [[Integrations-FEAT-536-—-VoiceBot-Nova-Dual-Output-+-LiveAvatar-Real-Live-Operational-Acceptance]]
+- Prerequisite feature (FEAT-536): [`wiki/integrations/testing/voicebot-liveavatar-acceptance.md`](Integrations-FEAT-536-%E2%80%94-VoiceBot-Nova-Dual-Output-%2B-LiveAvatar-Real-Live-Operational-Acceptance)
 
 > ## ⚠️ Verification status
 >
 > **The real-vendor gate for this feature has NOT been run.**
-> [[Integrations-FEAT-537-—-Nova-PCM-→-LiveAvatar-LITE-→-LiveKit-multi-subscriber-live-gate]]
+> [`wiki/integrations/testing/voicebot-multiroom-live-gate.md`](Integrations-FEAT-537-%E2%80%94-Nova-PCM-%E2%86%92-LiveAvatar-LITE-%E2%86%92-LiveKit-multi-subscriber-live-gate)
 > records **0 of 12** scenarios executed — no LiveAvatar account, no LiveKit
 > deployment and no Nova Sonic SDK were available. FEAT-536's own acceptance
 > matrix is likewise **0 of 8**.
@@ -325,9 +325,9 @@ PARROT_LIVE_BROADCAST_GATE=1 \
 
 | What | Where |
 |---|---|
-| **FEAT-537 acceptance matrix (AC1–AC15)** | [[Integrations-FEAT-537-—-Nova-VoiceBot-avatar-broadcast-operational-acceptance]] — **NOT ACCEPTED**: 8 PASS / 5 partial / 2 NOT RUN, plus one blocking defect |
-| FEAT-537 real-vendor gate | [[Integrations-FEAT-537-—-Nova-PCM-→-LiveAvatar-LITE-→-LiveKit-multi-subscriber-live-gate]] — **NOT RUN** |
-| FEAT-536 acceptance matrix | [[Integrations-FEAT-536-—-VoiceBot-Nova-Dual-Output-+-LiveAvatar-Real-Live-Operational-Acceptance]] — **NOT RUN** |
+| **FEAT-537 acceptance matrix (AC1–AC15)** | [`wiki/integrations/testing/voicebot-multiroom-heygen-avatar-acceptance.md`](Integrations-FEAT-537-%E2%80%94-Nova-VoiceBot-avatar-broadcast-operational-acceptance) — **NOT ACCEPTED**: 8 PASS / 5 partial / 2 NOT RUN, plus one blocking defect |
+| FEAT-537 real-vendor gate | [`wiki/integrations/testing/voicebot-multiroom-live-gate.md`](Integrations-FEAT-537-%E2%80%94-Nova-PCM-%E2%86%92-LiveAvatar-LITE-%E2%86%92-LiveKit-multi-subscriber-live-gate) — **NOT RUN** |
+| FEAT-536 acceptance matrix | [`wiki/integrations/testing/voicebot-liveavatar-acceptance.md`](Integrations-FEAT-536-%E2%80%94-VoiceBot-Nova-Dual-Output-%2B-LiveAvatar-Real-Live-Operational-Acceptance) — **NOT RUN** |
 | Sanitized run logs / track manifests | `artifacts/logs/feat-537-live-gate-*` (gitignored) |
 
 ### Dependency versions used for the tests in this repository

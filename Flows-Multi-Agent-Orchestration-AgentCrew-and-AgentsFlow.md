@@ -36,14 +36,14 @@ All of these are re-exported from `parrot.bots.flows`
 
 Modules:
 
-- [[API-Reference-parrot.bots.flows.crew.crew]] — `AgentCrew` and its run modes.
-- [[API-Reference-parrot.bots.flows.flow.flow]] — `AgentsFlow`, `FlowEdge`, `EDGE_CONDITIONS`, `NODE_REGISTRY`, `register_node`, `CompletionEvent`.
-- [[API-Reference-parrot.bots.flows.flow.nodes]] — `DecisionFlowNode`, `DecisionNodeConfig`, `DecisionMode`, `DecisionType`, `BinaryDecision`, `ApprovalDecision`, `MultiChoiceDecision`.
-- [[API-Reference-parrot.bots.flows.flow.definition]] — `FlowDefinition`, `NodeDefinition`, `EdgeDefinition`, `FlowMetadata`.
-- [[API-Reference-parrot.bots.flows.core.context]] — `FlowContext`.
-- [[API-Reference-parrot.bots.flows.core.node]] — `Node`, `AgentNode`, `StartNode`, `EndNode`.
-- [[API-Reference-parrot.bots.flows.core.result]] — `FlowResult`, `NodeResult`, `NodeExecutionInfo`.
-- [[API-Reference-parrot.models.crew_definition]] — `CrewDefinition`, `AgentDefinition`, `ToolNodeDefinition`, `FlowRelation`, `ExecutionMode`.
+- [`parrot.bots.flows.crew.crew`](API-Reference-parrot.bots.flows.crew.crew) — `AgentCrew` and its run modes.
+- [`parrot.bots.flows.flow.flow`](API-Reference-parrot.bots.flows.flow.flow) — `AgentsFlow`, `FlowEdge`, `EDGE_CONDITIONS`, `NODE_REGISTRY`, `register_node`, `CompletionEvent`.
+- [`parrot.bots.flows.flow.nodes`](API-Reference-parrot.bots.flows.flow.nodes) — `DecisionFlowNode`, `DecisionNodeConfig`, `DecisionMode`, `DecisionType`, `BinaryDecision`, `ApprovalDecision`, `MultiChoiceDecision`.
+- [`parrot.bots.flows.flow.definition`](API-Reference-parrot.bots.flows.flow.definition) — `FlowDefinition`, `NodeDefinition`, `EdgeDefinition`, `FlowMetadata`.
+- [`parrot.bots.flows.core.context`](API-Reference-parrot.bots.flows.core.context) — `FlowContext`.
+- [`parrot.bots.flows.core.node`](API-Reference-parrot.bots.flows.core.node) — `Node`, `AgentNode`, `StartNode`, `EndNode`.
+- [`parrot.bots.flows.core.result`](API-Reference-parrot.bots.flows.core.result) — `FlowResult`, `NodeResult`, `NodeExecutionInfo`.
+- [`parrot.models.crew_definition`](API-Reference-parrot.models.crew_definition) — `CrewDefinition`, `AgentDefinition`, `ToolNodeDefinition`, `FlowRelation`, `ExecutionMode`.
 
 Key `AgentCrew` methods (all verified in `crew/crew.py`):
 
@@ -221,7 +221,7 @@ def build(crew_def: CrewDefinition, classes: dict) -> AgentCrew:
 
 ## Related
 
-- [[Architecture-7.-AgentCrew-—-Sequential,-Parallel,-Flow-and-Loop-execution]] — design walkthrough of crew execution, persistence and the execution wiki.
-- [[Architecture-8.-AgentsFlow-—-DAG-first-orchestration-with-per-node-FSM]] — DAG first orchestration with per node FSM.
-- [[Flows-DecisionFlowNode-Usage-Guide]] — worked examples for `DecisionFlowNode` modes.
+- [AgentCrew architecture](Architecture-7.-AgentCrew-%E2%80%94-Sequential%2C-Parallel%2C-Flow-and-Loop-execution) — design walkthrough of crew execution, persistence and the execution wiki.
+- [AgentsFlow architecture](Architecture-8.-AgentsFlow-%E2%80%94-DAG-first-orchestration-with-per-node-FSM) — DAG first orchestration with per node FSM.
+- [Decision node usage](Flows-DecisionFlowNode-Usage-Guide) — worked examples for `DecisionFlowNode` modes.
 - Source: `packages/ai-parrot/src/parrot/bots/flows/` (`crew/`, `flow/`, `core/`) and `packages/ai-parrot/src/parrot/models/crew_definition.py`.

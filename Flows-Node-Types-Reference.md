@@ -6,9 +6,9 @@ each registered node type — its fields, configuration, and usage pattern — s
 build flows with confidence.
 
 For the high-level guide on `AgentsFlow` construction, see the
-[[Bots-&-Agents-AgentsFlow-User-Guide]].  
+[AgentsFlow User Guide](Bots-%26-Agents-AgentsFlow-User-Guide).  
 For the comprehensive `AgentCrew` guide, see the
-[[Bots-&-Agents-AgentCrew-User-Guide]].
+[AgentCrew User Guide](Bots-%26-Agents-AgentCrew-User-Guide).
 
 ---
 
@@ -224,7 +224,7 @@ flow.add_edge("last_agent", "__end__")
     A flow that has conditional routing may have multiple terminal nodes. If the
     only path to `__end__` is blocked by a failed node, the flow ends when no
     further nodes can run. See the
-    [[Flows-DecisionFlowNode-Usage-Guide]] for details on
+    [Decision Node Usage Guide](Flows-DecisionFlowNode-Usage-Guide) for details on
     handling multiple terminal paths.
 
 ---
@@ -368,7 +368,7 @@ result = asyncio.run(flow.run_flow("Analyze proposal: expand to Asian markets"))
 !!! warning
     For a deep dive on `DecisionNode` configuration, voting strategies, and known
     limitations with conditional branches, see the
-    [[Flows-DecisionFlowNode-Usage-Guide]].
+    [Decision Node Usage Guide](Flows-DecisionFlowNode-Usage-Guide).
 
 ---
 
@@ -640,6 +640,6 @@ flow.add_edge("decision", "reject",
 
 ## See Also
 
-- [[Bots-&-Agents-AgentCrew-User-Guide]] — multi-agent orchestration with four execution modes
-- [[Bots-&-Agents-AgentsFlow-User-Guide]] — DAG-first flow construction and execution
-- [[Flows-DecisionFlowNode-Usage-Guide]] — deep dive on decision nodes
+- [AgentCrew User Guide](Bots-%26-Agents-AgentCrew-User-Guide) — multi-agent orchestration with four execution modes
+- [AgentsFlow User Guide](Bots-%26-Agents-AgentsFlow-User-Guide) — DAG-first flow construction and execution
+- [Decision Node Usage Guide](Flows-DecisionFlowNode-Usage-Guide) — deep dive on decision nodes

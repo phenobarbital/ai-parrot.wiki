@@ -24,29 +24,29 @@ There are two independent skill stores:
 
 `SkillRegistryMixin` ties both into an `AbstractBot`. Tenant specific skill
 trees are an opt in layer on top of the file registry; they are documented in
-[[Skills-Per-tenant-skills-(FEAT-707)]] and only summarized here.
+[Per tenant skills](Skills-Per-tenant-skills-%28FEAT-707%29) and only summarized here.
 
 Source root: `packages/ai-parrot/src/parrot/skills/`.
 
 ## Public API
 
-Everything below is re-exported from [[API-Reference-parrot.skills]].
+Everything below is re-exported from [`parrot.skills`](API-Reference-parrot.skills).
 
-- [[API-Reference-parrot.skills.parsers]] — `parse_skill_file(file_path)` parses one `.md`
+- [`parrot.skills.parsers`](API-Reference-parrot.skills.parsers) — `parse_skill_file(file_path)` parses one `.md`
   file; `parse_skill_directory(skill_dir)` parses a composite skill and sets
   `assets_dir`; `discover_skills_in_dir(directory, logger, exclude_names)`
   scans one directory (non recursive) and is the shared discovery routine.
-- [[API-Reference-parrot.skills.loader]] — `SkillsDirectoryLoader(paths, logger=None)` with
+- [`parrot.skills.loader`](API-Reference-parrot.skills.loader) — `SkillsDirectoryLoader(paths, logger=None)` with
   `await discover()` and `await load_into(registry) -> int`.
-- [[API-Reference-parrot.skills.file_registry]] — `SkillFileRegistry(skills_dir, learned_dir=None)`
+- [`parrot.skills.file_registry`](API-Reference-parrot.skills.file_registry) — `SkillFileRegistry(skills_dir, learned_dir=None)`
   with `await load()`, `get(trigger)`, `get_by_name(name)`, `add(skill)`,
   `list_skills()` and `has_trigger(trigger)`.
-- [[API-Reference-parrot.skills.tools]] — `SkillFileToolkit`, `SkillRegistryToolkit` and the
+- [`parrot.skills.tools`](API-Reference-parrot.skills.tools) — `SkillFileToolkit`, `SkillRegistryToolkit` and the
   `create_skill_tools(...)` factory.
-- [[API-Reference-parrot.skills.mixin]] — `SkillRegistryMixin` and `SkillRegistryHooks`.
+- [`parrot.skills.mixin`](API-Reference-parrot.skills.mixin) — `SkillRegistryMixin` and `SkillRegistryHooks`.
 - `parrot.skills.middleware` exposes `create_skill_trigger_middleware`, and
   `parrot.skills.prompt` exposes `render_skills_prompt_layer`; both are
-  re-exported from [[API-Reference-parrot.skills]], along with the per tenant helpers
+  re-exported from [`parrot.skills`](API-Reference-parrot.skills), along with the per tenant helpers
   (`SkillView`, `validate_tenant_id`, `current_skill_tenant`, ...).
 
 ### Skill layouts
@@ -165,7 +165,7 @@ tree by name and trigger. The mixin passes `current_skill_view` as
 toolkits resolve the tenant per request. Tenant resolution order in
 `_resolve_tenant` is: explicit argument, `RequestContext.kwargs["tenant"]`, the
 bound ContextVar, then the instance `tenant_id`. Full behavior, layout and
-reload semantics are in [[Skills-Per-tenant-skills-(FEAT-707)]].
+reload semantics are in [Per tenant skills](Skills-Per-tenant-skills-%28FEAT-707%29).
 
 ## Usage Examples
 
@@ -281,5 +281,5 @@ tools = create_skill_tools(
 
 ## Related
 
-- [[Skills-Per-tenant-skills-(FEAT-707)]] — tenant trees, shadowing rules, reloads and request scoping.
-- [[API-Reference-parrot.skills]] — generated API reference for the package.
+- [Per tenant skills](Skills-Per-tenant-skills-%28FEAT-707%29) — tenant trees, shadowing rules, reloads and request scoping.
+- [`parrot.skills`](API-Reference-parrot.skills) — generated API reference for the package.

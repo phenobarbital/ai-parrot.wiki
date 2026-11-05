@@ -13,7 +13,7 @@ stored history becomes provider neutral messages, and how the read path keeps th
 inside the model's context window.
 
 Ownership rules in one paragraph (details in
-[[Memory-Conversation-History-Ownership]]): `AbstractBot` is the
+[Conversation History Ownership](Memory-Conversation-History-Ownership)): `AbstractBot` is the
 sole owner of history. It loads the history, renders it, hands the result to the client as
 `history=`, and is the only writer, through `AbstractBot.save_conversation_turn()`. Clients
 never load or persist history.
@@ -28,29 +28,29 @@ The pipeline has three stages:
    tool, backed by an `OmissionStore`.
 
 The full compaction design is in
-[[Memory-Per-Turn-Conversation-Compaction]]; this page does not
+[Per Turn Conversation Compaction](Memory-Per-Turn-Conversation-Compaction); this page does not
 repeat it.
 
 ## Public API
 
 Modules (all re-exported from `parrot.memory`):
 
-- [[API-Reference-parrot.memory]] — package facade; exports the names below plus the
+- [`parrot.memory`](API-Reference-parrot.memory) — package facade; exports the names below plus the
   episodic, unified and dream cycle memories (the dream cycle names resolve lazily via PEP 562).
-- [[API-Reference-parrot.memory.abstract]] — `ConversationTurn`,
+- [`parrot.memory.abstract`](API-Reference-parrot.memory.abstract) — `ConversationTurn`,
   `ConversationHistory`, `ConversationMemory` (the abstract base and template method).
-- [[API-Reference-parrot.memory.render]] — `HistoryMessage` and `render_history`.
-- [[API-Reference-parrot.memory.compaction]] — models (`ContextBudget`,
+- [`parrot.memory.render`](API-Reference-parrot.memory.render) — `HistoryMessage` and `render_history`.
+- [`parrot.memory.compaction`](API-Reference-parrot.memory.compaction) — models (`ContextBudget`,
   `TurnView`, `CompactionResult`, `CompactionCommit`, `TurnState`, ...) and the omission stores.
-- [[API-Reference-parrot.memory.compaction.compact]] — `compact_history`,
+- [`parrot.memory.compaction.compact`](API-Reference-parrot.memory.compaction.compact) — `compact_history`,
   `render_tool_activity`.
-- [[API-Reference-parrot.memory.compaction.budget]] — `MODEL_WINDOWS`,
+- [`parrot.memory.compaction.budget`](API-Reference-parrot.memory.compaction.budget) — `MODEL_WINDOWS`,
   `resolve_window`, `build_default_budget`, `compaction_disabled_by_env`.
-- [[API-Reference-parrot.memory.compaction.omission]] — `OmissionStore`
+- [`parrot.memory.compaction.omission`](API-Reference-parrot.memory.compaction.omission) — `OmissionStore`
   and its `InMemoryOmissionStore`, `FileOmissionStore`, `RedisOmissionStore` implementations.
-- [[API-Reference-parrot.memory.compaction.recover]] —
+- [`parrot.memory.compaction.recover`](API-Reference-parrot.memory.compaction.recover) —
   `bind_read_omitted_content`.
-- [[API-Reference-parrot.bots.abstract]] — `AbstractBot`: `get_conversation_memory`,
+- [`parrot.bots.abstract`](API-Reference-parrot.bots.abstract) — `AbstractBot`: `get_conversation_memory`,
   `context_budget`, `render_context_history`, `save_conversation_turn`.
 
 ### Backends
@@ -234,7 +234,7 @@ read_omitted_content = bind_read_omitted_content(memory)
 
 ## Related
 
-- [[Memory-Conversation-History-Ownership]] — who loads, renders
+- [Conversation History Ownership](Memory-Conversation-History-Ownership) — who loads, renders
   and writes history, the storage key, and the 0.29.0 breaking changes.
-- [[Memory-Per-Turn-Conversation-Compaction]] — the three tiers,
+- [Per Turn Conversation Compaction](Memory-Per-Turn-Conversation-Compaction) — the three tiers,
   rendered text formats, tuning, kill switch and omitted content recovery in depth.

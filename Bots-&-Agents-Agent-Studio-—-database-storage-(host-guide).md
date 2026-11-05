@@ -3,7 +3,7 @@
 Agent Studio can keep its agents, drafts, assets, tooling and skills catalog in PostgreSQL (schema `navigator`) instead
 of the `AGENTS_DIR` file tree, and — as the second phase of the same release — keep per-user BYOK keys, vault
 credentials and per-user toolkit overrides there too instead of DocumentDB. This page is for the host that mounts the
-Studio routes. The HTTP contract is in [[Bots-&-Agents-Agent-Studio-—-API-Reference]]; every response-shape change
+Studio routes. The HTTP contract is in [`wiki/bots/agent_studio_api.md`](Bots-%26-Agents-Agent-Studio-%E2%80%94-API-Reference); every response-shape change
 of database mode is additive (nothing is removed or renamed) and filesystem mode is unchanged.
 
 Spec: `sdd/specs/agentstudio-db-storage.spec.md` (FEAT-621).

@@ -220,7 +220,7 @@ descriptive error. This mirrors `GrantGuard`'s fail-closed stance.
 ## Bridged tools (Claude Code sub-agents, FEAT-434)
 
 A confirming tool called by a delegated Claude Code sub-agent
-(`ClaudeAgentToolBridge`, see [[Tools-&-Toolkits-AI-Parrot-Tools-Documentation]] "Claude Agent
+(`ClaudeAgentToolBridge`, see [`wiki/tools/tools.md`](Tools-%26-Toolkits-AI-Parrot-Tools-Documentation) "Claude Agent
 Tool Bridge") goes through this exact same `ConfirmationGuard` — never a
 self-granted switch:
 

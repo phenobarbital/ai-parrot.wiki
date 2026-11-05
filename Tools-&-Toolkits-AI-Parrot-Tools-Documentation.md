@@ -478,7 +478,7 @@ per-client opt-in required. Zero configuration means lossless-only
 specific tools to `NORMAL` (columnar splitting, constant-column
 factoring) with automatic working-memory recovery for anything lossy.
 
-See **[[Tools-&-Toolkits-Tool-Result-Compression-Pipeline-(FEAT-380)]]** for the
+See **[Tool-Result Compression Pipeline](Tools-%26-Toolkits-Tool-Result-Compression-Pipeline-%28FEAT-380%29)** for the
 full configuration format, the kill switch
 (`PARROT_COMPRESSION_DISABLED=1`), the tee recovery flow, and the
 optional Rust acceleration path.
@@ -507,7 +507,7 @@ a parrot tool from a same-named native Claude Code tool, e.g. a parrot
 tool literally called `Read`). Each call still dispatches through
 `ToolManager.execute_tool()` — never `tool.execute()` directly — so the
 TOOL_CALL guardrail pipeline, `GrantGuard`, `ConfirmationGuard`
-(see [[Integrations-HITL-Tool-Call-Confirmation-(FEAT-235)]]) and the
+(see [`wiki/integrations/hitl-confirmation.md`](Integrations-HITL-Tool-Call-Confirmation-%28FEAT-235%29)) and the
 tool-result compression pipeline above all apply unchanged. A tool
 requiring confirmation has its `confirm: boolean` schema property
 stripped on this path only — the sub-agent is never handed a switch it
@@ -533,7 +533,7 @@ registry (preserved deliberately, matching the old `"" in name.lower()`
 behavior). This affects every existing caller, including LLM-visible
 calls, since `search_tools` is itself a registered tool.
 
-See [[Bots-&-Agents-Agent-CLI-Daemon-(agentd)]] "Claude Code sub-agent tool bridge" for
+See [`wiki/bots/agentd.md`](Bots-%26-Agents-Agent-CLI-Daemon-%28agentd%29) "Claude Code sub-agent tool bridge" for
 the daemon-level configuration (`use_tools`, `tools:`, the auth caveat).
 
 ---
@@ -769,7 +769,7 @@ result = await manager.execute_tool(
 - **Agent Integration:** See `parrot/bots/agent.py`
 - **Custom Tool Development:** Extend `AbstractTool` class
 - **MCP Integration:** See `parrot/tools/server.py` for protocol details
-- **Tool-Result Compression:** See [[Tools-&-Toolkits-Tool-Result-Compression-Pipeline-(FEAT-380)]]
+- **Tool-Result Compression:** See [Tool-Result Compression Pipeline](Tools-%26-Toolkits-Tool-Result-Compression-Pipeline-%28FEAT-380%29)
   for the config format, kill switch, tee recovery flow, and optional Rust extension
 
 For more information on specific tools or creating custom tools, consult the source code in the `parrot/tools/` directory.

@@ -27,14 +27,14 @@ Concrete wrappers for external APIs and services ship from the
 
 ## Public API
 
-- [[API-Reference-parrot.tools]] — package entry point. Re-exports `AbstractTool`, `ToolResult`, `AbstractToolkit`, `ToolkitTool`, `tool`, `tool_schema`, `ToolkitRegistry`; installs the `parrot.tools.<x>` redirector.
-- [[API-Reference-parrot.tools.abstract]] — `AbstractTool`, `AbstractToolArgsSchema`, `ToolResult`, `current_credential()`.
-- [[API-Reference-parrot.tools.toolkit]] — `AbstractToolkit` and `ToolkitTool` (the wrapper around one bound toolkit method).
-- [[API-Reference-parrot.tools.decorators]] — `tool`, `tool_schema`, `requires_permission`.
-- [[API-Reference-parrot.tools.manager]] — `ToolManager`, `ToolDefinition`, `ToolFormat`, `ToolNameCollisionError`.
-- [[API-Reference-parrot.tools.registry]] — `ToolkitRegistry` (deprecated in favour of `ToolManager` plus discovery; kept for backward compatibility).
-- [[API-Reference-parrot.tools.discovery]] — `discover_from_registry()`, `discover_from_walk()`, `discover_all()`, `resolve_class()`.
-- [[API-Reference-parrot.tools.executors]] — remote executors (`AbstractToolExecutor`, `LocalToolExecutor`, `ToolExecutionEnvelope`) for running tools off-process.
+- [`parrot.tools`](API-Reference-parrot.tools) — package entry point. Re-exports `AbstractTool`, `ToolResult`, `AbstractToolkit`, `ToolkitTool`, `tool`, `tool_schema`, `ToolkitRegistry`; installs the `parrot.tools.<x>` redirector.
+- [`parrot.tools.abstract`](API-Reference-parrot.tools.abstract) — `AbstractTool`, `AbstractToolArgsSchema`, `ToolResult`, `current_credential()`.
+- [`parrot.tools.toolkit`](API-Reference-parrot.tools.toolkit) — `AbstractToolkit` and `ToolkitTool` (the wrapper around one bound toolkit method).
+- [`parrot.tools.decorators`](API-Reference-parrot.tools.decorators) — `tool`, `tool_schema`, `requires_permission`.
+- [`parrot.tools.manager`](API-Reference-parrot.tools.manager) — `ToolManager`, `ToolDefinition`, `ToolFormat`, `ToolNameCollisionError`.
+- [`parrot.tools.registry`](API-Reference-parrot.tools.registry) — `ToolkitRegistry` (deprecated in favour of `ToolManager` plus discovery; kept for backward compatibility).
+- [`parrot.tools.discovery`](API-Reference-parrot.tools.discovery) — `discover_from_registry()`, `discover_from_walk()`, `discover_all()`, `resolve_class()`.
+- [`parrot.tools.executors`](API-Reference-parrot.tools.executors) — remote executors (`AbstractToolExecutor`, `LocalToolExecutor`, `ToolExecutionEnvelope`) for running tools off-process.
 
 ### The `@tool` decorator
 
@@ -304,7 +304,7 @@ class EchoTool(AbstractTool):
 
 ## Related
 
-- [[Tools-&-Toolkits-AI-Parrot-Tools-Documentation]] — the older general tools documentation.
-- [[Tools-&-Toolkits-Host-toolkits-for-Agent-Studio]] — toolkits that act on host data and their read and write classification.
-- [[Tools-&-Toolkits-Expose-Toolkits-as-Local-MCP-(`parrot-mcp-local`)]] — serving toolkits over MCP.
-- [[Architecture-3.-Toolkits-for-third-party-services-and-Cloud-Security-composition]] — the broader architecture view.
+- [Tools overview](Tools-%26-Toolkits-AI-Parrot-Tools-Documentation) — the older general tools documentation.
+- [Host toolkits](Tools-%26-Toolkits-Host-toolkits-for-Agent-Studio) — toolkits that act on host data and their read and write classification.
+- [Expose toolkits as local MCP](Tools-%26-Toolkits-Expose-Toolkits-as-Local-MCP-%28%60parrot-mcp-local%60%29) — serving toolkits over MCP.
+- [Toolkits architecture chapter](Architecture-3.-Toolkits-for-third-party-services-and-Cloud-Security-composition) — the broader architecture view.

@@ -67,7 +67,7 @@ DSN is configured). Replay with `DLQHandler.replay()`.
 | Capability | How |
 |---|---|
 | Durable at-least-once distributed mode | `BusCore(backend=RedisStreamsBackend(url))` |
-| Severity alerting (email/Slack/Telegram/Teams) | `NotificationSubscriber` — see [[Server-&-APIs-EventBus-v2-Configuration-Reference-(`[bus]`-`[bus.alerts]`)]] |
+| Severity alerting (email/Slack/Telegram/Teams) | `NotificationSubscriber` — see [eventbus-config.md](Server-%26-APIs-EventBus-v2-Configuration-Reference-%28%60%5Bbus%5D%60-%60%5Bbus.alerts%5D%60%29) |
 | Hooks as first-class bus topics | `HookManager(route_to_bus=True)` |
 | WebSocket / gRPC ingress | `WebSocketIngress`, `GrpcIngress` (`pip install ai-parrot[grpc]`) |
 | Audit trail + metrics | `AuditSubscriber`, `MetricsSubscriber.snapshot()` |

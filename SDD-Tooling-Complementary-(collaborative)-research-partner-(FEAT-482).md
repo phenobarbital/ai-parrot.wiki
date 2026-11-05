@@ -76,7 +76,7 @@ The partner reads the repository through FEAT-484's `ReadOnlyRepoToolkit`
 bespoke file/search/git tool is defined for this feature. The toolkit is
 read-only by construction (no `write_file`/`apply_patch`/`run_command`
 method exists on it, not behind a flag) — see
-[[Tools-&-Toolkits-ReadOnlyRepoToolkit-(FEAT-484)]]
+[`wiki/tools/readonly-repo-toolkit.md`](Tools-%26-Toolkits-ReadOnlyRepoToolkit-%28FEAT-484%29)
 for its full tool list.
 
 ## Graph search for the primary Claude seat too

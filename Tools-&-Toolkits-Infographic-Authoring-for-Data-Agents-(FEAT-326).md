@@ -8,7 +8,7 @@ title: "Infographic Authoring for Data Agents (FEAT 326)"
 `PandasAgent`) into an **infographic author**: it inspects a machine-enforced
 section descriptor, builds each section's data, renders an HTML artifact
 (data-splice or Jinja), persists it, and — optionally — publishes a
-deterministic, replayable [[Tools-&-Toolkits-InfographicToolkit-—-Reference]] recipe.
+deterministic, replayable [FEAT-324](Tools-%26-Toolkits-InfographicToolkit-%E2%80%94-Reference) recipe.
 
 This is the *authoring* half of the workflow that produced the standalone
 "Budget Variance" daily report; the *deterministic replay* half is FEAT-324's
@@ -272,7 +272,7 @@ narrative step is simply skipped (spec criterion G-E).
 
 ## See also
 
-- [[Tools-&-Toolkits-InfographicToolkit-—-Reference]] — render/validate/recipe tools.
+- [`InfographicToolkit`](Tools-%26-Toolkits-InfographicToolkit-%E2%80%94-Reference) — render/validate/recipe tools.
 - FEAT-324 recipes: `wiki/outputs/infographic-recipes.md`.
 - FEAT-420 narrative layer, full determinism-boundary contract (numbers
   always deterministic, prose always best-effort and never blocking),
