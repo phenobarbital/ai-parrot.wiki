@@ -1,6 +1,6 @@
 # parrot.integrations.matrix.crew.transport
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/transport.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/transport.py)
 
 Matrix crew transport orchestrator.
 
@@ -57,16 +57,18 @@ Usage::
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `config` | `MatrixCrewConfig` |  | Validated ``MatrixCrewConfig`` instance. |
+| `roost_endpoint_factory` | `Optional[RoostEndpointFactory]` | `None` | Optional :data:`RoostEndpointFactory`. When given, every agent that gets an ``AgentSwarmToolkit`` also gets a started ``RoostEndpoint`` and its ``ask_agent`` runs over Roost; the endpoints are stopped by :meth:`stop`. Without it ``ask_agent`` keeps using the tunnels. |
 
 ### Method `MatrixCrewTransport.from_yaml`
 
 Load crew configuration from a YAML file.
 
-`from_yaml(path: str) -> 'MatrixCrewTransport'`
+`from_yaml(path: str, *, roost_endpoint_factory: Optional[RoostEndpointFactory] = None) -> 'MatrixCrewTransport'`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `path` | `str` |  | Path to the YAML configuration file. |
+| `roost_endpoint_factory` | `Optional[RoostEndpointFactory]` | `None` | Optional :data:`RoostEndpointFactory` (see the class docstring). |
 
 Returns: `'MatrixCrewTransport'` — A new ``MatrixCrewTransport`` instance.
 
@@ -121,6 +123,12 @@ Routing priority:
 | `body` | `str` |  | Plain-text message body. |
 | `event_id` |  |  | Matrix event ID. |
 
+## Alias `RoostEndpoint`
+
+Re-exported from [`parrot.roost.endpoint.RoostEndpoint`](API-Reference-parrot.roost.endpoint).
+
+## Attribute `RoostEndpointFactory`
+
 ## Alias `SwarmSessionManager`
 
 Re-exported from [`parrot.integrations.matrix.crew.swarm.SwarmSessionManager`](API-Reference-parrot.integrations.matrix.crew.swarm).
@@ -128,6 +136,10 @@ Re-exported from [`parrot.integrations.matrix.crew.swarm.SwarmSessionManager`](A
 ## Alias `TunnelRegistry`
 
 Re-exported from [`parrot.integrations.matrix.crew.tunnel.TunnelRegistry`](API-Reference-parrot.integrations.matrix.crew.tunnel).
+
+## Alias `WakeCallback`
+
+Re-exported from [`parrot.roost.endpoint.WakeCallback`](API-Reference-parrot.roost.endpoint).
 
 ## Alias `ctx`
 

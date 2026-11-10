@@ -1,6 +1,6 @@
 # parrot.server.ui.status
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/server/ui/status.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/server/ui/status.py)
 
 Admin UI status endpoint — ``GET /api/v1/admin/status``.
 

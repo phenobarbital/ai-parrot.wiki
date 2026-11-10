@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.comparison.definition
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/comparison/definition.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/comparison/definition.py)
 
 Slots definition: what a fixture is expected to hold, plus the rule bindings that target it.
 

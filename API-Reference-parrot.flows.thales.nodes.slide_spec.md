@@ -1,6 +1,6 @@
 # parrot.flows.thales.nodes.slide_spec
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/thales/nodes/slide_spec.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/thales/nodes/slide_spec.py)
 
 SlideSpecNode — ResearchDeck -> SlideSpec (FEAT-425 Module 3).
 

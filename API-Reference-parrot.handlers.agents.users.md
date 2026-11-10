@@ -1,6 +1,6 @@
 # parrot.handlers.agents.users
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/agents/users.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/handlers/agents/users.py)
 
 HTTP handler for user-defined bots — ``/api/v1/user_agents``.
 

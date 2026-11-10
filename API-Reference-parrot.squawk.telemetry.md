@@ -1,6 +1,6 @@
 # parrot.squawk.telemetry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-squawk/src/parrot/squawk/telemetry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-squawk/src/parrot/squawk/telemetry.py)
 
 Served-side telemetry: one CapabilityCallEvent + one recorder call per capability call (FEAT-746 M12, D13).
 

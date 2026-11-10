@@ -1,6 +1,6 @@
 # parrot.registry.routing.embedding_router
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/registry/routing/embedding_router.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/registry/routing/embedding_router.py)
 
 EmbeddingIntentRouter — deterministic, embedding-based output-mode router.
 

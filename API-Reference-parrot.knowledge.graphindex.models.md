@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/graphindex/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/graphindex/models.py)
 
 Framework-free document shapes for graphindex loaders (FEAT-540 M6).
 

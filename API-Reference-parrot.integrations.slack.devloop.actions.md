@@ -1,6 +1,6 @@
 # parrot.integrations.slack.devloop.actions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/slack/devloop/actions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/slack/devloop/actions.py)
 
 Block actions, modal submissions, thread-reply interceptor and identity resolver (FEAT-555 M11).
 

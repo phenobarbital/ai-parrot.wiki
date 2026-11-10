@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.ledger.sdd_meta
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/sdd_meta.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/sdd_meta.py)
 
 SDD flow-type frontmatter parser shared across SDD commands and agents.
 
@@ -59,10 +59,6 @@ Type: `dict[str, str]`
 ## Alias `SddConfig`
 
 Re-exported from [`parrot.sdd.config.SddConfig`](API-Reference-parrot.sdd.config).
-
-## Attribute `WORKTREE_ROOT`
-
-Type: `str`
 
 ## Attribute `WORK_KIND_FLOW`
 
@@ -159,7 +155,7 @@ frontmatter and the defaults are returned.
 | `doc_path` | `Path` |  | Path to the markdown file to inspect. |
 | `config` | `SddConfig \| None` | `None` | SDD configuration; ``None`` loads ``sdd/config.json`` of the document's repository. |
 
-Returns: `FlowMeta` — ``FlowMeta(type="feature", base_branch=<configured base>)`` when no frontmatter is present (backwards-compat for in-flight specs); otherwise a fully-validated ``FlowMeta``.
+Returns: `FlowMeta` — ``FlowMeta(type="feature", base_branch=<configured base>)`` when no frontmatter is present (backwards-compat for in-flight specs); otherwise a fully-validated ``FlowMeta``. A ``/sdd-brief`` block (``kind: brief``) without ``type`` gets ``type="hotfix"`` when its ``base_branch`` is the configured hotfix base, else ``"feature"``.
 
 Raises:
 
@@ -208,7 +204,7 @@ a hotfix (see ``_hotfix_implies_main``).
 | `feature_id` | `str \| None` | `None` | ``FEAT-<NNN>``; required when ``meta.type == "feature"``. |
 | `jira_key` | `str \| None` | `None` | Jira issue key; required when ``meta.type == "hotfix"``. |
 
-Returns: `WorktreePlan` — A ``WorktreePlan`` whose ``path`` is repo-relative.
+Returns: `WorktreePlan` — A ``WorktreePlan`` whose ``path`` is built from func:`worktree_root_setting`.
 
 Raises:
 
@@ -264,3 +260,7 @@ Raises:
 - `ValueError` — When the resolved combination is invalid — e.g.
 ``type="hotfix"`` with a base branch other than the configured hotfix base. Raised
 by ``FlowMeta``'s own validator, not re-implemented here.
+
+## Alias `worktree_root_setting`
+
+Re-exported from [`parrot.sdd.config.worktree_root_setting`](API-Reference-parrot.sdd.config).

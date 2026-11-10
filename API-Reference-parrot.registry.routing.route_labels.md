@@ -1,6 +1,6 @@
 # parrot.registry.routing.route_labels
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/registry/routing/route_labels.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/registry/routing/route_labels.py)
 
 Composite route-label grammar and the A2UI component-hint channel (FEAT-755).
 

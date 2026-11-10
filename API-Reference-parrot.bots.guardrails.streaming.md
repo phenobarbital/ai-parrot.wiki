@@ -1,6 +1,6 @@
 # parrot.bots.guardrails.streaming
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/guardrails/streaming.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/bots/guardrails/streaming.py)
 
 Streaming adapter contract for output guardrails.
 

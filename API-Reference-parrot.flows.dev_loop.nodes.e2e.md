@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.nodes.e2e
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/nodes/e2e.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/nodes/e2e.py)
 
 Lazy, feature-scoped E2E gate invocation for the dev-loop QA node.
 

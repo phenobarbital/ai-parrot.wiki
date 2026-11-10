@@ -1,10 +1,10 @@
 # parrot.sdd.scripts.remove_worktree
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/scripts/remove_worktree.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/sdd/scripts/remove_worktree.py)
 
 Inspect and safely remove ai-parrot git worktrees.
 
-Two kinds of leftovers accumulate under ``.claude/worktrees/``:
+Two kinds of leftovers accumulate under the resolved worktree root (default ``.parrot/worktrees/``):
 
 * **registered** worktrees — present in ``git worktree list``, holding a real
   feature branch;
@@ -50,6 +50,7 @@ A worktree candidate for removal.
 | `registered` | `bool` |  |  |
 | `primary` | `bool` | `False` |  |
 | `live_processes` | `list[tuple[int, str]]` | `list()` |  |
+| `nested_registered` | `list[Path]` | `list()` |  |
 
 Fields:
 
@@ -60,6 +61,7 @@ Fields:
 | `registered` | `bool` |  | True when git still tracks it in ``git worktree list``. |
 | `primary` | `bool` | `False` | True for the main repository checkout. |
 | `live_processes` | `list[tuple[int, str]]` | `field(default_factory=list)` |  |
+| `nested_registered` | `list[Path]` | `field(default_factory=list)` | Registered worktree paths that live BELOW ``path``. Only ever non-empty for an orphan directory — a coder pool dir is not itself registered, but its ``TASK-*`` children are. |
 
 Attributes:
 
@@ -176,3 +178,7 @@ Run a command, capturing stdout/stderr as text.
 | `cwd` | `Path \| None` | `None` |  |
 
 Returns: `subprocess.CompletedProcess`
+
+## Alias `worktree_root`
+
+Re-exported from [`parrot.sdd.config.worktree_root`](API-Reference-parrot.sdd.config).

@@ -1,6 +1,6 @@
 # parrot.tools.filemanager
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/filemanager.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/tools/filemanager.py)
 
 FileManagerTool and FileManagerToolkit — tools for AI agents to interact with file systems.
 

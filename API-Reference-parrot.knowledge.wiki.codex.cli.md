@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.codex.cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/codex/cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/codex/cli.py)
 
 ``parrot codex`` — install WikiToolkit as Codex infrastructure.
 

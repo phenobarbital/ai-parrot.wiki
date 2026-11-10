@@ -1,12 +1,32 @@
 # parrot.integrations.telegram.oauth2_callback
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/telegram/oauth2_callback.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/telegram/oauth2_callback.py)
 
 OAuth2 callback endpoint for Telegram WebApp authentication.
 
 Handles the OAuth2 provider redirect after user authentication.
 Captures the authorization code and state, then returns an HTML page
 that passes the data back to Telegram via WebApp.sendData().
+
+## Alias `BROWSER_LOGIN_APP_KEY`
+
+Re-exported from [`parrot.integrations.telegram.browser_login.BROWSER_LOGIN_APP_KEY`](API-Reference-parrot.integrations.telegram.browser_login).
+
+## Alias `BrowserVerificationError`
+
+Re-exported from [`parrot.integrations.telegram.browser_login.BrowserVerificationError`](API-Reference-parrot.integrations.telegram.browser_login).
+
+## Alias `BrowserVerifierUnavailableError`
+
+Re-exported from [`parrot.integrations.telegram.browser_login.BrowserVerifierUnavailableError`](API-Reference-parrot.integrations.telegram.browser_login).
+
+## Alias `TELEGRAM_WRAPPERS_APP_KEY`
+
+Re-exported from [`parrot.integrations.telegram.browser_login.TELEGRAM_WRAPPERS_APP_KEY`](API-Reference-parrot.integrations.telegram.browser_login).
+
+## Alias `is_browser_state`
+
+Re-exported from [`parrot.integrations.telegram.browser_login.is_browser_state`](API-Reference-parrot.integrations.telegram.browser_login).
 
 ## Attribute `logger`
 
@@ -16,6 +36,7 @@ Handle OAuth2 provider redirect with authorization code.
 
 Extracts ``code`` and ``state`` from query parameters and returns
 an HTML page that passes them back to Telegram via WebApp.sendData().
+Browser-namespace states complete server-side; all other states retain the legacy page.
 
 `oauth2_callback_handler(request: web.Request) -> web.Response`
 
@@ -24,6 +45,14 @@ an HTML page that passes them back to Telegram via WebApp.sendData().
 | `request` | `web.Request` |  | The aiohttp request from the OAuth2 provider redirect. |
 
 Returns: `web.Response` — HTML response with Telegram WebApp integration script.
+
+## Alias `render_browser_error`
+
+Re-exported from [`parrot.integrations.telegram.browser_login.render_browser_error`](API-Reference-parrot.integrations.telegram.browser_login).
+
+## Alias `render_browser_success`
+
+Re-exported from [`parrot.integrations.telegram.browser_login.render_browser_success`](API-Reference-parrot.integrations.telegram.browser_login).
 
 ## Function `setup_oauth2_routes`
 

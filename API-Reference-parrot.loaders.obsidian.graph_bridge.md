@@ -1,6 +1,6 @@
 # parrot.loaders.obsidian.graph_bridge
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/loaders/obsidian/graph_bridge.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/loaders/obsidian/graph_bridge.py)
 
 ObsidianGraphBridge — vault link graph → GraphIndex nodes/edges.
 

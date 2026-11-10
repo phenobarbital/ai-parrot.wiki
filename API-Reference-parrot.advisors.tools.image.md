@@ -1,6 +1,6 @@
 # parrot.advisors.tools.image
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-advisors/src/parrot/advisors/tools/image.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-advisors/src/parrot/advisors/tools/image.py)
 
 ShowProductImageTool - Show product image on explicit request.
 

@@ -1,6 +1,6 @@
 # parrot
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/__init__.py)
 
 Navigator Parrot.
 
@@ -34,6 +34,7 @@ pages listed below rather than here.
 - [`parrot.install`](API-Reference-parrot.install)
 - [`parrot.interagent`](API-Reference-parrot.interagent)
 - [`parrot.interfaces`](API-Reference-parrot.interfaces)
+- [`parrot.jobs`](API-Reference-parrot.jobs)
 - [`parrot.knowledge`](API-Reference-parrot.knowledge)
 - [`parrot.launcher`](API-Reference-parrot.launcher)
 - [`parrot.llm_defaults`](API-Reference-parrot.llm_defaults)

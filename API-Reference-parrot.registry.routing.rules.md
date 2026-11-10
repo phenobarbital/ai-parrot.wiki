@@ -1,6 +1,6 @@
 # parrot.registry.routing.rules
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/registry/routing/rules.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/registry/routing/rules.py)
 
 Fast-path rules engine for the store-level router (FEAT-111 Module 4).
 

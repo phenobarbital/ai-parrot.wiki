@@ -1,6 +1,6 @@
 # parrot.bots.basic
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/basic.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/bots/basic.py)
 
 ## Alias `BaseBot`
 

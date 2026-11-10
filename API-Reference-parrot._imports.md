@@ -1,6 +1,6 @@
 # parrot._imports
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/_imports.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/_imports.py)
 
 Lazy Import Utility for AI-Parrot.
 

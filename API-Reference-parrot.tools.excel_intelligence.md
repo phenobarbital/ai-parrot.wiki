@@ -1,6 +1,6 @@
 # parrot.tools.excel_intelligence
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/excel_intelligence.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/tools/excel_intelligence.py)
 
 ExcelIntelligenceToolkit — LLM-callable tools for Excel file analysis.
 

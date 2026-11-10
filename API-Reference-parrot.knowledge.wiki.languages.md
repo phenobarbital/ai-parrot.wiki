@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.languages
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/languages/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/languages/__init__.py)
 
 Suffix registry for pluggable per-language wiki repo scanners.
 

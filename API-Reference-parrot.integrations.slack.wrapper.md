@@ -1,6 +1,6 @@
 # parrot.integrations.slack.wrapper
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/slack/wrapper.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/slack/wrapper.py)
 
 Slack Agent Wrapper.
 
@@ -181,6 +181,10 @@ Re-exported from [`parrot.integrations.parser.parse_response`](API-Reference-par
 ## Alias `register_connection_commands`
 
 Re-exported from [`parrot.integrations.slack.commands.connection_commands.register_connection_commands`](API-Reference-parrot.integrations.slack.commands.connection_commands).
+
+## Alias `register_queued_commands`
+
+Re-exported from [`parrot.integrations.slack.commands.queued_commands.register_queued_commands`](API-Reference-parrot.integrations.slack.commands.queued_commands).
 
 ## Alias `verify_slack_signature_raw`
 

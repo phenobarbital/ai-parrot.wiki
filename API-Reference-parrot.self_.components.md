@@ -1,6 +1,6 @@
 # parrot.self_.components
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/self_/components.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/self_/components.py)
 
 Component install engine for ``parrot self`` (FEAT-633, spec §3 M3).
 
@@ -28,10 +28,7 @@ Type: `str`
 
 ## Function `bundled_uv`
 
-Return the pinned uv placed by the ``--global`` bootstrap.
-
-``parrot_home()/'bin'/'uv'`` (``uv.exe`` on Windows). Falls back to ``shutil.which('uv')``
-with a logged warning so dev setups without the bootstrap still work.
+Return the uv selected by ``parrot.self_.uv.resolve_uv``.
 
 `bundled_uv() -> Path`
 
@@ -39,7 +36,7 @@ Returns: `Path`
 
 Raises:
 
-- `FileNotFoundError` — neither the bundled uv nor a PATH uv exists.
+- `FileNotFoundError` — No compatible uv is available.
 
 ## Function `credentials_file`
 
@@ -128,6 +125,10 @@ Return ``parrot_home()/'venv'`` (the managed venv).
 
 Returns: `Path`
 
+## Alias `migrate_legacy_uv`
+
+Re-exported from [`parrot.self_.uv.migrate_legacy_uv`](API-Reference-parrot.self_.uv).
+
 ## Function `navconfig_ini`
 
 Return navconfig's INI file for the managed runtime: ``parrot_home()/'etc'/'config.ini'``.
@@ -143,13 +144,17 @@ Returns: `Path`
 
 Re-exported from [`parrot.launcher.parrot_home`](API-Reference-parrot.launcher).
 
+## Alias `resolve_uv`
+
+Re-exported from [`parrot.self_.uv.resolve_uv`](API-Reference-parrot.self_.uv).
+
 ## Alias `script_path`
 
 Re-exported from [`parrot.launcher.script_path`](API-Reference-parrot.launcher).
 
 ## Function `uninstall_runtime`
 
-Remove the managed runtime (``bin/``, ``venv/``, ``python/``) — never user data.
+Remove the managed runtime (``bin/``, ``libexec/``, ``venv/``, ``python/``) — never user data.
 
 `uninstall_runtime(*, yes: bool) -> list[str]`
 

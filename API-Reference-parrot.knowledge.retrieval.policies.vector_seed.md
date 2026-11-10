@@ -1,6 +1,6 @@
 # parrot.knowledge.retrieval.policies.vector_seed
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/retrieval/policies/vector_seed.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/retrieval/policies/vector_seed.py)
 
 `VectorSeedPolicy` — hybrid BM25 ∥ dense seeding, fused with RRF.
 

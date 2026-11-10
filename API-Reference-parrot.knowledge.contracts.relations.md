@@ -1,6 +1,6 @@
 # parrot.knowledge.contracts.relations
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/contracts/relations.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/contracts/relations.py)
 
 Explicit, bounded LLM relation judgement (FEAT-539 M7).
 

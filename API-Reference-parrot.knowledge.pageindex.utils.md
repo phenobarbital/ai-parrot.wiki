@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.utils
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/utils.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/pageindex/utils.py)
 
 Pure utility functions for PageIndex — no LLM dependency.
 
@@ -146,15 +146,19 @@ Returns: `Any`
 
 ## Function `extract_json`
 
-Extract JSON from LLM response text.
+Extract JSON from an LLM reply.
+
+Valid JSON parses unchanged. Otherwise a ```json fence is taken from
+anywhere in the reply, ``None`` and trailing commas are repaired outside
+quoted strings only, and raw newlines or tabs inside strings are accepted.
 
 `extract_json(content: str) -> Any`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `content` | `str` |  |  |
+| `content` | `str` |  | Raw LLM response text. |
 
-Returns: `Any`
+Returns: `Any` — The parsed value, or ``{}`` when the text cannot be parsed.
 
 ## Function `extract_matching_page_pairs`
 

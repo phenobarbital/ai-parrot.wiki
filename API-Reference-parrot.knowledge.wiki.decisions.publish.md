@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.decisions.publish
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/publish.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/publish.py)
 
 All-or-nothing publication of an approved decision batch (FEAT-784 Module 8).
 

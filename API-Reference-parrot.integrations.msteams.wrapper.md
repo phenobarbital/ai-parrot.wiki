@@ -1,6 +1,6 @@
 # parrot.integrations.msteams.wrapper
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msteams/wrapper.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/msteams/wrapper.py)
 
 MS Teams Agent Wrapper.
 
@@ -161,6 +161,12 @@ Close the shared outbound session (pattern: close_voice_transcriber).
 Close voice transcriber and release resources.
 
 `close_voice_transcriber() -> None`
+
+### Method `MSTeamsAgentWrapper.close_queued_commands`
+
+Stop queued commands if this wrapper registered any.
+
+`close_queued_commands() -> None`
 
 ## Alias `MSTeamsAuthStrategy`
 

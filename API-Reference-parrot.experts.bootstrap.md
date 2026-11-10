@@ -1,6 +1,6 @@
 # parrot.experts.bootstrap
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/experts/bootstrap.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/experts/bootstrap.py)
 
 Load domain experts into an AgentRegistry from any host (FEAT-778 M14).
 

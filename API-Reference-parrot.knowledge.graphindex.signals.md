@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.signals
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/graphindex/signals.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/graphindex/signals.py)
 
 Signal Knowledge Graph relevance model for GraphIndex (FEAT-190).
 

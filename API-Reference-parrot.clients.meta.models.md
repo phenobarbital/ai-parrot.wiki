@@ -1,6 +1,6 @@
 # parrot.clients.meta.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-meta/src/parrot/clients/meta/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-client-meta/src/parrot/clients/meta/models.py)
 
 Meta Model API data models for AI-Parrot.
 

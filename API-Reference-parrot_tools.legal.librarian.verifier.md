@@ -1,6 +1,6 @@
 # parrot_tools.legal.librarian.verifier
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/legal/librarian/verifier.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/legal/librarian/verifier.py)
 
 Deterministic span existence gate (FEAT-449 §3 M4, R2/R4).
 

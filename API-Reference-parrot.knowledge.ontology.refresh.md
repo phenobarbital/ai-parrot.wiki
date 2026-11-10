@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.refresh
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/ontology/refresh.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/ontology/refresh.py)
 
 CRON-triggered refresh pipeline for ontology graph delta sync.
 

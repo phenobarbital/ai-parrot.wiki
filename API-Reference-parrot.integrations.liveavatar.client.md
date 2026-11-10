@@ -1,6 +1,6 @@
 # parrot.integrations.liveavatar.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/client.py)
 
 LiveAvatar HTTP client and session lifecycle (FEAT-242 Phase A — Module 1).
 

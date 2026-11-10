@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.hybrid_search
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/hybrid_search.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/pageindex/hybrid_search.py)
 
 Hybrid search over a PageIndex tree.
 
@@ -28,7 +28,7 @@ BM25 + LLM-walk + dense-cosine hybrid retrieval wrapping a single tree.
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `tree` | `dict[str, Any]` |  | A PageIndex tree dict (``{doc_name, structure: [...]}``). |
-| `adapter` | `PageIndexLLMAdapter` |  | The LLM adapter used by the inner :class:`PageIndexRetriever`. |
+| `adapter` | `Optional[PageIndexLLMAdapter]` | `None` | The LLM adapter used by the inner :class:`PageIndexRetriever`. Optional: only needed for the LLM walk; BM25 and vector signals work without it. |
 | `reranker` | `Optional[Any]` | `None` | Optional reranker applied to the fused candidate set. |
 | `model` | `Optional[str]` | `None` | Model passed through to :class:`PageIndexRetriever`. |
 | `default_bm25_k` | `int` | `20` | Number of candidates fetched from BM25 per query. |
@@ -37,6 +37,15 @@ BM25 + LLM-walk + dense-cosine hybrid retrieval wrapping a single tree.
 | `embed_fn` | `Optional[Callable[[list[str]], 'np.ndarray']]` | `None` | Callable ``(list[str]) -> np.ndarray`` used to embed node texts and query strings for dense ranking.  Required when ``embedding_store`` is supplied. |
 | `use_vec_rank` | `bool` | `False` | Default value of the ``use_vec`` flag in :meth:`search`. |
 | `use_embedding_walk` | `bool` | `False` | Reserved for Phase B (beam walk).  Stored but unused in this implementation. |
+| `tree_name` | `Optional[str]` | `None` |  |
+| `generation_id` | `int` | `0` |  |
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `tree_name` | `Optional[str]` | Tree name the indexes are keyed by, if explicitly supplied. |
+| `generation_id` | `int` | Generation for which this engine was built. |
 
 ### Method `HybridPageIndexSearch.set_content_loader`
 
@@ -78,7 +87,7 @@ Each result is a dict with ``node_id``, ``title``, ``summary``,
 When ``use_vec=False`` and ``use_embedding_walk`` is not set, the
 output is byte-identical to the pre-embedding baseline.
 
-`search(query: str, top_k: int = 10, use_bm25: bool = True, use_llm_walk: bool = True, use_vec: bool = False, use_embedding_walk: Optional[bool] = None, rerank: bool = False) -> list[dict[str, Any]]`
+`search(query: str, top_k: int = 10, use_bm25: bool = True, use_llm_walk: bool = True, use_vec: Optional[bool] = None, use_embedding_walk: Optional[bool] = None, rerank: bool = False) -> list[dict[str, Any]]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -86,7 +95,7 @@ output is byte-identical to the pre-embedding baseline.
 | `top_k` | `int` | `10` | Maximum number of results to return. |
 | `use_bm25` | `bool` | `True` | Include BM25 lexical ranking signal. |
 | `use_llm_walk` | `bool` | `True` | Include LLM tree-walk ranking signal. |
-| `use_vec` | `bool` | `False` | Include dense cosine-similarity ranking signal (Phase A). Requires ``embedding_store`` and ``embed_fn`` to be set. |
+| `use_vec` | `Optional[bool]` | `None` | Include dense cosine-similarity ranking signal (Phase A). Requires ``embedding_store`` and ``embed_fn`` to be set. |
 | `use_embedding_walk` | `Optional[bool]` | `None` | Override Phase B beam walk flag.  When ``None`` (default), falls back to the ``use_embedding_walk`` constructor flag. |
 | `rerank` | `bool` | `False` | Apply cross-encoder reranking to the fused candidates. |
 
@@ -116,8 +125,24 @@ Re-exported from [`parrot.knowledge.pageindex.utils.find_node_by_id`](API-Refere
 
 Re-exported from [`parrot.knowledge.pageindex.utils.get_nodes`](API-Reference-parrot.knowledge.pageindex.utils).
 
+## Function `key_item_text`
+
+Space-joined ``key_items`` labels of ``node`` or ``""``.
+
+`key_item_text(node: dict) -> str`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `node` | `dict` |  |  |
+
+Returns: `str`
+
 ## Alias `lazy_import`
 
 Re-exported from [`parrot._imports.lazy_import`](API-Reference-parrot._imports).
 
 ## Attribute `logger`
+
+## Alias `structure_to_list`
+
+Re-exported from [`parrot.knowledge.pageindex.utils.structure_to_list`](API-Reference-parrot.knowledge.pageindex.utils).

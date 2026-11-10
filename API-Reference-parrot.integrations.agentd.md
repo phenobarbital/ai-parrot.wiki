@@ -1,6 +1,6 @@
 # parrot.integrations.agentd
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/agentd/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/agentd/__init__.py)
 
 Agent CLI Daemon (agentd) — per-agent *Nix service subsystem.
 

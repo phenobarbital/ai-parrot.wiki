@@ -1,6 +1,6 @@
 # parrot.knowledge.bookstore.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/bookstore/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/bookstore/toolkit.py)
 
 BookstoreToolkit — the read-only agent surface of the library.
 
@@ -13,7 +13,8 @@ deliberately small and funnel-shaped for research:
     the book graph before opening anything (FEAT-533)
 2. ``bookstore_get_toc`` — orient inside the chosen book
 3. ``bookstore_search_book`` — targeted in-book hybrid search
-4. ``bookstore_read_section`` — read only the sections that matter
+4. ``bookstore_agentic_retrieve`` — validated, cited research within one book
+5. ``bookstore_read_section`` — read only the sections that matter
 
 Ingestion/removal is NOT exposed here — managing the library is the
 ``bookstore`` CLI's job (indexing a book is a minutes-long LLM batch,
@@ -36,6 +37,12 @@ Read-only tools over a :class:`~parrot.knowledge.bookstore.library.Bookstore`.
 | --- | --- | --- | --- |
 | `bookstore` | `Bookstore` |  | The composed library manager (catalogs + trees). |
 | `**kwargs` | `Any` | `{}` |  |
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `read_tools` | `frozenset[str]` |  |
 
 ### Method `BookstoreToolkit.catalog_search`
 
@@ -110,6 +117,29 @@ BM25-only otherwise. Prefer this over reading sections blindly.
 
 Returns: `list[dict[str, Any]]` — ``{node_id, title, summary, score, source}`` candidates.
 
+### Method `BookstoreToolkit.agentic_retrieve`
+
+Research one book with validated citations; requires PARROT_BOOKSTORE_LLM.
+
+`agentic_retrieve(book_id: str, query: str, top_k: int = 5, draft_answer: bool = True, budget_chars: Optional[int] = None, max_reads: Optional[int] = None, timeout_s: Optional[float] = None) -> dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `book_id` | `str` |  | Stable identifier of the indexed book to research. |
+| `query` | `str` |  | Research question for the bounded reading loop. |
+| `top_k` | `int` | `5` | Number of first-stage candidates to consider. |
+| `draft_answer` | `bool` | `True` | Whether to ask the model for a final answer. |
+| `budget_chars` | `Optional[int]` | `None` | Optional total character budget for evidence reads. |
+| `max_reads` | `Optional[int]` | `None` | Optional maximum number of evidence reads. |
+| `timeout_s` | `Optional[float]` | `None` | Optional total request timeout in seconds. |
+
+Returns: `dict[str, Any]` — Validated evidence and citations decorated with book identity.
+
+Raises:
+
+- `BookstoreError` — If indexed segments or a compatible LLM are unavailable.
+- `ValueError` — If a numeric argument is invalid.
+
 ### Method `BookstoreToolkit.read_section`
 
 Read one section's full markdown content.
@@ -122,6 +152,66 @@ Cite results as: *book title*, section title, pp. start-end.
 | --- | --- | --- | --- |
 | `book_id` | `str` |  | The book. |
 | `node_id` | `str` |  | Section id from ``bookstore_get_toc`` or ``bookstore_search_book``. |
+
+Returns: `dict[str, Any]`
+
+### Method `BookstoreToolkit.read_pages`
+
+Read pages of a book, e.g. ``pages="5-7,12"``.
+
+Returns quoted book text split into segments; cite a segment by its ``address.label``
+(e.g. *p. 12 ¶3*). When ``truncated`` is true, call again with ``cursor=next_cursor``.
+
+`read_pages(book_id: str, pages: str, max_chars: int = 12000, cursor: Optional[str] = None) -> dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `book_id` | `str` |  | The book. |
+| `pages` | `str` |  | Page ranges, comma separated. |
+| `max_chars` | `int` | `12000` | Character budget for this call. |
+| `cursor` | `Optional[str]` | `None` | ``next_cursor`` from a previous call. |
+
+Returns: `dict[str, Any]`
+
+### Method `BookstoreToolkit.read_segments`
+
+Read paragraphs (segments) of a book by position ``[start, end)`` or one section's own text.
+
+Returns quoted book text; cite a segment by its ``address.label`` (e.g. *Setup > Install ¶2*).
+When ``truncated`` is true, call again with ``cursor=next_cursor``.
+
+`read_segments(book_id: str, start: Optional[int] = None, end: Optional[int] = None, node_id: Optional[str] = None, max_chars: int = 12000, cursor: Optional[str] = None, expected_revision: Optional[str] = None) -> dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `book_id` | `str` |  | The book. |
+| `start` | `Optional[int]` | `None` | First segment position (inclusive). |
+| `end` | `Optional[int]` | `None` | Last segment position (exclusive). |
+| `node_id` | `Optional[str]` | `None` | Section id from ``bookstore_get_toc``; reads only that section's own paragraphs. |
+| `max_chars` | `int` | `12000` | Character budget for this call. |
+| `cursor` | `Optional[str]` | `None` | ``next_cursor`` from a previous call. |
+| `expected_revision` | `Optional[str]` | `None` | Optional revision that the returned snapshot must match. |
+
+Returns: `dict[str, Any]` — Citable segments from the matching book snapshot.
+
+Raises:
+
+- `RevisionMismatchError` — If the returned snapshot has a different revision.
+- `BookstoreError` — If the segments cannot be read.
+
+### Method `BookstoreToolkit.outline`
+
+Compact outline of a book (or one section): titles, node ids, pages and paragraph counts.
+
+Cheaper than ``bookstore_get_toc`` for deciding what to read next.
+
+`outline(book_id: str, node_id: Optional[str] = None, max_depth: int = 3) -> dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `book_id` | `str` |  | The book. |
+| `node_id` | `Optional[str]` | `None` | Outline only this section's subtree. |
+| `max_depth` | `int` | `3` | How many levels to include. |
 
 Returns: `dict[str, Any]`
 

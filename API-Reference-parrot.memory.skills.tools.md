@@ -1,6 +1,6 @@
 # parrot.memory.skills.tools
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/memory/skills/tools.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/memory/skills/tools.py)
 
 Deprecated: use parrot.skills.tools instead.
 

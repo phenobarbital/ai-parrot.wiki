@@ -1,6 +1,6 @@
 # parrot.integrations.knowledge_upload
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/knowledge_upload/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/knowledge_upload/__init__.py)
 
 Chat-driven document upload into the Bookstore / LLM wiki (FEAT-647).
 

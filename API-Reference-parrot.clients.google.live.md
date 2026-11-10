@@ -1,6 +1,6 @@
 # parrot.clients.google.live
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-google/src/parrot/clients/google/live.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-client-google/src/parrot/clients/google/live.py)
 
 GeminiLiveClient - Live/Realtime API Client for AI-Parrot
 
@@ -54,6 +54,7 @@ Attributes:
 | --- | --- | --- |
 | `client_type` | `str` |  |
 | `client_name` | `str` |  |
+| `supports_tool_loop` | `bool` |  |
 | `provider_keys` | `tuple[str, ...]` |  |
 | `models` | `type[Enum]` |  |
 | `studio_offered` | `bool` |  |

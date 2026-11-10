@@ -1,6 +1,6 @@
 # parrot.knowledge.contracts.library
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/contracts/library.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/contracts/library.py)
 
 Staged contract ingestion and canonical source identity (FEAT-539 M4).
 

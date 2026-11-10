@@ -1,6 +1,6 @@
 # parrot_tools.contracts.retrieval
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/contracts/retrieval.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/contracts/retrieval.py)
 
 Deterministic, authorized contract retrieval (FEAT-539 M9).
 

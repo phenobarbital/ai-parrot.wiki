@@ -1,6 +1,6 @@
 # parrot.knowledge.manuals.graph_loader
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/manuals/graph_loader.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/manuals/graph_loader.py)
 
 Publish the manual catalog into the tenant ontology graph (FEAT-601 M9).
 

@@ -1,6 +1,6 @@
 # parrot.sdd.cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/sdd/cli.py)
 
 ``parrot sdd`` — install the SDD flow (commands, agents, rules, templates) into a repository,
 and expose its packaged helpers as ``parrot sdd <noun> <verb>`` (C30) inside the venv the launcher resolved.
@@ -21,7 +21,7 @@ Type: `dict[str, dict[str, tuple[str, tuple[str, ...], str]]]`
 
 Deploy the packaged SDD assets into the repository, replacing older or edited copies (seeds are kept).
 
-`install(path_: Path | None, hosts: tuple[str, ...], keep_edits: bool, force: bool, portable: bool | None, base_branch: str | None, push_base: bool, hotfix_base: str | None, no_dangerous_guard: bool, no_sdd_coder: bool, dry_run: bool) -> None`
+`install(path_: Path | None, hosts: tuple[str, ...], keep_edits: bool, force: bool, portable: bool | None, base_branch: str | None, push_base: bool, hotfix_base: str | None, no_dangerous_guard: bool, no_sdd_coder: bool, no_agy_permissions: bool, dry_run: bool) -> None`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -35,6 +35,7 @@ Deploy the packaged SDD assets into the repository, replacing older or edited co
 | `hotfix_base` | `str \| None` |  |  |
 | `no_dangerous_guard` | `bool` |  |  |
 | `no_sdd_coder` | `bool` |  |  |
+| `no_agy_permissions` | `bool` |  |  |
 | `dry_run` | `bool` |  |  |
 
 ## Alias `install_root`

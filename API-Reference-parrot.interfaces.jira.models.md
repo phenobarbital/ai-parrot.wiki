@@ -1,6 +1,6 @@
 # parrot.interfaces.jira.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/jira/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/interfaces/jira/models.py)
 
 Pydantic v2 models for the shared Jira read interface (FEAT-454, M1).
 

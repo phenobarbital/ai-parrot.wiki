@@ -1,6 +1,6 @@
 # parrot.integrations.core.auth.post_auth
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/core/auth/post_auth.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/core/auth/post_auth.py)
 
 PostAuthProvider protocol and registry for secondary authentication flows.
 

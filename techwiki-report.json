@@ -1,11 +1,11 @@
 {
   "skipped_modules": [],
-  "adrs": 9,
-  "authored": 285,
+  "adrs": 10,
+  "authored": 298,
   "collisions": [],
-  "commit": "b259403bdb9bb0ee08be56d048854e7e2e088b30",
+  "commit": "f8fce7a73a6220b3863faba099da55b07c27b79f",
   "dangling": [],
-  "generated": 3159,
-  "release": "2.1.1",
+  "generated": 3214,
+  "release": "2.1.3",
   "unlinked": []
 }

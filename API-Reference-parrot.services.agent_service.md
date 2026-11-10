@@ -1,6 +1,6 @@
 # parrot.services.agent_service
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/services/agent_service.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/services/agent_service.py)
 
 AgentService — standalone asyncio runtime for autonomous AI agents.
 

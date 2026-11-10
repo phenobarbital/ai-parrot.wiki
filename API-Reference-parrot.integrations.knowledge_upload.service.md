@@ -1,6 +1,6 @@
 # parrot.integrations.knowledge_upload.service
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/knowledge_upload/service.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/knowledge_upload/service.py)
 
 Platform-agnostic knowledge upload service (FEAT-647).
 

@@ -1,6 +1,6 @@
 # parrot.mcp.oauth2_config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/mcp/oauth2_config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/mcp/oauth2_config.py)
 
 MCP OAuth2 configuration models and presets registry.
 

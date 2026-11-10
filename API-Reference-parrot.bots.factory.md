@@ -1,6 +1,6 @@
 # parrot.bots.factory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/factory/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/bots/factory/__init__.py)
 
 Agent Factory: orchestrator + specialist builders that generate, validate
 and register new agent YAML definitions in the ``AgentRegistry``.

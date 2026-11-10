@@ -1,6 +1,6 @@
 # parrot.auth.broker
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/broker/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/auth/broker/__init__.py)
 
 Surface-agnostic CredentialBroker and CredentialResolverFactory (FEAT-264).
 

@@ -1,6 +1,6 @@
 # parrot.sdd.scripts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/scripts/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/sdd/scripts/__init__.py)
 
 SDD helper scripts, invocable as ``python -m parrot.sdd.scripts.<name>`` (FEAT-633).
 
@@ -9,6 +9,7 @@ Intentionally import-free.
 
 ## Submodules
 
+- [`parrot.sdd.scripts.agy_permissions`](API-Reference-parrot.sdd.scripts.agy_permissions)
 - [`parrot.sdd.scripts.backfill_taxonomy`](API-Reference-parrot.sdd.scripts.backfill_taxonomy)
 - [`parrot.sdd.scripts.brief_meta`](API-Reference-parrot.sdd.scripts.brief_meta)
 - [`parrot.sdd.scripts.cache_test_contract`](API-Reference-parrot.sdd.scripts.cache_test_contract)
@@ -37,6 +38,7 @@ Intentionally import-free.
 - [`parrot.sdd.scripts.run_closeout_hooks`](API-Reference-parrot.sdd.scripts.run_closeout_hooks)
 - [`parrot.sdd.scripts.sdd_meta`](API-Reference-parrot.sdd.scripts.sdd_meta)
 - [`parrot.sdd.scripts.select_tests`](API-Reference-parrot.sdd.scripts.select_tests)
+- [`parrot.sdd.scripts.shell_prefix`](API-Reference-parrot.sdd.scripts.shell_prefix)
 - [`parrot.sdd.scripts.spec_tools`](API-Reference-parrot.sdd.scripts.spec_tools)
 - [`parrot.sdd.scripts.techwiki_api`](API-Reference-parrot.sdd.scripts.techwiki_api)
 - [`parrot.sdd.scripts.techwiki_bundle`](API-Reference-parrot.sdd.scripts.techwiki_bundle)
@@ -46,5 +48,6 @@ Intentionally import-free.
 - [`parrot.sdd.scripts.worktree_baseline`](API-Reference-parrot.sdd.scripts.worktree_baseline)
 - [`parrot.sdd.scripts.worktree_environment`](API-Reference-parrot.sdd.scripts.worktree_environment)
 - [`parrot.sdd.scripts.worktree_push_protection`](API-Reference-parrot.sdd.scripts.worktree_push_protection)
+- [`parrot.sdd.scripts.worktree_root`](API-Reference-parrot.sdd.scripts.worktree_root)
 - [`parrot.sdd.scripts.worktree_status`](API-Reference-parrot.sdd.scripts.worktree_status)
 - [`parrot.sdd.scripts.worktree_sync`](API-Reference-parrot.sdd.scripts.worktree_sync)

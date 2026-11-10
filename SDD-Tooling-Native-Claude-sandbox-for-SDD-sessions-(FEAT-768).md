@@ -14,7 +14,7 @@ Bubblewrap: nested bwrap is not used, and the policy is compiled by
 ## What it protects — and what it does not
 
 - Bash commands and their descendants: writes are limited to the task worktree, the common Git
-  directory, the primary checkout's `.claude/worktrees/` and `.parrot/ledger/`, and the per-user
+  directory, the primary checkout's worktree root (default `.parrot/worktrees/`) and `.parrot/ledger/`, and the per-user
   scratchpad (`/tmp/claude-<uid>`). Everything else, including the primary checkout, `$HOME`, the
   shared `.venv` (and any symlink alias to it), RTK's data directory, Git `config`/`hooks`/
   `config.worktree`, is read-only. Network egress is denied unless a host is explicitly allowed.
@@ -77,6 +77,28 @@ review is refused once and the agent must resend the rewritten text **verbatim**
 output and passes it through unchanged, so the resend is approved. Each rewritten call therefore costs one extra turn.
 
 ## Sandbox mode
+
+### Legacy shell prefix
+
+`legacy` is the Bubblewrap fallback when the native Claude sandbox cannot start.  Its launcher writes an immutable
+session policy and sets `CLAUDE_CODE_SHELL_PREFIX` to a launcher which receives **one command-string argument** from
+Claude Code.  The prefix passes through only the exact hook command strings and exact stdio-MCP argv entries recorded
+in that policy.  It wraps every other invocation — including each Bash-tool preamble — with `/usr/bin/bwrap`; this is
+the filesystem boundary in legacy mode.  Pass-through commands receive a SHA-256 policy token in
+`PARROT_SDD_SHELL_PREFIX_TOKEN`, which lets the hook prove that the prefix already supplied the boundary.  Missing,
+invalid, or unsafe policy state exits 2 rather than running an unguarded command.
+
+The policy and executable live below `$XDG_STATE_HOME/parrot-sdd/shell-prefix/<session>/` (or
+`~/.local/state/parrot-sdd/shell-prefix/<session>/`), outside the worktree and session-writable cache roots.  The
+directory is mode 0700, its executable is 0500, and its policy is 0400.  RTK runs in the prefix against Claude's
+`eval` payload, so neither its optimization nor the legacy Bubblewrap boundary changes Bash input after auto mode
+has reviewed it.  The task-3 live probe on Claude Code 2.1.321 did not observe a prefix invocation while the native
+sandbox was active; native sessions therefore keep their established launcher/native-hook path and do not rely on
+the prefix.
+
+An agent frontmatter `permissionMode` does not apply to a `claude --agent <name>` session: the session keeps the
+launcher's/account permission mode.  The launcher deliberately does not override it; frontmatter permission mode
+still applies when that agent is launched as a subagent.
 
 The SDD flow runs in many consumer repositories whose developers cannot all harden their hosts at once
 (FEAT-633). The native sandbox therefore has an explicit, auditable mode (spec §4 policy 10, AC13):
@@ -207,7 +229,7 @@ version change requires re-qualification):
    happen through `/sdd-done`, which must be **run on the host** — a normal shell or Claude session, not
    the sandboxed sdd-worker. Running `/sdd-done` from inside the worker (pre-FEAT-633 practice) no longer works.
 3. `config`, `config.worktree`, hooks and lock files stay read-only by design; worktree administration
-   under the primary checkout's `.claude/worktrees/` remains possible.
+   under the primary checkout's worktree root remains possible.
 4. A native `sdd-coder` seat prefixes every Bash command with `cd <its sub-worktree> && …`: `cd` does
    not persist between tool calls, and the hook uses that exact prefix to pick the task cwd for the
    scope guard and `PYTHONPATH`. Known limitation: only that exact form is recognised — `cd X; …`,

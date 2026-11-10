@@ -1,6 +1,6 @@
 # parrot.auth.oauth2
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/oauth2/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/auth/oauth2/__init__.py)
 
 OAuth2 integration package for AI-Parrot.
 
@@ -53,10 +53,6 @@ Re-exported from [`parrot.auth.oauth2.descriptor.DescriptorOAuth2Provider`](API-
 ## Alias `DisconnectResponse`
 
 Re-exported from [`parrot.auth.oauth2.models.DisconnectResponse`](API-Reference-parrot.auth.oauth2.models).
-
-## Alias `EnableResponse`
-
-Re-exported from [`parrot.auth.oauth2.models.EnableResponse`](API-Reference-parrot.auth.oauth2.models).
 
 ## Alias `IntegrationDescriptor`
 

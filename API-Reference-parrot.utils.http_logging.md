@@ -1,6 +1,6 @@
 # parrot.utils.http_logging
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/utils/http_logging.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/utils/http_logging.py)
 
 Quiet the HTTP transport stacks the LLM SDKs log through.
 

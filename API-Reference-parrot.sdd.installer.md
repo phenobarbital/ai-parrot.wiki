@@ -1,6 +1,6 @@
 # parrot.sdd.installer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/installer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/sdd/installer.py)
 
 Deploy the packaged SDD flow (``parrot/sdd/_assets/``) into a repository (FEAT-633 M6, rev 0.2).
 
@@ -12,6 +12,14 @@ so by default install overwrites edited and foreign targets (an upgrade replaces
 uninstall removes them; ``keep_edits`` restores the conservative rule (skip/keep them + warning).
 Seeds (``sdd/config.json`` and manifest entries flagged ``"seed": true``) are written once and
 never touched again.
+
+## Attribute `AGY_HOOKS_PATH`
+
+## Attribute `AGY_HOOK_LINE`
+
+## Attribute `AGY_HOOK_NAME`
+
+## Attribute `AGY_OWNERSHIP_NAME`
 
 ## Attribute `DANGEROUS_HOOK_LINE`
 
@@ -67,6 +75,30 @@ Type: `tuple[str, ...]`
 
 Re-exported from [`parrot.sdd.config.SddConfig`](API-Reference-parrot.sdd.config).
 
+## Function `agy_hook_command`
+
+Return the agy hook command and its form; same bare/baked rule as :func:`guard_hook_command`.
+
+`agy_hook_command(*, portable: bool | None) -> tuple[str, Literal['bare', 'baked']]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `portable` | `bool \| None` |  |  |
+
+Returns: `tuple[str, Literal['bare', 'baked']]`
+
+## Function `agy_settings_paths`
+
+The user's agy ``settings.json`` files: every one that exists, else every one whose agy directory exists.
+
+agy auto-approves a command only through ``permissions.allow`` rules in these files (a hook cannot), so
+the managed SDD rules have to live here rather than in the repository. An empty list means agy has not
+run for this user yet; nothing is created then.
+
+`agy_settings_paths() -> list[Path]`
+
+Returns: `list[Path]`
+
 ## Function `classify_entry`
 
 C4 state of one manifest target.
@@ -100,6 +132,22 @@ Return the dangerous-actions guard command and its form; same bare/baked rule as
 
 Returns: `tuple[str, Literal['bare', 'baked']]`
 
+## Function `gitignore_block`
+
+The managed block for ``root``: the fixed rules plus the resolved in-repository worktree rule.
+
+`gitignore_block(root: Path) -> str`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `root` | `Path` |  | Primary repository root. |
+
+Returns: `str` — The managed ``.gitignore`` block; an external worktree root gets no worktree rule.
+
+Raises:
+
+- `SddConfigError` — the resolved worktree root is the repository itself.
+
 ## Function `guard_hook_command`
 
 Return the guard-hook command to render and its form (rev 0.6 C25).
@@ -120,7 +168,7 @@ Returns: `tuple[str, Literal['bare', 'baked']]`
 
 Deploy packaged SDD assets for ``hosts`` into ``root``, replacing older or hand-edited copies.
 
-`install_sdd_integration(root: Path, hosts: Sequence[str] = ('claude',), *, keep_edits: bool = False, dry_run: bool = False, portable: bool | None = None, base_branch: str | None = None, push_base: bool = False, hotfix_base: str | None = None, dangerous_guard: bool = True, sdd_coder: bool = True) -> list[str]`
+`install_sdd_integration(root: Path, hosts: Sequence[str] = ('claude',), *, keep_edits: bool = False, dry_run: bool = False, portable: bool | None = None, base_branch: str | None = None, push_base: bool = False, hotfix_base: str | None = None, dangerous_guard: bool = True, sdd_coder: bool = True, agy_permissions: bool = True) -> list[str]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -134,6 +182,7 @@ Deploy packaged SDD assets for ``hosts`` into ``root``, replacing older or hand-
 | `hotfix_base` | `str \| None` | `None` | C31 — seed ``sdd/config.json`` with this hotfix branch (when absent). Needed when ``base_branch`` is ``main`` (the default hotfix branch): the two must differ. |
 | `dangerous_guard` | `bool` | `True` | C32 — register the PreToolUse dangerous-actions guard in ``.claude/settings.json`` (claude host); ``False`` skips it. |
 | `sdd_coder` | `bool` | `True` | C34 — register the ``sdd-coder`` and ``bounded-source`` MCP toolkits (``.parrot/mcp-toolkits.yaml`` plus the host MCP config) and report the usable roster; ``False`` skips all of it. |
+| `agy_permissions` | `bool` | `True` | Brief agy-permission-hook (google host) — register the agy PreToolUse permission hook in ``.agents/hooks.json`` and merge the managed ``permissions.allow`` rules into the user's agy ``settings.json`` (additive; ownership is recorded per user next to that file, so uninstall removes only rules parrot added, once no repository uses them); ``False`` skips both. |
 
 Returns: `list[str]` — Human-readable action log; skipped conflicts and audit findings start with ``warning:``; dry-run lines start with ``plan:``.
 
@@ -142,6 +191,7 @@ Raises:
 - `ValueError` — unknown host; ``SddConfigError`` (a ``ValueError``) for a malformed existing
 ``sdd/config.json``, raised before anything is written.
 - `RuntimeError` — packaged manifest missing/unsupported.
+- `LegacyWorktreesError` — worktrees are still registered under .claude/worktrees/ (nothing is written).
 
 ## Function `load_manifest`
 
@@ -186,7 +236,7 @@ Re-exported from [`parrot.sdd.audit.missing_tools`](API-Reference-parrot.sdd.aud
 
 Pure: the ordered plan for ``install`` (assets, seeds, gitignore, ledger, config). No I/O writes.
 
-`plan_install(root: Path, hosts: Sequence[str], *, keep_edits: bool = False, hook: str = GUARD_HOOK_LINE, base_branch: str | None = None, dangerous_guard: bool = True, sdd_coder: bool = True) -> list[PlannedAction]`
+`plan_install(root: Path, hosts: Sequence[str], *, keep_edits: bool = False, hook: str = GUARD_HOOK_LINE, base_branch: str | None = None, dangerous_guard: bool = True, sdd_coder: bool = True, agy_permissions: bool = True) -> list[PlannedAction]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -197,6 +247,7 @@ Pure: the ordered plan for ``install`` (assets, seeds, gitignore, ledger, config
 | `base_branch` | `str \| None` | `None` |  |
 | `dangerous_guard` | `bool` | `True` |  |
 | `sdd_coder` | `bool` | `True` |  |
+| `agy_permissions` | `bool` | `True` |  |
 
 Returns: `list[PlannedAction]`
 
@@ -298,9 +349,23 @@ integration created them and no ``parrot-wiki`` post-commit block shows the Clau
 
 Returns: `list[str]`
 
+## Function `worktree_root_scope`
+
+Classify ``worktree_root(root)``: ``("inside", rel)``, ``("external", None)`` or ``("repo-root", None)``.
+
+Canonical paths are compared, so relative ``../`` overrides and symlinks classify like absolute paths.
+
+`worktree_root_scope(root: Path) -> tuple[str, str | None]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `root` | `Path` |  | Primary repository root. |
+
+Returns: `tuple[str, str | None]` — The scope and, for ``"inside"``, the repository-relative POSIX path of the resolved root.
+
 ## Function `worktree_test_isolation`
 
-Why tests run inside ``.claude/worktrees/<feature>/`` may not exercise the worktree's own code, else None.
+Why tests run inside a feature worktree (``<worktree root>/<feature>/``) may not exercise the worktree's own code, else None.
 
 SDD runs each task's tests in a worktree, but the shared ``.venv`` usually has the project installed
 editable from the MAIN checkout, so pytest silently imports that copy; a virtual project

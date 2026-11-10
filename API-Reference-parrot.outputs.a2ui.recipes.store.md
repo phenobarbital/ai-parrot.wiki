@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.recipes.store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/recipes/store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/outputs/a2ui/recipes/store.py)
 
 Recipe stores — AbstractRecipeStore + File + DB backends (Module 4, FEAT-324).
 

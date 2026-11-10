@@ -1,6 +1,6 @@
 # parrot.tools.working_memory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/working_memory/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/tools/working_memory/__init__.py)
 
 WorkingMemoryToolkit — intermediate result store for analytical operations.
 

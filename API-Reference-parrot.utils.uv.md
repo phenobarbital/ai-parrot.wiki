@@ -1,6 +1,6 @@
 # parrot.utils.uv
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/utils/uv.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/utils/uv.py)
 
 ## Function `install_uvloop`
 

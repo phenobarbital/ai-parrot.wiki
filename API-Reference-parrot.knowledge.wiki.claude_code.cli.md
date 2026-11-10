@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.claude_code.cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/claude_code/cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/claude_code/cli.py)
 
 ``parrot claude`` — install the LLM Wiki as Claude Code infrastructure.
 

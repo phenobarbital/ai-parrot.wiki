@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.workday.handlers.applicants
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/applicants.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/applicants.py)
 
 ## Alias `Applicant`
 

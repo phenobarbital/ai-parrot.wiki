@@ -1,6 +1,6 @@
 # parrot.knowledge.common.sql_dialects
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/common/sql_dialects.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/common/sql_dialects.py)
 
 SQL dialect alias map shared by wiki schema and tools (FEAT-540 M4).
 

@@ -1,6 +1,6 @@
 # parrot.memory.compaction
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/memory/compaction/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/memory/compaction/__init__.py)
 
 Per-turn conversation compaction (FEAT-525).
 

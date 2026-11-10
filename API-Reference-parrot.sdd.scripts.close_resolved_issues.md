@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.close_resolved_issues
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/scripts/close_resolved_issues.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/sdd/scripts/close_resolved_issues.py)
 
 ``close_resolved_issues.py`` — close the ledger issues a finished feature fixed.
 

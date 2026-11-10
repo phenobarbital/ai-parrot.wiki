@@ -1,12 +1,18 @@
 # parrot.flows.dev_loop.feature_launcher
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/feature_launcher.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/feature_launcher.py)
 
 Host-side launcher for one prepared SDD feature worktree.
 
 Standard library only: the tmux child runs this file as a script with ``python -S`` so that no
 ``parrot`` import (and with it navconfig, which loads the project's settings ``.env`` into
 ``os.environ``) ever happens in the process that execs Claude.
+
+## Attribute `AGY_UNATTENDED_ENV`
+
+## Attribute `AGY_WORKER_ARGS`
+
+Type: `tuple[str, ...]`
 
 ## Class `FeatureRef`
 
@@ -46,6 +52,37 @@ An operator-facing launch failure with its CLI exit code.
 | `exit_code` | `int` |  |  |
 | `message` | `str` |  |  |
 
+## Attribute `OFFICIAL_AGY_INSTALL`
+
+## Function `agy_environment`
+
+Build an AGY environment without Claude-native sandbox markers.
+
+`agy_environment(base_env: Mapping[str, str] | None, *, unattended: bool) -> dict[str, str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `base_env` | `Mapping[str, str] \| None` |  | Operator environment, or ``None`` to copy ``os.environ``. |
+| `unattended` | `bool` |  | Whether to enable the guarded Bubblewrap worker mode. |
+
+Returns: `dict[str, str]` — A fresh environment mapping for the AGY process.
+
+## Function `agy_is_snap`
+
+Tell whether ``agy`` is the community snap.
+
+True when ``agy`` (as given or after symlink resolution) lives under ``/snap/``, when it resolves to the
+``snap`` binary itself (the ``snap run`` wrapper, ``/usr/bin/snap``), or when it is a small text wrapper
+script that invokes ``snap run``.
+
+`agy_is_snap(agy: Path) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `agy` | `Path` |  | The ``agy`` path found on ``PATH``. |
+
+Returns: `bool` — Whether the launch would exec the community snap.
+
 ## Function `ensure_feature_worktree`
 
 Provision or reuse the feature worktree using the existing host runner.
@@ -59,6 +96,24 @@ Provision or reuse the feature worktree using the existing host runner.
 
 Returns: `Path`
 
+## Function `google_worker_sandbox`
+
+Select the Google worker's sandbox backend, failing closed before ``agy`` starts.
+
+`google_worker_sandbox(sandbox: str | None, allowed_domains: Sequence[str]) -> str`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `sandbox` | `str \| None` |  | The requested sandbox mode; ``None`` means ``required``. |
+| `allowed_domains` | `Sequence[str]` |  | Configured network-domain restrictions (unsupported for Google). |
+
+Returns: `str` — data:`native_claude_sandbox.BACKEND_BUBBLEWRAP`.
+
+Raises:
+
+- `LaunchError` — Exit code 2 for ``off``, an invalid mode or domain restrictions; exit code 1 for a
+non-Linux platform, a missing ``bwrap`` or a failed Bubblewrap capability probe.
+
 ## Function `launch`
 
 Prepare and launch or attach to the worker for one feature.
@@ -70,7 +125,7 @@ that import lets navconfig load the project's settings ``.env`` (API keys and ot
 into ``os.environ``. The worker and the tmux client get ``base_env``, never the loaded
 ``os.environ``. ``None`` falls back to ``os.environ`` for callers that never imported parrot.
 
-`launch(key: str, *, tmux: bool, detach: bool, sandbox: str | None, allowed_domains: Sequence[str], no_upstream: bool, claude_args: Sequence[str], base_env: Mapping[str, str] | None = None, gh_token: bool = True) -> int`
+`launch(key: str, *, tmux: bool, detach: bool, sandbox: str | None, allowed_domains: Sequence[str], no_upstream: bool, claude_args: Sequence[str], base_env: Mapping[str, str] | None = None, gh_token: bool = True, host: Literal['claude', 'google'] = 'claude') -> int`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -83,18 +138,35 @@ into ``os.environ``. The worker and the tmux client get ``base_env``, never the 
 | `claude_args` | `Sequence[str]` |  |  |
 | `base_env` | `Mapping[str, str] \| None` | `None` |  |
 | `gh_token` | `bool` | `True` |  |
+| `host` | `Literal['claude', 'google']` | `'claude'` |  |
 
 Returns: `int`
 
+## Function `launch_agy_worker`
+
+Exec the guarded unattended ``sdd-worker`` AGY process.
+
+`launch_agy_worker(agy_args: Sequence[str], *, cwd: Path, initial_prompt: str, base_env: Mapping[str, str] | None = None) -> int`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `agy_args` | `Sequence[str]` |  | Additional arguments forwarded verbatim to AGY. |
+| `cwd` | `Path` |  | Feature worktree in which AGY runs. |
+| `initial_prompt` | `str` |  | Prompt passed to AGY's print mode. |
+| `base_env` | `Mapping[str, str] \| None` | `None` | Operator environment, or ``None`` to copy ``os.environ``. |
+
+Returns: `int` — A launch error code, or 1 if ``execvpe`` unexpectedly returns.
+
 ## Function `launch_session`
 
-Open an interactive Claude session in ``cwd`` with ``initial_prompt`` as its first message (C30 item 5).
+Open an interactive Claude or AGY session in ``cwd`` with an initial prompt.
 
 Used by ``parrot sdd launch brief|fix``: no agent, no sandbox settings, no tmux — identical to typing the
 slash command by hand, except that the operator environment (``base_env``, captured before ``parrot`` was
-imported) is what Claude starts from. Returns 1 when ``claude`` is not on PATH; otherwise never returns.
+imported) is what the host starts from. AGY never receives ``--dangerously-skip-permissions``. Returns a
+host prerequisite error code, or 1 if ``execvpe`` unexpectedly returns.
 
-`launch_session(initial_prompt: str, *, cwd: Path, claude_args: Sequence[str] = (), base_env: Mapping[str, str] | None = None) -> int`
+`launch_session(initial_prompt: str, *, cwd: Path, claude_args: Sequence[str] = (), base_env: Mapping[str, str] | None = None, host: Literal['claude', 'google'] = 'claude') -> int`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -102,6 +174,7 @@ imported) is what Claude starts from. Returns 1 when ``claude`` is not on PATH; 
 | `cwd` | `Path` |  |  |
 | `claude_args` | `Sequence[str]` | `()` |  |
 | `base_env` | `Mapping[str, str] \| None` | `None` |  |
+| `host` | `Literal['claude', 'google']` | `'claude'` |  |
 
 Returns: `int`
 
@@ -140,6 +213,32 @@ Synchronize a feature branch with origin without resolving divergence.
 | `worktree` | `Path` |  |  |
 
 Returns: `str`
+
+## Function `require_official_agy`
+
+Refuse the community snap, naming the official install command.
+
+`require_official_agy(agy: Path) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `agy` | `Path` |  | The ``agy`` path found on ``PATH``. |
+
+Raises:
+
+- `LaunchError` — Exit code 2 when ``agy`` is the community snap.
+
+## Function `resolve_agy`
+
+Locate the ``agy`` the launch would exec.
+
+`resolve_agy() -> Path`
+
+Returns: `Path` — The path ``shutil.which`` found for ``agy``.
+
+Raises:
+
+- `LaunchError` — Exit code 1 when ``agy`` is not on ``PATH``.
 
 ## Function `resolve_feature`
 

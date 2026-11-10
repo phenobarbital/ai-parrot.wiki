@@ -1,6 +1,6 @@
 # parrot.integrations.liveavatar.tenant_config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/tenant_config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/tenant_config.py)
 
 Per-tenant FULL mode configuration resolver (FEAT-248 — Module 3).
 

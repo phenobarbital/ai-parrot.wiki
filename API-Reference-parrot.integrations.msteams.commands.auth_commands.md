@@ -1,6 +1,6 @@
 # parrot.integrations.msteams.commands.auth_commands
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msteams/commands/auth_commands.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/msteams/commands/auth_commands.py)
 
 /login, /logout and /whoami for the MS Teams lane.
 

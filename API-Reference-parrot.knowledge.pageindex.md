@@ -1,11 +1,27 @@
 # parrot.knowledge.pageindex
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/pageindex/__init__.py)
 
 PageIndex: Vectorless, reasoning-based RAG with hierarchical tree indexing.
 
 Builds a semantic tree structure from PDF/Markdown documents and uses
 LLM reasoning for agentic, context-aware retrieval.
+
+## Alias `Citation`
+
+Re-exported from [`parrot.knowledge.pageindex.citations.Citation`](API-Reference-parrot.knowledge.pageindex.citations).
+
+## Alias `DocumentRevision`
+
+Re-exported from [`parrot.knowledge.pageindex.segments.DocumentRevision`](API-Reference-parrot.knowledge.pageindex.segments).
+
+## Alias `EvidenceBundle`
+
+Re-exported from [`parrot.knowledge.pageindex.agentic.EvidenceBundle`](API-Reference-parrot.knowledge.pageindex.agentic).
+
+## Alias `GenerationInfo`
+
+Re-exported from [`parrot.knowledge.pageindex.generation.GenerationInfo`](API-Reference-parrot.knowledge.pageindex.generation).
 
 ## Alias `HybridPageIndexSearch`
 
@@ -19,9 +35,29 @@ Re-exported from [`parrot.knowledge.pageindex.ingest.IngestedMarkdown`](API-Refe
 
 Re-exported from [`parrot.knowledge.pageindex.store.JSONTreeStore`](API-Reference-parrot.knowledge.pageindex.store).
 
+## Alias `LayoutProfile`
+
+Re-exported from [`parrot.knowledge.pageindex.layout.LayoutProfile`](API-Reference-parrot.knowledge.pageindex.layout).
+
+## Alias `NoTextLayerError`
+
+Re-exported from [`parrot.knowledge.pageindex.layout.NoTextLayerError`](API-Reference-parrot.knowledge.pageindex.layout).
+
 ## Alias `NodeContentStore`
 
 Re-exported from [`parrot.knowledge.pageindex.content_store.NodeContentStore`](API-Reference-parrot.knowledge.pageindex.content_store).
+
+## Alias `OptimizeReport`
+
+Re-exported from [`parrot.knowledge.pageindex.optimizer.OptimizeReport`](API-Reference-parrot.knowledge.pageindex.optimizer).
+
+## Alias `OptimizerSettings`
+
+Re-exported from [`parrot.knowledge.pageindex.optimizer.OptimizerSettings`](API-Reference-parrot.knowledge.pageindex.optimizer).
+
+## Alias `PDFStructureError`
+
+Re-exported from [`parrot.knowledge.pageindex.layout.PDFStructureError`](API-Reference-parrot.knowledge.pageindex.layout).
 
 ## Alias `PageIndexLLMAdapter`
 
@@ -43,9 +79,41 @@ Re-exported from [`parrot.knowledge.pageindex.retriever.PageIndexRetriever`](API
 
 Re-exported from [`parrot.knowledge.pageindex.toolkit.PageIndexToolkit`](API-Reference-parrot.knowledge.pageindex.toolkit).
 
+## Alias `ReadLedger`
+
+Re-exported from [`parrot.knowledge.pageindex.read_ledger.ReadLedger`](API-Reference-parrot.knowledge.pageindex.read_ledger).
+
+## Alias `ReadResult`
+
+Re-exported from [`parrot.knowledge.pageindex.segments.ReadResult`](API-Reference-parrot.knowledge.pageindex.segments).
+
+## Alias `Segment`
+
+Re-exported from [`parrot.knowledge.pageindex.segments.Segment`](API-Reference-parrot.knowledge.pageindex.segments).
+
+## Alias `SegmentAddress`
+
+Re-exported from [`parrot.knowledge.pageindex.segments.SegmentAddress`](API-Reference-parrot.knowledge.pageindex.segments).
+
+## Alias `SegmentStore`
+
+Re-exported from [`parrot.knowledge.pageindex.segment_store.SegmentStore`](API-Reference-parrot.knowledge.pageindex.segment_store).
+
+## Alias `StaleGenerationError`
+
+Re-exported from [`parrot.knowledge.pageindex.generation.StaleGenerationError`](API-Reference-parrot.knowledge.pageindex.generation).
+
+## Alias `StructureReport`
+
+Re-exported from [`parrot.knowledge.pageindex.layout_structure.StructureReport`](API-Reference-parrot.knowledge.pageindex.layout_structure).
+
 ## Alias `TocItem`
 
 Re-exported from [`parrot.knowledge.pageindex.schemas.TocItem`](API-Reference-parrot.knowledge.pageindex.schemas).
+
+## Alias `TreeLockTimeout`
+
+Re-exported from [`parrot.knowledge.pageindex.locks.TreeLockTimeout`](API-Reference-parrot.knowledge.pageindex.locks).
 
 ## Alias `TreeSearchResult`
 
@@ -54,6 +122,14 @@ Re-exported from [`parrot.knowledge.pageindex.schemas.TreeSearchResult`](API-Ref
 ## Alias `TwoStepIngester`
 
 Re-exported from [`parrot.knowledge.pageindex.ingest.TwoStepIngester`](API-Reference-parrot.knowledge.pageindex.ingest).
+
+## Alias `UnreadablePDFError`
+
+Re-exported from [`parrot.knowledge.pageindex.layout.UnreadablePDFError`](API-Reference-parrot.knowledge.pageindex.layout).
+
+## Alias `analyze_layout`
+
+Re-exported from [`parrot.knowledge.pageindex.layout.analyze_layout`](API-Reference-parrot.knowledge.pageindex.layout).
 
 ## Alias `build_page_index`
 
@@ -78,3 +154,7 @@ Re-exported from [`parrot.knowledge.pageindex.tree_ops.reindex_node_ids`](API-Re
 ## Alias `splice_subtree`
 
 Re-exported from [`parrot.knowledge.pageindex.tree_ops.splice_subtree`](API-Reference-parrot.knowledge.pageindex.tree_ops).
+
+## Alias `validate_citations`
+
+Re-exported from [`parrot.knowledge.pageindex.citations.validate_citations`](API-Reference-parrot.knowledge.pageindex.citations).

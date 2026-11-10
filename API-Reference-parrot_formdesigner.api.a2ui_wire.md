@@ -1,6 +1,6 @@
 # parrot_formdesigner.api.a2ui_wire
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/api/a2ui_wire.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/parrot-formdesigner/src/parrot_formdesigner/api/a2ui_wire.py)
 
 A2UI wire helpers for the form endpoints (FEAT-544, TASK-3074).
 
@@ -53,6 +53,8 @@ Attributes:
 
 ## Attribute `A2UI_MAX_BODY_BYTES`
 
+## Attribute `A2UI_MAX_SCHEMA_DEPTH`
+
 ## Attribute `A2UI_SUBMIT_ACTION`
 
 ## Attribute `A2UI_VALIDATE_ACTION`
@@ -79,6 +81,34 @@ as ``{"messages": [...]}`` with ``Content-Type: application/json``
 
 Returns: `web.Response` — The framed ``web.Response``.
 
+## Function `apply_body_cap`
+
+Lower this request's aiohttp read cap, and return the cap in force.
+
+aiohttp enforces ``BaseRequest._client_max_size`` *inside*
+``BaseRequest.read()`` -- and therefore inside ``.text()`` and ``.json()``
+-- raising :exc:`aiohttp.web.HTTPRequestEntityTooLarge` as soon as the
+bytes accumulated so far exceed it. Because it counts bytes as they
+arrive instead of trusting ``Content-Length``, it is the one seam that
+also covers a chunked body, where ``content_length`` is ``None`` -- the
+bypass FEAT-822 exists to close (``issue:bf978b6bae8a``).
+
+Call this immediately before ``await request.json()`` and catch
+``web.HTTPRequestEntityTooLarge`` at the call site to shape the 413;
+:func:`oversized_response` picks the right shape.
+
+The cap is only ever lowered, never raised, so a host application that
+already configures a smaller ``client_max_size`` keeps it.
+
+`apply_body_cap(request: web.Request, *, limit: int | None = None) -> int`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `request` | `web.Request` |  | The incoming aiohttp request. |
+| `limit` | `int \| None` | `None` | Byte cap; ``None`` resolves to :data:`A2UI_MAX_BODY_BYTES` at call time, so the module attribute stays monkeypatchable. |
+
+Returns: `int` — The cap now in force for this request, to echo as ``max_bytes``.
+
 ## Function `confirmation`
 
 Build the A2UI reply for a 200 (submission summary + status update).
@@ -93,6 +123,25 @@ Build the A2UI reply for a 200 (submission summary + status update).
 
 Returns: `list[dict[str, Any]]` — An ``updateDataModel{path: "/submission"}`` envelope, followed by an ``updateComponents`` envelope replacing ``root-status``.
 
+## Function `exceeds_json_depth`
+
+Return whether a decoded JSON value nests deeper than ``max_depth``.
+
+Counts container nesting levels: a flat object or array is depth 1. The
+walk uses an explicit stack rather than recursion, so a hostile payload
+cannot exhaust the Python stack while it is being validated (FEAT-822 /
+``issue:bf978b6bae8a`` item S3), and it short-circuits on the first node
+past the cap rather than traversing the whole structure.
+
+`exceeds_json_depth(value: Any, *, max_depth: int | None = None) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `value` | `Any` |  | Any JSON-decoded value. |
+| `max_depth` | `int \| None` | `None` | Depth cap; ``None`` resolves to :data:`A2UI_MAX_SCHEMA_DEPTH` at call time. |
+
+Returns: `bool` — ``True`` when some container sits deeper than ``max_depth``.
+
 ## Alias `field_id_from_pointer_token`
 
 Re-exported from [`parrot_formdesigner.renderers.a2ui.field_id_from_pointer_token`](API-Reference-parrot_formdesigner.renderers.a2ui).
@@ -100,6 +149,23 @@ Re-exported from [`parrot_formdesigner.renderers.a2ui.field_id_from_pointer_toke
 ## Alias `field_pointer`
 
 Re-exported from [`parrot_formdesigner.renderers.a2ui.field_pointer`](API-Reference-parrot_formdesigner.renderers.a2ui).
+
+## Function `is_a2ui_content_type`
+
+Return whether the request declares the A2UI media type.
+
+Headers-only counterpart to :func:`is_a2ui_request`, for the oversize
+branch, which must choose an error shape BEFORE the body is parsed.
+Deliberately has no ``parrot.*`` import so it works without the optional
+A2UI extra installed. Never raises.
+
+`is_a2ui_content_type(request: web.Request) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `request` | `web.Request` |  | The incoming aiohttp request. |
+
+Returns: `bool` — ``True`` when the request's media type is ``application/a2ui+json``.
 
 ## Function `is_a2ui_request`
 
@@ -136,6 +202,49 @@ extra installed.
 | `body` | `Any` |  |  |
 
 Returns: `bool`
+
+## Function `oversized_a2ui_response`
+
+Return the A2UI-enveloped 413 used by A2UI routes.
+
+`oversized_a2ui_response(surface_id: str, message: str = 'body too large') -> web.Response`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `surface_id` | `str` |  | The surface the error belongs to. |
+| `message` | `str` | `'body too large'` | The human-readable error message. |
+
+Returns: `web.Response` — A 413 ``web.Response`` carrying a single A2UI error envelope.
+
+## Function `oversized_json_response`
+
+Return the plain-JSON 413 used by non-A2UI routes.
+
+`oversized_json_response(limit: int) -> web.Response`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `limit` | `int` |  | The cap that was exceeded, echoed as ``max_bytes``. |
+
+Returns: `web.Response` — A 413 ``web.Response`` whose shape matches the guards this replaces.
+
+## Function `oversized_response`
+
+Return the 413 shaped for this request's wire. Never raises.
+
+The oversize branch has to choose its error shape BEFORE the body is
+available, so the decision is made on the request headers alone.
+
+`oversized_response(request: web.Request, *, limit: int, surface_id: str | None = None, message: str = 'body too large') -> web.Response`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `request` | `web.Request` |  | The incoming aiohttp request. |
+| `limit` | `int` |  | The cap that was exceeded, echoed as ``max_bytes`` on the plain-JSON shape. |
+| `surface_id` | `str \| None` | `None` | The surface to name in the A2UI envelope; ``None`` on routes that have no A2UI shape at all. |
+| `message` | `str` | `'body too large'` | The human-readable message for the A2UI envelope. |
+
+Returns: `web.Response` — An A2UI-enveloped 413 for an A2UI caller, else the plain-JSON 413. Falls back to the plain shape when the optional ``parrot.outputs.a2ui`` extra is not installed.
 
 ## Function `unwrap_action`
 

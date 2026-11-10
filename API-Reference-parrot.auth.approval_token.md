@@ -1,6 +1,6 @@
 # parrot.auth.approval_token
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/approval_token.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/auth/approval_token.py)
 
 Approval token of the host write confirmation (FEAT-622 M8) — split out of ``confirmation.py``.
 

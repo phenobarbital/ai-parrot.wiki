@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.guard
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/guard.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/guard.py)
 
 Over-broad pytest guard for sdd-coder attempts (FEAT-563, spec Module 3).
 
@@ -29,6 +29,10 @@ Fields:
 ## Alias `RunnerAdapter`
 
 Re-exported from [`parrot.flows.dev_loop.test_scope.runners.base.RunnerAdapter`](API-Reference-parrot.flows.dev_loop.test_scope.runners.base).
+
+## Alias `RunnerRegistry`
+
+Re-exported from [`parrot.flows.dev_loop.test_scope.runners.registry.RunnerRegistry`](API-Reference-parrot.flows.dev_loop.test_scope.runners.registry).
 
 ## Alias `ScopePlan`
 

@@ -1,6 +1,6 @@
 # parrot.handlers.a2ui
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/a2ui.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/handlers/a2ui.py)
 
 ``A2UIHandler`` — dedicated HTTP transport for A2UI R->A envelopes (FEAT-469
 TASK-2573, spec §3 Module 6, goal G6).

@@ -1,6 +1,6 @@
 # parrot.self_.doctor
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/self_/doctor.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/self_/doctor.py)
 
 `parrot self doctor` checks (FEAT-633, spec §3 M3; rev 0.2 C14/C15; rev 0.5 C20/C23/C24). Read-only diagnostics.
 
@@ -44,10 +44,6 @@ Re-exported from [`parrot.launcher.MANAGED_PYTHON`](API-Reference-parrot.launche
 
 Type: `frozenset[str]`
 
-## Attribute `PINNED_UV_VERSION`
-
-Type: `str`
-
 ## Attribute `RUNTIME_ENTRYPOINTS`
 
 Type: `tuple[str, ...]`
@@ -57,6 +53,14 @@ Type: `tuple[str, ...]`
 ## Attribute `SDD_TOOL_FIXES`
 
 Type: `tuple[tuple[str, str], ...]`
+
+## Alias `UV_MAX_VERSION`
+
+Re-exported from [`parrot.self_.uv.UV_MAX_VERSION`](API-Reference-parrot.self_.uv).
+
+## Alias `UV_MIN_VERSION`
+
+Re-exported from [`parrot.self_.uv.UV_MIN_VERSION`](API-Reference-parrot.self_.uv).
 
 ## Function `check_bwrap_sandbox`
 
@@ -94,6 +98,10 @@ ai-parrot version installed in ``venv`` (None when absent or not queryable).
 
 Returns: `str | None`
 
+## Alias `legacy_uv_files`
+
+Re-exported from [`parrot.self_.uv.legacy_uv_files`](API-Reference-parrot.self_.uv).
+
 ## Attribute `logger`
 
 ## Alias `managed_venv`
@@ -103,6 +111,10 @@ Re-exported from [`parrot.self_.components.managed_venv`](API-Reference-parrot.s
 ## Alias `parrot_home`
 
 Re-exported from [`parrot.launcher.parrot_home`](API-Reference-parrot.launcher).
+
+## Alias `resolve_uv`
+
+Re-exported from [`parrot.self_.uv.resolve_uv`](API-Reference-parrot.self_.uv).
 
 ## Function `run_doctor`
 

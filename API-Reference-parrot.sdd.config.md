@@ -1,10 +1,22 @@
 # parrot.sdd.config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/sdd/config.py)
 
 Per-repository SDD configuration (`sdd/config.json`) — FEAT-633 rev 0.2, amendment C6.
 
 ## Attribute `CONFIG_PATH`
+
+## Attribute `DEFAULT_WORKTREE_ROOT`
+
+Type: `str`
+
+## Attribute `LEGACY_WORKTREE_ROOT`
+
+Type: `str`
+
+## Class `LegacyWorktreesError`
+
+Registered git worktrees still live under ``.claude/worktrees/``; the message is the recipe.
 
 ## Class `SddConfig`
 
@@ -32,6 +44,10 @@ Raised when ``sdd/config.json`` exists but cannot be used.
 ## Alias `TechwikiConfig`
 
 Re-exported from [`parrot.sdd.techwiki.config.TechwikiConfig`](API-Reference-parrot.sdd.techwiki.config).
+
+## Attribute `WORKTREE_ROOT_ENV`
+
+Type: `str`
 
 ## Function `default_sdd_config`
 
@@ -65,6 +81,36 @@ Return the branch the ledger outbox delivers to: ``ledger_branch``, else ``base_
 
 Returns: `str`
 
+## Function `legacy_migration_recipe`
+
+Return shell lines that move legacy worktrees and repair Git registrations.
+
+`legacy_migration_recipe(repo_root: Path, paths: Sequence[Path]) -> list[str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `repo_root` | `Path` |  | Primary repository root. |
+| `paths` | `Sequence[Path]` |  | Registered legacy worktree paths to move. |
+
+Returns: `list[str]` — A fail-fast shell recipe, or an empty list when there are no paths.
+
+Raises:
+
+- `ValueError` — When a mapping is unsafe, a destination is already occupied, or a legacy worktree has a
+live process inside it.
+
+## Function `legacy_worktrees`
+
+Return registered worktrees inside the legacy root, sorted by resolved path.
+
+`legacy_worktrees(repo_root: Path) -> list[Path]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `repo_root` | `Path` |  | Primary repository root passed to git. |
+
+Returns: `list[Path]` — Registered legacy worktree paths, or an empty list when git is unavailable or fails.
+
 ## Function `load_sdd_config`
 
 Load ``<root>/sdd/config.json``; absent file or no repository means defaults.
@@ -80,6 +126,31 @@ Returns: `SddConfig`
 Raises:
 
 - `SddConfigError` — When the file exists but is not valid JSON or fails validation.
+
+## Function `worktree_root`
+
+Return the absolute, normalized worktree root for ``repo_root``.
+
+`worktree_root(repo_root: Path, override: str | None = None) -> Path`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `repo_root` | `Path` |  | Primary repository root used for relative settings. |
+| `override` | `str \| None` | `None` | Explicit root setting that takes precedence over the environment. |
+
+Returns: `Path` — The normalized absolute worktree root.
+
+## Function `worktree_root_setting`
+
+Return the configured raw worktree root without consulting application configuration.
+
+`worktree_root_setting(override: str | None = None) -> str`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `override` | `str \| None` | `None` | Explicit root setting that takes precedence over the environment. |
+
+Returns: `str` — The normalized absolute setting, or a normalized repository-relative setting.
 
 ## Function `write_default_config`
 

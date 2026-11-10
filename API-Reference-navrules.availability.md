@@ -1,6 +1,6 @@
 # navrules.availability
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/navrules/src/navrules/availability.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/navrules/src/navrules/availability.py)
 
 AvailabilityWindow: ambient/temporal applicability of a rule set.
 

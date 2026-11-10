@@ -1,6 +1,6 @@
 # parrot.mcp.agent_tools
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/mcp/agent_tools.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/mcp/agent_tools.py)
 
 Agent-method MCP exposure declaration and reification (FEAT-477, Module 1).
 

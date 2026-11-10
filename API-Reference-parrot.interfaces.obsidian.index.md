@@ -1,6 +1,6 @@
 # parrot.interfaces.obsidian.index
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/obsidian/index.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/interfaces/obsidian/index.py)
 
 In-memory vault index: wikilink resolution, backlinks, tags, aliases.
 

@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.nodes.synthesis
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/nodes/synthesis.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/nodes/synthesis.py)
 
 SynthesisNode — post-merge reconciliation owner for the feature-mode flow.
 

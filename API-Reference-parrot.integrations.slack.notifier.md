@@ -1,6 +1,6 @@
 # parrot.integrations.slack.notifier
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/slack/notifier.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/slack/notifier.py)
 
 Provider-agnostic Slack connection notifier (FEAT-777 M2, AC-6).
 

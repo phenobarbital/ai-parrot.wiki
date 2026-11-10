@@ -1,6 +1,6 @@
 # parrot_tools.massive.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/massive/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/massive/client.py)
 
 Async REST client for Massive (ex-Polygon.io).
 

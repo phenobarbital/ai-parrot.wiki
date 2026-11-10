@@ -1,6 +1,6 @@
 # parrot.metrics
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/metrics/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/metrics/__init__.py)
 
 Metric definition registry (FEAT-756): tenant-scoped KPIs with a declared default shape.
 

@@ -1,6 +1,6 @@
 # parrot.handlers.lyria_music
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/lyria_music.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/handlers/lyria_music.py)
 
 HTTP handler for Lyria music generation.
 

@@ -1,6 +1,6 @@
 # parrot.clients.zai.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-zai/src/parrot/clients/zai/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-client-zai/src/parrot/clients/zai/models.py)
 
 ## Attribute `THINKING_CAPABLE_ZAI_MODELS`
 

@@ -1,6 +1,6 @@
 # parrot.observability.recorders.prometheus_recorder
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/observability/recorders/prometheus_recorder.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/observability/recorders/prometheus_recorder.py)
 
 PrometheusUsageRecorder — pull-based metrics backend (described, lazy-loaded).
 

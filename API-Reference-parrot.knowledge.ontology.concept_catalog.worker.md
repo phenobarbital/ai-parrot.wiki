@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.concept_catalog.worker
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/ontology/concept_catalog/worker.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/ontology/concept_catalog/worker.py)
 
 Concept Catalog Sync Worker (FEAT-159 TASK-1089).
 
@@ -11,6 +11,10 @@ publishes cache-invalidation messages to Redis pub/sub.
 ## Alias `ArangoOntologyGraphStore`
 
 Re-exported from [`parrot.knowledge.ontology.graph_store.ArangoOntologyGraphStore`](API-Reference-parrot.knowledge.ontology.graph_store).
+
+## Alias `CatalogVocabularyPublisher`
+
+Re-exported from [`parrot.knowledge.ontology.vocabulary.catalog_bridge.CatalogVocabularyPublisher`](API-Reference-parrot.knowledge.ontology.vocabulary.catalog_bridge).
 
 ## Class `ConceptCatalogSyncWorker`
 
@@ -28,6 +32,7 @@ query can surface these rows. They are NOT re-enqueued.
 | `pg_pool` | `Any` |  | asyncpg connection pool. |
 | `graph_store` | `ArangoOntologyGraphStore` |  | ArangoOntologyGraphStore instance for ArangoDB I/O. |
 | `redis_client` | `Any` |  | aioredis (or compatible) client for pub/sub publish. |
+| `vocabulary_publisher` | `'CatalogVocabularyPublisher \| None'` | `None` |  |
 
 Attributes:
 

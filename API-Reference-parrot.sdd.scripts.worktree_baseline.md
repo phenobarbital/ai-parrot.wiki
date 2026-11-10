@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.worktree_baseline
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/scripts/worktree_baseline.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/sdd/scripts/worktree_baseline.py)
 
 Runnable baseline checkout of a base ref, with the compiled extensions in place.
 
@@ -28,3 +28,7 @@ CLI entry point.
 | `argv` | `Sequence[str] \| None` | `None` | Arguments (defaults to ``sys.argv[1:]``). |
 
 Returns: `int` — Process exit code.
+
+## Alias `worktree_root`
+
+Re-exported from [`parrot.sdd.config.worktree_root`](API-Reference-parrot.sdd.config).

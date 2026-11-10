@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.brief_meta
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/scripts/brief_meta.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/sdd/scripts/brief_meta.py)
 
 Brief frontmatter model and worktree/index planning for ``/sdd-brief`` (FEAT-698).
 
@@ -63,10 +63,6 @@ Fields:
 Re-exported from [`parrot.sdd.config.SddConfig`](API-Reference-parrot.sdd.config).
 
 ## Attribute `SourceType`
-
-## Alias `WORKTREE_ROOT`
-
-Re-exported from [`parrot.sdd.scripts.sdd_meta.WORKTREE_ROOT`](API-Reference-parrot.sdd.scripts.sdd_meta).
 
 ## Alias `WorktreePlan`
 
@@ -182,6 +178,10 @@ Plan the worktree for an already-validated brief.
 | `config` | `SddConfig \| None` | `None` |  |
 
 Returns: `WorktreePlan`
+
+## Alias `worktree_root_setting`
+
+Re-exported from [`parrot.sdd.config.worktree_root_setting`](API-Reference-parrot.sdd.config).
 
 ## Function `write_brief_index`
 

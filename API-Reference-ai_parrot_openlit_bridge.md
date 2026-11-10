@@ -1,6 +1,6 @@
 # ai_parrot_openlit_bridge
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-openlit-bridge/src/ai_parrot_openlit_bridge/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-openlit-bridge/src/ai_parrot_openlit_bridge/__init__.py)
 
 ai_parrot_openlit_bridge — minimal OpenLIT OTLP endpoint helper.
 

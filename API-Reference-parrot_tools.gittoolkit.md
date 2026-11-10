@@ -1,6 +1,6 @@
 # parrot_tools.gittoolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/gittoolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/gittoolkit.py)
 
 Git/GitHub toolkit inspired by :mod:`parrot.tools.jiratoolkit`.
 
@@ -409,6 +409,62 @@ Submit a pull-request review (approve, request-changes or comment).
 | `repository` | `Optional[str]` | `None` |  |
 
 Returns: `Dict[str, Any]`
+
+### Method `GitToolkit.list_pull_request_files`
+
+List changed files, including patch when supplied by GitHub.
+
+`list_pull_request_files(pr_number: int, repository: Optional[str] = None, max_items: int = 300) -> List[Dict[str, Any]]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `pr_number` | `int` |  |  |
+| `repository` | `Optional[str]` | `None` |  |
+| `max_items` | `int` | `300` |  |
+
+Returns: `List[Dict[str, Any]]`
+
+### Method `GitToolkit.list_pull_request_comments`
+
+List issue-style comments with author identity and Bot/User type.
+
+`list_pull_request_comments(pr_number: int, repository: Optional[str] = None, max_items: int = 300) -> List[Dict[str, Any]]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `pr_number` | `int` |  |  |
+| `repository` | `Optional[str]` | `None` |  |
+| `max_items` | `int` | `300` |  |
+
+Returns: `List[Dict[str, Any]]`
+
+### Method `GitToolkit.list_pull_request_reviews`
+
+List PR review summaries with state and commit identity.
+
+`list_pull_request_reviews(pr_number: int, repository: Optional[str] = None, max_items: int = 300) -> List[Dict[str, Any]]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `pr_number` | `int` |  |  |
+| `repository` | `Optional[str]` | `None` |  |
+| `max_items` | `int` | `300` |  |
+
+Returns: `List[Dict[str, Any]]`
+
+### Method `GitToolkit.list_pull_request_review_comments`
+
+List inline comments, locations and reply relationships.
+
+`list_pull_request_review_comments(pr_number: int, repository: Optional[str] = None, max_items: int = 300) -> List[Dict[str, Any]]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `pr_number` | `int` |  |  |
+| `repository` | `Optional[str]` | `None` |  |
+| `max_items` | `int` | `300` |  |
+
+Returns: `List[Dict[str, Any]]`
 
 ### Method `GitToolkit.get_pr_checks`
 

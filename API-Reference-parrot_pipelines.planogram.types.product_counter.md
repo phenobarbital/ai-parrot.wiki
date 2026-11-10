@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.types.product_counter
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/types/product_counter.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/types/product_counter.py)
 
 ProductCounter — product-on-counter displays on the shared cycle (FEAT-612).
 

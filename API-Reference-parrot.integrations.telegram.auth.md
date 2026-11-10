@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.auth
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/telegram/auth.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/telegram/auth.py)
 
 Telegram user authentication — strategies and session management.
 
@@ -27,9 +27,9 @@ Attributes:
 
 ### Method `AbstractAuthStrategy.build_login_keyboard`
 
-Return the keyboard markup with the login button/WebApp.
+Return the login markup for the configured WebApp or browser mode.
 
-`build_login_keyboard(config: Any, state: str, *, next_auth_url: Optional[str] = None, next_auth_required: bool = False) -> ReplyKeyboardMarkup`
+`build_login_keyboard(config: Any, state: str, *, next_auth_url: Optional[str] = None, next_auth_required: bool = False) -> Union[ReplyKeyboardMarkup, InlineKeyboardMarkup]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -38,7 +38,7 @@ Return the keyboard markup with the login button/WebApp.
 | `next_auth_url` | `Optional[str]` | `None` | Optional URL of a secondary authentication step (e.g., Jira OAuth2 authorization URL). Strategies that do not support the post-auth chain may ignore this kwarg. |
 | `next_auth_required` | `bool` | `False` | If True, secondary auth is mandatory. Strategies that do not support the post-auth chain may ignore. |
 
-Returns: `ReplyKeyboardMarkup` — aiogram ReplyKeyboardMarkup with the login button.
+Returns: `Union[ReplyKeyboardMarkup, InlineKeyboardMarkup]` — A ReplyKeyboardMarkup WebApp button or InlineKeyboardMarkup URL button.
 
 ### Method `AbstractAuthStrategy.handle_callback`
 
@@ -86,9 +86,9 @@ verification is performed; Navigator is the trusted issuer.
 
 ### Method `AzureAuthStrategy.build_login_keyboard`
 
-Build the Azure SSO WebApp keyboard.
+Build the Azure SSO keyboard for WebApp or browser mode.
 
-`build_login_keyboard(config: Any, state: str, *, next_auth_url: Optional[str] = None, next_auth_required: bool = False) -> ReplyKeyboardMarkup`
+`build_login_keyboard(config: Any, state: str, *, next_auth_url: Optional[str] = None, next_auth_required: bool = False) -> Union[ReplyKeyboardMarkup, InlineKeyboardMarkup]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -97,7 +97,7 @@ Build the Azure SSO WebApp keyboard.
 | `next_auth_url` | `Optional[str]` | `None` | Optional URL of a secondary authentication step. When set, the value is embedded in the WebApp URL so that ``azure_login.html`` can redirect to it after the JWT is captured (FEAT-109 post-auth chain). |
 | `next_auth_required` | `bool` | `False` | If True, the secondary auth redirect is mandatory. Passed through to ``azure_login.html``. |
 
-Returns: `ReplyKeyboardMarkup` — ReplyKeyboardMarkup with a WebApp button pointing to ``azure_login.html?azure_auth_url=...``.
+Returns: `Union[ReplyKeyboardMarkup, InlineKeyboardMarkup]` — ReplyKeyboardMarkup WebApp button or InlineKeyboardMarkup URL button pointing to ``azure_login.html?azure_auth_url=...``.
 
 Raises:
 
@@ -133,6 +133,10 @@ Validate a Navigator JWT token, enforcing the 4-day session TTL.
 
 Returns: `bool` — True if the token is non-empty and the session (when given) has not exceeded the 4-day TTL.
 
+## Alias `BROWSER_COMPLETE_PATH`
+
+Re-exported from [`parrot.integrations.telegram.browser_login.BROWSER_COMPLETE_PATH`](API-Reference-parrot.integrations.telegram.browser_login).
+
 ## Class `BasicAuthStrategy`
 
 Navigator Basic Auth strategy.
@@ -148,9 +152,9 @@ refactor.
 
 ### Method `BasicAuthStrategy.build_login_keyboard`
 
-Build the Navigator login WebApp keyboard.
+Build the Navigator login keyboard for WebApp or browser mode.
 
-`build_login_keyboard(config: Any, state: str, *, next_auth_url: Optional[str] = None, next_auth_required: bool = False) -> ReplyKeyboardMarkup`
+`build_login_keyboard(config: Any, state: str, *, next_auth_url: Optional[str] = None, next_auth_required: bool = False) -> Union[ReplyKeyboardMarkup, InlineKeyboardMarkup]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -159,7 +163,7 @@ Build the Navigator login WebApp keyboard.
 | `next_auth_url` | `Optional[str]` | `None` | Optional URL of a secondary authentication step (e.g., Jira OAuth2 authorization URL) that the login page should redirect to after BasicAuth succeeds. When set, the login page participates in the FEAT-108 combined auth flow. |
 | `next_auth_required` | `bool` | `False` | If True, secondary auth is mandatory; the login page reports an error on redirect failure instead of silently falling back to BasicAuth-only ``sendData``. |
 
-Returns: `ReplyKeyboardMarkup` — ReplyKeyboardMarkup with a WebApp button pointing to the login page.
+Returns: `Union[ReplyKeyboardMarkup, InlineKeyboardMarkup]` — ReplyKeyboardMarkup with a WebApp button or InlineKeyboardMarkup URL button.
 
 Raises:
 
@@ -223,13 +227,13 @@ Attributes:
 
 ### Method `CompositeAuthStrategy.build_login_keyboard`
 
-Build a WebApp keyboard pointing at ``login_multi.html``.
+Build a login keyboard pointing at ``login_multi.html``.
 
 Collects per-method auth URLs from the member strategies and
 assembles a merged query string so the multi-method login page has
 everything it needs to present each sign-in option.
 
-`build_login_keyboard(config: Any, state: str, *, next_auth_url: Optional[str] = None, next_auth_required: bool = False) -> ReplyKeyboardMarkup`
+`build_login_keyboard(config: Any, state: str, *, next_auth_url: Optional[str] = None, next_auth_required: bool = False) -> Union[ReplyKeyboardMarkup, InlineKeyboardMarkup]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -238,7 +242,7 @@ everything it needs to present each sign-in option.
 | `next_auth_url` | `Optional[str]` | `None` | Optional post-auth chain URL; forwarded to all members that ``supports_post_auth_chain``. |
 | `next_auth_required` | `bool` | `False` | Whether secondary auth is mandatory. |
 
-Returns: `ReplyKeyboardMarkup` — ReplyKeyboardMarkup with a single WebApp button.
+Returns: `Union[ReplyKeyboardMarkup, InlineKeyboardMarkup]` — ReplyKeyboardMarkup with a WebApp button or InlineKeyboardMarkup URL button.
 
 ### Method `CompositeAuthStrategy.handle_callback`
 
@@ -311,9 +315,9 @@ The redirect flow is identical to AzureAuthStrategy:
 
 ### Method `GoogleAuthStrategy.build_login_keyboard`
 
-Build the Google SSO WebApp keyboard.
+Build the Google SSO keyboard for WebApp or browser mode.
 
-`build_login_keyboard(config: Any, state: str, *, next_auth_url: Optional[str] = None, next_auth_required: bool = False) -> ReplyKeyboardMarkup`
+`build_login_keyboard(config: Any, state: str, *, next_auth_url: Optional[str] = None, next_auth_required: bool = False) -> Union[ReplyKeyboardMarkup, InlineKeyboardMarkup]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -322,7 +326,7 @@ Build the Google SSO WebApp keyboard.
 | `next_auth_url` | `Optional[str]` | `None` | Optional URL of a secondary authentication step. |
 | `next_auth_required` | `bool` | `False` | If True, the secondary auth redirect is mandatory. |
 
-Returns: `ReplyKeyboardMarkup` — ReplyKeyboardMarkup with a WebApp button pointing to the login page with ``google_auth_url=...``.
+Returns: `Union[ReplyKeyboardMarkup, InlineKeyboardMarkup]` — ReplyKeyboardMarkup WebApp button or InlineKeyboardMarkup URL button pointing to the login page with ``google_auth_url=...``.
 
 Raises:
 
@@ -441,13 +445,13 @@ Returns: `str` — Full authorization URL with PKCE code_challenge.
 
 ### Method `OAuth2AuthStrategy.build_login_keyboard`
 
-Build the OAuth2 authorization keyboard.
+Build the OAuth2 authorization keyboard for WebApp or browser mode.
 
 Generates PKCE challenge, stores the state, and returns a
-``ReplyKeyboardMarkup`` with a WebApp button pointing to the
-provider's authorization URL.
+ReplyKeyboardMarkup with a WebApp button or InlineKeyboardMarkup URL
+button pointing to the provider's authorization URL.
 
-`build_login_keyboard(config: Any, state: str, *, next_auth_url: Optional[str] = None, next_auth_required: bool = False) -> ReplyKeyboardMarkup`
+`build_login_keyboard(config: Any, state: str, *, next_auth_url: Optional[str] = None, next_auth_required: bool = False) -> Union[ReplyKeyboardMarkup, InlineKeyboardMarkup]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -456,7 +460,7 @@ provider's authorization URL.
 | `next_auth_url` | `Optional[str]` | `None` | Accepted for interface uniformity; ignored by this strategy (supports_post_auth_chain is False). |
 | `next_auth_required` | `bool` | `False` | Accepted for interface uniformity; ignored. |
 
-Returns: `ReplyKeyboardMarkup` — aiogram ReplyKeyboardMarkup.
+Returns: `Union[ReplyKeyboardMarkup, InlineKeyboardMarkup]` — A ReplyKeyboardMarkup WebApp button or InlineKeyboardMarkup URL button.
 
 ### Method `OAuth2AuthStrategy.handle_callback`
 

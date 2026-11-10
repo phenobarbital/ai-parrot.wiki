@@ -1,6 +1,6 @@
 # parrot.bots.studio.tools.catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/studio/tools/catalog.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/bots/studio/tools/catalog.py)
 
 Shared skills catalog tool (TASK-2515) and its database-mode path.
 

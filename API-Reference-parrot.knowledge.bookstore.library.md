@@ -1,6 +1,6 @@
 # parrot.knowledge.bookstore.library
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/bookstore/library.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/bookstore/library.py)
 
 The Bookstore manager — catalogs + PageIndex trees per scope.
 
@@ -38,12 +38,32 @@ Personal indexed library over one or more library locations.
 | `locations` | `list[LibraryLocation]` |  | Ordered locations (project scope first) from :func:`~parrot.knowledge.bookstore.config.resolve_locations`. |
 | `adapter` | `Optional[Any]` | `None` | Optional heavy :class:`~parrot.knowledge.pageindex.llm_adapter.PageIndexLLMAdapter`. When ``None`` the library runs in degraded (no-LLM) mode: BM25-only search and deterministic carding. |
 | `lightweight_model` | `Optional[str]` | `None` | Optional cheap model id for PageIndex helper calls. Ignored (with a warning) when ``adapter`` is ``None``. |
+| `reindex_lock_timeout_s` | `float` | `5.0` |  |
 
 Attributes:
 
 | Attribute | Type | Description |
 | --- | --- | --- |
 | `has_llm` | `bool` | Whether a real LLM adapter is configured. |
+
+### Method `Bookstore.doctor`
+
+Report recovery, structural drift and missing judgements; optionally repair or relate.
+
+A structural comparison only covers the derived table of contents.  It
+cannot prove that a crashed publication did not replace text with
+different content having an identical table of contents.
+
+`doctor(scope: Optional[str] = None, *, repair: bool = False, relate: bool = False, use_llm: bool = True) -> dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `scope` | `Optional[str]` | `None` |  |
+| `repair` | `bool` | `False` |  |
+| `relate` | `bool` | `False` |  |
+| `use_llm` | `bool` | `True` |  |
+
+Returns: `dict[str, Any]`
 
 ### Method `Bookstore.list_books`
 
@@ -136,6 +156,101 @@ missing.
 | --- | --- | --- | --- |
 | `book_id` | `str` |  |  |
 | `node_id` | `str` |  |  |
+
+Returns: `dict[str, Any]`
+
+### Method `Bookstore.agentic_retrieve`
+
+Return per-book PageIndex evidence with generation-safe book citation labels.
+
+`agentic_retrieve(book_id: str, query: str, top_k: int = 5, draft_answer: bool = True, budget_chars: Optional[int] = None, max_reads: Optional[int] = None, timeout_s: Optional[float] = None) -> dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `book_id` | `str` |  | Stable identifier of the indexed book to research. |
+| `query` | `str` |  | Research question for the bounded PageIndex reading loop. |
+| `top_k` | `int` | `5` | Number of first-stage candidates to consider. |
+| `draft_answer` | `bool` | `True` | Whether PageIndex should ask the model for a final answer. |
+| `budget_chars` | `Optional[int]` | `None` | Optional read-character budget forwarded to PageIndex. |
+| `max_reads` | `Optional[int]` | `None` | Optional read-operation budget forwarded to PageIndex. |
+| `timeout_s` | `Optional[float]` | `None` | Optional total request timeout forwarded to PageIndex. |
+
+Returns: `dict[str, Any]`
+
+Raises:
+
+- `BookstoreError` — If the book lacks indexed segments or no compatible LLM is configured.
+- `ValueError` — If PageIndex rejects a numeric argument.
+
+### Method `Bookstore.decorate_citations`
+
+Copy and enrich citations, using ownership only from the matching snapshot.
+
+Public so other packages (the multi-store origin) decorate citations identically.
+
+A current tree is safe to consult only when it is the same generation captured by
+the PageIndex retrieval.  It may otherwise describe a re-indexed document whose
+node ownership no longer applies to the already validated citation.
+
+`decorate_citations(card: BookCard, scope: str, bundle: dict[str, Any]) -> dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `card` | `BookCard` |  |  |
+| `scope` | `str` |  |  |
+| `bundle` | `dict[str, Any]` |  |  |
+
+Returns: `dict[str, Any]`
+
+### Method `Bookstore.read_pages`
+
+Read a page range of a book (``"5-7,12"``) with citable segment addresses.
+
+`read_pages(book_id: str, pages: str, max_chars: int = 12000, cursor: Optional[str] = None) -> dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `book_id` | `str` |  |  |
+| `pages` | `str` |  |  |
+| `max_chars` | `int` | `12000` |  |
+| `cursor` | `Optional[str]` | `None` |  |
+
+Returns: `dict[str, Any]`
+
+### Method `Bookstore.read_segments`
+
+Read paragraphs of a book by position or a section's own text (``node_id``).
+
+`read_segments(book_id: str, start: Optional[int] = None, end: Optional[int] = None, node_id: Optional[str] = None, max_chars: int = 12000, cursor: Optional[str] = None, *, expected_revision: Optional[str] = None) -> dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `book_id` | `str` |  | Stable identifier of the book to read. |
+| `start` | `Optional[int]` | `None` | Optional first segment sequence number. |
+| `end` | `Optional[int]` | `None` | Optional exclusive final segment sequence number. |
+| `node_id` | `Optional[str]` | `None` | Optional section node to read instead of a sequence range. |
+| `max_chars` | `int` | `12000` | Maximum text budget for the read. |
+| `cursor` | `Optional[str]` | `None` | Optional continuation cursor from a previous read. |
+| `expected_revision` | `Optional[str]` | `None` | Optional revision that the returned snapshot must match. |
+
+Returns: `dict[str, Any]`
+
+Raises:
+
+- `RevisionMismatchError` — The returned snapshot or cursor names another revision.
+- `BookstoreError` — The underlying read cannot be completed.
+
+### Method `Bookstore.outline`
+
+Compact outline of a book or one of its sections.
+
+`outline(book_id: str, node_id: Optional[str] = None, max_depth: int = 3) -> dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `book_id` | `str` |  |  |
+| `node_id` | `Optional[str]` | `None` |  |
+| `max_depth` | `int` | `3` |  |
 
 Returns: `dict[str, Any]`
 
@@ -345,6 +460,20 @@ report nothing rather than a book that no longer exists.
 
 Returns: `bool`
 
+### Method `Bookstore.optimize_book`
+
+Optimize a book's PageIndex tree and refresh its structural card fields.
+
+`optimize_book(book_id: str, *, apply: bool = False, llm_passes: Optional[bool] = None) -> dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `book_id` | `str` |  | Catalog id of the book whose tree should be optimized. |
+| `apply` | `bool` | `False` | Whether to publish the optimized tree. Defaults to a dry run. |
+| `llm_passes` | `Optional[bool]` | `None` | Whether to run model-backed optimizer passes. When omitted, follows whether this bookstore has an LLM adapter configured. |
+
+Returns: `dict[str, Any]` — The optimizer report.
+
 ### Method `Bookstore.refresh_card`
 
 Re-run carding on an existing tree (e.g. after enabling an LLM).
@@ -401,6 +530,10 @@ Re-exported from [`parrot.knowledge.bookstore.config.LibraryLocation`](API-Refer
 
 Re-exported from [`parrot.knowledge.pageindex.content_store.NodeContentStore`](API-Reference-parrot.knowledge.pageindex.content_store).
 
+## Alias `PDFStructureError`
+
+Re-exported from [`parrot.knowledge.pageindex.layout.PDFStructureError`](API-Reference-parrot.knowledge.pageindex.layout).
+
 ## Alias `PageIndexToolkit`
 
 Re-exported from [`parrot.knowledge.pageindex.toolkit.PageIndexToolkit`](API-Reference-parrot.knowledge.pageindex.toolkit).
@@ -416,6 +549,14 @@ Re-exported from [`parrot.knowledge.pageindex.toolkit.REPLACED_MARKER`](API-Refe
 ## Alias `RelateSummary`
 
 Re-exported from [`parrot.knowledge.bookstore.models.RelateSummary`](API-Reference-parrot.knowledge.bookstore.models).
+
+## Alias `RevisionMismatchError`
+
+Re-exported from [`parrot.knowledge.pageindex.segments.RevisionMismatchError`](API-Reference-parrot.knowledge.pageindex.segments).
+
+## Alias `TreeLockTimeout`
+
+Re-exported from [`parrot.knowledge.pageindex.locks.TreeLockTimeout`](API-Reference-parrot.knowledge.pageindex.locks).
 
 ## Alias `candidate_pairs`
 
@@ -515,6 +656,10 @@ Re-exported from [`parrot.knowledge.bookstore.carding.sample_sections`](API-Refe
 ## Alias `slugify`
 
 Re-exported from [`parrot.knowledge.bookstore.carding.slugify`](API-Reference-parrot.knowledge.bookstore.carding).
+
+## Alias `tree_lock`
+
+Re-exported from [`parrot.knowledge.pageindex.locks.tree_lock`](API-Reference-parrot.knowledge.pageindex.locks).
 
 ## Alias `unique_slug`
 

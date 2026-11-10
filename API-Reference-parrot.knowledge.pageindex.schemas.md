@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.schemas
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/schemas.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/pageindex/schemas.py)
 
 Pydantic models for PageIndex structured LLM outputs.
 
@@ -53,6 +53,16 @@ Fields:
 | `prefix_summary` | `Optional[str]` | `None` |  |
 | `text` | `Optional[str]` | `None` |  |
 | `line_num` | `Optional[int]` | `None` |  |
+| `doc_id` | `Optional[str]` | `None` |  |
+| `revision` | `Optional[str]` | `None` |  |
+| `span` | `Optional[list[int]]` | `None` |  |
+| `owned` | `Optional[list[list[int]]]` | `None` |  |
+| `structure_source` | `Optional[str]` | `None` |  |
+| `key_items` | `Optional[list[dict]]` | `None` |  |
+| `locked` | `Optional[bool]` | `None` |  |
+| `locked_reason` | `Optional[str]` | `None` |  |
+| `aliases` | `Optional[list[str]]` | `None` |  |
+| `optimizer` | `Optional[dict]` | `None` |  |
 | `nodes` | `Optional[list[PageIndexNode]]` | `None` |  |
 
 ## Class `PageIndexTree`

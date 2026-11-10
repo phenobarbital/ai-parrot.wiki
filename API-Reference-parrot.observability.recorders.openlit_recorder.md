@@ -1,6 +1,6 @@
 # parrot.observability.recorders.openlit_recorder
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/observability/recorders/openlit_recorder.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/observability/recorders/openlit_recorder.py)
 
 OpenLitUsageRecorder — pushes UsageRecords as GenAI SemConv OTel spans.
 

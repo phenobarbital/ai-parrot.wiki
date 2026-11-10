@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/toolkit.py)
 
 `parrot mcp-local sdd-coder` — MCP surface of the sdd_coder kernel (FEAT-549, spec §3 M5).
 
@@ -240,6 +240,8 @@ Supply task_id, attempt_uid, backend, actual model, fix_commits (full
 SHAs of all fix(...) TASK-N review fixes commits, [] when none), and
 review_evidence. Exclude engine lint commits. The engine attaches actual
 feedback exposure so before/after rates include clean deliveries too.
+The result's review_ref is the EvidenceRef to pass as
+TaskCompletionEvidence.review_evidence to `parrot sdd task finalize`.
 
 `coder_record_review(feature: str, worktree: str, review: Union[Dict[str, Any], BaseModel], execution_id: str) -> CoderResult`
 

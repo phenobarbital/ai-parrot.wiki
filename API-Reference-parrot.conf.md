@@ -1,6 +1,6 @@
 # parrot.conf
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/conf.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/conf.py)
 
 ## Attribute `ACCEPTANCE_CRITERION_ALLOWLIST`
 
@@ -89,6 +89,12 @@ Type: `int`
 ## Attribute `CONNECTIONS_LINK_BASE_URL`
 
 ## Attribute `CREW_AI_KEY`
+
+## Attribute `CREW_DEFINITION_MIGRATION`
+
+## Attribute `CREW_DEFINITION_PG_DSN`
+
+## Attribute `CREW_DEFINITION_STORAGE`
 
 ## Attribute `CREW_RESULT_STORAGE`
 
@@ -440,9 +446,17 @@ Type: `str | None`
 
 Type: `int | None`
 
+## Attribute `GITHUB_REVIEW_COMMAND_MAX_RUNTIME`
+
+Type: `int`
+
 ## Attribute `GITHUB_REVIEW_ENABLE_SDD_SPEC_FALLBACK`
 
 Type: `bool`
+
+## Attribute `GITHUB_REVIEW_FULL_MAX_TOOL_CALLS`
+
+Type: `int`
 
 ## Attribute `GITHUB_REVIEW_GOOGLE_API_KEY`
 

@@ -1,6 +1,6 @@
 # parrot.auth.oauth2.remote_client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/oauth2/remote_client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/auth/oauth2/remote_client.py)
 
 aiohttp client for /api/v1/connections* (FEAT-774 M4). CLI-side only; never imports server code.
 

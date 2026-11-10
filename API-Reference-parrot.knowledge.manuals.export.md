@@ -1,6 +1,6 @@
 # parrot.knowledge.manuals.export
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/manuals/export.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/manuals/export.py)
 
 Offline export bundle for one manual revision (FEAT-601 M14, Q9).
 

@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.finalize_task
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/scripts/finalize_task.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/sdd/scripts/finalize_task.py)
 
 Finalize a verified task deterministically without committing or pushing.
 
@@ -50,6 +50,10 @@ Malformed input: bad SHA shape, missing evidence, unresolvable task file.
 ## Class `OperationError`
 
 close_task.sh failed, or a postcondition did not hold afterward.
+
+## Alias `ReviewArtifact`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.ReviewArtifact`](API-Reference-parrot.flows.dev_loop.sdd_coder.optimization_models).
 
 ## Alias `TaskCompletionEvidence`
 

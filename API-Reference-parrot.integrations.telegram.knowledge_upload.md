@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.knowledge_upload
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/telegram/knowledge_upload.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/telegram/knowledge_upload.py)
 
 Telegram commands for chat-driven knowledge upload (FEAT-647).
 

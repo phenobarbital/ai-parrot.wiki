@@ -1,6 +1,6 @@
 # parrot.observability.config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/observability/config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/observability/config.py)
 
 ObservabilityConfig — single global configuration for parrot.observability.
 

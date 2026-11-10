@@ -1,8 +1,34 @@
 # parrot.security.prompt_injection
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/security/prompt_injection.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/security/prompt_injection.py)
 
 Prompt Injection Detection and Protection.
+
+## Class `InjectionScoringEngine`
+
+Public contract of a resolved ML prompt-injection scorer.
+
+``score`` returns an injection probability in ``[0, 1]``. Implementations are thread-safe
+and must be called off the event loop (``asyncio.to_thread``).
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `engine_name` | `str` |  |
+| `model_id` | `str` |  |
+
+### Method `InjectionScoringEngine.score`
+
+Return the injection probability for ``text``.
+
+`score(text: str) -> float`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `text` | `str` |  |  |
+
+Returns: `float`
 
 ## Class `PromptInjectionDetector`
 
@@ -142,6 +168,24 @@ Type: `Dict[ThreatLevel, int]`
 ## Class `ThreatLevel`
 
 Severity levels for detected threats.
+
+## Function `get_injection_scoring_engine`
+
+Return the process-wide ML engine the PromptInjectionGuardrail uses, or ``None`` (regex only).
+
+The resolution chain lives in ``parrot.bots.guardrails.builtin.prompt_injection``, which owns the
+pytector/onnxruntime import boundary; it is imported lazily here so ``parrot.security`` never
+imports ``parrot.bots`` at module import time. Import and resolution run with stdout redirected
+to stderr: pytector prints a "Loading Hugging Face model …" banner on first use, and a caller
+serving a stdio JSON-RPC channel (``parrot mcp-local``) must never see it on stdout. Never raises.
+
+`get_injection_scoring_engine(force_reresolve: bool = False) -> Optional[InjectionScoringEngine]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `force_reresolve` | `bool` | `False` |  |
+
+Returns: `Optional[InjectionScoringEngine]`
 
 ## Attribute `logger`
 

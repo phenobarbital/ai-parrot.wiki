@@ -1,6 +1,6 @@
 # parrot.clients.zai.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-client-zai/src/parrot/clients/zai/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-client-zai/src/parrot/clients/zai/client.py)
 
 ## Alias `AIMessage`
 

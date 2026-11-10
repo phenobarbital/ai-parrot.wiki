@@ -1,6 +1,6 @@
 # parrot.bots.github_reviewer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/github_reviewer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/bots/github_reviewer.py)
 
 GitHub Code Reviewer agent.
 
@@ -90,6 +90,7 @@ Attributes:
 | `git_toolkit` | `Optional[GitToolkit]` |  |
 | `jira_toolkit` | `Optional[JiraToolkit]` |  |
 | `management_chat_is_fallback` | `bool` | ``True`` when the management reports ride on the public channel.  That is, when no ``GITHUB_MANAGEMENT_TELEGRAM_CHAT_ID`` was configured and :attr:`management_chat_id` resolved to :attr:`public_channel_id` instead. A management chat explicitly pointed at that same chat is *configured*, not a fallback — the resolved value is identical in both cases, which is why :attr:`configured_management_chat_id` is kept. |
+| `allowed_repositories` | `Optional[Sequence[str]]` |  |
 
 ### Method `GitHubReviewer.setup_webhook_route`
 
@@ -277,6 +278,37 @@ evidence mandatory); a pipeline still running defers the verdict.
 | `**kwargs` | `Any` | `{}` |  |
 
 Returns: `str` — A Markdown summary of the verdict, which the channel wrapper delivers to whoever asked. Failures come back as a one-line notice, never as an exception.
+
+### Method `GitHubReviewer.pr_review`
+
+Fetch a PR, run the full review, and return the chat reply.
+
+`pr_review(target: str = '', jira_key: Optional[str] = None, auto_draft: bool = False, dry_run: bool = False, **kwargs: Any) -> str`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `target` | `str` | `''` |  |
+| `jira_key` | `Optional[str]` | `None` |  |
+| `auto_draft` | `bool` | `False` |  |
+| `dry_run` | `bool` | `False` |  |
+| `**kwargs` | `Any` | `{}` |  |
+
+Returns: `str`
+
+### Method `GitHubReviewer.full_review_pull_request`
+
+Review with isolated reads, then perform only explicitly guarded GitHub writes.
+
+`full_review_pull_request(payload: Dict[str, Any], *, jira_key: Optional[str] = None, auto_draft: bool = False, dry_run: bool = False) -> Dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `payload` | `Dict[str, Any]` |  |  |
+| `jira_key` | `Optional[str]` | `None` |  |
+| `auto_draft` | `bool` | `False` |  |
+| `dry_run` | `bool` | `False` |  |
+
+Returns: `Dict[str, Any]`
 
 ### Method `GitHubReviewer.report_stale_pull_requests`
 

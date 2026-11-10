@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.sources.table
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/table.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/table.py)
 
 TableSource — schema-prefetch DataSource for database tables.
 

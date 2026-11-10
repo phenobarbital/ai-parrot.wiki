@@ -1,6 +1,6 @@
 # parrot.rerankers.factory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/rerankers/factory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/rerankers/factory.py)
 
 Factory for creating AbstractReranker instances from a config dict.
 

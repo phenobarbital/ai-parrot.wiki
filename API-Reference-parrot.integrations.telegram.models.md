@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/telegram/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/telegram/models.py)
 
 Data models for Telegram bot configuration.
 
@@ -53,6 +53,8 @@ Configuration for a single agent exposed via Telegram.
 | `force_authentication` | `bool` | `False` |  |
 | `auth_method` | `str` | `'basic'` |  |
 | `auth_methods` | `List[str]` | `list()` |  |
+| `auth_open_mode` | `str` | `'webview'` |  |
+| `public_base_url` | `Optional[str]` | `None` |  |
 | `oauth2_provider` | `str` | `'google'` |  |
 | `oauth2_client_id` | `Optional[str]` | `None` |  |
 | `oauth2_client_secret` | `Optional[str]` | `None` |  |
@@ -103,6 +105,8 @@ Fields:
 | `force_authentication` | `bool` | `False` |  |
 | `auth_method` | `str` | `'basic'` |  |
 | `auth_methods` | `List[str]` | `field(default_factory=list)` |  |
+| `auth_open_mode` | `str` | `'webview'` |  |
+| `public_base_url` | `Optional[str]` | `None` |  |
 | `oauth2_provider` | `str` | `'google'` |  |
 | `oauth2_client_id` | `Optional[str]` | `None` |  |
 | `oauth2_client_secret` | `Optional[str]` | `None` |  |

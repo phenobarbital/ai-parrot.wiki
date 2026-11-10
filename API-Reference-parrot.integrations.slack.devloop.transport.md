@@ -1,6 +1,6 @@
 # parrot.integrations.slack.devloop.transport
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/slack/devloop/transport.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/slack/devloop/transport.py)
 
 SlackDevLoopTransport — the only Slack-facing implementation of DevLoopTransport (FEAT-555 M11).
 

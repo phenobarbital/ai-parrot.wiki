@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.planner
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/planner.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/planner.py)
 
 Group selected targets into one pytest invocation per distribution (FEAT-563 M1).
 
@@ -23,6 +23,10 @@ Type: `str`
 ## Attribute `PER_DIST_EXTRA_ARGS`
 
 Type: `tuple[str, ...]`
+
+## Alias `RunnerAdapter`
+
+Re-exported from [`parrot.flows.dev_loop.test_scope.runners.base.RunnerAdapter`](API-Reference-parrot.flows.dev_loop.test_scope.runners.base).
 
 ## Alias `RunnerRegistry`
 

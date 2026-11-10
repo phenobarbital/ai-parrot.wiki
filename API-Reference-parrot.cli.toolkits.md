@@ -1,6 +1,6 @@
 # parrot.cli.toolkits
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/cli/toolkits.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/cli/toolkits.py)
 
 `parrot toolkits` — install and manage local MCP toolkit servers (FEAT-570).
 

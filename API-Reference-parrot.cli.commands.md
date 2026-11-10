@@ -1,6 +1,6 @@
 # parrot.cli.commands
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/cli/commands.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/cli/commands.py)
 
 Slash command dispatcher and built-in commands for the AI-Parrot agent REPL.
 

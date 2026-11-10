@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.standup.pipeline
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/standup/pipeline.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/standup/pipeline.py)
 
 Shared deterministic brief orchestration for CLI and MCP.
 

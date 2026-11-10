@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.inbox.projection
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/inbox/projection.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/inbox/projection.py)
 
 Write-only deterministic OKF projection of inbox document pages.
 

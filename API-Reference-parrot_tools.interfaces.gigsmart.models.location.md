@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.gigsmart.models.location
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/interfaces/gigsmart/models/location.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/interfaces/gigsmart/models/location.py)
 
 Pydantic v2 models for GigSmart locations API surface.
 

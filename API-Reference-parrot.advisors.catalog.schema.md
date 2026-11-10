@@ -1,6 +1,6 @@
 # parrot.advisors.catalog.schema
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-advisors/src/parrot/advisors/catalog/schema.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-advisors/src/parrot/advisors/catalog/schema.py)
 
 SQL Schema for Product Catalog with PgVector.
 

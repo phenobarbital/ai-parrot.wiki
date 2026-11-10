@@ -1,12 +1,16 @@
 # parrot.sdd.scripts.worktree_status
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/scripts/worktree_status.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/sdd/scripts/worktree_status.py)
 
 Discover SDD worktrees and report their task state and health.
 
 Read-only: never writes files or runs mutating git commands.
 CLI: ``python -m scripts.sdd.worktree_status [--json]``
 Library: ``from scripts.sdd.worktree_status import discover_worktree_reports``
+
+## Alias `LEGACY_WORKTREE_ROOT`
+
+Re-exported from [`parrot.sdd.config.LEGACY_WORKTREE_ROOT`](API-Reference-parrot.sdd.config).
 
 ## Class `ReconciledFeature`
 
@@ -40,10 +44,6 @@ Fields:
 | `status` | `Literal['pending', 'in-progress', 'done', 'done-with-issues']` |  |  |
 | `source` | `Literal['dev', 'worktree']` | `'dev'` |  |
 
-## Alias `WORKTREE_ROOT`
-
-Re-exported from [`parrot.sdd.scripts.sdd_meta.WORKTREE_ROOT`](API-Reference-parrot.sdd.scripts.sdd_meta).
-
 ## Class `WorktreeHealth`
 
 Health signals for a single worktree.
@@ -68,7 +68,7 @@ Fields:
 | --- | --- | --- | --- |
 | `feature_slug` | `str` |  |  |
 | `feature_id` | `str \| None` | `None` |  |
-| `flow_type` | `Literal['feature', 'hotfix', 'non-sdd']` |  |  |
+| `flow_type` | `Literal['feature', 'hotfix', 'non-sdd', 'legacy']` |  |  |
 | `worktree_path` | `str` |  |  |
 | `branch` | `str` |  |  |
 | `base_branch` | `str` | `'dev'` |  |
@@ -94,7 +94,7 @@ Fields:
 Main entry point: discover all SDD worktrees and their task state.
 
 1. Parse ``git worktree list --porcelain``.
-2. Also scan WORKTREE_ROOT for orphan directories (not in porcelain).
+2. Also scan the resolved worktree root for orphan directories (not in porcelain).
 3. For each SDD branch, parse slug/id, read worktree index, check health.
 4. Compute ready_for_done.
 
@@ -155,3 +155,7 @@ current branch) are appended so the task board can surface them too.
 | `reports` | `list[WorktreeReport]` |  | Worktree reports from :func:`discover_worktree_reports`. |
 
 Returns: `list[ReconciledFeature]` — class:`ReconciledFeature` per dev index, plus one per worktree-only feature, in index-filename order.
+
+## Alias `worktree_root`
+
+Re-exported from [`parrot.sdd.config.worktree_root`](API-Reference-parrot.sdd.config).

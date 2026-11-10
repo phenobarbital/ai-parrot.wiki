@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.models.google_coding
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/models/google_coding.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/models/google_coding.py)
 
 Google Antigravity (agy) dispatch profile for the dev-loop flow.
 
@@ -21,8 +21,8 @@ Fields:
 | `subagent` | `Literal['sdd-worker', 'sdd-secondopinion', 'sdd-research', 'sdd-qa', 'sdd-planner', 'sdd-feedback', 'sdd-coder']` | `'sdd-worker'` |  |
 | `model` | `str` | `'auto'` |  |
 | `agent` | `Optional[str]` | `None` |  |
-| `effort` | `Optional[Literal['low', 'medium', 'high']]` | `None` |  |
-| `mode` | `Literal['accept-edits', 'plan']` | `'accept-edits'` |  |
+| `effort` | `Optional[Literal['low', 'medium', 'high', 'xhigh', 'max']]` | `None` |  |
+| `mode` | `Literal['accept-edits', 'auto', 'plan']` | `'accept-edits'` |  |
 | `dangerously_skip_permissions` | `bool` | `True` |  |
 | `sandbox` | `bool` | `True` |  |
 | `timeout_seconds` | `int` | `1800` |  |

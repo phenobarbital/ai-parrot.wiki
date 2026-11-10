@@ -65,6 +65,44 @@ Codex loads project MCP settings for trusted repositories and discovers skills
 under `.agents/skills`. See the official [MCP configuration](https://developers.openai.com/codex/mcp)
 and [skill discovery](https://developers.openai.com/codex/skills) documentation.
 
+## Agentic retrieval and citations
+
+The `bookstore_agentic_retrieve` tool provides per-book cited retrieval through the PageIndex agentic loop. It returns a validated evidence bundle with book identity, exact-range citations, and the same `stopped` values as PageIndex (no `stale` value). Use it when you need evidence you can quote and check:
+
+```text
+Using bookstore, answer with citations from amor-y-pedagogia-unamuno-miguel: what does Avito want to achieve with his son's education?
+```
+
+If an answer cites a revision that changed under you, see recovery below. For programmatic access, see [Bookstore Agentic Retrieval](Knowledge-Bookstore-Agentic-Retrieval).
+
+## Recovery and drift repair
+
+Run `bookstore doctor` to report drift, orphans, and unjudged books:
+
+```bash
+bookstore doctor
+```
+
+Repair cards with drift (TOC mismatch):
+
+```bash
+bookstore doctor --repair
+```
+
+Build missing judgements without LLM (deterministic):
+
+```bash
+bookstore doctor --relate --no-llm
+```
+
+For full recovery: repair + relate:
+
+```bash
+bookstore doctor --repair --relate --llm google:gemini-3.5-flash-lite
+```
+
+The report includes `reserved` entries (scope/name/action/reason), `books` entries (scope/book_id/status/repaired), `unjudged_book_ids`, `errors`, and optional `relate_summary`. Statuses are `ok`, `drift`, `orphan_card`, `busy`, or `error`. See [Bookstore Agentic Retrieval](Knowledge-Bookstore-Agentic-Retrieval) for details.
+
 ## Library and model selection
 
 The library is selected from `PARROT_LIBRARY_DIR` or the target Git root's
@@ -83,6 +121,10 @@ custom MCP settings to persist.
 
 Without an LLM, in-book and cross-book search require `bm25s`. Catalog search,
 cards, inventory, tables of contents, and section reads work without it.
+
+PDFs can be added without an LLM: their structure comes from the PDF's bookmarks or printed headings
+(one node per page when neither is reliable), with no summaries or book description. Scanned PDFs
+without a text layer are rejected. See [PageIndex Layout Structure Builder](Knowledge-PageIndex-Layout-Structure-Builder).
 
 ## Book relations and communities
 

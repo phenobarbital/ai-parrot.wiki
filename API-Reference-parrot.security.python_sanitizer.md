@@ -1,6 +1,6 @@
 # parrot.security.python_sanitizer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/security/python_sanitizer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/security/python_sanitizer.py)
 
 Allowlist-first AST gate for Python code executed in the REPL sandbox.
 

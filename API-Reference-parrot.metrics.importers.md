@@ -1,6 +1,6 @@
 # parrot.metrics.importers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/metrics/importers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/metrics/importers.py)
 
 Flex ``kpi-table.md`` → recipe-sourced ``MetricDefinition`` importer (FEAT-756 M2).
 

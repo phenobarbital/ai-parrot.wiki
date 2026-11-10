@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.llm_adapter
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/llm_adapter.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/pageindex/llm_adapter.py)
 
 LLM adapter for PageIndex — wraps any AbstractClient for LLM-agnostic calls.
 
@@ -94,16 +94,8 @@ Returns: `Any`
 
 Re-exported from [`parrot.models.outputs.StructuredOutputConfig`](API-Reference-parrot.models.outputs).
 
-## Function `extract_json`
+## Alias `extract_json`
 
-Extract JSON from LLM text that may contain ```json fences.
-
-`extract_json(content: str) -> Any`
-
-| Parameter | Type | Default | Description |
-| --- | --- | --- | --- |
-| `content` | `str` |  |  |
-
-Returns: `Any`
+Re-exported from [`parrot.knowledge.pageindex.utils.extract_json`](API-Reference-parrot.knowledge.pageindex.utils).
 
 ## Attribute `logger`

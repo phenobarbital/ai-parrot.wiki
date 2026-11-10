@@ -1,6 +1,6 @@
 # parrot.server.ui
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/server/ui/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/server/ui/__init__.py)
 
 Embedded Admin UI subpackage.
 

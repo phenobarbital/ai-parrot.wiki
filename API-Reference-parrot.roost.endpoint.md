@@ -1,6 +1,6 @@
 # parrot.roost.endpoint
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/roost/endpoint.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/roost/endpoint.py)
 
 RoostEndpoint — one per agent instance (FEAT-747 M11).
 
@@ -118,6 +118,7 @@ Attributes:
 
 | Attribute | Type | Description |
 | --- | --- | --- |
+| `turns_in_flight` | `int` | Number of agent turns currently running off the carrier consumer. |
 | `metrics` | `dict[str, int]` | Return a snapshot of endpoint message and work counters. |
 
 ### Method `RoostEndpoint.address`
@@ -136,7 +137,10 @@ Subscribe this endpoint's address (and capabilities) on every carrier.
 
 ### Method `RoostEndpoint.stop`
 
-Unsubscribe and fail outstanding request waiters as cancelled.
+Cancel in-flight agent turns, unsubscribe, and fail outstanding request waiters as cancelled.
+
+Turns are cancelled and awaited before the carriers are released: a turn that is inside
+``query()`` closes its conversation as ``CANCELLED`` over a carrier that is still live.
 
 `stop() -> None`
 
@@ -222,7 +226,7 @@ Raises:
 
 Execute a Query conversation without an agreement phase.
 
-`query(question: Any, *, receiver: AgentAddress, timeout: Optional[float] = None, expected_schema: Optional[dict] = None, hops: int = 0, trace_id: str | None = None) -> Any`
+`query(question: Any, *, receiver: AgentAddress, timeout: Optional[float] = None, expected_schema: Optional[dict] = None, hops: int = 0, trace_id: str | None = None, conversation_id: Optional[str] = None) -> Any`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -232,13 +236,17 @@ Execute a Query conversation without an agreement phase.
 | `expected_schema` | `Optional[dict]` | `None` | Optional JSON Schema the answer must satisfy (``FailureCode.SCHEMA`` otherwise). |
 | `hops` | `int` | `0` | Chain depth of the caller seeding the hop budget. |
 | `trace_id` | `str \| None` | `None` | Exact application trace identifier to retain in LocalEnvelope audit entries. |
+| `conversation_id` | `Optional[str]` | `None` | Identifier to open the conversation under, so the caller can correlate the outcome (success or failure) with audit entries. A fresh one is minted when omitted. |
 
 Returns: `Any`
 
 Raises:
 
 - `GrantDenied` — *receiver* is outside the caller's grant.
-- `ValueError` — *trace_id* is empty, non-string, whitespace, or contains control/format characters.
+- `ValueError` — *trace_id* or *conversation_id* is empty, non-string, whitespace, or contains
+control/format characters.
+- `ConversationExistsError` — *conversation_id* already names a conversation on this endpoint's
+engine; nothing is sent and that conversation is left untouched.
 
 ### Method `RoostEndpoint.cfp`
 

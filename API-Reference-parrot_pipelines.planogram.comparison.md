@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.comparison
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/comparison/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/comparison/__init__.py)
 
 Comparison stage of the planogram cycle: slots definition, registration, scoring, projection.
 

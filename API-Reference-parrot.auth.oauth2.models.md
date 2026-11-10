@@ -1,6 +1,6 @@
 # parrot.auth.oauth2.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/oauth2/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/auth/oauth2/models.py)
 
 Pydantic wire models for the OAuth2 integration layer.
 
@@ -86,16 +86,6 @@ Fields:
 | --- | --- | --- | --- |
 | `provider` | `str` |  | Provider that was disconnected. |
 | `disconnected` | `bool` | `True` | Always ``True`` on success. |
-
-## Class `EnableResponse`
-
-Response for the confirm-enable endpoint.
-
-Fields:
-
-| Field | Type | Default | Description |
-| --- | --- | --- | --- |
-| `integration` | `IntegrationDescriptor` |  | Integration descriptor returned by the compatibility endpoint. |
 
 ## Class `IntegrationDescriptor`
 

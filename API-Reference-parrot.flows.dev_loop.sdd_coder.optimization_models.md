@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.optimization_models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/optimization_models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/optimization_models.py)
 
 Versioned evidence, checkpoint, compaction and background contracts.
 
@@ -58,6 +58,17 @@ Attributes:
 | `elapsed_ms` | `int` |  |
 | `next_poll_after_ms` | `int` |  |
 
+## Class `CoderReviewReceipt`
+
+Ledger identity and optional durable artifact for a recorded review.
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `feedback_id` | `str` |  |
+| `review_ref` | `EvidenceRef \| None` |  |
+
 ## Class `CompactionReceipt`
 
 Actual outcome, including unsupported or still-unsettled requests.
@@ -94,6 +105,28 @@ Attributes:
 ## Class `OptimizationModel`
 
 Reject extra keys; never manufacture unknown measurements.
+
+## Class `ReviewArtifact`
+
+Durable semantic review recorded for one coder delivery.
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `schema_version` | `Literal[1]` |  |
+| `kind` | `Literal['task_review']` |  |
+| `feature_slug` | `str` |  |
+| `task_id` | `str` |  |
+| `execution_id` | `str` |  |
+| `source` | `Literal['coder_review', 'manual']` |  |
+| `summary` | `str` |  |
+| `fix_commits` | `list[str]` |  |
+| `head_sha` | `str` |  |
+| `recorded_at` | `datetime` |  |
+| `attempt_uid` | `str \| None` |  |
+| `backend` | `str \| None` |  |
+| `model` | `str \| None` |  |
 
 ## Class `ReviewCheckpoint`
 

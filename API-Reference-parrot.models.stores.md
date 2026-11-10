@@ -1,6 +1,6 @@
 # parrot.models.stores
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/models/stores.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/models/stores.py)
 
 Store-identifier and store data models.
 
@@ -99,7 +99,7 @@ Kinds of multi-search origins (FEAT-379).
 Distinct from :class:`StoreType`, which stays DB-store-only.
 ``SearchOriginKind`` classifies the retrieval *plane* a
 ``SearchOrigin`` adapter wraps (vector-store, PageIndex, GraphIndex,
-or the ParrotWiki/LLM-Wiki store).
+the ParrotWiki/LLM-Wiki store, or the Bookstore personal library).
 
 ## Class `SearchResult`
 

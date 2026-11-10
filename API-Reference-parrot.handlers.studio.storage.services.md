@@ -1,6 +1,6 @@
 # parrot.handlers.studio.storage.services
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/storage/services/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/handlers/studio/storage/services/__init__.py)
 
 Agent Studio services (spec §2.5). Lazy exports: each service lives in its own submodule.
 

@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.worker_notification
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/scripts/worker_notification.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/sdd/scripts/worker_notification.py)
 
 Best-effort feature completion receipts and host desktop delivery (stdlib only).
 

@@ -1,6 +1,6 @@
 # parrot_tools.browsing.templating
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/browsing/templating.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/browsing/templating.py)
 
 Parameter templating and safety bounds for catalogued action steps.
 

@@ -1,10 +1,10 @@
 # parrot.knowledge.bookstore.mcp_server
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/bookstore/mcp_server.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/bookstore/mcp_server.py)
 
 Bookstore MCP server entry point (``bookstore mcp``).
 
-Wires the ten read-only ``bookstore_*`` tools into a core
+Wires the fourteen read-only ``bookstore_*`` tools into a core
 :class:`~parrot.mcp.local_server.StdioMCPServer` so Claude Code (and any
 MCP client) can research the personal indexed library with first-class
 tools — same pattern and stdout-purity discipline as
@@ -13,9 +13,10 @@ tools — same pattern and stdout-purity discipline as
 Degradation matrix:
 
 - LLM configured (``PARROT_BOOKSTORE_LLM``): full surface — hybrid
-  in-book search and scoped cross-book tree-walks.
+  in-book search, validated agentic retrieval and scoped cross-book tree-walks.
 - No LLM, ``bm25s`` installed: ``search_book``/``search`` run BM25-only.
-- No LLM, no ``bm25s``: those two tools error explanatorily, while
+- No LLM: ``agentic_retrieve`` remains discoverable and errors explanatorily.
+- No LLM, no ``bm25s``: ``search_book``/``search`` also error explanatorily, while
   ``catalog_search`` / ``list_books`` / ``get_card`` / ``get_toc`` /
   ``read_section`` / ``related_books`` / ``communities`` /
   ``get_community`` (the core funnel plus the FEAT-533 graph tools,

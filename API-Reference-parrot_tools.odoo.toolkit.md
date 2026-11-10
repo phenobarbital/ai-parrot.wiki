@@ -1,6 +1,6 @@
 # parrot_tools.odoo.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/odoo/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/odoo/toolkit.py)
 
 OdooToolkit — exposes Odoo ERP operations as agent tools.
 

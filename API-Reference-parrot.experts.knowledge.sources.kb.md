@@ -1,6 +1,6 @@
 # parrot.experts.knowledge.sources.kb
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/experts/knowledge/sources/kb.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/experts/knowledge/sources/kb.py)
 
 Legacy knowledge-base list as a retrieval handle — the U5 fold-in (FEAT-778 M5).
 

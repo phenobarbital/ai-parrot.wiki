@@ -1,6 +1,6 @@
 # parrot_tools.security.cve.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/security/cve/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/security/cve/models.py)
 
 CVE records, search results and download receipts (FEAT-778 M12).
 

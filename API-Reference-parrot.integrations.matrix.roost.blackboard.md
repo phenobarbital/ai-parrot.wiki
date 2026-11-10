@@ -1,6 +1,6 @@
 # parrot.integrations.matrix.roost.blackboard
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/matrix/roost/blackboard.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/matrix/roost/blackboard.py)
 
 Room-state blackboard over ``m.parrot.blackboard`` state events (FEAT-747 M12).
 

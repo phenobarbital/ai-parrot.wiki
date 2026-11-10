@@ -1,6 +1,6 @@
 # parrot.handlers.studio.skills_catalog._helpers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/skills_catalog/_helpers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/handlers/studio/skills_catalog/_helpers.py)
 
 Module-level helpers of the shared skills catalog: shared-index registry, markdown validation, reconcile.
 

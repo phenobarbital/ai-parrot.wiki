@@ -1,6 +1,6 @@
 # parrot.tools.scope
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/scope.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/tools/scope.py)
 
 Tool scope contract (FEAT-622 M3a): what a tool may read from ``studio_scope``.
 

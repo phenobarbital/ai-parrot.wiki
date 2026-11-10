@@ -1,6 +1,6 @@
 # parrot.stores.parents
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/stores/parents/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/stores/parents/__init__.py)
 
 Parent document searcher package for FEAT-128 — Parent-Child Retrieval.
 

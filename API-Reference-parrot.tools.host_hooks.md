@@ -1,6 +1,6 @@
 # parrot.tools.host_hooks
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/host_hooks.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/tools/host_hooks.py)
 
 Hooks a HOST (e.g. the Agent Studio service) registers to police the tools of the agents it builds.
 

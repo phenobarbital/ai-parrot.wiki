@@ -1,6 +1,6 @@
 # parrot.tools.compression.codecs
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/compression/codecs/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/tools/compression/codecs/__init__.py)
 
 Codec implementations for the tool-result compression pipeline.
 

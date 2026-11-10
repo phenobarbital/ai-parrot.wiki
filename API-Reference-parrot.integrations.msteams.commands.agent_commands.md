@@ -1,6 +1,6 @@
 # parrot.integrations.msteams.commands.agent_commands
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msteams/commands/agent_commands.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/msteams/commands/agent_commands.py)
 
 Core agent commands for MS Teams (FEAT-XXX).
 
@@ -134,3 +134,7 @@ Re-exported from [`parrot.integrations.msteams.commands.MSTeamsCommandRouter`](A
 ## Alias `parse_kwargs`
 
 Re-exported from [`parrot.integrations.utils.parse_kwargs`](API-Reference-parrot.integrations.utils).
+
+## Alias `queued_spec_of`
+
+Re-exported from [`parrot.integrations.core.queued.queued_spec_of`](API-Reference-parrot.integrations.core.queued).

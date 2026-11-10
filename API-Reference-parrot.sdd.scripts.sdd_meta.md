@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.sdd_meta
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/scripts/sdd_meta.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/sdd/scripts/sdd_meta.py)
 
 Re-export of :mod:`parrot.knowledge.wiki.ledger.sdd_meta` for in-package SDD helpers (FEAT-633).
 
@@ -26,10 +26,6 @@ Re-exported from [`parrot.knowledge.wiki.ledger.sdd_meta.KNOWN_PROJECTS`](API-Re
 ## Alias `PROJECT_ALIASES`
 
 Re-exported from [`parrot.knowledge.wiki.ledger.sdd_meta.PROJECT_ALIASES`](API-Reference-parrot.knowledge.wiki.ledger.sdd_meta).
-
-## Alias `WORKTREE_ROOT`
-
-Re-exported from [`parrot.knowledge.wiki.ledger.sdd_meta.WORKTREE_ROOT`](API-Reference-parrot.knowledge.wiki.ledger.sdd_meta).
 
 ## Alias `WORK_KIND_FLOW`
 

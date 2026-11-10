@@ -1,6 +1,6 @@
 # parrot.outputs.formats.table_types
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/outputs/formats/table_types.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/outputs/formats/table_types.py)
 
 FEAT-218: Deterministic dtype→vocabulary map + canonical value serialization.
 

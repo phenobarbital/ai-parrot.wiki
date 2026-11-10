@@ -1,6 +1,6 @@
 # parrot.handlers.studio.me
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/me.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/handlers/studio/me.py)
 
 ``GET {prefix}/me`` — what the caller may do in Agent Studio (FEAT-605 M5).
 

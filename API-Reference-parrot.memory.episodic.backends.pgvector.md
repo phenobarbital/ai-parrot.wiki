@@ -1,6 +1,6 @@
 # parrot.memory.episodic.backends.pgvector
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/memory/episodic/backends/pgvector.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/memory/episodic/backends/pgvector.py)
 
 PgVector backend for episodic memory storage.
 

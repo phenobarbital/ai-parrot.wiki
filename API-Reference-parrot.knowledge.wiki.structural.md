@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.structural
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/structural/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/structural/__init__.py)
 
 Structural plane services and tools (FEAT-498) — read-only symbol queries.
 

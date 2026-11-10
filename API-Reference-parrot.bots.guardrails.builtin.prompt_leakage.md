@@ -1,6 +1,6 @@
 # parrot.bots.guardrails.builtin.prompt_leakage
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/guardrails/builtin/prompt_leakage.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/bots/guardrails/builtin/prompt_leakage.py)
 
 PromptLeakageGuardrail — system-prompt extraction attempts (INPUT) and disclosures (OUTPUT). FEAT-761.
 

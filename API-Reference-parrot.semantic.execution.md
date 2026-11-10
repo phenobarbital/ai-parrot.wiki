@@ -1,6 +1,6 @@
 # parrot.semantic.execution
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-semantic/src/parrot/semantic/execution.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-semantic/src/parrot/semantic/execution.py)
 
 Named-connection credential resolution and governed-SQL execution (spec §3 Module 9).
 

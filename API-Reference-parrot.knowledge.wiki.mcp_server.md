@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.mcp_server
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/mcp_server.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/mcp_server.py)
 
 WikiToolkit MCP server entry point (FEAT-403 Module 6).
 

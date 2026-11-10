@@ -1,6 +1,6 @@
 # parrot.interfaces.jira.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/jira/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/interfaces/jira/client.py)
 
 `JiraInterface` — shared auth resolution + read surface (FEAT-454, M1).
 

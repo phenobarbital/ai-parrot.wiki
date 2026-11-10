@@ -1,6 +1,6 @@
 # parrot.handlers.render_jobs
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/render_jobs.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/handlers/render_jobs.py)
 
 Redis-backed job store for async infographic renders (FEAT-327, Module 4).
 

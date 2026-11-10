@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.wrapper
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/telegram/wrapper.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/telegram/wrapper.py)
 
 Telegram Agent Wrapper.
 
@@ -34,6 +34,18 @@ Re-exported from [`parrot.integrations.telegram.auth.BasicAuthStrategy`](API-Ref
 ## Alias `BotMentionedFilter`
 
 Re-exported from [`parrot.integrations.telegram.filters.BotMentionedFilter`](API-Reference-parrot.integrations.telegram.filters).
+
+## Alias `BrowserLoginEntry`
+
+Re-exported from [`parrot.integrations.telegram.browser_login.BrowserLoginEntry`](API-Reference-parrot.integrations.telegram.browser_login).
+
+## Alias `BrowserVerificationError`
+
+Re-exported from [`parrot.integrations.telegram.browser_login.BrowserVerificationError`](API-Reference-parrot.integrations.telegram.browser_login).
+
+## Alias `BrowserVerifierUnavailableError`
+
+Re-exported from [`parrot.integrations.telegram.browser_login.BrowserVerifierUnavailableError`](API-Reference-parrot.integrations.telegram.browser_login).
 
 ## Alias `CallbackContext`
 
@@ -79,6 +91,10 @@ Re-exported from [`parrot.integrations.telegram.operator_commands.OperatorComman
 
 Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
+## Alias `PAGE_AUTH_METHODS`
+
+Re-exported from [`parrot.integrations.telegram.browser_login.PAGE_AUTH_METHODS`](API-Reference-parrot.integrations.telegram.browser_login).
+
 ## Alias `ParsedResponse`
 
 Re-exported from [`parrot.integrations.parser.ParsedResponse`](API-Reference-parrot.integrations.parser).
@@ -106,6 +122,10 @@ Re-exported from [`parrot.integrations.telegram.suggestion_buttons.SUGGESTION_PR
 ## Alias `SuggestionButtonStore`
 
 Re-exported from [`parrot.integrations.telegram.suggestion_buttons.SuggestionButtonStore`](API-Reference-parrot.integrations.telegram.suggestion_buttons).
+
+## Alias `TELEGRAM_WRAPPERS_APP_KEY`
+
+Re-exported from [`parrot.integrations.telegram.browser_login.TELEGRAM_WRAPPERS_APP_KEY`](API-Reference-parrot.integrations.telegram.browser_login).
 
 ## Alias `TelegramAgentConfig`
 
@@ -293,11 +313,7 @@ Handle /logout — clear authentication state.
 
 ### Method `TelegramAgentWrapper.handle_web_app_data`
 
-Handle data returned from the login WebApp.
-
-Delegates to the configured auth strategy to process the primary
-callback. Configured secondary providers are started only after that
-callback has produced a validated pending candidate.
+Webview adapter that delegates primary authentication to the shared core.
 
 `handle_web_app_data(message: Message) -> None`
 
@@ -357,6 +373,26 @@ The bot must be an admin of the channel.
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `message` | `Message` |  |  |
+
+### Method `TelegramAgentWrapper.send_parsed_to_chat`
+
+Deliver text and all attachments to a captured chat/topic/reply target.
+
+Used when no aiogram ``Message`` is available (e.g. a background job
+finishing after the command message was handled or deleted). Text is
+sent in <=4096-character chunks with the same Markdown -> plain-text
+fallback as ``_send_long_message``; every chunk, retry and attachment
+carries the same forum topic and ``ReplyParameters``.
+
+`send_parsed_to_chat(chat_id: int, parsed: ParsedResponse, *, message_thread_id: Optional[int] = None, reply_to_message_id: Optional[int] = None, prefix: str = '') -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `chat_id` | `int` |  | Target chat. |
+| `parsed` | `ParsedResponse` |  | Parsed agent response. |
+| `message_thread_id` | `Optional[int]` | `None` | Forum topic id, if the command came from a topic. |
+| `reply_to_message_id` | `Optional[int]` | `None` | Original command message id to reply to. |
+| `prefix` | `str` | `''` | Optional leading text. |
 
 ### Method `TelegramAgentWrapper.handle_photo`
 
@@ -442,11 +478,27 @@ Re-exported from [`parrot.integrations.media_download.allowed_media_hosts`](API-
 
 Re-exported from [`parrot.integrations.telegram.suggestion_buttons.build_suggestion_keyboard`](API-Reference-parrot.integrations.telegram.suggestion_buttons).
 
+## Alias `ensure_navigator_browser_verifiers`
+
+Re-exported from [`parrot.integrations.telegram.browser_verifiers.ensure_navigator_browser_verifiers`](API-Reference-parrot.integrations.telegram.browser_verifiers).
+
 ## Alias `extract_query_from_mention`
 
 Re-exported from [`parrot.integrations.telegram.utils.extract_query_from_mention`](API-Reference-parrot.integrations.telegram.utils).
 
+## Alias `get_browser_identity_verifier`
+
+Re-exported from [`parrot.integrations.telegram.browser_login.get_browser_identity_verifier`](API-Reference-parrot.integrations.telegram.browser_login).
+
+## Alias `get_or_create_browser_login_registry`
+
+Re-exported from [`parrot.integrations.telegram.browser_login.get_or_create_browser_login_registry`](API-Reference-parrot.integrations.telegram.browser_login).
+
 ## Attribute `logger`
+
+## Alias `new_browser_state`
+
+Re-exported from [`parrot.integrations.telegram.browser_login.new_browser_state`](API-Reference-parrot.integrations.telegram.browser_login).
 
 ## Alias `parse_response`
 

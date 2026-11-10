@@ -1,12 +1,16 @@
 # parrot.integrations.matrix.crew.crew_wrapper
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/crew_wrapper.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/crew_wrapper.py)
 
 Per-agent message handler for the Matrix multi-agent crew.
 
 Each ``MatrixCrewAgentWrapper`` handles messages directed at a specific agent:
 typing indicators, BotManager resolution, response sending (with optional
 streaming / chunking), and coordinator status notifications.
+
+## Alias `Dispatch`
+
+Re-exported from [`parrot.roost.gating.Dispatch`](API-Reference-parrot.roost.gating).
 
 ## Alias `MatrixAppService`
 
@@ -74,6 +78,26 @@ timeout is reported as a ``success=False`` result.
 | `task` | `TaskEventContent` |  | The inbound task content. |
 | `room_id` | `str` |  | The (tunnel) room to reply in. |
 
+### Method `MatrixCrewAgentWrapper.handle_roost_wake`
+
+Serve an inbound Roost ``query`` addressed to this agent (FEAT-827).
+
+A ``parrot.roost.endpoint.WakeCallback``: pass it as ``wake=`` when building this agent's
+``RoostEndpoint``. It is the Roost counterpart of :meth:`handle_task` — it seeds the swarm
+request context with the inbound chain depth, so the agent's own ``ask_agent`` calls continue
+the chain instead of restarting it at depth 0 and an A→B→A loop is cut by the hop limit.
+
+Never raises: a failed or timed-out turn is answered with a typed ``failure``.
+
+`handle_roost_wake(msg: 'RoostMessage', dispatch: 'Dispatch') -> Optional['RoostMessage']`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `msg` | `'RoostMessage'` |  | The inbound Roost message. |
+| `dispatch` | `'Dispatch'` |  | The gating decision that led to this wake (unused; part of the callback contract). |
+
+Returns: `Optional['RoostMessage']` — An ``inform`` reply carrying the agent's answer text and the tokens it spent, a ``failure`` reply (``TIMEOUT`` / ``INTERNAL``), or ``None`` when the message is not an addressed ``query`` (nothing is run and no reply is sent).
+
 ## Alias `MatrixCrewRegistry`
 
 Re-exported from [`parrot.integrations.matrix.crew.registry.MatrixCrewRegistry`](API-Reference-parrot.integrations.matrix.crew.registry).
@@ -85,6 +109,10 @@ Re-exported from [`parrot.integrations.matrix.events.ParrotEventType`](API-Refer
 ## Alias `ResultEventContent`
 
 Re-exported from [`parrot.integrations.matrix.events.ResultEventContent`](API-Reference-parrot.integrations.matrix.events).
+
+## Alias `RoostMessage`
+
+Re-exported from [`parrot.roost.messages.RoostMessage`](API-Reference-parrot.roost.messages).
 
 ## Alias `TaskEventContent`
 

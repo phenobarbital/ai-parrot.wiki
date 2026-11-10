@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.pdf_to_markdown
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/pdf_to_markdown.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/pageindex/pdf_to_markdown.py)
 
 PDF → per-page markdown extraction for PageIndex.
 
@@ -54,7 +54,7 @@ Returns: `dict[str, str]`
 
 Extract per-physical-page markdown from a PDF.
 
-`extract_markdown_per_page(pdf_path: str | Path, *, images_dir: str | Path | None = None, image_format: str = 'png', dpi: int = 150, image_size_limit: float = 0.05) -> list[tuple[int, str]]`
+`extract_markdown_per_page(pdf_path: str | Path, *, images_dir: str | Path | None = None, image_format: str = 'png', dpi: int = 150, image_size_limit: float = 0.05, hdr_info: Any = None) -> list[tuple[int, str]]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -63,6 +63,7 @@ Extract per-physical-page markdown from a PDF.
 | `image_format` | `str` | `'png'` | Image file format forwarded to ``pymupdf4llm`` when ``images_dir`` is set. Ignored otherwise. |
 | `dpi` | `int` | `150` | Render resolution forwarded to ``pymupdf4llm`` when ``images_dir`` is set. Ignored otherwise. |
 | `image_size_limit` | `float` | `0.05` | Minimum image-to-page area ratio forwarded to ``pymupdf4llm`` when ``images_dir`` is set. Ignored otherwise. |
+| `hdr_info` | `Any` | `None` | Header detector forwarded to ``pymupdf4llm.to_markdown`` as ``hdr_info`` (an object with ``get_header_id(span, page=None)``, e.g. ``LayoutHeaders``). Forwarded only when not ``None``; with ``None`` the call is byte-identical to the pre-existing behaviour. |
 
 Returns: `list[tuple[int, str]]` — ``[(physical_page_1based, markdown_text), ...]`` covering every physical page in the document. Empty pages are emitted as ``(page_num, "")`` so the returned list is dense and the index space matches :func:`get_page_tokens`.
 

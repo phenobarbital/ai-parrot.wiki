@@ -1,6 +1,6 @@
 # parrot.auth.oauth2_routes
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/oauth2_routes.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/auth/oauth2_routes.py)
 
 Generic OAuth 2.0 callback routes for AI-Parrot.
 

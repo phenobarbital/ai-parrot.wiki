@@ -1,6 +1,6 @@
 # parrot.mcp.toolkit_config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/mcp/toolkit_config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/mcp/toolkit_config.py)
 
 Configuration models and loader for local MCP toolkit servers.
 

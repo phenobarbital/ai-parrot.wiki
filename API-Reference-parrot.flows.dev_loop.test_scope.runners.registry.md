@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.runners.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/runners/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/runners/registry.py)
 
 Runner registry: built-ins merged with `.parrot/test_runners.toml` (FEAT-709 M1). Stdlib only.
 
@@ -118,13 +118,18 @@ Re-exported from [`parrot.flows.dev_loop.test_scope.policy.TIERS`](API-Reference
 
 Load TOML settings and extensions, failing closed for every invalid input.
 
-`load_registry(worktree: Path) -> RunnerRegistry`
+`load_registry(worktree: Path, *, ref: str | None = None) -> RunnerRegistry`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `worktree` | `Path` |  |  |
+| `worktree` | `Path` |  | Checkout the registry belongs to. |
+| `ref` | `str \| None` | `None` | When set, read the TOML committed at this git ref instead of the working tree. Callers in the engine process pass the attempt base, so a file a coder seat wrote is never read or imported. |
 
 Returns: `RunnerRegistry`
+
+Raises:
+
+- `ValueError` — invalid configuration, or an unusable ``ref`` (never a fallback to the working tree).
 
 ## Alias `normalize_launcher_argv`
 

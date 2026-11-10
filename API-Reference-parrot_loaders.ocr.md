@@ -1,6 +1,6 @@
 # parrot_loaders.ocr
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-loaders/src/parrot_loaders/ocr/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-loaders/src/parrot_loaders/ocr/__init__.py)
 
 OCR subpackage for parrot_loaders.
 

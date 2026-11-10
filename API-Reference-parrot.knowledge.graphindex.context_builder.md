@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.context_builder
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/graphindex/context_builder.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/graphindex/context_builder.py)
 
 Task-scoped context construction from a knowledge graph.
 

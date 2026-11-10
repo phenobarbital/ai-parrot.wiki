@@ -1,6 +1,6 @@
 # parrot_tools.multistoresearch.origins.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/multistoresearch/origins/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/multistoresearch/origins/base.py)
 
 ``SearchOrigin`` adapter contract (FEAT-379).
 
@@ -39,6 +39,19 @@ Run a native-ranking search against this origin.
 | `k` | `int` |  | Maximum number of hits to return. |
 
 Returns: `List[OriginHit]` — Normalized hits in the origin's own native rank order.
+
+### Method `SearchOrigin.search_section`
+
+Wrap search hits in a successful section; leave exceptions to the toolkit.
+
+`search_section(query: str, k: int) -> OriginSection`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `query` | `str` |  | The search query text. |
+| `k` | `int` |  | Maximum number of hits to return. |
+
+Returns: `OriginSection` — A successful section containing the normalized search hits.
 
 ### Method `SearchOrigin.fts_search`
 

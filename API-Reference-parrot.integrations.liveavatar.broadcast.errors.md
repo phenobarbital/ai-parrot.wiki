@@ -1,6 +1,6 @@
 # parrot.integrations.liveavatar.broadcast.errors
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/broadcast/errors.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/broadcast/errors.py)
 
 Typed broadcast errors (FEAT-537 — Module 2).
 

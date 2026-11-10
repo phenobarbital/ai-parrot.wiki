@@ -1,6 +1,6 @@
 # parrot.handlers.mediagen
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/mediagen.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/handlers/mediagen.py)
 
 HTTP handler for Google Media Generation (Image and Video) via Google GenAI.
 

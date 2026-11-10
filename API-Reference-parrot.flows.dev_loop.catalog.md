@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/catalog.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/catalog.py)
 
 LLM client + model catalog for the dev-loop demo server (FEAT-378 UI).
 

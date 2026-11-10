@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.pg_schema
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/graphindex/pg_schema.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/graphindex/pg_schema.py)
 
 Postgres schema, migration, and connection-pool base for GraphIndex (FEAT-520).
 

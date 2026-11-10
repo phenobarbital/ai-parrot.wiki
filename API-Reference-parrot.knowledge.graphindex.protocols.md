@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.protocols
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/graphindex/protocols.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/graphindex/protocols.py)
 
 Structural contracts the GraphIndex / wiki graph tree consumes (FEAT-540 M2 + M7).
 

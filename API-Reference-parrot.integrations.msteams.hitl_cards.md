@@ -1,6 +1,6 @@
 # parrot.integrations.msteams.hitl_cards
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msteams/hitl_cards.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/msteams/hitl_cards.py)
 
 Adaptive Card renderer for the Teams HITL channel.
 

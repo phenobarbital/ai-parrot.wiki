@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog.parrot.htmldocument
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/htmldocument.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/htmldocument.py)
 
 A2UI ``HtmlDocument`` catalog component (Module 5, FEAT-527).
 

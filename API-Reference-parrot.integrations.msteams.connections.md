@@ -1,6 +1,6 @@
 # parrot.integrations.msteams.connections
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msteams/connections.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/msteams/connections.py)
 
 Teams connections (FEAT-775): principal source, permission context, notifier and cards.
 

@@ -1,6 +1,6 @@
 # parrot.bots.guardrails.builtin.pbac
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/guardrails/builtin/pbac.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/bots/guardrails/builtin/pbac.py)
 
 PBACToolCallGuardrail — policy-driven tool-call denial (FEAT-406).
 

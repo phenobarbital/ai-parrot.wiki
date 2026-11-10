@@ -1,6 +1,6 @@
 # parrot.bots.studio.tools.agents
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/studio/tools/agents.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/bots/studio/tools/agents.py)
 
 YAML-agent factory tool (absorbs AgentFactory) and its database-mode path.
 

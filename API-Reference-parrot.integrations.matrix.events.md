@@ -1,6 +1,6 @@
 # parrot.integrations.matrix.events
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/matrix/events.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/matrix/events.py)
 
 Custom Matrix event types for AI-Parrot (m.parrot.* namespace).
 
@@ -181,6 +181,7 @@ Fields:
 | `content_ref` | `Optional[str]` | `None` |  |
 | `envelope` | `Dict[str, Any]` |  |  |
 | `failure` | `Optional[Dict[str, Any]]` | `None` |  |
+| `hops` | `int` | `0` |  |
 
 ## Attribute `STATUS_EVENT`
 

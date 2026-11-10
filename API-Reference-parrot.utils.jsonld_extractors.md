@@ -1,6 +1,6 @@
 # parrot.utils.jsonld_extractors
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/utils/jsonld_extractors.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/utils/jsonld_extractors.py)
 
 JSON-LD extractor functions and data model for WebScrapingLoader.
 

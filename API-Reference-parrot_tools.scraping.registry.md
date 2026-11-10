@@ -1,6 +1,6 @@
 # parrot_tools.scraping.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/scraping/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/scraping/registry.py)
 
 PlanRegistry — Async, disk-backed index mapping URLs to saved plan files.
 

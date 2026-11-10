@@ -1,7 +1,7 @@
 # Technical Reference
 
-Release: `2.1.1`
-Commit: `b259403bdb9bb0ee08be56d048854e7e2e088b30`
+Release: `2.1.3`
+Commit: `f8fce7a73a6220b3863faba099da55b07c27b79f`
 [Informative site](https://phenobarbital.github.io/ai-parrot/docs/)
 
 
@@ -41,7 +41,7 @@ Commit: `b259403bdb9bb0ee08be56d048854e7e2e088b30`
 
 ## Bots & Agents
 
-32 page(s)
+33 page(s)
 
 - [Agent Configure Lifecycle](Bots-%26-Agents-Agent-Configure-Lifecycle)
 - [AgentTalk Integration Guide](Bots-%26-Agents-AgentTalk-Integration-Guide)
@@ -55,7 +55,7 @@ Commit: `b259403bdb9bb0ee08be56d048854e7e2e088b30`
 - [Agent Studio — database storage (host guide)](Bots-%26-Agents-Agent-Studio-%E2%80%94-database-storage-%28host-guide%29)
 - [Ephemeral User Agents — Frontend Integration Handoff](Bots-%26-Agents-Ephemeral-User-Agents-%E2%80%94-Frontend-Integration-Handoff)
 - [`parrot agent` — Agent Terminal Workspace](Bots-%26-Agents-%60parrot-agent%60-%E2%80%94-Agent-Terminal-Workspace)
-- [Usage Example](Bots-%26-Agents-Usage-Example)
+- [Crew Handler](Bots-%26-Agents-Crew-Handler)
 - [Database Agent](Bots-%26-Agents-Database-Agent)
 - [Running the CVE Experts](Bots-%26-Agents-Running-the-CVE-Experts)
 - [Domain Experts (FEAT 778)](Bots-%26-Agents-Domain-Experts-%28FEAT-778%29)
@@ -66,6 +66,7 @@ Commit: `b259403bdb9bb0ee08be56d048854e7e2e088b30`
 - [Exposing an AI Parrot Agent as an MCP Server](Bots-%26-Agents-Exposing-an-AI-Parrot-Agent-as-an-MCP-Server)
 - [AgentCrew User Guide](Bots-%26-Agents-AgentCrew-User-Guide)
 - [AgentsFlow User Guide](Bots-%26-Agents-AgentsFlow-User-Guide)
+- [Crew Definition Storage](Bots-%26-Agents-Crew-Definition-Storage)
 - [A2UI Agent Functions Runtime — the v1.0 RPC leg (FEAT 469)](Bots-%26-Agents-A2UI-Agent-Functions-Runtime-%E2%80%94-the-v1.0-RPC-leg-%28FEAT-469%29)
 - [Capabilities of an AI Parrot Analytical Agent (PandasAgent)](Bots-%26-Agents-Capabilities-of-an-AI-Parrot-Analytical-Agent-%28PandasAgent%29)
 - [Agent Security Guardrails (FEAT 761)](Bots-%26-Agents-Agent-Security-Guardrails-%28FEAT-761%29)
@@ -92,8 +93,9 @@ Commit: `b259403bdb9bb0ee08be56d048854e7e2e088b30`
 
 ## Knowledge
 
-11 page(s)
+20 page(s)
 
+- [Bookstore Agentic Retrieval](Knowledge-Bookstore-Agentic-Retrieval)
 - [Bookstore in Codex](Knowledge-Bookstore-in-Codex)
 - [Bookstore Conceptual Relations — the book graph (FEAT 533)](Knowledge-Bookstore-Conceptual-Relations-%E2%80%94-the-book-graph-%28FEAT-533%29)
 - [Contracts catalog performance (FEAT 539, AC14)](Knowledge-Contracts-catalog-performance-%28FEAT-539%2C-AC14%29)
@@ -104,6 +106,14 @@ Commit: `b259403bdb9bb0ee08be56d048854e7e2e088b30`
 - [GraphIndex — Structured Knowledge Graph Indexing](Knowledge-GraphIndex-%E2%80%94-Structured-Knowledge-Graph-Indexing)
 - [Local Knowledge Base](Knowledge-Local-Knowledge-Base)
 - [Procedure Graph — Assembly Manuals (FEAT 601)](Knowledge-Procedure-Graph-%E2%80%94-Assembly-Manuals-%28FEAT-601%29)
+- [Ontology backend programme](Knowledge-Ontology-backend-programme)
+- [Ontology vocabulary store](Knowledge-Ontology-vocabulary-store)
+- [PageIndex Agentic Retrieval and Citations](Knowledge-PageIndex-Agentic-Retrieval-and-Citations)
+- [PageIndex Generation Publication](Knowledge-PageIndex-Generation-Publication)
+- [PageIndex Layout Structure Builder](Knowledge-PageIndex-Layout-Structure-Builder)
+- [PageIndex Local MCP Toolkit](Knowledge-PageIndex-Local-MCP-Toolkit)
+- [PageIndex Segment Store](Knowledge-PageIndex-Segment-Store)
+- [PageIndex Tree Optimizer](Knowledge-PageIndex-Tree-Optimizer)
 - [PageIndex — Tree Based RAG for Document Retrieval](Knowledge-PageIndex-%E2%80%94-Tree-Based-RAG-for-Document-Retrieval)
 
 
@@ -152,7 +162,7 @@ Commit: `b259403bdb9bb0ee08be56d048854e7e2e088b30`
 - [Multi Agent Orchestration: AgentCrew and AgentsFlow](Flows-Multi-Agent-Orchestration-AgentCrew-and-AgentsFlow)
 - [Docker Tool Executor & Execution Policy](Flows-Docker-Tool-Executor-%26-Execution-Policy)
 - [HeartbeatManager — Per Agent Autonomous Heartbeat Loop](Flows-HeartbeatManager-%E2%80%94-Per-Agent-Autonomous-Heartbeat-Loop)
-- [JobManagerMixin Architecture Documentation](Flows-JobManagerMixin-Architecture-Documentation)
+- [JobManager](Flows-JobManager)
 - [Node Types Reference](Flows-Node-Types-Reference)
 - [OrchestratorAgent — Multi Party Conferencing (`confer`)](Flows-OrchestratorAgent-%E2%80%94-Multi-Party-Conferencing-%28%60confer%60%29)
 - [Planogram compliance cycle (perceive → identify → compare)](Flows-Planogram-compliance-cycle-%28perceive-%E2%86%92-identify-%E2%86%92-compare%29)
@@ -234,14 +244,14 @@ Commit: `b259403bdb9bb0ee08be56d048854e7e2e088b30`
 
 ## Integrations
 
-35 page(s)
+37 page(s)
 
 - [WhatsApp + AutonomousOrchestrator Integration](Integrations-WhatsApp-%2B-AutonomousOrchestrator-Integration)
 - [Audio Form Voice Modes — Developer Guide](Integrations-Audio-Form-Voice-Modes-%E2%80%94-Developer-Guide)
 - [Who owns an OAuth2 (3LO) credential](Integrations-Who-owns-an-OAuth2-%283LO%29-credential)
 - [CommCenter — Bulk Notification Sender (FEAT 417)](Integrations-CommCenter-%E2%80%94-Bulk-Notification-Sender-%28FEAT-417%29)
 - [FormDesigner → MS Teams: Adaptive Card renderer and bot submit path (FEAT 551)](Integrations-FormDesigner-%E2%86%92-MS-Teams-Adaptive-Card-renderer-and-bot-submit-path-%28FEAT-551%29)
-- [GitHub Reviewer Agent](Integrations-GitHub-Reviewer-Agent)
+- [GitHub reviewer](Integrations-GitHub-reviewer)
 - [Google OAuth 2.0 — AI Parrot Integration](Integrations-Google-OAuth-2.0-%E2%80%94-AI-Parrot-Integration)
 - [Fireflies Agent Examples](Integrations-Fireflies-Agent-Examples)
 - [HITL Tool Call Confirmation (FEAT 235)](Integrations-HITL-Tool-Call-Confirmation-%28FEAT-235%29)
@@ -260,8 +270,10 @@ Commit: `b259403bdb9bb0ee08be56d048854e7e2e088b30`
 - [Nova Sonic Voice Protocol Reference](Integrations-Nova-Sonic-Voice-Protocol-Reference)
 - [Office 365 OAuth 2.0 (Delegated) — AI Parrot Integration](Integrations-Office-365-OAuth-2.0-%28Delegated%29-%E2%80%94-AI-Parrot-Integration)
 - [PR Review Command — Setup Guide](Integrations-PR-Review-Command-%E2%80%94-Setup-Guide)
+- [Queued chat commands](Integrations-Queued-chat-commands)
 - [Runbook — the `issues` namespace (Jira ticket corpus)](Integrations-Runbook-%E2%80%94-the-%60issues%60-namespace-%28Jira-ticket-corpus%29)
 - [Dev loop kick off from Slack (FEAT 555)](Integrations-Dev-loop-kick-off-from-Slack-%28FEAT-555%29)
+- [Telegram Auth Open Mode (webview | browser)](Integrations-Telegram-Auth-Open-Mode-%28webview-browser%29)
 - [Telegram connections](Integrations-Telegram-connections)
 - [Telegram Bot Integration Guide](Integrations-Telegram-Bot-Integration-Guide)
 - [FEAT 536 — VoiceBot Nova Dual Output + LiveAvatar: Real Live Operational Acceptance](Integrations-FEAT-536-%E2%80%94-VoiceBot-Nova-Dual-Output-%2B-LiveAvatar-Real-Live-Operational-Acceptance)
@@ -368,7 +380,7 @@ Commit: `b259403bdb9bb0ee08be56d048854e7e2e088b30`
 
 ## SDD Tooling
 
-19 page(s)
+20 page(s)
 
 - [Native Claude sandbox for SDD sessions (FEAT 768)](SDD-Tooling-Native-Claude-sandbox-for-SDD-sessions-%28FEAT-768%29)
 - [Complementary (collaborative) research partner (FEAT 482)](SDD-Tooling-Complementary-%28collaborative%29-research-partner-%28FEAT-482%29)
@@ -383,6 +395,7 @@ Commit: `b259403bdb9bb0ee08be56d048854e7e2e088b30`
 - [Spec Driven Development in Google Gemini / Antigravity CLI](SDD-Tooling-Spec-Driven-Development-in-Google-Gemini-Antigravity-CLI)
 - [Guide to using the SDD slash commands](SDD-Tooling-Guide-to-using-the-SDD-slash-commands)
 - [AI Parrot Spec Driven Development (SDD) Platform](SDD-Tooling-AI-Parrot-Spec-Driven-Development-%28SDD%29-Platform)
+- [SDD on Google Antigravity (agy)](SDD-Tooling-SDD-on-Google-Antigravity-%28agy%29)
 - [`/sdd done` closeout hooks](SDD-Tooling-%60-sdd-done%60-closeout-hooks)
 - [Decision Audit (FEAT 784)](SDD-Tooling-Decision-Audit-%28FEAT-784%29)
 - [Ledger outbox (FEAT 758)](SDD-Tooling-Ledger-outbox-%28FEAT-758%29)
@@ -406,12 +419,13 @@ Commit: `b259403bdb9bb0ee08be56d048854e7e2e088b30`
 
 ## Decisions
 
-9 page(s)
+10 page(s)
 
 - [Authentication uses Navigator Auth](Decisions-Authentication-uses-Navigator-Auth)
 - [AbstractClient base changes require a decision](Decisions-AbstractClient-base-changes-require-a-decision)
 - [Clients are memory less](Decisions-Clients-are-memory-less)
 - [Configuration uses NavConfig](Decisions-Configuration-uses-NavConfig)
+- [Graph backends — retire ArangoDB for PostgreSQL + SurrealDB](Decisions-Graph-backends-%E2%80%94-retire-ArangoDB-for-PostgreSQL-%2B-SurrealDB)
 - [Conversation history has one writer](Decisions-Conversation-history-has-one-writer)
 - [HTTP stack uses aiohttp](Decisions-HTTP-stack-uses-aiohttp)
 - [LangChain is not part of the stack](Decisions-LangChain-is-not-part-of-the-stack)
@@ -421,7 +435,7 @@ Commit: `b259403bdb9bb0ee08be56d048854e7e2e088b30`
 
 ## API Reference
 
-3160 page(s)
+3215 page(s)
 
 - [API Reference](API-Reference)
 

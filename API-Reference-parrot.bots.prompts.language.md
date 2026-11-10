@@ -1,6 +1,6 @@
 # parrot.bots.prompts.language
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/prompts/language.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/bots/prompts/language.py)
 
 Bounded language resolution for the bot-level output-language directive (FEAT-638).
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.retrieval.escalation
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/retrieval/escalation.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/retrieval/escalation.py)
 
 `SufficiencyCheck` + the sequential escalation driver (spec §4.4).
 

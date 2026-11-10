@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.publish
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/graphindex/publish.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/graphindex/publish.py)
 
 GraphPublisher — the durable write path for agent graph memory.
 

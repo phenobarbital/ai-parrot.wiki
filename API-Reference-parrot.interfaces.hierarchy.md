@@ -1,6 +1,6 @@
 # parrot.interfaces.hierarchy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/interfaces/hierarchy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/interfaces/hierarchy.py)
 
 Utilities for managing the employee hierarchy stored in ArangoDB.
 

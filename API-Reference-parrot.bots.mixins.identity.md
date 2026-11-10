@@ -1,6 +1,6 @@
 # parrot.bots.mixins.identity
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/mixins/identity.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/bots/mixins/identity.py)
 
 IdentityMixin — file-based identity injection + hot reload (FEAT-321).
 

@@ -1,6 +1,6 @@
 # parrot_tools.business_automation.smoke
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/business_automation/smoke.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/business_automation/smoke.py)
 
 SmokeCheck — scheduled canary mechanism (FEAT-453, Decision D4).
 

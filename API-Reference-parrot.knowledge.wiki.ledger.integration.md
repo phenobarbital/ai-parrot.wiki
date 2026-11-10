@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.ledger.integration
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/integration.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/integration.py)
 
 Canonical integration of sealed ledger batches into origin/dev (FEAT-758 Module 2).
 
@@ -220,3 +220,7 @@ Re-exported from [`parrot.knowledge.wiki.ledger.outbox.read_strict_events`](API-
 ## Alias `shared_log_files`
 
 Re-exported from [`parrot.knowledge.wiki.ledger.shared_log.shared_log_files`](API-Reference-parrot.knowledge.wiki.ledger.shared_log).
+
+## Alias `worktree_root`
+
+Re-exported from [`parrot.sdd.config.worktree_root`](API-Reference-parrot.sdd.config).

@@ -1,6 +1,6 @@
 # parrot.services.identity_principal
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/services/identity_principal.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/services/identity_principal.py)
 
 Resolve channel identities to Navigator principals (FEAT-773 M8).
 

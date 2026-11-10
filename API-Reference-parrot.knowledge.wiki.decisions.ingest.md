@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.decisions.ingest
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/ingest.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/ingest.py)
 
 ADR discovery and idempotent source refresh (FEAT-578 Module 3).
 

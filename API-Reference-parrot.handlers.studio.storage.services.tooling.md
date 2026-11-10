@@ -1,6 +1,6 @@
 # parrot.handlers.studio.storage.services.tooling
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/storage/services/tooling.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/handlers/studio/storage/services/tooling.py)
 
 StudioToolingService (spec §2.5): FEAT-593 validation + secret split, persisted to ai_agent_tooling.
 

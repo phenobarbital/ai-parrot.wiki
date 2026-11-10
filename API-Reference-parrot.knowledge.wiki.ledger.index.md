@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.ledger.index
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/index.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/index.py)
 
 LedgerIndex — materialized query view over ``events.jsonl`` backed by ``LedgerStore``.
 

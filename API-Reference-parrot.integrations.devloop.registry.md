@@ -1,6 +1,6 @@
 # parrot.integrations.devloop.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/devloop/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/devloop/registry.py)
 
 RunRecord registry — memory + Redis mirror (spec §3 Module 7, §7 "Registry keys").
 

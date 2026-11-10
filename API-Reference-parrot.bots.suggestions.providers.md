@@ -1,6 +1,6 @@
 # parrot.bots.suggestions.providers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/suggestions/providers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/bots/suggestions/providers.py)
 
 Built-in deterministic suggestion providers (FEAT-752).
 

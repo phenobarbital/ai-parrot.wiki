@@ -1,6 +1,6 @@
 # parrot_tools.aws.securityhub
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/aws/securityhub.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/aws/securityhub.py)
 
 AWS SecurityHub Toolkit for AI-Parrot.
 

@@ -1,6 +1,6 @@
 # parrot_tools.lsp.snapshot
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/lsp/snapshot.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/lsp/snapshot.py)
 
 Bounded workspace snapshots and position conversion for the LSP pilot (FEAT-580, M1).
 

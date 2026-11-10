@@ -1,6 +1,6 @@
 # parrot.tools.optimizations
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/optimizations/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/tools/optimizations/__init__.py)
 
 Claude Code / Codex tool optimizations (FEAT-543).
 

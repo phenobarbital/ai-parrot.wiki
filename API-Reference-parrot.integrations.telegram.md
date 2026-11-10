@@ -1,6 +1,6 @@
 # parrot.integrations.telegram
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/telegram/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/telegram/__init__.py)
 
 Telegram Integration for AI-Parrot Agents.
 
@@ -27,6 +27,8 @@ Example YAML configuration (env/telegram_bots.yaml):
 ## Submodules
 
 - [`parrot.integrations.telegram.auth`](API-Reference-parrot.integrations.telegram.auth)
+- [`parrot.integrations.telegram.browser_login`](API-Reference-parrot.integrations.telegram.browser_login)
+- [`parrot.integrations.telegram.browser_verifiers`](API-Reference-parrot.integrations.telegram.browser_verifiers)
 - [`parrot.integrations.telegram.callbacks`](API-Reference-parrot.integrations.telegram.callbacks)
 - [`parrot.integrations.telegram.combined_callback`](API-Reference-parrot.integrations.telegram.combined_callback)
 - [`parrot.integrations.telegram.connection_commands`](API-Reference-parrot.integrations.telegram.connection_commands)
@@ -47,6 +49,7 @@ Example YAML configuration (env/telegram_bots.yaml):
 - [`parrot.integrations.telegram.operator_commands`](API-Reference-parrot.integrations.telegram.operator_commands)
 - [`parrot.integrations.telegram.post_auth_connection`](API-Reference-parrot.integrations.telegram.post_auth_connection)
 - [`parrot.integrations.telegram.post_auth_jira`](API-Reference-parrot.integrations.telegram.post_auth_jira)
+- [`parrot.integrations.telegram.queued_commands`](API-Reference-parrot.integrations.telegram.queued_commands)
 - [`parrot.integrations.telegram.suggestion_buttons`](API-Reference-parrot.integrations.telegram.suggestion_buttons)
 - [`parrot.integrations.telegram.utils`](API-Reference-parrot.integrations.telegram.utils)
 - [`parrot.integrations.telegram.wrapper`](API-Reference-parrot.integrations.telegram.wrapper)

@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.embedding_store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/embedding_store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/pageindex/embedding_store.py)
 
 Two-tier content-addressed embedding store for PageIndex trees.
 
@@ -27,6 +27,10 @@ for fast BLAS matmul — rebuilt via ``build_tree_matrix()``, loaded
 An in-memory LRU cache fronts the global tier to avoid repeated disk I/O for
 hot nodes across multiple search calls.
 
+## Alias `JSONTreeStore`
+
+Re-exported from [`parrot.knowledge.pageindex.store.JSONTreeStore`](API-Reference-parrot.knowledge.pageindex.store).
+
 ## Class `NodeEmbeddingStore`
 
 Two-tier content-addressed embedding cache for PageIndex trees.
@@ -42,25 +46,42 @@ and the store as a pure caching / persistence layer.
 | --- | --- | --- | --- |
 | `storage_dir` | `str \| Path` |  | Directory for sidecar ``.npy`` files.  Created on first write if it does not exist. |
 | `model_id` | `str` |  | Embedding model identifier used in the content key. Changing this effectively invalidates all existing entries (new hash, no collision with old). |
-| `dimension` | `int` |  | Embedding vector dimension.  Used to validate loaded vectors but not enforced at write time — mismatches will surface at matmul time. |
+| `dimension` | `int` |  | Embedding vector dimension.  Used to validate loaded vectors and batches before they enter the cache. |
 | `cache_size` | `int` | `512` | Maximum number of content-key → vector entries held in the in-memory LRU cache. |
 
 ### Method `NodeEmbeddingStore.content_key`
 
 Compute the SHA-1 content-addressed cache key.
 
+The digest is unchanged from the three-argument form when ``extra``
+is empty.
+
 The ``"\x00"`` separator prevents collisions between prefix-equal
 strings: ``("ab", "c")`` and ``("a", "bc")`` hash to different values.
 
-`content_key(model_id: str, title: str, summary: str) -> str`
+`content_key(model_id: str, title: str, summary: str, extra: str = '') -> str`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `model_id` | `str` |  | Embedding model identifier. |
 | `title` | `str` |  | Node title text. |
 | `summary` | `str` |  | Node summary text. |
+| `extra` | `str` | `''` | Additional text that participates in the key when present. |
 
 Returns: `str` — 40-character lowercase hex SHA-1 digest.
+
+### Method `NodeEmbeddingStore.prune_tree_matrices`
+
+Remove generation matrix files not represented by ``keep``.
+
+`prune_tree_matrices(tree_name: str, keep: set[int]) -> int`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `tree_name` | `str` |  | Name of the tree whose generated matrix files to prune. |
+| `keep` | `set[int]` |  | Generation identifiers whose files must remain. |
+
+Returns: `int` — Number of matrix and order files removed.
 
 ### Method `NodeEmbeddingStore.get_or_embed`
 
@@ -90,13 +111,14 @@ sent to ``embed_fn`` — unchanged nodes incur zero embed cost.
 The resulting matrix is saved as a contiguous C-order float32
 ``.npy`` file alongside a node_order JSON sidecar.
 
-`build_tree_matrix(tree_name: str, nodes: list[dict], embed_fn: Callable[[list[str]], np.ndarray]) -> tuple[np.ndarray, list[str]]`
+`build_tree_matrix(tree_name: str, nodes: list[dict], embed_fn: Callable[[list[str]], np.ndarray], *, generation_id: int = 0) -> tuple[np.ndarray, list[str]]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `tree_name` | `str` |  | Name of the tree to embed. |
 | `nodes` | `list[dict]` |  | List of node dicts, each with at least ``"node_id"``, ``"title"``, and one of ``"summary"`` / ``"prefix_summary"``. |
 | `embed_fn` | `Callable[[list[str]], np.ndarray]` |  | Callable accepting a list of text strings and returning an ``(n, d)`` float32 numpy array. |
+| `generation_id` | `int` | `0` |  |
 
 Returns: `tuple[np.ndarray, list[str]]` — Tuple of ``(matrix, node_id_order)`` where ``matrix[i]`` is the embedding for ``node_id_order[i]``.
 
@@ -108,11 +130,12 @@ Raises:
 
 Load the materialized per-tree matrix (memory-mapped read-only).
 
-`load_tree_matrix(tree_name: str) -> Optional[tuple[np.ndarray, list[str]]]`
+`load_tree_matrix(tree_name: str, *, generation_id: int = 0) -> Optional[tuple[np.ndarray, list[str]]]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `tree_name` | `str` |  | Name of the tree whose matrix to load. |
+| `generation_id` | `int` | `0` |  |
 
 Returns: `Optional[tuple[np.ndarray, list[str]]]` — Tuple of ``(matrix, node_id_order)`` if the matrix exists, or ``None`` if it has not yet been built or was invalidated.
 
@@ -129,5 +152,9 @@ unchanged nodes will hit the global tier cache).
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `tree_name` | `str` |  | Name of the tree to invalidate. |
+
+## Alias `key_item_text`
+
+Re-exported from [`parrot.knowledge.pageindex.hybrid_search.key_item_text`](API-Reference-parrot.knowledge.pageindex.hybrid_search).
 
 ## Attribute `logger`

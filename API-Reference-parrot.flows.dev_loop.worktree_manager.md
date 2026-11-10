@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.worktree_manager
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/worktree_manager.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/worktree_manager.py)
 
 Sub-worktree lifecycle for the dev-agent pool's 'isolated' mode (FEAT-323).
 

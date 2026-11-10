@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.okf.bundle
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/okf/bundle.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/pageindex/okf/bundle.py)
 
 OKF v0.1 bundle import/export for PageIndex.
 
@@ -67,10 +67,6 @@ Re-exported from [`parrot.knowledge.pageindex.store.JSONTreeStore`](API-Referenc
 ## Alias `NodeContentStore`
 
 Re-exported from [`parrot.knowledge.pageindex.content_store.NodeContentStore`](API-Reference-parrot.knowledge.pageindex.content_store).
-
-## Alias `RelatesTo`
-
-Re-exported from [`parrot.knowledge.pageindex.okf.ontology.RelatesTo`](API-Reference-parrot.knowledge.pageindex.okf.ontology).
 
 ## Alias `RelationType`
 

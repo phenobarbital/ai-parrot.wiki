@@ -1,6 +1,6 @@
 # parrot.handlers.crew.execution_handler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/crew/execution_handler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/handlers/crew/execution_handler.py)
 
 ## Alias `AgentCrew`
 
@@ -128,6 +128,14 @@ honored if it matches the resolved tenant (otherwise 400).
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `data` | `Dict[str, Any]` |  |  |
+
+## Alias `CrewStorageConflict`
+
+Re-exported from [`parrot.handlers.crew.definition_storage.CrewStorageConflict`](API-Reference-parrot.handlers.crew.definition_storage).
+
+## Alias `CrewStorageUnavailable`
+
+Re-exported from [`parrot.handlers.crew.definition_storage.CrewStorageUnavailable`](API-Reference-parrot.handlers.crew.definition_storage).
 
 ## Alias `ExecutionMode`
 

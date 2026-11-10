@@ -1,6 +1,6 @@
 # parrot.integrations.liveavatar.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/models.py)
 
 Pydantic data models for the LiveAvatar integration (FEAT-242, Phase A).
 

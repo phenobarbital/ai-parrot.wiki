@@ -1,6 +1,6 @@
 # parrot.memory.unified.manager
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/memory/unified/manager.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/memory/unified/manager.py)
 
 Unified Memory Manager — coordinates all long-term memory subsystems.
 

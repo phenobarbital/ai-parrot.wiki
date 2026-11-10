@@ -1,6 +1,6 @@
 # parrot.bots.studio.tools.introspection
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/studio/tools/introspection.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/bots/studio/tools/introspection.py)
 
 Read-only introspection tools (no confirmation).
 

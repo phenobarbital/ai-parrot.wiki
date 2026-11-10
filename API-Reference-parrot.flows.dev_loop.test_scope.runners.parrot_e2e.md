@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.runners.parrot_e2e
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/runners/parrot_e2e.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/runners/parrot_e2e.py)
 
 parrot-e2e runner adapter: reads e2e-verdict.json, never imports parrot.e2e (FEAT-709 M4). Stdlib only.
 
@@ -28,7 +28,10 @@ Returns: `bool`
 
 ### Method `ParrotE2EAdapter.operands`
 
-Return no operands for a matching argv, None otherwise.
+Return the declared plan as the single operand of a matching argv, None otherwise.
+
+A ``parrot e2e run --plan <path>`` Validation Command plans that path (issue:3ae0b2ae0ef4);
+a matching argv without ``--plan`` has no operand and the selector reports it as dropped.
 
 `operands(argv: Sequence[str]) -> list[str] | None`
 
@@ -67,7 +70,7 @@ Returns: `list[str]`
 
 ### Method `ParrotE2EAdapter.distribution_of`
 
-Name the distribution after the plan's parent directory.
+Name the distribution after the plan's parent directory (the target when given, else the setting).
 
 `distribution_of(target: str, *, settings: Mapping[str, str]) -> str`
 

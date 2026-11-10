@@ -1,6 +1,6 @@
 # parrot.core
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/core/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/core/__init__.py)
 
 Shared infrastructure for AI-Parrot.
 

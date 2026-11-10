@@ -1,6 +1,6 @@
 # parrot.manager.manager
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/manager/manager.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/manager/manager.py)
 
 Chatbot Manager.
 
@@ -113,6 +113,8 @@ Deploy and manage chatbots and agents using a RESTful API.
 | `enable_registry_bots` | `bool` | `ENABLE_REGISTRY_BOTS` | When True, run the full ``AgentRegistry`` pipeline (load_modules, discover_config_agents, load_agent_definitions, instantiate_startup_agents). Defaults to ``ENABLE_REGISTRY_BOTS`` (True). |
 | `enable_experts` | `bool` | `True` | When True, load domain experts during registry discovery. Defaults to ``True``. |
 | `enable_swagger_api` | `bool` | `ENABLE_SWAGGER` | When True, register the OpenAPI/Swagger routes via ``setup_swagger()``. Defaults to ``ENABLE_SWAGGER``. |
+| `crew_storage_backend` | `Optional[str]` | `None` | Optional crew definition backend override. |
+| `crew_migration` | `Optional[bool]` | `None` | Optional crew definition migration override. |
 
 Attributes:
 
@@ -126,6 +128,7 @@ Attributes:
 | `enable_registry_bots` | `bool` |  |
 | `enable_experts` | `bool` |  |
 | `enable_swagger_api` | `bool` |  |
+| `crew_storage` | `Optional[CrewDefinitionStorage]` |  |
 
 ### Method `BotManager.get_bot_class`
 
@@ -590,6 +593,23 @@ Remove a crew from the manager and Redis.
 
 Returns: `bool` — True if removed, False if not found
 
+### Method `BotManager.persist_crew_update`
+
+Persist a same-name update once before replacing its cache entry.
+
+`persist_crew_update(identifier: str, crew: AgentCrew, crew_def: CrewDefinition) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `identifier` | `str` |  | Existing crew name or identifier. |
+| `crew` | `AgentCrew` |  | Rebuilt crew instance for the updated definition. |
+| `crew_def` | `CrewDefinition` |  | Requested updated definition. |
+
+Raises:
+
+- `CrewStorageConflict` — If the requested update renames or conflicts.
+- `CrewStorageUnavailable` — If the configured store cannot persist it.
+
 ### Method `BotManager.update_crew`
 
 Update an existing crew.
@@ -635,6 +655,14 @@ Returns: `Dict[str, Any]` — Dictionary with crew statistics
 
 Re-exported from [`parrot.handlers.models.BotModel`](API-Reference-parrot.handlers.models).
 
+## Alias `CREW_DEFINITION_MIGRATION`
+
+Re-exported from [`parrot.conf.CREW_DEFINITION_MIGRATION`](API-Reference-parrot.conf).
+
+## Alias `CREW_DEFINITION_STORAGE`
+
+Re-exported from [`parrot.conf.CREW_DEFINITION_STORAGE`](API-Reference-parrot.conf).
+
 ## Alias `ChannelLinksHandler`
 
 Re-exported from [`parrot.handlers.channel_links.ChannelLinksHandler`](API-Reference-parrot.handlers.channel_links).
@@ -679,6 +707,10 @@ Re-exported from [`parrot.handlers.connections.ConnectionsHandler`](API-Referenc
 
 Re-exported from [`parrot.models.crew_definition.CrewDefinition`](API-Reference-parrot.models.crew_definition).
 
+## Alias `CrewDefinitionStorage`
+
+Re-exported from [`parrot.handlers.crew.definition_storage.CrewDefinitionStorage`](API-Reference-parrot.handlers.crew.definition_storage).
+
 ## Alias `CrewExecutionHandler`
 
 Re-exported from [`parrot.handlers.crew.execution_handler.CrewExecutionHandler`](API-Reference-parrot.handlers.crew.execution_handler).
@@ -691,6 +723,10 @@ Re-exported from [`parrot.handlers.crew.execution_history_handler.CrewExecutionH
 
 Re-exported from [`parrot.handlers.crew.handler.CrewHandler`](API-Reference-parrot.handlers.crew.handler).
 
+## Alias `CrewPostgres`
+
+Re-exported from [`parrot.handlers.crew.postgres_persistence.CrewPostgres`](API-Reference-parrot.handlers.crew.postgres_persistence).
+
 ## Alias `CrewRedis`
 
 Re-exported from [`parrot.handlers.crew.redis_persistence.CrewRedis`](API-Reference-parrot.handlers.crew.redis_persistence).
@@ -698,6 +734,14 @@ Re-exported from [`parrot.handlers.crew.redis_persistence.CrewRedis`](API-Refere
 ## Alias `CrewSpecialNodeCatalogHandler`
 
 Re-exported from [`parrot.handlers.crew.special_nodes.CrewSpecialNodeCatalogHandler`](API-Reference-parrot.handlers.crew.special_nodes).
+
+## Alias `CrewStorageConflict`
+
+Re-exported from [`parrot.handlers.crew.definition_storage.CrewStorageConflict`](API-Reference-parrot.handlers.crew.definition_storage).
+
+## Alias `CrewStorageUnavailable`
+
+Re-exported from [`parrot.handlers.crew.definition_storage.CrewStorageUnavailable`](API-Reference-parrot.handlers.crew.definition_storage).
 
 ## Alias `CrewToolCatalogHandler`
 

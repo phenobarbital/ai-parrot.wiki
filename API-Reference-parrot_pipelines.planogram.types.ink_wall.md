@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.types.ink_wall
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/types/ink_wall.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/types/ink_wall.py)
 
 InkWall — price-tag anchored planogram type composed from the shared cycle stages (FEAT-574, FEAT-612).
 

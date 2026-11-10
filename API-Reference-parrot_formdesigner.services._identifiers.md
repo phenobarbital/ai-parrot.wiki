@@ -1,6 +1,6 @@
 # parrot_formdesigner.services._identifiers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/_identifiers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/parrot-formdesigner/src/parrot_formdesigner/services/_identifiers.py)
 
 Postgres identifier validation helpers.
 
@@ -19,6 +19,11 @@ removes the entire class of injection bugs at the source.
 ## Function `qualified_table`
 
 Return ``"<schema>"."<table>"`` after validating both identifiers.
+
+Defense-in-depth: each component is validated against a strict
+allowlist regex (``validate_identifier``) AND escaped with standard
+SQL identifier quoting (``"`` → ``""``), so even a hypothetical
+bypass of the regex cannot produce an injection.
 
 `qualified_table(schema: str, table: str) -> str`
 

@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.engine
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/engine.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/engine.py)
 
 SddCoderEngine — stateless-by-design orchestration kernel (FEAT-549, spec §3 M4).
 
@@ -98,6 +98,14 @@ Type: `int`
 
 Type: `float`
 
+## Alias `BRIEF_INDEX_DIR`
+
+Re-exported from [`parrot.flows.dev_loop.task_scheduler.BRIEF_INDEX_DIR`](API-Reference-parrot.flows.dev_loop.task_scheduler).
+
+## Alias `BRIEF_INDEX_SUFFIX`
+
+Re-exported from [`parrot.flows.dev_loop.task_scheduler.BRIEF_INDEX_SUFFIX`](API-Reference-parrot.flows.dev_loop.task_scheduler).
+
 ## Alias `BackgroundBudgetExceededError`
 
 Re-exported from [`parrot.flows.dev_loop.sdd_coder.background.BackgroundBudgetExceededError`](API-Reference-parrot.flows.dev_loop.sdd_coder.background).
@@ -167,6 +175,10 @@ Re-exported from [`parrot.knowledge.wiki.ledger.coder_reviews.CoderReview`](API-
 ## Alias `CoderReviewMeasurement`
 
 Re-exported from [`parrot.knowledge.wiki.ledger.coder_reviews.CoderReviewMeasurement`](API-Reference-parrot.knowledge.wiki.ledger.coder_reviews).
+
+## Alias `CoderReviewReceipt`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.CoderReviewReceipt`](API-Reference-parrot.flows.dev_loop.sdd_coder.optimization_models).
 
 ## Alias `CoderReviewReport`
 
@@ -291,6 +303,10 @@ Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.PlannedTask`](API-Refe
 ## Alias `ResearchOutput`
 
 Re-exported from [`parrot.flows.dev_loop.models.ResearchOutput`](API-Reference-parrot.flows.dev_loop.models).
+
+## Alias `ReviewArtifact`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.ReviewArtifact`](API-Reference-parrot.flows.dev_loop.sdd_coder.optimization_models).
 
 ## Alias `RosterConfig`
 
@@ -689,7 +705,7 @@ Measure a reviewed delivery and validate its review-fix commits.
 FEAT-559: when `execution_id` is given, it is attached to `review` (rejecting a
 caller-supplied `review.execution_id` that conflicts with it) before recording.
 
-`record_review(feature: str, worktree: str, review: CoderReview, execution_id: Optional[str] = None) -> CoderFeedbackReceipt`
+`record_review(feature: str, worktree: str, review: CoderReview, execution_id: Optional[str] = None) -> CoderReviewReceipt`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -698,7 +714,7 @@ caller-supplied `review.execution_id` that conflicts with it) before recording.
 | `review` | `CoderReview` |  |  |
 | `execution_id` | `Optional[str]` | `None` |  |
 
-Returns: `CoderFeedbackReceipt`
+Returns: `CoderReviewReceipt`
 
 ### Method `SddCoderEngine.feedback_report`
 

@@ -1,6 +1,6 @@
 # parrot.self_
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/self_/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/self_/__init__.py)
 
 `parrot self` — manage the parrot-managed runtime under ``~/.parrot`` (FEAT-633).
 
@@ -13,3 +13,4 @@ carries a trailing underscore; the CLI command is ``parrot self``.
 - [`parrot.self_.cli`](API-Reference-parrot.self_.cli)
 - [`parrot.self_.components`](API-Reference-parrot.self_.components)
 - [`parrot.self_.doctor`](API-Reference-parrot.self_.doctor)
+- [`parrot.self_.uv`](API-Reference-parrot.self_.uv)

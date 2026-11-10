@@ -1,12 +1,16 @@
 # parrot_tools.multistoresearch.origins
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/multistoresearch/origins/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/multistoresearch/origins/__init__.py)
 
 Search origin adapters for ``MultiStoreSearchToolkit`` (FEAT-379).
 
 Exports the :class:`SearchOrigin` adapter contract and built-in adapters
 as they land (vector store first; PageIndex/GraphIndex/wiki follow in
 subsequent tasks).
+
+## Alias `BookstoreOrigin`
+
+Re-exported from [`parrot_tools.multistoresearch.origins.bookstore.BookstoreOrigin`](API-Reference-parrot_tools.multistoresearch.origins.bookstore).
 
 ## Alias `GraphIndexOrigin`
 

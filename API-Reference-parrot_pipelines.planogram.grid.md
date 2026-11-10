@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.grid
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/grid/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/grid/__init__.py)
 
 Detection-grid configuration models (accepted, not executed).
 

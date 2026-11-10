@@ -1,6 +1,6 @@
 # parrot.knowledge.bookstore.catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/bookstore/catalog.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/bookstore/catalog.py)
 
 SQLite + FTS5 catalog store for Bookstore cards.
 
@@ -231,6 +231,18 @@ Book ids already judged as a candidate for ``src``.
 | `src` | `str` |  |  |
 
 Returns: `set[str]`
+
+### Method `CatalogStore.judgement_count`
+
+Count judgement rows touching either endpoint, including ``rel='none'``.
+
+`judgement_count(book_id: str) -> int`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `book_id` | `str` |  |  |
+
+Returns: `int`
 
 ### Method `CatalogStore.delete_judgements`
 

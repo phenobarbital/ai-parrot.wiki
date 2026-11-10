@@ -1,6 +1,6 @@
 # parrot.observability.setup
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/observability/setup.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/observability/setup.py)
 
 setup_telemetry() and shutdown_telemetry() — one-call observability boot helpers.
 

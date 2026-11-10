@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.native_claude_sandbox
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/scripts/native_claude_sandbox.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/sdd/scripts/native_claude_sandbox.py)
 
 Compile the strict Claude Code native sandbox policy for SDD sessions (FEAT-768).
 
@@ -19,9 +19,25 @@ Standard library only: the SDD PreToolUse hook imports this module as a script s
 
 ## Attribute `MODE_ENV`
 
+## Alias `PrefixPolicy`
+
+Re-exported from [`parrot.sdd.scripts.shell_prefix.PrefixPolicy`](API-Reference-parrot.sdd.scripts.shell_prefix).
+
 ## Attribute `ROOTS_ENV`
 
 ## Attribute `SANDBOX_MODES`
+
+## Function `bwrap_probe`
+
+Public entry point to probe whether Bubblewrap can create the namespaces a sandbox needs.
+
+`bwrap_probe(executable: str) -> tuple[bool, str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `executable` | `str` |  | Resolved path to the Bubblewrap executable. |
+
+Returns: `tuple[bool, str]` — Whether Bubblewrap is usable and a human-readable failure reason.
 
 ## Function `launch_backend`
 
@@ -186,6 +202,25 @@ Raises:
 - `ValueError` — If the mode or working tree is invalid.
 - `RuntimeError` — If required sandboxing cannot be started.
 
+## Function `prepare_shell_prefix`
+
+Write an immutable legacy shell-prefix policy and executable launcher.
+
+`prepare_shell_prefix(cwd: Path, settings: dict, mode: str, *, rtk: bool) -> dict[str, str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `cwd` | `Path` |  | The linked worker worktree. |
+| `settings` | `dict` |  | Final launcher settings, including notification hooks. |
+| `mode` | `str` |  | Prefix sandbox mode. |
+| `rtk` | `bool` |  | Whether the prefix applies RTK rewrites. |
+
+Returns: `dict[str, str]` — Environment variables that select this prefix and its policy.
+
+Raises:
+
+- `RuntimeError` — If the configured state root is writable by the session.
+
 ## Function `resolve_sandbox_mode`
 
 Resolve the native sandbox transition mode for a repository.
@@ -209,6 +244,14 @@ Return the supported native-sandbox platform for this interpreter.
 `sandbox_platform() -> str`
 
 Returns: `str`
+
+## Function `shell_prefix_state_root`
+
+Return the per-user state root for immutable shell-prefix sessions.
+
+`shell_prefix_state_root() -> Path`
+
+Returns: `Path`
 
 ## Function `tiktoken_cache_dir`
 

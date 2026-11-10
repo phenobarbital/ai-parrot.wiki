@@ -1,6 +1,6 @@
 # parrot.integrations.msteams.adapter
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msteams/adapter.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/msteams/adapter.py)
 
 ## Class `Adapter`
 

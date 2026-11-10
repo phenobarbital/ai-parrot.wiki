@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.languages.render
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/languages/render.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/languages/render.py)
 
 Byte-parity ``## API outline`` projection from structural symbols.
 

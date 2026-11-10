@@ -1,6 +1,6 @@
 # parrot.bots.factory.builders.rag_builder
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/factory/builders/rag_builder.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/bots/factory/builders/rag_builder.py)
 
 Specialist that designs RAG chatbots backed by PgVector.
 

@@ -1,6 +1,6 @@
 # parrot.roost.audit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/roost/audit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/roost/audit.py)
 
 Roost audit ledger — one signed line per performative (FEAT-747 M10).
 

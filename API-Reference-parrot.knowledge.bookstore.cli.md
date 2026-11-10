@@ -1,12 +1,13 @@
 # parrot.knowledge.bookstore.cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/bookstore/cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/bookstore/cli.py)
 
 ``bookstore`` CLI — manage the personal indexed library.
 
 Subcommands: ``add`` / ``add-folder`` / ``list`` / ``show`` / ``search`` /
 ``toc`` / ``card`` / ``related`` / ``relate`` / ``communities`` /
-``export-wiki`` / ``remove`` / ``mcp`` / ``locations`` (FEAT-533 adds
+``export-wiki`` / ``optimize`` / ``ask`` / ``doctor`` / ``remove`` / ``mcp`` /
+``locations`` (FEAT-858 adds ``ask``/``doctor``; FEAT-533 adds
 ``related``/``relate``/``communities``/``export-wiki`` — see
 ``wiki/knowledge/bookstore-graph.md``). Heavy parrot imports are deferred into
 command bodies (the ``wiki/cli.py`` discipline) so ``bookstore --help``
@@ -50,6 +51,22 @@ loop continues with the next one.
 | `llm` | `Optional[str]` |  |  |
 | `dry_run` | `bool` |  |  |
 
+## Function `ask_cmd`
+
+Research one book with cited evidence.
+
+`ask_cmd(book_id: str, query: str, llm: Optional[str], budget_chars: Optional[int], max_reads: Optional[int], timeout_s: Optional[float], as_json: bool) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `book_id` | `str` |  |  |
+| `query` | `str` |  |  |
+| `llm` | `Optional[str]` |  |  |
+| `budget_chars` | `Optional[int]` |  |  |
+| `max_reads` | `Optional[int]` |  |  |
+| `timeout_s` | `Optional[float]` |  |  |
+| `as_json` | `bool` |  |  |
+
 ## Function `bookstore`
 
 Personal indexed library (biblioteca) over PageIndex trees.
@@ -76,6 +93,21 @@ List every detected community (run `bookstore relate` first).
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
+| `as_json` | `bool` |  |  |
+
+## Function `doctor_cmd`
+
+Report recovery and drift, optionally repair cards and build missing judgements.
+
+`doctor_cmd(global_scope: bool, repair: bool, relate: bool, no_llm: bool, llm: Optional[str], as_json: bool) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `global_scope` | `bool` |  |  |
+| `repair` | `bool` |  |  |
+| `relate` | `bool` |  |  |
+| `no_llm` | `bool` |  |  |
+| `llm` | `Optional[str]` |  |  |
 | `as_json` | `bool` |  |  |
 
 ## Function `export_wiki`
@@ -123,6 +155,21 @@ books, communities) over JSON-RPC on stdin/stdout for Claude Code
 and other MCP clients.
 
 `mcp() -> None`
+
+## Function `optimize_cmd`
+
+Optimize a book's PageIndex tree; dry-run unless ``--apply`` is passed.
+
+`optimize_cmd(book_id: str, global_scope: bool, apply: bool, no_llm: bool, llm: Optional[str], as_json: bool) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `book_id` | `str` |  |  |
+| `global_scope` | `bool` |  |  |
+| `apply` | `bool` |  |  |
+| `no_llm` | `bool` |  |  |
+| `llm` | `Optional[str]` |  |  |
+| `as_json` | `bool` |  |  |
 
 ## Function `relate`
 

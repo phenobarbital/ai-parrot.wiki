@@ -1,6 +1,6 @@
 # parrot.integrations.core.auth.connections
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-integrations/src/parrot/integrations/core/auth/connections.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/core/auth/connections.py)
 
 Channel-neutral connection commands over IntegrationsService (FEAT-776 M5).
 

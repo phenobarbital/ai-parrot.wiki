@@ -1,6 +1,6 @@
 # parrot.experts.knowledge.sources.wiki
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/experts/knowledge/sources/wiki.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/experts/knowledge/sources/wiki.py)
 
 Mandatory wiki source for an expert: namespace handle, probe and LLM-free seeding (FEAT-778 M5, G9).
 

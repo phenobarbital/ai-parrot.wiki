@@ -1,6 +1,6 @@
 # ai_parrot_openlit_bridge.cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-openlit-bridge/src/ai_parrot_openlit_bridge/cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-openlit-bridge/src/ai_parrot_openlit_bridge/cli.py)
 
 CLI entry point: ``parrot-openlit-check`` — validate an OTLP endpoint.
 

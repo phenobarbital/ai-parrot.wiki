@@ -1,6 +1,6 @@
 # parrot.tools.compression.codecs.columnar
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/compression/codecs/columnar.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/tools/compression/codecs/columnar.py)
 
 ``columnar`` codec — row-oriented ``list[dict]`` -> split columnar form.
 

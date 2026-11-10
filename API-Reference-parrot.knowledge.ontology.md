@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/ontology/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/ontology/__init__.py)
 
 Ontological Graph RAG — composable ontology-driven retrieval augmented generation.
 
@@ -40,3 +40,4 @@ pages listed below rather than here.
 - [`parrot.knowledge.ontology.tenant`](API-Reference-parrot.knowledge.ontology.tenant)
 - [`parrot.knowledge.ontology.tool_dispatcher`](API-Reference-parrot.knowledge.ontology.tool_dispatcher)
 - [`parrot.knowledge.ontology.validators`](API-Reference-parrot.knowledge.ontology.validators)
+- [`parrot.knowledge.ontology.vocabulary`](API-Reference-parrot.knowledge.ontology.vocabulary)

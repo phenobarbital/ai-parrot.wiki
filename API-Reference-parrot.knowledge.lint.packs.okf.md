@@ -1,6 +1,6 @@
 # parrot.knowledge.lint.packs.okf
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/lint/packs/okf.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/lint/packs/okf.py)
 
 OKF rule pack: the four classic knowledge-base checks (FEAT-625).
 

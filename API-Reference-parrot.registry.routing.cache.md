@@ -1,6 +1,6 @@
 # parrot.registry.routing.cache
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/registry/routing/cache.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/registry/routing/cache.py)
 
 Asyncio-safe LRU cache for store routing decisions (FEAT-111 Module 6).
 

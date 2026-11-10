@@ -1,6 +1,6 @@
 # parrot.bots.flows.authoring.assembler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/bots/flows/authoring/assembler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/bots/flows/authoring/assembler.py)
 
 Deterministic assembly: nodes + transitions → blueprint → a real definition.
 

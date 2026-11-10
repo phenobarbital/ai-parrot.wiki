@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.nodes.failure_handler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/nodes/failure_handler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/nodes/failure_handler.py)
 
 FailureHandlerNode — Jira escalation on flow failure.
 

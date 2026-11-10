@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.stages
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/stages/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/stages/__init__.py)
 
 Shared, profile-driven stage helpers of the perceive → identify → compare cycle (FEAT-612).
 

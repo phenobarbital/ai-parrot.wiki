@@ -1,6 +1,6 @@
 # parrot_tools.hooba.credentials
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/hooba/credentials.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/hooba/credentials.py)
 
 Broker-backed Hooba credentials and the cookie-session login hook (FEAT-602 M2).
 

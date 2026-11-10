@@ -1,17 +1,15 @@
 # parrot.handlers.integrations
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/integrations.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/handlers/integrations.py)
 
 HTTP handler for the OAuth2 integrations endpoints.
 
-Exposes four routes under ``/api/v1/agents/integrations/{agent_id}``:
+Exposes three routes under ``/api/v1/agents/integrations/{agent_id}``:
 
 - ``GET    /api/v1/agents/integrations/{agent_id}``
   → list integrations for the current user.
 - ``POST   /api/v1/agents/integrations/{agent_id}/{provider}/connect``
   → initiate the OAuth2 popup flow; returns auth_url + state nonce.
-- ``POST   /api/v1/agents/integrations/{agent_id}/{provider}/enable``
-  → compatibility no-op returning the current descriptor.
 - ``DELETE /api/v1/agents/integrations/{agent_id}/{provider}``
   → disconnect the principal's provider connection.
 
@@ -24,7 +22,6 @@ Aiohttp class-based view for the OAuth2 integrations API.
 
 URL dispatch is performed by URL suffix inspection:
 - ``POST .../{provider}/connect`` → start OAuth2 flow.
-- ``POST .../{provider}/enable``  → return current connection status.
 - ``DELETE .../{provider}``       → disconnect.
 
 ### Method `IntegrationsHandler.get`
@@ -37,11 +34,10 @@ Returns: `web.Response` — JSON array of :class:`~parrot.integrations.oauth2.mo
 
 ### Method `IntegrationsHandler.post`
 
-``POST`` dispatcher — routes to connect-init or confirm-enable.
+``POST`` dispatcher — routes to connect-init.
 
 Dispatches by the last path segment:
 - ``…/{provider}/connect`` → :meth:`_post_connect`
-- ``…/{provider}/enable``  → :meth:`_post_enable`
 
 `post() -> web.Response`
 

@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.csv_reader
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/tools/dataset_manager/csv_reader.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/tools/dataset_manager/csv_reader.py)
 
 CSV-to-markdown converter for DatasetManager file loading.
 

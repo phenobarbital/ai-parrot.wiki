@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.builder
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/builder.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/pageindex/builder.py)
 
 PageIndex tree builder — LLM-agnostic port of the page_index pipeline.
 
@@ -8,7 +8,27 @@ PageIndex tree builder — LLM-agnostic port of the page_index pipeline.
 
 Re-exported from [`parrot.knowledge.pageindex.utils.ConfigLoader`](API-Reference-parrot.knowledge.pageindex.utils).
 
+## Alias `DATA_FRAMING_INSTRUCTION`
+
+Re-exported from [`parrot.knowledge.pageindex.framing.DATA_FRAMING_INSTRUCTION`](API-Reference-parrot.knowledge.pageindex.framing).
+
 ## Attribute `DEFAULT_LLM_CONCURRENCY`
+
+## Alias `LayoutHeaders`
+
+Re-exported from [`parrot.knowledge.pageindex.layout.LayoutHeaders`](API-Reference-parrot.knowledge.pageindex.layout).
+
+## Alias `LayoutProfile`
+
+Re-exported from [`parrot.knowledge.pageindex.layout.LayoutProfile`](API-Reference-parrot.knowledge.pageindex.layout).
+
+## Alias `NoTextLayerError`
+
+Re-exported from [`parrot.knowledge.pageindex.layout.NoTextLayerError`](API-Reference-parrot.knowledge.pageindex.layout).
+
+## Alias `PDFStructureError`
+
+Re-exported from [`parrot.knowledge.pageindex.layout.PDFStructureError`](API-Reference-parrot.knowledge.pageindex.layout).
 
 ## Alias `PageIndexDetection`
 
@@ -21,6 +41,14 @@ Re-exported from [`parrot.knowledge.pageindex.llm_adapter.PageIndexLLMAdapter`](
 ## Alias `PhysicalIndexFix`
 
 Re-exported from [`parrot.knowledge.pageindex.schemas.PhysicalIndexFix`](API-Reference-parrot.knowledge.pageindex.schemas).
+
+## Alias `Segment`
+
+Re-exported from [`parrot.knowledge.pageindex.segments.Segment`](API-Reference-parrot.knowledge.pageindex.segments).
+
+## Alias `StructureReport`
+
+Re-exported from [`parrot.knowledge.pageindex.layout_structure.StructureReport`](API-Reference-parrot.knowledge.pageindex.layout_structure).
 
 ## Attribute `TAGGED_PAGE_TOKEN_OVERHEAD`
 
@@ -39,6 +67,10 @@ Re-exported from [`parrot.knowledge.pageindex.schemas.TocCompletionCheck`](API-R
 ## Alias `TocDetectionResult`
 
 Re-exported from [`parrot.knowledge.pageindex.schemas.TocDetectionResult`](API-Reference-parrot.knowledge.pageindex.schemas).
+
+## Alias `UnreadablePDFError`
+
+Re-exported from [`parrot.knowledge.pageindex.layout.UnreadablePDFError`](API-Reference-parrot.knowledge.pageindex.layout).
 
 ## Alias `add_node_text`
 
@@ -66,25 +98,33 @@ Re-exported from [`parrot.knowledge.pageindex.utils.add_page_offset_to_toc_json`
 
 Re-exported from [`parrot.knowledge.pageindex.utils.add_preface_if_needed`](API-Reference-parrot.knowledge.pageindex.utils).
 
+## Alias `analyze_layout`
+
+Re-exported from [`parrot.knowledge.pageindex.layout.analyze_layout`](API-Reference-parrot.knowledge.pageindex.layout).
+
 ## Alias `build_node_markdown_map`
 
 Re-exported from [`parrot.knowledge.pageindex.pdf_to_markdown.build_node_markdown_map`](API-Reference-parrot.knowledge.pageindex.pdf_to_markdown).
 
 ## Function `build_page_index`
 
-Build a PageIndex tree from a PDF document.
+Build a PageIndex tree from a PDF using layout candidates before LLM fallback.
 
-`build_page_index(doc: str | BytesIO, adapter: PageIndexLLMAdapter, options: dict | config | None = None, light_adapter: Optional[PageIndexLLMAdapter] = None, llm_concurrency: int = DEFAULT_LLM_CONCURRENCY) -> dict`
+`build_page_index(doc: str | BytesIO, adapter: Optional[PageIndexLLMAdapter] = None, options: dict | config | None = None, light_adapter: Optional[PageIndexLLMAdapter] = None, llm_concurrency: int = DEFAULT_LLM_CONCURRENCY) -> dict`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `doc` | `str \| BytesIO` |  | Path to a PDF file or BytesIO stream. |
-| `adapter` | `PageIndexLLMAdapter` |  | Heavy LLM adapter, used for hierarchical TOC/structure generation where output quality matters. |
-| `options` | `dict \| config \| None` | `None` | Configuration dict or SimpleNamespace with keys like model, toc_check_page_num, max_page_num_each_node, etc. |
-| `light_adapter` | `Optional[PageIndexLLMAdapter]` | `None` | Optional cheaper/faster adapter used for the independent, narrow-scope calls — TOC page detection, title verification/repair, per-node summaries, and the final doc description. Falls back to ``adapter`` when not provided. |
-| `llm_concurrency` | `int` | `DEFAULT_LLM_CONCURRENCY` | Maximum number of in-flight LLM calls across the direct fan-out helpers (TOC detection, title checks, fix loop, summaries). Unbounded ``gather`` hits Gemini rate limits and *slows* total wall-time once a doc has dozens of nodes. |
+| `doc` | `str \| BytesIO` |  |  |
+| `adapter` | `Optional[PageIndexLLMAdapter]` | `None` |  |
+| `options` | `dict \| config \| None` | `None` |  |
+| `light_adapter` | `Optional[PageIndexLLMAdapter]` | `None` |  |
+| `llm_concurrency` | `int` | `DEFAULT_LLM_CONCURRENCY` |  |
 
-Returns: `dict` — Dictionary with doc_name and structure (the tree).
+Returns: `dict`
+
+## Alias `build_structure`
+
+Re-exported from [`parrot.knowledge.pageindex.layout_structure.build_structure`](API-Reference-parrot.knowledge.pageindex.layout_structure).
 
 ## Alias `calculate_page_offset`
 
@@ -285,6 +325,10 @@ Fix incorrect TOC entries with retries.
 
 Returns: `tuple[list[dict], list[dict]]`
 
+## Alias `frame_text`
+
+Re-exported from [`parrot.knowledge.pageindex.framing.frame_text`](API-Reference-parrot.knowledge.pageindex.framing).
+
 ## Function `generate_doc_description`
 
 Generate a one-sentence document description.
@@ -388,6 +432,10 @@ Returns: `list[dict]`
 
 Re-exported from [`parrot.knowledge.pageindex.utils.page_list_to_group_text`](API-Reference-parrot.knowledge.pageindex.utils).
 
+## Alias `page_structure`
+
+Re-exported from [`parrot.knowledge.pageindex.layout_structure.page_structure`](API-Reference-parrot.knowledge.pageindex.layout_structure).
+
 ## Alias `post_processing`
 
 Re-exported from [`parrot.knowledge.pageindex.utils.post_processing`](API-Reference-parrot.knowledge.pageindex.utils).
@@ -477,6 +525,18 @@ Re-exported from [`parrot.knowledge.pageindex.utils.remove_page_number`](API-Ref
 
 Re-exported from [`parrot.knowledge.pageindex.utils.remove_structure_text`](API-Reference-parrot.knowledge.pageindex.utils).
 
+## Alias `score_bookmarks`
+
+Re-exported from [`parrot.knowledge.pageindex.layout_structure.score_bookmarks`](API-Reference-parrot.knowledge.pageindex.layout_structure).
+
+## Alias `score_layout`
+
+Re-exported from [`parrot.knowledge.pageindex.layout_structure.score_layout`](API-Reference-parrot.knowledge.pageindex.layout_structure).
+
+## Alias `segment_pages`
+
+Re-exported from [`parrot.knowledge.pageindex.segments.segment_pages`](API-Reference-parrot.knowledge.pageindex.segments).
+
 ## Function `single_toc_item_index_fixer`
 
 Find the correct physical index for a misaligned section.
@@ -490,6 +550,10 @@ Find the correct physical index for a misaligned section.
 | `adapter` | `PageIndexLLMAdapter` |  |  |
 
 Returns: `int | None`
+
+## Alias `structure_to_list`
+
+Re-exported from [`parrot.knowledge.pageindex.utils.structure_to_list`](API-Reference-parrot.knowledge.pageindex.utils).
 
 ## Function `toc_detector_single_page`
 

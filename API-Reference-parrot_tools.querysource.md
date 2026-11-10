@@ -1,6 +1,6 @@
 # parrot_tools.querysource
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/querysource/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/querysource/__init__.py)
 
 QuerysourceToolkit — tenant-scoped QuerySource query-slug and MultiQuery tools (FEAT-558).
 

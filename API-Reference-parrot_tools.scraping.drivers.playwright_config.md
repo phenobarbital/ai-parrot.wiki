@@ -1,6 +1,6 @@
 # parrot_tools.scraping.drivers.playwright_config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/scraping/drivers/playwright_config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/scraping/drivers/playwright_config.py)
 
 Playwright browser configuration dataclass.
 

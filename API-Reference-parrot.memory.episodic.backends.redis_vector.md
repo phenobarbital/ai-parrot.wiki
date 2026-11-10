@@ -1,6 +1,6 @@
 # parrot.memory.episodic.backends.redis_vector
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/memory/episodic/backends/redis_vector.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/memory/episodic/backends/redis_vector.py)
 
 Redis Stack (RediSearch) vector backend for episodic memory.
 

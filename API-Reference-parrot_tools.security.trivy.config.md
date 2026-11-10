@@ -1,6 +1,6 @@
 # parrot_tools.security.trivy.config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/security/trivy/config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/security/trivy/config.py)
 
 Trivy configuration model.
 

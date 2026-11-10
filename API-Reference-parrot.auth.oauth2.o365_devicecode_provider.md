@@ -1,6 +1,6 @@
 # parrot.auth.oauth2.o365_devicecode_provider
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/oauth2/o365_devicecode_provider.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/auth/oauth2/o365_devicecode_provider.py)
 
 O365 device-code (headless) credential resolver — FEAT-266.
 

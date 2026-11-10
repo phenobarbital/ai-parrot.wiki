@@ -1,6 +1,6 @@
 # parrot.handlers.studio._assign_params
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/_assign_params.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/handlers/studio/_assign_params.py)
 
 Server-managed constructor inputs shared by every Studio route that assigns a toolkit to a live agent.
 

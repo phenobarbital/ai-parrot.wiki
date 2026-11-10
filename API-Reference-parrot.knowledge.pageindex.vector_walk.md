@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.vector_walk
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/vector_walk.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/pageindex/vector_walk.py)
 
 Embedding-guided beam walk over a PageIndex tree (Phase B of FEAT-237).
 
@@ -62,7 +62,7 @@ Both branch and leaf node_ids are collected as candidates.
 The walk is ``async`` so it can be awaited inside async search methods;
 current implementation is purely synchronous numpy.
 
-`embedding_tree_walk(tree: dict, query_vec: np.ndarray, store: 'NodeEmbeddingStore', beam_width: int = 3, max_depth: int = 10, embed_fn=None) -> list[str]`
+`embedding_tree_walk(tree: dict, query_vec: np.ndarray, store: 'NodeEmbeddingStore', beam_width: int = 3, max_depth: int = 10, embed_fn=None, *, tree_name: Optional[str] = None, generation_id: int = 0) -> list[str]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -72,6 +72,8 @@ current implementation is purely synchronous numpy.
 | `beam_width` | `int` | `3` | Number of top candidates to keep at each level. |
 | `max_depth` | `int` | `10` | Maximum descent depth (prevents infinite loops on cycles). |
 | `embed_fn` |  | `None` | Callable ``(list[str]) -> np.ndarray`` used to embed node texts when their vectors are not already in the store.  When ``None``, nodes missing from the store are skipped. |
+| `tree_name` | `Optional[str]` | `None` |  |
+| `generation_id` | `int` | `0` |  |
 
 Returns: `list[str]` — List of ``node_id`` strings in beam-descent order (higher-ranked nodes appear first).  May be empty if no embeddings are available.
 

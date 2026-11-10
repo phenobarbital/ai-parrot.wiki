@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.dispatchers.gemini
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/gemini.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/gemini.py)
 
 GeminiCodeDispatcher — orchestration glue between AgentsFlow and Gemini CLI.
 

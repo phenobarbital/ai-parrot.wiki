@@ -1,17 +1,21 @@
 # parrot.sdd.scripts.worktree_environment
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/scripts/worktree_environment.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/sdd/scripts/worktree_environment.py)
 
 Protect shared Python environments when executing SDD worktree commands.
 
 This file deliberately uses only the standard library and can run directly as
 a Claude hook, even when importing the rest of Parrot is unavailable.
 
+## Attribute `AGY_FILE_TOOLS`
+
 ## Attribute `BACKENDS`
 
 ## Attribute `BACKSTOP_MARGIN_RATIO`
 
 ## Attribute `CLAUDE_SCRATCH_ROOT`
+
+## Attribute `CODER_EVIDENCE_DIR`
 
 ## Attribute `DEGRADED_BANNER`
 
@@ -37,7 +41,20 @@ a Claude hook, even when importing the rest of Parrot is unavailable.
 
 ## Attribute `UID_MAP_PATH`
 
-## Attribute `WORKTREE_ADMIN_DIR`
+## Function `agy_verdict`
+
+Return an Antigravity permission decision for one PreToolUse payload.
+
+`agy_verdict(payload: dict[str, Any], *, root: Path, backend: str, unattended: bool) -> tuple[Literal['deny', 'ask'], str, dict[str, str] | None]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `payload` | `dict[str, Any]` |  | The Antigravity event payload. |
+| `root` | `Path` |  | The active checkout root supplied by the caller. |
+| `backend` | `str` |  | The configured sandbox backend. |
+| `unattended` | `bool` |  | Whether the worker runs without an operator. |
+
+Returns: `tuple[Literal['deny', 'ask'], str, dict[str, str] | None]` — A decision, reason, and optional shallow ``CommandLine`` overwrite.
 
 ## Function `bounded_shell_argv`
 
@@ -69,6 +86,29 @@ command.
 `claude_scratch_root() -> Path`
 
 Returns: `Path` — The resolved root directory, private to the current user.
+
+## Function `coder_evidence_dirs`
+
+Return the primary checkout's sdd-coder evidence store for a linked worktree.
+
+``parrot sdd task review prepare`` and ``parrot sdd task finalize`` resolve
+the store to ``<primary>/artifacts/logs/sdd-coder-usage`` and write the
+review checkpoint and the task journal there. Only that directory is
+returned: the rest of ``artifacts/`` holds Python the unsandboxed host
+executes and stays read-only.
+
+Unlike :func:`shared_ledger_dirs`, a missing directory is created rather
+than skipped: the store does not exist before the first execution, and
+Bubblewrap cannot bind a path that is not there.
+
+`coder_evidence_dirs(root: Path, git_dir: Path | None) -> tuple[Path, ...]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `root` | `Path` |  | The checkout root resolved for the command's working directory. |
+| `git_dir` | `Path \| None` |  | The common Git directory, or ``None`` outside a repository. |
+
+Returns: `tuple[Path, ...]` — The evidence directory to bind writable, or an empty tuple for the primary checkout (already writable) and when it cannot be created.
 
 ## Function `command_policy_error`
 
@@ -136,7 +176,7 @@ Bash call is wrapped by this module, a single raise denies *every*
 subsequent command — the session loses its own shell and cannot even
 ``cd`` back to the primary checkout. Anchoring on the nearest surviving
 ancestor keeps the sandbox on a real directory instead: for a removed
-worktree that is the primary checkout's ``.claude/worktrees``, so the next
+worktree that is the primary checkout's worktree root, so the next
 command lands back inside the primary checkout.
 
 `existing_directory(path: Path) -> Path`
@@ -151,7 +191,9 @@ Returns: `Path` — The resolved directory, or the closest ancestor that still e
 
 Apply guards and file checks for one of three backends; deny invalid modes.
 
-* ``bubblewrap`` (the keyword default; explicit legacy): always wrap in ``bwrap``.
+* ``bubblewrap`` (the keyword default; explicit legacy): wraps in ``bwrap`` unless a token-authenticated
+  legacy shell prefix is active, in which case the prefix already applies Bubblewrap and a plain command
+  is left unchanged.
 * ``claude-native`` (launcher): never nest ``bwrap``. The launcher's backend variable is trusted (the
   hook cannot see the sandbox), so there is no runtime check; the command is rewritten only when its
   environment differs from the inherited one, the guard/RTK changed it, or it carries an explicit
@@ -186,10 +228,12 @@ Serve a native PreToolUse hook without importing application dependencies.
 Build a fail-closed Linux filesystem sandbox for a command and its children.
 
 Only the checkout, Git administration directory, the primary checkout's
-worktree directory (``.claude/worktrees``, so a worktree agent can run
+worktree directory (the resolved worktree root, so a worktree agent can run
 ``git worktree add/remove`` for ``/sdd-done``), the primary checkout's
 shared SDD ledger (``.parrot/ledger``, so a worktree agent can file and
-claim ledger issues), private temporary storage,
+claim ledger issues), the sdd-coder evidence store
+(``artifacts/logs/sdd-coder-usage``, so review checkpoints and task journals can be
+written), private temporary storage,
 and Claude Code's scratchpad root (``/tmp/claude-<uid>``, bound back over the
 private ``/tmp`` so a seat's scratchpad survives between commands) are
 writable. The rest of the primary checkout and existing shared
@@ -276,6 +320,24 @@ read-only.
 
 Returns: `tuple[Path, ...]` — The existing ledger directory to bind writable, or an empty tuple for the primary checkout (already writable) and for primaries without a ledger.
 
+## Function `validate_agy_write_path`
+
+Confine an Antigravity file-tool target to ``checkout``.
+
+`validate_agy_write_path(checkout: Path, raw_path: str) -> Path`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `checkout` | `Path` |  | The active checkout root. |
+| `raw_path` | `str` |  | The relative or absolute target received from Antigravity. |
+
+Returns: `Path` — The canonical target path.
+
+Raises:
+
+- `ValueError` — If the target escapes the checkout, enters Git metadata, or
+aliases a protected shared Python environment.
+
 ## Function `validate_write_path`
 
 Reject direct file-tool writes through aliases into shared environments.
@@ -292,7 +354,7 @@ Reject direct file-tool writes through aliases into shared environments.
 Return the primary checkout's worktree directory when ``root`` is a linked worktree.
 
 Linked worktrees (feature and pool checkouts) live under the primary
-checkout's ``.claude/worktrees``. ``/sdd-done`` run from inside one must
+checkout's resolved worktree root (default ``.parrot/worktrees``). ``/sdd-done`` run from inside one must
 create a throwaway ledger-snapshot worktree there and remove the feature
 worktree itself, and both operations write to that directory rather than
 to the worktree being executed in. The rest of the primary checkout is

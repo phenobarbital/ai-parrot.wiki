@@ -1,6 +1,6 @@
 # parrot.handlers.crew.redis_persistence
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/crew/redis_persistence.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/handlers/crew/redis_persistence.py)
 
 Redis Persistence for AgentsCrew Definitions.
 
@@ -20,6 +20,47 @@ Redis-based persistence for AgentsCrew definitions.
 | `redis_url` | `str` | `None` | Redis connection URL (default from config) |
 | `key_prefix` | `str` | `'crew'` | Prefix for Redis keys (default: 'crew') |
 | `db` | `int` | `2` | Redis database number (default: 2) |
+
+### Method `CrewRedis.snapshot_crew`
+
+Read both raw key states while preserving Redis and parse failures.
+
+`snapshot_crew(name: str, tenant: Optional[str] = None) -> Optional[CrewRedisSnapshot]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `name` | `str` |  | Crew name to snapshot. |
+| `tenant` | `Optional[str]` | `None` | Tenant identifier, defaulting to ``"global"``. |
+
+Returns: `Optional[CrewRedisSnapshot]` — A complete source snapshot, or ``None`` when neither source key exists.
+
+Raises:
+
+- `ValueError` — If global namespaced and legacy sources disagree.
+
+### Method `CrewRedis.delete_snapshot`
+
+Atomically remove unchanged snapshot sources and owned index entries.
+
+`delete_snapshot(snapshot: CrewRedisSnapshot) -> CrewRedisCleanupResult`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `snapshot` | `CrewRedisSnapshot` |  | Exact Redis state captured by :meth:`snapshot_crew`. |
+
+Returns: `CrewRedisCleanupResult` — The outcome of the conditional cleanup.
+
+Raises:
+
+- `RuntimeError` — If the configured client targets Redis Cluster.
+
+### Method `CrewRedis.list_all_crews_strict`
+
+List all crew identities while propagating every Redis failure.
+
+`list_all_crews_strict() -> List[Dict[str, str]]`
+
+Returns: `List[Dict[str, str]]` — Tenant/name entries from namespaced and legacy inventory sets.
 
 ### Method `CrewRedis.save_crew`
 
@@ -169,9 +210,32 @@ Delete all crews from Redis (use with caution).
 
 Returns: `int` — Number of crews deleted
 
-## Alias `REDIS_URL`
+## Class `CrewRedisCleanupResult`
 
-Re-exported from [`parrot.conf.REDIS_URL`](API-Reference-parrot.conf).
+Outcome of an atomic source cleanup attempt.
+
+## Class `CrewRedisSnapshot`
+
+Exact source states and parsed definition captured for one tenant/name.
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `tenant` | `str` |  |  |
+| `name` | `str` |  |  |
+| `namespaced_raw` | `str \| None` |  |  |
+| `legacy_raw` | `str \| None` |  |  |
+| `definition` | `CrewDefinition` |  |  |
+| `mapping_ids` | `list[str]` |  |  |
+
+## Alias `crew_definition_from_dict`
+
+Re-exported from [`parrot.handlers.crew.definition_codec.crew_definition_from_dict`](API-Reference-parrot.handlers.crew.definition_codec).
+
+## Alias `strip_unknown_keys`
+
+Re-exported from [`parrot.handlers.crew.definition_codec.strip_unknown_keys`](API-Reference-parrot.handlers.crew.definition_codec).
 
 ## Function `test_crew_redis`
 

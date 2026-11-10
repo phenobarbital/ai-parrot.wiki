@@ -1,6 +1,6 @@
 # parrot_tools.shell_tool.security
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/shell_tool/security.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/shell_tool/security.py)
 
 ShellTool Security — re-export shim (FEAT-252).
 

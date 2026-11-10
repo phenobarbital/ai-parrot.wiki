@@ -1,6 +1,6 @@
 # parrot.outputs.formats.generators.streamlit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-visualizations/src/parrot/outputs/formats/generators/streamlit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-visualizations/src/parrot/outputs/formats/generators/streamlit.py)
 
 ## Alias `AbstractAppGenerator`
 

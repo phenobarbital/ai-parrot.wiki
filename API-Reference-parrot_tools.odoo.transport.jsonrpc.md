@@ -1,6 +1,6 @@
 # parrot_tools.odoo.transport.jsonrpc
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/odoo/transport/jsonrpc.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/odoo/transport/jsonrpc.py)
 
 Legacy JSON-RPC 2.0 transport — adapts the existing async OdooInterface.
 

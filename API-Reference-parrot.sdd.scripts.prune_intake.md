@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.prune_intake
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/scripts/prune_intake.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/sdd/scripts/prune_intake.py)
 
 ``prune_intake.py`` — prune stale /sdd-spec intake staging (FEAT-577).
 

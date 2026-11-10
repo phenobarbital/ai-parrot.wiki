@@ -1,6 +1,6 @@
 # parrot.auth.oauth2.descriptor
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/auth/oauth2/descriptor.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/auth/oauth2/descriptor.py)
 
 Typed OAuth2 provider descriptors (FEAT-773 M3, S10).
 

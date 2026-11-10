@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.green_cache
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/green_cache.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/green_cache.py)
 
 Content-addressed green cache across merges within one feature (FEAT-699, spec §3 Module 4).
 
@@ -104,6 +104,20 @@ Delete the store (no-op outside git or when absent).
 | `worktree` | `Path` |  |  |
 
 ## Attribute `logger`
+
+## Function `namespace_for`
+
+Return the one namespace every driver uses for this feature/base/contract.
+
+`namespace_for(*, feature_id: str, base_ref: str, contract: TestContract | None) -> str`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `feature_id` | `str` |  | ``FEAT-<NNN>`` / ``BRIEF-<KEY>`` the cache belongs to. |
+| `base_ref` | `str` |  | Baseline ref, e.g. ``origin/dev``. |
+| `contract` | `TestContract \| None` |  | The feature's test contract, or ``None`` when it declares none. |
+
+Returns: `str` — ``cache_namespace`` with ``contract.digest``, or ``""`` when there is no contract.
 
 ## Function `record_green`
 

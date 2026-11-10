@@ -1,6 +1,6 @@
 # parrot_tools.scraping.page_snapshot
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-tools/src/parrot_tools/scraping/page_snapshot.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/scraping/page_snapshot.py)
 
 Page snapshot builder for LLM-based plan generation.
 

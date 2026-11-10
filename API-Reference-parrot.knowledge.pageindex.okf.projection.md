@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.okf.projection
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/okf/projection.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/pageindex/okf/projection.py)
 
 Deterministic sidecar and index.md generation for OKF.
 
@@ -20,8 +20,8 @@ Design notes (from spec §2.2, D1, D8):
   compatibility, because ``_NODE_ID_RE`` only allows ``[A-Za-z0-9_-]{1,64}``.
 - Body content is preserved verbatim; only the frontmatter header is
   prepended/replaced.
-- Old ``<node_id>.md`` sidecars are cleaned up when a concept_id sidecar is
-  written.
+- Legacy ``<node_id>.md`` sidecars are retained here and removed later by the
+  content-store sweep after the generation grace period.
 
 ## Alias `NodeContentStore`
 
@@ -38,7 +38,7 @@ Fields:
 | `tree_name` | `str` |  | Name of the tree that was projected. |
 | `nodes_projected` | `int` | `0` | Number of nodes written. |
 | `files_written` | `list[str]` |  | Concept_id-keyed filenames written. |
-| `old_files_removed` | `list[str]` |  | Legacy node_id-keyed filenames removed. |
+| `old_files_removed` | `list[str]` |  | Reserved compatibility field; projection leaves it empty. |
 
 ## Alias `flatten_concept_id_for_filename`
 
@@ -89,9 +89,11 @@ Regenerate all sidecars from the authoritative JSON tree.
 
 For each node in the tree:
 1. Derive the flat concept_id filename.
-2. Load the existing body (try concept_id key first, then node_id).
+2. Load the existing body (body_ref blob, then concept_id, then node_id).
 3. Combine frontmatter + body and write via ``content_store.save()``.
-4. Remove the old ``<node_id>.md`` file if a different key was used.
+
+Legacy ``<node_id>.md`` files are retained for readers of older generations;
+``NodeContentStore.sweep_unreferenced`` removes them after the grace period.
 
 This function is byte-deterministic: two runs on the same tree JSON
 produce identical file contents.
@@ -104,7 +106,7 @@ produce identical file contents.
 | `tree_name` | `str` |  | PageIndex tree name. |
 | `content_store` | `NodeContentStore` |  | NodeContentStore instance for reading/writing sidecars. |
 
-Returns: `ProjectionReport` — ``ProjectionReport`` with counts and filenames of written/removed files.
+Returns: `ProjectionReport` — ``ProjectionReport`` with counts and filenames of written files.
 
 ## Alias `structure_to_list`
 

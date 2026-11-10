@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.comparison.scoring
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/comparison/scoring.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/comparison/scoring.py)
 
 Per-facing decision, multi-photo merge and scoring for migrated planogram types (FEAT-574).
 

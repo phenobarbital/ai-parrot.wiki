@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.models.telemetry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/models/telemetry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/models/telemetry.py)
 
 Per-attempt telemetry transport for coding-agent dispatch loops (FEAT-554).
 

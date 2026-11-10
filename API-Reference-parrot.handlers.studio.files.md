@@ -1,6 +1,6 @@
 # parrot.handlers.studio.files
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/files.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/handlers/studio/files.py)
 
 Studio per-agent asset file management — identity/kb/skills CRUD
 (FEAT-467 TASK-2514).

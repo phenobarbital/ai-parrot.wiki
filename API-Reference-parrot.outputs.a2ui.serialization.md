@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.serialization
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/serialization.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/outputs/a2ui/serialization.py)
 
 A2UI serialization layer — the *sole* owner of the protocol ``version`` field.
 

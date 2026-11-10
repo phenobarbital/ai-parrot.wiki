@@ -1,6 +1,6 @@
 # parrot.clients.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/clients/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/clients/base.py)
 
 ## Alias `AIMessage`
 
@@ -27,6 +27,7 @@ Attributes:
 | `client_name` | `str` |  |
 | `credential_env` | `Optional[Tuple[str, ...]]` |  |
 | `budget_supported_methods` | `FrozenSet[str]` |  |
+| `supports_tool_loop` | `bool` |  |
 | `tool_format` | `Optional[ToolFormat]` |  |
 | `BASIC_SYSTEM_PROMPT` | `str` |  |
 | `model` | `str` |  |

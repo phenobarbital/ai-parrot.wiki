@@ -1,8 +1,8 @@
 # parrot.sdd.scripts.review_checkpoint
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/sdd/scripts/review_checkpoint.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/sdd/scripts/review_checkpoint.py)
 
-Prepare or validate the durable review handoff from authoritative local state.
+Prepare, validate, or record the durable review handoff from authoritative local state.
 
 Spec `sdd/specs/sdd-execution-optimization.spec.md` (FEAT-584), module M4
 (R5 "Checkpoint antes del code reviewer"). Every fact this CLI reports comes
@@ -27,13 +27,29 @@ Re-exported from [`parrot.flows.dev_loop.sdd_coder.checkpoint.CheckpointIncomple
 
 Re-exported from [`parrot.flows.dev_loop.sdd_coder.checkpoint.CheckpointStaleError`](API-Reference-parrot.flows.dev_loop.sdd_coder.checkpoint).
 
+## Alias `EvidenceCorruptionError`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.evidence.EvidenceCorruptionError`](API-Reference-parrot.flows.dev_loop.sdd_coder.evidence).
+
 ## Alias `ExecutionEvidenceStore`
 
 Re-exported from [`parrot.flows.dev_loop.sdd_coder.evidence.ExecutionEvidenceStore`](API-Reference-parrot.flows.dev_loop.sdd_coder.evidence).
 
+## Alias `GIT_TIMEOUT_S`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.checkpoint.GIT_TIMEOUT_S`](API-Reference-parrot.flows.dev_loop.sdd_coder.checkpoint).
+
+## Alias `ReviewArtifact`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.ReviewArtifact`](API-Reference-parrot.flows.dev_loop.sdd_coder.optimization_models).
+
 ## Alias `ReviewCheckpoint`
 
 Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.ReviewCheckpoint`](API-Reference-parrot.flows.dev_loop.sdd_coder.optimization_models).
+
+## Alias `git_env`
+
+Re-exported from [`parrot.flows.dev_loop.procs.git_env`](API-Reference-parrot.flows.dev_loop.procs).
 
 ## Alias `load_review_checkpoint`
 
@@ -41,9 +57,12 @@ Re-exported from [`parrot.flows.dev_loop.sdd_coder.checkpoint.load_review_checkp
 
 ## Function `main`
 
-Prepare/validate: same codes and JSON output with a reference to the checkpoint.
+Prepare, validate, or record reviews with stable JSON output.
 
 Exit codes: 0 success, 1 operation error, 2 invalid input, 3 stale/busy.
+
+``record`` without ``--execution-id`` generates a fresh execution UUID; the
+output reports it as ``execution_id`` with ``execution_id_generated: true``.
 
 `main(argv: list[str] | None = None) -> int`
 
@@ -60,6 +79,14 @@ Re-exported from [`parrot.flows.dev_loop.sdd_coder.checkpoint.prepare_review_che
 ## Alias `resolve_durable_root`
 
 Re-exported from [`parrot.flows.dev_loop.sdd_coder.telemetry.resolve_durable_root`](API-Reference-parrot.flows.dev_loop.sdd_coder.telemetry).
+
+## Alias `resolve_index_path`
+
+Re-exported from [`parrot.flows.dev_loop.task_scheduler.resolve_index_path`](API-Reference-parrot.flows.dev_loop.task_scheduler).
+
+## Alias `run_bounded`
+
+Re-exported from [`parrot.flows.dev_loop.procs.run_bounded`](API-Reference-parrot.flows.dev_loop.procs).
 
 ## Alias `validate_review_checkpoint`
 

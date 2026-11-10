@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.remote
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/remote.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/remote.py)
 
 Minimal MCP Streamable HTTP client for one remote wiki mount (FEAT-569).
 
