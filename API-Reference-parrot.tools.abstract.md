@@ -1,6 +1,6 @@
 # parrot.tools.abstract
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/tools/abstract.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/abstract.py)
 
 Abstract Tool base class for all function-calling tools.in ai-parrot framework.
 
@@ -223,6 +223,29 @@ Re-exported from [`parrot.conf.STATIC_DIR`](API-Reference-parrot.conf).
 
 Re-exported from [`parrot.core.events.lifecycle.events.ToolCallFailedEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
+## Class `ToolExecutionRoute`
+
+Where one tool call runs: the remote executor and the envelope settings it receives.
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `executor` | `AbstractToolExecutor` | The executor the call is handed to. |
+| `remote_timeout_seconds` | `int` | The envelope's ``timeout_seconds``. |
+| `webhook_callback_url` | `Optional[str]` | The envelope's ``webhook_callback_url``, or ``None``. |
+
+## Class `ToolOutputGuards`
+
+TOOL_OUTPUT guard settings one ``ToolManager`` dispatch applies to a tool's result.
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `enable_redaction` | `bool` | Whether the legacy secret/PII redaction opt-in is on for this call. |
+| `pipeline` | `Optional[Any]` | The owning bot's TOOL_OUTPUT ``GuardrailPipeline``, or ``None`` (the default ``SecretsGuardrail`` fallback applies). |
+
 ## Class `ToolResult`
 
 Standardized tool result format.
@@ -282,6 +305,14 @@ The value is set by the tool-loop seam (FEAT-264) just before
 
 Returns: `Optional[Any]` — The resolved credential (token, API-key dict, …) or ``None`` if not in a credentialed execution context.
 
+## Function `current_tool_output_guards`
+
+Return the dispatching manager's TOOL_OUTPUT guards for the running call.
+
+`current_tool_output_guards() -> Optional[ToolOutputGuards]`
+
+Returns: `Optional[ToolOutputGuards]` — The guards bound by ``ToolManager`` for the current ``tool.execute()``, or ``None`` outside a manager dispatch.
+
 ## Alias `current_turn_tracker`
 
 Re-exported from [`parrot.auth.retry_safety.current_turn_tracker`](API-Reference-parrot.auth.retry_safety).
@@ -291,3 +322,41 @@ Re-exported from [`parrot.auth.retry_safety.current_turn_tracker`](API-Reference
 Re-exported from [`parrot.tools.execution_gates`](API-Reference-parrot.tools).
 
 ## Attribute `logger`
+
+## Function `tool_execution_route_scope`
+
+Bind a dispatch's route decision for ``tool`` around the enclosed ``tool.execute()``.
+
+Enter and exit in the same task (``ToolManager._call_tool_execute()`` wraps
+the awaited ``tool.execute()``); the previous binding is restored with the
+``set()`` token, so a nested dispatch through another manager restores the
+outer one on exit. Only ``tool`` itself reads the binding
+(:meth:`AbstractTool._execution_route`), and only while the dispatch runs:
+on exit the binding is deactivated, so a task spawned inside the dispatch
+that calls ``tool`` afterwards uses its registration route.
+
+`tool_execution_route_scope(tool: AbstractTool, route: Optional[ToolExecutionRoute]) -> Generator[Optional[ToolExecutionRoute], None, None]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `tool` | `AbstractTool` |  | The tool instance this dispatch runs. |
+| `route` | `Optional[ToolExecutionRoute]` |  | The dispatching manager's route, or ``None`` to run in-process. |
+
+Returns: `Generator[Optional[ToolExecutionRoute], None, None]`
+
+## Function `tool_output_guards_scope`
+
+Bind ``guards`` for the enclosed ``tool.execute()`` call.
+
+Enter and exit in the same task (``ToolManager._call_tool_execute()`` wraps
+the awaited ``tool.execute()``); the previous value is restored with the
+``set()`` token, so a nested dispatch through another manager restores the
+outer manager's guards on exit.
+
+`tool_output_guards_scope(guards: ToolOutputGuards) -> Generator[ToolOutputGuards, None, None]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `guards` | `ToolOutputGuards` |  | The dispatching manager's guards for this call. |
+
+Returns: `Generator[ToolOutputGuards, None, None]`

@@ -1,6 +1,6 @@
 # parrot_loaders.videolocal
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-loaders/src/parrot_loaders/videolocal.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-loaders/src/parrot_loaders/videolocal.py)
 
 ## Alias `BaseVideoLoader`
 

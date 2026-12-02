@@ -1,6 +1,6 @@
 # parrot.memory.dream.brain
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/memory/dream/brain.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/dream/brain.py)
 
 BrainStore — lean wiki writer/reader for the dream cycle (FEAT-390).
 
@@ -65,6 +65,58 @@ Degrades gracefully: any exception or empty result set returns
 | `max_tokens` | `int` | `600` | Token budget for the packed text. |
 
 Returns: `str` — Packed, budgeted text block, or ``""`` on no results / error.
+
+### Method `BrainStore.list_pages`
+
+Return page stubs without bodies, or ``[]`` when the read fails.
+
+`list_pages(category: str | None = None, limit: int = 100) -> list[dict[str, Any]]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `category` | `str \| None` | `None` |  |
+| `limit` | `int` | `100` |  |
+
+Returns: `list[dict[str, Any]]`
+
+### Method `BrainStore.get_page`
+
+Return one page with its body, or ``None`` when absent or unreadable.
+
+`get_page(page_id: str) -> dict[str, Any] | None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `page_id` | `str` |  |  |
+
+Returns: `dict[str, Any] | None`
+
+### Method `BrainStore.delete_pages`
+
+Delete the given pages and return the ids actually deleted, in input order.
+
+`delete_pages(page_ids: Sequence[str]) -> list[str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `page_ids` | `Sequence[str]` |  |  |
+
+Returns: `list[str]`
+
+### Method `BrainStore.remove_pages`
+
+Delete pages, telling a page that is gone apart from one that could not be deleted.
+
+Unlike :meth:`delete_pages`, an absent page counts as handled — the goal is that it no longer
+exists — and a failed deletion is reported instead of being only logged, so a caller can retry.
+
+`remove_pages(page_ids: Sequence[str]) -> tuple[list[str], list[str]]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `page_ids` | `Sequence[str]` |  | Page ids to delete. Duplicates are handled once. |
+
+Returns: `tuple[list[str], list[str]]` — ``(handled, failed)``: pages deleted or already absent, and pages that are still present because their deletion raised.
 
 ### Method `BrainStore.copy_page_to`
 

@@ -1,6 +1,6 @@
 # parrot.memory.redis
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/memory/redis.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/redis.py)
 
 ## Alias `ConversationHistory`
 
@@ -152,6 +152,55 @@ Raises:
 action should treat this as a degraded cache write, not
 as a lost record.
 
+### Method `RedisConversation.upsert_turn`
+
+Replace the stored turn with the same ``turn_id``, or insert it, in ONE compare-and-swap write.
+
+Runs the ``add_turn`` normalize / count / offload steps. Idempotent: replaying the same turn leaves
+one copy; the ordering fields of an existing turn never change.
+
+`upsert_turn(user_id: str, session_id: str, turn: ConversationTurn, chatbot_id: Optional[str] = None, *, create: bool = True, keep_seed_suffix: bool = False) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `user_id` | `str` |  | Owner of the conversation. |
+| `session_id` | `str` |  | Conversation session. |
+| `turn` | `ConversationTurn` |  | The turn to upsert. |
+| `chatbot_id` | `Optional[str]` | `None` | Agent key segment. |
+| `create` | `bool` | `True` | When ``True`` (default) a missing history is created holding ``turn``. When ``False`` a missing history is left missing and nothing is written: the existence check runs inside the same compare-and-swap, so the caller can seed the history first without racing an expiry. |
+| `keep_seed_suffix` | `bool` | `False` | When ``True`` and the history carries a TRUNCATED ``cold_seed`` marker, a turn that is not stored yet and sorts before the oldest stored turn is NOT inserted (it lives in the cold tier): inserting it would leave a gap between it and the seeded suffix, and a read would count the gap as coverage. The call still returns ``True`` (the history exists, nothing to seed). A seed with pending tombstone validation instead returns ``False`` without writing, so the caller must finish that validation before retrying the upsert. |
+
+Returns: `bool` — ``True`` when the turn was written or deliberately kept cold-only; ``False`` when ``create=False`` and no history exists, or ``keep_seed_suffix=True`` and the seed needs tombstone validation.
+
+Raises:
+
+- `RuntimeError` — the CAS still conflicts after ``_MERGE_MAX_ATTEMPTS`` (the caller's bus retries).
+
+### Method `RedisConversation.remove_turn`
+
+Remove the turn ``turn_id`` in ONE compare-and-swap write (``WATCH``/``MULTI``/``EXEC``).
+
+The base read-modify-write (``get_history`` -> filter -> ``update_history``) overwrote a turn appended
+between its read and its write. Here a concurrent writer aborts the transaction and the filter re-runs
+against the fresh value. Hash mode rewrites only ``turns``/``updated_at``, so a concurrent ``metadata``
+write survives as well. A legacy un-segmented history is re-keyed first (FEAT-524), exactly as
+:meth:`get_history` would, so the turn also leaves the record the bot reads next.
+
+`remove_turn(user_id: str, session_id: str, turn_id: str, chatbot_id: Optional[str] = None) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `user_id` | `str` |  | Owner of the conversation. |
+| `session_id` | `str` |  | Conversation session. |
+| `turn_id` | `str` |  | The turn to drop. |
+| `chatbot_id` | `Optional[str]` | `None` | Agent key segment. |
+
+Returns: `bool` — ``True`` when this call removed the turn; ``False`` when there is no history or it holds no such turn.
+
+Raises:
+
+- `RuntimeError` — the CAS still conflicts after ``_MERGE_MAX_ATTEMPTS`` (the deletion cleanup retries).
+
 ### Method `RedisConversation.clear_history`
 
 Clear a conversation history.
@@ -290,3 +339,11 @@ Re-exported from [`parrot.memory.compaction.omission.RedisOmissionStore`](API-Re
 ## Alias `TokenCounter`
 
 Re-exported from [`parrot.memory.compaction.tokens.TokenCounter`](API-Reference-parrot.memory.compaction.tokens).
+
+## Alias `is_hydration_pending`
+
+Re-exported from [`parrot.memory.abstract.is_hydration_pending`](API-Reference-parrot.memory.abstract).
+
+## Alias `merge_pending_history`
+
+Re-exported from [`parrot.memory.abstract.merge_pending_history`](API-Reference-parrot.memory.abstract).

@@ -1,6 +1,6 @@
 # parrot.handlers.studio.toolkit_overrides
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/handlers/studio/toolkit_overrides.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/studio/toolkit_overrides.py)
 
 Per-user toolkit override endpoints (FEAT-593): /agents/{name}/toolkits/{slug}/me.
 

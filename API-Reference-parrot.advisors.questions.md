@@ -1,6 +1,6 @@
 # parrot.advisors.questions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-advisors/src/parrot/advisors/questions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-advisors/src/parrot/advisors/questions.py)
 
 Discriminant Question Generation for Product Selection.
 

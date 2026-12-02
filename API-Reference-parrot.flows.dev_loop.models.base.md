@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.models.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/models/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/models/base.py)
 
 Pydantic v2 contracts for the dev-loop orchestration flow (FEAT-129).
 
@@ -44,6 +44,10 @@ Re-exported from [`parrot.flows.dev_loop.session_state.ChangeSet`](API-Reference
 ## Alias `ChangedFile`
 
 Re-exported from [`parrot.flows.dev_loop.session_state.ChangedFile`](API-Reference-parrot.flows.dev_loop.session_state).
+
+## Alias `CheckedPattern`
+
+Re-exported from [`parrot.memory.dynamics.models.CheckedPattern`](API-Reference-parrot.memory.dynamics.models).
 
 ## Class `CodeReviewFinding`
 
@@ -147,9 +151,11 @@ Fields:
 | `files_changed` | `List[str]` |  | EVERY file this dispatch created, modified, or deleted — repo-relative paths (e.g. 'packages/ai-parrot/src/parrot/loaders/base.py'). This MUST include the test modules you created or edited, not just the source files: downstream QA scopes the test run to these paths, so a test module you omit here is a test that never runs. Derive the list from `git diff --name-only <base>...HEAD` plus `git status --porcelain`, never from memory. |
 | `commit_shas` | `List[str]` |  |  |
 | `summary` | `str` |  |  |
+| `checked_patterns` | `list[CheckedPattern]` |  | Untrusted checked-pattern claims from this delivery. The coder engine must match them to its own attempt, exposure, and validation evidence before using them for a memory review. |
 | `incomplete_tasks` | `List[str]` |  | TASK-NNN ids that could not be completed after a retry (FEAT-323 pool mode). Empty for the single-agent path and for back-compat with pre-FEAT-323 payloads. |
 | `worker_summaries` | `List[WorkerSummary]` |  | Per-worker summaries when dispatched via a ``DevAgentPool`` (FEAT-323). Empty for the single-agent path. |
 | `merge_performed` | `bool` | `False` | True only when a ``SubWorktreeManager`` actually merged at least one wave of sub-worktrees back into the integrated feature worktree (pool path, ``isolation_mode='isolated'``). False for the single-agent path, for ``isolation_mode='shared'`` (no sub-worktrees exist, so nothing is ever merged), and for any payload an agent emits itself — an ``sdd-worker`` dispatch has no way to know whether the orchestrator will merge anything afterwards. Read by ``SynthesisNode`` to decide whether post-merge reconciliation has anything to reconcile at all. |
+| `lessons` | `List[LessonDraft]` |  | Candidate lessons learned during this attempt. |
 
 ## Class `DispatchEvent`
 
@@ -288,6 +294,10 @@ Fields:
 | --- | --- | --- | --- |
 | `agent` | `JudgeBackend` |  | Review backend (claude-code, codex, mantle). |
 | `model` | `str` | `''` | '' ⇒ use the backend's default model. |
+
+## Alias `LessonDraft`
+
+Re-exported from [`parrot.knowledge.wiki.experience.models.LessonDraft`](API-Reference-parrot.knowledge.wiki.experience.models).
 
 ## Class `LogSource`
 
@@ -513,6 +523,7 @@ Fields:
 | `task_id` | `str` |  | TASK-NNN id this dispatch must implement. |
 | `coder_feedback` | `str` | `''` | Confirmed corrections from this coder model's prior deliveries. |
 | `validation_verdict` | `str` | `''` | Rendered engine validation verdict of the failed previous attempt (FEAT-709 same-seat repair); empty on a first attempt. |
+| `experience_briefing` | `str` |  | Known pitfalls for this task. |
 | `task_file` | `str` | `''` | Repo-relative path of the task's markdown artifact, e.g. 'sdd/tasks/active/TASK-2719-tests-fable-research-primary.md'. Read THIS path — do NOT reconstruct the filename from `task_id`: the slug is per-task and is NOT the feature slug, so a reconstructed name is a guess that costs a turn. Empty when the per-spec index entry carries no `file`. |
 
 ## Class `TriageBrief`

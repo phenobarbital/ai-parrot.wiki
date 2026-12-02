@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.project
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/project.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/project.py)
 
 Per-repository wiki configuration for the ``wikitoolkit`` CLI.
 
@@ -33,6 +33,10 @@ Type: `dict[str, str]`
 ## Alias `DecisionConfig`
 
 Re-exported from [`parrot.knowledge.wiki.decisions.models.DecisionConfig`](API-Reference-parrot.knowledge.wiki.decisions.models).
+
+## Alias `ExperienceConfig`
+
+Re-exported from [`parrot.knowledge.wiki.experience.models.ExperienceConfig`](API-Reference-parrot.knowledge.wiki.experience.models).
 
 ## Attribute `GLOBAL_REGISTRY_FILENAME`
 
@@ -236,6 +240,7 @@ Fields:
 | --- | --- | --- | --- |
 | `wiki_name` | `str` | `'codebase'` | Wiki identifier; defaults to the repo directory name. |
 | `storage_dir` | `str` | `f'{PARROT_DIR}/wiki'` | Wiki storage directory, relative to the repo root. |
+| `glossary_source` | `str` | `'wiki/glossary'` | Tracked Markdown term directory, relative to the project root. |
 | `backend` | `str` | `'sqlite'` | Retrieval-plane backend (``sqlite``, ``memory``, or ``arangodb``). |
 | `include_suffixes` | `list[str]` |  | File suffixes scanned into the wiki; empty means the scanner defaults. |
 | `exclude_dirs` | `list[str]` |  | Extra directory names pruned during scans. |
@@ -255,6 +260,7 @@ Fields:
 | `decisions` | `DecisionConfig` |  | ADR decision-plane settings (FEAT-578): discovery globs, inventory bound, and the opt-in candidate-generation budget. Generation is disabled by default. |
 | `schema_plane` | `SchemaPlaneConfig` |  | SQL schema plane settings (FEAT-600); read from and written to the ``"schema"`` key of ``wiki.json``. |
 | `standup` | `StandupConfig` |  | Daily/period brief settings (FEAT-627). |
+| `experience` | `ExperienceConfig` |  | Experience-memory thresholds and hook runtime bounds (FEAT-887). |
 | `sqlite_busy_timeout` | `float` | `15.0` | Seconds a SQLite connection waits for the writer lock before giving up (FEAT-557). Bounds the wait for every wiki reader and writer on this plane; an exhausted wait surfaces as a typed WikiStoreBusy rather than 'database is locked'. |
 | `sqlite_performance_pragmas` | `bool` | `False` | Opt-in memory-oriented SQLite pragmas (mmap_size, cache_size, temp_store) (FEAT-557). Off by default so that N concurrent agents do not each map excessive memory. The safe pragmas (busy_timeout, synchronous=NORMAL, 64 MiB journal_size_limit) are always applied and are not gated by this flag. |
 | `inbox` | `InboxConfig` |  | Inbox autonomous-ingestion settings (FEAT-626). |
@@ -282,6 +288,18 @@ Directory of the shared SDD work ledger (``.parrot/ledger``, FEAT-566).
 | `root` | `Path` |  | Shared root (main checkout), not necessarily a linked worktree's own root — see ``find_shared_root``. |
 
 Returns: `Path` — ``<root>/.parrot/ledger``.
+
+### Method `WikiProjectConfig.glossary_path`
+
+Directory of the repository glossary plane (``.parrot/glossary``, FEAT-917).
+
+`glossary_path(root: Path) -> Path`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `root` | `Path` |  | Shared root (main checkout). |
+
+Returns: `Path` — ``<root>/.parrot/glossary``.
 
 ### Method `WikiProjectConfig.schema_path`
 

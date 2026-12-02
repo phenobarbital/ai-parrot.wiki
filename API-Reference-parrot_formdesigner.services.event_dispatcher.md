@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.event_dispatcher
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/parrot-formdesigner/src/parrot_formdesigner/services/event_dispatcher.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/event_dispatcher.py)
 
 Form lifecycle event dispatcher — FEAT-188.
 
@@ -90,7 +90,7 @@ Returns: `dict[str, Any]` — A new dict with ``overrides`` applied (``base`` is
 
 Resolve and run the handler bound to ``event`` for ``form``.
 
-`dispatch(event: FormEventName, *, form: FormSchema, request: web.Request, tenant: str | None, auth_context: Any, payload: Mapping[str, Any] | None = None, schema_dump: Mapping[str, Any] | None = None, error: BaseException | None = None) -> EventResolution`
+`dispatch(event: FormEventName, *, form: FormSchema, request: web.Request, tenant: str | None, auth_context: Any, payload: Mapping[str, Any] | None = None, schema_dump: Mapping[str, Any] | None = None, error: BaseException | None = None, submission_id: str | None = None, llm_validation: Mapping[str, Any] | None = None) -> EventResolution`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -102,6 +102,8 @@ Resolve and run the handler bound to ``event`` for ``form``.
 | `payload` | `Mapping[str, Any] \| None` | `None` | Submission data (present for submit events). |
 | `schema_dump` | `Mapping[str, Any] \| None` | `None` | Rendered schema dict (present for open / schema_loaded). |
 | `error` | `BaseException \| None` | `None` | The exception that triggered ``onError`` (if applicable). |
+| `submission_id` | `str \| None` | `None` | Id of the committed submission (``onAfterSubmit`` only). |
+| `llm_validation` | `Mapping[str, Any] \| None` | `None` | The persisted ``context["llm_validation"]`` plausibility verdict, or ``None`` when no check was configured or requested (``onAfterSubmit`` only). |
 
 Returns: `EventResolution` — An ``EventResolution``. If no binding is declared for ``event`` on ``form``, returns an empty ``EventResolution()`` (no-op).
 

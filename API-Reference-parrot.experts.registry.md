@@ -1,6 +1,6 @@
 # parrot.experts.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/experts/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/experts/registry.py)
 
 ExpertRegistry: discover, seed, build and register domain experts (FEAT-778 M2).
 
@@ -31,6 +31,10 @@ Re-exported from [`parrot.experts.models.DuplicateExpertError`](API-Reference-pa
 ## Alias `EXPERTS_DIRNAME`
 
 Re-exported from [`parrot.experts.loader.EXPERTS_DIRNAME`](API-Reference-parrot.experts.loader).
+
+## Alias `EpisodeSource`
+
+Re-exported from [`parrot.experts.knowledge.sources.episodes.EpisodeSource`](API-Reference-parrot.experts.knowledge.sources.episodes).
 
 ## Alias `ExpertAgent`
 

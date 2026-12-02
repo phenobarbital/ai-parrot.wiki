@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.effort
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/effort.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/effort.py)
 
 Per-seat reasoning-effort resolution for sdd-coder attempts (pure, leaf module).
 

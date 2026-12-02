@@ -1,8 +1,8 @@
 # parrot.memory.dream
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/memory/dream/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/dream/__init__.py)
 
-Dream-cycle package: episodic -> wiki brain consolidation (FEAT-390).
+Scoped agent-brain and dream-cycle package (FEAT-889, FEAT-390).
 
 Exposes the data models, persistence helpers, and pipeline classes for the
 dream-cycle. See ``sdd/specs/dream-cycle-brain-consolidation.spec.md`` for
@@ -19,6 +19,11 @@ from ``import parrot.memory`` unconditionally).
 ## Submodules
 
 - [`parrot.memory.dream.brain`](API-Reference-parrot.memory.dream.brain)
+- [`parrot.memory.dream.eligibility`](API-Reference-parrot.memory.dream.eligibility)
+- [`parrot.memory.dream.lease`](API-Reference-parrot.memory.dream.lease)
 - [`parrot.memory.dream.models`](API-Reference-parrot.memory.dream.models)
 - [`parrot.memory.dream.runner`](API-Reference-parrot.memory.dream.runner)
 - [`parrot.memory.dream.scheduler`](API-Reference-parrot.memory.dream.scheduler)
+- [`parrot.memory.dream.scope`](API-Reference-parrot.memory.dream.scope)
+- [`parrot.memory.dream.service`](API-Reference-parrot.memory.dream.service)
+- [`parrot.memory.dream.toolkit`](API-Reference-parrot.memory.dream.toolkit)

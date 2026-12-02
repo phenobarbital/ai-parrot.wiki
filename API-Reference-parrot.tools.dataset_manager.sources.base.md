@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.sources.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/base.py)
 
 DataSource abstract base class.
 
@@ -35,6 +35,7 @@ Attributes:
 | --- | --- | --- |
 | `routing_meta` | `Dict` | Optional dict of routing hints for CapabilityRegistry. Supported keys: - ``"description"``: overrides describe() for embedding. - ``"not_for"``: list of query patterns to avoid. Example: ``{"description": "Q1 sales", "not_for": ["HR"]}`` |
 | `has_builtin_cache` | `bool` | Whether this source manages its own caching internally.  When True, DatasetManager will skip its Redis caching layer and delegate cache management (including force-refresh semantics) entirely to the source. Override to True in sources like QuerySlugSource that rely on QuerySource's own caching infrastructure. |
+| `self_governed` | `bool` | Whether this source enforces its own authorization and returns subject-scoped rows.  When True, DatasetManager does not wrap the source in AuthorizingDataSource, always re-fetches, never uses its Redis cache, keeps its DataFrame per calling subject (see ``current_owner``) and never copies it to another manager. |
 | `cache_key` | `str` | Stable, unique string for Redis keying.  The key is shared across agents — two agents registering the same logical source (e.g. same query slug) will hit the same Redis entry. |
 
 ### Method `DataSource.prefetch_schema`
@@ -81,3 +82,14 @@ to explain to the LLM what this data source contains and how to use it.
 `describe() -> str`
 
 Returns: `str` — A short descriptive string (1–2 lines).
+
+### Method `DataSource.current_owner`
+
+Opaque, stable identifier of the subject calling right now, or None.
+
+Only consulted for ``self_governed`` sources: DatasetEntry keys the loaded
+DataFrame by it.
+
+`current_owner() -> str | None`
+
+Returns: `str | None` — None by default, and None whenever no subject can be resolved.

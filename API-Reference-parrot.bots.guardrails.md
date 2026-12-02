@@ -1,6 +1,6 @@
 # parrot.bots.guardrails
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/bots/guardrails/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/guardrails/__init__.py)
 
 Unified guardrails infrastructure for AI-Parrot bots (FEAT-396).
 

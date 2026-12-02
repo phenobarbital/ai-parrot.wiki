@@ -1,6 +1,6 @@
 # parrot.integrations.msteams.commands.connect_commands
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/msteams/commands/connect_commands.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/commands/connect_commands.py)
 
 Generic Teams connection commands (FEAT-775 M3): one guarded connector for commands and automatic offers.
 

@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.feature_launcher
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/feature_launcher.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/feature_launcher.py)
 
 Host-side launcher for one prepared SDD feature worktree.
 
@@ -13,6 +13,8 @@ Standard library only: the tmux child runs this file as a script with ``python -
 ## Attribute `AGY_WORKER_ARGS`
 
 Type: `tuple[str, ...]`
+
+## Attribute `ENV_HANDOFF_NAME`
 
 ## Class `FeatureRef`
 
@@ -53,6 +55,14 @@ An operator-facing launch failure with its CLI exit code.
 | `message` | `str` |  |  |
 
 ## Attribute `OFFICIAL_AGY_INSTALL`
+
+## Attribute `RESERVED_ENV_NAMES`
+
+Type: `frozenset[str]`
+
+## Attribute `RESERVED_ENV_PREFIXES`
+
+Type: `tuple[str, ...]`
 
 ## Function `agy_environment`
 
@@ -114,18 +124,23 @@ Raises:
 - `LaunchError` — Exit code 2 for ``off``, an invalid mode or domain restrictions; exit code 1 for a
 non-Linux platform, a missing ``bwrap`` or a failed Bubblewrap capability probe.
 
+## Function `is_reserved_env_name`
+
+Return whether the launcher, sandbox, tmux or import path owns this name.
+
+`is_reserved_env_name(name: str) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `name` | `str` |  |  |
+
+Returns: `bool`
+
 ## Function `launch`
 
-Prepare and launch or attach to the worker for one feature.
+Launch a worker; ``extra_env`` overrides reach only that worker, isolated from tmux and ``os.environ``.
 
-``gh_token=False`` forwards ``--no-gh-token`` so the launcher skips host-side ``GH_TOKEN`` resolution.
-
-``base_env`` is the operator's environment captured BEFORE anything imported ``parrot``:
-that import lets navconfig load the project's settings ``.env`` (API keys and other secrets)
-into ``os.environ``. The worker and the tmux client get ``base_env``, never the loaded
-``os.environ``. ``None`` falls back to ``os.environ`` for callers that never imported parrot.
-
-`launch(key: str, *, tmux: bool, detach: bool, sandbox: str | None, allowed_domains: Sequence[str], no_upstream: bool, claude_args: Sequence[str], base_env: Mapping[str, str] | None = None, gh_token: bool = True, host: Literal['claude', 'google'] = 'claude') -> int`
+`launch(key: str, *, tmux: bool, detach: bool, sandbox: str | None, allowed_domains: Sequence[str], no_upstream: bool, claude_args: Sequence[str], base_env: Mapping[str, str] | None = None, gh_token: bool = True, host: Literal['claude', 'google'] = 'claude', extra_env: Mapping[str, str] | None = None) -> int`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -139,6 +154,7 @@ into ``os.environ``. The worker and the tmux client get ``base_env``, never the 
 | `base_env` | `Mapping[str, str] \| None` | `None` |  |
 | `gh_token` | `bool` | `True` |  |
 | `host` | `Literal['claude', 'google']` | `'claude'` |  |
+| `extra_env` | `Mapping[str, str] \| None` | `None` |  |
 
 Returns: `int`
 
@@ -190,6 +206,8 @@ Return the pre-TASK-5119 session name ``sdd-<FEAT-ID>``, still honoured for live
 
 Returns: `str`
 
+## Attribute `logger`
+
 ## Function `main`
 
 Parse the tmux child mode and launch Claude from its prepared worktree.
@@ -202,6 +220,24 @@ Parse the tmux child mode and launch Claude from its prepared worktree.
 
 Returns: `int`
 
+## Function `parse_env_assignments`
+
+Parse ``NAME=VALUE`` assignments or bare ``NAME`` snapshot names.
+
+`parse_env_assignments(values: Sequence[str], base_env: Mapping[str, str]) -> dict[str, str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `values` | `Sequence[str]` |  | Raw ``--env`` values, in order; the last assignment of a name wins. |
+| `base_env` | `Mapping[str, str]` |  | Environment snapshot used to resolve bare names. |
+
+Returns: `dict[str, str]` — The validated name to value mapping.
+
+Raises:
+
+- `LaunchError` — Exit code 2 for an invalid or reserved name, an unset bare name or a NUL in a value.
+Messages carry the variable name only, never its value.
+
 ## Function `prepare_upstream`
 
 Synchronize a feature branch with origin without resolving divergence.
@@ -213,6 +249,23 @@ Synchronize a feature branch with origin without resolving divergence.
 | `worktree` | `Path` |  |  |
 
 Returns: `str`
+
+## Function `read_env_handoff`
+
+Validate ownership, mode and payload; delete file and directory before returning.
+
+`read_env_handoff(path: Path) -> dict[str, str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `path` | `Path` |  |  |
+
+Returns: `dict[str, str]`
+
+Raises:
+
+- `LaunchError` — Exit code 2 for a missing, symlinked, non-regular, foreign-owned, group/other
+accessible or malformed handoff. The message never contains payload content.
 
 ## Function `require_official_agy`
 
@@ -293,3 +346,15 @@ guard keep working.
 | `slug` | `str` |  | Feature (spec) slug, e.g. ``simple-agent``. |
 
 Returns: `str` — ``sdd-<feature id>-<slug>`` lower-cased, with characters tmux rejects (``.``, ``:``) replaced by ``-`` and the slug truncated to keep the name within 64 characters.
+
+## Function `write_env_handoff`
+
+Write a flat JSON mapping to an exclusive 0600 file in a new 0700 directory.
+
+`write_env_handoff(extra_env: Mapping[str, str]) -> Path`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `extra_env` | `Mapping[str, str]` |  |  |
+
+Returns: `Path` — The path of the written file; the child consumes and deletes it with :func:`read_env_handoff`.

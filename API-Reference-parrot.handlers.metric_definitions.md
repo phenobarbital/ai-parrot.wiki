@@ -1,6 +1,6 @@
 # parrot.handlers.metric_definitions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/handlers/metric_definitions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/metric_definitions.py)
 
 REST lane of the FEAT-756 metric registry: /api/v1/metrics[/schema|/{metric_id}].
 

@@ -1,6 +1,6 @@
 # parrot_tools.dataset_manager.sources
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/dataset_manager/sources/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/dataset_manager/sources/__init__.py)
 
 Backward-compat re-export — canonical location is parrot.tools.dataset_manager.sources.
 

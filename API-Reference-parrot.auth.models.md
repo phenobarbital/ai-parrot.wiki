@@ -1,12 +1,13 @@
 # parrot.auth.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/auth/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/auth/models.py)
 
 Policy Rule Configuration models for AI-Parrot PBAC.
 
 This module provides the ``PolicyRuleConfig`` Pydantic model for declaring
 access rules at the bot/agent level. Rules are converted to the policy dict
-format expected by ``PolicyEvaluator.load_policies()``.
+format consumed by ``PolicyLoader.load_from_dict()``. The resulting
+``ResourcePolicy`` objects can then be passed to ``PolicyEvaluator.load_policies()``.
 
 Typical usage::
 
@@ -76,7 +77,7 @@ Raises:
 
 Convert this rule to a navigator-auth policy dict.
 
-Produces the dict format expected by ``PolicyEvaluator.load_policies()``,
+Produces a policy entry for ``PolicyLoader.load_from_dict()``,
 which mirrors the YAML policy schema used in ``policies/agents.yaml``.
 
 Example::

@@ -1,6 +1,6 @@
 # parrot.skills.tenancy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/skills/tenancy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/skills/tenancy.py)
 
 Per-tenant skill primitives (FEAT-707).
 
@@ -18,9 +18,9 @@ Attributes:
 | `active` | `Token` |  |
 | `turn` | `Token` |  |
 
-## Attribute `RESERVED_TENANT_NAMES`
+## Alias `RESERVED_TENANT_NAMES`
 
-Type: `frozenset[str]`
+Re-exported from [`parrot.utils.tenancy.RESERVED_TENANT_NAMES`](API-Reference-parrot.utils.tenancy).
 
 ## Attribute `SKILLS_DIRNAME`
 
@@ -132,6 +132,10 @@ Fields:
 | `shadowed_triggers` | `tuple[str, ...]` | `()` |  |
 | `dropped` | `tuple[str, ...]` | `()` |  |
 
+## Alias `bind_request_tenant`
+
+Re-exported from [`parrot.utils.tenancy.bind_request_tenant`](API-Reference-parrot.utils.tenancy).
+
 ## Function `bind_skill_tenant`
 
 Bind ``tenant`` for the current task and return its reset token.
@@ -151,6 +155,10 @@ Return the request-local trigger-activated skill, if any.
 `current_active_skill() -> Optional[SkillDefinition]`
 
 Returns: `Optional[SkillDefinition]`
+
+## Alias `current_request_tenant`
+
+Re-exported from [`parrot.utils.tenancy.current_request_tenant`](API-Reference-parrot.utils.tenancy).
 
 ## Function `current_skill_tenant`
 
@@ -210,6 +218,21 @@ Restore the skills captured by :func:`enter_active_skill_scope`.
 | --- | --- | --- | --- |
 | `token` | `ActiveSkillScope` |  |  |
 
+## Function `isolated_skill_scope`
+
+Hide the request's active skill from an internal LLM call, then restore it.
+
+A nested ``invoke()``/``ask()`` builds its own system prompt, which would
+otherwise consume the skill before the user's request gets it.
+
+`isolated_skill_scope() -> Iterator[None]`
+
+Returns: `Iterator[None]`
+
+## Alias `reset_request_tenant`
+
+Re-exported from [`parrot.utils.tenancy.reset_request_tenant`](API-Reference-parrot.utils.tenancy).
+
 ## Function `reset_skill_tenant`
 
 Undo a prior :func:`bind_skill_tenant` call.
@@ -251,22 +274,6 @@ Raises:
 
 - `ValueError` — If the tenant is invalid or the resolved path escapes ``agent_root``.
 
-## Alias `validate_path_segment`
+## Alias `validate_tenant_id`
 
-Re-exported from [`parrot.utils.paths.validate_path_segment`](API-Reference-parrot.utils.paths).
-
-## Function `validate_tenant_id`
-
-Return ``value`` when it is a safe, non-reserved tenant id.
-
-`validate_tenant_id(value: str) -> str`
-
-| Parameter | Type | Default | Description |
-| --- | --- | --- | --- |
-| `value` | `str` |  |  |
-
-Returns: `str`
-
-Raises:
-
-- `ValueError` — If ``value`` is not a safe single path segment or is reserved.
+Re-exported from [`parrot.utils.tenancy.validate_tenant_id`](API-Reference-parrot.utils.tenancy).

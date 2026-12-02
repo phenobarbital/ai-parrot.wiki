@@ -1,6 +1,6 @@
 # parrot.voice.transcriber.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/voice/transcriber/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/voice/transcriber/models.py)
 
 Voice Transcription Data Models.
 
@@ -18,6 +18,8 @@ Available transcription backends.
 - OPENAI_WHISPER: Cloud-based transcription using OpenAI Whisper API
 - MOONSHINE: Opt-in sub-second local transcription using Moonshine ONNX
   models (added in FEAT-231)
+- GEMINI: Cloud-based transcription with a Gemini model through
+  ``GoogleGenAIClient.transcribe_audio``
 
 ## Class `TranscriptionResult`
 
@@ -49,7 +51,8 @@ Fields:
 | `enabled` | `bool` | `True` | Enable voice note processing |
 | `backend` | `TranscriberBackend` | `TranscriberBackend.FASTER_WHISPER` | Transcription backend to use |
 | `model_size` | `str` | `'small'` | Whisper model size (tiny, base, small, medium, large-v3) |
-| `language` | `Optional[str]` | `None` | Force language (ISO 639-1 code, e.g., 'en', 'es'). None = auto-detect |
+| `model` | `Optional[str]` | `None` | Model id for the gemini backend (e.g. 'gemini-3.8-flash'). None = backend default |
+| `language` | `Optional[str]` | `None` | Force language (ISO 639-1 code such as 'en', or a BCP-47 tag such as 'es-ES'; Whisper backends use only the primary subtag). None = auto-detect |
 | `show_transcription` | `bool` | `True` | Show transcription to user before processing |
 | `max_audio_duration_seconds` | `int` | `60` | Max audio duration to process (seconds) |
 | `openai_api_key` | `Optional[str]` | `None` | OpenAI API key (required if using openai_whisper backend) |

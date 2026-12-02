@@ -1,6 +1,6 @@
 # parrot.services.vault_token_sync
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/services/vault_token_sync.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/services/vault_token_sync.py)
 
 VaultTokenSync — store and retrieve OAuth tokens in the user's navigator
 Vault using a flat ``{provider}:{field}`` key scheme.

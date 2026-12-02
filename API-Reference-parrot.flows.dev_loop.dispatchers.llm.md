@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.dispatchers.llm
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/llm.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/llm.py)
 
 LLMCodeDispatcher — local coding-agent loop for OpenAI-compatible clients.
 
@@ -51,6 +51,10 @@ Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.DispatchOutputValid
 ## Alias `EventRegistry`
 
 Re-exported from [`parrot.core.events.lifecycle.EventRegistry`](API-Reference-parrot.core.events.lifecycle).
+
+## Alias `ExperienceInterceptor`
+
+Re-exported from [`parrot.flows.dev_loop.experience.ExperienceInterceptor`](API-Reference-parrot.flows.dev_loop.experience).
 
 ## Alias `GuardOutcome`
 

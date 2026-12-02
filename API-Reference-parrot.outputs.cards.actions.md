@@ -1,6 +1,6 @@
 # parrot.outputs.cards.actions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/outputs/cards/actions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/outputs/cards/actions.py)
 
 Pydantic models for AC 1.5 actions.
 

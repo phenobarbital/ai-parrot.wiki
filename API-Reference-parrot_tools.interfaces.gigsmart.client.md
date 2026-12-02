@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.gigsmart.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/interfaces/gigsmart/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/gigsmart/client.py)
 
 GigSmart GraphQL client — aiohttp-based transport with retry and error classification.
 

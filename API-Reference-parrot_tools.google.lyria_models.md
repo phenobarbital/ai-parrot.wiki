@@ -1,6 +1,6 @@
 # parrot_tools.google.lyria_models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/google/lyria_models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/google/lyria_models.py)
 
 Data models and NLP parameter parsing for Google Lyria music generation.
 

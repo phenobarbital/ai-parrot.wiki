@@ -1,6 +1,6 @@
 # parrot.experts.knowledge.sources.adr
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/experts/knowledge/sources/adr.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/experts/knowledge/sources/adr.py)
 
 Accepted ADRs as inline knowledge (FEAT-778 M5, consumer side).
 

@@ -1,6 +1,6 @@
 # parrot.clients.amazon.nova.mantle
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/nova/mantle.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/nova/mantle.py)
 
 Amazon Bedrock Mantle client for AI-Parrot (FEAT-407; rebased FEAT-438).
 

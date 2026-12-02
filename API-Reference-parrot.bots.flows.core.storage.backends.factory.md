@@ -1,6 +1,6 @@
 # parrot.bots.flows.core.storage.backends.factory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/bots/flows/core/storage/backends/factory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/flows/core/storage/backends/factory.py)
 
 Factory for resolving ResultStorage backends by name, instance, or env var.
 
@@ -11,6 +11,10 @@ Re-exported from [`parrot.conf.CREW_RESULT_STORAGE`](API-Reference-parrot.conf).
 ## Alias `ResultStorage`
 
 Re-exported from [`parrot.bots.flows.core.storage.backends.base.ResultStorage`](API-Reference-parrot.bots.flows.core.storage.backends.base).
+
+## Alias `default_result_storage`
+
+Re-exported from [`parrot.userstore.default_result_storage`](API-Reference-parrot.userstore).
 
 ## Function `get_result_storage`
 

@@ -1,6 +1,6 @@
 # parrot.interfaces.images.plugins.detect
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/interfaces/images/plugins/detect.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/interfaces/images/plugins/detect.py)
 
 ## Alias `ClassifyBase`
 

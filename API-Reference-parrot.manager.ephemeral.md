@@ -1,6 +1,6 @@
 # parrot.manager.ephemeral
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/manager/ephemeral.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/manager/ephemeral.py)
 
 Ephemeral user agent lifecycle models and registry.
 

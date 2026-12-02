@@ -1,6 +1,6 @@
 # parrot.memory.episodic.recall
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/memory/episodic/recall.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/episodic/recall.py)
 
 Pluggable recall strategy protocol and implementations for episodic memory.
 
@@ -40,15 +40,18 @@ The BM25 index is rebuilt from all episodes in the namespace via
 
 ### Method `HybridBM25Strategy.invalidate`
 
-Invalidate the BM25 index for a given namespace.
+Invalidate every BM25 index that a mutation in this namespace can affect.
 
-Should be called after new episodes are stored in this namespace.
+Should be called after new episodes are stored in this namespace. An index built for a
+wider filter of the same tenant and agent (one user across sessions, or the agent level)
+also holds the namespace's episodes, so every index of that tenant and agent is dropped,
+not only the one built for this exact filter.
 
 `invalidate(namespace_filter: dict[str, Any]) -> None`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `namespace_filter` | `dict[str, Any]` |  | The namespace whose index to invalidate. |
+| `namespace_filter` | `dict[str, Any]` |  | The namespace that was mutated. |
 
 ### Method `HybridBM25Strategy.search`
 
@@ -73,6 +76,14 @@ Episodes below score_threshold (applied to semantic score) are excluded.
 | `include_failures_only` | `bool` | `False` | If True, only return failure episodes. |
 
 Returns: `list[EpisodeSearchResult]` — List of episodes ranked by fused BM25 + semantic score.
+
+## Alias `MemoryNamespace`
+
+Re-exported from [`parrot.memory.episodic.models.MemoryNamespace`](API-Reference-parrot.memory.episodic.models).
+
+## Alias `MemoryState`
+
+Re-exported from [`parrot.memory.dynamics.models.MemoryState`](API-Reference-parrot.memory.dynamics.models).
 
 ## Class `RecallStrategy`
 
@@ -125,8 +136,47 @@ Search using pure vector similarity via backend.search_similar().
 
 Returns: `list[EpisodeSearchResult]` — List of episodes ranked by vector similarity.
 
+## Function `episode_state_ref`
+
+Return the durable dynamics-state key of one write-once episode.
+
+A review is admitted only for an episode whose own namespace equals the
+reviewing namespace, so the key a review commits its state under is the
+canonical key of the episode's own scope and ``v1`` content version.
+
+`episode_state_ref(episode: EpisodicMemory) -> str`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `episode` | `EpisodicMemory` |  | Stored episode. |
+
+Returns: `str` — The ``MemoryRef.canonical_key`` under which the episode's earned state is persisted.
+
 ## Alias `lazy_import`
 
 Re-exported from [`parrot._imports.lazy_import`](API-Reference-parrot._imports).
 
 ## Attribute `logger`
+
+## Function `rank_episodes`
+
+Apply the shared experiential ranking policy to episodic retrieval.
+
+The caller resolves earned dynamics state from a backend that can read it
+and passes it keyed by :func:`episode_state_ref`.  An episode without a
+resolved state, or whose state was earned under other parameters, receives
+the neutral retrievability defined by :func:`rank_candidates`.  Equal
+scores order newest first.  This adapter keeps the existing raw similarity
+on ``EpisodeSearchResult`` while exposing its separate ``ranking_score``
+and, for a reviewed episode, its retrievability, stability and review count.
+
+`rank_episodes(episodes: list[EpisodicMemory | EpisodeSearchResult], *, namespace: MemoryNamespace, now: datetime | None = None, states: Mapping[str, MemoryState] | None = None) -> list[EpisodicMemory | EpisodeSearchResult]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `episodes` | `list[EpisodicMemory \| EpisodeSearchResult]` |  | Retrieved episodes, optionally with raw similarity scores. |
+| `namespace` | `MemoryNamespace` |  | Exact retrieval namespace. |
+| `now` | `datetime \| None` | `None` | Optional aware UTC ranking time for deterministic callers. |
+| `states` | `Mapping[str, MemoryState] \| None` | `None` | Earned dynamics states keyed by :func:`episode_state_ref`; ``None`` ranks every episode neutrally. |
+
+Returns: `list[EpisodicMemory | EpisodeSearchResult]` — Episodes ordered by the shared ranking policy.

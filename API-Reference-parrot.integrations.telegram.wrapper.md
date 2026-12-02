@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.wrapper
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/telegram/wrapper.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/wrapper.py)
 
 Telegram Agent Wrapper.
 
@@ -293,7 +293,7 @@ Handle /question <text> — pure LLM query without tools.
 
 ### Method `TelegramAgentWrapper.handle_login`
 
-Handle /login — show login WebApp button via configured strategy.
+Serialize browser authentication changes with confirmation publication.
 
 `handle_login(message: Message) -> None`
 
@@ -303,7 +303,7 @@ Handle /login — show login WebApp button via configured strategy.
 
 ### Method `TelegramAgentWrapper.handle_logout`
 
-Handle /logout — clear authentication state.
+Serialize browser authentication changes with confirmation publication.
 
 `handle_logout(message: Message) -> None`
 

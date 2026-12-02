@@ -1,14 +1,17 @@
 # parrot.memory.dream.scheduler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/memory/dream/scheduler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/dream/scheduler.py)
 
-DreamScheduler — in-process periodic execution with catch-up (FEAT-390).
+DreamScheduler — one lease-guarded loop per agent over every tenant scope (FEAT-889 M4).
 
-Asyncio background-task lifecycle for the dream cycle: persisted state
-(JSON sidecar), catch-up at start when a scheduled run was missed, a
-stale/fresh lock pair for crash detection (single-process assumption —
-two live processes sharing one state file is unsupported, spec §7), and
-failure backoff when a cycle aborts.
+Exactly one process per agent — the holder of the ``SchedulerLease`` on ``<brain_root>/dream.lock``
+— runs dream cycles; the others stay on standby and retry every ``lease_retry_seconds``. Each scope
+(``tenants/<tenant_id>/``) keeps its own ``dream_state.json``; ``running`` / ``running_since`` stay
+there as crash evidence only.
+
+## Alias `BrainRegistry`
+
+Re-exported from [`parrot.memory.dream.scope.BrainRegistry`](API-Reference-parrot.memory.dream.scope).
 
 ## Alias `DreamConfig`
 
@@ -24,58 +27,88 @@ Re-exported from [`parrot.memory.dream.runner.DreamCycleRunner`](API-Reference-p
 
 ## Class `DreamScheduler`
 
-Drives a ``DreamCycleRunner`` on a periodic, in-process schedule.
+Runs dream cycles for every scope of one agent, in the lease-holding process only.
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `runner` | `DreamCycleRunner` |  | The pipeline to invoke each cycle. |
-| `state_path` | `Path` |  | Path to the ``DreamState`` JSON sidecar. |
-| `interval_hours` | `float` | `24.0` | Interval between cycles (default 24h). |
-| `config` | `DreamConfig \| None` | `None` | Tunables (jitter, failure backoff divisor); defaults to ``DreamConfig()``. |
+| `runner_factory` | `RunnerFactory` |  | Builds the cycle runner of one tenant scope. |
+| `registry` | `BrainRegistry` |  | The agent's per-tenant brain stores. |
+| `lease` | `SchedulerLease` |  | The agent-wide scheduler lease. |
+| `interval_hours` | `float` | `24.0` | Hours between two cycles of one scope. |
+| `config` | `DreamConfig \| None` | `None` | Dream tunables. |
+| `drain` | `Callable[[], Awaitable[Any]] \| None` | `None` | Called under the cycle lock after every cycle and on every wake of the lease-holding loop (FEAT-889 R7: removing pages derived from forgotten episodes). |
 
 Attributes:
 
 | Attribute | Type | Description |
 | --- | --- | --- |
-| `logger` |  | Standard module logger. |
+| `lease_held` | `bool` | True when this process holds the scheduler lease. |
+
+### Method `DreamScheduler.state_path`
+
+Return ``tenants/<tenant_id>/dream_state.json``.
+
+`state_path(tenant_id: str) -> Path`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `tenant_id` | `str` |  |  |
+
+Returns: `Path`
+
+Raises:
+
+- `ValueError` — If ``tenant_id`` is invalid.
+
+### Method `DreamScheduler.read_state`
+
+Load a scope's persisted state from disk without using the cache.
+
+`read_state(tenant_id: str) -> DreamState`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `tenant_id` | `str` |  |  |
+
+Returns: `DreamState`
 
 ### Method `DreamScheduler.start`
 
-Load state, handle stale locks, catch up if overdue, start the loop.
-
-- A stale lock (``running_since`` older than 2x interval) is
-  cleared with a WARNING.
-- A fresh lock means a cycle is genuinely in progress elsewhere
-  in this process; ``start()`` persists state and returns without
-  spawning a second loop.
-- ``next_due is None`` (first run) schedules one interval out with
-  no immediate cycle.
-- ``next_due <= now`` runs one catch-up cycle (after a random
-  0..``startup_jitter_seconds`` jitter) before scheduling the loop.
+Start the loop or standby task without running a cycle inline.
 
 `start() -> None`
 
 ### Method `DreamScheduler.stop`
 
-Cancel the loop task cleanly and persist the final state.
+Cancel the loop, persist held state, and release the lease.
 
 `stop() -> None`
 
 ### Method `DreamScheduler.run_now`
 
-Explicitly trigger a cycle, respecting the lock.
+Run one cycle per requested scope, or return lease-denied reports.
 
-Loads state on demand if ``start()`` was never called. Refuses to
-run when a fresh (non-stale) lock is already held, returning an
-aborted report instead of running concurrently.
+`run_now(tenant_id: str | None = None) -> list[DreamCycleReport]`
 
-`run_now() -> DreamCycleReport`
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `tenant_id` | `str \| None` | `None` |  |
 
-Returns: `DreamCycleReport` — The cycle's report (or an aborted stub report if refused).
+Returns: `list[DreamCycleReport]`
 
 ## Alias `DreamState`
 
 Re-exported from [`parrot.memory.dream.models.DreamState`](API-Reference-parrot.memory.dream.models).
+
+## Attribute `RunnerFactory`
+
+## Alias `STATE_FILENAME`
+
+Re-exported from [`parrot.memory.dream.scope.STATE_FILENAME`](API-Reference-parrot.memory.dream.scope).
+
+## Alias `SchedulerLease`
+
+Re-exported from [`parrot.memory.dream.lease.SchedulerLease`](API-Reference-parrot.memory.dream.lease).
 
 ## Alias `load_state`
 
@@ -86,3 +119,7 @@ Re-exported from [`parrot.memory.dream.models.load_state`](API-Reference-parrot.
 ## Alias `save_state`
 
 Re-exported from [`parrot.memory.dream.models.save_state`](API-Reference-parrot.memory.dream.models).
+
+## Alias `scope_dir`
+
+Re-exported from [`parrot.memory.dream.scope.scope_dir`](API-Reference-parrot.memory.dream.scope).

@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.datatypes
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/datatypes.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/datatypes.py)
 
 Frozen, stdlib-only data carriers for the test-scope kernel (FEAT-563).
 
@@ -169,6 +169,7 @@ Normalized outcome of one Invocation, whatever its runner.
 | `nodes` | `tuple[tuple[str, str], ...]` | `()` |  |
 | `failure_text` | `Mapping[str, str]` | `(lambda: MappingProxyType({}))()` |  |
 | `unmapped` | `int` | `0` |  |
+| `unmapped_outside_rootdir` | `int` | `0` |  |
 
 Fields:
 
@@ -187,6 +188,7 @@ Fields:
 | `nodes` | `tuple[tuple[str, str], ...]` | `()` |  |
 | `failure_text` | `Mapping[str, str]` | `field(default_factory=lambda: MappingProxyType({}))` |  |
 | `unmapped` | `int` | `0` |  |
+| `unmapped_outside_rootdir` | `int` | `0` |  |
 
 ## Class `RunnerContract`
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.vocabulary
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/ontology/vocabulary/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/ontology/vocabulary/__init__.py)
 
 Versioned RDF vocabularies on PostgreSQL with SQLite snapshots (FEAT-824).
 

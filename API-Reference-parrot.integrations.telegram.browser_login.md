@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.browser_login
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/telegram/browser_login.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/browser_login.py)
 
 Browser-mode Telegram login (FEAT-854).
 
@@ -64,15 +64,26 @@ Fields:
 
 ## Class `BrowserLoginRegistry`
 
-In-process, TTL-bound state -> chat correlation for browser-mode logins.
+Process-local login attempts and browser-only confirmation secrets with a shared TTL.
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `ttl_seconds` | `float` | `_REGISTRY_TTL_SECONDS` |  |
 
+### Method `BrowserLoginRegistry.cancel`
+
+Invalidate pending and in-flight attempts for this bot and sender.
+
+`cancel(*, bot_id: str, telegram_id: int) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `bot_id` | `str` |  |  |
+| `telegram_id` | `int` |  |  |
+
 ### Method `BrowserLoginRegistry.register`
 
-Store a pending login; sweeps expired entries first.
+Register an attempt, superseding prior logins for this bot/user or bot/chat.
 
 `register(entry: BrowserLoginEntry) -> None`
 
@@ -82,7 +93,7 @@ Store a pending login; sweeps expired entries first.
 
 ### Method `BrowserLoginRegistry.consume`
 
-Pop and return the entry (single-use); None if unknown or expired. Never awaits.
+Consume the callback state once; retain its generation until confirmation or cancellation.
 
 `consume(state: str) -> Optional[BrowserLoginEntry]`
 
@@ -94,7 +105,7 @@ Returns: `Optional[BrowserLoginEntry]`
 
 ### Method `BrowserLoginRegistry.peek`
 
-Non-destructive lookup; never use a miss to select legacy routing.
+Return a pending callback entry, never a confirmation candidate.
 
 `peek(state: str) -> Optional[BrowserLoginEntry]`
 
@@ -103,6 +114,39 @@ Non-destructive lookup; never use a miss to select legacy routing.
 | `state` | `str` |  |  |
 
 Returns: `Optional[BrowserLoginEntry]`
+
+### Method `BrowserLoginRegistry.stage`
+
+Return a fresh confirmation code for a consumed, current, unexpired attempt.
+
+`stage(entry: BrowserLoginEntry, candidate: Any, *, requires_post_auth: bool) -> str`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `entry` | `BrowserLoginEntry` |  |  |
+| `candidate` | `Any` |  |  |
+| `requires_post_auth` | `bool` |  |  |
+
+Returns: `str`
+
+Raises:
+
+- `BrowserVerificationError` — The attempt expired, was replaced, or was already staged.
+
+### Method `BrowserLoginRegistry.confirm`
+
+Atomically consume a code only when its bot, sender and chat match.
+
+`confirm(code: str, *, bot_id: str, telegram_id: int, chat_id: int) -> Optional[PendingBrowserConfirmation]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `code` | `str` |  |  |
+| `bot_id` | `str` |  |  |
+| `telegram_id` | `int` |  |  |
+| `chat_id` | `int` |  |  |
+
+Returns: `Optional[PendingBrowserConfirmation]`
 
 ## Class `BrowserVerificationError`
 
@@ -113,6 +157,18 @@ The credential or identity was rejected (maps to HTTP 401).
 The verifier or its backend could not answer (maps to HTTP 503).
 
 ## Attribute `PAGE_AUTH_METHODS`
+
+## Class `PendingBrowserConfirmation`
+
+Verified candidate awaiting Telegram proof; excluded from public serialization.
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `entry` | `BrowserLoginEntry` |  |  |
+| `candidate` | `Any` |  |  |
+| `requires_post_auth` | `bool` | `False` |  |
 
 ## Attribute `TELEGRAM_WRAPPERS_APP_KEY`
 
@@ -134,7 +190,7 @@ Consume a browser-mode login payload POSTed by a login page.
 
 400 on malformed JSON / missing state; 410 on unknown or expired state;
 401 on rejected credentials/identity mismatch; 503 on verifier unavailability;
-200 {ok: true, redirect_url: "https://t.me/<bot>"} on success.
+202 with a browser-only confirmation code after verification; Telegram identity is still pending.
 Never echoes tokens back in the response body.
 
 `browser_complete_handler(request: web.Request) -> web.Response`
@@ -205,6 +261,19 @@ Register ``verifier`` under app[BROWSER_VERIFIERS_APP_KEY][bot_id][auth_method].
 | `bot_id` | `str` |  |  |
 | `auth_method` | `str` |  |  |
 | `verifier` | `BrowserIdentityVerifier` |  |  |
+
+## Function `render_browser_confirmation`
+
+Render the escaped browser-only command and safe return link.
+
+`render_browser_confirmation(bot_username: Optional[str], code: str) -> str`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `bot_username` | `Optional[str]` |  |  |
+| `code` | `str` |  |  |
+
+Returns: `str`
 
 ## Function `render_browser_error`
 

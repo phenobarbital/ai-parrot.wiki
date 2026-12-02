@@ -1,6 +1,6 @@
 # parrot.tools.userinfo
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/tools/userinfo.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/userinfo.py)
 
 UserinfoTool — exposes the session user's EmployeeProfile to the LLM (FEAT-406).
 

@@ -1,6 +1,6 @@
 # parrot.integrations.devloop.parser
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/devloop/parser.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/devloop/parser.py)
 
 ``/devloop`` text → :class:`DevLoopCommand` (spec §3 Module 5, FEAT-555).
 

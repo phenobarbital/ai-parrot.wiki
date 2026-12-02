@@ -1,6 +1,6 @@
 # parrot_tools.hooba.spec
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/hooba/spec/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/hooba/spec/__init__.py)
 
 The pinned Hooba OpenAPI document (FEAT-602 M3).
 

@@ -1,6 +1,6 @@
 # parrot.integrations.liveavatar.broadcast.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/broadcast/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/broadcast/models.py)
 
 Broadcast data contracts (FEAT-537 — Module 2 foundation).
 

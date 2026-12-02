@@ -1,6 +1,6 @@
 # parrot.handlers.threads
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/handlers/threads.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/threads.py)
 
 REST handler for thread management.
 
@@ -9,6 +9,14 @@ DynamoDB backend support.  Uses ChatStorage (DynamoDB) for thread
 and turn persistence, and ArtifactStore for cascade deletes.
 
 FEAT-103: agent-artifact-persistency — Module 7.
+
+## Alias `ConversationDeletedError`
+
+Re-exported from [`parrot.storage.errors.ConversationDeletedError`](API-Reference-parrot.storage.errors).
+
+## Alias `StorageError`
+
+Re-exported from [`parrot.storage.errors.StorageError`](API-Reference-parrot.storage.errors).
 
 ## Class `ThreadDetailView`
 

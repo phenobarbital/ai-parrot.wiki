@@ -1,6 +1,6 @@
 # parrot.bots.database.toolkits
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/bots/database/toolkits/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/database/toolkits/__init__.py)
 
 Database toolkits — per-database-type tool collections.
 

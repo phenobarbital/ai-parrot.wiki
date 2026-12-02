@@ -1,6 +1,6 @@
 # parrot.voice.transcriber.backend
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/voice/transcriber/backend.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/voice/transcriber/backend.py)
 
 Abstract Transcriber Backend.
 
@@ -86,3 +86,18 @@ Example::
 ## Alias `TranscriptionResult`
 
 Re-exported from [`parrot.voice.transcriber.models.TranscriptionResult`](API-Reference-parrot.voice.transcriber.models).
+
+## Function `primary_language_subtag`
+
+Return the lowercase primary subtag of a language tag.
+
+Whisper-family backends accept only an ISO 639-1 code, while callers such as
+browsers send BCP-47 tags (``"es-ES"``, ``"en_US"``).
+
+`primary_language_subtag(language: Optional[str]) -> Optional[str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `language` | `Optional[str]` |  | A language code or BCP-47 tag, or ``None``. |
+
+Returns: `Optional[str]` — The primary subtag (``"es-ES"`` -> ``"es"``), or ``None`` when ``language`` is empty.

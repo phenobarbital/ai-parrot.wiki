@@ -1,6 +1,6 @@
 # parrot.bots.abstract
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/bots/abstract.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/abstract.py)
 
 Abstract Bot interface.
 
@@ -76,6 +76,9 @@ Attributes:
 | `conversation_memory` | `Optional[ConversationMemory]` |  |
 | `memory_type` | `str` |  |
 | `memory_config` | `dict` |  |
+| `turn_publisher` | `Optional[TurnPublisher]` |  |
+| `hydration_source` | `Optional[HydrationSource]` |  |
+| `sequence_allocator` | `Optional[SequenceAllocator]` | All three default to None and are also accepted as constructor kwargs (FEAT-886). |
 | `max_context_turns` | `Optional[int]` |  |
 | `context_search_limit` | `int` |  |
 | `context_score_threshold` | `float` |  |
@@ -333,14 +336,23 @@ already-registered toolkits (see ``wiki/bots/agent-configure-lifecycle.md``).
 
 Factory function to create conversation memory instances.
 
-`get_conversation_memory(storage_type: str = 'memory', **kwargs) -> ConversationMemory`
+``'memory'`` | ``'file'`` | ``'redis'`` behave as before. ``'auto'`` selects
+:class:`RedisConversation` when ``kwargs`` carries a host-injected ``redis_url`` or
+``REDIS_HISTORY_EXPLICIT`` is true, otherwise :class:`InMemoryConversation`. The factory
+performs no I/O and never probes a connection.
+
+`get_conversation_memory(storage_type: str = 'auto', **kwargs) -> ConversationMemory`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `storage_type` | `str` | `'memory'` |  |
+| `storage_type` | `str` | `'auto'` |  |
 | `**kwargs` |  | `{}` |  |
 
 Returns: `ConversationMemory`
+
+Raises:
+
+- `ValueError` — For an unknown storage type.
 
 ### Method `AbstractBot.render_context_history`
 
@@ -366,12 +378,12 @@ Returns: `Tuple[List[HistoryMessage], Optional[CompactionResult]]` — A tuple o
 
 Estimate the prompt's token cost for calibration pairing.
 
-`estimate_prompt_tokens(rendered: Sequence[HistoryMessage], system_prompt: Optional[str], prompt: str) -> int`
+`estimate_prompt_tokens(rendered: Sequence[HistoryMessage], system_prompt: 'Optional[Union[str, List]]', prompt: str) -> int`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `rendered` | `Sequence[HistoryMessage]` |  | The messages about to be sent to the client. |
-| `system_prompt` | `Optional[str]` |  | The effective system prompt for this round. |
+| `system_prompt` | `'Optional[Union[str, List]]'` |  | The effective system prompt for this round. |
 | `prompt` | `str` |  | The user's prompt for this round. |
 
 Returns: `int` — The sum of the memory's token counter over every rendered message's content, the system prompt, and the prompt.
@@ -440,7 +452,13 @@ stored under ``self.memory_key_id``; the ``chatbot_id`` parameter this
 method used to accept was removed on purpose, so no caller can write
 into a different agent's history by accident.
 
-`save_conversation_turn(user_id: str, session_id: str, turn: ConversationTurn, *, compaction: Optional[CompactionCommit] = None) -> None`
+Order and serialization (FEAT-895): the outbox append comes BEFORE the
+working-memory write, and saves of one ``(memory_key_id, user_id,
+session_id)`` run one at a time in this process (shared by every bot
+instance with that ``memory_key_id``). ``MessageAddedEvent`` and
+``Stage2CompactionNeededEvent`` are emitted after the lock is released.
+
+`save_conversation_turn(user_id: str, session_id: str, turn: ConversationTurn, *, compaction: Optional[CompactionCommit] = None, presentation: Optional[TurnPresentation] = None, publish: bool = True) -> Optional[Dict[str, Any]]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -448,11 +466,19 @@ into a different agent's history by accident.
 | `session_id` | `str` |  | Conversation session. |
 | `turn` | `ConversationTurn` |  | The turn to persist. Its ``chatbot_id`` MUST equal ``self.memory_key_id`` — attribution and storage key are two views of the same fact and must not disagree. |
 | `compaction` | `Optional[CompactionCommit]` | `None` | This round's :class:`CompactionCommit` (FEAT-525), built via :meth:`build_compaction_commit`. When given, the memory folds it into ``metadata["compaction"]`` (calibration EWMA, boundary, ``stage2_needed``) in the same write as the turn. ``None`` for writers that do not participate in the budget round-trip (e.g. an ``ask_stream`` partial save on error). |
+| `presentation` | `Optional[TurnPresentation]` | `None` | Presentation/usage fields built by the entry point from its AIMessage; only used when a turn_publisher is set (FEAT-886). |
+| `publish` | `bool` | `True` | Append the raw turn to the outbox (when a ``turn_publisher`` is set). |
+
+Returns: `Optional[Dict[str, Any]]`
 
 Raises:
 
 - `ValueError` — If ``turn.chatbot_id`` does not match
 ``self.memory_key_id``.
+- `Exception` — Whatever the outbox append raises — working memory is
+then untouched. Whatever the working-memory write raises after
+a successful append — the session's working memory is then
+dropped when a ``hydration_source`` can restore it.
 
 ### Method `AbstractBot.clear_conversation_history`
 
@@ -1212,6 +1238,22 @@ Re-exported from [`parrot.bots.guardrails.pipeline.GuardrailTelemetryEntry`](API
 
 Re-exported from [`parrot.memory.HistoryMessage`](API-Reference-parrot.memory).
 
+## Alias `HydrationError`
+
+Re-exported from [`parrot.memory.hydration.HydrationError`](API-Reference-parrot.memory.hydration).
+
+## Alias `HydrationNotReadyError`
+
+Re-exported from [`parrot.memory.hydration.HydrationNotReadyError`](API-Reference-parrot.memory.hydration).
+
+## Alias `HydrationSource`
+
+Re-exported from [`parrot.memory.hydration.HydrationSource`](API-Reference-parrot.memory.hydration).
+
+## Alias `HydrationUnavailableError`
+
+Re-exported from [`parrot.memory.hydration.HydrationUnavailableError`](API-Reference-parrot.memory.hydration).
+
 ## Alias `InMemoryConversation`
 
 Re-exported from [`parrot.memory.InMemoryConversation`](API-Reference-parrot.memory).
@@ -1239,6 +1281,10 @@ Re-exported from [`parrot.bots.guardrails.builtin.legacy_pipeline.LegacyPipeline
 ## Alias `LocalKBMixin`
 
 Re-exported from [`parrot.bots.stores.LocalKBMixin`](API-Reference-parrot.bots.stores).
+
+## Alias `LocalSequenceAllocator`
+
+Re-exported from [`parrot.memory.hydration.LocalSequenceAllocator`](API-Reference-parrot.memory.hydration).
 
 ## Alias `MCPEnabledMixin`
 
@@ -1288,6 +1334,10 @@ Re-exported from [`parrot.memory.compaction.recover.READ_OMITTED_CONTENT_NAME`](
 
 Re-exported from [`parrot.memory.compaction.recover.READ_OMITTED_CONTENT_SCHEMA`](API-Reference-parrot.memory.compaction.recover).
 
+## Alias `REDIS_HISTORY_EXPLICIT`
+
+Re-exported from [`parrot.conf.REDIS_HISTORY_EXPLICIT`](API-Reference-parrot.conf).
+
 ## Alias `RedisConversation`
 
 Re-exported from [`parrot.memory.RedisConversation`](API-Reference-parrot.memory).
@@ -1299,6 +1349,14 @@ Re-exported from [`parrot.utils.helpers.RequestContext`](API-Reference-parrot.ut
 ## Alias `SecurityEventLogger`
 
 Re-exported from [`parrot.security.SecurityEventLogger`](API-Reference-parrot.security).
+
+## Alias `SequenceAllocator`
+
+Re-exported from [`parrot.memory.hydration.SequenceAllocator`](API-Reference-parrot.memory.hydration).
+
+## Alias `SessionDeletedError`
+
+Re-exported from [`parrot.memory.hydration.SessionDeletedError`](API-Reference-parrot.memory.hydration).
 
 ## Alias `SourceDocument`
 
@@ -1360,6 +1418,18 @@ Re-exported from [`parrot.core.events.lifecycle.events.ToolManagerReadyEvent`](A
 
 Re-exported from [`parrot.core.events.lifecycle.TraceContext`](API-Reference-parrot.core.events.lifecycle).
 
+## Alias `TurnCompletedEvent`
+
+Re-exported from [`parrot.core.events.lifecycle.events.memory.TurnCompletedEvent`](API-Reference-parrot.core.events.lifecycle.events.memory).
+
+## Alias `TurnPresentation`
+
+Re-exported from [`parrot.memory.persistence.TurnPresentation`](API-Reference-parrot.memory.persistence).
+
+## Alias `TurnPublisher`
+
+Re-exported from [`parrot.memory.persistence.TurnPublisher`](API-Reference-parrot.memory.persistence).
+
 ## Alias `UserContext`
 
 Re-exported from [`parrot.auth.context.UserContext`](API-Reference-parrot.auth.context).
@@ -1388,9 +1458,17 @@ Re-exported from [`parrot.memory.compaction.compact.compact_history`](API-Refere
 
 Re-exported from [`parrot.memory.compaction.budget.compaction_disabled_by_env`](API-Reference-parrot.memory.compaction.budget).
 
+## Alias `count_turn`
+
+Re-exported from [`parrot.memory.compaction.tokens.count_turn`](API-Reference-parrot.memory.compaction.tokens).
+
 ## Alias `current_context`
 
 Re-exported from [`parrot.utils.helpers.current_context`](API-Reference-parrot.utils.helpers).
+
+## Alias `current_tenant`
+
+Re-exported from [`parrot.observability.context.current_tenant`](API-Reference-parrot.observability.context).
 
 ## Alias `dynamic_values`
 

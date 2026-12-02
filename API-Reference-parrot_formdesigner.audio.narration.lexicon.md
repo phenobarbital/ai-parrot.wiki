@@ -1,6 +1,6 @@
 # parrot_formdesigner.audio.narration.lexicon
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/parrot-formdesigner/src/parrot_formdesigner/audio/narration/lexicon.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/parrot-formdesigner/src/parrot_formdesigner/audio/narration/lexicon.py)
 
 Per-locale lexicon and transcript normalisation for voice forms (FEAT-649).
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.languages.treesitter
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/languages/treesitter.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/languages/treesitter.py)
 
 Cached, never-raising optional tree-sitter grammar loader.
 

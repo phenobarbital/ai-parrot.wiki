@@ -1,6 +1,6 @@
 # parrot.outputs.formats.jinja2
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-visualizations/src/parrot/outputs/formats/jinja2.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-visualizations/src/parrot/outputs/formats/jinja2.py)
 
 ## Alias `BaseRenderer`
 

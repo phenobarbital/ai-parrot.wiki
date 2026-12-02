@@ -1,6 +1,6 @@
 # parrot.integrations.agentd.cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/agentd/cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/agentd/cli.py)
 
 Click commands for the Agent CLI Daemon (agentd) — Module 9.
 

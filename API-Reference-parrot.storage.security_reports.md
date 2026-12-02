@@ -1,6 +1,6 @@
 # parrot.storage.security_reports
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/storage/security_reports/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/storage/security_reports/__init__.py)
 
 Cross-session security report catalog — storage layer.
 

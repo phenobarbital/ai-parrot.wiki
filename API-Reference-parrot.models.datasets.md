@@ -1,6 +1,6 @@
 # parrot.models.datasets
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/models/datasets.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/models/datasets.py)
 
 Pydantic models for DatasetManager HTTP operations.
 

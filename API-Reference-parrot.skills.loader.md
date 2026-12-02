@@ -1,6 +1,6 @@
 # parrot.skills.loader
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/skills/loader.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/skills/loader.py)
 
 SkillsDirectoryLoader — Filesystem discovery for skills.
 
@@ -21,6 +21,10 @@ Re-exported from [`parrot.skills.models.SkillDefinition`](API-Reference-parrot.s
 ## Alias `SkillFileRegistry`
 
 Re-exported from [`parrot.skills.file_registry.SkillFileRegistry`](API-Reference-parrot.skills.file_registry).
+
+## Alias `SkillLoadReject`
+
+Re-exported from [`parrot.skills.models.SkillLoadReject`](API-Reference-parrot.skills.models).
 
 ## Class `SkillsDirectoryLoader`
 
@@ -48,6 +52,7 @@ Example::
 | --- | --- | --- | --- |
 | `paths` | `List[Path]` |  | List of filesystem paths to scan. Paths that do not exist or are not directories are logged at DEBUG level and skipped. |
 | `logger` | `Optional[Logger]` | `None` | Optional logger; if not provided, a module-level logger is used. |
+| `max_tokens` | `Optional[int]` | `None` |  |
 
 ### Method `SkillsDirectoryLoader.discover`
 
@@ -79,3 +84,7 @@ Returns: `int` — Count of successfully loaded (registered) skills.
 ## Alias `discover_skills_in_dir`
 
 Re-exported from [`parrot.skills.parsers.discover_skills_in_dir`](API-Reference-parrot.skills.parsers).
+
+## Alias `resolve_skill_max_tokens`
+
+Re-exported from [`parrot.skills.parsers.resolve_skill_max_tokens`](API-Reference-parrot.skills.parsers).

@@ -1,6 +1,6 @@
 # parrot.mcp.toolkit_seed
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/mcp/toolkit_seed.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/mcp/toolkit_seed.py)
 
 Seed `.parrot/mcp-toolkits.yaml` from packaged toolkit templates (FEAT-556, spec §3 M1).
 
@@ -103,6 +103,24 @@ Delete one section and its leading comment block; atomic replace.
 | `name` | `str` |  |  |
 
 Returns: `bool` — False when the section is absent; True when the file was rewritten.
+
+## Function `seed_agent_sections`
+
+Create/extend `<root>/.parrot/mcp-toolkits.yaml` with one AgentToolkit section per item (FEAT-877).
+
+`seed_agent_sections(root: Path, agents: Mapping[str, str]) -> SeedResult`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `root` | `Path` |  | Project root. |
+| `agents` | `Mapping[str, str]` |  | Section name (``agent-<slug>``) to registry agent name. |
+
+Returns: `SeedResult` — SeedResult naming the added and skipped (already installed) sections.
+
+Raises:
+
+- `ValueError` — An existing section of that name serves another agent or class, the
+existing file is malformed, or the written file fails to re-load.
 
 ## Function `seed_toolkit_sections`
 

@@ -1,6 +1,6 @@
 # parrot.clients.google.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-client-google/src/parrot/clients/google/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-client-google/src/parrot/clients/google/client.py)
 
 ## Alias `AIMessage`
 
@@ -63,7 +63,9 @@ Override the whitelist per-instance via ``GoogleGenAIClient(combined_call_prefix
 | `model_garden` | `bool` | `False` |  |
 | `reformat_model` | `Optional[Union[str, GoogleModel]]` | `None` |  |
 | `combined_call_prefixes` | `Optional[tuple[str, ...]]` | `None` |  |
+| `prompt_schema_prefixes` | `Optional[tuple[str, ...]]` | `None` |  |
 | `generation_budget` | `Optional[GenerationBudget]` | `None` |  |
+| `thinking_level` | `Optional[Union[str, Any]]` | `None` |  |
 | `**kwargs` |  | `{}` |  |
 
 Attributes:
@@ -74,7 +76,9 @@ Attributes:
 | `client_name` | `str` |  |
 | `provider_keys` | `tuple[str, ...]` |  |
 | `models` | `type[Enum]` |  |
+| `supports_enforced_request_tools` | `bool` |  |
 | `vertexai` | `bool` |  |
+| `thinking_level` | `Optional[Union[str, Any]]` |  |
 | `enable_redaction` | `bool` |  |
 | `computer_use` | `bool` |  |
 | `MAX_TOOL_RESULT_CHARS` | `int` |  |
@@ -125,37 +129,38 @@ Returns: `dict`
 
 ### Method `GoogleGenAIClient.ask`
 
-Ask a question to Google's Generative AI with support for parallel tool calls.
+Ask Google while keeping request-only tools scoped to this call.
 
-`ask(prompt: str, model: Union[str, GoogleModel] = None, max_tokens: Optional[int] = None, temperature: Optional[float] = None, files: Optional[List[Union[str, Path]]] = None, system_prompt: Optional[str] = None, structured_output: Union[type, StructuredOutputConfig] = None, history: Optional[Sequence[HistoryMessage]] = None, tools: Optional[List[Dict[str, Any]]] = None, use_tools: Optional[bool] = None, use_thinking: Optional[bool] = None, deep_research: bool = False, file_search_store_names: Optional[List[str]] = None, lazy_loading: bool = False, max_iterations: int = 15, stop_tools: Optional[set] = None, **kwargs) -> AIMessage`
+`ask(prompt: str, model: Union[str, GoogleModel] = None, max_tokens: Optional[int] = None, temperature: Optional[float] = None, files: Optional[List[Union[str, Path]]] = None, system_prompt: Optional[str] = None, structured_output: Union[type, StructuredOutputConfig] = None, history: Optional[Sequence[HistoryMessage]] = None, tools: Optional[List[Dict[str, Any]]] = None, use_tools: Optional[bool] = None, use_thinking: Optional[bool] = None, thinking_level: Optional[Union[str, Any]] = None, deep_research: bool = False, file_search_store_names: Optional[List[str]] = None, lazy_loading: bool = False, max_iterations: int = 15, stop_tools: Optional[set] = None, **kwargs) -> AIMessage`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `prompt` | `str` |  | The input prompt for the model. |
-| `model` | `Union[str, GoogleModel]` | `None` | The model to use. If None, uses the client's configured model or defaults to GEMINI_3_8_FLASH. |
-| `max_tokens` | `Optional[int]` | `None` | Maximum number of tokens in the response. |
-| `temperature` | `Optional[float]` | `None` | Sampling temperature for response generation. |
-| `files` | `Optional[List[Union[str, Path]]]` | `None` | Optional files to include in the request. |
-| `system_prompt` | `Optional[str]` | `None` | Optional system prompt to guide the model. |
-| `structured_output` | `Union[type, StructuredOutputConfig]` | `None` | Optional structured output configuration. |
-| `history` | `Optional[Sequence[HistoryMessage]]` | `None` | Already-rendered conversation history supplied by the owning bot (FEAT-524). Omit it for a stateless call — the `stateless` flag this replaced no longer exists. |
+| `prompt` | `str` |  |  |
+| `model` | `Union[str, GoogleModel]` | `None` |  |
+| `max_tokens` | `Optional[int]` | `None` |  |
+| `temperature` | `Optional[float]` | `None` |  |
+| `files` | `Optional[List[Union[str, Path]]]` | `None` |  |
+| `system_prompt` | `Optional[str]` | `None` |  |
+| `structured_output` | `Union[type, StructuredOutputConfig]` | `None` |  |
+| `history` | `Optional[Sequence[HistoryMessage]]` | `None` |  |
 | `tools` | `Optional[List[Dict[str, Any]]]` | `None` |  |
 | `use_tools` | `Optional[bool]` | `None` |  |
 | `use_thinking` | `Optional[bool]` | `None` |  |
-| `deep_research` | `bool` | `False` | If True, use Google's deep research agent. |
-| `file_search_store_names` | `Optional[List[str]]` | `None` | Names of file search stores for deep research. |
+| `thinking_level` | `Optional[Union[str, Any]]` | `None` |  |
+| `deep_research` | `bool` | `False` |  |
+| `file_search_store_names` | `Optional[List[str]]` | `None` |  |
 | `lazy_loading` | `bool` | `False` |  |
-| `max_iterations` | `int` | `15` | Maximum number of tool-calling rounds (default 15). |
-| `stop_tools` | `Optional[set]` | `None` | Tool names that signal the loop should end. When a stop tool executes successfully, further tool-calling is disabled and the model must produce a final text answer. |
+| `max_iterations` | `int` | `15` |  |
+| `stop_tools` | `Optional[set]` | `None` |  |
 | `**kwargs` |  | `{}` |  |
 
 Returns: `AIMessage`
 
 ### Method `GoogleGenAIClient.ask_stream`
 
-Stream Google Generative AI's response using AsyncIterator with support for Tool Calling.
+Stream Google output with request-only tools isolated to its producer task.
 
-`ask_stream(prompt: str, model: Union[str, GoogleModel] = None, max_tokens: Optional[int] = None, temperature: Optional[float] = None, files: Optional[List[Union[str, Path]]] = None, system_prompt: Optional[str] = None, structured_output: Union[type, StructuredOutputConfig] = None, history: Optional[Sequence[HistoryMessage]] = None, retry_config: Optional[StreamingRetryConfig] = None, on_max_tokens: Optional[str] = 'retry', tools: Optional[List[Dict[str, Any]]] = None, use_tools: Optional[bool] = None, use_thinking: Optional[bool] = None, deep_research: bool = False, agent_config: Optional[Dict[str, Any]] = None, lazy_loading: bool = False, max_iterations: int = 15, **kwargs) -> AsyncIterator[Union[str, AIMessage]]`
+`ask_stream(prompt: str, model: Union[str, GoogleModel] = None, max_tokens: Optional[int] = None, temperature: Optional[float] = None, files: Optional[List[Union[str, Path]]] = None, system_prompt: Optional[str] = None, structured_output: Union[type, StructuredOutputConfig] = None, history: Optional[Sequence[HistoryMessage]] = None, retry_config: Optional[StreamingRetryConfig] = None, on_max_tokens: Optional[str] = 'retry', tools: Optional[List[Dict[str, Any]]] = None, use_tools: Optional[bool] = None, use_thinking: Optional[bool] = None, thinking_level: Optional[Union[str, Any]] = None, deep_research: bool = False, agent_config: Optional[Dict[str, Any]] = None, lazy_loading: bool = False, max_iterations: int = 15, **kwargs) -> AsyncIterator[Union[str, AIMessage]]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -168,12 +173,13 @@ Stream Google Generative AI's response using AsyncIterator with support for Tool
 | `structured_output` | `Union[type, StructuredOutputConfig]` | `None` |  |
 | `history` | `Optional[Sequence[HistoryMessage]]` | `None` |  |
 | `retry_config` | `Optional[StreamingRetryConfig]` | `None` |  |
-| `on_max_tokens` | `Optional[str]` | `'retry'` | How to handle MAX_TOKENS finish reason: - "retry": Automatically retry with increased token limit - "notify": Yield a notification message and continue - "ignore": Silently continue (original behavior) |
+| `on_max_tokens` | `Optional[str]` | `'retry'` |  |
 | `tools` | `Optional[List[Dict[str, Any]]]` | `None` |  |
 | `use_tools` | `Optional[bool]` | `None` |  |
 | `use_thinking` | `Optional[bool]` | `None` |  |
-| `deep_research` | `bool` | `False` | If True, use Google's deep research agent (stream mode) |
-| `agent_config` | `Optional[Dict[str, Any]]` | `None` | Optional configuration for deep research (e.g., thinking_summaries) |
+| `thinking_level` | `Optional[Union[str, Any]]` | `None` |  |
+| `deep_research` | `bool` | `False` |  |
+| `agent_config` | `Optional[Dict[str, Any]]` | `None` |  |
 | `lazy_loading` | `bool` | `False` |  |
 | `max_iterations` | `int` | `15` |  |
 | `**kwargs` |  | `{}` |  |
@@ -344,38 +350,24 @@ Returns: `AIMessage` — The response from the LLM
 
 ### Method `GoogleGenAIClient.invoke`
 
-Lightweight stateless invocation for GoogleGenAIClient.
+Invoke Google with a request-tool overlay scoped to this call.
 
-Uses ``generation_config`` with ``response_mime_type="application/json"``
-and ``response_schema`` for structured output.  When ``use_tools=True``
-and ``output_type`` are both set, a two-call strategy is used:
-
-1. First call: tools enabled, no structured output — gets tool results.
-2. Second call: raw result as input, structured output — parses into schema.
-
-Reasoning is switched off (``thinking_budget=0``) for structured
-extraction and for flash-lite models — see
-:meth:`_invoke_thinking_config`. Thinking-only models are left alone.
-
-`invoke(prompt: str, *, output_type: Optional[type] = None, structured_output: Optional[StructuredOutputConfig] = None, model: Optional[str] = None, system_prompt: Optional[str] = None, max_tokens: Optional[int] = None, temperature: float = 0.0, use_tools: bool = False, tools: Optional[list] = None) -> InvokeResult`
+`invoke(prompt: str, *, output_type: Optional[type] = None, structured_output: Optional[StructuredOutputConfig] = None, model: Optional[str] = None, system_prompt: Optional[str] = None, max_tokens: Optional[int] = None, temperature: Optional[float] = None, use_tools: bool = False, tools: Optional[list] = None, thinking_level: Optional[Union[str, Any]] = None) -> InvokeResult`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `prompt` | `str` |  | User prompt. |
-| `output_type` | `Optional[type]` | `None` | Pydantic model or dataclass to parse the response into. |
-| `structured_output` | `Optional[StructuredOutputConfig]` | `None` | Full :class:`StructuredOutputConfig`; takes precedence over ``output_type``. |
-| `model` | `Optional[str]` | `None` | Model override. Falls back to an explicitly selected ``self.model``, then ``_lightweight_model``. |
-| `system_prompt` | `Optional[str]` | `None` | System prompt override. |
-| `max_tokens` | `Optional[int]` | `None` | Maximum output tokens. ``None`` (the default) resolves via :meth:`_resolve_invoke_max_tokens` — 16384 for this client unless overridden per-instance. |
-| `temperature` | `float` | `0.0` | Sampling temperature. |
-| `use_tools` | `bool` | `False` | Whether to inject registered tools. |
-| `tools` | `Optional[list]` | `None` | Additional tool definitions. |
+| `prompt` | `str` |  |  |
+| `output_type` | `Optional[type]` | `None` |  |
+| `structured_output` | `Optional[StructuredOutputConfig]` | `None` |  |
+| `model` | `Optional[str]` | `None` |  |
+| `system_prompt` | `Optional[str]` | `None` |  |
+| `max_tokens` | `Optional[int]` | `None` |  |
+| `temperature` | `Optional[float]` | `None` |  |
+| `use_tools` | `bool` | `False` |  |
+| `tools` | `Optional[list]` | `None` |  |
+| `thinking_level` | `Optional[Union[str, Any]]` | `None` |  |
 
-Returns: `InvokeResult` — class:`InvokeResult` with parsed output.
-
-Raises:
-
-- `` — class:`InvokeError`: On provider errors.
+Returns: `InvokeResult`
 
 ## Alias `GoogleGeneration`
 

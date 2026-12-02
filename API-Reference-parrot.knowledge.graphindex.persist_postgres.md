@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.persist_postgres
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/graphindex/persist_postgres.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/graphindex/persist_postgres.py)
 
 Postgres persistence backend for GraphIndex (FEAT-520 Module 2).
 

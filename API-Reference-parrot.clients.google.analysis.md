@@ -1,6 +1,6 @@
 # parrot.clients.google.analysis
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-client-google/src/parrot/clients/google/analysis.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-client-google/src/parrot/clients/google/analysis.py)
 
 ## Alias `AIMessage`
 
@@ -156,6 +156,34 @@ Raises:
 
 - `ValueError` — If any file exceeds 50 MB or a document upload fails.
 - `FileNotFoundError` — If any document path does not exist.
+
+### Method `GoogleAnalysis.transcribe_audio`
+
+Transcribe the speech in an audio clip (speech to text).
+
+Small clips are sent inline. A larger file is uploaded through the Files
+API first, which only the Gemini Developer API offers: on Vertex AI such a
+file is refused.
+
+`transcribe_audio(audio: Union[str, Path, bytes], mime_type: Optional[str] = None, language: Optional[str] = None, model: Union[str, GoogleModel] = GoogleModel.GEMINI_3_8_FLASH, prompt: Optional[str] = None, timeout: Optional[int] = 120) -> AIMessage`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `audio` | `Union[str, Path, bytes]` |  | Path to a local audio file, or the raw audio bytes. |
+| `mime_type` | `Optional[str]` | `None` | MIME type of the audio. For a path it is inferred from the file extension when omitted; for raw bytes it defaults to ``audio/wav``. |
+| `language` | `Optional[str]` | `None` | Optional BCP-47 language hint (``"es"``, ``"en-US"``). ``None`` lets the model detect the language. |
+| `model` | `Union[str, GoogleModel]` | `GoogleModel.GEMINI_3_8_FLASH` | Gemini model to use. |
+| `prompt` | `Optional[str]` | `None` | Optional instruction that replaces the default verbatim transcription prompt. |
+| `timeout` | `Optional[int]` | `120` | Timeout in seconds for the API call. |
+
+Returns: `AIMessage` — class:`AIMessage` whose ``output`` is the transcript (``""`` when nothing was said).
+
+Raises:
+
+- `FileNotFoundError` — If ``audio`` is a path that does not exist.
+- `ValueError` — If ``language`` is not a language tag, the audio is empty,
+raw bytes exceed the inline request limit, or a file exceeds it
+on a Vertex AI client.
 
 ### Method `GoogleAnalysis.image_identification`
 

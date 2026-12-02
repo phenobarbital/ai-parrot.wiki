@@ -1,6 +1,6 @@
 # parrot.knowledge.retrieval.policies.direct_symbol
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/retrieval/policies/direct_symbol.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/retrieval/policies/direct_symbol.py)
 
 `DirectSymbolPolicy` — the no-traversal, no-LLM fast path (spec §5.1).
 

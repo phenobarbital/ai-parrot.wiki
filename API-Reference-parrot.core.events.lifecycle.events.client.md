@@ -1,6 +1,6 @@
 # parrot.core.events.lifecycle.events.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/core/events/lifecycle/events/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/core/events/lifecycle/events/client.py)
 
 LLM Client lifecycle events.
 
@@ -78,6 +78,7 @@ Emitted just before an LLM API call is made.
 | `agent_name` | `Optional[str]` | `None` |  |
 | `user_id` | `Optional[str]` | `None` |  |
 | `session_id` | `Optional[str]` | `None` |  |
+| `tenant` | `Optional[str]` | `None` |  |
 
 Fields:
 
@@ -91,6 +92,7 @@ Fields:
 | `agent_name` | `Optional[str]` | `None` | ``AbstractBot.name`` of the invoking agent, or ``None`` when called outside a bot invocation scope.  Set by the client from the ``current_agent_name`` ContextVar (FEAT-228). NEVER contains PII (user_id, session_id, prompt content). |
 | `user_id` | `Optional[str]` | `None` |  |
 | `session_id` | `Optional[str]` | `None` |  |
+| `tenant` | `Optional[str]` | `None` | Optional server-resolved tenant identifier. |
 
 ## Class `ClientCallFailedEvent`
 
@@ -151,6 +153,7 @@ rather than corrupting the running total.
 | `agent_name` | `Optional[str]` | `None` |  |
 | `user_id` | `Optional[str]` | `None` |  |
 | `session_id` | `Optional[str]` | `None` |  |
+| `tenant` | `Optional[str]` | `None` |  |
 
 Fields:
 
@@ -168,6 +171,7 @@ Fields:
 | `agent_name` | `Optional[str]` | `None` | ``AbstractBot.name`` of the invoking agent, or ``None`` when called outside a bot invocation scope.  Set by the client from the ``current_agent_name`` ContextVar (FEAT-228). |
 | `user_id` | `Optional[str]` | `None` | Optional user identifier for per-user usage attribution. Set from the ``current_user_id`` ContextVar. Included in span attributes only — NEVER in metric labels. |
 | `session_id` | `Optional[str]` | `None` | Optional session identifier. Set from the ``current_session_id`` ContextVar. Spans only. |
+| `tenant` | `Optional[str]` | `None` | Optional server-resolved tenant identifier. |
 
 ## Class `ClientStreamChunkEvent`
 

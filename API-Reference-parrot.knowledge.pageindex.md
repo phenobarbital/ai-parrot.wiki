@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/pageindex/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/pageindex/__init__.py)
 
 PageIndex: Vectorless, reasoning-based RAG with hierarchical tree indexing.
 
@@ -78,6 +78,10 @@ Re-exported from [`parrot.knowledge.pageindex.retriever.PageIndexRetriever`](API
 ## Alias `PageIndexToolkit`
 
 Re-exported from [`parrot.knowledge.pageindex.toolkit.PageIndexToolkit`](API-Reference-parrot.knowledge.pageindex.toolkit).
+
+## Alias `PageIndexWriteDenied`
+
+Re-exported from [`parrot.knowledge.pageindex.toolkit.PageIndexWriteDenied`](API-Reference-parrot.knowledge.pageindex.toolkit).
 
 ## Alias `ReadLedger`
 

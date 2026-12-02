@@ -1,6 +1,6 @@
 # parrot.observability.attributes
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/observability/attributes.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/observability/attributes.py)
 
 GenAI SemConv attribute builders and provider mapping.
 
@@ -50,9 +50,13 @@ Re-exported from [`parrot.core.events.lifecycle.events.MessageAddedEvent`](API-R
 
 Type: `dict[str, str]`
 
+## Attribute `TENANT_ATTR`
+
 ## Alias `ToolCallFailedEvent`
 
 Re-exported from [`parrot.core.events.lifecycle.events.ToolCallFailedEvent`](API-Reference-parrot.core.events.lifecycle.events).
+
+## Attribute `UNKNOWN_TENANT`
 
 ## Function `build_after_client_attrs`
 
@@ -193,3 +197,15 @@ corresponding ``gen_ai.system`` OTel attribute value.
 | `client_name` | `str` |  | Value from ``BeforeClientCallEvent.client_name``. |
 
 Returns: `str` — The ``gen_ai.system`` value; falls back to the raw ``client_name`` and logs a one-time WARN for unknown providers.
+
+## Function `tenant_label`
+
+Return a bounded tenant label for OpenTelemetry signals.
+
+`tenant_label(tenant: Optional[str]) -> str`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `tenant` | `Optional[str]` |  | The server-resolved tenant identifier, if available. |
+
+Returns: `str` — The tenant identifier or the sentinel for unbound calls.

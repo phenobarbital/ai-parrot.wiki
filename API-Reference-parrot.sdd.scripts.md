@@ -1,6 +1,6 @@
 # parrot.sdd.scripts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/sdd/scripts/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/sdd/scripts/__init__.py)
 
 SDD helper scripts, invocable as ``python -m parrot.sdd.scripts.<name>`` (FEAT-633).
 
@@ -25,12 +25,18 @@ Intentionally import-free.
 - [`parrot.sdd.scripts.dangerous_actions`](API-Reference-parrot.sdd.scripts.dangerous_actions)
 - [`parrot.sdd.scripts.doc_taxonomy`](API-Reference-parrot.sdd.scripts.doc_taxonomy)
 - [`parrot.sdd.scripts.ensure_worktree`](API-Reference-parrot.sdd.scripts.ensure_worktree)
+- [`parrot.sdd.scripts.experience_cli`](API-Reference-parrot.sdd.scripts.experience_cli)
+- [`parrot.sdd.scripts.experience_hook`](API-Reference-parrot.sdd.scripts.experience_hook)
 - [`parrot.sdd.scripts.finalize_task`](API-Reference-parrot.sdd.scripts.finalize_task)
 - [`parrot.sdd.scripts.heal_orphans`](API-Reference-parrot.sdd.scripts.heal_orphans)
 - [`parrot.sdd.scripts.id_ledger`](API-Reference-parrot.sdd.scripts.id_ledger)
 - [`parrot.sdd.scripts.install_hooks`](API-Reference-parrot.sdd.scripts.install_hooks)
 - [`parrot.sdd.scripts.migrate_index`](API-Reference-parrot.sdd.scripts.migrate_index)
 - [`parrot.sdd.scripts.native_claude_sandbox`](API-Reference-parrot.sdd.scripts.native_claude_sandbox)
+- [`parrot.sdd.scripts.procedure`](API-Reference-parrot.sdd.scripts.procedure)
+- [`parrot.sdd.scripts.procedure_advice`](API-Reference-parrot.sdd.scripts.procedure_advice)
+- [`parrot.sdd.scripts.procedure_probes`](API-Reference-parrot.sdd.scripts.procedure_probes)
+- [`parrot.sdd.scripts.procedure_sources`](API-Reference-parrot.sdd.scripts.procedure_sources)
 - [`parrot.sdd.scripts.prune_intake`](API-Reference-parrot.sdd.scripts.prune_intake)
 - [`parrot.sdd.scripts.remove_worktree`](API-Reference-parrot.sdd.scripts.remove_worktree)
 - [`parrot.sdd.scripts.reserve_ids`](API-Reference-parrot.sdd.scripts.reserve_ids)

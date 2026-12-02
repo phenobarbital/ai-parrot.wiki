@@ -1,6 +1,6 @@
 # parrot.advisors.catalog.loaders
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-advisors/src/parrot/advisors/catalog/loaders.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-advisors/src/parrot/advisors/catalog/loaders.py)
 
 Loaders for ingesting product data into ProductCatalog.
 

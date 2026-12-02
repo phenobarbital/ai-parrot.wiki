@@ -1,10 +1,20 @@
 # parrot.memory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/memory/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/__init__.py)
+
+Conversation memory package.
+
+Every export resolves lazily (PEP 562). Importing any submodule (``parrot.memory.dynamics.models``, say) runs this
+package first. An eager import here loaded the whole storage stack and the navconfig bootstrap into every consumer,
+including the import-light ``parrot sdd`` helpers in a repository without ``env/`` (issue:f82571ff889e).
 
 ## Alias `AgentMemory`
 
 Re-exported from [`parrot.memory.agent.AgentMemory`](API-Reference-parrot.memory.agent).
+
+## Alias `AgentMemoryMixin`
+
+Re-exported from [`parrot.memory.agent_memory.AgentMemoryMixin`](API-Reference-parrot.memory.agent_memory).
 
 ## Alias `AnswerMemory`
 
@@ -13,6 +23,14 @@ Re-exported from [`parrot.memory.agent.AnswerMemory`](API-Reference-parrot.memor
 ## Alias `BrainStore`
 
 Re-exported from [`parrot.memory.dream.BrainStore`](API-Reference-parrot.memory.dream).
+
+## Alias `BusTurnPublisher`
+
+Re-exported from [`parrot.memory.persistence.BusTurnPublisher`](API-Reference-parrot.memory.persistence).
+
+## Alias `CONVERSATION_DELETED_TOPIC`
+
+Re-exported from [`parrot.memory.persistence.CONVERSATION_DELETED_TOPIC`](API-Reference-parrot.memory.persistence).
 
 ## Alias `CompactionCommit`
 
@@ -66,10 +84,6 @@ Re-exported from [`parrot.memory.dream.DreamScheduler`](API-Reference-parrot.mem
 
 Re-exported from [`parrot.memory.dream.DreamState`](API-Reference-parrot.memory.dream).
 
-## Alias `EpisodicMemoryMixin`
-
-Re-exported from [`parrot.memory.episodic.EpisodicMemoryMixin`](API-Reference-parrot.memory.episodic).
-
 ## Alias `EpisodicMemoryStore`
 
 Re-exported from [`parrot.memory.episodic.EpisodicMemoryStore`](API-Reference-parrot.memory.episodic).
@@ -86,6 +100,22 @@ Re-exported from [`parrot.memory.file.FileConversationMemory`](API-Reference-par
 
 Re-exported from [`parrot.memory.render.HistoryMessage`](API-Reference-parrot.memory.render).
 
+## Alias `HydrationError`
+
+Re-exported from [`parrot.memory.hydration.HydrationError`](API-Reference-parrot.memory.hydration).
+
+## Alias `HydrationNotReadyError`
+
+Re-exported from [`parrot.memory.hydration.HydrationNotReadyError`](API-Reference-parrot.memory.hydration).
+
+## Alias `HydrationSource`
+
+Re-exported from [`parrot.memory.hydration.HydrationSource`](API-Reference-parrot.memory.hydration).
+
+## Alias `HydrationUnavailableError`
+
+Re-exported from [`parrot.memory.hydration.HydrationUnavailableError`](API-Reference-parrot.memory.hydration).
+
 ## Alias `InMemoryConversation`
 
 Re-exported from [`parrot.memory.mem.InMemoryConversation`](API-Reference-parrot.memory.mem).
@@ -94,9 +124,9 @@ Re-exported from [`parrot.memory.mem.InMemoryConversation`](API-Reference-parrot
 
 Re-exported from [`parrot.memory.compaction.Limit`](API-Reference-parrot.memory.compaction).
 
-## Alias `LongTermMemoryMixin`
+## Alias `LocalSequenceAllocator`
 
-Re-exported from [`parrot.memory.unified.LongTermMemoryMixin`](API-Reference-parrot.memory.unified).
+Re-exported from [`parrot.memory.hydration.LocalSequenceAllocator`](API-Reference-parrot.memory.hydration).
 
 ## Alias `MemoryConfig`
 
@@ -106,6 +136,10 @@ Re-exported from [`parrot.memory.unified.MemoryConfig`](API-Reference-parrot.mem
 
 Re-exported from [`parrot.memory.unified.MemoryContext`](API-Reference-parrot.memory.unified).
 
+## Alias `MessagePart`
+
+Re-exported from [`parrot.memory.parts.MessagePart`](API-Reference-parrot.memory.parts).
+
 ## Alias `OmissionStore`
 
 Re-exported from [`parrot.memory.compaction.OmissionStore`](API-Reference-parrot.memory.compaction).
@@ -113,6 +147,22 @@ Re-exported from [`parrot.memory.compaction.OmissionStore`](API-Reference-parrot
 ## Alias `RedisConversation`
 
 Re-exported from [`parrot.memory.redis.RedisConversation`](API-Reference-parrot.memory.redis).
+
+## Alias `RedisSequenceAllocator`
+
+Re-exported from [`parrot.memory.hydration.RedisSequenceAllocator`](API-Reference-parrot.memory.hydration).
+
+## Alias `SequenceAllocator`
+
+Re-exported from [`parrot.memory.hydration.SequenceAllocator`](API-Reference-parrot.memory.hydration).
+
+## Alias `SessionDeletedError`
+
+Re-exported from [`parrot.memory.hydration.SessionDeletedError`](API-Reference-parrot.memory.hydration).
+
+## Alias `TURN_COMPLETED_TOPIC`
+
+Re-exported from [`parrot.memory.persistence.TURN_COMPLETED_TOPIC`](API-Reference-parrot.memory.persistence).
 
 ## Alias `TokenCount`
 
@@ -129,6 +179,14 @@ Re-exported from [`parrot.memory.compaction.ToolInvocation`](API-Reference-parro
 ## Alias `ToolStatus`
 
 Re-exported from [`parrot.memory.compaction.ToolStatus`](API-Reference-parrot.memory.compaction).
+
+## Alias `TurnPresentation`
+
+Re-exported from [`parrot.memory.persistence.TurnPresentation`](API-Reference-parrot.memory.persistence).
+
+## Alias `TurnPublisher`
+
+Re-exported from [`parrot.memory.persistence.TurnPublisher`](API-Reference-parrot.memory.persistence).
 
 ## Alias `TurnState`
 
@@ -154,6 +212,14 @@ Re-exported from [`parrot.memory.dream.load_state`](API-Reference-parrot.memory.
 
 Re-exported from [`parrot.memory.render.render_history`](API-Reference-parrot.memory.render).
 
+## Alias `render_parts_text`
+
+Re-exported from [`parrot.memory.parts.render_parts_text`](API-Reference-parrot.memory.parts).
+
 ## Alias `save_state`
 
 Re-exported from [`parrot.memory.dream.save_state`](API-Reference-parrot.memory.dream).
+
+## Alias `turn_event_id`
+
+Re-exported from [`parrot.memory.persistence.turn_event_id`](API-Reference-parrot.memory.persistence).

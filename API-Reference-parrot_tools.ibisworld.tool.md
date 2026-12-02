@@ -1,6 +1,6 @@
 # parrot_tools.ibisworld.tool
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/ibisworld/tool.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/ibisworld/tool.py)
 
 IBISWorld Tool for AI-Parrot
 Search and extract content from IBISWorld industry research articles.

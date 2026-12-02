@@ -1,6 +1,6 @@
 # parrot.handlers.studio.meta_agent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/handlers/studio/meta_agent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/studio/meta_agent.py)
 
 Studio assistant — conversational surface for the AgentStudio meta-agent
 (FEAT-467 TASK-2521).
@@ -82,6 +82,10 @@ Re-exported from [`parrot.handlers.studio.models.StudioError`](API-Reference-par
 
 Re-exported from [`parrot.handlers.studio.access.StudioTenantRequired`](API-Reference-parrot.handlers.studio.access).
 
+## Alias `build_studio_client`
+
+Re-exported from [`parrot.bots.studio.agent.build_studio_client`](API-Reference-parrot.bots.studio.agent).
+
 ## Alias `build_tool_scope`
 
 Re-exported from [`parrot.handlers.studio.access.build_tool_scope`](API-Reference-parrot.handlers.studio.access).
@@ -107,6 +111,10 @@ Re-exported from [`parrot.handlers.studio.key_source.key_source_choice_enabled`]
 ## Alias `resolve_user_api_key`
 
 Re-exported from [`parrot.handlers.studio.byok.resolve_user_api_key`](API-Reference-parrot.handlers.studio.byok).
+
+## Alias `studio_agent_provider`
+
+Re-exported from [`parrot.bots.studio.agent.studio_agent_provider`](API-Reference-parrot.bots.studio.agent).
 
 ## Alias `studio_conversation_kwargs`
 

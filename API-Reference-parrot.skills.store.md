@@ -1,6 +1,6 @@
 # parrot.skills.store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/skills/store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/skills/store.py)
 
 SkillRegistry - Git-like versioned skill/knowledge store.
 
@@ -76,6 +76,18 @@ Configure the registry.
 | `extraction_llm` | `Any \| None` | `None` |  |
 | `embedding_model` | `Any \| None` | `None` |  |
 
+### Method `SkillRegistry.embed_text`
+
+Return a normalized embedding without blocking the event loop.
+
+`embed_text(text: str) -> np.ndarray`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `text` | `str` |  |  |
+
+Returns: `np.ndarray`
+
 ### Method `SkillRegistry.upload_skill`
 
 Upload a new skill or new version of existing skill.
@@ -115,7 +127,7 @@ Returns: `str` — Reconstructed content
 
 Search for relevant skills.
 
-`search_skills(query: str, category: SkillCategory | None = None, tags: list[str] | None = None, include_deprecated: bool = False, max_results: int = 5) -> list[SkillSearchResult]`
+`search_skills(query: str, category: SkillCategory | None = None, tags: list[str] | None = None, include_deprecated: bool = False, max_results: int = 5, *, query_embedding: np.ndarray | None = None) -> list[SkillSearchResult]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -124,6 +136,7 @@ Search for relevant skills.
 | `tags` | `list[str] \| None` | `None` | Filter by tags (any match) |
 | `include_deprecated` | `bool` | `False` | Include deprecated skills |
 | `max_results` | `int` | `5` | Maximum results |
+| `query_embedding` | `np.ndarray \| None` | `None` | Optional precomputed embedding for the query. |
 
 Returns: `list[SkillSearchResult]` — List of SkillSearchResult
 

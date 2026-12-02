@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.ledger.index
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/index.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/index.py)
 
 LedgerIndex — materialized query view over ``events.jsonl`` backed by ``LedgerStore``.
 
@@ -56,6 +56,10 @@ Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueOpenedPayload`](API-
 
 Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueUnclaimedPayload`](API-Reference-parrot.knowledge.wiki.ledger.events).
 
+## Alias `LedgerCursorInvalid`
+
+Re-exported from [`parrot.knowledge.wiki.ledger.store.LedgerCursorInvalid`](API-Reference-parrot.knowledge.wiki.ledger.store).
+
 ## Alias `LedgerEvent`
 
 Re-exported from [`parrot.knowledge.wiki.ledger.events.LedgerEvent`](API-Reference-parrot.knowledge.wiki.ledger.events).
@@ -82,7 +86,7 @@ Apply one event's reduction rule inside an existing connection/transaction.
 
 ### Method `LedgerIndex.sync`
 
-Apply events after the persisted cursor up to the log tip; advance the cursor.
+Skip writer acquisition only for a validated standalone no-op.
 
 `sync(conn: 'aiosqlite.Connection | None' = None) -> int`
 
@@ -215,5 +219,9 @@ Re-exported from [`parrot.knowledge.wiki.ledger.store.LedgerStore`](API-Referenc
 ## Alias `WikiPageRecord`
 
 Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](API-Reference-parrot.knowledge.wiki.store).
+
+## Alias `append_durably`
+
+Re-exported from [`parrot.knowledge.wiki.ledger.log.append_durably`](API-Reference-parrot.knowledge.wiki.ledger.log).
 
 ## Attribute `logger`

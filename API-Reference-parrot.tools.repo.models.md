@@ -1,6 +1,6 @@
 # parrot.tools.repo.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/tools/repo/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/repo/models.py)
 
 Shared Pydantic contracts for the read-only repo toolkit (FEAT-484).
 

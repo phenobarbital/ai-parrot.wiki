@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/toolkit.py)
 
 `parrot mcp-local sdd-coder` — MCP surface of the sdd_coder kernel (FEAT-549, spec §3 M5).
 
@@ -240,6 +240,13 @@ Supply task_id, attempt_uid, backend, actual model, fix_commits (full
 SHAs of all fix(...) TASK-N review fixes commits, [] when none), and
 review_evidence. Exclude engine lint commits. The engine attaches actual
 feedback exposure so before/after rates include clean deliveries too.
+``review.checked_patterns`` may carry delivery claims, but the engine
+accepts them only when their attempt/exposure and evidence references
+match its own passed validation receipt; callers cannot supply grades
+or passed-check identifiers. The claim's ref/content_version is NOT
+verified as delivered (the engine keeps no delivery record). A zero-fix delivery remains reviewable
+when that engine-owned receipt exists. The public method arguments and
+execution_id binding remain unchanged.
 The result's review_ref is the EvidenceRef to pass as
 TaskCompletionEvidence.review_evidence to `parrot sdd task finalize`.
 

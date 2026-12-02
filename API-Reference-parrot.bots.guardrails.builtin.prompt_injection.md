@@ -1,6 +1,6 @@
 # parrot.bots.guardrails.builtin.prompt_injection
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/bots/guardrails/builtin/prompt_injection.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/guardrails/builtin/prompt_injection.py)
 
 PromptInjectionGuardrail — the legacy `_sanitize_question` flow as a plugin.
 

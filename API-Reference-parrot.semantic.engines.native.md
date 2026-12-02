@@ -1,6 +1,6 @@
 # parrot.semantic.engines.native
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-semantic/src/parrot/semantic/engines/native.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-semantic/src/parrot/semantic/engines/native.py)
 
 Sole native SQL AST compiler; no warehouse connection or engine dispatch.
 

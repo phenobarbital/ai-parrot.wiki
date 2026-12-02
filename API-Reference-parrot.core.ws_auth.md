@@ -1,6 +1,6 @@
 # parrot.core.ws_auth
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/core/ws_auth.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/core/ws_auth.py)
 
 WebSocket / token authentication infrastructure.
 

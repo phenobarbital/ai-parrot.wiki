@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.ledger.coder_suspensions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/coder_suspensions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/coder_suspensions.py)
 
 Durable, execution-scoped coder-model suspension history (FEAT-559 M1).
 
@@ -226,6 +226,10 @@ A record is no longer recent exactly when `now == expires_at`.
 Returns: `bool`
 
 ## Attribute `SuspensionSource`
+
+## Alias `append_durably`
+
+Re-exported from [`parrot.knowledge.wiki.ledger.log.append_durably`](API-Reference-parrot.knowledge.wiki.ledger.log).
 
 ## Alias `estimate_tokens`
 

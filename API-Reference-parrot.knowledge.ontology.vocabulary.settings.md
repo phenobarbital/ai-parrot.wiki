@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.vocabulary.settings
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/ontology/vocabulary/settings.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/ontology/vocabulary/settings.py)
 
 ONTOLOGY_* settings for the vocabulary store, resolved at call time (FEAT-824).
 

@@ -1,6 +1,6 @@
 # parrot.tools.pythonpandas
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/tools/pythonpandas.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/pythonpandas.py)
 
 ## Alias `AbstractTool`
 
@@ -211,10 +211,6 @@ Re-exported from [`parrot.tools.pythonrepl.PythonREPLTool`](API-Reference-parrot
 ## Alias `WorkerBootstrapError`
 
 Re-exported from [`parrot.tools.repl_worker.WorkerBootstrapError`](API-Reference-parrot.tools.repl_worker).
-
-## Alias `brace_escape`
-
-Re-exported from [`parrot.tools.pythonrepl.brace_escape`](API-Reference-parrot.tools.pythonrepl).
 
 ## Alias `lazy_import`
 

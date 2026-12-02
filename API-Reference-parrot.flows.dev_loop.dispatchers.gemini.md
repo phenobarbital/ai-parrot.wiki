@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.dispatchers.gemini
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/gemini.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/gemini.py)
 
 GeminiCodeDispatcher — orchestration glue between AgentsFlow and Gemini CLI.
 
@@ -12,6 +12,10 @@ coding-agent backend without changing the dev-loop graph.
 ## Alias `ClaudeCodeDispatchProfile`
 
 Re-exported from [`parrot.flows.dev_loop.models.ClaudeCodeDispatchProfile`](API-Reference-parrot.flows.dev_loop.models).
+
+## Alias `CommandOutcome`
+
+Re-exported from [`parrot.knowledge.wiki.experience.models.CommandOutcome`](API-Reference-parrot.knowledge.wiki.experience.models).
 
 ## Alias `DispatchEvent`
 
@@ -28,6 +32,10 @@ Re-exported from [`parrot.flows.dev_loop.models.DispatchLabels`](API-Reference-p
 ## Alias `DispatchOutputValidationError`
 
 Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.DispatchOutputValidationError`](API-Reference-parrot.flows.dev_loop.dispatchers._shared).
+
+## Alias `ExperienceInterceptor`
+
+Re-exported from [`parrot.flows.dev_loop.experience.ExperienceInterceptor`](API-Reference-parrot.flows.dev_loop.experience).
 
 ## Alias `GeminiCodeDispatchProfile`
 
@@ -91,6 +99,10 @@ Re-exported from [`parrot.flows.dev_loop._subagent_defs.load_subagent_definition
 ## Alias `normalize_payload`
 
 Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.normalize_payload`](API-Reference-parrot.flows.dev_loop.dispatchers._shared).
+
+## Alias `redact`
+
+Re-exported from [`parrot.knowledge.wiki.experience.fastpath.redact`](API-Reference-parrot.knowledge.wiki.experience.fastpath).
 
 ## Alias `summarize_tool_input`
 

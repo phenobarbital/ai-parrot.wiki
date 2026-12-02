@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.workday.models.applicant
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/models/applicant.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/models/applicant.py)
 
 ## Class `Applicant`
 
@@ -86,5 +86,3 @@ Fields:
 | `documents` | `Optional[List[str]]` | `None` |  |
 | `custom_fields` | `Optional[Dict[str, Any]]` | `None` |  |
 | `raw_data` | `Optional[Dict[str, Any]]` |  |  |
-
-### Class `Applicant.Config`

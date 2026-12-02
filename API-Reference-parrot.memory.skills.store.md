@@ -1,6 +1,6 @@
 # parrot.memory.skills.store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/memory/skills/store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/skills/store.py)
 
 Deprecated: use parrot.skills.store instead.
 
@@ -94,6 +94,10 @@ Re-exported from [`parrot.skills.store.difflib`](API-Reference-parrot.skills.sto
 
 Re-exported from [`parrot.skills.store.faiss`](API-Reference-parrot.skills.store).
 
+## Alias `inspect`
+
+Re-exported from [`parrot.skills.store.inspect`](API-Reference-parrot.skills.store).
+
 ## Alias `json`
 
 Re-exported from [`parrot.skills.store.json`](API-Reference-parrot.skills.store).
@@ -106,6 +110,14 @@ Re-exported from [`parrot.skills.store.logging`](API-Reference-parrot.skills.sto
 
 Re-exported from [`parrot.skills.store.np`](API-Reference-parrot.skills.store).
 
+## Alias `os`
+
+Re-exported from [`parrot.skills.store.os`](API-Reference-parrot.skills.store).
+
 ## Alias `quiet_faiss_loader`
 
 Re-exported from [`parrot.skills.store.quiet_faiss_loader`](API-Reference-parrot.skills.store).
+
+## Alias `threading`
+
+Re-exported from [`parrot.skills.store.threading`](API-Reference-parrot.skills.store).

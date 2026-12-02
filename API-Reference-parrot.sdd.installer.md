@@ -1,6 +1,6 @@
 # parrot.sdd.installer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/sdd/installer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/sdd/installer.py)
 
 Deploy the packaged SDD flow (``parrot/sdd/_assets/``) into a repository (FEAT-633 M6, rev 0.2).
 
@@ -12,6 +12,8 @@ so by default install overwrites edited and foreign targets (an upgrade replaces
 uninstall removes them; ``keep_edits`` restores the conservative rule (skip/keep them + warning).
 Seeds (``sdd/config.json`` and manifest entries flagged ``"seed": true``) are written once and
 never touched again.
+
+## Attribute `AGY_EXPERIENCE_HOOK_NAME`
 
 ## Attribute `AGY_HOOKS_PATH`
 

@@ -1,6 +1,6 @@
 # parrot.semantic.model
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-semantic/src/parrot/semantic/model.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-semantic/src/parrot/semantic/model.py)
 
 Frozen, clean-room semantic graph built from public format definitions.
 

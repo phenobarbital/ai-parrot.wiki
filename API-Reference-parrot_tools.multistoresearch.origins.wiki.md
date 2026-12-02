@@ -1,6 +1,6 @@
 # parrot_tools.multistoresearch.origins.wiki
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/multistoresearch/origins/wiki.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/multistoresearch/origins/wiki.py)
 
 ``ParrotWikiOrigin`` — LLM-Wiki / ``WikiStore`` adapter (FEAT-379).
 

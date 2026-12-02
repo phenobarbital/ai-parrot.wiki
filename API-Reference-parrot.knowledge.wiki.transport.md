@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.transport
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/transport.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/transport.py)
 
 Transport-neutral wiki operation descriptors (FEAT-540 M5).
 
@@ -23,6 +23,10 @@ Re-exported from [`parrot.knowledge.wiki.decisions.operations.DecisionWhyInput`]
 ## Alias `DecisionsForSymbolInput`
 
 Re-exported from [`parrot.knowledge.wiki.decisions.operations.DecisionsForSymbolInput`](API-Reference-parrot.knowledge.wiki.decisions.operations).
+
+## Alias `GLOSSARY_OPERATIONS`
+
+Re-exported from [`parrot.knowledge.wiki.glossary.operations.GLOSSARY_OPERATIONS`](API-Reference-parrot.knowledge.wiki.glossary.operations).
 
 ## Alias `IngestBatchInput`
 
@@ -75,9 +79,17 @@ Fields:
 
 Re-exported from [`parrot.knowledge.wiki.operations.OperationResult`](API-Reference-parrot.knowledge.wiki.operations).
 
+## Alias `PROCEDURE_NEXT_DESCRIPTION`
+
+Re-exported from [`parrot.knowledge.wiki.procedure.operations.PROCEDURE_NEXT_DESCRIPTION`](API-Reference-parrot.knowledge.wiki.procedure.operations).
+
 ## Alias `PageHashesInput`
 
 Re-exported from [`parrot.knowledge.wiki.operations.PageHashesInput`](API-Reference-parrot.knowledge.wiki.operations).
+
+## Alias `ProcedureNextInput`
+
+Re-exported from [`parrot.knowledge.wiki.procedure.operations.ProcedureNextInput`](API-Reference-parrot.knowledge.wiki.procedure.operations).
 
 ## Alias `SchemaLookupInput`
 
@@ -139,6 +151,7 @@ Everything the operations need, with no framework objects involved.
 | `config` | `Any` |  |  |
 | `ledger_service` | `Any \| None` | `None` |  |
 | `schema_service` | `Any \| None` | `None` |  |
+| `glossary_service` | `Any \| None` | `None` |  |
 | `structural_service_factory` | `Callable[[str \| None], Any] \| None` | `None` |  |
 | `decision_service_factory` | `Callable[[str \| None], Any] \| None` | `None` |  |
 | `include_bulk_tools` | `bool` | `False` |  |
@@ -155,6 +168,7 @@ Fields:
 | `config` | `Any` |  | Effective ``WikiProjectConfig``. |
 | `ledger_service` | `Any \| None` | `None` | Ledger service, or ``None`` when no ledger is mounted. |
 | `schema_service` | `Any \| None` | `None` | Schema-plane service, or ``None`` when no plane is mounted. |
+| `glossary_service` | `Any \| None` | `None` | Glossary-plane service, or ``None`` when no plane is mounted. |
 | `structural_service_factory` | `Callable[[str \| None], Any] \| None` | `None` | Namespace-aware ``StructuralService`` resolver. |
 | `decision_service_factory` | `Callable[[str \| None], Any] \| None` | `None` | Namespace-aware ``DecisionService`` resolver. |
 | `include_bulk_tools` | `bool` | `False` | Whether the server-only bulk/sync operations are mounted. |
@@ -242,6 +256,26 @@ Re-exported from [`parrot.knowledge.wiki.decisions.operations.op_decision_why`](
 
 Re-exported from [`parrot.knowledge.wiki.decisions.operations.op_decisions_for_symbol`](API-Reference-parrot.knowledge.wiki.decisions.operations).
 
+## Alias `op_glossary_add`
+
+Re-exported from [`parrot.knowledge.wiki.glossary.operations.op_glossary_add`](API-Reference-parrot.knowledge.wiki.glossary.operations).
+
+## Alias `op_glossary_define`
+
+Re-exported from [`parrot.knowledge.wiki.glossary.operations.op_glossary_define`](API-Reference-parrot.knowledge.wiki.glossary.operations).
+
+## Alias `op_glossary_gaps`
+
+Re-exported from [`parrot.knowledge.wiki.glossary.operations.op_glossary_gaps`](API-Reference-parrot.knowledge.wiki.glossary.operations).
+
+## Alias `op_glossary_list`
+
+Re-exported from [`parrot.knowledge.wiki.glossary.operations.op_glossary_list`](API-Reference-parrot.knowledge.wiki.glossary.operations).
+
+## Alias `op_glossary_resolve`
+
+Re-exported from [`parrot.knowledge.wiki.glossary.operations.op_glossary_resolve`](API-Reference-parrot.knowledge.wiki.glossary.operations).
+
 ## Alias `op_ingest_batch`
 
 Re-exported from [`parrot.knowledge.wiki.operations.op_ingest_batch`](API-Reference-parrot.knowledge.wiki.operations).
@@ -289,6 +323,10 @@ Re-exported from [`parrot.knowledge.wiki.operations.op_page`](API-Reference-parr
 ## Alias `op_page_hashes`
 
 Re-exported from [`parrot.knowledge.wiki.operations.op_page_hashes`](API-Reference-parrot.knowledge.wiki.operations).
+
+## Alias `op_procedure_next`
+
+Re-exported from [`parrot.knowledge.wiki.procedure.operations.op_procedure_next`](API-Reference-parrot.knowledge.wiki.procedure.operations).
 
 ## Alias `op_query`
 
@@ -349,6 +387,10 @@ Re-exported from [`parrot.knowledge.wiki.usage_operations.op_usage_report`](API-
 ## Alias `op_vault_ingest`
 
 Re-exported from [`parrot.knowledge.wiki.operations.op_vault_ingest`](API-Reference-parrot.knowledge.wiki.operations).
+
+## Alias `procedure_plane_available`
+
+Re-exported from [`parrot.knowledge.wiki.procedure.operations.procedure_plane_available`](API-Reference-parrot.knowledge.wiki.procedure.operations).
 
 ## Function `schema_fingerprint`
 

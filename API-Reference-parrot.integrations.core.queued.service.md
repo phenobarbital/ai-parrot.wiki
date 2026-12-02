@@ -1,6 +1,6 @@
 # parrot.integrations.core.queued.service
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/core/queued/service.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/core/queued/service.py)
 
 Local-first, bounded execution of platform-neutral queued commands.
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.vocabulary.backends
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/ontology/vocabulary/backends.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/ontology/vocabulary/backends.py)
 
 Name-keyed registry of vocabulary-store backends with lazy factories (FEAT-824).
 

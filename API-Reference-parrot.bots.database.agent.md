@@ -1,6 +1,6 @@
 # parrot.bots.database.agent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/bots/database/agent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/database/agent.py)
 
 DatabaseAgent — LLM-backed unified agent with structured output.
 
@@ -256,3 +256,7 @@ Re-exported from [`parrot.bots.database.models.components_from_string`](API-Refe
 ## Alias `get_default_components`
 
 Re-exported from [`parrot.bots.database.models.get_default_components`](API-Reference-parrot.bots.database.models).
+
+## Alias `with_call_identity`
+
+Re-exported from [`parrot.bots.base.with_call_identity`](API-Reference-parrot.bots.base).

@@ -1,6 +1,6 @@
 # parrot.conf
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/conf.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/conf.py)
 
 ## Attribute `ACCEPTANCE_CRITERION_ALLOWLIST`
 
@@ -77,6 +77,8 @@ DynamoDB & S3 Artifact Configuration (FEAT-103)
 ## Attribute `CACHE_URL`
 
 ## Attribute `CHANNEL_LINK_TTL_SECONDS`
+
+## Attribute `CHAT_HOT_TTL_HOURS`
 
 ## Attribute `CHROMADB_HOST`
 
@@ -756,6 +758,8 @@ Type: `str`
 
 ## Attribute `OUTPUT_DIR`
 
+## Attribute `PARROT_ADMIN_DSN`
+
 ## Attribute `PARROT_BOTS_TABLE`
 
 ## Attribute `PARROT_MONGODB_DSN`
@@ -779,6 +783,14 @@ Type: `str`
 ## Attribute `PARROT_STORAGE_BACKEND`
 
 ## Attribute `PARROT_STORAGE_METRICS`
+
+## Attribute `PARROT_TURN_BUS_CHANNEL_PREFIX`
+
+## Attribute `PARROT_TURN_BUS_DLQ_DSN`
+
+## Attribute `PARROT_TURN_BUS_OUTBOX_DIR`
+
+## Attribute `PARROT_TURN_BUS_REDIS_URL`
 
 ## Attribute `PG_DATABASE`
 
@@ -830,6 +842,10 @@ Type: `str`
 
 ## Attribute `REDIS_HISTORY_DB`
 
+## Attribute `REDIS_HISTORY_EXPLICIT`
+
+Type: `bool`
+
 ## Attribute `REDIS_HISTORY_URL`
 
 ## Attribute `REDIS_HOST`
@@ -872,7 +888,13 @@ Type: `str`
 
 ## Attribute `SHAREPOINT_TENANT_NAME`
 
+## Attribute `SKILL_MAX_TOKENS`
+
+Type: `int`
+
 ## Attribute `STATIC_DIR`
+
+## Attribute `STUDIO_AGENT_LLM`
 
 ## Attribute `STUDIO_AGENT_MODEL`
 

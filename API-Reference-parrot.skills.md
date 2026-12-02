@@ -1,6 +1,6 @@
 # parrot.skills
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/skills/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/skills/__init__.py)
 
 AI-Parrot Skills Module (top-level namespace).
 
@@ -9,6 +9,10 @@ Git-like versioned skill/knowledge registry that enables agents to:
 - Version control with unified diffs
 - Search and discover relevant skills
 - Auto-extract skills from conversations
+
+Every export resolves lazily on first access (PEP 562): importing a submodule such as
+``parrot.skills.models`` runs this package first, and the eager imports pulled ``parrot.bots`` and the
+navconfig bootstrap into import-light consumers such as the ``parrot sdd`` helpers (issue:f82571ff889e).
 
 ## Alias `ContentType`
 
@@ -21,6 +25,10 @@ Re-exported from [`parrot.skills.models.ExtractedSkill`](API-Reference-parrot.sk
 ## Alias `ReadSkillArgs`
 
 Re-exported from [`parrot.skills.models.ReadSkillArgs`](API-Reference-parrot.skills.models).
+
+## Alias `RoutedSkill`
+
+Re-exported from [`parrot.skills.routing.RoutedSkill`](API-Reference-parrot.skills.routing).
 
 ## Alias `SearchSkillArgs`
 
@@ -46,6 +54,14 @@ Re-exported from [`parrot.skills.file_registry.SkillFileRegistry`](API-Reference
 
 Re-exported from [`parrot.skills.tools.SkillFileToolkit`](API-Reference-parrot.skills.tools).
 
+## Alias `SkillLoadReject`
+
+Re-exported from [`parrot.skills.models.SkillLoadReject`](API-Reference-parrot.skills.models).
+
+## Alias `SkillLoadReport`
+
+Re-exported from [`parrot.skills.models.SkillLoadReport`](API-Reference-parrot.skills.models).
+
 ## Alias `SkillMetadata`
 
 Re-exported from [`parrot.skills.models.SkillMetadata`](API-Reference-parrot.skills.models).
@@ -66,6 +82,14 @@ Re-exported from [`parrot.skills.mixin.SkillRegistryMixin`](API-Reference-parrot
 
 Re-exported from [`parrot.skills.tools.SkillRegistryToolkit`](API-Reference-parrot.skills.tools).
 
+## Alias `SkillRouter`
+
+Re-exported from [`parrot.skills.routing.SkillRouter`](API-Reference-parrot.skills.routing).
+
+## Alias `SkillRoutingIndex`
+
+Re-exported from [`parrot.skills.routing.SkillRoutingIndex`](API-Reference-parrot.skills.routing).
+
 ## Alias `SkillSearchResult`
 
 Re-exported from [`parrot.skills.models.SkillSearchResult`](API-Reference-parrot.skills.models).
@@ -77,6 +101,18 @@ Re-exported from [`parrot.skills.models.SkillSource`](API-Reference-parrot.skill
 ## Alias `SkillStatus`
 
 Re-exported from [`parrot.skills.models.SkillStatus`](API-Reference-parrot.skills.models).
+
+## Alias `SkillTokenLimitError`
+
+Re-exported from [`parrot.skills.models.SkillTokenLimitError`](API-Reference-parrot.skills.models).
+
+## Alias `SkillTurn`
+
+Re-exported from [`parrot.skills.resolver.SkillTurn`](API-Reference-parrot.skills.resolver).
+
+## Alias `SkillTurnResolver`
+
+Re-exported from [`parrot.skills.resolver.SkillTurnResolver`](API-Reference-parrot.skills.resolver).
 
 ## Alias `SkillVersion`
 
@@ -125,6 +161,10 @@ Re-exported from [`parrot.skills.tenancy.current_active_skill`](API-Reference-pa
 ## Alias `current_skill_tenant`
 
 Re-exported from [`parrot.skills.tenancy.current_skill_tenant`](API-Reference-parrot.skills.tenancy).
+
+## Alias `detect_trigger`
+
+Re-exported from [`parrot.skills.resolver.detect_trigger`](API-Reference-parrot.skills.resolver).
 
 ## Alias `parse_skill_directory`
 

@@ -1,6 +1,6 @@
 # parrot.cli.tui
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/cli/tui/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/cli/tui/__init__.py)
 
 Textual full-screen workspace for ``parrot agent`` (FEAT-573, spec §3 M11-M12).
 

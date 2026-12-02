@@ -1,6 +1,6 @@
 # parrot.e2e.plan
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/e2e/plan.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/e2e/plan.py)
 
 Load and validate an E2E plan from its Markdown frontmatter (FEAT-581, M2).
 

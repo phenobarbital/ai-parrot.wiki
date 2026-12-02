@@ -1,6 +1,6 @@
 # parrot.utils.faiss_logging
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/utils/faiss_logging.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/utils/faiss_logging.py)
 
 Quiet FAISS's own import-time boot chatter.
 

@@ -1,6 +1,6 @@
 # parrot.flows.thales.nodes.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/thales/nodes/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/thales/nodes/registry.py)
 
 Idempotent ``NODE_REGISTRY`` registration for Thales node types (FEAT-425).
 

@@ -1,6 +1,6 @@
 # parrot.bots.flows.core
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/bots/flows/core/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/flows/core/__init__.py)
 
 parrot.bots.flows.core — canonical public API for flow primitives.
 
@@ -16,6 +16,10 @@ Usage::
         FlowResult, NodeExecutionInfo, FlowContext, FlowTransition,
         ExecutionMemory, PersistenceMixin, SynthesisMixin,
     )
+
+Every export resolves lazily on first access (PEP 562): importing a submodule such as
+``parrot.bots.flows.core.gates`` runs this package first, and the eager FSM/storage imports loaded the
+navconfig bootstrap into import-light consumers such as the ``parrot sdd`` helpers (issue:f82571ff889e).
 
 ## Alias `ActionCallback`
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.prompts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/pageindex/prompts.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/pageindex/prompts.py)
 
 Prompt templates for the Two-Step Chain-of-Thought ingest pipeline.
 

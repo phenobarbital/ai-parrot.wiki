@@ -1,6 +1,6 @@
 # parrot.memory.episodic.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/memory/episodic/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/episodic/models.py)
 
 Episodic Memory data models, enums, and namespace types.
 
@@ -28,6 +28,10 @@ Attributes:
 | Attribute | Type | Description |
 | --- | --- | --- |
 | `score` | `float` |  |
+| `ranking_score` | `float \| None` |  |
+| `retrievability` | `float \| None` |  |
+| `stability` | `float \| None` |  |
+| `review_count` | `int` |  |
 
 ## Class `EpisodicMemory`
 
@@ -46,6 +50,7 @@ Fields:
 | `expires_at` | `datetime \| None` | `None` | When the episode expires (nullable, for TTL) |
 | `tenant_id` | `str` | `'default'` | Multi-tenant isolation |
 | `agent_id` | `str` |  | Agent that generated the episode |
+| `model_id` | `str \| None` | `None` | Model that generated the episode |
 | `user_id` | `str \| None` | `None` | User the agent interacted with |
 | `session_id` | `str \| None` | `None` | Conversation session |
 | `room_id` | `str \| None` | `None` | Matrix/Telegram/Slack room or channel |
@@ -100,6 +105,8 @@ Deserialize from a storage dict.
 
 Returns: `EpisodicMemory` — EpisodicMemory instance.
 
+## Attribute `FEEDBACK_IMPORT_NAMESPACE`
+
 ## Class `MemoryNamespace`
 
 Hierarchical namespace for isolating episodes.
@@ -117,6 +124,7 @@ Fields:
 | --- | --- | --- | --- |
 | `tenant_id` | `str` | `'default'` | Multi-tenant isolation |
 | `agent_id` | `str` |  | Agent identifier |
+| `model_id` | `str \| None` | `None` | Model scope |
 | `user_id` | `str \| None` | `None` | User scope |
 | `session_id` | `str \| None` | `None` | Session scope |
 | `room_id` | `str \| None` | `None` | Room/channel scope |
@@ -133,12 +141,22 @@ Attributes:
 
 Generate a filter dict for backend queries.
 
-Only includes non-None dimension fields. Backends use this
-to build SQL WHERE clauses or post-search filters.
+A set dimension is matched exactly and an unset one is left unconstrained, unless it is
+named in ``null_dimensions``: then it is emitted as ``None`` and matches only episodes
+that leave that dimension unset. Backends use this to build SQL WHERE clauses or
+post-search filters.
 
-`build_filter() -> dict[str, Any]`
+`build_filter(*, null_dimensions: Collection[str] = ()) -> dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `null_dimensions` | `Collection[str]` | `()` | Unset optional dimensions that must match only unset values. |
 
 Returns: `dict[str, Any]` — Dict of field_name → value for filtering.
+
+Raises:
+
+- `ValueError` — If a named dimension is not an optional dimension, or is set on this namespace.
 
 ## Class `ReflectionResult`
 

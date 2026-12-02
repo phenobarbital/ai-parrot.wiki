@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog.parrot.infocard
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/infocard.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/infocard.py)
 
 A2UI ``InfoCard`` catalog component (Module 5, FEAT-470 TASK-2539).
 

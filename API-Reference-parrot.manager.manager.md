@@ -1,6 +1,6 @@
 # parrot.manager.manager
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/manager/manager.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/manager/manager.py)
 
 Chatbot Manager.
 
@@ -504,13 +504,14 @@ Idempotent per app. Appends exactly one ``on_startup``, one
 ``on_shutdown`` and one ``on_cleanup`` hook; non-Studio bots only.
 Also installs the Studio runtime hooks once (``add_studio_runtime_hooks``).
 
-`setup_registry_only(app: web.Application, *, import_modules: bool = False, load_definitions: bool = False) -> None`
+`setup_registry_only(app: web.Application, *, import_modules: bool = False, load_definitions: bool = False, turn_persistence: bool = False) -> None`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `app` | `web.Application` |  | The aiohttp application. |
 | `import_modules` | `bool` | `False` | Import ``AGENTS_DIR`` modules at startup. |
 | `load_definitions` | `bool` | `False` | Load YAML agent definitions at startup. |
+| `turn_persistence` | `bool` | `False` | Also initialize ChatStorage and the turn bus at startup (FEAT-886). |
 
 Raises:
 
@@ -679,6 +680,10 @@ Re-exported from [`parrot.handlers.chat_interaction.ChatInteractionHandler`](API
 
 Re-exported from [`parrot.storage.ChatStorage`](API-Reference-parrot.storage).
 
+## Alias `ChatStorageHydrationSource`
+
+Re-exported from [`parrot.storage.hydration.ChatStorageHydrationSource`](API-Reference-parrot.storage.hydration).
+
 ## Alias `Chatbot`
 
 Re-exported from [`parrot.bots.chatbot.Chatbot`](API-Reference-parrot.bots.chatbot).
@@ -831,6 +836,10 @@ Re-exported from [`parrot.integrations.IntegrationBotManager`](API-Reference-par
 
 Re-exported from [`parrot.handlers.integrations.IntegrationsHandler`](API-Reference-parrot.handlers.integrations).
 
+## Alias `LocalSequenceAllocator`
+
+Re-exported from [`parrot.memory.hydration.LocalSequenceAllocator`](API-Reference-parrot.memory.hydration).
+
 ## Alias `MCPServerConfig`
 
 Re-exported from [`parrot.mcp.config.MCPServerConfig`](API-Reference-parrot.mcp.config).
@@ -867,6 +876,10 @@ Re-exported from [`parrot.conf.REDIS_URL`](API-Reference-parrot.conf).
 
 Re-exported from [`parrot.handlers.infographic_recipes.RecipeHandler`](API-Reference-parrot.handlers.infographic_recipes).
 
+## Alias `RedisSequenceAllocator`
+
+Re-exported from [`parrot.memory.hydration.RedisSequenceAllocator`](API-Reference-parrot.memory.hydration).
+
 ## Class `ReloadResult`
 
 Outcome of :meth:`BotManager.reload_agent`.
@@ -899,6 +912,14 @@ Re-exported from [`parrot.handlers.tools_catalog.ToolCatalogHandler`](API-Refere
 ## Alias `ToolList`
 
 Re-exported from [`parrot.handlers.bots.ToolList`](API-Reference-parrot.handlers.bots).
+
+## Alias `TurnPersistence`
+
+Re-exported from [`parrot.storage.turn_bus.TurnPersistence`](API-Reference-parrot.storage.turn_bus).
+
+## Alias `TurnPersistenceNotConfigured`
+
+Re-exported from [`parrot.storage.turn_bus.TurnPersistenceNotConfigured`](API-Reference-parrot.storage.turn_bus).
 
 ## Alias `UISurfacesHandler`
 
@@ -947,6 +968,10 @@ Re-exported from [`parrot.stores.parents.factory.create_parent_searcher`](API-Re
 
 Re-exported from [`parrot.rerankers.factory.create_reranker`](API-Reference-parrot.rerankers.factory).
 
+## Alias `default_dsn`
+
+Re-exported from [`parrot.conf.default_dsn`](API-Reference-parrot.conf).
+
 ## Alias `enforce_agent_access`
 
 Re-exported from [`parrot.auth.agent_guard.enforce_agent_access`](API-Reference-parrot.auth.agent_guard).
@@ -991,6 +1016,14 @@ Re-exported from [`parrot.openapi.config.setup_swagger`](API-Reference-parrot.op
 
 Re-exported from [`parrot.handlers.thales.setup_thales_routes`](API-Reference-parrot.handlers.thales).
 
+## Alias `setup_turn_persistence`
+
+Re-exported from [`parrot.storage.turn_bus.setup_turn_persistence`](API-Reference-parrot.storage.turn_bus).
+
 ## Alias `setup_web_hitl`
 
 Re-exported from [`parrot.handlers.web_hitl.setup_web_hitl`](API-Reference-parrot.handlers.web_hitl).
+
+## Alias `shutdown_turn_persistence`
+
+Re-exported from [`parrot.storage.turn_bus.shutdown_turn_persistence`](API-Reference-parrot.storage.turn_bus).

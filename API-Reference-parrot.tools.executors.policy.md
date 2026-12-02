@@ -1,6 +1,6 @@
 # parrot.tools.executors.policy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/tools/executors/policy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/executors/policy.py)
 
 Agent-level execution policy: declarative tool → executor routing.
 
@@ -39,7 +39,20 @@ once per rule, so every tool sharing a rule shares one executor (one
 warm container, not N).
 
 The policy never overrides a tool that already carries an explicit
-``executor=`` from its constructor.
+``executor=`` from its constructor, and never routes a tenant-bound
+tool: its tool scope lives in this process only, so the matched rule is
+skipped and the tool runs in-process.
+
+A ``ToolManager`` resolves the route **per dispatch** from its own policy
+(:meth:`ExecutionPolicy.route_for`), so a tool instance shared by several
+managers runs where the dispatching manager's policy says when that policy
+has a rule for it. Registration (:meth:`ExecutionPolicy.apply_to_tool`)
+stores the route privately as the tool's fallback: a direct
+``tool.execute()`` outside any dispatch uses it, and so does a dispatch
+through a manager with no policy or no matching rule, so a manager's lack of
+a rule never moves a sandboxed tool in-process. Nothing is written to the
+tool's public ``executor`` / ``remote_timeout_seconds`` /
+``webhook_callback_url`` attributes (FEAT-933).
 
 ## Alias `AbstractToolExecutor`
 
@@ -53,10 +66,10 @@ Type: `Dict[str, str]`
 
 Declarative mapping of tool/toolkit names to executors.
 
-See the module docstring for rule syntax and precedence. Apply with
-:meth:`apply_to_tool` (done automatically by ``ToolManager`` at
-registration time) and release pooled resources with :meth:`close`
-when the owning bot shuts down.
+See the module docstring for rule syntax and precedence. ``ToolManager``
+resolves a route per dispatch with :meth:`route_for` and stores the
+fallback route at registration with :meth:`apply_to_tool`; release
+pooled resources with :meth:`close` when the owning bot shuts down.
 
 Fields:
 
@@ -90,20 +103,46 @@ one executor instance.
 
 Returns: `Optional[AbstractToolExecutor]`
 
+### Method `ExecutionPolicy.route_for`
+
+Return the route for *tool*, or ``None`` when no rule applies to it (FEAT-933).
+
+Nothing is written onto *tool*. A matched rule is skipped for a
+tenant-bound tool — its tool scope lives in this process only, the
+predicate behind ``execution_gates.refuse_remote_executor`` — so the
+tool runs in-process. The rule's ``remote_timeout_seconds`` /
+``webhook_callback_url`` override the tool's own values when set.
+The matched rule's executor is instantiated (and cached) on first use.
+
+`route_for(tool: Any) -> Optional[ToolExecutionRoute]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `tool` | `Any` |  | The tool about to run, or being registered. |
+
+Returns: `Optional[ToolExecutionRoute]` — class:`~parrot.tools.abstract.ToolExecutionRoute`, or ``None`` when no rule matches or the tool is tenant-bound.
+
 ### Method `ExecutionPolicy.apply_to_tool`
 
-Assign an executor to *tool* if a rule matches.
+Store the policy's route for *tool* as its fallback route (FEAT-933).
 
-Explicit per-tool configuration always wins: a tool whose
-constructor already received ``executor=`` is left untouched.
+``ToolManager`` calls this at registration. The route lands in the
+private ``tool._policy_route``, which a direct ``tool.execute()``
+outside any ``ToolManager`` dispatch uses, and so does a dispatch
+through a manager with no rule for the tool; a manager whose policy
+matches resolves its own route per call (:meth:`route_for`). The tool's ``executor``,
+``remote_timeout_seconds`` and ``webhook_callback_url`` are never
+written. Explicit per-tool configuration always wins (a constructor
+``executor=`` is left alone), and the first matching policy keeps the
+fallback.
 
 `apply_to_tool(tool: Any) -> bool`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `tool` | `Any` |  |  |
+| `tool` | `Any` |  | The tool being registered. |
 
-Returns: `bool` — True when the policy attached an executor to the tool.
+Returns: `bool` — True when a route was stored; False for a constructor executor, an already-stored route, no matching rule, or a tenant-bound tool (the skipped rule is logged as a warning).
 
 ### Method `ExecutionPolicy.close`
 
@@ -128,6 +167,10 @@ Fields:
 | `webhook_callback_url` | `Optional[str]` | `None` | When set, overrides the matched tool's ``webhook_callback_url``. |
 | `instance` | `Optional[AbstractToolExecutor]` | `None` | A pre-built executor (code-only shorthand). When set, ``name``/``options`` are ignored and the instance is used as-is; its lifecycle belongs to whoever created it. |
 
+## Alias `ToolExecutionRoute`
+
+Re-exported from [`parrot.tools.abstract.ToolExecutionRoute`](API-Reference-parrot.tools.abstract).
+
 ## Function `build_executor`
 
 Instantiate an executor from *spec* using :data:`EXECUTOR_REGISTRY`.
@@ -145,5 +188,9 @@ Raises:
 - `KeyError` — Unknown executor name.
 - `NotImplementedError` — Reserved-but-unimplemented name
 (``"docker-sandbox"``).
+
+## Alias `is_tenant_bound`
+
+Re-exported from [`parrot.tools.scope.is_tenant_bound`](API-Reference-parrot.tools.scope).
 
 ## Attribute `logger`

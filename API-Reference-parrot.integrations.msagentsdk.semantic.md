@@ -1,6 +1,6 @@
 # parrot.integrations.msagentsdk.semantic
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/msagentsdk/semantic.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/msagentsdk/semantic.py)
 
 Semantic UI Model for custom engine Copilot agents (FEAT-303).
 

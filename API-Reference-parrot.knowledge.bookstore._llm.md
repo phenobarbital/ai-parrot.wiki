@@ -1,6 +1,6 @@
 # parrot.knowledge.bookstore._llm
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/bookstore/_llm.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/bookstore/_llm.py)
 
 Shared LLM resolution for the bookstore CLI and MCP server.
 
@@ -20,8 +20,13 @@ to Codex — see ``parrot.clients.detection.detect_coding_agent_llm``) and
 defaults to it, logging a visible warning naming the auto-selected spec.
 Set ``PARROT_NO_AUTO_LLM`` to disable this auto-detection.
 
-When nothing is configured (no explicit spec and no coding-agent CLI
-detected, or auto-detection is disabled) the bookstore runs degraded
+When no coding-agent CLI is detected, the module defaults to
+``google:<GoogleModel.GEMINI_3_5_FLASH>`` (resolved from the enum so the
+value tracks model renames). Set ``PARROT_NO_AUTO_LLM=1`` to skip both
+auto-detection and this default and run degraded.
+
+When nothing is configured (auto-detection disabled and the google
+client package is not installed) the bookstore runs degraded
 (BM25/catalog only) — that is a supported mode, not an error.
 
 Heavy parrot imports happen lazily inside the functions, under a

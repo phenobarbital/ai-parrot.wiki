@@ -1,6 +1,6 @@
 # parrot.agents.conf
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/agents/conf.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/agents/conf.py)
 
 Configuration constants for the Obsidian / Fireflies agent family.
 

@@ -1,6 +1,6 @@
 # parrot.experts.knowledge.resolver
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/experts/knowledge/resolver.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/experts/knowledge/resolver.py)
 
 Deterministic, budgeted knowledge resolution for an expert (FEAT-778 M4).
 

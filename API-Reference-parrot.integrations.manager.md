@@ -1,6 +1,6 @@
 # parrot.integrations.manager
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/manager.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/manager.py)
 
 Integration Bot Manager.
 

@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.streaming
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/streaming.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/streaming.py)
 
 FlowStreamMultiplexer — aiohttp WebSocket fan-in for two Redis streams.
 
@@ -53,6 +53,12 @@ Merge events from a flow stream and many dispatch streams.
 | `view` | `ViewLiteral` | `'both'` | Which sources to emit (``flow``/``dispatch``/``both``). |
 | `dispatch_refresh_seconds` | `float` | `2.0` | Polling interval for the ``KEYS flow:{run_id}:dispatch:*`` discovery loop. |
 | `block_ms` | `int` | `1000` | ``XREAD BLOCK <ms>`` timeout — controls how often the live loop wakes up to re-check dispatch discovery. |
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `redis_client` | `Any` | Return the Redis client owned by this multiplexer. |
 
 ### Method `FlowStreamMultiplexer.replay`
 

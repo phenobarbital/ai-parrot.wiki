@@ -1,6 +1,6 @@
 # parrot.clients.amazon.nova.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/nova/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/nova/client.py)
 
 NovaClient — unified client for all Amazon Nova models (FEAT-315).
 

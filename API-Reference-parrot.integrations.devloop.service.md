@@ -1,6 +1,6 @@
 # parrot.integrations.devloop.service
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/devloop/service.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/devloop/service.py)
 
 Channel-neutral dispatch service (spec §3 Module 8, FEAT-555).
 
@@ -217,6 +217,10 @@ Re-exported from [`parrot.integrations.devloop.transport.DevLoopTransport`](API-
 
 Re-exported from [`parrot.flows.dev_flow.models.DevRequestBrief`](API-Reference-parrot.flows.dev_flow.models).
 
+## Alias `GateError`
+
+Re-exported from [`parrot.bots.flows.core.gates.GateError`](API-Reference-parrot.bots.flows.core.gates).
+
 ## Alias `GateView`
 
 Re-exported from [`parrot.integrations.devloop.models.GateView`](API-Reference-parrot.integrations.devloop.models).
@@ -298,3 +302,7 @@ Re-exported from [`parrot.integrations.devloop.briefs.build_feature_brief`](API-
 ## Alias `default_identities`
 
 Re-exported from [`parrot.cli.devloop.bootstrap.default_identities`](API-Reference-parrot.cli.devloop.bootstrap).
+
+## Alias `gate_error_result`
+
+Re-exported from [`parrot.integrations.devloop.bridge.gate_error_result`](API-Reference-parrot.integrations.devloop.bridge).

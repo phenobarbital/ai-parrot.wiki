@@ -1,6 +1,6 @@
 # parrot.core.hooks.jira_webhook
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/core/hooks/jira_webhook.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/core/hooks/jira_webhook.py)
 
 Jira webhook hook — receives and parses Jira issue events.
 

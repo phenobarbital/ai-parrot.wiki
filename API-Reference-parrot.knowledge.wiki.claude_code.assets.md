@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.claude_code.assets
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/claude_code/assets.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/claude_code/assets.py)
 
 Managed file templates for the Claude Code wiki integration.
 
@@ -22,6 +22,10 @@ added without touching user content.
 ## Attribute `GIT_HOOK_END`
 
 ## Attribute `GIT_HOOK_NEW_FILE`
+
+## Attribute `GLOSSARY_HOOK_EVENT`
+
+## Attribute `GLOSSARY_HOOK_SUBCOMMAND`
 
 ## Attribute `HOOK_BIN_NAME`
 
@@ -91,6 +95,20 @@ Build a fresh managed hook file with an absolute path.
 | `root` | `Path` |  |  |
 
 Returns: `str`
+
+## Function `glossary_hook_command`
+
+Build the prompt-time glossary hook command for ``host``.
+
+`glossary_hook_command(root: Path, host: str = 'claude', *, portable: bool = False) -> str`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `root` | `Path` |  | Project root used to resolve the ``wikitoolkit`` binary. |
+| `host` | `str` | `'claude'` | Coding host passed as ``--host``. |
+| `portable` | `bool` | `False` | Emit the bare ``wikitoolkit glossary-hook --host <host>`` instead of the resolved absolute path. |
+
+Returns: `str` — The command line to store in the host's hook configuration.
 
 ## Function `hook_command`
 

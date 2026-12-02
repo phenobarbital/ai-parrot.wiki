@@ -1,6 +1,6 @@
 # parrot.integrations.msteams.commands
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/msteams/commands/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/commands/__init__.py)
 
 MS Teams command routing infrastructure (FEAT-225).
 

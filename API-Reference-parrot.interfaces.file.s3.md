@@ -1,6 +1,6 @@
 # parrot.interfaces.file.s3
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/interfaces/file/s3.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/interfaces/file/s3.py)
 
 Re-export of navigator.utils.file.s3 for backward compat.
 

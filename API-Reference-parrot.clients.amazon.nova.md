@@ -1,6 +1,6 @@
 # parrot.clients.amazon.nova
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/nova/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/nova/__init__.py)
 
 Amazon Nova client subpackage (FEAT-315).
 

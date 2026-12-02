@@ -1,6 +1,6 @@
 # parrot.integrations.msteams.wrapper
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/msteams/wrapper.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/wrapper.py)
 
 MS Teams Agent Wrapper.
 
@@ -17,6 +17,10 @@ Re-exported from [`parrot.auth.credentials.AuthRequiredPayload`](API-Reference-p
 ## Alias `AutoCollapsePolicy`
 
 Re-exported from [`parrot.outputs.cards.AutoCollapsePolicy`](API-Reference-parrot.outputs.cards).
+
+## Alias `CardRenderError`
+
+Re-exported from [`parrot.outputs.cards.CardRenderError`](API-Reference-parrot.outputs.cards).
 
 ## Alias `CardSpec`
 
@@ -216,6 +220,14 @@ Re-exported from [`parrot.integrations.msteams.formdesigner_submit.RecentActivit
 
 Re-exported from [`parrot.interfaces.file.session.SessionFileStore`](API-Reference-parrot.interfaces.file.session).
 
+## Attribute `TEAMS_MAX_CARD_BYTES`
+
+Type: `int`
+
+## Attribute `TEAMS_MAX_TEXT_BYTES`
+
+Type: `int`
+
 ## Alias `TableSection`
 
 Re-exported from [`parrot.outputs.cards.TableSection`](API-Reference-parrot.outputs.cards).
@@ -295,6 +307,10 @@ Re-exported from [`parrot.integrations.msteams.commands.connect_commands.registe
 ## Alias `render`
 
 Re-exported from [`parrot.outputs.cards.render`](API-Reference-parrot.outputs.cards).
+
+## Alias `render_text`
+
+Re-exported from [`parrot.outputs.cards.render_text`](API-Reference-parrot.outputs.cards).
 
 ## Alias `resolve_submit_tenant`
 

@@ -1,6 +1,6 @@
 # parrot.core.hooks.file_upload
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/core/hooks/file_upload.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/core/hooks/file_upload.py)
 
 File upload hook — HTTP POST/PUT endpoint for file ingestion.
 

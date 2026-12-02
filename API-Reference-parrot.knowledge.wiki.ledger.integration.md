@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.ledger.integration
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/integration.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/integration.py)
 
 Canonical integration of sealed ledger batches into origin/dev (FEAT-758 Module 2).
 

@@ -1,6 +1,6 @@
 # parrot.stores.kb.local
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/stores/kb/local.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/stores/kb/local.py)
 
 LocalKB: Knowledge Base from local text and markdown files with FAISS vector store.
 

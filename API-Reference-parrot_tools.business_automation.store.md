@@ -1,6 +1,6 @@
 # parrot_tools.business_automation.store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/business_automation/store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/business_automation/store.py)
 
 PlanDirectoryStore — loads BusinessOperation/TemplatePlan/ScrapingFlow
 definitions from an external, private plans directory.

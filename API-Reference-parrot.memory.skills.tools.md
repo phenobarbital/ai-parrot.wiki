@@ -1,6 +1,6 @@
 # parrot.memory.skills.tools
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/memory/skills/tools.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/skills/tools.py)
 
 Deprecated: use parrot.skills.tools instead.
 
@@ -17,6 +17,10 @@ Re-exported from [`parrot.skills.tools.AbstractToolkit`](API-Reference-parrot.sk
 ## Alias `Any`
 
 Re-exported from [`parrot.skills.tools.Any`](API-Reference-parrot.skills.tools).
+
+## Alias `Awaitable`
+
+Re-exported from [`parrot.skills.tools.Awaitable`](API-Reference-parrot.skills.tools).
 
 ## Alias `BaseModel`
 

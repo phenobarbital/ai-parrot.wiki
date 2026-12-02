@@ -1,6 +1,6 @@
 # parrot.memory.episodic.backends.redis_vector
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/memory/episodic/backends/redis_vector.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/episodic/backends/redis_vector.py)
 
 Redis Stack (RediSearch) vector backend for episodic memory.
 
@@ -48,9 +48,13 @@ connection failure, logging a warning rather than raising.
 
 ### Method `RedisVectorBackend.configure`
 
-Connect to Redis and create the RediSearch index.
+Connect to Redis and create (or migrate) the RediSearch index.
 
-Creates the index if it does not exist. Raises a RuntimeError if
+Creates the index with ``INDEXEMPTY`` on the optional namespace dimensions when it does not exist. An
+existing index without it is migrated once, when the server's RediSearch is >= 2.10: ``FT.DROPINDEX``
+(documents kept) and ``FT.CREATE`` again; RediSearch re-indexes the existing ``ep:`` hashes in the
+background, so queries may return partial results until that finishes. Older servers keep the legacy
+schema, and a ``None`` filter value then returns no rows, as before. Raises a RuntimeError if
 Redis Stack / RediSearch is not available.
 
 `configure() -> None`
@@ -70,7 +74,7 @@ Safe to call even if configure() was not called.
 
 ### Method `RedisVectorBackend.store`
 
-Store an episode as a Redis HASH.
+Store an episode as a Redis HASH, atomically and write-once.
 
 `store(episode: EpisodicMemory) -> str`
 

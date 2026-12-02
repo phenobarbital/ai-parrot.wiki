@@ -1,6 +1,6 @@
 # parrot.security.credentials_utils
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/security/credentials_utils.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/security/credentials_utils.py)
 
 Credential encryption helpers — envelope v2 (FEAT-099).
 

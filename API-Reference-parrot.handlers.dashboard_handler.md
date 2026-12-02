@@ -1,13 +1,11 @@
 # parrot.handlers.dashboard_handler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/handlers/dashboard_handler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/dashboard_handler.py)
 
 REST API Handler for Dashboard Persistence.
 
 Provides CRUD endpoints for managing dashboards and dashboard tabs
 using DocumentDB (MongoDB) as the persistence layer.
-
-## Attribute `DASHBOARDS_COLLECTION`
 
 ## Class `DashboardHandler`
 
@@ -124,8 +122,6 @@ Delete a tab from a dashboard.
 
 Returns: `web.Response`
 
-## Alias `DocumentDb`
+## Alias `get_dashboard_store`
 
-Re-exported from [`parrot.interfaces.documentdb.DocumentDb`](API-Reference-parrot.interfaces.documentdb).
-
-## Attribute `TABS_COLLECTION`
+Re-exported from [`parrot.handlers.dashboard_store.get_dashboard_store`](API-Reference-parrot.handlers.dashboard_store).

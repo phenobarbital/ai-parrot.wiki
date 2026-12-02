@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.decisions.scope
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/scope.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/scope.py)
 
 Typed target resolution and scope for decision targets (FEAT-784 Module 4).
 

@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.perception.profiles
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/perception/profiles.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/perception/profiles.py)
 
 Shape profiles: what the classical-CV proposer should look for (FEAT-574).
 

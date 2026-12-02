@@ -1,6 +1,6 @@
 # parrot.tools.working_memory.task_memory.blob
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/tools/working_memory/task_memory/blob.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/working_memory/task_memory/blob.py)
 
 Bounded, immutable artifact blob I/O (FEAT-538, Delivery B).
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.vocabulary.postgres_store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/ontology/vocabulary/postgres_store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/ontology/vocabulary/postgres_store.py)
 
 OntologyStore over PostgreSQL versioned rows (FEAT-824).
 

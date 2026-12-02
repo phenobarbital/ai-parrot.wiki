@@ -1,6 +1,6 @@
 # parrot.bots.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/bots/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/base.py)
 
 BaseBot - Concrete implementation of AbstractBot.
 
@@ -185,6 +185,21 @@ Re-exported from [`parrot.core.events.lifecycle.events.BeforeInvokeEvent`](API-R
 
 Re-exported from [`parrot.core.exceptions.BudgetExhausted`](API-Reference-parrot.core.exceptions).
 
+## Alias `CacheableSegment`
+
+Re-exported from [`parrot.bots.prompts.segments.CacheableSegment`](API-Reference-parrot.bots.prompts.segments).
+
+## Class `CallIdentityTokens`
+
+Context tokens created while binding one bot call's identity.
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `agent` | `Token` |  |
+| `tenant` | `Optional[Token]` |  |
+
 ## Alias `CompletionUsage`
 
 Re-exported from [`parrot.models.CompletionUsage`](API-Reference-parrot.models).
@@ -196,6 +211,14 @@ Re-exported from [`parrot.memory.ConversationTurn`](API-Reference-parrot.memory)
 ## Alias `InvokeFailedEvent`
 
 Re-exported from [`parrot.core.events.lifecycle.events.InvokeFailedEvent`](API-Reference-parrot.core.events.lifecycle.events).
+
+## Alias `MemoryEvent`
+
+Re-exported from [`parrot.memory.agent_memory.models.MemoryEvent`](API-Reference-parrot.memory.agent_memory.models).
+
+## Alias `MemoryRequestScope`
+
+Re-exported from [`parrot.memory.agent_memory.models.MemoryRequestScope`](API-Reference-parrot.memory.agent_memory.models).
 
 ## Alias `OUTPUT_SYSTEM_PROMPT`
 
@@ -209,6 +232,28 @@ Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.model
 
 Re-exported from [`parrot.utils.helpers.RequestContext`](API-Reference-parrot.utils.helpers).
 
+## Class `RequestToolPreparation`
+
+Request-local tool/output options a bot decides before a streamed LLM call is built (FEAT-931).
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `use_tools` | `bool` |  |  |
+| `structured_output` | `Any` | `None` |  |
+| `request_tools` | `Optional[List[Any]]` | `None` |  |
+| `prompt_addition` | `Optional[str]` | `None` |  |
+| `route` | `Optional[str]` | `None` |  |
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `use_tools` | `bool` |  | Effective tool switch for this call (drives ``tools_enabled`` and the client kwarg). |
+| `structured_output` | `Any` | `None` | Structured-output request to forward; the caller's value when unchanged. |
+| `request_tools` | `Optional[List[Any]]` | `None` | Request-only tools sent as the client ``tools=`` overlay. ``None`` = send no overlay key. |
+| `prompt_addition` | `Optional[str]` | `None` | Extra system-prompt text for this call (e.g. a dataset catalog line), or ``None``. |
+| `route` | `Optional[str]` | `None` | Label of the decision (a ``str``, or a ``str`` Enum such as PandasAgent's ``DataToolRoute``), or ``None`` when no routing ran. The base ``ask_stream()`` does not read it; subclasses may branch on it. |
+
 ## Alias `StructuredOutputConfig`
 
 Re-exported from [`parrot.models.StructuredOutputConfig`](API-Reference-parrot.models).
@@ -216,6 +261,18 @@ Re-exported from [`parrot.models.StructuredOutputConfig`](API-Reference-parrot.m
 ## Alias `TraceContext`
 
 Re-exported from [`parrot.core.events.lifecycle.TraceContext`](API-Reference-parrot.core.events.lifecycle).
+
+## Alias `bind_memory_exposure`
+
+Re-exported from [`parrot.memory.agent_memory.runtime.bind_memory_exposure`](API-Reference-parrot.memory.agent_memory.runtime).
+
+## Alias `bind_memory_scope`
+
+Re-exported from [`parrot.memory.agent_memory.runtime.bind_memory_scope`](API-Reference-parrot.memory.agent_memory.runtime).
+
+## Alias `bind_tool_event_capture`
+
+Re-exported from [`parrot.memory.agent_memory.attribution.bind_tool_event_capture`](API-Reference-parrot.memory.agent_memory.attribution).
 
 ## Alias `current_agent_name`
 
@@ -240,3 +297,35 @@ Re-exported from [`parrot.observability.context.current_user_id`](API-Reference-
 ## Alias `finalize_a2ui_response`
 
 Re-exported from [`parrot.outputs.a2ui.emission.finalize_a2ui_response`](API-Reference-parrot.outputs.a2ui.emission).
+
+## Alias `flush_tool_events`
+
+Re-exported from [`parrot.memory.agent_memory.attribution.flush_tool_events`](API-Reference-parrot.memory.agent_memory.attribution).
+
+## Alias `note_memory_exposure`
+
+Re-exported from [`parrot.memory.agent_memory.attribution.note_memory_exposure`](API-Reference-parrot.memory.agent_memory.attribution).
+
+## Alias `reset_memory_exposure`
+
+Re-exported from [`parrot.memory.agent_memory.runtime.reset_memory_exposure`](API-Reference-parrot.memory.agent_memory.runtime).
+
+## Alias `reset_memory_scope`
+
+Re-exported from [`parrot.memory.agent_memory.runtime.reset_memory_scope`](API-Reference-parrot.memory.agent_memory.runtime).
+
+## Alias `reset_tool_event_capture`
+
+Re-exported from [`parrot.memory.agent_memory.attribution.reset_tool_event_capture`](API-Reference-parrot.memory.agent_memory.attribution).
+
+## Function `with_call_identity`
+
+Bind agent and tenant identity around a coroutine entry point.
+
+`with_call_identity(method: Callable[..., Any]) -> Callable[..., Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `method` | `Callable[..., Any]` |  |  |
+
+Returns: `Callable[..., Any]`

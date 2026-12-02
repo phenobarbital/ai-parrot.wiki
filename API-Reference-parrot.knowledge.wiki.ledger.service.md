@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.ledger.service
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/service.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/service.py)
 
 LedgerService — application facade for the SDD work ledger (spec §3 Module 6).
 
@@ -23,6 +23,10 @@ Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueOpenedPayload`](API-
 ## Alias `IssueSeverity`
 
 Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueSeverity`](API-Reference-parrot.knowledge.wiki.ledger.events).
+
+## Alias `LedgerCursorInvalid`
+
+Re-exported from [`parrot.knowledge.wiki.ledger.store.LedgerCursorInvalid`](API-Reference-parrot.knowledge.wiki.ledger.store).
 
 ## Alias `LedgerEvent`
 
@@ -348,7 +352,12 @@ Returns: `int`
 
 ### Method `LedgerService.audit`
 
-Return log size, per-kind event counts, cursor lag, broken edges, and SQLite settings.
+Return log size, per-kind event counts, cursor state and lag, broken edges, and SQLite settings.
+
+An invalid persisted cursor (partial, non-integer, negative, or an empty event id) is reported,
+never raised: ``cursor_valid`` is ``False``, ``cursor_error`` carries the reason, and every event
+counts as lag because the next locked sync rebuilds the index from the log. Real database errors
+still propagate.
 
 `audit() -> dict[str, Any]`
 
@@ -381,6 +390,10 @@ Re-exported from [`parrot.knowledge.wiki.ledger.shared_log.SharedLogRotateReport
 ## Alias `WikiStoreBusy`
 
 Re-exported from [`parrot.knowledge.wiki.store.WikiStoreBusy`](API-Reference-parrot.knowledge.wiki.store).
+
+## Alias `append_durably`
+
+Re-exported from [`parrot.knowledge.wiki.ledger.log.append_durably`](API-Reference-parrot.knowledge.wiki.ledger.log).
 
 ## Alias `compute_issue_id`
 

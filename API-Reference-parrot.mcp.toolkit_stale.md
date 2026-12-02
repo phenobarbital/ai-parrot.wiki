@@ -1,8 +1,12 @@
 # parrot.mcp.toolkit_stale
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/mcp/toolkit_stale.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/mcp/toolkit_stale.py)
 
 Stale `parrot-<name>` MCP toolkit entries across the three hosts' config files (FEAT-795 M6).
+
+## Alias `AGENT_SECTION_PREFIX`
+
+Re-exported from [`parrot.mcp.toolkit_config.AGENT_SECTION_PREFIX`](API-Reference-parrot.mcp.toolkit_config).
 
 ## Class `StaleMcpEntry`
 
@@ -32,6 +36,11 @@ Re-exported from [`parrot.knowledge.wiki.codex.assets`](API-Reference-parrot.kno
 
 Find stale toolkit entries without modifying their host config files.
 
+``parrot-agent-*`` entries (FEAT-877) are known when this repository declares the section. They
+are also deliberately treated as known when the config is unreadable or the entry lives in a
+user-global host file: a global entry may have been installed from another repository, so this
+repository's config cannot prove it retired. Retired repo-scoped agent entries are reported.
+
 `find_stale_mcp_entries(root: Path, hosts: Sequence[str], *, gemini_config: Path | None = None) -> list[StaleMcpEntry]`
 
 | Parameter | Type | Default | Description |
@@ -45,6 +54,10 @@ Returns: `list[StaleMcpEntry]` — Stale entries sorted by display file and key.
 Raises:
 
 - `ValueError` — If ``hosts`` contains an unknown host.
+
+## Alias `is_agent_section`
+
+Re-exported from [`parrot.mcp.toolkit_config.is_agent_section`](API-Reference-parrot.mcp.toolkit_config).
 
 ## Function `is_parrot_toolkit_entry`
 

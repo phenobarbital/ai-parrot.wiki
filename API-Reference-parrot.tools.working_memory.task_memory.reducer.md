@@ -1,6 +1,6 @@
 # parrot.tools.working_memory.task_memory.reducer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/tools/working_memory/task_memory/reducer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/working_memory/task_memory/reducer.py)
 
 The pure task-state reducer (FEAT-538, decision D6).
 

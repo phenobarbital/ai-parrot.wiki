@@ -1,6 +1,6 @@
 # parrot.knowledge.lint.packs.plane
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/lint/packs/plane.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/lint/packs/plane.py)
 
 Plane rule pack — report-only integrity rules (FEAT-625).
 
@@ -26,7 +26,11 @@ Two or more pages whose title slugifies to the same slug.
 
 ### Method `DuplicateSlugRule.check`
 
-Report every slug shared by two or more page identifiers.
+Report every slug shared by pages of two or more distinct symbols.
+
+Repeat-ordinal variants of one ``sym:`` id (``X`` and ``X~2``, e.g. a
+property and its setter) count as one symbol. A reported finding still
+lists every page id, so its fingerprint is unchanged.
 
 `check(ctx: LintContext) -> list[Finding]`
 
@@ -121,3 +125,11 @@ Returns: `list[Finding]`
 ## Alias `make_fingerprint`
 
 Re-exported from [`parrot.knowledge.lint.rule.make_fingerprint`](API-Reference-parrot.knowledge.lint.rule).
+
+## Alias `parse_sym_id`
+
+Re-exported from [`parrot.knowledge.wiki.symbols.parse_sym_id`](API-Reference-parrot.knowledge.wiki.symbols).
+
+## Alias `sym_concept_id`
+
+Re-exported from [`parrot.knowledge.wiki.symbols.sym_concept_id`](API-Reference-parrot.knowledge.wiki.symbols).

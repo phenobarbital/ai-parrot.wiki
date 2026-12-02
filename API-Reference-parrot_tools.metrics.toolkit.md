@@ -1,6 +1,6 @@
 # parrot_tools.metrics.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/metrics/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/metrics/toolkit.py)
 
 MetricsToolkit — tenant-scoped metric registry tools (FEAT-756, spec §3 M5).
 

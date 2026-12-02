@@ -1,6 +1,6 @@
 # parrot.integrations.agentd.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/agentd/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/agentd/client.py)
 
 Async Unix-domain-socket JSON-RPC client for the Agent CLI Daemon.
 

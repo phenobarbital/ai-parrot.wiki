@@ -1,6 +1,6 @@
 # parrot.voice.handler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/voice/handler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/voice/handler.py)
 
 VoiceChatHandler - WebSocket Handler with Authentication
 
@@ -435,6 +435,22 @@ Must stay **sync**: the base ``VoiceSession._relay()`` calls
 | `dedup_state` | `ToolCallDedupState` |  | Mutable per-turn tool-call dedup bookkeeping. |
 
 Returns: `list` — JSON-serializable frame dicts, in send order.
+
+## Function `configure_voice_memory`
+
+Best-effort conversation memory for a voice session: Redis, falling back to in-memory.
+
+``memory_type`` defaults to ``"auto"`` (FEAT-886), which may resolve to in-memory; voice wants cross-turn
+persistence, so ``None`` / ``"memory"`` / ``"auto"`` become ``"redis"``. A Redis failure now raises from
+``configure_conversation_memory`` (no silent fallback), so the in-memory fallback is made here, explicitly.
+
+`configure_voice_memory(bot, logger, session_id) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `bot` |  |  |  |
+| `logger` |  |  |  |
+| `session_id` |  |  |  |
 
 ## Alias `create_voice_bot`
 

@@ -1,6 +1,6 @@
 # parrot_formdesigner.extractors.jsonschema
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/parrot-formdesigner/src/parrot_formdesigner/extractors/jsonschema.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/parrot-formdesigner/src/parrot_formdesigner/extractors/jsonschema.py)
 
 JSON Schema extractor for FormSchema generation.
 

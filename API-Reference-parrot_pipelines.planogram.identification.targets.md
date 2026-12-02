@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.identification.targets
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/identification/targets.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/identification/targets.py)
 
 Own-box local OCR of identification targets (FEAT-612, spec §2 Stage 2 / Module 3).
 

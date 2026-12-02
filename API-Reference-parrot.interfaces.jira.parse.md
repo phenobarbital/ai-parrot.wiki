@@ -1,6 +1,6 @@
 # parrot.interfaces.jira.parse
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/interfaces/jira/parse.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/interfaces/jira/parse.py)
 
 Pure raw-Jira-JSON → :class:`JiraIssue` projection (FEAT-454, M1).
 

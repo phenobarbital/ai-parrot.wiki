@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.ledger.log
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/log.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/log.py)
 
 ## Alias `LedgerEvent`
 
@@ -64,6 +64,27 @@ Raises:
 
 - `ValueError` — If the encoded line exceeds 4 KiB (4096 bytes).
 
+### Method `LedgerLog.probe_cursor`
+
+Validate the exact cursor anchor and EOF with bounded read-only I/O.
+
+The result is only an observation for ``LedgerIndex.sync``.  It never
+grants ownership of the log: a caller must still re-read its cursor
+before treating ``"current"`` as a no-op.
+
+`probe_cursor(offset: int, last_event_id: str | None) -> Literal['current', 'replay', 'uncertain']`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `offset` | `int` |  | Byte offset of the last applied event's line. |
+| `last_event_id` | `str \| None` |  | Identifier of the event at ``offset``, or ``None`` for an empty cursor. |
+
+Returns: `Literal['current', 'replay', 'uncertain']` — ``"current"`` for a stable exact anchor at EOF, ``"replay"`` when a stable suffix exists, or ``"uncertain"`` when the cursor or file identity cannot be safely validated.
+
+Raises:
+
+- `OSError` — For real file I/O failures other than a missing log race.
+
 ### Method `LedgerLog.iter_events`
 
 Stream events from the log starting at a given byte offset.
@@ -75,5 +96,29 @@ Stream events from the log starting at a given byte offset.
 | `from_offset` | `int` | `0` | Byte offset to start reading from. |
 
 Returns: `Iterator[tuple[LedgerEvent, int]]`
+
+## Function `append_durably`
+
+Append ``event`` off-thread; drain a dispatched append and fsync before propagating cancellation.
+
+:meth:`LedgerLog.append` is a blocking open/write/fsync sequence, so it runs in a worker thread, and
+a thread cannot be cancelled. Without this guard a cancelled caller would see ``CancelledError``
+while its line is still being written. Every ledger append made from async code goes through here
+(FEAT-919): ``LedgerService.open_issue``/``acknowledge``, claim/close/unclaim via
+``LedgerIndex._append_durably``, and the coder feedback, review and suspension stores.
+
+`append_durably(log: LedgerLog, event: LedgerEvent) -> tuple[str, int]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `log` | `LedgerLog` |  | The ledger log to append to. |
+| `event` | `LedgerEvent` |  | The event to durably append. |
+
+Returns: `tuple[str, int]` — The event id and informational byte offset returned by :meth:`LedgerLog.append`.
+
+Raises:
+
+- `asyncio.CancelledError` — If the caller is cancelled after the append is dispatched. The append is
+still drained before cancellation is re-raised; a failed drain is chained as its cause.
 
 ## Attribute `logger`

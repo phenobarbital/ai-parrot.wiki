@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.file_store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/file_store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/file_store.py)
 
 In-memory wiki retrieval plane persisted as an OKF markdown bundle.
 

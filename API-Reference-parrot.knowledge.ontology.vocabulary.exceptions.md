@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.vocabulary.exceptions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/ontology/vocabulary/exceptions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/ontology/vocabulary/exceptions.py)
 
 Typed errors of the ontology vocabulary store (FEAT-824).
 

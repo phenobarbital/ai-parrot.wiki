@@ -1,6 +1,6 @@
 # parrot_tools.workday.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/workday/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/workday/models.py)
 
 Workday Response Models and Structured Output Parser
 
@@ -64,8 +64,6 @@ Fields:
 | `addresses` | `List[Address]` |  | All addresses |
 | `instant_messengers` | `List[Dict[str, str]]` |  | IM handles |
 | `social_networks` | `List[Dict[str, str]]` |  | Social media |
-
-### Class `ContactModel.Config`
 
 ## Class `EmailAddress`
 
@@ -191,8 +189,6 @@ Fields:
 | `sick_balance` | `Optional[float]` | `None` | Sick leave balance if available |
 | `personal_balance` | `Optional[float]` | `None` | Personal time balance if available |
 | `total_available_hours` | `Optional[float]` | `None` | Total available time off across all types |
-
-### Class `TimeOffBalanceModel.Config`
 
 ## Class `WorkdayReference`
 
@@ -320,5 +316,3 @@ Fields:
 | `manager` | `Optional[Manager]` | `None` |  |
 | `organizations` | `List[str]` |  | Org names |
 | `compensation` | `Optional[Compensation]` | `None` |  |
-
-### Class `WorkerModel.Config`

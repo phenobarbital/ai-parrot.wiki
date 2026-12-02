@@ -1,6 +1,6 @@
 # parrot_loaders.ocr.layoutlm
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-loaders/src/parrot_loaders/ocr/layoutlm.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-loaders/src/parrot_loaders/ocr/layoutlm.py)
 
 LayoutLMv3 semantic layout analyzer for parrot_loaders.
 

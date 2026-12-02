@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.tool
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/tools/dataset_manager/tool.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/dataset_manager/tool.py)
 
 DatasetManager: A Toolkit and Data Catalog for PandasAgent.
 
@@ -63,6 +63,7 @@ Attributes:
 | Attribute | Type | Description |
 | --- | --- | --- |
 | `description` | `str` |  |
+| `unavailable_reason` | `Optional[str]` |  |
 | `usage_guidance` | `Dict[str, List[str]]` |  |
 | `loaded` | `bool` | True if data has been materialized into memory. |
 | `shape` | `Tuple[int, int]` | Shape of the loaded DataFrame, or (0, 0) if not loaded. |
@@ -138,6 +139,8 @@ Fields:
 | `row_count_estimate` | `Optional[int]` | `None` | Estimated row count from the database (TableSource only). Large tables (>10k rows) should use GROUP BY / aggregations instead of SELECT *. |
 | `table_size_warning` | `str` | `''` | Size warning for the LLM when the table is large |
 | `is_active` | `bool` | `True` | Whether dataset is currently active |
+| `available` | `bool` | `True` | False when the source failed terminally; do not fetch |
+| `unavailable_reason` | `Optional[str]` | `None` | Why the dataset is unavailable |
 | `cache_ttl` | `int` | `3600` | Per-entry TTL in seconds for Redis cache |
 | `cache_key` | `str` | `''` | Stable Redis cache key (from source.cache_key) |
 | `usage_do` | `List[str]` |  | What this dataset should be used for (e.g. 'Revenue analysis by project') |
@@ -171,6 +174,7 @@ As a Metadata Engine:
 | `policy_guard` | `Optional['DatasetPolicyGuard']` | `None` |  |
 | `dataplane_guard` | `Optional['DataPlanePolicyGuard']` | `None` |  |
 | `usage_rules` | `Optional[str]` | `None` |  |
+| `expose_admin_tools` | `bool` | `False` |  |
 | `**kwargs` |  | `{}` |  |
 
 Attributes:
@@ -179,6 +183,7 @@ Attributes:
 | --- | --- | --- |
 | `tool_prefix` | `str` |  |
 | `DEFAULT_USAGE_RULES` | `str` |  |
+| `expose_admin_tools` | `bool` |  |
 | `df_guide` | `str` |  |
 
 ### Method `DatasetManager.set_on_change`
@@ -426,6 +431,37 @@ Returns: `str` — Confirmation message string.
 Raises:
 
 - `ValueError` — If source does not have a ``cache_key`` property.
+
+### Method `DatasetManager.add_semantic`
+
+Register a dataset backed by a governed Semantic Layer model (FEAT-880).
+
+Exactly one of ``toolkit`` or (``models_dir`` and ``dialect``) is required.
+When the toolkit is built here and ``toolkit_kwargs`` carries no
+``dataplane_guard``, the manager's own guard is passed to it.
+
+`add_semantic(name: str, *, model: str, toolkit: Optional[Any] = None, models_dir: Optional[Union[str, Path]] = None, dialect: Optional[str] = None, default_query: Optional[Dict[str, Any]] = None, description: Optional[str] = None, metadata: Optional[Dict[str, Any]] = None, is_active: bool = True, usage_guidance: Optional[Dict[str, List[str]]] = None, **toolkit_kwargs: Any) -> str`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `name` | `str` |  | Name/identifier for the dataset. |
+| `model` | `str` |  | Semantic model the dataset is bound to. |
+| `toolkit` | `Optional[Any]` | `None` | An existing ``SemanticLayerToolkit`` to bind. |
+| `models_dir` | `Optional[Union[str, Path]]` | `None` | Directory of semantic model definitions (builds a toolkit). |
+| `dialect` | `Optional[str]` | `None` | SQL dialect of the toolkit built from ``models_dir``. |
+| `default_query` | `Optional[Dict[str, Any]]` | `None` | Query used when ``fetch_dataset`` gets no conditions. |
+| `description` | `Optional[str]` | `None` | Optional description (defaults to the source's own text). |
+| `metadata` | `Optional[Dict[str, Any]]` | `None` | Optional metadata dictionary. |
+| `is_active` | `bool` | `True` | Whether dataset is active (default True). |
+| `usage_guidance` | `Optional[Dict[str, List[str]]]` | `None` | Optional ``do``/``dont`` lists for the LLM. |
+| `**toolkit_kwargs` | `Any` | `{}` | Extra keyword arguments for the built toolkit. |
+
+Returns: `str` — Confirmation message.
+
+Raises:
+
+- `ImportError` — when ai-parrot-semantic is not installed.
+- `ValueError` — when both or neither source of the toolkit is given.
 
 ### Method `DatasetManager.add_query`
 
@@ -764,7 +800,10 @@ Returns: `List[str]`
 
 ### Method `DatasetManager.get_active_dataframes`
 
-Get all active DataFrames (loaded only).
+Get loaded active frames safe to bind into a shared execution namespace.
+
+Self-governed frames stay in their subject's entry slot and are only
+returned through subject-scoped fetches, never bulk REPL synchronization.
 
 `get_active_dataframes() -> Dict[str, pd.DataFrame]`
 
@@ -772,7 +811,7 @@ Returns: `Dict[str, pd.DataFrame]`
 
 ### Method `DatasetManager.get_active_dataframes_lazy`
 
-Get active dataframes, loading from queries if needed.
+Get non-governed active frames, loading from queries if needed.
 
 `get_active_dataframes_lazy() -> Dict[str, pd.DataFrame]`
 
@@ -1075,7 +1114,7 @@ Always use one of these exact names — never modify or invent new names.
 | --- | --- | --- | --- |
 | `name` | `str` |  | Dataset name or alias. |
 | `sql` | `Optional[str]` | `None` | SQL query string (required for TableSource). MUST include GROUP BY with aggregate functions (AVG, SUM, COUNT, etc.) when the question involves summaries, averages, or rankings. NEVER fetch all rows to aggregate in pandas. |
-| `conditions` | `Optional[Dict[str, Any]]` | `None` | Dict of {param: value} pairs for SQLQuerySource templates. |
+| `conditions` | `Optional[Dict[str, Any]]` | `None` | Dict of {param: value} pairs for SQLQuerySource templates. For a semantic dataset, ``conditions`` IS the semantic query: ``metrics``, ``dimensions``, ``time_dimensions``, ``filters``, ``order_by``, ``limit``, ``offset`` and ``saved_query`` (``sql`` is ignored). A semantic dataset holds the result of ONE query — call fetch_dataset again with new ``conditions`` whenever any of those fields change, instead of re-aggregating the previous result in pandas. When the response has ``semantic.truncated`` set, the policy row limit was reached: aggregate further in the semantic query. |
 | `force_refresh` | `bool` | `False` | If True, bypass caches and re-fetch from source. |
 
 Returns: `Dict[str, Any]` — Dict with status, shape, column schema, data or sample rows, and python_variable/python_alias for use in python_repl_pandas.
@@ -1546,6 +1585,10 @@ Re-exported from [`parrot.tools.dataset_manager.filtering.contracts.FilterDefini
 ## Alias `FilterResult`
 
 Re-exported from [`parrot.tools.dataset_manager.filtering.contracts.FilterResult`](API-Reference-parrot.tools.dataset_manager.filtering.contracts).
+
+## Attribute `GOVERNED_FRAME_SLOTS`
+
+Type: `int`
 
 ## Alias `PermissionContext`
 

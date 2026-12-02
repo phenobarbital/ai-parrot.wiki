@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.locks
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/pageindex/locks.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/pageindex/locks.py)
 
 Cross-process, per-tree writer lock for PageIndex generation publication (FEAT-831).
 

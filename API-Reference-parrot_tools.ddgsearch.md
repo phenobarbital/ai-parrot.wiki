@@ -1,6 +1,6 @@
 # parrot_tools.ddgsearch
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/ddgsearch.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/ddgsearch.py)
 
 DuckDuckGo Search Tool for AI-Parrot.
 

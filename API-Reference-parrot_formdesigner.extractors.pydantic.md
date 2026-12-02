@@ -1,6 +1,6 @@
 # parrot_formdesigner.extractors.pydantic
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/parrot-formdesigner/src/parrot_formdesigner/extractors/pydantic.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/parrot-formdesigner/src/parrot_formdesigner/extractors/pydantic.py)
 
 Pydantic model extractor for FormSchema generation.
 

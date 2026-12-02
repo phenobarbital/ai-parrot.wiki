@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.utils
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/pageindex/utils.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/pageindex/utils.py)
 
 Pure utility functions for PageIndex — no LLM dependency.
 
@@ -435,6 +435,10 @@ Print a tree structure as indented text.
 | --- | --- | --- | --- |
 | `tree` | `list[dict]` |  |  |
 | `indent` | `int` | `0` |  |
+
+## Alias `pymupdf`
+
+Re-exported from [`parrot.knowledge.pageindex._pymupdf.pymupdf`](API-Reference-parrot.knowledge.pageindex._pymupdf).
 
 ## Function `remove_fields`
 

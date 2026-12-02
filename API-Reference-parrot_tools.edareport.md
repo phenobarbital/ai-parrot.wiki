@@ -1,6 +1,6 @@
 # parrot_tools.edareport
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/edareport.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/edareport.py)
 
 EDA Report Tool - Comprehensive profiling using ydata_profiling (formerly pandas_profiling).
 

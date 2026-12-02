@@ -1,6 +1,6 @@
 # parrot.bots.mixins.model_switching
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/bots/mixins/model_switching.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/mixins/model_switching.py)
 
 ModelSwitchingMixin — dual-LLM model switching for AbstractBot.
 

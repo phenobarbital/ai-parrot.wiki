@@ -1,6 +1,6 @@
 # parrot.clients.nvidia.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-client-nvidia/src/parrot/clients/nvidia/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-client-nvidia/src/parrot/clients/nvidia/models.py)
 
 Nvidia NIM data models for AI-Parrot.
 

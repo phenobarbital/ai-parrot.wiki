@@ -1,6 +1,6 @@
 # parrot.bots.agent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/bots/agent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/agent.py)
 
 ## Alias `AGENTS_DIR`
 
@@ -33,6 +33,10 @@ Returns: `List[AbstractTool]`
 ## Alias `AgentContext`
 
 Re-exported from [`parrot.tools.agent.AgentContext`](API-Reference-parrot.tools.agent).
+
+## Alias `AgentMemoryMixin`
+
+Re-exported from [`parrot.memory.agent_memory.AgentMemoryMixin`](API-Reference-parrot.memory.agent_memory).
 
 ## Alias `AgentResponse`
 

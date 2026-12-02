@@ -1,6 +1,6 @@
 # parrot.bots.mixins
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/bots/mixins/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/mixins/__init__.py)
 
 Bot mixins package for AI-Parrot.
 
@@ -12,10 +12,12 @@ Provides optional mix-in classes that add capabilities to bots:
   or contrastive dual-model answers with per-model attribution.
 - InfographicAuthoringMixin: infographic authoring for data agents (lazy).
 - NarrativeMixin: reusable ``Narrator`` implementation over skills (lazy).
+- GlossaryMixin: inject definitions of internal terms found in the question (lazy).
 
 ``InfographicAuthoringMixin`` and ``NarrativeMixin`` are loaded lazily via
 ``__getattr__`` to avoid pulling the heavy a2ui/recipes/catalog import chain
 into every agent that merely uses ``IdentityMixin`` or ``IntentRouterMixin``.
+``GlossaryMixin`` is lazy so agents without a glossary never import it.
 
 ## Alias `IdentityMixin`
 

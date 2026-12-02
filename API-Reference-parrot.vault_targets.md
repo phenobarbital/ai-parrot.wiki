@@ -1,6 +1,6 @@
 # parrot.vault_targets
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/vault_targets.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/vault_targets.py)
 
 Vault protected targets for ai-parrot DocumentDB collections (FEAT-099).
 
@@ -173,6 +173,79 @@ Re-exported from [`parrot.security.credentials_utils.LLM_KEY_PURPOSE`](API-Refer
 
 ## Attribute `QUARANTINE_SUFFIX`
 
+## Class `RedisDocumentTarget`
+
+DocumentDbTarget whose I/O goes through RedisDocumentStore (FEAT-878). Same refs, records and contexts.
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `documents` | `Any` |  |  |
+| `quarantine` | `Any` |  |  |
+
+### Method `RedisDocumentTarget.iter_batches`
+
+Iterate Redis documents in deterministic identity order.
+
+`iter_batches(batch_size: int) -> AsyncIterator[list[VaultRow]]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `batch_size` | `int` |  |  |
+
+Returns: `AsyncIterator[list[VaultRow]]`
+
+### Method `RedisDocumentTarget.write`
+
+Replace the sealed field and record key_version.
+
+`write(row: Any, blobs: Mapping[str, Optional[bytes]], key_version: int) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `row` | `Any` |  |  |
+| `blobs` | `Mapping[str, Optional[bytes]]` |  |  |
+| `key_version` | `int` |  |  |
+
+Raises:
+
+- `ValueError` — If ``blobs`` names unknown fields or is empty.
+- `LookupError` — If the document no longer exists.
+
+### Method `RedisDocumentTarget.quarantine`
+
+Move a Redis document to its quarantine collection.
+
+The quarantine copy is written before the source is removed, so an interruption leaves the
+document in both collections (safe, and idempotent on re-run) and never in neither.
+
+`quarantine(row: Any, reason: str, run_id: str) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `row` | `Any` |  |  |
+| `reason` | `str` |  |  |
+| `run_id` | `str` |  |  |
+
+### Method `RedisDocumentTarget.restore_raw`
+
+Restore backed-up Redis documents and remove their quarantine copies.
+
+`restore_raw(source: BackupSource) -> int`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `source` | `BackupSource` |  |  |
+
+Returns: `int`
+
+## Class `RedisUserCredentialsTarget`
+
+Redis target for sealed user credentials.
+
+## Class `RedisUserLlmKeysTarget`
+
+Redis target for sealed user LLM keys.
+
 ## Class `UserCredentialsTarget`
 
 ``user_credentials`` documents written by the credentials handler/vault utils.
@@ -188,6 +261,30 @@ Re-exported from [`parrot.security.credentials_utils.credential_context`](API-Re
 ## Alias `llm_key_context`
 
 Re-exported from [`parrot.security.credentials_utils.llm_key_context`](API-Reference-parrot.security.credentials_utils).
+
+## Function `redis_user_credentials_factory`
+
+Entry-point factory for ``user_credentials`` in Redis (VAULT_STORE=redis).
+
+`redis_user_credentials_factory(resources: Mapping[str, Any]) -> Optional[RedisUserCredentialsTarget]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `resources` | `Mapping[str, Any]` |  |  |
+
+Returns: `Optional[RedisUserCredentialsTarget]`
+
+## Function `redis_user_llm_keys_factory`
+
+Entry-point factory for ``user_llm_keys`` in Redis (BYOK_STORE=redis).
+
+`redis_user_llm_keys_factory(resources: Mapping[str, Any]) -> Optional[RedisUserLlmKeysTarget]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `resources` | `Mapping[str, Any]` |  |  |
+
+Returns: `Optional[RedisUserLlmKeysTarget]`
 
 ## Function `user_credentials_factory`
 

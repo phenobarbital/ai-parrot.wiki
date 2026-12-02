@@ -1,6 +1,6 @@
 # parrot.handlers.credentials
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/handlers/credentials.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/credentials.py)
 
 CredentialsHandler — CRUD HTTP view for user database credentials.
 
@@ -18,10 +18,6 @@ Routes (registered by :func:`setup_credentials_routes`):
     ``GET    /api/v1/users/credentials/{name}``   — get single credential
     ``PUT    /api/v1/users/credentials/{name}``   — update credential
     ``DELETE /api/v1/users/credentials/{name}``   — delete credential
-
-## Alias `CredentialDocument`
-
-Re-exported from [`parrot.handlers.models.credentials.CredentialDocument`](API-Reference-parrot.handlers.models.credentials).
 
 ## Alias `CredentialPayload`
 
@@ -114,26 +110,6 @@ Raises:
 - `404 Not Found` — If the named credential does not exist.
 - `500 Internal Server Error` — On database errors.
 
-## Alias `DocumentDb`
-
-Re-exported from [`parrot.interfaces.documentdb.DocumentDb`](API-Reference-parrot.interfaces.documentdb).
-
-## Alias `credential_context`
-
-Re-exported from [`parrot.handlers.credentials_utils.credential_context`](API-Reference-parrot.handlers.credentials_utils).
-
-## Alias `decrypt_credential`
-
-Re-exported from [`parrot.handlers.credentials_utils.decrypt_credential`](API-Reference-parrot.handlers.credentials_utils).
-
-## Alias `encrypt_credential`
-
-Re-exported from [`parrot.handlers.credentials_utils.encrypt_credential`](API-Reference-parrot.handlers.credentials_utils).
-
-## Alias `get_vault_keyring`
-
-Re-exported from [`parrot.security.vault_utils.get_vault_keyring`](API-Reference-parrot.security.vault_utils).
-
 ## Attribute `logger`
 
 ## Function `setup_credentials_routes`
@@ -149,3 +125,7 @@ Registers two routes:
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `app` | `web.Application` |  | The aiohttp :class:`web.Application` instance. |
+
+## Alias `vault_utils`
+
+Re-exported from [`parrot.security.vault_utils`](API-Reference-parrot.security).

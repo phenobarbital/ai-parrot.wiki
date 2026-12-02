@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.layout
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/pageindex/layout.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/pageindex/layout.py)
 
 PDF layout analysis for PageIndex structure (FEAT-845): body/heading sizes, running lines, bookmarks.
 
@@ -178,6 +178,10 @@ Returns: `LayoutProfile`
 ## Alias `normalize_title`
 
 Re-exported from [`parrot.knowledge.pageindex.segments.normalize_title`](API-Reference-parrot.knowledge.pageindex.segments).
+
+## Alias `pymupdf`
+
+Re-exported from [`parrot.knowledge.pageindex._pymupdf.pymupdf`](API-Reference-parrot.knowledge.pageindex._pymupdf).
 
 ## Function `running_key`
 

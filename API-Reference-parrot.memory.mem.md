@@ -1,6 +1,6 @@
 # parrot.memory.mem
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/memory/mem.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/mem.py)
 
 ## Alias `ConversationHistory`
 
@@ -113,3 +113,11 @@ Re-exported from [`parrot.memory.compaction.omission.OmissionStore`](API-Referen
 ## Alias `TokenCounter`
 
 Re-exported from [`parrot.memory.compaction.tokens.TokenCounter`](API-Reference-parrot.memory.compaction.tokens).
+
+## Alias `is_hydration_pending`
+
+Re-exported from [`parrot.memory.abstract.is_hydration_pending`](API-Reference-parrot.memory.abstract).
+
+## Alias `merge_pending_history`
+
+Re-exported from [`parrot.memory.abstract.merge_pending_history`](API-Reference-parrot.memory.abstract).

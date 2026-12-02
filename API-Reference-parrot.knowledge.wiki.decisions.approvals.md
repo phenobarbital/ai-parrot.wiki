@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.decisions.approvals
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/approvals.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/approvals.py)
 
 Approval manifest and git-commit trust adapter (FEAT-784 Module 3).
 

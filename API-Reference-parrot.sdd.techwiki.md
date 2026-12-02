@@ -1,6 +1,6 @@
 # parrot.sdd.techwiki
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/sdd/techwiki/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/sdd/techwiki/__init__.py)
 
 Technical-wiki pipeline for AI-Parrot (FEAT-801).
 

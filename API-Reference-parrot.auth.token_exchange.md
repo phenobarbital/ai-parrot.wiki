@@ -1,6 +1,6 @@
 # parrot.auth.token_exchange
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/auth/token_exchange.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/auth/token_exchange.py)
 
 Exchange an external provider token for a Navigator session.
 

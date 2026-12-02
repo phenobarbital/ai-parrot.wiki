@@ -1,14 +1,16 @@
 # parrot.bots
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/bots/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/__init__.py)
 
 Bot and Agent implementations.
 
-Only the base hierarchy is imported eagerly — ``AbstractBot``, ``BaseBot``,
-``BasicAgent`` and ``Agent`` — so ``import parrot.bots`` stays cheap and never
-drags optional satellites (ai-parrot-server, ai-parrot-tools, google-genai…)
-into the process. Every concrete bot class is still reachable as
-``from parrot.bots import X`` but is resolved lazily on first access.
+Every export is resolved lazily on first access (PEP 562), the base hierarchy
+(``AbstractBot``, ``BaseBot``, ``BasicAgent``, ``Agent``) included, so
+``from parrot.bots import X`` works as before while ``import parrot.bots``
+imports nothing. Importing any submodule (``parrot.bots.flows.core.gates``,
+say) runs this package first. An eager base hierarchy pulled the navconfig
+bootstrap into import-light consumers such as the ``parrot sdd`` helpers,
+which run in repositories without ``env/`` (issue:f82571ff889e).
 
 ## Alias `AbstractBot`
 

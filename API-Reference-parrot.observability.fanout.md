@@ -1,6 +1,6 @@
 # parrot.observability.fanout
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/observability/fanout.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/observability/fanout.py)
 
 FEAT-710 — fan-out of the four usage lifecycle events to a durable EventBus.
 

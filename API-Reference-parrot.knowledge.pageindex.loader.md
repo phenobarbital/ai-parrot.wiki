@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.loader
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/pageindex/loader.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/pageindex/loader.py)
 
 PageIndexLoader — :class:`AbstractLoader` wrapper around PageIndex.
 

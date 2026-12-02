@@ -1,6 +1,6 @@
 # parrot.squawk.blobs.local
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-squawk/src/parrot/squawk/blobs/local.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-squawk/src/parrot/squawk/blobs/local.py)
 
 Local-disk Squawk blob storage with temp publication and optional Fernet encryption.
 

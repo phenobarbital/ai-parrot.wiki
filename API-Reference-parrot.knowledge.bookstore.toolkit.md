@@ -1,6 +1,6 @@
 # parrot.knowledge.bookstore.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/bookstore/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/bookstore/toolkit.py)
 
 BookstoreToolkit — the read-only agent surface of the library.
 
@@ -8,6 +8,7 @@ Every public async method auto-becomes a ``bookstore_*`` tool via
 :class:`~parrot.tools.toolkit.AbstractToolkit`. The surface is
 deliberately small and funnel-shaped for research:
 
+0. ``bookstore_find_books`` — which books treat X, and where (librarian's sectors first)
 1. ``bookstore_catalog_search`` — which book covers X? (cheap, no LLM)
 1b. ``bookstore_related_books`` / ``bookstore_communities`` — expand by
     the book graph before opening anything (FEAT-533)
@@ -44,9 +45,25 @@ Attributes:
 | --- | --- | --- |
 | `read_tools` | `frozenset[str]` |  |
 
+### Method `BookstoreToolkit.find_books`
+
+Which books of the library treat a topic, and where — START HERE.
+
+Answers from the librarian's sectors (the library notebook) with direct pointers to the
+table-of-contents entries; falls back to catalog search when no sector matches.
+
+`find_books(query: str, top_k: int = 5) -> dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `query` | `str` |  | Topic or keywords (e.g. "stoic ethics"). |
+| `top_k` | `int` | `5` | Maximum sectors or books returned (clamped to 1-50). |
+
+Returns: `dict[str, Any]` — ``{"source": "sectors", "sectors": [{code, title, books: [{book_id, title, scope, entries}]}]}``, or ``{"source": "catalog_fts", "books": [...], "hint": ...}`` when no sector matched. Use ``book_id`` + entry ``node_id`` with ``bookstore_read_section``.
+
 ### Method `BookstoreToolkit.catalog_search`
 
-Find which books cover a topic — ALWAYS start here.
+Find which books cover a topic by their catalog cards (lexical fallback of find_books).
 
 Lexical (FTS/BM25) search over the per-book catalog cards
 (title, authors, topics, summary, table of contents). Cheap —

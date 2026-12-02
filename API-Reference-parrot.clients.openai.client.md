@@ -1,6 +1,6 @@
 # parrot.clients.openai.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-client-openai/src/parrot/clients/openai/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-client-openai/src/parrot/clients/openai/client.py)
 
 ## Alias `AIMessage`
 
@@ -293,8 +293,6 @@ Re-exported from [`parrot.models.OutputFormat`](API-Reference-parrot.models).
 ## Alias `ProductReview`
 
 Re-exported from [`parrot.models.outputs.ProductReview`](API-Reference-parrot.models.outputs).
-
-## Attribute `RESPONSES_ONLY_MODELS`
 
 ## Attribute `STRUCTURED_OUTPUT_COMPATIBLE_MODELS`
 

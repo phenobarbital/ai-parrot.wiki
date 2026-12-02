@@ -1,6 +1,6 @@
 # parrot.integrations.core.queued.context
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/core/queued/context.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/core/queued/context.py)
 
 Context-local access to a running command job.
 

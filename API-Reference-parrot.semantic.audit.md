@@ -1,6 +1,6 @@
 # parrot.semantic.audit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-semantic/src/parrot/semantic/audit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-semantic/src/parrot/semantic/audit.py)
 
 Signed semantic audit ledger (spec §3 Module 8, §8 Q3/Q5).
 
@@ -76,21 +76,21 @@ Attributes:
 | Attribute | Type | Description |
 | --- | --- | --- |
 | `signer` | `AbstractKMSSigner` |  |
-| `entries` | `deque[SemanticAuditEntry]` |  |
+| `entries` | `deque[SignableAuditEntry]` |  |
 | `durable` | `bool` | True when a storage callable is configured (drives audit_required=None, §8 Q5). |
 
 ### Method `SemanticAuditLedger.append`
 
 Sign the entry, keep it in memory and forward it to storage.
 
-`append(entry: SemanticAuditEntry, *, required: bool = False) -> SemanticAuditEntry`
+`append(entry: _E, *, required: bool = False) -> _E`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `entry` | `SemanticAuditEntry` |  | The audit entry to record. |
+| `entry` | `_E` |  | The audit entry to record. |
 | `required` | `bool` | `False` | When True, a missing or failing sink raises instead of logging. |
 
-Returns: `SemanticAuditEntry` — The signed entry.
+Returns: `_E` — The signed entry.
 
 Raises:
 
@@ -100,17 +100,44 @@ Raises:
 
 Verify the entry's signature with the configured async signer.
 
-`verify(entry: SemanticAuditEntry) -> bool`
+`verify(entry: SignableAuditEntry) -> bool`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `entry` | `SemanticAuditEntry` |  | Entry to verify. |
+| `entry` | `SignableAuditEntry` |  | Entry to verify. |
 
 Returns: `bool` — True when the signature matches the canonical content.
 
 ## Alias `SemanticExecutionError`
 
 Re-exported from [`parrot.semantic.errors.SemanticExecutionError`](API-Reference-parrot.semantic.errors).
+
+## Class `SignableAuditEntry`
+
+What the ledger needs from an entry: an id, a signature slot and a canonical byte form.
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `entry_id` | `str` |  |
+| `signature` | `str` |  |
+
+### Method `SignableAuditEntry.canonical_bytes`
+
+Return the bytes that are signed.
+
+`canonical_bytes() -> bytes`
+
+Returns: `bytes`
+
+### Method `SignableAuditEntry.model_dump_json`
+
+Return the JSON handed to the durable sink.
+
+`model_dump_json() -> str`
+
+Returns: `str`
 
 ## Attribute `logger`
 

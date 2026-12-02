@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.ledger.coder_feedback
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/coder_feedback.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/coder_feedback.py)
 
 Reviewer-confirmed coder corrections persisted in the shared SDD ledger.
 
@@ -100,6 +100,27 @@ tombstone. A later recording of the same occurrence counts again.
 
 Returns: `bool` — ``True`` when a live record was retracted; ``False`` (nothing appended) when ``feedback_id`` is unknown or already retracted.
 
+### Method `CoderFeedbackStore.read_records`
+
+Return every live ``(recorded_at, feedback)`` record of this plane (public form of the replay).
+
+Duplicate recordings count once (the first wins) and a retraction drops the earlier record.
+
+`read_records() -> list[tuple[str, CoderFeedback]]`
+
+Returns: `list[tuple[str, CoderFeedback]]` — The live records, each with the ISO timestamp of its ledger event.
+
+### Method `CoderFeedbackStore.retracted_feedback_ids`
+
+Return IDs whose current replay state is a feedback retraction.
+
+A later record for the same stable occurrence restores it, matching
+the append-only replay semantics used by :meth:`_read`.
+
+`retracted_feedback_ids() -> set[str]`
+
+Returns: `set[str]`
+
 ### Method `CoderFeedbackStore.context`
 
 Render prior corrections for this model, ranked by scope and recurrence.
@@ -108,7 +129,10 @@ Include model-wide lessons after matching files/components so a defect
 can be prevented in newly created modules as well. Keep whole lessons
 within the estimated budget; never truncate their verification step.
 
-`context(backend: str, model: str, files: list[str], max_tokens: int = 1800, max_age_days: int = 90) -> str`
+``max_age_days`` is deprecated: passing it warns (once per call site), and leaving it ``None`` filters with
+the historical 90 days without a warning (issue:f36630fccd91 finding h).
+
+`context(backend: str, model: str, files: list[str], max_tokens: int = 1800, max_age_days: int | None = None) -> str`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -116,7 +140,7 @@ within the estimated budget; never truncate their verification step.
 | `model` | `str` |  |  |
 | `files` | `list[str]` |  |  |
 | `max_tokens` | `int` | `1800` |  |
-| `max_age_days` | `int` | `90` |  |
+| `max_age_days` | `int \| None` | `None` |  |
 
 Returns: `str`
 
@@ -137,6 +161,10 @@ Re-exported from [`parrot.knowledge.wiki.ledger.log.LedgerLog`](API-Reference-pa
 Re-exported from [`parrot.knowledge.wiki.ledger.service.LedgerService`](API-Reference-parrot.knowledge.wiki.ledger.service).
 
 ## Attribute `Text`
+
+## Alias `append_durably`
+
+Re-exported from [`parrot.knowledge.wiki.ledger.log.append_durably`](API-Reference-parrot.knowledge.wiki.ledger.log).
 
 ## Alias `estimate_tokens`
 

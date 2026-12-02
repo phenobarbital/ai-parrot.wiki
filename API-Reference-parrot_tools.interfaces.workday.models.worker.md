@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.workday.models.worker
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/models/worker.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/models/worker.py)
 
 ## Class `ManagementChainLevel`
 
@@ -183,5 +183,3 @@ Fields:
 | `supervisory_organization_name` | `Optional[str]` |  |  |
 | `has_international_assignment` | `Optional[bool]` |  |  |
 | `raw_data` | `Optional[Dict[str, Any]]` | `None` |  |
-
-### Class `Worker.Config`

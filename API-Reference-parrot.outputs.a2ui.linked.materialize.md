@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.linked.materialize
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/outputs/a2ui/linked/materialize.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/outputs/a2ui/linked/materialize.py)
 
 Pure helpers that turn a chat turn into a linked-widget origin (FEAT-757).
 

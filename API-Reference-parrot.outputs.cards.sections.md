@@ -1,6 +1,6 @@
 # parrot.outputs.cards.sections
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/outputs/cards/sections.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/outputs/cards/sections.py)
 
 Composable semantic sections for CardSpec.
 

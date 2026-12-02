@@ -1,6 +1,6 @@
 # parrot.clients.groq.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-client-groq/src/parrot/clients/groq/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-client-groq/src/parrot/clients/groq/client.py)
 
 ## Alias `AIMessage`
 
@@ -55,7 +55,7 @@ Attributes:
 | `provider_keys` | `tuple[str, ...]` |  |
 | `models` | `type[Enum]` |  |
 | `tool_format` | `ToolFormat` |  |
-| `model` | `str` |  |
+| `model` | `Optional[str]` |  |
 
 ### Method `GroqClient.get_client`
 
@@ -73,12 +73,15 @@ Returns: `'AsyncGroq'`
 
 Ask Groq a question with optional conversation memory.
 
-`ask(prompt: str, model: str = GroqModel.LLAMA_3_3_70B_VERSATILE, max_tokens: Optional[int] = None, temperature: float = 0.1, top_p: float = 0.9, files: Optional[List[Union[str, Path]]] = None, system_prompt: Optional[str] = None, history: Optional[Sequence[HistoryMessage]] = None, structured_output: Union[type, StructuredOutputConfig, None] = None, tools: Optional[List[dict]] = None, use_tools: Optional[bool] = None, use_code_interpreter: Optional[bool] = None) -> AIMessage`
+``model=None`` resolves explicit > the configured ``self.model`` >
+``_default_model`` (``openai/gpt-oss-120b``); ``model=None`` is never sent.
+
+`ask(prompt: str, model: Optional[Union[GroqModel, str]] = None, max_tokens: Optional[int] = None, temperature: float = 0.1, top_p: float = 0.9, files: Optional[List[Union[str, Path]]] = None, system_prompt: Optional[str] = None, history: Optional[Sequence[HistoryMessage]] = None, structured_output: Union[type, StructuredOutputConfig, None] = None, tools: Optional[List[dict]] = None, use_tools: Optional[bool] = None, use_code_interpreter: Optional[bool] = None) -> AIMessage`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `prompt` | `str` |  |  |
-| `model` | `str` | `GroqModel.LLAMA_3_3_70B_VERSATILE` |  |
+| `model` | `Optional[Union[GroqModel, str]]` | `None` |  |
 | `max_tokens` | `Optional[int]` | `None` |  |
 | `temperature` | `float` | `0.1` |  |
 | `top_p` | `float` | `0.9` |  |
@@ -94,29 +97,46 @@ Returns: `AIMessage`
 
 ### Method `GroqClient.ask_stream`
 
-Stream Groq's response with optional conversation memory.
+Stream Groq's response, running the tool loop between rounds.
 
-Yields successive string chunks followed by a final
-:class:`~parrot.models.responses.AIMessage` with metadata.
+Yields text chunks as they arrive (across all rounds), then one final
+:class:`~parrot.models.responses.AIMessage` whose ``output`` is the full
+streamed text and whose ``tool_calls`` lists every executed
+:class:`~parrot.models.ToolCall` (FEAT-896).
 
-`ask_stream(prompt: str, model: str = GroqModel.LLAMA_3_3_70B_VERSATILE, max_tokens: Optional[int] = None, temperature: float = 0.1, top_p: float = 0.9, files: Optional[List[Union[str, Path]]] = None, system_prompt: Optional[str] = None, history: Optional[Sequence[HistoryMessage]] = None, tools: Optional[List[dict]] = None, deep_research: bool = False, agent_config: Optional[dict] = None, lazy_loading: bool = False) -> AsyncIterator[Union[str, AIMessage]]`
+Each round streams one completion. Streamed ``delta.tool_calls``
+fragments are merged by index; when the round ends with tool calls they
+are executed through ``_execute_tool`` and their results are fed back in
+the next round. At most 10 rounds run: the last one is sent with
+``tool_choice="none"`` and no ``tools`` so the model must answer in text.
+
+`ask_stream(prompt: str, model: Optional[Union[GroqModel, str]] = None, max_tokens: Optional[int] = None, temperature: float = 0.1, top_p: float = 0.9, files: Optional[List[Union[str, Path]]] = None, system_prompt: Optional[str] = None, history: Optional[Sequence[HistoryMessage]] = None, tools: Optional[List[dict]] = None, use_tools: Optional[bool] = None, deep_research: bool = False, agent_config: Optional[dict] = None, lazy_loading: bool = False, **kwargs: Any) -> AsyncIterator[Union[str, AIMessage]]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `prompt` | `str` |  |  |
-| `model` | `str` | `GroqModel.LLAMA_3_3_70B_VERSATILE` |  |
-| `max_tokens` | `Optional[int]` | `None` |  |
-| `temperature` | `float` | `0.1` |  |
-| `top_p` | `float` | `0.9` |  |
-| `files` | `Optional[List[Union[str, Path]]]` | `None` |  |
-| `system_prompt` | `Optional[str]` | `None` |  |
-| `history` | `Optional[Sequence[HistoryMessage]]` | `None` |  |
-| `tools` | `Optional[List[dict]]` | `None` |  |
-| `deep_research` | `bool` | `False` |  |
-| `agent_config` | `Optional[dict]` | `None` |  |
-| `lazy_loading` | `bool` | `False` |  |
+| `prompt` | `str` |  | The user prompt. |
+| `model` | `Optional[Union[GroqModel, str]]` | `None` | Explicit model; ``None`` resolves explicit > the configured ``self.model`` > ``_default_model``. |
+| `max_tokens` | `Optional[int]` | `None` | Completion budget; ``None`` uses ``_resolve_max_tokens()``. |
+| `temperature` | `float` | `0.1` | Sampling temperature. |
+| `top_p` | `float` | `0.9` | Top-p sampling. |
+| `files` | `Optional[List[Union[str, Path]]]` | `None` | Optional files attached to the user message. |
+| `system_prompt` | `Optional[str]` | `None` | Optional system prompt. |
+| `history` | `Optional[Sequence[HistoryMessage]]` | `None` | Already-rendered conversation history (FEAT-524). |
+| `tools` | `Optional[List[dict]]` | `None` | Inline tools to register before the call; passing any implies ``use_tools`` when it is ``None``. |
+| `use_tools` | `Optional[bool]` | `None` | Offer the registered tools. ``None`` resolves to ``self.enable_tools or bool(tools)``. |
+| `deep_research` | `bool` | `False` | Accepted for interface parity; unused by Groq. |
+| `agent_config` | `Optional[dict]` | `None` | Accepted for interface parity; unused by Groq. |
+| `lazy_loading` | `bool` | `False` | Accepted for interface parity; unused by Groq. |
+| `**kwargs` | `Any` | `{}` | Extra keywords callers such as ``BaseBot.ask_stream`` send (``structured_output``, ``tool_type``, ...). Accepted and ignored; a truthy ``structured_output`` logs a warning because Groq does not support structured output while streaming. |
 
 Returns: `AsyncIterator[Union[str, AIMessage]]`
+
+Raises:
+
+- `HumanInteractionInterrupt` — Raised by a tool, annotated with
+``session_id``, ``messages``, ``tool_call_id`` and ``agent_name``.
+- `Exception` — Any ``_chat_completion`` failure, after
+``_emit_failed_call_safe``.
 
 ### Method `GroqClient.resume`
 
@@ -136,12 +156,12 @@ Returns: `AIMessage` — The response from the LLM.
 
 Summarize the given text using Groq API.
 
-`summarize_text(text: str, model: str = GroqModel.LLAMA_3_3_70B_VERSATILE, max_tokens: Optional[int] = None, temperature: float = 0.1, system_prompt: Optional[str] = None, top_p: float = 0.9, user_id: Optional[str] = None, session_id: Optional[str] = None) -> AIMessage`
+`summarize_text(text: str, model: Optional[Union[GroqModel, str]] = None, max_tokens: Optional[int] = None, temperature: float = 0.1, system_prompt: Optional[str] = None, top_p: float = 0.9, user_id: Optional[str] = None, session_id: Optional[str] = None) -> AIMessage`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `text` | `str` |  | The text to be summarized. |
-| `model` | `str` | `GroqModel.LLAMA_3_3_70B_VERSATILE` | The Groq model to use. |
+| `model` | `Optional[Union[GroqModel, str]]` | `None` | The Groq model to use. ``None`` resolves explicit > the configured ``self.model`` > ``_default_model``. |
 | `max_tokens` | `Optional[int]` | `None` | Maximum tokens for the response. ``None`` (the default) resolves via ``_resolve_max_tokens()`` — the per-instance ``max_tokens``, then ``_default_max_tokens`` (4095 for Groq). |
 | `temperature` | `float` | `0.1` | Sampling temperature. |
 | `system_prompt` | `Optional[str]` | `None` |  |

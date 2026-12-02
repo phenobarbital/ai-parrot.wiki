@@ -1,6 +1,6 @@
 # parrot.knowledge.contracts.catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/contracts/catalog.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/contracts/catalog.py)
 
 The tenant-bound asynchronous contract catalog protocol (FEAT-539 M2).
 

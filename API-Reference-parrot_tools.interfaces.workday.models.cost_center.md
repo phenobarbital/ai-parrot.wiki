@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.workday.models.cost_center
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/models/cost_center.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/models/cost_center.py)
 
 ## Class `CostCenter`
 
@@ -81,5 +81,3 @@ Convert date objects to string format.
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `v` |  |  |  |
-
-### Class `CostCenter.Config`

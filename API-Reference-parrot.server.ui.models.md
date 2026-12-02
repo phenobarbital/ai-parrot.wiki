@@ -1,6 +1,6 @@
 # parrot.server.ui.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/server/ui/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/server/ui/models.py)
 
 Codegen-side response models for Admin UI endpoints without a native
 Pydantic response model.
@@ -102,7 +102,7 @@ Fields:
 | `parent_searcher_config` | `dict[str, Any] \| None` | `None` |  |
 | `context_search_limit` | `int \| None` | `None` |  |
 | `context_score_threshold` | `float \| None` | `None` |  |
-| `memory_type` | `Literal['memory', 'file', 'redis'] \| None` | `None` |  |
+| `memory_type` | `Literal['auto', 'memory', 'file', 'redis'] \| None` | `None` |  |
 | `memory_config` | `dict[str, Any] \| None` | `None` |  |
 | `max_context_turns` | `int \| None` | `None` |  |
 | `use_conversation_history` | `bool \| None` | `None` |  |

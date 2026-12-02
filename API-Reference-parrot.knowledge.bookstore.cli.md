@@ -1,6 +1,6 @@
 # parrot.knowledge.bookstore.cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/bookstore/cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/bookstore/cli.py)
 
 ``bookstore`` CLI — manage the personal indexed library.
 
@@ -17,7 +17,11 @@ stays fast and the ``mcp`` path keeps stdout clean.
 
 Index FILE (pdf/md/txt/epub/mobi/docx) and catalog its ficha.
 
-`add(file: str, global_scope: bool, title: Optional[str], authors: tuple[str, ...], topics: tuple[str, ...], force: bool, no_llm: bool, relate: bool, llm: Optional[str]) -> None`
+With ``--import``, FILE is an existing PageIndex tree (a ``.json`` path
+or an uncatalogued tree name inside the library) adopted as a book or,
+with ``--as notes``, as a notebook — nothing is re-ingested.
+
+`add(file: str, global_scope: bool, title: Optional[str], authors: tuple[str, ...], topics: tuple[str, ...], force: bool, no_llm: bool, relate: bool, llm: Optional[str], import_tree: bool, as_kind: str, notes_for: Optional[str]) -> None`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -30,6 +34,9 @@ Index FILE (pdf/md/txt/epub/mobi/docx) and catalog its ficha.
 | `no_llm` | `bool` |  |  |
 | `relate` | `bool` |  |  |
 | `llm` | `Optional[str]` |  |  |
+| `import_tree` | `bool` |  |  |
+| `as_kind` | `str` |  |  |
+| `notes_for` | `Optional[str]` |  |  |
 
 ## Function `add_folder`
 
@@ -99,7 +106,7 @@ List every detected community (run `bookstore relate` first).
 
 Report recovery and drift, optionally repair cards and build missing judgements.
 
-`doctor_cmd(global_scope: bool, repair: bool, relate: bool, no_llm: bool, llm: Optional[str], as_json: bool) -> None`
+`doctor_cmd(global_scope: bool, repair: bool, relate: bool, no_llm: bool, llm: Optional[str], as_json: bool, check_notes: bool) -> None`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -109,6 +116,7 @@ Report recovery and drift, optionally repair cards and build missing judgements.
 | `no_llm` | `bool` |  |  |
 | `llm` | `Optional[str]` |  |  |
 | `as_json` | `bool` |  |  |
+| `check_notes` | `bool` |  |  |
 
 ## Function `export_wiki`
 
@@ -124,14 +132,15 @@ Project the book graph into a wikitoolkit plane (CLI-only).
 
 ## Function `list_cmd`
 
-List every book in the library.
+List every book in the library (or, with ``--notes``, every notebook).
 
-`list_cmd(as_json: bool, by_community: bool) -> None`
+`list_cmd(as_json: bool, by_community: bool, show_notes: bool) -> None`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `as_json` | `bool` |  |  |
 | `by_community` | `bool` |  |  |
+| `show_notes` | `bool` |  |  |
 
 ## Function `locations_cmd`
 
@@ -156,6 +165,26 @@ and other MCP clients.
 
 `mcp() -> None`
 
+## Function `notebook`
+
+Notebooks: per-book notes and the library's sector index.
+
+`notebook() -> None`
+
+## Function `notebook_draft`
+
+Propose notebook structure (drafts never overwrite your own notes).
+
+`notebook_draft(library: bool, book_id: Optional[str], global_scope: bool, no_llm: bool, as_json: bool) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `library` | `bool` |  |  |
+| `book_id` | `Optional[str]` |  |  |
+| `global_scope` | `bool` |  |  |
+| `no_llm` | `bool` |  |  |
+| `as_json` | `bool` |  |  |
+
 ## Function `optimize_cmd`
 
 Optimize a book's PageIndex tree; dry-run unless ``--apply`` is passed.
@@ -175,7 +204,10 @@ Optimize a book's PageIndex tree; dry-run unless ``--apply`` is passed.
 
 Compute deterministic + LLM relations for BOOK_IDS (or --all).
 
-`relate(book_ids: tuple[str, ...], relate_all: bool, no_llm: bool, communities_only: bool, force: bool, resolution: float, llm: Optional[str]) -> None`
+``--from-notes`` first turns notebook relation sheets into ``manual``
+edges; it can run alone or before the normal stages.
+
+`relate(book_ids: tuple[str, ...], relate_all: bool, no_llm: bool, communities_only: bool, force: bool, resolution: float, llm: Optional[str], from_notes: bool) -> None`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -186,6 +218,7 @@ Compute deterministic + LLM relations for BOOK_IDS (or --all).
 | `force` | `bool` |  |  |
 | `resolution` | `float` |  |  |
 | `llm` | `Optional[str]` |  |  |
+| `from_notes` | `bool` |  |  |
 
 ## Function `related`
 
@@ -202,14 +235,15 @@ List books related to BOOK_ID (deterministic/LLM/community edges).
 
 ## Function `remove`
 
-Remove a book (catalog card + indexed tree).
+Remove a book (catalog card + indexed tree; ``--with-notes`` also its notebook).
 
-`remove(book_id: str, yes: bool) -> None`
+`remove(book_id: str, yes: bool, with_notes: bool) -> None`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `book_id` | `str` |  |  |
 | `yes` | `bool` |  |  |
+| `with_notes` | `bool` |  |  |
 
 ## Alias `resolve_locations`
 

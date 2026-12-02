@@ -1,6 +1,6 @@
 # parrot_tools.wiki.tools
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/wiki/tools.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/wiki/tools.py)
 
 Wiki AbstractTool wrappers (FEAT-403 Module 5).
 
@@ -138,6 +138,7 @@ BEFORE grep/find/Read on large repos.
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `store` | `BaseWikiStore` |  |  |
+| `glossary_dir` | `Path \| None` | `None` |  |
 
 ## Class `WikiRelatedTool`
 
@@ -215,7 +216,7 @@ Returns: `list[AbstractTool]`
 
 Create the wiki tools bound to ``store``, plus ledger tools when ``ledger_service`` is provided.
 
-`create_wiki_tools(store: BaseWikiStore, root: Path | None = None, config: WikiProjectConfig | None = None, ledger_service: Union['LedgerService', None] = None) -> list[AbstractTool]`
+`create_wiki_tools(store: BaseWikiStore, root: Path | None = None, config: WikiProjectConfig | None = None, ledger_service: Union['LedgerService', None] = None, glossary_dir: Path | None = None) -> list[AbstractTool]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -223,5 +224,6 @@ Create the wiki tools bound to ``store``, plus ledger tools when ``ledger_servic
 | `root` | `Path \| None` | `None` | Wiki project root. When given together with ``config``, ``wiki_remember``/``wiki_note`` also append an entry to the wiki's ``log.md`` audit trail (via `WikiBookkeeper`), matching the equivalent CLI commands (`cli.py:remember`/`note`). |
 | `config` | `WikiProjectConfig \| None` | `None` | Wiki project config — see ``root``. |
 | `ledger_service` | `Union['LedgerService', None]` | `None` | Optional ledger service for ledger tools. |
+| `glossary_dir` | `Path \| None` | `None` | Optional glossary-plane directory used to prepend matching glossary definitions to ``wiki_query`` results. |
 
 Returns: `list[AbstractTool]` — The six `AbstractTool` instances: wiki_query, wiki_page, wiki_related, wiki_remember, wiki_note, wiki_status, plus ledger tools when ledger_service is provided.

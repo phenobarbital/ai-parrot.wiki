@@ -17,6 +17,7 @@
 
 ## Clients
 - [AbstractClient: The Provider Client Family](Clients-AbstractClient-The-Provider-Client-Family)
+- [Anthropic client](Clients-Anthropic-client)
 - [Bedrock Mantle Client](Clients-Bedrock-Mantle-Client)
 - [TypeSafe System One Client (`JevClient`)](Clients-TypeSafe-System-One-Client-%28%60JevClient%60%29)
 - [Meta Model API Client (Muse Spark)](Clients-Meta-Model-API-Client-%28Muse-Spark%29)
@@ -61,21 +62,28 @@
 
 ## Memory
 - [ExecutionMemory Integration Guide](Memory-ExecutionMemory-Integration-Guide)
+- [Agent Brain](Memory-Agent-Brain)
+- [Agent Memory](Memory-Agent-Memory)
 - [Conversation History Ownership](Memory-Conversation-History-Ownership)
 - [Conversation Memory Subsystem Overview](Memory-Conversation-Memory-Subsystem-Overview)
 - [Dream Cycle — episodic → wiki brain consolidation](Memory-Dream-Cycle-%E2%80%94-episodic-%E2%86%92-wiki-brain-consolidation)
+- [Durable Conversation Memory](Memory-Durable-Conversation-Memory)
+- [Memory Dynamics](Memory-Memory-Dynamics)
 - [Per Turn Conversation Compaction](Memory-Per-Turn-Conversation-Compaction)
 - [Recoverable Task Memory (FEAT 538)](Memory-Recoverable-Task-Memory-%28FEAT-538%29)
 - [Task Memory — Phase 0 Integration Map (FEAT 538 / TASK 2970)](Memory-Task-Memory-%E2%80%94-Phase-0-Integration-Map-%28FEAT-538-TASK-2970%29)
+- [User Memory](Memory-User-Memory)
 
 ## Knowledge
 - [Bookstore Agentic Retrieval](Knowledge-Bookstore-Agentic-Retrieval)
 - [Bookstore in Codex](Knowledge-Bookstore-in-Codex)
 - [Bookstore Conceptual Relations — the book graph (FEAT 533)](Knowledge-Bookstore-Conceptual-Relations-%E2%80%94-the-book-graph-%28FEAT-533%29)
+- [Bookstore notebooks](Knowledge-Bookstore-notebooks)
 - [Contracts catalog performance (FEAT 539, AC14)](Knowledge-Contracts-catalog-performance-%28FEAT-539%2C-AC14%29)
 - [Contracts pilot acceptance — Bob's twelve cases (FEAT 539, AC15)](Knowledge-Contracts-pilot-acceptance-%E2%80%94-Bob%27s-twelve-cases-%28FEAT-539%2C-AC15%29)
 - [Contracts Card & Ontology (FEAT 539)](Knowledge-Contracts-Card-%26-Ontology-%28FEAT-539%29)
 - [Luau parser resource policy (FEAT 532 TASK 2896)](Knowledge-Luau-parser-resource-policy-%28FEAT-532-TASK-2896%29)
+- [Glossary of Terms (FEAT 917)](Knowledge-Glossary-of-Terms-%28FEAT-917%29)
 - [GraphIndex core seams (FEAT 540)](Knowledge-GraphIndex-core-seams-%28FEAT-540%29)
 - [GraphIndex — Structured Knowledge Graph Indexing](Knowledge-GraphIndex-%E2%80%94-Structured-Knowledge-Graph-Indexing)
 - [Local Knowledge Base](Knowledge-Local-Knowledge-Base)
@@ -92,6 +100,7 @@
 
 ## Tools & Toolkits
 - [ArxivTool for AI Parrot](Tools-%26-Toolkits-ArxivTool-for-AI-Parrot)
+- [Accounting metrics layer](Tools-%26-Toolkits-Accounting-metrics-layer)
 - [Tool Result Compression Pipeline (FEAT 380)](Tools-%26-Toolkits-Tool-Result-Compression-Pipeline-%28FEAT-380%29)
 - [DatasetManager Implementation Walkthrough](Tools-%26-Toolkits-DatasetManager-Implementation-Walkthrough)
 - [FredAPITool Documentation](Tools-%26-Toolkits-FredAPITool-Documentation)
@@ -127,6 +136,7 @@
 - [DecisionFlowNode Usage Guide](Flows-DecisionFlowNode-Usage-Guide)
 - [Multi Agent Orchestration: AgentCrew and AgentsFlow](Flows-Multi-Agent-Orchestration-AgentCrew-and-AgentsFlow)
 - [Docker Tool Executor & Execution Policy](Flows-Docker-Tool-Executor-%26-Execution-Policy)
+- [Generic Gate Host](Flows-Generic-Gate-Host)
 - [HeartbeatManager — Per Agent Autonomous Heartbeat Loop](Flows-HeartbeatManager-%E2%80%94-Per-Agent-Autonomous-Heartbeat-Loop)
 - [JobManager](Flows-JobManager)
 - [Node Types Reference](Flows-Node-Types-Reference)
@@ -137,8 +147,12 @@
 - [Scheduler backends in multi worker deployments](Flows-Scheduler-backends-in-multi-worker-deployments)
 - [Thales User Guide](Flows-Thales-User-Guide)
 
+## Experts
+- [Expert Stages and the Scope Grid](Experts-Expert-Stages-and-the-Scope-Grid)
+
 ## Skills
 - [Per tenant skills (FEAT 707)](Skills-Per-tenant-skills-%28FEAT-707%29)
+- [Skill routing and trigger caching](Skills-Skill-routing-and-trigger-caching)
 - [Skills system: discovery, toolkits and mixin](Skills-Skills-system-discovery%2C-toolkits-and-mixin)
 
 ## Stores & Loaders
@@ -153,11 +167,13 @@
 - [Matryoshka Embedding Truncation](Stores-%26-Loaders-Matryoshka-Embedding-Truncation)
 - [Parent Child Retrieval (Small to Big)](Stores-%26-Loaders-Parent-Child-Retrieval-%28Small-to-Big%29)
 - [Storage Backends Guide](Stores-%26-Loaders-Storage-Backends-Guide)
+- [User stores (Redis by default)](Stores-%26-Loaders-User-stores-%28Redis-by-default%29)
 - [Vector Stores and Embeddings Reference](Stores-%26-Loaders-Vector-Stores-and-Embeddings-Reference)
 - [Vector Store Handler — API Reference](Stores-%26-Loaders-Vector-Store-Handler-%E2%80%94-API-Reference)
 
 ## MCP & A2A
 - [A2A Secure Communication Demo](MCP-%26-A2A-A2A-Secure-Communication-Demo)
+- [Agent as a Local MCP Server (parrot toolkits install agent)](MCP-%26-A2A-Agent-as-a-Local-MCP-Server-%28parrot-toolkits-install-agent%29)
 - [add repository:](MCP-%26-A2A-add-repository)
 - [GitHub MCP Installation and Usage](MCP-%26-A2A-GitHub-MCP-Installation-and-Usage)
 - [MCP integration: client, server and agent tools](MCP-%26-A2A-MCP-integration-client%2C-server-and-agent-tools)
@@ -282,7 +298,7 @@
 - [Business Automation — Operator Runbook](Operations-Business-Automation-%E2%80%94-Operator-Runbook)
 - [`parrot login` and connections](Operations-%60parrot-login%60-and-connections)
 - [CompanyInfoToolkit](Operations-CompanyInfoToolkit)
-- [Per component LLM defaults (FEAT 796)](Operations-Per-component-LLM-defaults-%28FEAT-796%29)
+- [Per component and per agent LLM defaults (FEAT 796, FEAT 882)](Operations-Per-component-and-per-agent-LLM-defaults-%28FEAT-796%2C-FEAT-882%29)
 - [Answer Accuracy Metrics for the Evaluation Harness (FEAT 652)](Operations-Answer-Accuracy-Metrics-for-the-Evaluation-Harness-%28FEAT-652%29)
 - [Infographic CSP and Signed URLs — Operations Guide](Operations-Infographic-CSP-and-Signed-URLs-%E2%80%94-Operations-Guide)
 - [Global install: the parrot managed runtime (reference)](Operations-Global-install-the-parrot-managed-runtime-%28reference%29)
@@ -320,9 +336,13 @@
 - [SDD on Google Antigravity (agy)](SDD-Tooling-SDD-on-Google-Antigravity-%28agy%29)
 - [`/sdd done` closeout hooks](SDD-Tooling-%60-sdd-done%60-closeout-hooks)
 - [Decision Audit (FEAT 784)](SDD-Tooling-Decision-Audit-%28FEAT-784%29)
+- [SDD experience memory](SDD-Tooling-SDD-experience-memory)
+- [SDD Expert Consult](SDD-Tooling-SDD-Expert-Consult)
 - [Ledger outbox (FEAT 758)](SDD-Tooling-Ledger-outbox-%28FEAT-758%29)
 - [FEAT 580 LSP Pilot — Live Evaluation Results](SDD-Tooling-FEAT-580-LSP-Pilot-%E2%80%94-Live-Evaluation-Results)
 - [SDD LSP research pilot (FEAT 580)](SDD-Tooling-SDD-LSP-research-pilot-%28FEAT-580%29)
+- [Necessity Ladder (FEAT 908)](SDD-Tooling-Necessity-Ladder-%28FEAT-908%29)
+- [Procedure Graph](SDD-Tooling-Procedure-Graph)
 - [Test selection in the SDD flow — the Validation Contract (FEAT 699)](SDD-Tooling-Test-selection-in-the-SDD-flow-%E2%80%94-the-Validation-Contract-%28FEAT-699%29)
 
 ## LLM Wiki
@@ -331,8 +351,12 @@
 - [wikitoolkit lint](LLM-Wiki-wikitoolkit-lint)
 - [LLM Wiki — an agent maintained knowledge repository](LLM-Wiki-LLM-Wiki-%E2%80%94-an-agent-maintained-knowledge-repository)
 - [Schema Plane — Operator Guide (FEAT 600)](LLM-Wiki-Schema-Plane-%E2%80%94-Operator-Guide-%28FEAT-600%29)
+- [SQLite concurrency for wiki and ledger](LLM-Wiki-SQLite-concurrency-for-wiki-and-ledger)
 - [wikitoolkit standup](LLM-Wiki-wikitoolkit-standup)
 - [WikiToolkit as Claude Code infrastructure](LLM-Wiki-WikiToolkit-as-Claude-Code-infrastructure)
+
+## Deployment
+- [PostgreSQL database migrations](Deployment-PostgreSQL-database-migrations)
 
 ## Decisions
 - [Authentication uses Navigator Auth](Decisions-Authentication-uses-Navigator-Auth)

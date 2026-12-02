@@ -1,6 +1,6 @@
 # parrot.registry.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/registry/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/registry/registry.py)
 
 Agent Auto-Registration System for AI-Parrot.
 
@@ -98,6 +98,7 @@ Mirrors :meth:`_collect_and_register_policies` for the DB path.
 Takes the raw value of ``navigator.ai_bots.permissions``, parses it via
 :func:`parrot.auth.agent_guard.parse_bot_permissions`, converts each rule
 to a policy dict via :meth:`parrot.auth.models.PolicyRuleConfig.to_resource_policy`,
+converts the dicts to ``ResourcePolicy`` objects via ``PolicyLoader``,
 and loads the result into ``self._evaluator`` via ``load_policies()``.
 
 `register_db_bot_policies(name: str, permissions: 'dict | list | None') -> int`
@@ -107,7 +108,7 @@ and loads the result into ``self._evaluator`` via ``load_policies()``.
 | `name` | `str` |  | The bot name (used as resource identifier — matches the same convention as the YAML/code path, producing ``agent:<name>``). |
 | `permissions` | `'dict \| list \| None'` |  | Raw value of ``BotModel.permissions``.  Accepted shapes are documented in :func:`parrot.auth.agent_guard.parse_bot_permissions`. |
 
-Returns: `int` — Number of policy dicts loaded into the evaluator.  ``0`` means the bot is public (no rules) or PBAC is disabled.
+Returns: `int` — Number of policies loaded into the evaluator. ``0`` means the bot is public (no rules), PBAC is disabled, or registration failed.
 
 Raises:
 
@@ -319,14 +320,14 @@ written YAML remains readable by both the old and new reader.
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `config` | `BotConfig` |  | Fully- or partially-populated agent configuration to persist. |
-| `category` | `str` | `'general'` | Sub-directory under ``AGENTS_DIR/agents/`` to write into. |
+| `category` | `str` | `'general'` | Sub-directory under this registry's ``agents/`` directory to write into. |
 
 Returns: `Path` — Path to the written YAML file.
 
 Raises:
 
 - `ValueError` — ``category`` (or the config's name) would resolve
-the write target outside ``AGENTS_DIR/agents/`` — path
+the write target outside this registry's ``agents/`` directory — path
 traversal guard (defense in depth; HTTP callers validate
 the slug shape upstream too).
 
@@ -371,6 +372,16 @@ the category subdirectory.
 
 Returns: `tuple[bool, str]` — A ``(deleted, reason)`` tuple. ``deleted`` is True only when both the YAML file was removed and the agent was popped from ``_registered_agents``.
 
+### Method `AgentRegistry.load_modules_sync`
+
+Import every ``*.py`` in every discovery directory (sync).
+
+This triggers any ``@register_agent`` decorators in those modules.
+
+`load_modules_sync() -> int`
+
+Returns: `int` — Number of modules imported.
+
 ### Method `AgentRegistry.load_modules`
 
 Dynamically import all Python modules from every discovery directory.
@@ -388,7 +399,7 @@ Decorator to register an AbstractBot subclass.
 This decorator immediately calls self.register() to register the agent,
 rather than storing it separately for later processing.
 
-`register_bot_decorator(*, name: Optional[str] = None, priority: int = 0, dependencies: Optional[List[str]] = None, singleton: bool = False, at_startup: bool = False, startup_config: Optional[Dict[str, Any]] = None, tags: Optional[Iterable[str]] = None, roost: Optional[RoostAgentConfig] = None, **kwargs)`
+`register_bot_decorator(*, name: Optional[str] = None, priority: int = 0, dependencies: Optional[List[str]] = None, singleton: bool = False, at_startup: bool = False, startup_config: Optional[Dict[str, Any]] = None, tags: Optional[Iterable[str]] = None, roost: Optional[RoostAgentConfig] = None, mcp_local: Union[bool, Dict[str, Any], MCPLocalExposure, None] = None, **kwargs)`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -400,6 +411,7 @@ rather than storing it separately for later processing.
 | `startup_config` | `Optional[Dict[str, Any]]` | `None` |  |
 | `tags` | `Optional[Iterable[str]]` | `None` | Optional tags for categorization |
 | `roost` | `Optional[RoostAgentConfig]` | `None` |  |
+| `mcp_local` | `Union[bool, Dict[str, Any], MCPLocalExposure, None]` | `None` | FEAT-877 opt-in to local stdio MCP exposure (True, a mapping with ``enabled``/``allow``, or an MCPLocalExposure). |
 | `**kwargs` |  | `{}` | Additional registration parameters |
 
 ### Method `AgentRegistry.list_agents`
@@ -546,6 +558,7 @@ Fields:
 | `model` | `Optional[ModelConfig]` | `None` |  |
 | `system_prompt` | `Optional[Union[str, Dict[str, Any]]]` | `None` |  |
 | `prompt` | `Optional[PromptConfig]` | `None` |  |
+| `mcp_local` | `Optional[MCPLocalExposure]` | `None` |  |
 | `vector_store` | `Optional[StoreConfig]` | `None` |  |
 | `tags` | `Optional[Set[str]]` |  |  |
 | `singleton` | `bool` | `False` |  |
@@ -634,6 +647,17 @@ Re-exported from [`parrot.registry.capabilities.registry.CapabilityRegistry`](AP
 ## Alias `Locality`
 
 Re-exported from [`parrot.roost.directory.Locality`](API-Reference-parrot.roost.directory).
+
+## Class `MCPLocalExposure`
+
+Opt-in declaration that an agent may be served as a local stdio MCP server (FEAT-877).
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `enabled` | `bool` | `True` | When False the agent is treated as undeclared. |
+| `allow` | `Optional[List[str]]` | `None` | Method names to expose. None exposes every own-class method; an entry that is not an own-class public async method is an error at install and at serve time (raised by parrot.mcp.agent_toolkit). |
 
 ## Alias `MCPServerConfig`
 

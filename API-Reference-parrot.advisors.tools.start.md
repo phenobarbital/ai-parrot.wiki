@@ -1,6 +1,6 @@
 # parrot.advisors.tools.start
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-advisors/src/parrot/advisors/tools/start.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-advisors/src/parrot/advisors/tools/start.py)
 
 StartSelectionTool - Initiates a product selection wizard session.
 

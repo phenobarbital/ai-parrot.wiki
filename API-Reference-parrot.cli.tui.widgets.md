@@ -1,6 +1,6 @@
 # parrot.cli.tui.widgets
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/cli/tui/widgets.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/cli/tui/widgets.py)
 
 Widgets for the ``parrot agent`` Textual workspace (spec §3 Module 11).
 

@@ -1,6 +1,6 @@
 # parrot.embeddings.multimodal.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/embeddings/multimodal/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/embeddings/multimodal/base.py)
 
 Multimodal Embedding Base ABC & Supporting Types.
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/cli.py)
 
 ``wikitoolkit`` — machine-first CLI over the LLM Wiki retrieval plane.
 
@@ -302,6 +302,16 @@ Re-exported from [`parrot.knowledge.wiki.project.find_shared_root`](API-Referenc
 ## Alias `global_registry_path`
 
 Re-exported from [`parrot.knowledge.wiki.project.global_registry_path`](API-Reference-parrot.knowledge.wiki.project).
+
+## Function `glossary_hook`
+
+Coding-host prompt hook runtime: inject glossary definitions (reads stdin JSON). Always exits 0.
+
+`glossary_hook(host: str) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `host` | `str` |  |  |
 
 ## Function `ground`
 

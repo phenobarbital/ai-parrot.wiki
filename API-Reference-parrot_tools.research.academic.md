@@ -1,6 +1,6 @@
 # parrot_tools.research.academic
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/research/academic.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/research/academic.py)
 
 AcademicResearchToolkit — direct access to free academic-literature APIs
 (FEAT-426 Module 3: Crossref, PubMed, Semantic Scholar, arXiv;

@@ -1,6 +1,6 @@
 # parrot.handlers.comm_center
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/handlers/comm_center.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/comm_center.py)
 
 CommCenterHandler — bulk notification sender, Jinja2 template CRUD, and
 the placeholder catalog (spec §2, §3 Module 7).
@@ -269,6 +269,10 @@ Re-exported from [`parrot.services.comm_center.models.RecipientIn`](API-Referenc
 ## Alias `RenderError`
 
 Re-exported from [`parrot.services.comm_center.render.RenderError`](API-Reference-parrot.services.comm_center.render).
+
+## Alias `SafeUploadMixin`
+
+Re-exported from [`parrot.handlers.uploads.SafeUploadMixin`](API-Reference-parrot.handlers.uploads).
 
 ## Alias `SenderRequest`
 

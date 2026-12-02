@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.agent_pool
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/agent_pool.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/agent_pool.py)
 
 Dev-agent pool: round-robin dispatch, retry, and aggregation (FEAT-323).
 

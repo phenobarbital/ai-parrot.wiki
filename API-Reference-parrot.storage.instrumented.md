@@ -1,6 +1,6 @@
 # parrot.storage.instrumented
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/storage/instrumented.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/storage/instrumented.py)
 
 InstrumentedBackend — transparent ConversationBackend wrapper.
 
@@ -87,12 +87,14 @@ Returns: `List[dict]`
 
 ### Method `InstrumentedBackend.put_turn`
 
-`put_turn(*a, **kw) -> None`
+`put_turn(*a, **kw) -> dict`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `*a` |  | `()` |  |
 | `**kw` |  | `{}` |  |
+
+Returns: `dict`
 
 ### Method `InstrumentedBackend.query_turns`
 
@@ -126,6 +128,86 @@ Returns: `bool`
 | `**kw` |  | `{}` |  |
 
 Returns: `int`
+
+### Method `InstrumentedBackend.query_turn_window`
+
+`query_turn_window(*a, **kw) -> List[dict]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `*a` |  | `()` |  |
+| `**kw` |  | `{}` |  |
+
+Returns: `List[dict]`
+
+### Method `InstrumentedBackend.max_sequence`
+
+`max_sequence(*a, **kw) -> int`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `*a` |  | `()` |  |
+| `**kw` |  | `{}` |  |
+
+Returns: `int`
+
+### Method `InstrumentedBackend.put_tombstone`
+
+`put_tombstone(*a, **kw) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `*a` |  | `()` |  |
+| `**kw` |  | `{}` |  |
+
+### Method `InstrumentedBackend.deleted_turn_ids`
+
+`deleted_turn_ids(*a, **kw)`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `*a` |  | `()` |  |
+| `**kw` |  | `{}` |  |
+
+### Method `InstrumentedBackend.deleted_session_ids`
+
+`deleted_session_ids(*a, **kw)`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `*a` |  | `()` |  |
+| `**kw` |  | `{}` |  |
+
+### Method `InstrumentedBackend.is_deleted`
+
+`is_deleted(*a, **kw) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `*a` |  | `()` |  |
+| `**kw` |  | `{}` |  |
+
+Returns: `bool`
+
+### Method `InstrumentedBackend.get_index_state`
+
+`get_index_state(*a, **kw) -> str`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `*a` |  | `()` |  |
+| `**kw` |  | `{}` |  |
+
+Returns: `str`
+
+### Method `InstrumentedBackend.backfill_batch`
+
+`backfill_batch(*a, **kw)`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `*a` |  | `()` |  |
+| `**kw` |  | `{}` |  |
 
 ### Method `InstrumentedBackend.put_artifact`
 

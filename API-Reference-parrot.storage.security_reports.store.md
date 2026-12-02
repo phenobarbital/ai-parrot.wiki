@@ -1,6 +1,6 @@
 # parrot.storage.security_reports.store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/storage/security_reports/store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/storage/security_reports/store.py)
 
 SecurityReportStore Protocol + PostgresS3SecurityReportStore implementation.
 

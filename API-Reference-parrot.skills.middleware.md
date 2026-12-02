@@ -1,6 +1,6 @@
 # parrot.skills.middleware
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/skills/middleware.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/skills/middleware.py)
 
 Skill trigger middleware for the prompt pipeline.
 
@@ -44,6 +44,14 @@ of available skills.
 | `view_provider` | `Optional[Callable[[], Any]]` | `None` | Optional callable returning the current per-request SkillView (FEAT-707). The constructor registry is used when it returns ``None`` or is not provided. |
 
 Returns: `PromptMiddleware` — A configured PromptMiddleware instance.
+
+## Alias `current_active_skill`
+
+Re-exported from [`parrot.skills.tenancy.current_active_skill`](API-Reference-parrot.skills.tenancy).
+
+## Alias `detect_trigger`
+
+Re-exported from [`parrot.skills.resolver.detect_trigger`](API-Reference-parrot.skills.resolver).
 
 ## Alias `set_active_skill`
 

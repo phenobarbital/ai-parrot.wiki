@@ -1,6 +1,6 @@
 # parrot.handlers.agent_voice
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/handlers/agent_voice.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/agent_voice.py)
 
 HTTP handler for voice agent interaction (FEAT-231).
 
@@ -42,18 +42,13 @@ Re-exported from [`parrot.handlers.agent.AgentTalk`](API-Reference-parrot.handle
 Transcribe-only endpoint for Mode B internal STT (FEAT-249 TASK-1608).
 
 Exposes ``POST /api/v1/agents/transcribe/{agent_id}`` — accepts a multipart
-audio upload, runs STT via :class:`VoiceTranscriber` (backend selectable via
-``stt_backend`` form field), and returns ``{"text": "<transcript>"}`` without
-invoking the agent.
+audio upload, runs STT via :class:`VoiceTranscriber`, and returns
+``{"text": "<transcript>"}`` without invoking the agent.
 
-This allows the FULL-mode frontend to obtain a transcript from ai-parrot's
-internal STT (FasterWhisper or OpenAI Whisper) instead of relying on the
-LiveAvatar data-channel ``user.transcription`` events.  LiveAvatar STT remains
-the *documented default*; internal STT is opt-in via this endpoint.
-
-Backend selection mirrors :meth:`AgentVoiceTalk._read_voice_options`:
-    ``stt_backend=faster_whisper`` (local, default) or ``stt_backend=openai``
-    (cloud).  Unknown values are logged and fall back to the configured default.
+This allows a frontend to obtain a transcript from ai-parrot's internal STT
+instead of relying on the LiveAvatar data-channel ``user.transcription``
+events.  LiveAvatar STT remains the *documented default*; internal STT is
+opt-in via this endpoint.
 
 ### Method `AgentTranscribeOnly.post`
 

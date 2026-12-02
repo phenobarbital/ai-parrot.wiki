@@ -1,6 +1,6 @@
 # parrot.bots.guardrails.builtin._engine_chassis
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/bots/guardrails/builtin/_engine_chassis.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/guardrails/builtin/_engine_chassis.py)
 
 Shared ONNX scoring-engine chassis for ML guardrails (FEAT-761).
 

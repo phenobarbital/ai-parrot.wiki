@@ -1,6 +1,6 @@
 # parrot.cli.wizard
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/cli/wizard.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/cli/wizard.py)
 
 Generic Pydantic-model to interactive-wizard engine.
 

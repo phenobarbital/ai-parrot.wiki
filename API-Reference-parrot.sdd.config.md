@@ -1,6 +1,6 @@
 # parrot.sdd.config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/sdd/config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/sdd/config.py)
 
 Per-repository SDD configuration (`sdd/config.json`) — FEAT-633 rev 0.2, amendment C6.
 
@@ -17,6 +17,20 @@ Type: `str`
 ## Class `LegacyWorktreesError`
 
 Registered git worktrees still live under ``.claude/worktrees/``; the message is the recipe.
+
+## Class `ProcedureSettings`
+
+Procedure-graph settings (``sdd/config.json`` key ``procedure`` -- FEAT-891).
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `enabled` | `bool` | `True` |  |
+| `enforce` | `bool` | `True` |  |
+| `brief_max_lines` | `int` | `8` |  |
+| `remote_probe_timeout_seconds` | `int` | `5` |  |
+| `skill_directories` | `list[str]` |  |  |
 
 ## Class `SddConfig`
 
@@ -36,6 +50,7 @@ Fields:
 | `test_command` | `str \| None` | `None` |  |
 | `projects` | `list[str] \| None` | `None` |  |
 | `techwiki` | `TechwikiConfig \| None` | `None` |  |
+| `procedure` | `ProcedureSettings \| None` | `None` |  |
 
 ## Class `SddConfigError`
 

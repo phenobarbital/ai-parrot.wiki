@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.workday.models.reference
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/models/reference.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/models/reference.py)
 
 ## Class `WorkdayReference`
 
@@ -15,5 +15,3 @@ Fields:
 | `reference_id` | `Optional[str]` | `None` |  |
 | `wid` | `Optional[str]` | `None` |  |
 | `descriptor` | `Optional[str]` | `None` |  |
-
-### Class `WorkdayReference.Config`

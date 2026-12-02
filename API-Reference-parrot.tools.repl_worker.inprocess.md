@@ -1,6 +1,6 @@
 # parrot.tools.repl_worker.inprocess
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/tools/repl_worker/inprocess.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/repl_worker/inprocess.py)
 
 In-process execution handle — the pre-FEAT-380 REPL behaviour behind the
 ``WorkerHandle`` surface (escape hatch, opt-in).

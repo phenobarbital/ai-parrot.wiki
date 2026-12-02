@@ -1,6 +1,6 @@
 # parrot.services.redis_listener
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/services/redis_listener.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/services/redis_listener.py)
 
 Redis Streams listener for IPC with the web server.
 

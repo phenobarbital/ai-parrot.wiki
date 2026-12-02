@@ -1,11 +1,22 @@
 {
-  "skipped_modules": [],
+  "skipped_modules": [
+    {
+      "module": "parrot.utils.parsers.toml",
+      "reason": "native module without Python sources or stubs (static analysis only)",
+      "kind": "native"
+    },
+    {
+      "module": "parrot.utils.types",
+      "reason": "native module without Python sources or stubs (static analysis only)",
+      "kind": "native"
+    }
+  ],
   "adrs": 10,
-  "authored": 298,
+  "authored": 318,
   "collisions": [],
-  "commit": "f8fce7a73a6220b3863faba099da55b07c27b79f",
+  "commit": "f9f67099835a3fe342c6368b851836bf9bc2add6",
   "dangling": [],
-  "generated": 3214,
-  "release": "2.1.3",
+  "generated": 3367,
+  "release": "2.2.0",
   "unlinked": []
 }

@@ -1,6 +1,6 @@
 # parrot.roost.squawk_bridge
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/roost/squawk_bridge.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/roost/squawk_bridge.py)
 
 The ONLY Roost module that names the Squawk satellite (FEAT-747 M11, resolved Q1).
 

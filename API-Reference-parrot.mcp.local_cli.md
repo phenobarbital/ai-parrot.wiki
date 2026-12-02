@@ -1,6 +1,6 @@
 # parrot.mcp.local_cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/mcp/local_cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/mcp/local_cli.py)
 
 `parrot mcp-local` — serve an ``AbstractToolkit`` as a local stdio MCP server.
 

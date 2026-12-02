@@ -1,6 +1,6 @@
 # parrot.registry.storage
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/registry/storage.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/registry/storage.py)
 
 Redis-backed storage for BotConfig objects.
 

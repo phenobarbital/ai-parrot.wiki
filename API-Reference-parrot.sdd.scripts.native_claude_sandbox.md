@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.native_claude_sandbox
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/sdd/scripts/native_claude_sandbox.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/sdd/scripts/native_claude_sandbox.py)
 
 Compile the strict Claude Code native sandbox policy for SDD sessions (FEAT-768).
 
@@ -16,6 +16,10 @@ Standard library only: the SDD PreToolUse hook imports this module as a script s
 ## Attribute `CACHE_DIR_ENV`
 
 ## Attribute `DEGRADED_ENV`
+
+## Attribute `EXPERIENCE_ISOLATED_ENV`
+
+## Attribute `MIN_PREFIX_CLAUDE_VERSION`
 
 ## Attribute `MODE_ENV`
 
@@ -38,6 +42,19 @@ Public entry point to probe whether Bubblewrap can create the namespaces a sandb
 | `executable` | `str` |  | Resolved path to the Bubblewrap executable. |
 
 Returns: `tuple[bool, str]` — Whether Bubblewrap is usable and a human-readable failure reason.
+
+## Function `experience_isolation_env`
+
+Return the marker that silences a project-settings experience hook in a sandboxed session.
+
+Every launch that injects :func:`native_sandbox_settings` must merge this into the child
+environment: those settings already run the experience hook through the isolated shared
+interpreter, and a ``--setting-sources project`` session would otherwise fire the portable,
+unisolated hook from ``.claude/settings.json`` as well.
+
+`experience_isolation_env() -> dict[str, str]`
+
+Returns: `dict[str, str]`
 
 ## Function `launch_backend`
 
@@ -83,7 +100,24 @@ Returns: `tuple[list[str], bool]` — Validated ``sandbox_allowed_domains`` (def
 
 Raises:
 
-- `ValueError` — If the file is malformed or a value has the wrong type or is not an exact hostname.
+- `ValueError` — If the file is malformed, a value has the wrong type or is not an exact hostname, or
+``sandbox_extra_write_paths`` names an unacceptable path.
+
+## Function `load_prefix_mcp_config`
+
+Read the primary MCP configuration once without following a symlink.
+
+`load_prefix_mcp_config(cwd: Path) -> dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `cwd` | `Path` |  | A path inside the linked worker worktree. |
+
+Returns: `dict[str, Any]` — The parsed configuration, or an empty server configuration if absent or malformed.
+
+Raises:
+
+- `RuntimeError` — The primary configuration is a symlink or not a regular file.
 
 ## Attribute `logger`
 
@@ -204,9 +238,9 @@ Raises:
 
 ## Function `prepare_shell_prefix`
 
-Write an immutable legacy shell-prefix policy and executable launcher.
+Write an immutable legacy shell-prefix policy, runtime copy and executable launcher.
 
-`prepare_shell_prefix(cwd: Path, settings: dict, mode: str, *, rtk: bool) -> dict[str, str]`
+`prepare_shell_prefix(cwd: Path, settings: dict, mode: str, *, rtk: bool, environ: Mapping[str, str] | None = None) -> dict[str, str]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -214,12 +248,13 @@ Write an immutable legacy shell-prefix policy and executable launcher.
 | `settings` | `dict` |  | Final launcher settings, including notification hooks. |
 | `mode` | `str` |  | Prefix sandbox mode. |
 | `rtk` | `bool` |  | Whether the prefix applies RTK rewrites. |
+| `environ` | `Mapping[str, str] \| None` | `None` | The child environment used for MCP expansion; defaults to os.environ. |
 
 Returns: `dict[str, str]` — Environment variables that select this prefix and its policy.
 
 Raises:
 
-- `RuntimeError` — If the configured state root is writable by the session.
+- `RuntimeError` — If the state root is writable by the session or the MCP source is unsafe.
 
 ## Function `resolve_sandbox_mode`
 

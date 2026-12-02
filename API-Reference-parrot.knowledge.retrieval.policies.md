@@ -1,6 +1,6 @@
 # parrot.knowledge.retrieval.policies
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/retrieval/policies/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/retrieval/policies/__init__.py)
 
 Retrieval policies (spec §5) — the four-stage seed/expand/prune/assemble
 implementations `QueryClassifier` routes queries to.

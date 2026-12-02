@@ -1,6 +1,6 @@
 # parrot.tools.interactive_toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/tools/interactive_toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/interactive_toolkit.py)
 
 InteractiveToolkit — free-form, self-contained interactive HTML artifacts.
 

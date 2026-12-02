@@ -1,6 +1,6 @@
 # parrot.outputs.cards.renderer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/outputs/cards/renderer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/outputs/cards/renderer.py)
 
 CardSpec → Adaptive Card 1.5 JSON renderer.
 
@@ -173,18 +173,20 @@ Render a :class:`CardSpec` into an Adaptive Card JSON payload.
 Uses native ``Table`` elements for AC >= 1.5, and falls back to
 ``ColumnSet``-based rows for AC <= 1.4 compatibility.
 
-`render(spec: CardSpec, *, max_card_bytes: int = 28000) -> dict[str, Any]`
+`render(spec: CardSpec, *, max_card_bytes: int = 28000, fit: bool = False) -> dict[str, Any]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `spec` | `CardSpec` |  | The card specification to render. |
 | `max_card_bytes` | `int` | `28000` | Maximum allowed serialized card size in bytes. |
+| `fit` | `bool` | `False` | When the card is over ``max_card_bytes``, shrink it instead of failing: show fewer table rows, drop embedded ``data:`` images, then cut long text, until it fits. The card then ends with a note saying content was shortened. |
 
 Returns: `dict[str, Any]` — A JSON-serializable dict representing the Adaptive Card.
 
 Raises:
 
-- `CardRenderError` — If the serialized card exceeds ``max_card_bytes``.
+- `CardRenderError` — If the serialized card exceeds ``max_card_bytes``
+(with ``fit=True``: if even the smallest version still does).
 
 ## Function `render_text`
 

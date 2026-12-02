@@ -14,16 +14,41 @@ Bubblewrap: nested bwrap is not used, and the policy is compiled by
 ## What it protects — and what it does not
 
 - Bash commands and their descendants: writes are limited to the task worktree, the common Git
-  directory, the primary checkout's worktree root (default `.parrot/worktrees/`) and `.parrot/ledger/`, and the per-user
-  scratchpad (`/tmp/claude-<uid>`). Everything else, including the primary checkout, `$HOME`, the
-  shared `.venv` (and any symlink alias to it), RTK's data directory, Git `config`/`hooks`/
+  directory, the primary checkout's worktree root (default `.parrot/worktrees/`) and `.parrot/ledger/`, the primary
+  checkout's `.parrot/experience/` directory (writable for experience memory), and the per-user
+  scratchpad (`/tmp/claude-<uid>`). Everything else, including the primary checkout (except `.parrot/experience/`),
+  `$HOME`, the shared `.venv` (and any symlink alias to it), RTK's data directory, Git `config`/`hooks`/
   `config.worktree`, is read-only. Network egress is denied unless a host is explicitly allowed.
+- Extra writable directories: a tool that writes outside the checkout (navconfig logs to
+  `/tmp/navigator/log`, so every `parrot …` command needs it) is declared by the operator as
+  `sandbox_extra_write_paths = ["/tmp/navigator"]` in `[tool.parrot.sdd]` of the **primary checkout's**
+  `pyproject.toml`. Each directory is created if missing, added to the native `allowWrite`, and bound
+  back through the legacy backend's private `/tmp`, so its files reach the host. Entries must be absolute
+  and normalized; symlinks are resolved and the target is what is granted. Refused: `/` and top-level
+  directories (`/tmp` itself can never be granted — in the native backend it is the real host `/tmp`),
+  and anything equal to, inside, or containing the primary checkout, `$HOME` or a shared environment. A
+  refused or malformed value stops the launcher with exit 2; the per-command hook, which must never
+  raise, grants nothing from it. The key is ignored in a worktree's own `pyproject.toml` and when the
+  session runs in the primary checkout, because the session can write those files.
 - File tools (`Write`/`Edit`/`MultiEdit`/`NotebookEdit`) are checked by the retained hook against the
   same allow/deny lists and the policy/hook control files.
 - **Trusted surfaces that run outside the sandbox**: hooks themselves, MCP servers, plugins and LSP
   servers. The sandbox does not confine them, and it offers **no secret confidentiality**: anything
   readable by the user is readable by the session. These are spec non-goals, not gaps to be fixed by
   configuration.
+
+### Experience memory integration
+
+The native sandbox integrates with the [experience memory system](SDD-Tooling-SDD-experience-memory):
+
+- **Writable experience directory**: `.parrot/experience/` in the primary checkout is writable so that experience hooks can record and replay lessons. The wiki (`$HOME` and `.parrot/wiki`) remains read-only.
+- **Hook delivery**: PostToolUse and PostToolUseFailure hooks are advisory and use the isolated shared Python interpreter. Their runtime files (`experience_hook.py`, `fastpath.py`, `transitions.py`, `launcher.py`, `version.py`, and the `__init__.py` of every package those imports pass through) are protected as OS-denied control files. The injected hooks carry `--isolated` and the launch sets `PARROT_SDD_EXPERIENCE_ISOLATED=1`, so a portable `parrot sdd experience hook` registered in the project's `.claude/settings.json` (loaded through `--setting-sources project`) stands down instead of firing a second, unisolated time.
+- **Troubleshooting**: See the [experience memory documentation](SDD-Tooling-SDD-experience-memory) for hook-integrity scenarios and common issues.
+
+Reconciliation with existing lists:
+- The writable policy now includes `.parrot/experience/` alongside the worktree root, `.parrot/ledger/`, and the scratchpad.
+- All other protections (primary checkout read-only except for the experience directory, `$HOME` read-only, shared environments read-only) remain unchanged.
+- Platform qualifications (Linux/WSL2 qualified, macOS not certified, Windows degraded) still apply.
 
 ## Tmux feature completion notifications
 
@@ -42,7 +67,8 @@ not install new hooks or resend. Updating an existing installation's managed
 worker asset is required to obtain the receipt instruction; launch a new session.
 
 The launch captures only PATH, HOME, DISPLAY, WAYLAND_DISPLAY,
-DBUS_SESSION_BUS_ADDRESS and XDG_RUNTIME_DIR from the operator environment.
+DBUS_SESSION_BUS_ADDRESS and XDG_RUNTIME_DIR from the operator environment; any of
+them that was forwarded with `--env` is omitted from the captured values.
 Host delivery runs outside the worker's Bash sandbox; sandbox permissions and
 socket grants stay unchanged. A changed HEAD invalidates a recorded receipt.
 
@@ -50,13 +76,78 @@ socket grants stay unchanged. A changed HEAD invalidates a recorded receipt.
 
 | Path | How | Policy source |
 |---|---|---|
-| Interactive worker | `parrot sdd launch worker <FEAT-ID\|slug> [--tmux] [--detach] [--sandbox MODE] [--sandbox-allow-domain HOST]... [--no-upstream] [-- claude args]` | Resolves the feature, runs `ensure_worktree`, prepares the upstream (refusing a diverged branch unless `--no-upstream`), then launches `run <FEAT-ID>`. `--tmux` uses session `sdd-<feat-id>-<slug>` (lower-cased, e.g. `sdd-feat-2-simple-agent`, so FEAT ids that restart in every repository never collide on the shared tmux server; a live pre-fix `sdd-<FEAT-ID>` session started inside this checkout is still reattached or refused); its `-e` options preserve the prepared `PARROT_SDD_*`, `PATH`, and virtual-environment variables in the tmux server. |
+| Interactive worker | `parrot sdd launch worker <FEAT-ID\|slug> [--tmux] [--detach] [--sandbox MODE] [--sandbox-allow-domain HOST]... [--no-upstream] [--env NAME[=VALUE]]... [-- claude args]` | Resolves the feature, runs `ensure_worktree`, prepares the upstream (refusing a diverged branch unless `--no-upstream`), then launches `run <FEAT-ID>`. `--tmux` uses session `sdd-<feat-id>-<slug>` (lower-cased, e.g. `sdd-feat-2-simple-agent`, so FEAT ids that restart in every repository never collide on the shared tmux server; a live pre-fix `sdd-<FEAT-ID>` session started inside this checkout is still reattached or refused); its `-e` options preserve the prepared `PARROT_SDD_*`, `PATH`, and virtual-environment variables in the tmux server; variables named with `--env` never travel through `-e` (they use the private handoff described in [Worker environment variables](#worker-environment-variables---env)). |
 | Deprecated interactive alias | `scripts/sdd/launch_worker.sh [--sandbox-allow-domain HOST]... [claude args]` from inside the feature worktree | Prints a deprecation warning, then compiles policy for `$PWD` and passes it as `--settings` with `--agent sdd-worker --setting-sources project,local`. It remains for brief worktrees and direct current-worktree launches. |
 | Dev-loop dispatcher (`ClaudeCodeDispatcher`, SDK-bundled CLI) | `ClaudeCodeDispatchProfile(subagent="sdd-worker" \| "sdd-coder", sandbox_allowed_domains=[...])` | compiled for the dispatch cwd; `PARROT_SDD_SANDBOX_BACKEND=claude-native` and a per-dispatch cache dir are set for the child |
 
 A bare `claude --agent sdd-worker` is **not** a qualified native launch: it loads the `user` setting
 source (competing hooks) and carries no compiled policy. Always start workers (features **and** briefs) with
 `parrot sdd launch worker <FEAT-ID|KEY>`.
+
+### Worker environment variables (`--env`)
+
+#### Purpose and configuration
+
+Use repeatable `--env NAME=VALUE` to set a variable for one worker.
+Use `--env NAME` to forward a variable already exported by the launching shell.
+Bare names read the snapshot captured before importing parrot; values loaded later
+from a project `.env` are unavailable. An unset bare name exits 2.
+Empty values and values containing equals signs are accepted; the last assignment wins.
+Invalid input exits 2 with a name-only diagnostic, never the supplied value.
+The option exists on `launch worker` only (not `launch brief` or `launch fix`), works for
+features and briefs and for both hosts (Claude and AGY), and has no persistent configuration.
+
+#### Usage examples
+
+    parrot sdd launch worker FEAT-ID --tmux --detach --env SCRATCH_DSN --env SITE_ROOT=/srv/project
+
+Export `SCRATCH_DSN` through your normal secret-management mechanism first.
+Bare forwarding avoids putting its value in shell history. Explicit `NAME=VALUE`
+still appears in the original parrot invocation; the private handoff protects the
+subsequent tmux transport, not shell history or the original command line.
+
+#### Reserved names
+
+The `PARROT_SDD_` prefix and these names are reserved:
+`PYTHONPATH`, `PYTHONHOME`, `PYTHONSTARTUP`, `PYTHONUSERBASE`, `PYTHONSAFEPATH`,
+`CLAUDE_CODE_SHELL_PREFIX`, `UV_NO_SYNC`, `PYTHONDONTWRITEBYTECODE`,
+`XDG_CACHE_HOME`, `UV_CACHE_DIR`, `TIKTOKEN_CACHE_DIR`, `TMUX` and `TMUX_PANE`.
+They control launcher policy, worktree imports, interpreter startup or session state.
+Use `--sandbox` for `PARROT_SDD_SANDBOX_MODE`. `PATH`, `VIRTUAL_ENV`, `GH_TOKEN`,
+`SITE_ROOT` and `SCRATCH_DSN` remain allowed.
+
+#### Transport and reach
+
+The launcher reports sorted names only. Foreground workers receive a merged copy;
+the host environment is not changed by `--env`. For tmux, a private 0600 `env.json`
+inside a new 0700 directory carries values to the child, which validates and
+deletes it before starting Claude or AGY; the child refuses a symlink, foreign-owned,
+group/other-accessible or malformed file and launches nothing. Forwarded names are
+excluded from every tmux client the launcher creates (probes, polls, new-session,
+switch and attach), from `-e` assignments and from the derived notification metadata,
+even when already exported by the operator; new sessions also mark them removed by
+name. Values are not installed in the new session environment. Existing unrelated
+server state is not scrubbed. Reattaching to a running worker with `--env` warns and
+ignores the new overrides; relaunch to change them.
+
+Worker Bash commands, hooks and stdio MCP servers inherit the worker environment.
+Coder-seat propagation depends on the server/dispatcher chain; it is not guaranteed.
+
+#### Public API
+
+- [Assignment parser](API-Reference-parrot.flows.dev_loop.feature_launcher)
+- [Handoff writer](API-Reference-parrot.flows.dev_loop.feature_launcher)
+- [Handoff reader](API-Reference-parrot.flows.dev_loop.feature_launcher)
+- [Worker launcher](API-Reference-parrot.flows.dev_loop.feature_launcher)
+
+#### Gotchas
+
+Legacy Bubblewrap has a private `/tmp`. Paths outside native writable roots remain
+read-only; `--env` grants no filesystem permissions. A bad `SITE_ROOT` fails inside
+the worker, not during option parsing. An early child crash may leave an owned
+handoff until best-effort cleanup or runtime-directory expiry; fallback temporary
+directories may persist longer. Forwarded desktop values are omitted from
+notification metadata, which can reduce notification availability.
 
 ### Hook backends (`PARROT_SDD_SANDBOX_BACKEND`)
 
@@ -84,13 +175,38 @@ output and passes it through unchanged, so the resend is approved. Each rewritte
 session policy and sets `CLAUDE_CODE_SHELL_PREFIX` to a launcher which receives **one command-string argument** from
 Claude Code.  The prefix passes through only the exact hook command strings and exact stdio-MCP argv entries recorded
 in that policy.  It wraps every other invocation — including each Bash-tool preamble — with `/usr/bin/bwrap`; this is
-the filesystem boundary in legacy mode.  Pass-through commands receive a SHA-256 policy token in
-`PARROT_SDD_SHELL_PREFIX_TOKEN`, which lets the hook prove that the prefix already supplied the boundary.  Missing,
-invalid, or unsafe policy state exits 2 rather than running an unguarded command.
+the filesystem boundary in legacy mode.  Hook pass-through commands receive a SHA-256 policy token in
+`PARROT_SDD_SHELL_PREFIX_TOKEN`, which lets the hook prove that the prefix already supplied the boundary; MCP
+servers pass through without it.  The hook honours the token only after validating the policy it names with the
+prefix's own loader (regular file, not group/world-writable, complete schema) and checking that its `worktree` is
+the session's frozen root; otherwise it wraps the command in Bubblewrap itself. The hook reuses that validated
+policy for the RTK and sandbox decisions within each Bash wrapping call.  Missing, invalid, or unsafe policy
+state exits 2 rather than running an unguarded command.
+
+**MCP servers (FEAT-881).**  The pass-through allowlist is built from the **primary checkout's** `.mcp.json`, never
+from the worktree: that file is gitignored (a fresh worktree has none) and the primary checkout is read-only inside
+the legacy sandbox. Symlinks (including dangling links) and nonregular config files are rejected. The launcher
+reads the primary config once and writes a private, read-only `mcp.json` beside the session policy. Claude starts
+with `--mcp-config <session>/mcp.json --strict-mcp-config`, so later edits to the primary file cannot change the
+loaded servers. Do not copy `.mcp.json` into a worktree.
+
+The allowlist expands `${VAR}` and `${VAR:-default}` in stdio `command` and `args` using the environment passed
+to Claude.  Expansion is single-pass, follows bash `:-` semantics (an empty or unset variable with a `:-` default
+uses the default), and an unset variable without a default stays literal.  The snapshot retains variable references,
+letting Claude perform the same expansion without persisting expanded header/env credentials or expanding
+substituted text twice. A malformed `.mcp.json` (JSON parse error) is reported on stderr and treated as absent.
+When the primary checkout has no usable `.mcp.json`, the launcher prints `WARNING no MCP servers` and passes an
+empty server snapshot.
 
 The policy and executable live below `$XDG_STATE_HOME/parrot-sdd/shell-prefix/<session>/` (or
 `~/.local/state/parrot-sdd/shell-prefix/<session>/`), outside the worktree and session-writable cache roots.  The
-directory is mode 0700, its executable is 0500, and its policy is 0400.  RTK runs in the prefix against Claude's
+directory is mode 0700, its executable is 0500, and its policy is 0400.  The directory also holds read-only (0400)
+copies of `shell_prefix.py` and `worktree_environment.py`, plus the `0400` MCP snapshot; the executable runs those copies, so a launcher started
+from a feature worktree never executes prefix code the session could edit.  `owner.pid` records the launcher
+process (which becomes Claude Code); a session directory is removed after 7 days only once that process is gone.
+A prefix launch requires Claude Code >= 2.1.321, the version on which Bash was verified live to go through the
+prefix; an older or unreadable `claude --version` makes the launcher exit 1.  A launch that prepares no prefix
+drops an inherited `CLAUDE_CODE_SHELL_PREFIX`.  RTK runs in the prefix against Claude's
 `eval` payload, so neither its optimization nor the legacy Bubblewrap boundary changes Bash input after auto mode
 has reviewed it.  The task-3 live probe on Claude Code 2.1.321 did not observe a prefix invocation while the native
 sandbox was active; native sessions therefore keep their established launcher/native-hook path and do not rely on
@@ -148,7 +264,7 @@ announced release once the FEAT-633 installer provisions the host prerequisites.
   `--setting-sources` must not include `user`.
 - `--sandbox-allow-domain HOST` (repeatable, or `=HOST`): exact DNS hostnames only.
 - Rejected caller options (the launcher owns them): `--settings`, `--add-dir`, `--dangerously-skip-permissions`,
-  `--plugin-dir`, `--mcp-config`, `--agents`, any `--agent` other than `sdd-worker`, a `--setting-sources`
+  `--plugin-dir`, `--mcp-config`, `--strict-mcp-config`, `--agents`, any `--agent` other than `sdd-worker`, a `--setting-sources`
   value containing `user`.
 - Exit codes: **1** — a host prerequisite is missing (`claude`, `bwrap` or `socat` not on `PATH`);
   **2** — the caller's input violates the policy (rejected option, invalid domain, or the cwd is not a

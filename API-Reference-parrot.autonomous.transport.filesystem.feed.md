@@ -1,6 +1,6 @@
 # parrot.autonomous.transport.filesystem.feed
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/autonomous/transport/filesystem/feed.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/autonomous/transport/filesystem/feed.py)
 
 ActivityFeed — global append-only JSONL event log.
 

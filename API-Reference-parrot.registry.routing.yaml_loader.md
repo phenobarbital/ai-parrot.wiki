@@ -1,6 +1,6 @@
 # parrot.registry.routing.yaml_loader
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/registry/routing/yaml_loader.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/registry/routing/yaml_loader.py)
 
 YAML override loader for ``StoreRouterConfig`` (FEAT-111 Module 2).
 

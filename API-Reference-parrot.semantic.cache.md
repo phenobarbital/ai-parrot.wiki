@@ -1,8 +1,18 @@
 # parrot.semantic.cache
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-semantic/src/parrot/semantic/cache.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-semantic/src/parrot/semantic/cache.py)
 
 LRU of pre-governance CompiledQuery objects only (AC8).
+
+## Class `CacheableCompiled`
+
+A compiled artefact with a canonical-JSON cache key whose first element is the model digest.
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `cache_key` | `str` |  |
 
 ## Class `CompileCache`
 
@@ -14,23 +24,23 @@ Bounded LRU keyed by ``CompiledQuery.cache_key`` with a model-digest index.
 
 ### Method `CompileCache.get`
 
-`get(key: str) -> CompiledQuery | None`
+`get(key: str) -> CacheableCompiled | None`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `key` | `str` |  |  |
 
-Returns: `CompiledQuery | None`
+Returns: `CacheableCompiled | None`
 
 ### Method `CompileCache.put`
 
 Insert by ``compiled.cache_key``; evict least-recently-used beyond the bound.
 
-`put(compiled: CompiledQuery) -> None`
+`put(compiled: CacheableCompiled) -> None`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `compiled` | `CompiledQuery` |  |  |
+| `compiled` | `CacheableCompiled` |  |  |
 
 ### Method `CompileCache.invalidate_model`
 
@@ -43,7 +53,3 @@ Drop entries compiled for `model_digest`; returns the count.
 | `model_digest` | `str` |  |  |
 
 Returns: `int`
-
-## Alias `CompiledQuery`
-
-Re-exported from [`parrot.semantic.models.CompiledQuery`](API-Reference-parrot.semantic.models).

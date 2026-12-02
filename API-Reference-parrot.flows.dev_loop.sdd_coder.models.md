@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/models.py)
 
 Pydantic payloads of the sdd_coder kernel (spec §2 "Data Models"). No logic, no I/O.
 
@@ -21,6 +21,7 @@ Fields:
 | `duration_s` | `float` | `0.0` |  |
 | `usage` | `Dict[str, Any]` |  |  |
 | `error` | `str` | `''` |  |
+| `development_output` | `Optional[DevelopmentOutput]` | `None` | Validated coder response, including blockers, retained even when this attempt fails.  This is coder-reported evidence, not proof of delivery. Older/native attempts and dispatches that fail before producing valid output leave it unset. |
 | `attempt_uid` | `str` | `''` | Globally unique id for this attempt, minted by the engine.  The telemetry join key. `attempt` cannot serve: it restarts at 1 on every `_run_task` invocation (engine.py:592) while each chunk gets a fresh job id (jobs.py:30), so a task re-dispatched in a later job reuses the same number. Defaults empty; the engine sets it. |
 | `job_id` | `str` | `''` |  |
 | `resolved_model` | `str` | `''` | The model the dispatcher actually resolved, which can differ from the roster seat's configured `model` via `_resolve_model`'s client fallbacks (dispatchers/llm.py:879). |
@@ -478,6 +479,16 @@ Fields:
 | `max_tokens` | `int` | `1800` |  |
 | `max_age_days` | `int` | `90` |  |
 
+### Method `FeedbackConfig.model_post_init`
+
+Warn only when callers explicitly configure the deprecated age bound.
+
+`model_post_init(__context: Any) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `__context` | `Any` |  |  |
+
 ## Class `LintConfig`
 
 Engine-owned per-task lint pass, run at the merge boundary instead of by the coder LLM.
@@ -560,6 +571,7 @@ Fields:
 | `attempt_uid` | `str` | `''` |  |
 | `coder_feedback` | `str` | `''` |  |
 | `validation_verdict` | `str` | `''` | FEAT-709: rendered verdict of the failed previous attempt (same-seat repair). |
+| `experience_briefing` | `str` | `''` |  |
 | `assessment_id` | `str` | `''` | ComplexityAssessment ID for native attempts, enabling attribution. |
 | `execution_id` | `str` | `''` | FEAT-559: the execution this native reservation belongs to. |
 | `bg_handle` | `Optional[str]` | `None` | FEAT-584 M8/R8: opaque `coder_bg_status` handle registered for this native reservation's launch (never set for a legacy/no-execution call -- a `BackgroundRegistration` requires a real `execution_id`). |
@@ -651,6 +663,7 @@ Fields:
 | `complexity` | `ComplexityPolicy` |  |  |
 | `suspension_policy` | `SuspensionPolicy` |  |  |
 | `runners` | `RunnerConfig` |  | FEAT-559: cooldown/summary-budget policy shared by every execution pool for this roster. |
+| `expert_tier_seats` | `Dict[str, Literal['complex', 'standard', 'cheap']]` |  | FEAT-890: expert tier name -> seat hint class consumed by `eligible_seats_for_tier`. |
 
 ## Class `RosterSeat`
 

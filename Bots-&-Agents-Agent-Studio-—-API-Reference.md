@@ -802,8 +802,11 @@ four reuse existing sources of truth — no new registries.
 
 ## AgentStudio Meta-Agent (Assistant)
 
-A conversational agent (`AgentStudioAgent`, `AnthropicClient` +
-`STUDIO_AGENT_MODEL`, default `claude-opus-5`) that builds agents,
+A conversational agent (`AgentStudioAgent`; provider chosen by
+`STUDIO_AGENT_LLM`, default `anthropic`, also `google` or any registered client
+key; model by `STUDIO_AGENT_MODEL`, which when unset falls back to the
+provider's own default — `anthropic` → `claude-opus-5`, `google` →
+`gemini-flash-latest`; an unknown provider fails at construction) that builds agents,
 skills, and KB files through natural language — internally, its tools
 call the SAME underlying service functions the endpoints above use (no
 duplicated logic), and every mutating tool requires HITL confirmation.
@@ -923,11 +926,12 @@ agent's instance from its current on-disk/registry definition:
 
 ## Tenant scope & visibility (FEAT-605)
 
-> **Status.** The whole FEAT-605 contract below is implemented on the integration branch: request-scope
-> seam, mount hooks, `/me`, the access rule on every route, the three visibility PATCH routes, tenant
-> partitioning of the assistant, registry-only lifecycle and the scope plumbing for tools. A release is
-> still **not declared tenant-ready** until the release gate below is met across FEAT-605, FEAT-621 and
-> FEAT-622: a host keeps `studio_enabled=False` for its tenants until then. Companion guides:
+> **Status: tenant-ready (declared 2026-12-01).** The whole FEAT-605 contract below is implemented:
+> request-scope seam, mount hooks, `/me`, the access rule on every route, the three visibility PATCH routes,
+> tenant partitioning of the assistant, registry-only lifecycle and the scope plumbing for tools. The
+> [release gate](#release-gate) across FEAT-605, FEAT-621 and FEAT-622 is met; the first release that
+> contains all three is **1.2.0**. A host may now set `studio_enabled=True` for its tenants; enabling
+> Studio for a given tenant remains the host's decision. Companion guides:
 > [`wiki/bots/agentstudio/db-storage.md`](Bots-%26-Agents-Agent-Studio-%E2%80%94-database-storage-%28host-guide%29) (storage, migrations, runtime) and
 > [`wiki/tools/toolkits/host-toolkits.md`](Tools-%26-Toolkits-Host-toolkits-for-Agent-Studio) (host toolkits, tenant tooling policy).
 
@@ -1143,4 +1147,11 @@ item gains the additive visibility fields (`access: "global"`).
 No release is tenant-ready while only the early subset, toolkit discovery or route flags are done. A
 tenant-ready release requires: every FEAT-605 task through the docs wave (including the registry-only
 lifecycle and the assistant partition), the storage work (FEAT-621, W0–W4) and the toolkits work (FEAT-622,
-Waves 1–4). Until then keep `studio_enabled=False` for tenants.
+Waves 1–4).
+
+**Met — declared tenant-ready on 2026-12-01.** All tasks of the three specs are done (FEAT-605 19/19,
+FEAT-621 34/34, FEAT-622 19/19), and **1.2.0** is the first release that contains them. Releases older than
+1.2.0 are not tenant-ready: a host pinned to one keeps `studio_enabled=False` for its tenants. The gate counts
+merged, completed tasks; it does not replace a host's own end-to-end check of its tenant mount before it enables
+Studio for a tenant. The deferred follow-ups (no HITL channel for host write tools in test chat, no tenant
+principal for the scheduler/A2A, and the [known limits](#known-limits)) are not part of the gate.

@@ -1,6 +1,6 @@
 # parrot.semantic.governance.guard
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-semantic/src/parrot/semantic/governance/guard.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-semantic/src/parrot/semantic/governance/guard.py)
 
 Positive SQL guard: single SELECT, allowlisted tables/columns/functions, forced LIMIT.
 

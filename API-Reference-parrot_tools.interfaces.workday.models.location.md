@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.workday.models.location
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/models/location.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/models/location.py)
 
 ## Class `Location`
 
@@ -40,5 +40,3 @@ Fields:
 | `default_job_posting_location` | `Optional[str]` | `None` |  |
 | `location_hierarchy` | `Optional[List[str]]` | `None` |  |
 | `raw_data` | `Dict[str, Any]` |  |  |
-
-### Class `Location.Config`

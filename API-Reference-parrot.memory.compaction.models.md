@@ -1,10 +1,11 @@
 # parrot.memory.compaction.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/memory/compaction/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/compaction/models.py)
 
 Data models for per-turn conversation compaction (FEAT-525).
 
-This module is a **leaf module**: it imports stdlib and ``orjson`` only. It
+This module is a **leaf module**: it imports stdlib, ``orjson`` and the stdlib-only
+:mod:`parrot.memory.parts`. It
 must NEVER import :mod:`parrot.memory.abstract` — the dependency runs the
 other way (``abstract.py`` imports these models). All models except
 :class:`ToolInvocation` are frozen dataclasses; ``ToolInvocation`` is mutated
@@ -186,6 +187,10 @@ Fields:
 | `max_output_chars` | `int` | `400` |  |
 | `max_block_tokens` | `int` | `1500` |  |
 
+## Alias `MessagePart`
+
+Re-exported from [`parrot.memory.parts.MessagePart`](API-Reference-parrot.memory.parts).
+
 ## Class `Omission`
 
 A piece of content offloaded from a turn to the omission store.
@@ -333,6 +338,7 @@ Materialized text for one turn.
 | `assistant_suffix` | `str` |  |  |
 | `state` | `TurnState` |  |  |
 | `estimated_tokens` | `int` |  |  |
+| `parts` | `Optional[Tuple[MessagePart, ...]]` | `None` |  |
 
 Fields:
 
@@ -345,3 +351,4 @@ Fields:
 | `assistant_suffix` | `str` |  |  |
 | `state` | `TurnState` |  |  |
 | `estimated_tokens` | `int` |  |  |
+| `parts` | `Optional[Tuple[MessagePart, ...]]` | `None` |  |

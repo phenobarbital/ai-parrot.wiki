@@ -1,6 +1,6 @@
 # parrot.memory.episodic.backends.faiss
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/memory/episodic/backends/faiss.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/episodic/backends/faiss.py)
 
 FAISS backend for episodic memory storage (local development).
 
@@ -58,10 +58,12 @@ Returns: `str`
 
 ### Method `FAISSBackend.search_similar`
 
-Search by vector similarity with post-search namespace filtering.
+Search by vector similarity after namespace pre-filtering.
 
-Since FAISS doesn't support SQL-like filters, we search a larger
-candidate set and filter afterwards.
+FAISS does not support SQL-like filters, so this backend selects the
+complete scoped candidate set before calculating similarity and
+applying ``top_k``. This avoids losing an in-scope record when many
+higher-scoring records belong to another scope.
 
 `search_similar(embedding: list[float], namespace_filter: dict[str, Any], top_k: int = 5, score_threshold: float = 0.3, include_failures_only: bool = False) -> list[EpisodeSearchResult]`
 

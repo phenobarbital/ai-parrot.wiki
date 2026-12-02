@@ -1,6 +1,6 @@
 # parrot.handlers.stores.handler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/handlers/stores/handler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/stores/handler.py)
 
 Vector Store Handler — REST API for vector store lifecycle management.
 
@@ -22,9 +22,9 @@ Re-exported from [`parrot.stores.models.Document`](API-Reference-parrot.stores.m
 
 Re-exported from [`parrot.handlers.jobs.JobManager`](API-Reference-parrot.handlers.jobs).
 
-## Alias `JobStatus`
+## Alias `SafeUploadMixin`
 
-Re-exported from [`parrot.handlers.jobs.JobStatus`](API-Reference-parrot.handlers.jobs).
+Re-exported from [`parrot.handlers.uploads.SafeUploadMixin`](API-Reference-parrot.handlers.uploads).
 
 ## Alias `SearchResult`
 

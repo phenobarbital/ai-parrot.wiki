@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.roster
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/roster.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/roster.py)
 
 Roster probe + distinct-seat chunk assigner (spec §3 M2; G2, G6, G8).
 
@@ -180,5 +180,29 @@ caller's available/unsuspended subset.
 | `assessment` | `ComplexityAssessment` |  |  |
 | `seats` | `List[RosterSeat]` |  |  |
 | `policy` | `ComplexityPolicy` |  |  |
+
+Returns: `List[RosterSeat]`
+
+## Function `eligible_seats_for_tier`
+
+Seat hint for an expert tier (FEAT-890 AC11); unknown tier -> standard.
+
+The tier is mapped through ``config.expert_tier_seats``:
+
+* ``complex``: reuse :func:`eligible_seats` with a synthetic complex assessment
+  (only strong-model seats).
+* ``standard``: seats unchanged, in order.
+* ``cheap``: seats ordered cheapest-first. Seats carry no cost data, so cost is
+  approximated by the strong-model allowlist: non-strong seats come first and
+  strong seats last, each group keeping roster order (stable).
+
+`eligible_seats_for_tier(tier: str, seats: List[RosterSeat], policy: ComplexityPolicy, config: RosterConfig) -> List[RosterSeat]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `tier` | `str` |  |  |
+| `seats` | `List[RosterSeat]` |  |  |
+| `policy` | `ComplexityPolicy` |  |  |
+| `config` | `RosterConfig` |  |  |
 
 Returns: `List[RosterSeat]`

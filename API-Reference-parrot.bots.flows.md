@@ -1,6 +1,6 @@
 # parrot.bots.flows
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/bots/flows/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/flows/__init__.py)
 
 parrot.bots.flows — shared orchestration primitives for AgentCrew & AgentsFlow.
 
@@ -30,6 +30,11 @@ Demoted (submodule-only — not exported at root):
 - ``ACTION_REGISTRY``, action classes → ``parrot.bots.flows.flow.actions``
 - ``FlowLoader`` → ``parrot.bots.flows.flow.loader``
 - ``from_svelteflow``, ``to_svelteflow`` → ``parrot.bots.flows.flow.svelteflow``
+
+Every export resolves lazily on first access (PEP 562): importing a submodule such as
+``parrot.bots.flows.core.gates`` runs this package first, and eager re-exports loaded the crew, agents and
+flow stacks (and the navconfig bootstrap) into import-light consumers such as the ``parrot sdd`` helpers
+(issue:f82571ff889e).
 
 ## Alias `A2AOrchestratorAgent`
 

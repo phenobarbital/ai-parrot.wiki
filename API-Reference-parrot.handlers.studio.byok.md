@@ -1,6 +1,6 @@
 # parrot.handlers.studio.byok
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/handlers/studio/byok.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/studio/byok.py)
 
 BYOK — per-user LLM API keys (FEAT-467 TASK-2516).
 
@@ -54,6 +54,18 @@ dual-write), DELETE (remove both copies).
 
 `delete()`
 
+## Function `active_byok_store`
+
+The store BYOK_STORE selects: Postgres (registered at startup), core Redis store, or None for documentdb.
+
+`active_byok_store(app: Any) -> Any | None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `app` | `Any` |  |  |
+
+Returns: `Any | None`
+
 ## Alias `byok_store_setting`
 
 Re-exported from [`parrot.auth.broker.byok_store_setting`](API-Reference-parrot.auth.broker).
@@ -66,6 +78,10 @@ Re-exported from [`parrot.security.credentials_utils.decrypt_credential`](API-Re
 
 Re-exported from [`parrot.security.credentials_utils.encrypt_credential`](API-Reference-parrot.security.credentials_utils).
 
+## Alias `get_user_llm_key_store`
+
+Re-exported from [`parrot.auth.broker.get_user_llm_key_store`](API-Reference-parrot.auth.broker).
+
 ## Alias `get_vault_keyring`
 
 Re-exported from [`parrot.security.vault_utils.get_vault_keyring`](API-Reference-parrot.security.vault_utils).
@@ -73,6 +89,10 @@ Re-exported from [`parrot.security.vault_utils.get_vault_keyring`](API-Reference
 ## Alias `llm_key_context`
 
 Re-exported from [`parrot.security.credentials_utils.llm_key_context`](API-Reference-parrot.security.credentials_utils).
+
+## Alias `mask_api_key`
+
+Re-exported from [`parrot.auth.broker.byok_redis.mask_api_key`](API-Reference-parrot.auth.broker.byok_redis).
 
 ## Function `resolve_user_api_key`
 

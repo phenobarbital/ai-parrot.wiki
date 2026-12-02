@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.heal_orphans
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/sdd/scripts/heal_orphans.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/sdd/scripts/heal_orphans.py)
 
 Self-healing sweep for stalled SDD task files (Python port of ``scripts/sdd/heal_orphans.sh``, FEAT-633).
 

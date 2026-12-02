@@ -1,6 +1,6 @@
 # parrot.handlers.avatar_fullmode
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/handlers/avatar_fullmode.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/avatar_fullmode.py)
 
 FULL Mode avatar endpoint — start/stop sessions and list avatars/voices (FEAT-248).
 

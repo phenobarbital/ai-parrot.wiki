@@ -1,6 +1,6 @@
 # parrot.memory.skills.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/memory/skills/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/skills/models.py)
 
 Deprecated: use parrot.skills.models instead.
 
@@ -38,6 +38,10 @@ Re-exported from [`parrot.skills.models.ExtractedSkill`](API-Reference-parrot.sk
 
 Re-exported from [`parrot.skills.models.Field`](API-Reference-parrot.skills.models).
 
+## Alias `Literal`
+
+Re-exported from [`parrot.skills.models.Literal`](API-Reference-parrot.skills.models).
+
 ## Alias `Path`
 
 Re-exported from [`parrot.skills.models.Path`](API-Reference-parrot.skills.models).
@@ -62,6 +66,14 @@ Re-exported from [`parrot.skills.models.SkillCategory`](API-Reference-parrot.ski
 
 Re-exported from [`parrot.skills.models.SkillDefinition`](API-Reference-parrot.skills.models).
 
+## Alias `SkillLoadReject`
+
+Re-exported from [`parrot.skills.models.SkillLoadReject`](API-Reference-parrot.skills.models).
+
+## Alias `SkillLoadReport`
+
+Re-exported from [`parrot.skills.models.SkillLoadReport`](API-Reference-parrot.skills.models).
+
 ## Alias `SkillMetadata`
 
 Re-exported from [`parrot.skills.models.SkillMetadata`](API-Reference-parrot.skills.models).
@@ -81,6 +93,10 @@ Re-exported from [`parrot.skills.models.SkillStatus`](API-Reference-parrot.skill
 ## Alias `SkillSuggestion`
 
 Re-exported from [`parrot.skills.models.SkillSuggestion`](API-Reference-parrot.skills.models).
+
+## Alias `SkillTokenLimitError`
+
+Re-exported from [`parrot.skills.models.SkillTokenLimitError`](API-Reference-parrot.skills.models).
 
 ## Alias `SkillVersion`
 
@@ -113,10 +129,6 @@ Re-exported from [`parrot.skills.models.datetime`](API-Reference-parrot.skills.m
 ## Alias `field`
 
 Re-exported from [`parrot.skills.models.field`](API-Reference-parrot.skills.models).
-
-## Alias `field_validator`
-
-Re-exported from [`parrot.skills.models.field_validator`](API-Reference-parrot.skills.models).
 
 ## Alias `hashlib`
 

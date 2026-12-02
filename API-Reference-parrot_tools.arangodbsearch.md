@@ -1,6 +1,6 @@
 # parrot_tools.arangodbsearch
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/arangodbsearch.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/arangodbsearch.py)
 
 ArangoDB Vector Search Tool for AI-Parrot Framework.
 

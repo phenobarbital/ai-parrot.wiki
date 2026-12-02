@@ -1,6 +1,6 @@
 # parrot.knowledge.retrieval.features
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/retrieval/features.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/retrieval/features.py)
 
 `QueryFeatures` extractor — pure, sub-millisecond feature extraction.
 

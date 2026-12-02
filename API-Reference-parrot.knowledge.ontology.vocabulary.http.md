@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.vocabulary.http
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/ontology/vocabulary/http.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/ontology/vocabulary/http.py)
 
 Read-only HTTP routes of the ontology vocabulary store (FEAT-824).
 

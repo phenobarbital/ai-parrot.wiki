@@ -1,6 +1,6 @@
 # parrot.cli.toolkits
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/cli/toolkits.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/cli/toolkits.py)
 
 `parrot toolkits` — install and manage local MCP toolkit servers (FEAT-570).
 
@@ -44,9 +44,9 @@ Enable selected toolkits at the resolved target using the selected command form.
 
 ## Function `install`
 
-Seed selected toolkits at the resolved target using the selected command form.
+Seed selected toolkits and registered agents at the resolved target.
 
-`install(names: tuple[str, ...], hosts_: tuple[str, ...], yes: bool, path_: Path | None, portable: bool | None) -> None`
+`install(names: tuple[str, ...], hosts_: tuple[str, ...], yes: bool, path_: Path | None, portable: bool | None, agents: tuple[str, ...] = ()) -> None`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -55,6 +55,7 @@ Seed selected toolkits at the resolved target using the selected command form.
 | `yes` | `bool` |  |  |
 | `path_` | `Path \| None` |  |  |
 | `portable` | `bool \| None` |  |  |
+| `agents` | `tuple[str, ...]` | `()` |  |
 
 ## Alias `install_root`
 
@@ -64,11 +65,12 @@ Re-exported from [`parrot.launcher.install_root`](API-Reference-parrot.launcher)
 
 Show every available toolkit with its state, hosts, drift and dependencies.
 
-`list_(hosts_: tuple[str, ...]) -> None`
+`list_(hosts_: tuple[str, ...], agents_: bool = False) -> None`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `hosts_` | `tuple[str, ...]` |  |  |
+| `agents_` | `bool` | `False` |  |
 
 ## Alias `require_primary_checkout`
 

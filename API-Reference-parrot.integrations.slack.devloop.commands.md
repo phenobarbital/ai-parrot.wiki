@@ -1,6 +1,6 @@
 # parrot.integrations.slack.devloop.commands
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/slack/devloop/commands.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/slack/devloop/commands.py)
 
 `/devloop` slash-command handler (FEAT-555 M10).
 

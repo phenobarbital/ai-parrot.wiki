@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.worktree_environment
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/sdd/scripts/worktree_environment.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/sdd/scripts/worktree_environment.py)
 
 Protect shared Python environments when executing SDD worktree commands.
 
@@ -18,6 +18,10 @@ a Claude hook, even when importing the rest of Parrot is unavailable.
 ## Attribute `CODER_EVIDENCE_DIR`
 
 ## Attribute `DEGRADED_BANNER`
+
+## Attribute `EXPERIENCE_PLANE_DIR`
+
+## Attribute `EXTRA_WRITE_PATHS_KEY`
 
 ## Attribute `HOST_DEFAULT_TIMEOUT_MS`
 
@@ -187,6 +191,23 @@ command lands back inside the primary checkout.
 
 Returns: `Path` — The resolved directory, or the closest ancestor that still exists.
 
+## Function `experience_dirs`
+
+Return the primary checkout's experience plane for a linked worktree.
+
+The plane is created before the sandbox starts because Bubblewrap cannot
+bind a missing path. The primary checkout already owns its writable root,
+so it needs neither an additional bind nor a filesystem side effect.
+
+`experience_dirs(root: Path, git_dir: Path | None) -> tuple[Path, ...]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `root` | `Path` |  | The checkout root resolved for the command's working directory. |
+| `git_dir` | `Path \| None` |  | The common Git directory, or ``None`` outside a repository. |
+
+Returns: `tuple[Path, ...]` — The experience directory to bind writable, or an empty tuple for the primary checkout, missing Git metadata, or a directory creation error.
+
 ## Function `hook_response`
 
 Apply guards and file checks for one of three backends; deny invalid modes.
@@ -213,6 +234,27 @@ passes through without ``updatedInput``, so auto mode can review the resent call
 
 Returns: `dict[str, Any]`
 
+## Function `load_extra_write_paths`
+
+Read and validate ``[tool.parrot.sdd].sandbox_extra_write_paths`` from the primary checkout.
+
+Each entry must be an absolute, already-normalized path. It is symlink-resolved, and the resolved
+directory is what the sandbox grants. An entry is refused when it resolves to the filesystem root or a
+top-level directory (``/tmp``, ``/home``, ``/var``: never a whole shared tree), or when it is equal to,
+inside, or an ancestor of the primary checkout, the user's home directory, or a shared environment.
+
+`load_extra_write_paths(primary: Path) -> tuple[Path, ...]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `primary` | `Path` |  | The primary checkout root. Never pass a worktree: its ``pyproject.toml`` is session-writable. |
+
+Returns: `tuple[Path, ...]` — The resolved, de-duplicated directories, or an empty tuple when the file, table or key is absent.
+
+Raises:
+
+- `ValueError` — If the file is malformed or an entry is not an acceptable path.
+
 ## Function `main`
 
 Serve a native PreToolUse hook without importing application dependencies.
@@ -233,8 +275,10 @@ worktree directory (the resolved worktree root, so a worktree agent can run
 shared SDD ledger (``.parrot/ledger``, so a worktree agent can file and
 claim ledger issues), the sdd-coder evidence store
 (``artifacts/logs/sdd-coder-usage``, so review checkpoints and task journals can be
-written), private temporary storage,
-and Claude Code's scratchpad root (``/tmp/claude-<uid>``, bound back over the
+written), the operator-declared ``sandbox_extra_write_paths`` of the primary
+checkout's ``pyproject.toml``, private temporary storage,
+the shared experience plane (``.parrot/experience``), and Claude Code's
+scratchpad root (``/tmp/claude-<uid>``, bound back over the
 private ``/tmp`` so a seat's scratchpad survives between commands) are
 writable. The rest of the primary checkout and existing shared
 environments remain read-only even when the checkout is the primary
@@ -288,6 +332,27 @@ block a command.
 | `command` | `str` |  | The shell text to run, after the test-scope guard. |
 
 Returns: `str | None` — The rewritten command, or ``None`` when RTK is unavailable or has no equivalent.
+
+## Function `sandbox_extra_write_dirs`
+
+Return the operator-declared extra writable directories for a linked worktree.
+
+The declaration is read from the primary checkout only. A session running in the primary checkout
+itself gets none: it can edit that ``pyproject.toml``, so the value is not trusted there.
+
+This never raises — ``protected_argv`` wraps every Bash call, so one raise would deny the whole
+session. An invalid declaration grants nothing (the launcher reports it through
+``load_launch_config``), and a directory that cannot be created is skipped: Bubblewrap cannot bind a
+path that is not there.
+
+`sandbox_extra_write_dirs(root: Path, git_dir: Path | None) -> tuple[Path, ...]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `root` | `Path` |  | The checkout root resolved for the command's working directory. |
+| `git_dir` | `Path \| None` |  | The common Git directory, or ``None`` outside a repository. |
+
+Returns: `tuple[Path, ...]` — The existing directories to make writable.
 
 ## Function `shared_environments`
 

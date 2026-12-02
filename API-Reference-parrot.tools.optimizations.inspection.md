@@ -1,6 +1,6 @@
 # parrot.tools.optimizations.inspection
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/tools/optimizations/inspection.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/optimizations/inspection.py)
 
 Bounded read-only inspection with an instance-wide admission limit (FEAT-584).
 

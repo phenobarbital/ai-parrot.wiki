@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.runners.vitest
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/runners/vitest.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/runners/vitest.py)
 
 Vitest runner adapter (FEAT-709 M4). Stdlib only.
 

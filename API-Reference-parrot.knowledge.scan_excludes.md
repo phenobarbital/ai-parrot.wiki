@@ -1,6 +1,6 @@
 # parrot.knowledge.scan_excludes
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/scan_excludes.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/scan_excludes.py)
 
 The single source of truth for directories no scanner ever descends into.
 

@@ -1,6 +1,6 @@
 # parrot.memory.episodic.backends.abstract
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/memory/episodic/backends/abstract.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/episodic/backends/abstract.py)
 
 Abstract backend protocol for episodic memory storage.
 
@@ -9,7 +9,13 @@ Abstract backend protocol for episodic memory storage.
 Protocol defining the storage backend interface for episodes.
 
 Implementations must provide methods for storing, searching,
-retrieving, and maintaining episodic memory records.
+retrieving, and maintaining episodic memory records. Namespace filters
+may include every non-null ``MemoryNamespace`` dimension, including
+``model_id``. A dimension whose filter value is ``None`` matches only
+episodes that leave it unset; a backend that cannot apply that before its
+limit returns no rows rather than ignoring it. Transactional dynamics reviews are an optional
+``ReviewBackend`` capability and are not required by this baseline
+protocol.
 
 ### Method `AbstractEpisodeBackend.store`
 
@@ -56,6 +62,11 @@ Returns: `list[EpisodicMemory]` — List of recent episodes.
 ### Method `AbstractEpisodeBackend.get_failures`
 
 Get recent failure episodes for an agent.
+
+This baseline compatibility lookup remains limited to agent and tenant
+scope. Backends that support more narrowly scoped retrieval use the
+``namespace_filter`` accepted by ``get_recent`` and
+``search_similar``.
 
 `get_failures(agent_id: str, tenant_id: str = 'default', limit: int = 5) -> list[EpisodicMemory]`
 

@@ -1,6 +1,6 @@
 # parrot_tools.pdfprint
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/pdfprint.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/pdfprint.py)
 
 Enhanced PDF Print Tool with improved Markdown table support.
 

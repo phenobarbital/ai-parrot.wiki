@@ -1,12 +1,16 @@
 # parrot.knowledge.wiki.ledger.store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/store.py)
 
 LedgerStore — SQLiteWikiStore specialization for the SDD work ledger.
 
 Implements the ledger_state table and composable write transactions per
 spec §3 Module 5. Delegates all actual transaction/begin/commit/rollback
 and busy-timeout handling to FEAT-557's SQLiteWikiStore._write().
+
+## Class `LedgerCursorInvalid`
+
+Persisted cursor fields are incomplete or invalid.
 
 ## Class `LedgerStore`
 
@@ -36,11 +40,28 @@ Returns: `AsyncIterator[aiosqlite.Connection]`
 
 ### Method `LedgerStore.read_cursor`
 
-Read (offset, last_event_id) through `_read()`; a missing ledger_state table reads as (0, None).
+Return one coherent cursor; propagate real database and I/O failures.
 
 `read_cursor() -> tuple[int, str | None]`
 
 Returns: `tuple[int, str | None]` — Tuple of (byte_offset, last_event_id) where byte_offset is the cursor position and last_event_id is the ID of the last processed event, or None if no state exists.
+
+### Method `LedgerStore.read_cursor_in`
+
+Read the supplied transaction without owning its lifecycle.
+
+`read_cursor_in(conn: aiosqlite.Connection) -> tuple[int, str | None]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `conn` | `aiosqlite.Connection` |  | An open SQLite connection, optionally inside a write transaction. |
+
+Returns: `tuple[int, str | None]` — The persisted byte offset and last event identifier, or the empty cursor.
+
+Raises:
+
+- `LedgerCursorInvalid` — The persisted cursor is partial or has invalid values.
+- `sqlite3.Error` — The schema or storage could not be read.
 
 ### Method `LedgerStore.upsert_pages_in`
 

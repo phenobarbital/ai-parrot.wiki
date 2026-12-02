@@ -1,6 +1,6 @@
 # parrot.tools.exports_mode
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/tools/exports_mode.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/exports_mode.py)
 
 Host switch of the export tools' store-only mode (PA-11).
 

@@ -1,6 +1,6 @@
 # parrot_formdesigner.core.events
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/parrot-formdesigner/src/parrot_formdesigner/core/events.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/parrot-formdesigner/src/parrot_formdesigner/core/events.py)
 
 Form lifecycle event models for parrot-formdesigner.
 
@@ -85,6 +85,8 @@ Fields:
 | `schema_dump` | `Mapping[str, Any] \| None` | `None` | Rendered schema dict (present for open/schema_loaded). |
 | `error` | `BaseException \| None` | `None` | The exception that triggered ``onError`` (if applicable). |
 | `user_message` | `str \| None` | `None` | Mutable error message that ``onError`` handlers may replace for friendlier i18n output. |
+| `submission_id` | `str \| None` | `None` | ``onAfterSubmit`` only — id of the committed submission, so a handler can say which stored row an event is about (FEAT-920). |
+| `llm_validation` | `Mapping[str, Any] \| None` | `None` | ``onAfterSubmit`` only — the answer-plausibility verdict exactly as persisted in ``FormSubmission.context["llm_validation"]``: the ``PlausibilityReport`` JSON dump (audit fields included) plus ``acknowledged`` when a ``review`` refusal was reconfirmed. A configured check that did not run (``on_error="skip"`` failure, or the ``annotate`` rate-limit skip) arrives with ``status="skipped"`` and its ``reason``; ``None`` means no check was configured or requested (FEAT-920). |
 | `extra` | `dict[str, Any]` |  | Free-form bag for correlation IDs, tracing data, etc. |
 
 ## Attribute `FormEventName`

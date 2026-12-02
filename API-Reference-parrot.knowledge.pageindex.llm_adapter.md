@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.llm_adapter
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/pageindex/llm_adapter.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/pageindex/llm_adapter.py)
 
 LLM adapter for PageIndex — wraps any AbstractClient for LLM-agnostic calls.
 
@@ -18,7 +18,7 @@ fallback JSON extraction for providers without native support.
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `client` | `AbstractClient` |  |  |
-| `model` | `Optional[str]` | `'gemini-3.1-flash-lite-preview'` |  |
+| `model` | `Optional[str]` | `None` |  |
 | `max_retries` | `int` | `3` |  |
 | `retry_delay` | `float` | `1.0` |  |
 

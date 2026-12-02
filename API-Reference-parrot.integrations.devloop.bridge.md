@@ -1,6 +1,6 @@
 # parrot.integrations.devloop.bridge
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/devloop/bridge.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/devloop/bridge.py)
 
 Command channel to a headless child (spec §3 Module 6; S4 token in both modes).
 
@@ -11,6 +11,14 @@ Re-exported from [`parrot.integrations.devloop.models.BridgeResult`](API-Referen
 ## Alias `CancelRunRequest`
 
 Re-exported from [`parrot.flows.dev_loop.commands.CancelRunRequest`](API-Reference-parrot.flows.dev_loop.commands).
+
+## Alias `GateError`
+
+Re-exported from [`parrot.bots.flows.core.gates.GateError`](API-Reference-parrot.bots.flows.core.gates).
+
+## Alias `GateErrorCode`
+
+Re-exported from [`parrot.bots.flows.core.gates.GateErrorCode`](API-Reference-parrot.bots.flows.core.gates).
 
 ## Class `LoopbackRestChannel`
 
@@ -99,3 +107,19 @@ Returns: `BridgeResult`
 `probe() -> bool`
 
 Returns: `bool`
+
+## Function `gate_error_result`
+
+Map a typed ``GateError`` to the user-facing ``BridgeResult`` vocabulary.
+
+``NOT_FOUND`` becomes ``404/not_found`` and ``NOT_PENDING`` becomes
+``409/already_resolved`` (the reasons the Slack layer already renders);
+any other code is reported as a 400 carrying the code value.
+
+`gate_error_result(exc: GateError) -> BridgeResult`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `exc` | `GateError` |  | The gate failure raised while resolving a gate. |
+
+Returns: `BridgeResult` — A non-ok ``BridgeResult``.

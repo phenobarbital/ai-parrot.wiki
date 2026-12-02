@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.worktree_status
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/sdd/scripts/worktree_status.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/sdd/scripts/worktree_status.py)
 
 Discover SDD worktrees and report their task state and health.
 
@@ -36,13 +36,13 @@ Fields:
 
 One task after merging the dev-branch index with a worktree index.
 
-Fields:
+Attributes:
 
-| Field | Type | Default | Description |
-| --- | --- | --- | --- |
-| `id` | `str` |  |  |
-| `status` | `Literal['pending', 'in-progress', 'done', 'done-with-issues']` |  |  |
-| `source` | `Literal['dev', 'worktree']` | `'dev'` |  |
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `source` | `Literal['dev', 'worktree']` |  |
+
+## Attribute `TaskStatus`
 
 ## Class `WorktreeHealth`
 
@@ -81,13 +81,11 @@ Fields:
 
 Per-task status as seen from a worktree's index.
 
-Fields:
+Attributes:
 
-| Field | Type | Default | Description |
-| --- | --- | --- | --- |
-| `id` | `str` |  |  |
-| `status` | `Literal['pending', 'in-progress', 'done', 'done-with-issues']` |  |  |
-| `completed_at` | `str \| None` | `None` |  |
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `completed_at` | `str \| None` |  |
 
 ## Function `discover_worktree_reports`
 

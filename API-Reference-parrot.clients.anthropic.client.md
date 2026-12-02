@@ -1,6 +1,6 @@
 # parrot.clients.anthropic.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-client-anthropic/src/parrot/clients/anthropic/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-client-anthropic/src/parrot/clients/anthropic/client.py)
 
 ## Alias `AIMessage`
 
@@ -60,6 +60,7 @@ Client for interacting with the Anthropic API using the official SDK.
 | `workspace_id` | `Optional[str]` | `None` | Claude-on-AWS workspace ID (``aws`` backend only; **mandatory** for that backend — the SDK raises at construction without it).  Env/conf constant: ``ANTHROPIC_AWS_WORKSPACE_ID``. |
 | `aws_profile` | `Optional[str]` | `None` | Optional AWS named profile.  Passed through to the SDK as-is; ``None`` → omitted. |
 | `region_prefix` | `Optional[str]` | `None` | Cross-region inference-profile prefix for the ``bedrock`` backend (e.g. ``"us"``, ``"eu"``, ``"apac"``). When provided, model IDs are translated to ``"<prefix>.anthropic.<id>-vN:0"`` form.  ``None`` → no prefix. |
+| `refusal_fallbacks` | `Union[None, Literal['default'], Sequence[Union[str, ClaudeModel]]]` | `None` | Opt-in direct-provider fallback mode. ``"default"`` delegates fallback selection to Anthropic; a sequence specifies fallback model IDs. Unsupported backends ignore this option. |
 | `**kwargs` |  | `{}` | Forwarded to :class:`~parrot.clients.base.AbstractClient`. |
 
 Attributes:
@@ -72,6 +73,8 @@ Attributes:
 | `provider_keys` | `tuple[str, ...]` |  |
 | `models` | `type[Enum]` |  |
 | `use_session` | `bool` |  |
+| `REFUSAL_FALLBACK_BETA` | `str` |  |
+| `REFUSAL_FALLBACK_MODEL_PREFIXES` | `tuple` |  |
 | `backend` | `AnthropicBackend` |  |
 | `SAMPLING_PARAMS` | `tuple` |  |
 
@@ -184,16 +187,16 @@ Returns: `AsyncIterator[Union[str, AIMessage]]`
 
 ### Method `AnthropicClient.batch_ask`
 
-Process multiple requests in batch.
+Process multiple requests through the Message Batches API.
 
 `batch_ask(requests: List[BatchRequest], context_1m: bool = False) -> List[AIMessage]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `requests` | `List[BatchRequest]` |  |  |
-| `context_1m` | `bool` | `False` |  |
+| `requests` | `List[BatchRequest]` |  | Batch requests, each with a ``custom_id`` and Messages params. |
+| `context_1m` | `bool` | `False` | Create the batch with the 1M-context beta flag. |
 
-Returns: `List[AIMessage]`
+Returns: `List[AIMessage]` — One item per result line, in the order the API returns them (not necessarily request order). A succeeded request becomes an ``AIMessage`` whose ``metadata["custom_id"]`` names its request; an errored, canceled or expired request is returned as the dumped ``MessageBatchIndividualResponse`` dict.
 
 ### Method `AnthropicClient.ask_to_image`
 
@@ -359,6 +362,10 @@ Raises:
 
 Re-exported from [`parrot.conf.BEDROCK_AWS_REGION`](API-Reference-parrot.conf).
 
+## Attribute `BETA_PAYLOAD_KEYS`
+
+Type: `tuple`
+
 ## Alias `BatchRequest`
 
 Re-exported from [`parrot.clients.base.BatchRequest`](API-Reference-parrot.clients.base).
@@ -408,6 +415,14 @@ Re-exported from [`parrot.core.events.lifecycle.events.PromptCacheAppliedEvent`]
 ## Alias `PromptCacheSkippedEvent`
 
 Re-exported from [`parrot.core.events.lifecycle.events.PromptCacheSkippedEvent`](API-Reference-parrot.core.events.lifecycle.events).
+
+## Attribute `REFUSAL_STOP_REASON`
+
+Type: `str`
+
+## Alias `ResponseRefusedError`
+
+Re-exported from [`parrot.exceptions.ResponseRefusedError`](API-Reference-parrot.exceptions).
 
 ## Alias `SentimentAnalysis`
 

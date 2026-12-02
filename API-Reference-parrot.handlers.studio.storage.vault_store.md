@@ -1,6 +1,6 @@
 # parrot.handlers.studio.storage.vault_store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/handlers/studio/storage/vault_store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/studio/storage/vault_store.py)
 
 Vault credentials in Postgres (spec §2.10, M12). Same AAD as DocumentDB, so ciphertexts copy verbatim.
 
@@ -47,6 +47,31 @@ Hard-delete; absent is not an error.
 | --- | --- | --- | --- |
 | `user_id` | `Any` |  |  |
 | `vault_name` | `str` |  |  |
+
+### Method `PgVaultCredentialStore.list_credentials`
+
+Return decryptable credentials for one user, skipping invalid rows.
+
+`list_credentials(user_id: Any) -> dict[str, dict[str, Any]]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `user_id` | `Any` |  |  |
+
+Returns: `dict[str, dict[str, Any]]`
+
+### Method `PgVaultCredentialStore.exists`
+
+Return whether a credential exists without decrypting it.
+
+`exists(user_id: Any, vault_name: str) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `user_id` | `Any` |  |  |
+| `vault_name` | `str` |  |  |
+
+Returns: `bool`
 
 ## Alias `credential_context`
 

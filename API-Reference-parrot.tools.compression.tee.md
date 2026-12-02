@@ -1,6 +1,6 @@
 # parrot.tools.compression.tee
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/tools/compression/tee.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/compression/tee.py)
 
 Compression tee — the working-memory escape hatch (spec Sec 3 Module 3, G3).
 

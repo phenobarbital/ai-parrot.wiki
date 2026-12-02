@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.linked.manifest
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/outputs/a2ui/linked/manifest.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/outputs/a2ui/linked/manifest.py)
 
 Signed manifest of catalogued ``transform.ref`` modules (FEAT-598 M9, S6, AC9).
 

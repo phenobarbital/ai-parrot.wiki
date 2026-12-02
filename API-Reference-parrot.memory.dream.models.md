@@ -1,6 +1,6 @@
 # parrot.memory.dream.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/memory/dream/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/dream/models.py)
 
 Dream-cycle data models and JSON sidecar state persistence.
 
@@ -29,6 +29,7 @@ Fields:
 | `body` | `str` |  | Full distilled text body. |
 | `category` | `str` | `'lesson'` | One of ``lesson \| decision \| concept \| note``. |
 | `confidence` | `float` | `0.5` | Model confidence in [0, 1]. |
+| `personal_data` | `bool` | `False` | Whether the model could not avoid personal data. |
 
 ## Class `DreamConfig`
 
@@ -45,6 +46,10 @@ Fields:
 | `distill_model` | `str` | `'gemini-3.1-flash-lite'` | Default LLM model used for the distill step. |
 | `startup_jitter_seconds` | `int` | `60` | Maximum random jitter applied before a catch-up cycle at scheduler startup. |
 | `failure_backoff_divisor` | `int` | `4` | Divisor applied to ``interval_hours`` when rescheduling after a store failure (backoff = interval / divisor). |
+| `excluded_categories` | `list[str]` |  | Episode categories that are never consolidated. |
+| `include_unverified_turns` | `bool` | `False` | Whether ``query_resolution`` / ``partial`` conversation turns retain the FEAT-390 eligibility behaviour. |
+| `lease_retry_seconds` | `int` | `300` | Standby retry interval for the scheduler lease. |
+| `heuristic_distill` | `bool` | `True` | Whether a runner without an LLM client copies lessons into pages with the deterministic heuristic. When False, such a runner consolidates nothing: only the LLM distill checks a group for personal data. |
 
 ## Class `DreamCycleReport`
 
@@ -64,6 +69,8 @@ Fields:
 | `pages_promoted` | `list[str]` |  | Page ids promoted to the org wiki this cycle. |
 | `aborted` | `bool` | `False` | True if the cycle was aborted before completion. |
 | `abort_reason` | `str \| None` | `None` | Human-readable reason for the abort, if any. |
+| `tenant_id` | `str \| None` | `None` | Tenant scope the cycle ran for. |
+| `groups_rejected_privacy` | `int` | `0` | Groups not archived because they reported personal data. |
 
 ## Class `DreamState`
 
@@ -83,6 +90,10 @@ Fields:
 | `episodes_consolidated` | `int` | `0` | Total number of episodes marked consolidated. |
 | `reinforcement_counts` | `dict[str, int]` |  | Maps page_id to the number of distinct cycles that reinforced it (used for org-promotion eligibility). |
 | `promoted_pages` | `list[str]` |  | Page ids already copied into the org wiki. |
+
+## Attribute `brain_admin_grant`
+
+Type: `ContextVar[bool]`
 
 ## Function `load_state`
 

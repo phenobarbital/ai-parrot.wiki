@@ -1,6 +1,6 @@
 # parrot.knowledge.lint.rule
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/lint/rule.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/lint/rule.py)
 
 LintRule protocol and fingerprint helper (FEAT-625).
 

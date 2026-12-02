@@ -1,6 +1,6 @@
 # parrot.handlers.credentials_utils
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/handlers/credentials_utils.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/handlers/credentials_utils.py)
 
 Backward-compatible redirect — credentials_utils relocated to parrot.security in FEAT-203.
 

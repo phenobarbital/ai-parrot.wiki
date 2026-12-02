@@ -1,6 +1,6 @@
 # parrot.memory.skills.mixin
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/memory/skills/mixin.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/skills/mixin.py)
 
 Deprecated: use parrot.skills.mixin instead.
 
@@ -17,6 +17,10 @@ Re-exported from [`parrot.skills.mixin.Dict`](API-Reference-parrot.skills.mixin)
 ## Alias `GLOBAL_SKILLS_LAYER`
 
 Re-exported from [`parrot.skills.mixin.GLOBAL_SKILLS_LAYER`](API-Reference-parrot.skills.mixin).
+
+## Alias `Iterable`
+
+Re-exported from [`parrot.skills.mixin.Iterable`](API-Reference-parrot.skills.mixin).
 
 ## Alias `List`
 
@@ -42,6 +46,14 @@ Re-exported from [`parrot.skills.mixin.SkillCategory`](API-Reference-parrot.skil
 
 Re-exported from [`parrot.skills.mixin.SkillDefinition`](API-Reference-parrot.skills.mixin).
 
+## Alias `SkillLoadReject`
+
+Re-exported from [`parrot.skills.mixin.SkillLoadReject`](API-Reference-parrot.skills.mixin).
+
+## Alias `SkillLoadReport`
+
+Re-exported from [`parrot.skills.mixin.SkillLoadReport`](API-Reference-parrot.skills.mixin).
+
 ## Alias `SkillRegistry`
 
 Re-exported from [`parrot.skills.mixin.SkillRegistry`](API-Reference-parrot.skills.mixin).
@@ -53,6 +65,22 @@ Re-exported from [`parrot.skills.mixin.SkillRegistryHooks`](API-Reference-parrot
 ## Alias `SkillRegistryMixin`
 
 Re-exported from [`parrot.skills.mixin.SkillRegistryMixin`](API-Reference-parrot.skills.mixin).
+
+## Alias `SkillRouter`
+
+Re-exported from [`parrot.skills.mixin.SkillRouter`](API-Reference-parrot.skills.mixin).
+
+## Alias `SkillRoutingIndex`
+
+Re-exported from [`parrot.skills.mixin.SkillRoutingIndex`](API-Reference-parrot.skills.mixin).
+
+## Alias `SkillTurn`
+
+Re-exported from [`parrot.skills.mixin.SkillTurn`](API-Reference-parrot.skills.mixin).
+
+## Alias `SkillTurnResolver`
+
+Re-exported from [`parrot.skills.mixin.SkillTurnResolver`](API-Reference-parrot.skills.mixin).
 
 ## Alias `SkillView`
 
@@ -73,6 +101,10 @@ Re-exported from [`parrot.skills.mixin.TenantTreeReport`](API-Reference-parrot.s
 ## Alias `Token`
 
 Re-exported from [`parrot.skills.mixin.Token`](API-Reference-parrot.skills.mixin).
+
+## Alias `Union`
+
+Re-exported from [`parrot.skills.mixin.Union`](API-Reference-parrot.skills.mixin).
 
 ## Alias `annotations`
 
@@ -113,6 +145,14 @@ Re-exported from [`parrot.skills.mixin.logging`](API-Reference-parrot.skills.mix
 ## Alias `reset_skill_tenant`
 
 Re-exported from [`parrot.skills.mixin.reset_skill_tenant`](API-Reference-parrot.skills.mixin).
+
+## Alias `resolve_skill_max_tokens`
+
+Re-exported from [`parrot.skills.mixin.resolve_skill_max_tokens`](API-Reference-parrot.skills.mixin).
+
+## Alias `select_request_tenant`
+
+Re-exported from [`parrot.skills.mixin.select_request_tenant`](API-Reference-parrot.skills.mixin).
 
 ## Alias `set_active_skill`
 

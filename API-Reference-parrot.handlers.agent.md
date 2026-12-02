@@ -1,6 +1,6 @@
 # parrot.handlers.agent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/handlers/agent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/agent.py)
 
 AgentTalk - HTTP Handler for Agent Conversations
 =================================================
@@ -170,13 +170,13 @@ Re-exported from [`parrot.manager.BotManager`](API-Reference-parrot.manager).
 
 Re-exported from [`parrot.auth.credentials.CredentialRequired`](API-Reference-parrot.auth.credentials).
 
-## Alias `DocumentDb`
-
-Re-exported from [`parrot.interfaces.documentdb.DocumentDb`](API-Reference-parrot.interfaces.documentdb).
-
 ## Alias `HumanInteractionInterrupt`
 
 Re-exported from [`parrot.core.exceptions.HumanInteractionInterrupt`](API-Reference-parrot.core.exceptions).
+
+## Alias `HydrationUnavailableError`
+
+Re-exported from [`parrot.memory.hydration.HydrationUnavailableError`](API-Reference-parrot.memory.hydration).
 
 ## Alias `MCPServerConfig`
 
@@ -214,9 +214,13 @@ Fields:
 | `deadline` | `Optional[str]` | `None` | ISO-8601 absolute expiry derived from the interaction TTL. |
 | `source_agent` | `Optional[str]` | `None` | Name of the agent that raised the interrupt. |
 
-## Alias `RedisConversation`
+## Alias `SafeUploadMixin`
 
-Re-exported from [`parrot.memory.RedisConversation`](API-Reference-parrot.memory).
+Re-exported from [`parrot.handlers.uploads.SafeUploadMixin`](API-Reference-parrot.handlers.uploads).
+
+## Alias `SessionDeletedError`
+
+Re-exported from [`parrot.memory.hydration.SessionDeletedError`](API-Reference-parrot.memory.hydration).
 
 ## Alias `ToolManager`
 
@@ -237,6 +241,10 @@ Re-exported from [`parrot.bots.search.WebSearchAgent`](API-Reference-parrot.bots
 ## Alias `agent_tooling_ref`
 
 Re-exported from [`parrot.tools.spec.agent_tooling_ref`](API-Reference-parrot.tools.spec).
+
+## Alias `brain_admin_grant`
+
+Re-exported from [`parrot.memory.dream.models.brain_admin_grant`](API-Reference-parrot.memory.dream.models).
 
 ## Alias `collect_auth_requirements`
 

@@ -1,6 +1,6 @@
 # parrot.advisors.state
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-advisors/src/parrot/advisors/state.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-advisors/src/parrot/advisors/state.py)
 
 ## Class `SelectionHistory`
 

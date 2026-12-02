@@ -1,6 +1,6 @@
 # parrot.sdd.launch_cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/sdd/launch_cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/sdd/launch_cli.py)
 
 `parrot sdd launch worker|brief|fix` — the three interactive entry points of an SDD cycle (FEAT-633, C30 item 5).
 
@@ -41,7 +41,7 @@ Start an SDD cycle interactively: a sandboxed feature worker, a brief, or a ledg
 
 Prepare FEATURE and launch its sdd-worker console.
 
-`worker(ctx: click.Context, feature: str, use_tmux: bool, detach: bool, sandbox: str | None, allowed_domains: tuple[str, ...], no_upstream: bool, no_gh_token: bool, host: str, claude_args: tuple[str, ...]) -> None`
+`worker(ctx: click.Context, feature: str, use_tmux: bool, detach: bool, sandbox: str | None, allowed_domains: tuple[str, ...], no_upstream: bool, no_gh_token: bool, host: str, env_assignments: tuple[str, ...], claude_args: tuple[str, ...]) -> None`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -54,4 +54,5 @@ Prepare FEATURE and launch its sdd-worker console.
 | `no_upstream` | `bool` |  |  |
 | `no_gh_token` | `bool` |  |  |
 | `host` | `str` |  |  |
+| `env_assignments` | `tuple[str, ...]` |  |  |
 | `claude_args` | `tuple[str, ...]` |  |  |

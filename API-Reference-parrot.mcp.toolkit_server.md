@@ -1,6 +1,6 @@
 # parrot.mcp.toolkit_server
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/mcp/toolkit_server.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/mcp/toolkit_server.py)
 
 Toolkit MCP server factory for local stdio servers.
 

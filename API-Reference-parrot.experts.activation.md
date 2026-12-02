@@ -1,6 +1,6 @@
 # parrot.experts.activation
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/experts/activation.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/experts/activation.py)
 
 Attribution scope for an expert activation (FEAT-778 M3, G8).
 
@@ -12,13 +12,14 @@ Re-exported from [`parrot.experts.agent.ExpertAgent`](API-Reference-parrot.exper
 
 Bind agent identity and usage attribution to an expert; restored on exit (AC12).
 
-`activate_expert(expert: 'ExpertAgent', *, run_id: str | None, stage: str | None) -> AsyncIterator['ExpertAgent']`
+`activate_expert(expert: 'ExpertAgent', *, run_id: str | None, stage: str | None, mode: str | None = None) -> AsyncIterator['ExpertAgent']`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `expert` | `'ExpertAgent'` |  | The expert being activated. |
 | `run_id` | `str \| None` |  | Run identifier for usage attribution. |
 | `stage` | `str \| None` |  | Stage name; the seat becomes ``<stage>.<expert>`` (or just the expert name). |
+| `mode` | `str \| None` | `None` | Expert dispatch mode for trace attribution. |
 
 Returns: `AsyncIterator['ExpertAgent']`
 

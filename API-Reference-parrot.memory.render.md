@@ -1,6 +1,6 @@
 # parrot.memory.render
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/memory/render.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/render.py)
 
 Provider-neutral rendering of a :class:`ConversationHistory` (FEAT-524).
 
@@ -44,6 +44,7 @@ A single rendered conversation message, provider-neutral and text-only.
 | `content` | `str` |  |  |
 | `chatbot_id` | `Optional[str]` | `None` |  |
 | `turn_id` | `Optional[str]` | `None` |  |
+| `parts` | `Optional[Tuple[MessagePart, ...]]` | `None` |  |
 
 Fields:
 
@@ -53,6 +54,7 @@ Fields:
 | `content` | `str` |  | The message text. |
 | `chatbot_id` | `Optional[str]` | `None` | The agent that produced the turn this message came from, or ``None`` for legacy turns written before attribution existed. When a message is the result of merging several turns, this is the ``chatbot_id`` of the first of them. |
 | `turn_id` | `Optional[str]` | `None` | The originating :class:`~parrot.memory.ConversationTurn` id, under the same "first of a merged run" rule as ``chatbot_id``. |
+| `parts` | `Optional[Tuple[MessagePart, ...]]` | `None` | Structured view of ``content``. Informational in Phase 1 — clients send ``content`` only. Merged messages concatenate their parts in order. ``None`` when compaction is disabled. |
 
 ## Function `render_history`
 

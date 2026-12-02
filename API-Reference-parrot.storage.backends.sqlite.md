@@ -1,6 +1,6 @@
 # parrot.storage.backends.sqlite
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/storage/backends/sqlite.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/storage/backends/sqlite.py)
 
 SQLite conversation backend — zero-dependency local storage.
 
@@ -19,9 +19,17 @@ Limitations (see wiki/stores/storage-backends.md):
 
 FEAT-116: dynamodb-fallback-redis — Module 4 (SQLite backend).
 
+## Alias `BackfillBatch`
+
+Re-exported from [`parrot.storage.backends.base.BackfillBatch`](API-Reference-parrot.storage.backends.base).
+
 ## Alias `ConversationBackend`
 
 Re-exported from [`parrot.storage.backends.base.ConversationBackend`](API-Reference-parrot.storage.backends.base).
+
+## Alias `ConversationDeletedError`
+
+Re-exported from [`parrot.storage.errors.ConversationDeletedError`](API-Reference-parrot.storage.errors).
 
 ## Class `ConversationSQLiteBackend`
 
@@ -99,9 +107,9 @@ Returns: `List[dict]`
 
 ### Method `ConversationSQLiteBackend.put_turn`
 
-Store a conversation turn.
+Idempotent upsert by ``turn_id``, atomic with the tombstone guard.
 
-`put_turn(user_id: str, agent_id: str, session_id: str, turn_id: str, data: dict) -> None`
+`put_turn(user_id: str, agent_id: str, session_id: str, turn_id: str, data: dict) -> dict`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -110,6 +118,14 @@ Store a conversation turn.
 | `session_id` | `str` |  |  |
 | `turn_id` | `str` |  |  |
 | `data` | `dict` |  |  |
+
+Returns: `dict`
+
+Raises:
+
+- `StorageUnavailableError` — the backend is not connected.
+- `ConversationDeletedError` — the session or this turn is tombstoned.
+- `StorageWriteError` — the write failed (nothing is swallowed).
 
 ### Method `ConversationSQLiteBackend.query_turns`
 
@@ -126,6 +142,10 @@ Query conversation turns for a session.
 | `newest_first` | `bool` | `True` |  |
 
 Returns: `List[dict]`
+
+Raises:
+
+- `StorageUnavailableError` — disconnected or the read failed.
 
 ### Method `ConversationSQLiteBackend.delete_turn`
 
@@ -226,6 +246,123 @@ Delete all artifacts for a session.
 
 Returns: `int` — Number of artifacts deleted.
 
+### Method `ConversationSQLiteBackend.query_turn_window`
+
+Newest ``limit`` turns by (ts_utc, seq, turn_id), limit applied descending, returned ascending.
+
+`query_turn_window(user_id: str, agent_id: str, session_id: str, limit: int) -> List[dict]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `user_id` | `str` |  |  |
+| `agent_id` | `str` |  |  |
+| `session_id` | `str` |  |  |
+| `limit` | `int` |  |  |
+
+Returns: `List[dict]`
+
+### Method `ConversationSQLiteBackend.max_sequence`
+
+Highest stored sequence for the session, ``0`` when none (includes expired rows: durable maximum).
+
+`max_sequence(user_id: str, agent_id: str, session_id: str) -> int`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `user_id` | `str` |  |  |
+| `agent_id` | `str` |  |  |
+| `session_id` | `str` |  |  |
+
+Returns: `int`
+
+### Method `ConversationSQLiteBackend.put_tombstone`
+
+Durably record a session (``turn_id=None``) or turn deletion. Idempotent; no TTL.
+
+`put_tombstone(user_id: str, agent_id: str, session_id: str, turn_id: Optional[str] = None) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `user_id` | `str` |  |  |
+| `agent_id` | `str` |  |  |
+| `session_id` | `str` |  |  |
+| `turn_id` | `Optional[str]` | `None` |  |
+
+### Method `ConversationSQLiteBackend.deleted_turn_ids`
+
+Every turn-scoped tombstone of the session in one query.
+
+`deleted_turn_ids(user_id: str, agent_id: str, session_id: str) -> Set[str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `user_id` | `str` |  |  |
+| `agent_id` | `str` |  |  |
+| `session_id` | `str` |  |  |
+
+Returns: `Set[str]`
+
+### Method `ConversationSQLiteBackend.deleted_session_ids`
+
+The session-tombstoned members of ``session_ids``: one query per 500 ids (below SQLite's variable limit).
+
+`deleted_session_ids(user_id: str, agent_id: str, session_ids: Sequence[str]) -> Set[str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `user_id` | `str` |  |  |
+| `agent_id` | `str` |  |  |
+| `session_ids` | `Sequence[str]` |  |  |
+
+Returns: `Set[str]`
+
+### Method `ConversationSQLiteBackend.is_deleted`
+
+Whether the session (or session OR this turn) is tombstoned; raises when it cannot be determined.
+
+`is_deleted(user_id: str, agent_id: str, session_id: str, turn_id: Optional[str] = None) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `user_id` | `str` |  |  |
+| `agent_id` | `str` |  |  |
+| `session_id` | `str` |  |  |
+| `turn_id` | `Optional[str]` | `None` |  |
+
+Returns: `bool`
+
+### Method `ConversationSQLiteBackend.get_index_state`
+
+``'ready'`` | ``'pending'`` | ``'invalid'``.
+
+Derived: a session is ``ready`` iff it has no live turn row without ``ts_utc``;
+the ``conversation_index_state`` table only distinguishes ``invalid`` from ``pending``.
+
+`get_index_state(user_id: str, agent_id: str, session_id: str) -> str`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `user_id` | `str` |  |  |
+| `agent_id` | `str` |  |  |
+| `session_id` | `str` |  |  |
+
+Returns: `str`
+
+### Method `ConversationSQLiteBackend.backfill_batch`
+
+Index up to ``batch_size`` legacy turns after ``cursor`` (resumable, safe next to new writes).
+
+``invalid_sessions`` entries are formatted ``"<user_id>/<agent_id>/<session_id>"``.
+
+`backfill_batch(cursor: Optional[str], batch_size: int) -> BackfillBatch`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `cursor` | `Optional[str]` |  |  |
+| `batch_size` | `int` |  |  |
+
+Returns: `BackfillBatch`
+
 ### Method `ConversationSQLiteBackend.sweep_expired`
 
 Delete all rows whose ``expires_at`` is in the past.
@@ -236,3 +373,15 @@ when you want to reclaim space (e.g., on a schedule or at startup).
 `sweep_expired() -> int`
 
 Returns: `int` — Number of rows deleted across both tables.
+
+## Alias `IndexNotReadyError`
+
+Re-exported from [`parrot.storage.errors.IndexNotReadyError`](API-Reference-parrot.storage.errors).
+
+## Alias `StorageUnavailableError`
+
+Re-exported from [`parrot.storage.errors.StorageUnavailableError`](API-Reference-parrot.storage.errors).
+
+## Alias `StorageWriteError`
+
+Re-exported from [`parrot.storage.errors.StorageWriteError`](API-Reference-parrot.storage.errors).

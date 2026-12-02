@@ -1,6 +1,6 @@
 # parrot.server
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/server/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/server/__init__.py)
 
 AI-Parrot Server package metadata.
 
@@ -18,4 +18,5 @@ pages listed below rather than here.
 
 ## Submodules
 
+- [`parrot.server.migrations`](API-Reference-parrot.server.migrations)
 - [`parrot.server.ui`](API-Reference-parrot.server.ui)

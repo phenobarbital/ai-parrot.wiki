@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.retriever
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/pageindex/retriever.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/pageindex/retriever.py)
 
 PageIndex tree-search retriever for RAG.
 
@@ -21,7 +21,7 @@ relevant information.
 | `tree` | `dict \| list` |  |  |
 | `adapter` | `PageIndexLLMAdapter` |  |  |
 | `expert_knowledge` | `Optional[str]` | `None` |  |
-| `model` | `str` | `'gemini-3.1-flash-lite-preview'` |  |
+| `model` | `Optional[str]` | `None` |  |
 
 ### Method `PageIndexRetriever.search`
 
@@ -76,14 +76,14 @@ Returns: `dict`
 
 Create a retriever from a JSON file path or dict.
 
-`from_json(json_data: dict | str, adapter: PageIndexLLMAdapter, expert_knowledge: Optional[str] = None, model: str = 'gemini-3.1-flash-lite-preview') -> PageIndexRetriever`
+`from_json(json_data: dict | str, adapter: PageIndexLLMAdapter, expert_knowledge: Optional[str] = None, model: Optional[str] = None) -> PageIndexRetriever`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `json_data` | `dict \| str` |  |  |
 | `adapter` | `PageIndexLLMAdapter` |  |  |
 | `expert_knowledge` | `Optional[str]` | `None` |  |
-| `model` | `str` | `'gemini-3.1-flash-lite-preview'` |  |
+| `model` | `Optional[str]` | `None` |  |
 
 Returns: `PageIndexRetriever`
 

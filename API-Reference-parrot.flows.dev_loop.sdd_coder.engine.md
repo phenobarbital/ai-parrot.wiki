@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.engine
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/engine.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/engine.py)
 
 SddCoderEngine — stateless-by-design orchestration kernel (FEAT-549, spec §3 M4).
 
@@ -263,6 +263,10 @@ Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.ExecutionPoolView`](AP
 ## Alias `ExecutionSnapshot`
 
 Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.ExecutionSnapshot`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
+
+## Alias `ExperienceService`
+
+Re-exported from [`parrot.knowledge.wiki.experience.service.ExperienceService`](API-Reference-parrot.knowledge.wiki.experience.service).
 
 ## Attribute `GIT_TIMEOUT_S`
 

@@ -1,6 +1,6 @@
 # parrot.memory.skills.file_registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/memory/skills/file_registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/skills/file_registry.py)
 
 Deprecated: use parrot.skills.file_registry instead.
 
@@ -9,6 +9,10 @@ This module is a compatibility shim. It will be removed in a future release.
 ## Alias `Dict`
 
 Re-exported from [`parrot.skills.file_registry.Dict`](API-Reference-parrot.skills.file_registry).
+
+## Alias `Iterable`
+
+Re-exported from [`parrot.skills.file_registry.Iterable`](API-Reference-parrot.skills.file_registry).
 
 ## Alias `List`
 
@@ -30,6 +34,14 @@ Re-exported from [`parrot.skills.file_registry.SkillDefinition`](API-Reference-p
 
 Re-exported from [`parrot.skills.file_registry.SkillFileRegistry`](API-Reference-parrot.skills.file_registry).
 
+## Alias `SkillLoadReject`
+
+Re-exported from [`parrot.skills.file_registry.SkillLoadReject`](API-Reference-parrot.skills.file_registry).
+
+## Alias `SkillTokenLimitError`
+
+Re-exported from [`parrot.skills.file_registry.SkillTokenLimitError`](API-Reference-parrot.skills.file_registry).
+
 ## Alias `asyncio`
 
 Re-exported from [`parrot.skills.file_registry.asyncio`](API-Reference-parrot.skills.file_registry).
@@ -41,3 +53,7 @@ Re-exported from [`parrot.skills.file_registry.discover_skills_in_dir`](API-Refe
 ## Alias `logging`
 
 Re-exported from [`parrot.skills.file_registry.logging`](API-Reference-parrot.skills.file_registry).
+
+## Alias `resolve_skill_max_tokens`
+
+Re-exported from [`parrot.skills.file_registry.resolve_skill_max_tokens`](API-Reference-parrot.skills.file_registry).

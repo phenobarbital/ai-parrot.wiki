@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.report
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/report.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/report.py)
 
 Structured pytest result recording for the SDD cycle (FEAT-695).
 
@@ -169,6 +169,11 @@ Returns: `tuple[dict[str, TaskTestRecord], list[str]]`
 ## Function `nodeid_from_testcase`
 
 Return a canonical pytest node id or ``<file>::<name>`` for another runner.
+
+A pytest testcase whose ``file`` lies above the rootdir is never mapped. pytest writes such a path when
+it collected a file outside ``--rootdir`` -- another checkout's copy of the test (issue:14262fe241fd:
+xdist workers started from the main checkout). Normalising it would record that checkout's results
+as this tree's evidence, so it stays unmapped and the verdict fails closed.
 
 `nodeid_from_testcase(file_attr: str | None, classname: str, name: str, *, runner: str = 'pytest') -> str | None`
 

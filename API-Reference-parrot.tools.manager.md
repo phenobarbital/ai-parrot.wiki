@@ -1,6 +1,6 @@
 # parrot.tools.manager
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/tools/manager.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/manager.py)
 
 ## Alias `AbstractPermissionResolver`
 
@@ -90,6 +90,10 @@ Fields:
 | `routing_meta` | `Dict[str, Any]` | `field(default_factory=dict)` |  |
 | `required_permissions` | `Set[str]` | `field(default_factory=set)` |  |
 
+## Alias `ToolExecutionRoute`
+
+Re-exported from [`parrot.tools.abstract.ToolExecutionRoute`](API-Reference-parrot.tools.abstract).
+
 ## Class `ToolFormat`
 
 Enum for different tool format requirements by LLM providers.
@@ -144,7 +148,14 @@ This allows changing the resolver after initialization, useful for:
 
 ### Method `ToolManager.set_execution_policy`
 
-Set the execution policy and apply it to already-registered tools.
+Set the execution policy; this manager owns it from now on.
+
+Every dispatch of a tool this policy matches resolves its route from it
+(:meth:`_execution_route_for`, FEAT-933). Already-registered tools get
+the registration-time fallback route that direct ``tool.execute()``
+calls, and dispatches through managers without a matching rule, use
+(:meth:`_apply_execution_policy`). :meth:`close_executors`
+closes the policy's executors only on the manager that set it.
 
 `set_execution_policy(policy: Any) -> None`
 
@@ -156,7 +167,9 @@ Set the execution policy and apply it to already-registered tools.
 
 Close every executor the execution policy instantiated.
 
-Called from the owning bot's shutdown path. Idempotent.
+Called from the owning bot's shutdown path. Idempotent. A no-op on a
+:meth:`clone`: the policy is shared by reference and only the manager
+that set it (:meth:`set_execution_policy`) closes its executors (FEAT-933).
 
 `close_executors() -> None`
 
@@ -596,7 +609,7 @@ fictitious ``tool_started``: recording a start for a call that did
 not run would claim an execution that never happened and corrupt
 the journal's attempt counts.
 
-`execute_tool(tool_name: str, parameters: Dict[str, Any], permission_context: Optional['PermissionContext'] = None, *, return_tool_result: bool = False) -> Any`
+`execute_tool(tool_name: str, parameters: Dict[str, Any], permission_context: Optional['PermissionContext'] = None, *, return_tool_result: bool = False, request_tools: Optional[Mapping[str, Any]] = None) -> Any`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -604,6 +617,7 @@ the journal's attempt counts.
 | `parameters` | `Dict[str, Any]` |  | Tool parameters/arguments. |
 | `permission_context` | `Optional['PermissionContext']` | `None` | Optional permission context (see :meth:`_execute_tool_impl`). |
 | `return_tool_result` | `bool` | `False` | Opt-in full-result mode (FEAT-536). |
+| `request_tools` | `Optional[Mapping[str, Any]]` | `None` | Optional request-local tools, which take precedence over persistent registrations without modifying the manager registry. |
 
 Returns: `Any` — Exactly what :meth:`_execute_tool_impl` returns.
 
@@ -741,6 +755,16 @@ Not cloned (each user gets a fresh, independent copy):
       registered — a shared tee would let one session's teed
       payloads evict another's.
 
+Carried by reference (the owning bot's guardrail configuration —
+a clone must never be a way around it):
+    - ``_tool_call_pipeline`` (PA-10, TOOL_CALL guardrails)
+    - ``enable_redaction`` and ``_tool_output_pipeline`` (FEAT-932,
+      TOOL_OUTPUT guards; applied per dispatch, never stamped onto
+      the shared tool instances)
+    - ``_execution_policy`` (FEAT-933, executor routing; resolved per
+      dispatch, not owned by the clone, so its ``close_executors()``
+      leaves the bot's executors open)
+
 `clone(*, include_search_tool: bool = False) -> 'ToolManager'`
 
 | Parameter | Type | Default | Description |
@@ -838,6 +862,10 @@ namespacing via ``AbstractToolkit.tool_prefix``. Legacy (unprefixed)
 tools fall back to the previous warn-and-skip behaviour to avoid
 breaking untouched toolkits during the migration.
 
+## Alias `ToolOutputGuards`
+
+Re-exported from [`parrot.tools.abstract.ToolOutputGuards`](API-Reference-parrot.tools.abstract).
+
 ## Alias `ToolResult`
 
 Re-exported from [`parrot.tools.abstract.ToolResult`](API-Reference-parrot.tools.abstract).
@@ -858,6 +886,10 @@ Clean and adapt tool schema for specific LLM provider requirements.
 | `provider` | `ToolFormat` |  | Target LLM provider format |
 
 Returns: `Dict[str, Any]` — Cleaned schema compatible with the provider
+
+## Alias `capture_tool_attempt`
+
+Re-exported from [`parrot.memory.agent_memory.attribution.capture_tool_attempt`](API-Reference-parrot.memory.agent_memory.attribution).
 
 ## Alias `current_turn_tracker`
 
@@ -883,3 +915,11 @@ Returns: `Optional['AbstractToolkit']` — The owning ``AbstractToolkit`` instan
 ## Alias `record_auth_requirement`
 
 Re-exported from [`parrot.auth.pending.record_auth_requirement`](API-Reference-parrot.auth.pending).
+
+## Alias `tool_execution_route_scope`
+
+Re-exported from [`parrot.tools.abstract.tool_execution_route_scope`](API-Reference-parrot.tools.abstract).
+
+## Alias `tool_output_guards_scope`
+
+Re-exported from [`parrot.tools.abstract.tool_output_guards_scope`](API-Reference-parrot.tools.abstract).

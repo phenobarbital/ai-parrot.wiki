@@ -1,6 +1,6 @@
 # parrot.clients.google.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-client-google/src/parrot/clients/google/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-client-google/src/parrot/clients/google/models.py)
 
 Google provider model catalogue (FEAT-523 folder convention).
 
@@ -16,5 +16,5 @@ Enum for Google AI models.
 
 Enum for Vertex AI models.
 
-Note: Gemini 3.x models require location='global' on Vertex AI.
+Note: Gemini 3.x/4.x models require location='global' on Vertex AI.
 Preview models additionally require api_version='v1beta1'.

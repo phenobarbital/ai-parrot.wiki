@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.inbox.processor
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/inbox/processor.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/inbox/processor.py)
 
 Crash-safe autonomous inbox processing with one asynchronous lock owner.
 

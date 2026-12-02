@@ -1,6 +1,6 @@
 # parrot.cli.devloop.intake
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/cli/devloop/intake.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/cli/devloop/intake.py)
 
 Free-text feature intake for ``parrot devloop`` (FEAT-388, Module 2).
 

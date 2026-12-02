@@ -1,6 +1,6 @@
 # parrot_tools.prophetforecast
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/prophetforecast.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/prophetforecast.py)
 
 ProphetForecastTool for time series forecasting using Facebook Prophet.
 
@@ -43,9 +43,10 @@ Generate time series forecasts with Facebook Prophet and return plots.
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `dataframes` | `Optional[Dict[str, pd.DataFrame]]` | `None` |  |
-| `alias_map` | `Optional[Dict[str, str]]` | `None` |  |
-| `**kwargs` | `Any` | `{}` |  |
+| `dataframes` | `Optional[Dict[str, pd.DataFrame]]` | `None` | DataFrames the tool can forecast, by name. |
+| `alias_map` | `Optional[Dict[str, str]]` | `None` | Name → alias map (``df1``, ``df2``, …) accepted in place of names. |
+| `context_provider` | `Optional[Callable[[], Tuple[Dict[str, pd.DataFrame], Dict[str, str]]]]` | `None` | Optional callable returning ``(dataframes, alias_map)`` for the current call. When set it wins over the stored ``dataframes``/``alias_map``; an agent shared by concurrent requests passes one so each forecast sees its own request's frames. |
+| `**kwargs` | `Any` | `{}` | Forwarded to :class:`AbstractTool`. |
 
 Attributes:
 
@@ -53,6 +54,7 @@ Attributes:
 | --- | --- | --- |
 | `dataframes` | `Dict[str, pd.DataFrame]` |  |
 | `alias_map` | `Dict[str, str]` |  |
+| `context_provider` | `Optional[Callable[[], Tuple[Dict[str, pd.DataFrame], Dict[str, str]]]]` |  |
 
 ### Method `ProphetForecastTool.update_context`
 

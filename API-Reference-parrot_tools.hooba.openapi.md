@@ -1,6 +1,6 @@
 # parrot_tools.hooba.openapi
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/hooba/openapi.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/hooba/openapi.py)
 
 Generated Hooba API tools: cookie-authenticated, account-scoped, drafts only (FEAT-602 M4).
 

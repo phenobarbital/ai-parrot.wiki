@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.mcp_persistence
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/telegram/mcp_persistence.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/mcp_persistence.py)
 
 Telegram MCP Persistence Service — DocumentDB CRUD for /add_mcp configs.
 
@@ -11,11 +11,10 @@ Stores the *non-secret* subset of each ``/add_mcp`` JSON payload in the
 ``vault_credential_name`` field in each document points to the relevant Vault
 entry.
 
-Persistence is opt-in: it runs only when ``USE_DOCUMENTDB`` (``parrot.conf``,
-default ``False``) is enabled. When disabled, every operation is a no-op —
-``save`` stores nothing, ``list`` returns ``[]``, ``read_one`` returns ``None``
-and ``remove`` reports not-found — so a deployment without DocumentDB never
-blocks a Telegram login on a connection attempt.
+Persistence uses Redis by default. When ``TELEGRAM_MCP_STORE=documentdb``, the
+existing ``USE_DOCUMENTDB`` opt-in still applies; if it is disabled, every
+operation is a no-op so a deployment without DocumentDB never blocks a
+Telegram login on a connection attempt.
 
 This module is Telegram-scoped and intentionally separate from
 :mod:`parrot.handlers.mcp_persistence` which handles catalog-activated MCP
@@ -43,7 +42,8 @@ be re-activated in the future without data loss.
 Mirrors the pattern of :class:`~parrot.handlers.mcp_persistence.MCPPersistenceService`
 but is dedicated to the Telegram ``/add_mcp`` free-form flow.
 
-Every method is a no-op when :func:`documentdb_enabled` is ``False``.
+Every method dispatches to Redis when configured; the DocumentDB path is
+a no-op when ``USE_DOCUMENTDB`` is false.
 
 Attributes:
 
@@ -148,17 +148,22 @@ Fields:
 
 ## Function `documentdb_enabled`
 
-Return whether Telegram MCP persistence may use DocumentDB.
-
-Read at call time (not import time) so the ``USE_DOCUMENTDB`` setting can
-be toggled in tests.
+Deprecated alias of :func:`persistence_enabled` (kept for importers).
 
 `documentdb_enabled() -> bool`
 
-Returns: `bool` — ``True`` when ``parrot.conf.USE_DOCUMENTDB`` is enabled.
+Returns: `bool`
 
 ## Attribute `logger`
 
 ## Alias `parrot_conf`
 
 Re-exported from [`parrot.conf`](API-Reference-parrot).
+
+## Function `persistence_enabled`
+
+Return whether the configured Telegram MCP persistence backend is enabled.
+
+`persistence_enabled() -> bool`
+
+Returns: `bool`

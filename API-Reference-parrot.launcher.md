@@ -1,6 +1,6 @@
 # parrot.launcher
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/launcher.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/launcher.py)
 
 Stdlib-only launch-time venv resolution for parrot console scripts (FEAT-633 M1).
 
@@ -8,6 +8,8 @@ HARD RULE: import nothing but the standard library here — this module fronts e
 ``wikitoolkit claude-hook`` call. Enforced by tests/launcher/test_launcher_stdlib_only.py (TASK-4072).
 
 ## Attribute `DANGEROUS_HOOK_ARGV`
+
+## Attribute `EXPERIENCE_HOOK_ARGV`
 
 ## Class `InstallRoot`
 

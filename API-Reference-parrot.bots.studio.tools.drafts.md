@@ -1,6 +1,6 @@
 # parrot.bots.studio.tools.drafts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/bots/studio/tools/drafts.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/studio/tools/drafts.py)
 
 Draft pipeline tools (TASK-2513) and the declarative bundle tool (database mode).
 

@@ -1,6 +1,6 @@
 # parrot.memory.skills
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/memory/skills/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/skills/__init__.py)
 
 AI-Parrot SkillRegistry Module — Deprecated re-export shim.
 

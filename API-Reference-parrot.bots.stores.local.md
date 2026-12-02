@@ -1,6 +1,6 @@
 # parrot.bots.stores.local
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/bots/stores/local.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/stores/local.py)
 
 LocalKBMixin: Mixin to add local markdown KB support to agents.
 

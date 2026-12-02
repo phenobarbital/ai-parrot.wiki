@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.workday.models.clock_event
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/models/clock_event.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/models/clock_event.py)
 
 Clock-event Pydantic models for Workday Time Tracking write operations.
 
@@ -35,8 +35,6 @@ Fields:
 | `override_rate` | `float \| None` | `None` |  |
 | `latitude` | `float \| None` | `None` |  |
 | `longitude` | `float \| None` | `None` |  |
-
-### Class `ClockEvent.Config`
 
 ## Class `ClockEventResult`
 
@@ -74,5 +72,3 @@ Fields:
 | `reported_quantity` | `float \| None` | `None` |  |
 | `comment` | `str \| None` | `None` |  |
 | `override_rate` | `float \| None` | `None` |  |
-
-### Class `ReportedTimeBlock.Config`

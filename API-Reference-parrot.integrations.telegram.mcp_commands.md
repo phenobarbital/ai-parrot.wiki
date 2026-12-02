@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.mcp_commands
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/telegram/mcp_commands.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/mcp_commands.py)
 
 Telegram commands for per-user HTTP MCP server management.
 
@@ -32,9 +32,9 @@ A minimal example::
 ``name`` is used as the DocumentDB compound key and as the MCP client id,
 so callers can later remove or re-add the server by that name.
 
-Persistence is opt-in via ``USE_DOCUMENTDB`` (``parrot.conf``, default
-``False``). When disabled, ``/add_mcp`` registers the server for the current
-session only (neither DocumentDB nor the DocumentDB-backed Vault is touched),
+Persistence uses Redis by default. With ``TELEGRAM_MCP_STORE=documentdb``, it
+remains opt-in via ``USE_DOCUMENTDB``. When persistence is disabled,
+``/add_mcp`` registers the server for the current session only,
 ``/list_mcp`` reports that saved servers are unavailable, and login-time
 rehydration is skipped.
 
@@ -91,10 +91,6 @@ On failure at step 3, steps 1 and 2 are rolled back.
 
 Re-exported from [`parrot.handlers.vault_utils.delete_vault_credential`](API-Reference-parrot.handlers.vault_utils).
 
-## Alias `documentdb_enabled`
-
-Re-exported from [`parrot.integrations.telegram.mcp_persistence.documentdb_enabled`](API-Reference-parrot.integrations.telegram.mcp_persistence).
-
 ## Function `list_mcp_handler`
 
 Handle ``/list_mcp`` — show the user's saved servers (no secrets).
@@ -106,6 +102,10 @@ Handle ``/list_mcp`` — show the user's saved servers (no secrets).
 | `message` | `Message` |  |  |
 
 ## Attribute `logger`
+
+## Alias `persistence_enabled`
+
+Re-exported from [`parrot.integrations.telegram.mcp_persistence.persistence_enabled`](API-Reference-parrot.integrations.telegram.mcp_persistence).
 
 ## Function `register_mcp_commands`
 

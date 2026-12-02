@@ -1,6 +1,6 @@
 # parrot.knowledge.manuals.library
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/manuals/library.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/manuals/library.py)
 
 ManualLibrary: staged ingest of assembly manuals into cards (FEAT-601 M8).
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.concept_catalog.seed
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/ontology/concept_catalog/seed.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/ontology/concept_catalog/seed.py)
 
 Concept Catalog YAML seed utility (FEAT-159 TASK-1090).
 

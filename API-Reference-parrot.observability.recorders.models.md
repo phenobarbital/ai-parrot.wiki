@@ -1,6 +1,6 @@
 # parrot.observability.recorders.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/observability/recorders/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/observability/recorders/models.py)
 
 UsageRecord — the normalized, PII-free record shared by all usage recorders.
 

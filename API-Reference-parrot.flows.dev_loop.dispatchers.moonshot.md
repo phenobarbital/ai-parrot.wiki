@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.dispatchers.moonshot
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/moonshot.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/moonshot.py)
 
 MoonshotCodeDispatcher — local coding-agent loop bound to ``MoonshotClient`` / kimi-k3.
 

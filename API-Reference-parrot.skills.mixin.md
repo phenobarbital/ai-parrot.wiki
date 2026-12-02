@@ -1,6 +1,6 @@
 # parrot.skills.mixin
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/skills/mixin.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/skills/mixin.py)
 
 SkillRegistryMixin for AbstractBot integration.
 
@@ -37,6 +37,14 @@ Re-exported from [`parrot.skills.models.SkillDefinition`](API-Reference-parrot.s
 ## Alias `SkillFileRegistry`
 
 Re-exported from [`parrot.skills.file_registry.SkillFileRegistry`](API-Reference-parrot.skills.file_registry).
+
+## Alias `SkillLoadReject`
+
+Re-exported from [`parrot.skills.models.SkillLoadReject`](API-Reference-parrot.skills.models).
+
+## Alias `SkillLoadReport`
+
+Re-exported from [`parrot.skills.models.SkillLoadReport`](API-Reference-parrot.skills.models).
 
 ## Alias `SkillRegistry`
 
@@ -113,7 +121,11 @@ Attributes:
 | --- | --- | --- |
 | `enable_skill_registry` | `bool` |  |
 | `skill_registry_expose_tools` | `bool` |  |
+| `skill_max_tokens` | `Optional[int]` |  |
+| `skill_trigger_cacheable` | `bool` |  |
 | `skill_registry_inject_context` | `bool` |  |
+| `skill_routing_threshold` | `float` |  |
+| `skill_embedding_model` | `Optional[Any]` |  |
 | `skill_registry_auto_extract` | `bool` |  |
 | `skill_registry_max_context_skills` | `int` |  |
 | `skill_registry_max_context_tokens` | `int` |  |
@@ -142,6 +154,18 @@ View for ``tenant`` (resolved when ``None``); global view for unresolved/unknown
 | `tenant` | `Optional[str]` | `None` |  |
 
 Returns: `Optional[SkillView]`
+
+### Method `SkillRegistryMixin.skill_load_report`
+
+Return loaded skills and all rejects relevant to the selected view.
+
+`skill_load_report(tenant: Optional[str] = None) -> SkillLoadReport`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `tenant` | `Optional[str]` | `None` |  |
+
+Returns: `SkillLoadReport`
 
 ### Method `SkillRegistryMixin.reload_tenant_skills`
 
@@ -241,6 +265,22 @@ Search for relevant skills.
 
 Returns: `List[Dict[str, Any]]`
 
+## Alias `SkillRouter`
+
+Re-exported from [`parrot.skills.routing.SkillRouter`](API-Reference-parrot.skills.routing).
+
+## Alias `SkillRoutingIndex`
+
+Re-exported from [`parrot.skills.routing.SkillRoutingIndex`](API-Reference-parrot.skills.routing).
+
+## Alias `SkillTurn`
+
+Re-exported from [`parrot.skills.resolver.SkillTurn`](API-Reference-parrot.skills.resolver).
+
+## Alias `SkillTurnResolver`
+
+Re-exported from [`parrot.skills.resolver.SkillTurnResolver`](API-Reference-parrot.skills.resolver).
+
 ## Alias `SkillView`
 
 Re-exported from [`parrot.skills.tenancy.SkillView`](API-Reference-parrot.skills.tenancy).
@@ -280,6 +320,14 @@ Re-exported from [`parrot.skills.tenancy.discover_tenant_dirs`](API-Reference-pa
 ## Alias `reset_skill_tenant`
 
 Re-exported from [`parrot.skills.tenancy.reset_skill_tenant`](API-Reference-parrot.skills.tenancy).
+
+## Alias `resolve_skill_max_tokens`
+
+Re-exported from [`parrot.skills.parsers.resolve_skill_max_tokens`](API-Reference-parrot.skills.parsers).
+
+## Alias `select_request_tenant`
+
+Re-exported from [`parrot.utils.tenancy.select_request_tenant`](API-Reference-parrot.utils.tenancy).
 
 ## Alias `set_active_skill`
 

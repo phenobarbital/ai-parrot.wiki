@@ -1,6 +1,6 @@
 # parrot.tools.executors.abstract
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/tools/executors/abstract.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/executors/abstract.py)
 
 Abstract executor interface and serializable envelope.
 

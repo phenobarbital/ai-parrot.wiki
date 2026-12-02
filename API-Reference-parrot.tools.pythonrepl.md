@@ -1,6 +1,6 @@
 # parrot.tools.pythonrepl
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/tools/pythonrepl.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/pythonrepl.py)
 
 PythonREPLTool migrated to use AbstractTool framework.
 
@@ -43,7 +43,7 @@ in ``BLOCKED_IMPORTS``.
 | `sanitize_input_enabled` | `bool` | `True` | Whether to sanitize input |
 | `debug` | `bool` | `False` |  |
 | `policy` |  | `None` | ``PythonExecutionPolicy`` for the allowlist-first AST gate. Defaults to ``general_profile()``. |
-| `executor_max_workers` | `int` | `4` | Size of the dedicated thread pool used to run generated code (FEAT-380 Module 1 / AC1). A runaway loop then only exhausts this REPL-scoped pool instead of the framework's shared default executor. Kept for the palliative that shipped in Module 1; no longer on the code-execution path itself (Module 5 moves that to the worker process) but preserved so any caller still relying on the attribute keeps working. |
+| `executor_max_workers` | `Optional[int]` | `None` | Size of the dedicated thread pool used to run (``None`` auto-sizes it to the ``WorkerPool`` capacity: ``_effective_ceiling(cfg) + cfg.prewarm_pool_size`` with ``cfg = worker_config or WorkerConfig()``; an explicit int is used as-is) generated code (FEAT-380 Module 1 / AC1). A runaway loop then only exhausts this REPL-scoped pool instead of the framework's shared default executor. Kept for the palliative that shipped in Module 1; no longer on the code-execution path itself (Module 5 moves that to the worker process) but preserved so any caller still relying on the attribute keeps working. |
 | `worker_config` |  | `None` | ``repl_worker.protocol.WorkerConfig`` — resource limits / lifecycle tuning for this instance's persistent worker process (FEAT-380 Module 5). Defaults to ``WorkerConfig()`` (lazily, on first use). |
 | `execution_mode` | `Optional[str]` | `None` | ``"worker"`` (default — persistent sandboxed worker process) or ``"inprocess"`` (escape hatch: generated code runs inside the host process on ``_repl_executor``, the pre-FEAT-380 behaviour, with NO process isolation, rlimits or SIGKILL deadline). ``None`` reads the ``PYTHON_REPL_EXECUTION_MODE`` environment variable (fallback ``"worker"``). See ``repl_worker/inprocess.py``. |
 | `**kwargs` |  | `{}` | Additional arguments for AbstractTool |

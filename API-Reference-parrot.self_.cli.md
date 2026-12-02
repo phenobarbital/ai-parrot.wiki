@@ -1,6 +1,6 @@
 # parrot.self_.cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/self_/cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/self_/cli.py)
 
 `parrot self` — manage the parrot-managed runtime (~/.parrot) (FEAT-633, spec §3 M3).
 
@@ -40,6 +40,12 @@ Print the venv the launcher resolves, the rule that picked it, and versions.
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `init_credentials` | `bool` |  |  |
+
+## Function `migration`
+
+Manage packaged PostgreSQL schemas in this Python environment.
+
+`migration() -> None`
 
 ## Attribute `self`
 

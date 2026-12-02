@@ -1,12 +1,42 @@
 # parrot.knowledge.bookstore.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/bookstore/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/bookstore/models.py)
 
 Pydantic models for the Bookstore catalog (the "ficha hemeroteca").
 
 :class:`BookCard` is the durable catalog card persisted per book in
 ``library.db``; :class:`CardDraft` is the structured-output target the
 LLM fills during carding (:mod:`parrot.knowledge.bookstore.carding`).
+
+## Class `Anchor`
+
+One reference from a notebook node into a book (optionally into a node of it).
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `book_id` | `str` |  |  |
+| `scope` | `Literal['project', 'global']` | `'project'` |  |
+| `node_id` | `Optional[str]` | `None` |  |
+| `doc_id` | `Optional[str]` | `None` |  |
+| `revision` | `Optional[str]` | `None` |  |
+
+## Class `Annotation`
+
+A notebook node as returned next to a book section.
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `note_tree` | `str` |  |  |
+| `node_id` | `str` |  |  |
+| `title` | `str` |  |  |
+| `body` | `str` |  |  |
+| `note_kind` | `Literal['footnote', 'note', 'sector', 'sheet']` | `'note'` |  |
+| `origin` | `Literal['human', 'agent', 'draft']` | `'human'` |  |
+| `anchor_status` | `Literal['current', 'remapped', 'stale']` | `'current'` |  |
 
 ## Class `BookCard`
 
@@ -32,7 +62,7 @@ Fields:
 | `scope` | `Literal['project', 'global']` | `'project'` |  |
 | `source_path` | `str` |  |  |
 | `source_sha256` | `str` |  |  |
-| `source_format` | `Literal['pdf', 'md', 'txt', 'epub', 'mobi', 'docx']` |  |  |
+| `source_format` | `Literal['pdf', 'md', 'txt', 'epub', 'mobi', 'docx', 'tree']` |  |  |
 | `page_count` | `Optional[int]` | `None` |  |
 | `chapter_count` | `int` | `0` |  |
 | `added_at` | `str` |  |  |
@@ -42,6 +72,8 @@ Fields:
 | `period` | `Optional[str]` | `None` |  |
 | `community_id` | `Optional[str]` | `None` |  |
 | `community_label` | `Optional[str]` | `None` |  |
+| `kind` | `Literal['book', 'notes']` | `'book'` |  |
+| `notes_for` | `Optional[str]` | `None` |  |
 
 ### Method `BookCard.brief`
 
@@ -88,7 +120,7 @@ Fields:
 | `dst_book_id` | `str` |  |  |
 | `rel` | `RelationKind` |  |  |
 | `weight` | `float` | `1.0` |  |
-| `origin` | `Literal['deterministic', 'llm', 'community']` |  |  |
+| `origin` | `Literal['deterministic', 'llm', 'community', 'manual']` |  |  |
 | `confidence` | `Optional[float]` | `None` |  |
 | `rationale` | `str` | `''` |  |
 | `computed_at` | `str` |  |  |
@@ -185,6 +217,19 @@ Fields:
 ## Attribute `SYMMETRIC_RELS`
 
 Type: `frozenset[str]`
+
+## Class `SectorDraft`
+
+LLM-proposed sector for the library notebook.
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `code` | `str` |  |  |
+| `title` | `str` |  |  |
+| `rationale` | `str` | `''` |  |
+| `books` | `list[Anchor]` |  |  |
 
 ## Class `TocEntry`
 

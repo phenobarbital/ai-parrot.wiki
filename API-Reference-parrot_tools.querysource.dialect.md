@@ -1,6 +1,6 @@
 # parrot_tools.querysource.dialect
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/querysource/dialect.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/querysource/dialect.py)
 
 QuerySource conditions dialect: static reference, validators and payload builder (spec §3 M3).
 

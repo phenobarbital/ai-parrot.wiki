@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/__init__.py)
 
 parrot.knowledge.wiki — LLM Wiki: Persistent Knowledge Base (FEAT-260).
 
@@ -62,10 +62,12 @@ without pulling in the agent framework behind
 - [`parrot.knowledge.wiki.entity_cli`](API-Reference-parrot.knowledge.wiki.entity_cli)
 - [`parrot.knowledge.wiki.entry`](API-Reference-parrot.knowledge.wiki.entry)
 - [`parrot.knowledge.wiki.execution`](API-Reference-parrot.knowledge.wiki.execution)
+- [`parrot.knowledge.wiki.experience`](API-Reference-parrot.knowledge.wiki.experience)
 - [`parrot.knowledge.wiki.export`](API-Reference-parrot.knowledge.wiki.export)
 - [`parrot.knowledge.wiki.federation`](API-Reference-parrot.knowledge.wiki.federation)
 - [`parrot.knowledge.wiki.file_store`](API-Reference-parrot.knowledge.wiki.file_store)
 - [`parrot.knowledge.wiki.file_suffixes`](API-Reference-parrot.knowledge.wiki.file_suffixes)
+- [`parrot.knowledge.wiki.glossary`](API-Reference-parrot.knowledge.wiki.glossary)
 - [`parrot.knowledge.wiki.google`](API-Reference-parrot.knowledge.wiki.google)
 - [`parrot.knowledge.wiki.identity`](API-Reference-parrot.knowledge.wiki.identity)
 - [`parrot.knowledge.wiki.inbox`](API-Reference-parrot.knowledge.wiki.inbox)
@@ -81,6 +83,7 @@ without pulling in the agent framework behind
 - [`parrot.knowledge.wiki.obsidian_sync`](API-Reference-parrot.knowledge.wiki.obsidian_sync)
 - [`parrot.knowledge.wiki.operations`](API-Reference-parrot.knowledge.wiki.operations)
 - [`parrot.knowledge.wiki.postgres_store`](API-Reference-parrot.knowledge.wiki.postgres_store)
+- [`parrot.knowledge.wiki.procedure`](API-Reference-parrot.knowledge.wiki.procedure)
 - [`parrot.knowledge.wiki.project`](API-Reference-parrot.knowledge.wiki.project)
 - [`parrot.knowledge.wiki.remote`](API-Reference-parrot.knowledge.wiki.remote)
 - [`parrot.knowledge.wiki.remote_cli`](API-Reference-parrot.knowledge.wiki.remote_cli)

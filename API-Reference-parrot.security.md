@@ -1,6 +1,6 @@
 # parrot.security
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/security/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/security/__init__.py)
 
 Security utilities for AI-Parrot.
 
@@ -100,6 +100,10 @@ Re-exported from [`parrot.security.vault_utils.VAULT_CRED_COLLECTION`](API-Refer
 
 Re-exported from [`parrot.security.command_sanitizer.ValidationResult`](API-Reference-parrot.security.command_sanitizer).
 
+## Alias `create_vault_credential`
+
+Re-exported from [`parrot.security.vault_utils.create_vault_credential`](API-Reference-parrot.security.vault_utils).
+
 ## Alias `data_analysis_profile`
 
 Re-exported from [`parrot.security.python_sanitizer.data_analysis_profile`](API-Reference-parrot.security.python_sanitizer).
@@ -128,6 +132,10 @@ Re-exported from [`parrot.security.python_sanitizer.general_profile`](API-Refere
 
 Re-exported from [`parrot.security.vault_utils.get_vault_keyring`](API-Reference-parrot.security.vault_utils).
 
+## Alias `list_vault_credentials`
+
+Re-exported from [`parrot.security.vault_utils.list_vault_credentials`](API-Reference-parrot.security.vault_utils).
+
 ## Alias `max_threat_level`
 
 Re-exported from [`parrot.security.prompt_injection.max_threat_level`](API-Reference-parrot.security.prompt_injection).
@@ -147,3 +155,7 @@ Re-exported from [`parrot.security.vault_utils.retrieve_vault_credential`](API-R
 ## Alias `store_vault_credential`
 
 Re-exported from [`parrot.security.vault_utils.store_vault_credential`](API-Reference-parrot.security.vault_utils).
+
+## Alias `vault_credential_exists`
+
+Re-exported from [`parrot.security.vault_utils.vault_credential_exists`](API-Reference-parrot.security.vault_utils).

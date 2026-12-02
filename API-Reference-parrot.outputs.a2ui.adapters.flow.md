@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.adapters.flow
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/outputs/a2ui/adapters/flow.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/outputs/a2ui/adapters/flow.py)
 
 Map a ``FlowDefinition``-shaped mapping to a ``GraphSpec`` (FEAT-529 Module 5).
 

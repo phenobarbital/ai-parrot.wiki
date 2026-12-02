@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog.parrot.mermaiddiagram
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/mermaiddiagram.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/mermaiddiagram.py)
 
 A2UI ``MermaidDiagram`` catalog component (FEAT-753, Module 2).
 

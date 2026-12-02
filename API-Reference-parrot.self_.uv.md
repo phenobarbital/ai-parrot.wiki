@@ -1,6 +1,6 @@
 # parrot.self_.uv
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/self_/uv.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/self_/uv.py)
 
 Bounded uv resolution for the managed runtime (brief installer-uv-shadowing).
 
@@ -60,7 +60,7 @@ Returns: `bool`
 
 ## Function `legacy_uv_files`
 
-Return legacy uv and uvx files under ``parrot_home()/bin``.
+Return legacy uv and uvx files or symlinks under ``parrot_home()/bin``.
 
 `legacy_uv_files() -> list[Path]`
 

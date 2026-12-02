@@ -1,6 +1,6 @@
 # parrot.interagent.messages
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/interagent/messages.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/interagent/messages.py)
 
 Pydantic mirrors of the Squawk message set (squawk.capnp lives in the satellite; these are transport-free).
 

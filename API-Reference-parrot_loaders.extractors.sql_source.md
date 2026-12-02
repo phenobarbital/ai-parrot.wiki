@@ -1,6 +1,6 @@
 # parrot_loaders.extractors.sql_source
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-loaders/src/parrot_loaders/extractors/sql_source.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-loaders/src/parrot_loaders/extractors/sql_source.py)
 
 SQL data source for structured record extraction.
 

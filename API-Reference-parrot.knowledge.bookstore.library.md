@@ -1,6 +1,6 @@
 # parrot.knowledge.bookstore.library
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/bookstore/library.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/bookstore/library.py)
 
 The Bookstore manager — catalogs + PageIndex trees per scope.
 
@@ -16,6 +16,14 @@ per resolved library location (project first, then global), providing:
 
 The whole library works without any LLM configured: ingestion falls
 back to deterministic carding and searches run BM25-only.
+
+## Alias `Anchor`
+
+Re-exported from [`parrot.knowledge.bookstore.models.Anchor`](API-Reference-parrot.knowledge.bookstore.models).
+
+## Alias `Annotation`
+
+Re-exported from [`parrot.knowledge.bookstore.models.Annotation`](API-Reference-parrot.knowledge.bookstore.models).
 
 ## Alias `BookCard`
 
@@ -54,7 +62,7 @@ A structural comparison only covers the derived table of contents.  It
 cannot prove that a crashed publication did not replace text with
 different content having an identical table of contents.
 
-`doctor(scope: Optional[str] = None, *, repair: bool = False, relate: bool = False, use_llm: bool = True) -> dict[str, Any]`
+`doctor(scope: Optional[str] = None, *, repair: bool = False, relate: bool = False, use_llm: bool = True, notes: bool = False) -> dict[str, Any]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -62,6 +70,7 @@ different content having an identical table of contents.
 | `repair` | `bool` | `False` |  |
 | `relate` | `bool` | `False` |  |
 | `use_llm` | `bool` | `True` |  |
+| `notes` | `bool` | `False` |  |
 
 Returns: `dict[str, Any]`
 
@@ -158,6 +167,90 @@ missing.
 | `node_id` | `str` |  |  |
 
 Returns: `dict[str, Any]`
+
+### Method `Bookstore.notebook_for`
+
+Registered or on-disk ``<book_id>_notes`` in the book's scope (lazy ``kind='notes'`` upsert).
+
+`notebook_for(book_id: str) -> Optional[BookCard]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `book_id` | `str` |  | The annotated book. |
+
+Returns: `Optional[BookCard]` — The notebook card (scope stamped), or ``None`` when no notebook tree exists.
+
+### Method `Bookstore.library_notebook`
+
+Registered or on-disk ``_library_notes`` of ``scope``.
+
+`library_notebook(scope: str) -> Optional[BookCard]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `scope` | `str` |  | Library scope (``"project"`` or ``"global"``). |
+
+Returns: `Optional[BookCard]` — The library notebook card, or ``None`` when its tree does not exist.
+
+### Method `Bookstore.ensure_notebook`
+
+Create the conventional notebook tree when missing and register it.
+
+`ensure_notebook(book_id: Optional[str], scope: str = 'project') -> BookCard`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `book_id` | `Optional[str]` |  | Book to annotate, or ``None`` for the scope's library notebook. |
+| `scope` | `str` | `'project'` | Scope of the library notebook; ignored for a book notebook, which always lives in the book's own scope. |
+
+Returns: `BookCard` — The registered ``kind='notes'`` card.
+
+### Method `Bookstore.remap_anchors`
+
+Re-point notebook anchors of ``book_id`` after a re-index; never deletes (spec S9).
+
+`remap_anchors(book_id: str, *, previous: Optional[dict[str, dict[str, Any]]] = None) -> dict[str, int]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `book_id` | `str` |  | The re-indexed book. |
+| `previous` | `Optional[dict[str, dict[str, Any]]]` | `None` | Snapshot of the pre-re-index tree nodes (``_anchor_snapshot``). Without it only anchors whose node still exists can be judged; the rest are ``stale``. |
+
+Returns: `dict[str, int]` — Counts ``{"current": n, "remapped": n, "stale": n}`` over the anchors of this book.
+
+### Method `Bookstore.annotations_for`
+
+Notes anchored to ``(book_id, node_id)``; ``[]`` when the book has no notebook.
+
+`annotations_for(book_id: str, node_id: str) -> list[Annotation]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `book_id` | `str` |  | The annotated book. |
+| `node_id` | `str` |  | Node of the book the notes point at. |
+
+Returns: `list[Annotation]` — The anchored notebook nodes, in tree order.
+
+### Method `Bookstore.find_books`
+
+Which books treat ``query`` and where: sectors of every ``_library_notes`` first, catalog FTS fallback.
+
+Each scope's library notebook is searched with the PageIndex hybrid search (BM25; the LLM
+walk only when an adapter is configured), project scope first. A hit counts only when it
+is a sector node (``metadata.sector_code``) sharing at least one query term with its code,
+title, summary or note body; its anchors are resolved through ``(scope, book_id)`` against
+the catalog (S11) — whole-book anchors name the book, node anchors point at ToC entries.
+Book bodies are never read. Without ``bm25s`` the sectors are matched by title only and
+the ``hint`` says so.
+
+`find_books(query: str, top_k: int = 5) -> dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `query` | `str` |  | Topic or keywords. |
+| `top_k` | `int` | `5` | Maximum sectors (or fallback books) returned. |
+
+Returns: `dict[str, Any]` — ``{"source": "sectors", "sectors": [{code, title, books: [{book_id, title, scope, [{node_id, title, start_page, end_page}]}]}]}`` (plus ``hint`` when degraded), or ``{"source": "catalog_fts", "books": [brief...], "hint": ...}``.
 
 ### Method `Bookstore.agentic_retrieve`
 
@@ -397,6 +490,31 @@ Raises:
 or ``.txt`` without an LLM, or EPUB without
 ``ai-parrot-loaders``.
 
+### Method `Bookstore.import_tree`
+
+Adopt an existing PageIndex tree as a book or a notebook, without re-ingesting.
+
+``source`` is a tree JSON path outside the library (copied; the original is untouched) or an uncatalogued
+tree name inside it (adopted in place). Status ``added`` | ``adopted`` | ``skipped`` (same snapshot sha).
+
+`import_tree(source: str | Path, scope: str = 'project', *, as_kind: Literal['book', 'notes'] = 'book', notes_for: Optional[str] = None, title: Optional[str] = None, force: bool = False) -> tuple[BookCard, str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `source` | `str \| Path` |  |  |
+| `scope` | `str` | `'project'` |  |
+| `as_kind` | `Literal['book', 'notes']` | `'book'` |  |
+| `notes_for` | `Optional[str]` | `None` |  |
+| `title` | `Optional[str]` | `None` |  |
+| `force` | `bool` | `False` |  |
+
+Returns: `tuple[BookCard, str]`
+
+Raises:
+
+- `BookstoreError` — ``as_kind='book'`` with != 1 document; a ``_notes`` tree without ``as_kind='notes'``;
+``notes_for`` already has a notebook and not ``force``; unresolvable body/segment references.
+
 ### Method `Bookstore.iter_folder_files`
 
 Enumerate a folder's ingestable files.
@@ -452,13 +570,18 @@ successful ``relate_books(communities=True)`` recomputes it;
 until then, ``communities()``/``get_community()`` correctly
 report nothing rather than a book that no longer exists.
 
-`remove_book(book_id: str) -> bool`
+The book's notebook (``<book_id>_notes``) is kept by default as an
+orphan (row kept, ``notes_for`` cleared); ``with_notes=True`` also
+deletes the notebook tree and its row.
+
+`remove_book(book_id: str, *, with_notes: bool = False) -> bool`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `book_id` | `str` |  |  |
+| `book_id` | `str` |  | The book to remove. |
+| `with_notes` | `bool` | `False` | Also delete the book's notebook. |
 
-Returns: `bool`
+Returns: `bool` — Whether the catalog row was removed.
 
 ### Method `Bookstore.optimize_book`
 
@@ -522,9 +645,17 @@ Re-exported from [`parrot.knowledge.bookstore.models.CardDraft`](API-Reference-p
 
 Re-exported from [`parrot.knowledge.bookstore.catalog.CatalogStore`](API-Reference-parrot.knowledge.bookstore.catalog).
 
+## Alias `JSONTreeStore`
+
+Re-exported from [`parrot.knowledge.pageindex.store.JSONTreeStore`](API-Reference-parrot.knowledge.pageindex.store).
+
+## Attribute `LIBRARY_NOTEBOOK`
+
 ## Alias `LibraryLocation`
 
 Re-exported from [`parrot.knowledge.bookstore.config.LibraryLocation`](API-Reference-parrot.knowledge.bookstore.config).
+
+## Attribute `NOTEBOOK_SUFFIX`
 
 ## Alias `NodeContentStore`
 
@@ -553,6 +684,10 @@ Re-exported from [`parrot.knowledge.bookstore.models.RelateSummary`](API-Referen
 ## Alias `RevisionMismatchError`
 
 Re-exported from [`parrot.knowledge.pageindex.segments.RevisionMismatchError`](API-Reference-parrot.knowledge.pageindex.segments).
+
+## Alias `SegmentStore`
+
+Re-exported from [`parrot.knowledge.pageindex.segment_store.SegmentStore`](API-Reference-parrot.knowledge.pageindex.segment_store).
 
 ## Alias `TreeLockTimeout`
 
@@ -649,6 +784,18 @@ Re-exported from [`parrot.knowledge.bookstore.catalog.merged_relations`](API-Ref
 
 Re-exported from [`parrot.knowledge.bookstore.catalog.merged_search`](API-Reference-parrot.knowledge.bookstore.catalog).
 
+## Function `notebook_tree_name`
+
+Tree name of a book's notebook, or of the scope's library notebook when ``book_id`` is ``None``.
+
+`notebook_tree_name(book_id: Optional[str]) -> str`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `book_id` | `Optional[str]` |  | The annotated book's id, or ``None`` for the scope-wide library notebook. |
+
+Returns: `str` — ``"<book_id>_notes"`` or ``"_library_notes"``.
+
 ## Alias `sample_sections`
 
 Re-exported from [`parrot.knowledge.bookstore.carding.sample_sections`](API-Reference-parrot.knowledge.bookstore.carding).
@@ -656,6 +803,10 @@ Re-exported from [`parrot.knowledge.bookstore.carding.sample_sections`](API-Refe
 ## Alias `slugify`
 
 Re-exported from [`parrot.knowledge.bookstore.carding.slugify`](API-Reference-parrot.knowledge.bookstore.carding).
+
+## Alias `structure_to_list`
+
+Re-exported from [`parrot.knowledge.pageindex.utils.structure_to_list`](API-Reference-parrot.knowledge.pageindex.utils).
 
 ## Alias `tree_lock`
 

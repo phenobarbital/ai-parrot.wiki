@@ -1,6 +1,6 @@
 # parrot.memory.abstract
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/memory/abstract.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/abstract.py)
 
 ## Alias `AIMessage`
 
@@ -191,6 +191,29 @@ delegates the single backend write to :meth:`_store_turn`. When
 | `chatbot_id` | `Optional[str]` | `None` | Agent attribution. |
 | `compaction` | `Optional[CompactionCommit]` | `None` | The bot's commit for this round, or ``None`` for writers that do not participate in the budget round-trip (e.g. a partial-save on error, or the ``ChatStorage`` tier). |
 
+### Method `ConversationMemory.install_history`
+
+Stage ``turns`` through the ``add_turn`` steps, then install the complete history only if none exists.
+
+Returns ``True`` when this call installed it, ``False`` when a history already existed (the caller then
+reads the existing one). Never exposes a partial history. A history whose
+``metadata['hydration']['state'] == 'pending'`` counts as absent: staged turns older than its first turn
+are prepended atomically.
+
+Custom ``ConversationMemory`` subclasses must now implement :meth:`_install_history`.
+
+`install_history(user_id: str, session_id: str, turns: Sequence[ConversationTurn], chatbot_id: Optional[str] = None, *, metadata: Optional[Dict[str, Any]] = None) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `user_id` | `str` |  |  |
+| `session_id` | `str` |  |  |
+| `turns` | `Sequence[ConversationTurn]` |  |  |
+| `chatbot_id` | `Optional[str]` | `None` |  |
+| `metadata` | `Optional[Dict[str, Any]]` | `None` |  |
+
+Returns: `bool`
+
 ### Method `ConversationMemory.report_usage`
 
 Fold one (estimate, provider) observation into the calibration state, without writing a turn.
@@ -209,6 +232,27 @@ calibration independently of a turn write.
 | `estimated_prompt_tokens` | `int` |  | The bot's own token estimate for the round. |
 | `provider_prompt_tokens` | `Optional[int]` |  | The provider-reported prompt token count for the same round, when available. |
 | `chatbot_id` | `Optional[str]` | `None` | Agent attribution. |
+
+### Method `ConversationMemory.remove_turn`
+
+Remove the turn ``turn_id`` from a stored history.
+
+This default is a plain read-modify-write over :meth:`get_history` / :meth:`update_history`. It is
+race-free for :class:`~parrot.memory.mem.InMemoryConversation`, whose ``get_history`` returns the live
+object with no suspension point in between. A backend shared by concurrent writers overrides it with
+one atomic write (``RedisConversation`` uses ``WATCH``/``MULTI``/``EXEC``), so a turn appended between
+the read and the write is never overwritten.
+
+`remove_turn(user_id: str, session_id: str, turn_id: str, chatbot_id: Optional[str] = None) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `user_id` | `str` |  | Owner of the conversation. |
+| `session_id` | `str` |  | Conversation session. |
+| `turn_id` | `str` |  | The turn to drop. |
+| `chatbot_id` | `Optional[str]` | `None` | Agent key segment. |
+
+Returns: `bool` — ``True`` when this call removed the turn; ``False`` when there is no history or it holds no such turn.
 
 ### Method `ConversationMemory.clear_history`
 
@@ -270,6 +314,7 @@ Represents a single turn in a conversation.
 | `state` | `TurnState` | `TurnState.RAW` |  |
 | `schema_version` | `int` | `1` |  |
 | `norm_version` | `Optional[str]` | `None` |  |
+| `sequence` | `Optional[int]` | `None` |  |
 
 Fields:
 
@@ -290,6 +335,7 @@ Fields:
 | `state` | `TurnState` | `TurnState.RAW` |  |
 | `schema_version` | `int` | `1` |  |
 | `norm_version` | `Optional[str]` | `None` |  |
+| `sequence` | `Optional[int]` | `None` |  |
 
 ### Method `ConversationTurn.to_dict`
 
@@ -372,3 +418,46 @@ Re-exported from [`parrot.memory.compaction.budget.apply_commit`](API-Reference-
 ## Alias `apply_usage`
 
 Re-exported from [`parrot.memory.compaction.budget.apply_usage`](API-Reference-parrot.memory.compaction.budget).
+
+## Function `is_hydration_pending`
+
+``True`` when ``metadata['hydration']['state'] == 'pending'`` (an install may still merge into it).
+
+`is_hydration_pending(metadata: Optional[Dict[str, Any]]) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `metadata` | `Optional[Dict[str, Any]]` |  |  |
+
+Returns: `bool`
+
+## Function `merge_pending_history`
+
+Prepend the hydrated turns older than ``existing``'s first turn; clear the pending marker.
+
+Pure and idempotent. Hydrated turns whose ``turn_id`` already exists, or that are not strictly older than the
+first existing turn, are dropped. Other metadata keys of ``existing`` (e.g. ``compaction``) are preserved.
+Neither input is mutated.
+
+`merge_pending_history(existing: ConversationHistory, hydrated: ConversationHistory) -> ConversationHistory`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `existing` | `ConversationHistory` |  |  |
+| `hydrated` | `ConversationHistory` |  |  |
+
+Returns: `ConversationHistory`
+
+## Function `turn_order_key`
+
+Chronological sort key: ``(UTC timestamp, sequence or 0, turn_id)``.
+
+A naive timestamp is treated as UTC (spec FEAT-886 §7). Never raises on mixed naive/aware input.
+
+`turn_order_key(turn: ConversationTurn) -> Tuple[datetime, int, str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `turn` | `ConversationTurn` |  |  |
+
+Returns: `Tuple[datetime, int, str]`

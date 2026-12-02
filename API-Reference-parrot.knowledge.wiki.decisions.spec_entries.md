@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.decisions.spec_entries
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/spec_entries.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/spec_entries.py)
 
 Spec ``## Decisions`` block parser (FEAT-784 Module 2).
 

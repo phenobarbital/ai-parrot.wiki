@@ -1,6 +1,6 @@
 # parrot_tools.pulumi
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/pulumi/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/pulumi/__init__.py)
 
 Pulumi Toolkit for infrastructure deployment.
 

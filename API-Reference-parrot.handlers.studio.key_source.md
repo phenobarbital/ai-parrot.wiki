@@ -1,6 +1,6 @@
 # parrot.handlers.studio.key_source
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/handlers/studio/key_source.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/studio/key_source.py)
 
 Which key serves an LLM call: the server's own or the caller's stored personal (BYOK) one (PA-2).
 
@@ -47,10 +47,6 @@ credential unless ``?usable=0`` is sent. Off (default) every row is returned, as
 
 Host opt-in (``app[STUDIO_KEY_SOURCE_CHOICE] = True``): with BOTH a server and a personal key and no explicit
 ``key_source`` the call is refused (``409 key_source_required``) instead of silently using the personal key.
-
-## Alias `byok_store_setting`
-
-Re-exported from [`parrot.auth.broker.byok_store_setting`](API-Reference-parrot.auth.broker).
 
 ## Function `choose_key_source`
 

@@ -1,6 +1,6 @@
 # parrot.memory.dream.runner
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/memory/dream/runner.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/dream/runner.py)
 
 DreamCycleRunner — episodic -> wiki brain distillation pipeline (FEAT-390).
 
@@ -35,7 +35,7 @@ Runs one dream-cycle: collect, cluster, distill, archive, mark, promote.
 | `episodic_store` | `EpisodicMemoryStore` |  | Source of episodes to consolidate. |
 | `brain` | `BrainStore` |  | Agent's per-agent brain wiki (``BrainStore``). |
 | `namespace` | `MemoryNamespace` |  | Scoping dimensions for episode collection. |
-| `llm_client` | `Any` | `None` | Optional ``AbstractClient`` for the distill LLM call; when ``None``, distillation falls back to a deterministic heuristic (concatenated lessons). |
+| `llm_client` | `Any` | `None` | Optional ``AbstractClient`` for the distill LLM call; when ``None``, distillation falls back to a deterministic heuristic (concatenated lessons), or the cycle consolidates nothing when ``config.heuristic_distill`` is False. |
 | `org_brain` | `BrainStore \| None` | `None` | Optional org-level brain wiki for page promotion. |
 | `config` | `DreamConfig \| None` | `None` | Tunables; defaults to ``DreamConfig()``. |
 
@@ -76,4 +76,12 @@ Re-exported from [`parrot.memory.episodic.store.EpisodicMemoryStore`](API-Refere
 
 Re-exported from [`parrot.memory.episodic.models.MemoryNamespace`](API-Reference-parrot.memory.episodic.models).
 
+## Alias `is_eligible`
+
+Re-exported from [`parrot.memory.dream.eligibility.is_eligible`](API-Reference-parrot.memory.dream.eligibility).
+
 ## Attribute `logger`
+
+## Alias `redact_text`
+
+Re-exported from [`parrot.security.redaction.redact_text`](API-Reference-parrot.security.redaction).

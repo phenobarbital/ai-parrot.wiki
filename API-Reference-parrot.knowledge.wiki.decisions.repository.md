@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.decisions.repository
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/repository.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/repository.py)
 
 Store-facing persistence for ADR records (FEAT-578 Module 2).
 

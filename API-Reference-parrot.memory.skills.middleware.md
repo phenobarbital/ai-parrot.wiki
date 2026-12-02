@@ -1,6 +1,6 @@
 # parrot.memory.skills.middleware
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/memory/skills/middleware.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/skills/middleware.py)
 
 Deprecated: use parrot.skills.middleware instead.
 
@@ -37,6 +37,14 @@ Re-exported from [`parrot.skills.middleware.TYPE_CHECKING`](API-Reference-parrot
 ## Alias `create_skill_trigger_middleware`
 
 Re-exported from [`parrot.skills.middleware.create_skill_trigger_middleware`](API-Reference-parrot.skills.middleware).
+
+## Alias `current_active_skill`
+
+Re-exported from [`parrot.skills.middleware.current_active_skill`](API-Reference-parrot.skills.middleware).
+
+## Alias `detect_trigger`
+
+Re-exported from [`parrot.skills.middleware.detect_trigger`](API-Reference-parrot.skills.middleware).
 
 ## Alias `set_active_skill`
 

@@ -1,6 +1,6 @@
 # parrot_tools.legal.librarian.agent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/legal/librarian/agent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/legal/librarian/agent.py)
 
 `LegalLibrarianAgent` — the single LLM node of the retrieval DAG (FEAT-449 §3 M6).
 

@@ -1,6 +1,6 @@
 # parrot.flows.thales.rendering.document
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/thales/rendering/document.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/thales/rendering/document.py)
 
 Final-document composition + optional PDF rasterization (FEAT-425 Module 4).
 

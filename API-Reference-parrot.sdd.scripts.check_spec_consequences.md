@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.check_spec_consequences
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/sdd/scripts/check_spec_consequences.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/sdd/scripts/check_spec_consequences.py)
 
 Decision-audit gate for SDD specs (FEAT-784 M9).
 

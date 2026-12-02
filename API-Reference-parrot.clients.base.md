@@ -1,6 +1,6 @@
 # parrot.clients.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/clients/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/clients/base.py)
 
 ## Alias `AIMessage`
 
@@ -28,6 +28,7 @@ Attributes:
 | `credential_env` | `Optional[Tuple[str, ...]]` |  |
 | `budget_supported_methods` | `FrozenSet[str]` |  |
 | `supports_tool_loop` | `bool` |  |
+| `supports_enforced_request_tools` | `bool` |  |
 | `tool_format` | `Optional[ToolFormat]` |  |
 | `BASIC_SYSTEM_PROMPT` | `str` |  |
 | `model` | `str` |  |
@@ -213,6 +214,40 @@ Returns: `bool` — True if tool was removed, False if not found
 Clear all registered tools.
 
 `clear_tools() -> None`
+
+### Method `AbstractClient.bind_request_tools`
+
+Bind a fresh overlay for the current call and return its token.
+
+`bind_request_tools(tools: Optional[Iterable[Any]]) -> 'Token'`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `tools` | `Optional[Iterable[Any]]` |  |  |
+
+Returns: `'Token'`
+
+### Method `AbstractClient.reset_request_tools`
+
+Restore the overlay that was active before ``bind_request_tools``.
+
+`reset_request_tools(token: 'Token') -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `token` | `'Token'` |  |  |
+
+### Method `AbstractClient.request_tools_scope`
+
+Bind ``tools`` for a block, restoring the preceding overlay afterwards.
+
+`request_tools_scope(tools: Optional[Iterable[Any]]) -> Iterator[Dict[str, Any]]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `tools` | `Optional[Iterable[Any]]` |  |  |
+
+Returns: `Iterator[Dict[str, Any]]`
 
 ### Method `AbstractClient.ask`
 
@@ -547,6 +582,10 @@ Re-exported from [`parrot.observability.context.current_tenant`](API-Reference-p
 ## Alias `current_user_id`
 
 Re-exported from [`parrot.observability.context.current_user_id`](API-Reference-parrot.observability.context).
+
+## Alias `ensure_shared_cost_calculator`
+
+Re-exported from [`parrot.observability.cost.ensure_shared_cost_calculator`](API-Reference-parrot.observability.cost).
 
 ## Alias `get_shared_cost_calculator`
 

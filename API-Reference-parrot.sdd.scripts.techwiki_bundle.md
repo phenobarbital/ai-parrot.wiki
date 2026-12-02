@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.techwiki_bundle
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/sdd/scripts/techwiki_bundle.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/sdd/scripts/techwiki_bundle.py)
 
 CLI shim for ``parrot sdd techwiki bundle`` and ``sidebar``.
 
@@ -14,4 +14,4 @@ Assemble a publishable technical-wiki bundle.
 | --- | --- | --- | --- |
 | `argv` | `Sequence[str] \| None` | `None` | Optional command-line arguments. |
 
-Returns: `int` — Zero on success, one for validation errors, two for config or bundle errors, three when griffe is absent, or four with ``--strict`` when a module was skipped.
+Returns: `int` — Zero on success, one for validation errors, two for config or bundle errors, three when griffe is absent, or four with ``--strict`` when a module was skipped by a parse or load failure (native modules are listed in the report but never fail strict mode).

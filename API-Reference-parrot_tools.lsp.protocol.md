@@ -1,6 +1,6 @@
 # parrot_tools.lsp.protocol
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/lsp/protocol.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/lsp/protocol.py)
 
 Bounded Content-Length framing for the LSP pilot (FEAT-580, M2).
 

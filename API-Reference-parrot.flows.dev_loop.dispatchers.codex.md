@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.dispatchers.codex
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/codex.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/codex.py)
 
 CodexCodeDispatcher — orchestration glue between AgentsFlow and Codex CLI.
 
@@ -79,6 +79,10 @@ Returns: `T`
 
 Re-exported from [`parrot.flows.dev_loop.dispatchers.codex_usage.CodexUsageCodec`](API-Reference-parrot.flows.dev_loop.dispatchers.codex_usage).
 
+## Alias `CommandOutcome`
+
+Re-exported from [`parrot.knowledge.wiki.experience.models.CommandOutcome`](API-Reference-parrot.knowledge.wiki.experience.models).
+
 ## Alias `DispatchEvent`
 
 Re-exported from [`parrot.flows.dev_loop.models.DispatchEvent`](API-Reference-parrot.flows.dev_loop.models).
@@ -94,6 +98,10 @@ Re-exported from [`parrot.flows.dev_loop.models.DispatchLabels`](API-Reference-p
 ## Alias `DispatchOutputValidationError`
 
 Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.DispatchOutputValidationError`](API-Reference-parrot.flows.dev_loop.dispatchers._shared).
+
+## Alias `ExperienceInterceptor`
+
+Re-exported from [`parrot.flows.dev_loop.experience.ExperienceInterceptor`](API-Reference-parrot.flows.dev_loop.experience).
 
 ## Alias `SessionHost`
 
@@ -126,6 +134,14 @@ Re-exported from [`parrot.flows.dev_loop._subagent_defs.load_subagent_definition
 ## Alias `normalize_payload`
 
 Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.normalize_payload`](API-Reference-parrot.flows.dev_loop.dispatchers._shared).
+
+## Alias `observation_digest`
+
+Re-exported from [`parrot.knowledge.wiki.experience.transitions.observation_digest`](API-Reference-parrot.knowledge.wiki.experience.transitions).
+
+## Alias `redact`
+
+Re-exported from [`parrot.knowledge.wiki.experience.fastpath.redact`](API-Reference-parrot.knowledge.wiki.experience.fastpath).
 
 ## Alias `summarize_tool_input`
 

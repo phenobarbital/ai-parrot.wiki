@@ -1,6 +1,6 @@
 # parrot.flows.dev_flow.factories
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_flow/factories.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_flow/factories.py)
 
 Node factories for the dev-flow topology (FEAT-412).
 

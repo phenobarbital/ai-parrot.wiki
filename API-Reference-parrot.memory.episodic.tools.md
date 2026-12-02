@@ -1,6 +1,6 @@
 # parrot.memory.episodic.tools
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/memory/episodic/tools.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/episodic/tools.py)
 
 Agent-usable tools for episodic memory.
 
@@ -20,6 +20,10 @@ Re-exported from [`parrot.memory.episodic.models.EpisodeCategory`](API-Reference
 
 Re-exported from [`parrot.memory.episodic.models.EpisodeOutcome`](API-Reference-parrot.memory.episodic.models).
 
+## Alias `EpisodeSearchResult`
+
+Re-exported from [`parrot.memory.episodic.models.EpisodeSearchResult`](API-Reference-parrot.memory.episodic.models).
+
 ## Alias `EpisodicMemoryStore`
 
 Re-exported from [`parrot.memory.episodic.store.EpisodicMemoryStore`](API-Reference-parrot.memory.episodic.store).
@@ -28,10 +32,11 @@ Re-exported from [`parrot.memory.episodic.store.EpisodicMemoryStore`](API-Refere
 
 Toolkit exposing episodic memory as agent-callable tools.
 
-Provides three tools for LLM agents:
+Provides four tools for LLM agents:
 - search_episodic_memory: Semantic search over past experiences.
 - record_lesson: Explicitly record a lesson for future reference.
 - get_warnings: Retrieve relevant past failure warnings.
+- cite_memory: Attribute delivered memories without reinforcing them.
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -80,6 +85,18 @@ remembered for similar future situations.
 
 Returns: `str` — Confirmation that the lesson was recorded.
 
+### Method `EpisodicMemoryToolkit.cite_memory`
+
+Cite delivered episode versions without selecting a review grade.
+
+`cite_memory(episode_ids: list[str]) -> str`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `episode_ids` | `list[str]` |  | Episode identifiers present in the runtime-delivered memory exposure. |
+
+Returns: `str` — A bounded acknowledgement, or a non-leaking rejection message.
+
 ### Method `EpisodicMemoryToolkit.get_warnings`
 
 Get warnings about past mistakes relevant to the current task.
@@ -99,4 +116,20 @@ Returns: `str` — Formatted warnings about past failures and successful approac
 
 Re-exported from [`parrot.memory.episodic.models.MemoryNamespace`](API-Reference-parrot.memory.episodic.models).
 
+## Alias `current_memory_exposure`
+
+Re-exported from [`parrot.memory.agent_memory.runtime.current_memory_exposure`](API-Reference-parrot.memory.agent_memory.runtime).
+
+## Alias `current_memory_scope`
+
+Re-exported from [`parrot.memory.agent_memory.runtime.current_memory_scope`](API-Reference-parrot.memory.agent_memory.runtime).
+
 ## Attribute `logger`
+
+## Alias `recall_scopes`
+
+Re-exported from [`parrot.memory.episodic.visibility.recall_scopes`](API-Reference-parrot.memory.episodic.visibility).
+
+## Alias `visible_to_scope`
+
+Re-exported from [`parrot.memory.episodic.visibility.visible_to_scope`](API-Reference-parrot.memory.episodic.visibility).

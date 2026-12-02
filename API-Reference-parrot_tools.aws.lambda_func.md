@@ -1,6 +1,6 @@
 # parrot_tools.aws.lambda_func
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/aws/lambda_func.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/aws/lambda_func.py)
 
 AWS Lambda Toolkit for AI-Parrot.
 

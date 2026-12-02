@@ -1,6 +1,6 @@
 # parrot.bots.mixins.identity
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/bots/mixins/identity.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/mixins/identity.py)
 
 IdentityMixin — file-based identity injection + hot reload (FEAT-321).
 
@@ -17,7 +17,7 @@ Opt-in mixin that ties the file-based identity loader
 2. Adds ``CAPABILITIES_LAYER`` to a per-instance clone of the agent's
    effective prompt builder via :meth:`_configure_identity`, called
    explicitly by the adopting agent after ``await super().configure()`` —
-   mirroring the ``SkillRegistryMixin`` / ``EpisodicMemoryMixin`` pattern
+   mirroring the ``SkillRegistryMixin`` / ``AgentMemoryMixin`` pattern
    (this mixin does NOT override ``configure()``).
 3. Hot-reloads all five fields on every ``_build_prompt`` call (mtime-keyed,
    near-free) by re-cloning a pristine (never-configured) builder snapshot

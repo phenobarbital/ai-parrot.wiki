@@ -1,6 +1,6 @@
 # parrot.voice.transcriber
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/voice/transcriber/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/voice/transcriber/__init__.py)
 
 Shared Voice Transcription Module.
 
@@ -10,6 +10,8 @@ Provides voice transcription capabilities for all integrations
 Supported backends:
 - FasterWhisper: Local GPU-accelerated transcription
 - OpenAI Whisper: Cloud-based transcription via OpenAI API
+- Moonshine: Opt-in local transcription with Moonshine ONNX models
+- Gemini: Cloud-based transcription via ``GoogleGenAIClient``
 
 Originally part of FEAT-008 (MS Teams Voice Note Support),
 refactored to shared location for FEAT-039 (Telegram Voice Note Support).
@@ -21,6 +23,10 @@ Re-exported from [`parrot.voice.transcriber.backend.AbstractTranscriberBackend`]
 ## Alias `FasterWhisperBackend`
 
 Re-exported from [`parrot.voice.transcriber.faster_whisper_backend.FasterWhisperBackend`](API-Reference-parrot.voice.transcriber.faster_whisper_backend).
+
+## Alias `GeminiTranscriberBackend`
+
+Re-exported from [`parrot.voice.transcriber.gemini_backend.GeminiTranscriberBackend`](API-Reference-parrot.voice.transcriber.gemini_backend).
 
 ## Alias `OpenAIWhisperBackend`
 

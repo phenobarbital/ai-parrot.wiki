@@ -1,6 +1,6 @@
 # parrot.observability.subscribers.trace
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/observability/subscribers/trace.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/observability/subscribers/trace.py)
 
 GenAIOpenTelemetrySubscriber — rich GenAI SemConv span subscriber.
 
@@ -11,6 +11,11 @@ full GenAI Semantic Conventions attributes. Coexists with FEAT-176's stub
 Design points:
 - Each span is keyed by ``event.trace_context.span_id`` in ``_active_spans``.
 - ``asyncio.Lock`` guards concurrent access to ``_active_spans``.
+- An end event that arrives before its start event is buffered in
+  ``_pending_ends`` (FIFO-capped) and applied when the start arrives. The
+  client forwards ``BeforeClientCallEvent`` to the global registry
+  fire-and-forget but awaits the after/failed forward, so a call that never
+  yields to the event loop delivers its end first.
 - ``MessageAddedEvent`` and ``AgentStatusChangedEvent`` attach *span events*
   (not spans) to the currently-active span.
 - ``ClientStreamChunkEvent`` is a no-op unless ``capture_completions=True``.

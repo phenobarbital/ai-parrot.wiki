@@ -1,6 +1,6 @@
 # parrot.advisors.tools.utils
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-advisors/src/parrot/advisors/tools/utils.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-advisors/src/parrot/advisors/tools/utils.py)
 
 Shared utilities for Product Advisor tools.
 

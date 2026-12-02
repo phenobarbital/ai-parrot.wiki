@@ -1,6 +1,6 @@
 # parrot.memory.skills.parsers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/memory/skills/parsers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/skills/parsers.py)
 
 Deprecated: use parrot.skills.parsers instead.
 
@@ -14,6 +14,10 @@ Re-exported from [`parrot.skills.parsers.Iterable`](API-Reference-parrot.skills.
 
 Re-exported from [`parrot.skills.parsers.List`](API-Reference-parrot.skills.parsers).
 
+## Alias `Optional`
+
+Re-exported from [`parrot.skills.parsers.Optional`](API-Reference-parrot.skills.parsers).
+
 ## Alias `Path`
 
 Re-exported from [`parrot.skills.parsers.Path`](API-Reference-parrot.skills.parsers).
@@ -22,9 +26,17 @@ Re-exported from [`parrot.skills.parsers.Path`](API-Reference-parrot.skills.pars
 
 Re-exported from [`parrot.skills.parsers.SkillDefinition`](API-Reference-parrot.skills.parsers).
 
+## Alias `SkillLoadReject`
+
+Re-exported from [`parrot.skills.parsers.SkillLoadReject`](API-Reference-parrot.skills.parsers).
+
 ## Alias `SkillSource`
 
 Re-exported from [`parrot.skills.parsers.SkillSource`](API-Reference-parrot.skills.parsers).
+
+## Alias `SkillTokenLimitError`
+
+Re-exported from [`parrot.skills.parsers.SkillTokenLimitError`](API-Reference-parrot.skills.parsers).
 
 ## Alias `discover_skills_in_dir`
 
@@ -45,6 +57,10 @@ Re-exported from [`parrot.skills.parsers.parse_skill_directory`](API-Reference-p
 ## Alias `parse_skill_file`
 
 Re-exported from [`parrot.skills.parsers.parse_skill_file`](API-Reference-parrot.skills.parsers).
+
+## Alias `resolve_skill_max_tokens`
+
+Re-exported from [`parrot.skills.parsers.resolve_skill_max_tokens`](API-Reference-parrot.skills.parsers).
 
 ## Alias `threading`
 

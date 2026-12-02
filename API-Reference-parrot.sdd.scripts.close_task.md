@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.close_task
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/sdd/scripts/close_task.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/sdd/scripts/close_task.py)
 
 Deterministically close a single SDD task (Python port of ``scripts/sdd/close_task.sh``, FEAT-633).
 
@@ -9,10 +9,16 @@ stages the change, then HARD-VERIFIES that no active copy survives. Usage (ident
 
     python -m parrot.sdd.scripts.close_task <TASK-ID> <feature-slug> [verified|partial|forced]
 
+A slug with ``sdd/briefs/<slug>.index.json`` and no per-spec index is a ``/sdd-brief``: its task is closed IN
+PLACE (header, per-brief index entry, staging) and never moved. There, exit 2 also covers an id absent from the
+brief index and a missing task file.
+
 Exit codes: 0 closed (idempotent) · 1 usage · 2 nothing to close · 3 post-condition failed ·
 5 index not valid JSON / no task list (jq parity) · 128 not a git repository (git parity).
 
 ## Attribute `ACTIVE_DIR`
+
+## Attribute `BRIEFS_DIR`
 
 ## Attribute `COMPLETED_DIR`
 

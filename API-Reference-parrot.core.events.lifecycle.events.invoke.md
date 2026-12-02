@@ -1,6 +1,6 @@
 # parrot.core.events.lifecycle.events.invoke
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/core/events/lifecycle/events/invoke.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/core/events/lifecycle/events/invoke.py)
 
 Invocation lifecycle events.
 

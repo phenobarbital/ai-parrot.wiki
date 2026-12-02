@@ -1,6 +1,6 @@
 # parrot.memory.compaction.compact
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/memory/compaction/compact.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/compaction/compact.py)
 
 ``compact_history`` — the pure three-tier retention pre-pass (FEAT-525).
 
@@ -32,6 +32,10 @@ Re-exported from [`parrot.memory.abstract.ConversationTurn`](API-Reference-parro
 ## Alias `Limit`
 
 Re-exported from [`parrot.memory.compaction.models.Limit`](API-Reference-parrot.memory.compaction.models).
+
+## Alias `MessagePart`
+
+Re-exported from [`parrot.memory.parts.MessagePart`](API-Reference-parrot.memory.parts).
 
 ## Alias `Omission`
 
@@ -98,9 +102,9 @@ Returns: `CompactionResult` — class:`CompactionResult` with ``views`` ordered 
 
 Re-exported from [`parrot.memory.compaction.tokens.count_turn`](API-Reference-parrot.memory.compaction.tokens).
 
-## Alias `format_invocation_line`
+## Alias `format_invocation_parts`
 
-Re-exported from [`parrot.memory.compaction.policies.format_invocation_line`](API-Reference-parrot.memory.compaction.policies).
+Re-exported from [`parrot.memory.compaction.policies.format_invocation_parts`](API-Reference-parrot.memory.compaction.policies).
 
 ## Alias `get_default_counter`
 
@@ -114,32 +118,49 @@ Re-exported from [`parrot.memory.compaction.policies.get_policy`](API-Reference-
 
 Re-exported from [`parrot.memory.compaction.tokens.needs_recount`](API-Reference-parrot.memory.compaction.tokens).
 
-## Alias `prune_turn`
+## Alias `prune_turn_parts`
 
-Re-exported from [`parrot.memory.compaction.policies.prune_turn`](API-Reference-parrot.memory.compaction.policies).
+Re-exported from [`parrot.memory.compaction.policies.prune_turn_parts`](API-Reference-parrot.memory.compaction.policies).
+
+## Alias `render_parts_text`
+
+Re-exported from [`parrot.memory.parts.render_parts_text`](API-Reference-parrot.memory.parts).
+
+## Function `render_raw_parts`
+
+Build the RAW-view parts of a turn's tool activity.
+
+Every invocation renders in full (name, status, elapsed, canonical input, output excerpt, error)
+**except** those whose index is in ``oversize`` — those go through their :class:`PrunePolicy`
+instead (the oversize rule applied inside the verbatim tier).
+
+`render_raw_parts(turn: ConversationTurn, limit: Limit, *, oversize: Collection[int] = (), policies: Optional[Dict[str, PrunePolicy]] = None, counter: TokenCounter) -> Tuple[Tuple[MessagePart, ...], Tuple[Omission, ...]]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `turn` | `ConversationTurn` |  | The turn to render. |
+| `limit` | `Limit` |  | Bounds on the block (``max_invocations``, ``max_output_chars``, ``max_block_tokens``). |
+| `oversize` | `Collection[int]` | `()` | Indices (into ``turn.tool_invocations``) to render through their prune policy. |
+| `policies` | `Optional[Dict[str, PrunePolicy]]` | `None` | Consulted before the module registry for oversize invocations. |
+| `counter` | `TokenCounter` |  | Used only to decide whether the whole block must be collapsed. |
+
+Returns: `Tuple[Tuple[MessagePart, ...], Tuple[Omission, ...]]` — ``(parts, omissions)``; ``parts`` is ``()`` when the turn has no invocations.
 
 ## Function `render_raw_view`
 
-Render the RAW-view ``<tool-activity>`` suffix for a turn.
-
-Every invocation renders in full (name, status, elapsed, canonical
-input, output excerpt, error) **except** those whose index is in
-``oversize`` — those go through their :class:`PrunePolicy` instead
-(the oversize rule applied inside the verbatim tier: any output above
-``budget.oversize_tool_tokens`` is pruned in every turn but the
-newest, even when the turn itself renders RAW).
+Render the RAW-view ``<tool-activity>`` suffix for a turn (derived from :func:`render_raw_parts`).
 
 `render_raw_view(turn: ConversationTurn, limit: Limit, *, oversize: Collection[int] = (), policies: Optional[Dict[str, PrunePolicy]] = None, counter: TokenCounter) -> Tuple[str, Tuple[Omission, ...]]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `turn` | `ConversationTurn` |  | The turn to render. |
-| `limit` | `Limit` |  | Bounds on the block (``max_invocations``, ``max_output_chars``, ``max_block_tokens``). |
-| `oversize` | `Collection[int]` | `()` | Indices (into ``turn.tool_invocations``) to render through their prune policy instead of as a full excerpt. |
-| `policies` | `Optional[Dict[str, PrunePolicy]]` | `None` | Consulted before the module registry for oversize invocations (see :func:`~parrot.memory.compaction.policies.prune_turn`). |
-| `counter` | `TokenCounter` |  | Used only to decide whether the whole block must be collapsed under ``limit.max_block_tokens``. |
+| `limit` | `Limit` |  | Bounds on the block. |
+| `oversize` | `Collection[int]` | `()` | Indices rendered through their prune policy instead of as a full excerpt. |
+| `policies` | `Optional[Dict[str, PrunePolicy]]` | `None` | Consulted before the module registry for oversize invocations. |
+| `counter` | `TokenCounter` |  | Used only to decide whether the whole block must be collapsed. |
 
-Returns: `Tuple[str, Tuple[Omission, ...]]` — A tuple of ``(assistant_suffix, omissions)``. ``assistant_suffix`` is ``""`` when the turn has no invocations.
+Returns: `Tuple[str, Tuple[Omission, ...]]` — ``(assistant_suffix, omissions)``; ``assistant_suffix`` is ``""`` when the turn has no invocations.
 
 ## Function `render_tool_activity`
 

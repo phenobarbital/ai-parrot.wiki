@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.workday.models.time_off_eligibility
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/models/time_off_eligibility.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/models/time_off_eligibility.py)
 
 ## Class `TimeOffEligibility`
 
@@ -17,5 +17,3 @@ Fields:
 | `name` | `Optional[str]` | `None` |  |
 | `description` | `Optional[str]` | `None` |  |
 | `unit` | `Optional[str]` | `None` |  |
-
-### Class `TimeOffEligibility.Config`

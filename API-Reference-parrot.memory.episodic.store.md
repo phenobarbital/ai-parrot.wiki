@@ -1,6 +1,6 @@
 # parrot.memory.episodic.store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/memory/episodic/store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/episodic/store.py)
 
 EpisodicMemoryStore — main orchestrator for episodic memory.
 
@@ -65,6 +65,20 @@ implementation (no breaking changes).
 | `importance_scorer` | `ImportanceScorer \| None` | `None` | Optional pluggable importance scorer. |
 | `recall_strategy` | `RecallStrategy \| None` | `None` | Optional pluggable recall strategy. |
 
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `backend` | `AbstractEpisodeBackend` | The storage backend this store coordinates (read-only). |
+
+### Method `EpisodicMemoryStore.recall_context`
+
+Reuse query embeddings only within one invocation, including concurrent scope searches.
+
+`recall_context() -> AsyncIterator[None]`
+
+Returns: `AsyncIterator[None]`
+
 ### Method `EpisodicMemoryStore.record_episode`
 
 Record a new episode with auto-enrichment.
@@ -72,7 +86,7 @@ Record a new episode with auto-enrichment.
 Auto-computes importance, generates reflection (if engine available),
 embeds text for similarity search, stores in backend, and caches.
 
-`record_episode(namespace: MemoryNamespace, situation: str, action_taken: str, outcome: EpisodeOutcome, outcome_details: str | None = None, error_type: str | None = None, error_message: str | None = None, category: EpisodeCategory = EpisodeCategory.TOOL_EXECUTION, importance: int | None = None, related_tools: list[str] | None = None, related_entities: list[str] | None = None, metadata: dict[str, Any] | None = None, generate_reflection: bool = True, ttl_days: int | None = None) -> EpisodicMemory`
+`record_episode(namespace: MemoryNamespace, situation: str, action_taken: str, outcome: EpisodeOutcome, outcome_details: str | None = None, error_type: str | None = None, error_message: str | None = None, category: EpisodeCategory = EpisodeCategory.TOOL_EXECUTION, importance: int | None = None, related_tools: list[str] | None = None, related_entities: list[str] | None = None, metadata: dict[str, Any] | None = None, generate_reflection: bool = True, ttl_days: int | None = None, episode_id: str | None = None) -> EpisodicMemory`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -90,17 +104,119 @@ embeds text for similarity search, stores in backend, and caches.
 | `metadata` | `dict[str, Any] \| None` | `None` | Additional key-value metadata. |
 | `generate_reflection` | `bool` | `True` | Whether to generate reflection via engine. |
 | `ttl_days` | `int \| None` | `None` | Override default TTL. 0 = no expiry. |
+| `episode_id` | `str \| None` | `None` | Caller-supplied stable ID. Backends store an episode write-once by ID, so recording the same ID again (a retried event) does not create a second episode. |
 
 Returns: `EpisodicMemory` — The stored EpisodicMemory with all enrichments.
+
+### Method `EpisodicMemoryStore.invalidate_scope_cache`
+
+Invalidate derived recall state (hybrid index, cache) for ``namespace`` after a committed mutation.
+
+`invalidate_scope_cache(namespace: MemoryNamespace) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `namespace` | `MemoryNamespace` |  | The scope whose derived recall state changed. |
+
+### Method `EpisodicMemoryStore.cite`
+
+Bind visible episode versions, under their recording identities, to a runtime exposure.
+
+Citation is intentionally bookkeeping-only: it does not call the
+review backend and therefore cannot change earned dynamics state.
+
+`cite(memory_ids: list[str], *, namespace: MemoryNamespace, exposure_id: str) -> MemoryCitation`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `memory_ids` | `list[str]` |  | Episode identifiers cited from the delivered context. |
+| `namespace` | `MemoryNamespace` |  | Trusted runtime namespace for the delivery. |
+| `exposure_id` | `str` |  | Runtime-minted final-delivery identifier. |
+
+Returns: `MemoryCitation` — The validated citation for the requested episode versions.
+
+Raises:
+
+- `ValueError` — If the exposure, cardinality, or any reference is unavailable.
+
+### Method `EpisodicMemoryStore.get_citation`
+
+Return the references cited for an exposure from the authoritative source.
+
+`get_citation(exposure_id: str) -> MemoryCitation | None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `exposure_id` | `str` |  | Final-delivery exposure identifier. |
+
+Returns: `MemoryCitation | None` — The durable citation when the backend persists citations, otherwise the process-local one; ``None`` when the exposure is unknown or released.
+
+### Method `EpisodicMemoryStore.release_citation`
+
+Stop admitting reviews for an exposure whose invocation has ended.
+
+The release takes effect in this process immediately. It is callable
+from synchronous lifecycle code, so a durable citation is deleted by
+the next citation or review; one never reached that way is removed by
+the backend's retention pruning.
+
+`release_citation(exposure_id: str) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `exposure_id` | `str` |  | Final-delivery exposure identifier to release. |
+
+### Method `EpisodicMemoryStore.review`
+
+Admit cited evidence and apply each review durably at most once.
+
+`review(memory_ids: list[str], signal: ReviewSignal, *, namespace: MemoryNamespace, exposure_id: str) -> list[ReviewReceipt]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `memory_ids` | `list[str]` |  | Episode identifiers attributed to the verified outcome. |
+| `signal` | `ReviewSignal` |  | Trusted runtime or coder outcome evidence. |
+| `namespace` | `MemoryNamespace` |  | Trusted requesting namespace, checked against the signal. |
+| `exposure_id` | `str` |  | Final-delivery exposure previously bound by :meth:`cite`. |
+
+Returns: `list[ReviewReceipt]` — One durable or explicitly ignored receipt per distinct episode.
+
+Raises:
+
+- `ValueError` — If scope, exposure, or delivered-version admission fails.
+
+### Method `EpisodicMemoryStore.list_reviews`
+
+List committed reviews for one namespace; fails visibly when the backend cannot.
+
+`list_reviews(namespace: MemoryNamespace, *, limit: int | None = None) -> list[dict[str, Any]]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `namespace` | `MemoryNamespace` |  | Scope of committed review commands to return. Every set dimension must match; unset dimensions are unconstrained, exactly as in ``build_filter``. |
+| `limit` | `int \| None` | `None` | Optional maximum row count after scope filtering and ordering. |
+
+Returns: `list[dict[str, Any]]` — Committed review rows supplied by the configured backend.
+
+Raises:
+
+- `RuntimeError` — If the configured backend cannot list committed reviews.
 
 ### Method `EpisodicMemoryStore.record_tool_episode`
 
 Record an episode from a tool execution.
 
 Extracts episode fields from a ToolResult and delegates to
-record_episode().
+record_episode(). The outcome comes only from ``success`` /
+``status`` fields the tool set explicitly (FEAT-892 E4); a result
+that sets neither is recorded as ``PARTIAL`` with
+``metadata["outcome_verified"] = False`` rather than as a success.
+When redaction is requested, it keeps only the exception class and
+classified error type from tool text, plus a digest of the failure
+signature so a recurring failure can still be graded AGAIN
+(issue:c7ba5f8de8ab).
 
-`record_tool_episode(namespace: MemoryNamespace, tool_name: str, tool_args: dict[str, Any], tool_result: Any, user_query: str | None = None) -> EpisodicMemory`
+`record_tool_episode(namespace: MemoryNamespace, tool_name: str, tool_args: dict[str, Any], tool_result: Any, user_query: str | None = None, episode_id: str | None = None, *, redact_text: bool = False, error_class: str | None = None, error_signature: str | None = None) -> EpisodicMemory`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -109,6 +225,10 @@ record_episode().
 | `tool_args` | `dict[str, Any]` |  | Arguments passed to the tool. |
 | `tool_result` | `Any` |  | The ToolResult from the tool execution. |
 | `user_query` | `str \| None` | `None` | The original user query that triggered the tool. |
+| `episode_id` | `str \| None` | `None` | Stable id for the episode, so a retried attempt is written once. |
+| `redact_text` | `bool` | `False` | Whether to omit the result and raw error text from the episode. |
+| `error_class` | `str \| None` | `None` | Exception class retained in a redacted error message. |
+| `error_signature` | `str \| None` | `None` | Failure signature the runtime review signal carries for this attempt; a redacted episode stores only its digest under ``metadata["error_signature_digest"]``. |
 
 Returns: `EpisodicMemory` — The stored episode.
 
@@ -129,6 +249,27 @@ Creates a crew-level episode and optionally per-agent episodes.
 
 Returns: `list[EpisodicMemory]` — List of all created episodes.
 
+### Method `EpisodicMemoryStore.recall_interactions`
+
+Recall nonfailure interactions with scoped semantic and lexical candidates.
+
+`recall_interactions(query: str, namespace: MemoryNamespace, *, top_k: int = 3, score_threshold: float = 0.3, exclude_session_id: str | None = None, null_dimensions: tuple[str, ...] = ()) -> list[EpisodeSearchResult]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `query` | `str` |  | Natural language query to search for. |
+| `namespace` | `MemoryNamespace` |  | Scoping dimensions for filtering. |
+| `top_k` | `int` | `3` | Maximum results after interaction eligibility is applied. |
+| `score_threshold` | `float` | `0.3` | Minimum lexical term-overlap score from zero to one. |
+| `exclude_session_id` | `str \| None` | `None` | Exact non-null session to reject, or ``None`` to reject no session. |
+| `null_dimensions` | `tuple[str, ...]` | `()` | Unset namespace dimensions that must match only unset values. |
+
+Returns: `list[EpisodeSearchResult]` — Eligible episodes ranked by the shared episodic dynamics policy.
+
+Raises:
+
+- `ValueError` — If ``top_k`` is negative or ``score_threshold`` is outside zero to one.
+
 ### Method `EpisodicMemoryStore.recall_similar`
 
 Recall episodes similar to a query.
@@ -136,7 +277,7 @@ Recall episodes similar to a query.
 Embeds the query and performs vector similarity search with
 namespace filtering.
 
-`recall_similar(query: str, namespace: MemoryNamespace, top_k: int = 5, score_threshold: float = 0.3, category: EpisodeCategory | None = None, include_failures_only: bool = False) -> list[EpisodeSearchResult]`
+`recall_similar(query: str, namespace: MemoryNamespace, top_k: int = 5, score_threshold: float = 0.3, category: EpisodeCategory | None = None, include_failures_only: bool = False, null_dimensions: tuple[str, ...] = ()) -> list[EpisodeSearchResult]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -146,6 +287,7 @@ namespace filtering.
 | `score_threshold` | `float` | `0.3` | Minimum similarity score (0-1). |
 | `category` | `EpisodeCategory \| None` | `None` | Optional category filter (applied post-search). |
 | `include_failures_only` | `bool` | `False` | If True, only return failure episodes. |
+| `null_dimensions` | `tuple[str, ...]` | `()` | Unset namespace dimensions that must match only episodes leaving them unset, instead of every value (see ``MemoryNamespace.build_filter``). |
 
 Returns: `list[EpisodeSearchResult]` — List of episodes ranked by similarity score.
 
@@ -209,6 +351,64 @@ Backends that do not implement ``update_metadata`` are tolerated
 | --- | --- | --- | --- |
 | `episode_ids` | `list[str]` |  | Episode ids to mark as consolidated. |
 | `page_id` | `str` |  | Brain wiki page id the episodes were distilled into. |
+
+Returns: `int` — Number of episodes actually updated.
+
+### Method `EpisodicMemoryStore.get_episodes`
+
+Read episodes by id, keeping only those inside a scope.
+
+Thin passthrough over ``backend.get_by_ids()``. An unknown id and an id outside the scope are
+both simply absent. A backend without an id lookup returns no episode, with a WARNING.
+
+`get_episodes(episode_ids: Sequence[str], namespace_filter: dict[str, Any]) -> list[EpisodicMemory]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `episode_ids` | `Sequence[str]` |  | Episode ids to read. |
+| `namespace_filter` | `dict[str, Any]` |  | Scope dimensions every returned episode must match. |
+
+Returns: `list[EpisodicMemory]` — The matching episodes.
+
+### Method `EpisodicMemoryStore.mark_forgotten`
+
+Exclude episodes from every future dream cycle without deleting them.
+
+Used when a user forgets a fact that cites these episodes: they never become brain knowledge.
+
+`mark_forgotten(episode_ids: list[str]) -> int`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `episode_ids` | `list[str]` |  | Episode ids to exclude. |
+
+Returns: `int` — Number of episodes actually updated.
+
+### Method `EpisodicMemoryStore.get_forgotten_derivations`
+
+Return forgotten episodes whose derived brain page is not removed yet.
+
+Thin passthrough over ``backend.get_forgotten_derivations()``. A backend without it returns no
+episode, with one WARNING per store.
+
+`get_forgotten_derivations(namespace_filter: dict[str, Any], limit: int = 500) -> list[EpisodicMemory]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `namespace_filter` | `dict[str, Any]` |  | Scope dimensions every returned episode must match. |
+| `limit` | `int` | `500` | Maximum number of episodes to return. |
+
+Returns: `list[EpisodicMemory]` — The matching episodes.
+
+### Method `EpisodicMemoryStore.mark_derivation_removed`
+
+Record that the brain page derived from these forgotten episodes is gone.
+
+`mark_derivation_removed(episode_ids: list[str]) -> int`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `episode_ids` | `list[str]` |  | Forgotten episodes whose page was deleted or found absent. |
 
 Returns: `int` — Number of episodes actually updated.
 
@@ -311,13 +511,33 @@ Create a store with FAISS backend.
 
 Returns: `'EpisodicMemoryStore'` — Configured EpisodicMemoryStore with FAISS backend.
 
+## Alias `HybridBM25Strategy`
+
+Re-exported from [`parrot.memory.episodic.recall.HybridBM25Strategy`](API-Reference-parrot.memory.episodic.recall).
+
 ## Alias `ImportanceScorer`
 
 Re-exported from [`parrot.memory.episodic.scoring.ImportanceScorer`](API-Reference-parrot.memory.episodic.scoring).
 
+## Alias `MemoryCitation`
+
+Re-exported from [`parrot.memory.dynamics.models.MemoryCitation`](API-Reference-parrot.memory.dynamics.models).
+
 ## Alias `MemoryNamespace`
 
 Re-exported from [`parrot.memory.episodic.models.MemoryNamespace`](API-Reference-parrot.memory.episodic.models).
+
+## Alias `MemoryParameters`
+
+Re-exported from [`parrot.memory.dynamics.models.MemoryParameters`](API-Reference-parrot.memory.dynamics.models).
+
+## Alias `MemoryRef`
+
+Re-exported from [`parrot.memory.dynamics.models.MemoryRef`](API-Reference-parrot.memory.dynamics.models).
+
+## Alias `MemoryState`
+
+Re-exported from [`parrot.memory.dynamics.models.MemoryState`](API-Reference-parrot.memory.dynamics.models).
 
 ## Alias `RecallStrategy`
 
@@ -327,4 +547,40 @@ Re-exported from [`parrot.memory.episodic.recall.RecallStrategy`](API-Reference-
 
 Re-exported from [`parrot.memory.episodic.reflection.ReflectionEngine`](API-Reference-parrot.memory.episodic.reflection).
 
+## Alias `ReviewCommand`
+
+Re-exported from [`parrot.memory.dynamics.models.ReviewCommand`](API-Reference-parrot.memory.dynamics.models).
+
+## Alias `ReviewReceipt`
+
+Re-exported from [`parrot.memory.dynamics.models.ReviewReceipt`](API-Reference-parrot.memory.dynamics.models).
+
+## Alias `ReviewSignal`
+
+Re-exported from [`parrot.memory.dynamics.models.ReviewSignal`](API-Reference-parrot.memory.dynamics.models).
+
+## Alias `episode_state_ref`
+
+Re-exported from [`parrot.memory.episodic.recall.episode_state_ref`](API-Reference-parrot.memory.episodic.recall).
+
 ## Attribute `logger`
+
+## Alias `query_terms`
+
+Re-exported from [`parrot.memory.lexical.query_terms`](API-Reference-parrot.memory.lexical).
+
+## Alias `rank_episodes`
+
+Re-exported from [`parrot.memory.episodic.recall.rank_episodes`](API-Reference-parrot.memory.episodic.recall).
+
+## Alias `recall_scopes`
+
+Re-exported from [`parrot.memory.episodic.visibility.recall_scopes`](API-Reference-parrot.memory.episodic.visibility).
+
+## Alias `select_grade`
+
+Re-exported from [`parrot.memory.dynamics.grade.select_grade`](API-Reference-parrot.memory.dynamics.grade).
+
+## Alias `visible_to_scope`
+
+Re-exported from [`parrot.memory.episodic.visibility.visible_to_scope`](API-Reference-parrot.memory.episodic.visibility).

@@ -1,6 +1,6 @@
 # parrot.clients.anthropic.claude_agent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-client-anthropic/src/parrot/clients/anthropic/claude_agent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-client-anthropic/src/parrot/clients/anthropic/claude_agent.py)
 
 ClaudeAgentClient — dispatch tasks to Claude Code agents via the agent SDK.
 
@@ -60,9 +60,14 @@ This client wraps the bundled ``claude`` CLI as a subprocess and is
 intended for ai-parrot Agents that need to delegate file-aware,
 bash-capable, tool-using work to a Claude Code sub-agent.
 
-Authentication is delegated to the CLI: it picks up ``ANTHROPIC_API_KEY``
-from the environment when set, otherwise it relies on whatever auth
-flow the user has previously completed via ``claude auth``.
+Authentication is delegated to the CLI. When this process runs inside a
+logged-in Claude Code session (an SDD flow, a local MCP server such as
+bookstore or pageindex), that session's auth is preferred: the spawned
+CLI gets ``ANTHROPIC_API_KEY=""`` so an API key that merely happens to be
+in the environment is not billed. Outside a session, or with
+``prefer_session_auth=False`` / ``PARROT_CLAUDE_AGENT_PREFER_SESSION=0``,
+the CLI picks up ``ANTHROPIC_API_KEY`` as usual. An ``ANTHROPIC_API_KEY``
+passed explicitly in ``run_options.env`` always wins.
 
 Methods that have no SDK equivalent (``batch_ask``, ``ask_to_image``,
 the analytic helpers) raise ``NotImplementedError`` with a redirect to
@@ -74,6 +79,7 @@ the analytic helpers) raise ``NotImplementedError`` with a redirect to
 | `cwd` | `Optional[str]` | `None` | Optional default working directory for every run. |
 | `permission_mode` | `Optional[str]` | `None` | Optional default permission mode (``"default"``, ``"acceptEdits"``, ``"plan"``, ``"bypassPermissions"``). |
 | `run_options` | `Optional[ClaudeAgentRunOptions]` | `None` | Optional default :class:`ClaudeAgentRunOptions` applied to every call. Per-call overrides are still honoured. |
+| `prefer_session_auth` | `Optional[bool]` | `None` | Prefer a detected Claude Code session's auth over ``ANTHROPIC_API_KEY``. ``None`` reads ``PARROT_CLAUDE_AGENT_PREFER_SESSION`` (default on). |
 | `**kwargs` | `Any` | `{}` | Forwarded to :class:`AbstractClient`. |
 
 Attributes:
@@ -86,6 +92,7 @@ Attributes:
 | `models` | `type[Enum]` |  |
 | `use_session` | `bool` |  |
 | `base_headers` | `Dict[str, str]` |  |
+| `prefer_session_auth` | `bool` |  |
 | `default_run_options` | `ClaudeAgentRunOptions` |  |
 
 ### Method `ClaudeAgentClient.get_client`
@@ -404,6 +411,8 @@ Re-exported from [`parrot.exceptions.InvokeError`](API-Reference-parrot.exceptio
 
 Re-exported from [`parrot.models.responses.InvokeResult`](API-Reference-parrot.models.responses).
 
+## Attribute `PREFER_SESSION_ENV`
+
 ## Alias `current_session_id`
 
 Re-exported from [`parrot.observability.context.current_session_id`](API-Reference-parrot.observability.context).
@@ -411,3 +420,18 @@ Re-exported from [`parrot.observability.context.current_session_id`](API-Referen
 ## Alias `current_user_id`
 
 Re-exported from [`parrot.observability.context.current_user_id`](API-Reference-parrot.observability.context).
+
+## Function `detect_claude_code_session`
+
+Return ``True`` when running inside a Claude Code session with its own auth.
+
+Two conditions must hold: a Claude Code session marker is present in the
+environment (the CLI sets them for every child process, MCP servers
+included), and that session has a non-API-key credential the spawned CLI
+can reuse — an OAuth token / Vertex / Bedrock env switch, or the
+``.credentials.json`` login file. On macOS the login lives in the Keychain,
+so the session marker alone is trusted there.
+
+`detect_claude_code_session() -> bool`
+
+Returns: `bool` — Whether the session's own auth should be preferred over the API key.

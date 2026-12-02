@@ -1,6 +1,6 @@
 # parrot.voice.transcriber.faster_whisper_backend
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/voice/transcriber/faster_whisper_backend.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/voice/transcriber/faster_whisper_backend.py)
 
 Faster Whisper Backend for Voice Transcription.
 
@@ -46,7 +46,7 @@ Transcribe audio file to text using Faster Whisper.
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `audio_path` | `Path` |  | Path to the audio file to transcribe. Supported formats: WAV, OGG, MP3, M4A, WebM. |
-| `language` | `Optional[str]` | `None` | Optional language hint (ISO 639-1 code, e.g., "en", "es"). If None, the language is auto-detected. |
+| `language` | `Optional[str]` | `None` | Optional language hint (ISO 639-1 code, e.g., "en", "es"). A BCP-47 tag ("es-ES") is reduced to its primary subtag, the only form Whisper accepts. If None, the language is auto-detected. |
 
 Returns: `TranscriptionResult` — TranscriptionResult containing the transcribed text, detected language, audio duration, confidence score, and processing time.
 
@@ -68,3 +68,7 @@ reloaded on the next transcription request.
 ## Alias `TranscriptionResult`
 
 Re-exported from [`parrot.voice.transcriber.models.TranscriptionResult`](API-Reference-parrot.voice.transcriber.models).
+
+## Alias `primary_language_subtag`
+
+Re-exported from [`parrot.voice.transcriber.backend.primary_language_subtag`](API-Reference-parrot.voice.transcriber.backend).

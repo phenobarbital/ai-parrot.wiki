@@ -1,6 +1,6 @@
 # parrot.skills.prompt
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/skills/prompt.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/skills/prompt.py)
 
 Skills Prompt Layer Factory.
 
@@ -32,13 +32,14 @@ Re-exported from [`parrot.bots.prompts.RenderPhase`](API-Reference-parrot.bots.p
 
 ## Function `build_active_skill_layer`
 
-Build the permanent conditional layer for the active skill body.
+Build the trailing conditional skill-body layer with explicit cache eligibility.
 
-`build_active_skill_layer(priority: int = 90) -> PromptLayer`
+`build_active_skill_layer(priority: int = 90, *, cacheable: bool = False) -> PromptLayer`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `priority` | `int` | `90` |  |
+| `cacheable` | `bool` | `False` |  |
 
 Returns: `PromptLayer`
 

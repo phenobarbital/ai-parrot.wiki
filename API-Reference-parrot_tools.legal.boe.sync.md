@@ -1,6 +1,6 @@
 # parrot_tools.legal.boe.sync
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/legal/boe/sync.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/legal/boe/sync.py)
 
 ``sync_boe`` — thin entrypoint that runs the BOE delta sync for a tenant.
 

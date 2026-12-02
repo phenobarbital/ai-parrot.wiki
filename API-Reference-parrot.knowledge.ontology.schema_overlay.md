@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.schema_overlay
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/ontology/schema_overlay/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/ontology/schema_overlay/__init__.py)
 
 Schema Overlay sub-package for FEAT-159 Topic-Authority Ontology Curation.
 

@@ -1,8 +1,12 @@
 # parrot.knowledge.wiki.google.installer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/google/installer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/google/installer.py)
 
 Idempotent installer for Google Antigravity / Gemini CLI WikiToolkit infrastructure.
+
+## Attribute `AGY_GLOSSARY_GROUP`
+
+## Attribute `AGY_HOOKS_PATH`
 
 ## Alias `WikiProjectConfig`
 

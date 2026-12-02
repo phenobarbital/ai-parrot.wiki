@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.complexity
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/complexity.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/complexity.py)
 
 Deterministic complexity evaluation for SDD tasks (spec §2-§4).
 

@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.finalize_task
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/sdd/scripts/finalize_task.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/sdd/scripts/finalize_task.py)
 
 Finalize a verified task deterministically without committing or pushing.
 
@@ -61,9 +61,10 @@ Re-exported from [`parrot.flows.dev_loop.sdd_coder.optimization_models.TaskCompl
 
 ## Class `TaskEvidenceStaleError`
 
-HEAD moved, evidence does not match `expected_head`, or a closed task's
-journal already recorded a different operation (a new SHA/evidence
-payload requires a deliberate new operation, never a silent redo).
+HEAD moved, the evidence names a commit outside `expected_head`'s
+history, or a closed task's journal already recorded a different
+operation (a new SHA/evidence payload requires a deliberate new
+operation, never a silent redo).
 
 ## Class `TaskTwinConflictError`
 

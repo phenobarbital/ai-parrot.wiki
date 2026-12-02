@@ -1,6 +1,6 @@
 # parrot.knowledge.lint.packs.memory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/lint/packs/memory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/lint/packs/memory.py)
 
 Memory rule pack — dangling and stale agent memories (FEAT-625).
 

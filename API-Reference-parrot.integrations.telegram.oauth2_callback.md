@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.oauth2_callback
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/telegram/oauth2_callback.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/oauth2_callback.py)
 
 OAuth2 callback endpoint for Telegram WebApp authentication.
 
@@ -46,13 +46,13 @@ Browser-namespace states complete server-side; all other states retain the legac
 
 Returns: `web.Response` — HTML response with Telegram WebApp integration script.
 
+## Alias `render_browser_confirmation`
+
+Re-exported from [`parrot.integrations.telegram.browser_login.render_browser_confirmation`](API-Reference-parrot.integrations.telegram.browser_login).
+
 ## Alias `render_browser_error`
 
 Re-exported from [`parrot.integrations.telegram.browser_login.render_browser_error`](API-Reference-parrot.integrations.telegram.browser_login).
-
-## Alias `render_browser_success`
-
-Re-exported from [`parrot.integrations.telegram.browser_login.render_browser_success`](API-Reference-parrot.integrations.telegram.browser_login).
 
 ## Function `setup_oauth2_routes`
 

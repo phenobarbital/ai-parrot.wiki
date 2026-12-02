@@ -1,12 +1,16 @@
 # parrot.mcp.toolkit_install
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/mcp/toolkit_install.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/mcp/toolkit_install.py)
 
 Host-agnostic orchestration for `parrot toolkits` (FEAT-570, spec §3 M6).
 
 Joins packaged templates x declared config x per-host entry state, and performs
 the four mutations. wikitoolkit is never included — it belongs to
 `parrot claude install`.
+
+## Alias `AGENT_TOOLKIT_CLASS_PATH`
+
+Re-exported from [`parrot.mcp.toolkit_config.AGENT_TOOLKIT_CLASS_PATH`](API-Reference-parrot.mcp.toolkit_config).
 
 ## Class `ActionReport`
 
@@ -55,6 +59,23 @@ Fields:
 
 ## Class `ToolkitState`
 
+## Function `agent_inventory`
+
+Return one row per exposable agent and per orphaned installed agent section.
+
+`agent_inventory(root: Path, hosts: Sequence[HostKind] | None = None) -> list[ToolkitRow]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `root` | `Path` |  |  |
+| `hosts` | `Sequence[HostKind] \| None` | `None` |  |
+
+Returns: `list[ToolkitRow]`
+
+## Alias `agent_section_name`
+
+Re-exported from [`parrot.mcp.toolkit_config.agent_section_name`](API-Reference-parrot.mcp.toolkit_config).
+
 ## Alias `available_templates`
 
 Re-exported from [`parrot.mcp.toolkit_seed.available_templates`](API-Reference-parrot.mcp.toolkit_seed).
@@ -82,6 +103,25 @@ Returns: `bool`
 ## Alias `get_adapter`
 
 Re-exported from [`parrot.mcp.hosts.get_adapter`](API-Reference-parrot.mcp.hosts).
+
+## Function `install_agent_toolkits`
+
+Resolve, seed, reconcile, and approve agent sections atomically before the first write.
+
+`install_agent_toolkits(root: Path, agents: Sequence[str], hosts: Sequence[HostKind], *, portable: bool | None = None) -> ActionReport`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `root` | `Path` |  |  |
+| `agents` | `Sequence[str]` |  |  |
+| `hosts` | `Sequence[HostKind]` |  |  |
+| `portable` | `bool \| None` | `None` |  |
+
+Returns: `ActionReport`
+
+Raises:
+
+- `ValueError` — An agent cannot be exposed, two agents share a section name, or the config is malformed.
 
 ## Function `install_toolkits`
 
@@ -120,6 +160,10 @@ wikitoolkit is never a row. Imports no toolkit class.
 
 Returns: `list[ToolkitRow]`
 
+## Alias `is_agent_section`
+
+Re-exported from [`parrot.mcp.toolkit_config.is_agent_section`](API-Reference-parrot.mcp.toolkit_config).
+
 ## Alias `load_template`
 
 Re-exported from [`parrot.mcp.toolkit_seed.load_template`](API-Reference-parrot.mcp.toolkit_seed).
@@ -135,6 +179,10 @@ Re-exported from [`parrot.mcp.toolkit_seed.preflight_seed`](API-Reference-parrot
 ## Alias `remove_section`
 
 Re-exported from [`parrot.mcp.toolkit_seed.remove_section`](API-Reference-parrot.mcp.toolkit_seed).
+
+## Alias `seed_agent_sections`
+
+Re-exported from [`parrot.mcp.toolkit_seed.seed_agent_sections`](API-Reference-parrot.mcp.toolkit_seed).
 
 ## Alias `seed_toolkit_sections`
 

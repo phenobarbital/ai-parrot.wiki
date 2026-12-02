@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.charter
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/charter.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/charter.py)
 
 Editorial charter models, YAML loader, and fingerprinting (FEAT-402).
 

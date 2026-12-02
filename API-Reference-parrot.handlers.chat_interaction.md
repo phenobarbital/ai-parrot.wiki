@@ -1,6 +1,6 @@
 # parrot.handlers.chat_interaction
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/handlers/chat_interaction.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/chat_interaction.py)
 
 REST handler for chat interaction persistence.
 
@@ -56,3 +56,11 @@ Delete a specific turn from a conversation.
 `patch() -> web.Response`
 
 Returns: `web.Response`
+
+## Alias `ConversationDeletedError`
+
+Re-exported from [`parrot.storage.errors.ConversationDeletedError`](API-Reference-parrot.storage.errors).
+
+## Alias `StorageError`
+
+Re-exported from [`parrot.storage.errors.StorageError`](API-Reference-parrot.storage.errors).

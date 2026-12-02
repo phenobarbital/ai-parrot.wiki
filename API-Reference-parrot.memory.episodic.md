@@ -1,11 +1,15 @@
 # parrot.memory.episodic
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/memory/episodic/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/episodic/__init__.py)
 
 Episodic Memory Store for AI-Parrot agents.
 
 Provides long-term experiential memory: what agents did, what happened,
 and what they learned — scoped per user, per room, per crew, and per agent.
+
+Every export resolves lazily (PEP 562): ``parrot.memory.episodic.models`` is imported by pure model modules
+(``parrot.memory.dynamics.models``), and an eager import here loaded the backends and the navconfig bootstrap
+with it (issue:f82571ff889e).
 
 ## Alias `EpisodeCategory`
 
@@ -30,10 +34,6 @@ Re-exported from [`parrot.memory.episodic.models.EpisodeSearchResult`](API-Refer
 ## Alias `EpisodicMemory`
 
 Re-exported from [`parrot.memory.episodic.models.EpisodicMemory`](API-Reference-parrot.memory.episodic.models).
-
-## Alias `EpisodicMemoryMixin`
-
-Re-exported from [`parrot.memory.episodic.mixin.EpisodicMemoryMixin`](API-Reference-parrot.memory.episodic.mixin).
 
 ## Alias `EpisodicMemoryStore`
 

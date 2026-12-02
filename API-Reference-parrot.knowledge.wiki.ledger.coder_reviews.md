@@ -1,8 +1,12 @@
 # parrot.knowledge.wiki.ledger.coder_reviews
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/coder_reviews.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/coder_reviews.py)
 
 Reviewed-delivery measurements for evaluating coder feedback.
+
+## Alias `CheckedPattern`
+
+Re-exported from [`parrot.memory.dynamics.models.CheckedPattern`](API-Reference-parrot.memory.dynamics.models).
 
 ## Alias `CoderFeedbackReceipt`
 
@@ -26,6 +30,7 @@ Fields:
 | `fix_commits` | `list[CommitSha]` |  |  |
 | `review_evidence` | `str` |  |  |
 | `execution_id` | `str` |  | FEAT-559: the execution this review was recorded under. Empty for historical records. |
+| `checked_patterns` | `list[CheckedPattern]` |  | Untrusted delivery claims; the engine verifies them before persistence. |
 
 ## Class `CoderReviewMeasurement`
 
@@ -37,6 +42,8 @@ Attributes:
 | --- | --- | --- |
 | `exposure` | `Literal['with_feedback', 'without_feedback', 'unavailable']` |  |
 | `feedback_tokens` | `int` |  |
+| `review_ref` | `str` | Engine-minted ``coder-review/v1/...`` outcome evidence reference. |
+| `passed_check_ids` | `tuple[str, ...]` | Engine-owned validation receipt identifiers; never accepted from a caller. |
 
 ## Class `CoderReviewMetrics`
 
@@ -108,5 +115,9 @@ Re-exported from [`parrot.knowledge.wiki.ledger.events.LedgerEvent`](API-Referen
 ## Alias `LedgerLog`
 
 Re-exported from [`parrot.knowledge.wiki.ledger.log.LedgerLog`](API-Reference-parrot.knowledge.wiki.ledger.log).
+
+## Alias `append_durably`
+
+Re-exported from [`parrot.knowledge.wiki.ledger.log.append_durably`](API-Reference-parrot.knowledge.wiki.ledger.log).
 
 ## Attribute `logger`

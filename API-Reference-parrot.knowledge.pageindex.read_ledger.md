@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.read_ledger
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/pageindex/read_ledger.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/pageindex/read_ledger.py)
 
 Request-local read ledger for PageIndex agentic retrieval (FEAT-843).
 

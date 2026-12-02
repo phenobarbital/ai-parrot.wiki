@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.workday.models.candidate
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/models/candidate.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/models/candidate.py)
 
 ## Class `Candidate`
 
@@ -108,7 +108,3 @@ Fields:
 | `cover_letter_attached` | `Optional[bool]` | `None` |  |
 | `documents` | `Optional[List[str]]` | `None` |  |
 | `attachments` | `Optional[List[Dict[str, Any]]]` | `None` |  |
-
-### Class `Candidate.Config`
-
-Pydantic configuration

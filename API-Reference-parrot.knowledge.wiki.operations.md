@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.operations
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/operations.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/operations.py)
 
 Framework-free wiki operations shared by the framework tools and the SDK MCP transport (FEAT-540 M3).
 
@@ -329,7 +329,7 @@ wiki_query — ranked page stubs for ``params.question``.
 | --- | --- | --- | --- |
 | `store` | `BaseWikiStore` |  | The wiki store (possibly federated). |
 | `params` | `WikiQueryInput` |  | Validated query arguments. |
-| `**context` | `Any` | `{}` | Unused; accepted for a uniform operation signature. |
+| `**context` | `Any` | `{}` | Uniform operation context; ``glossary_dir`` enables a definitions preamble. |
 
 Returns: `OperationResult` — class:`OperationResult` whose ``text`` is the packed result text, or the unknown-namespace message with ``is_error`` unset (the tool returned it as plain text).
 

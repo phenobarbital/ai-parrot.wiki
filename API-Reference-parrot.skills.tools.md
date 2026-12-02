@@ -1,6 +1,6 @@
 # parrot.skills.tools
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/skills/tools.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/skills/tools.py)
 
 SkillRegistry Tools for AI-Parrot Agents.
 
@@ -127,6 +127,7 @@ Tiers:
 | `learned_dir` | `Optional[Path]` | `None` | Directory where learned skills are written. When ``None`` the ``save_learned_skill`` tool is not exposed. |
 | `max_asset_bytes` | `int` | `64 * 1024` | Truncation ceiling for ``read_skill_asset``. Defaults to 64 KiB. |
 | `view_provider` | `Optional[Callable[[], Any]]` | `None` | Optional callable returning the view for the current request. A ``None`` result uses ``file_registry``. |
+| `on_saved` | `Optional[Callable[[], Awaitable[None]]]` | `None` | Optional coroutine awaited after a learned skill is hot-added, so the owning agent can refresh its views and indexes. |
 | `**kwargs` |  | `{}` |  |
 
 ### Method `SkillFileToolkit.list_skill_commands`

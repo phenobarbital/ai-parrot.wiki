@@ -1,6 +1,6 @@
 # parrot.integrations.slack.commands.queued_commands
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/slack/commands/queued_commands.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/slack/commands/queued_commands.py)
 
 Slack queued slash commands with a bounded acknowledgement path.
 

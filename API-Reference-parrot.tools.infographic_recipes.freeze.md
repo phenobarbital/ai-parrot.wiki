@@ -1,6 +1,6 @@
 # parrot.tools.infographic_recipes.freeze
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/tools/infographic_recipes/freeze.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/infographic_recipes/freeze.py)
 
 Freeze path — normalize a live session envelope + provenance into a persisted
 :class:`InfographicRecipe` (Module 6, FEAT-324, spec G2).

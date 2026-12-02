@@ -1,6 +1,6 @@
 # parrot.clients.google
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-client-google/src/parrot/clients/google/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-client-google/src/parrot/clients/google/__init__.py)
 
 ## Alias `GEMINI_OPENAI_BASE_URL`
 

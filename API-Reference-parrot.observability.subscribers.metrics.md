@@ -1,6 +1,6 @@
 # parrot.observability.subscribers.metrics
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/observability/subscribers/metrics.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/observability/subscribers/metrics.py)
 
 MetricsSubscriber — OTel counters and histograms for LLM calls.
 
@@ -85,6 +85,10 @@ Subscribe all metric handlers to *registry*.
 | --- | --- | --- | --- |
 | `registry` | `'EventRegistry'` |  | The ``EventRegistry`` to attach to. |
 
+## Alias `TENANT_ATTR`
+
+Re-exported from [`parrot.observability.attributes.TENANT_ATTR`](API-Reference-parrot.observability.attributes).
+
 ## Alias `ToolCallFailedEvent`
 
 Re-exported from [`parrot.core.events.lifecycle.events.ToolCallFailedEvent`](API-Reference-parrot.core.events.lifecycle.events).
@@ -94,3 +98,7 @@ Re-exported from [`parrot.core.events.lifecycle.events.ToolCallFailedEvent`](API
 ## Alias `resolve_gen_ai_system`
 
 Re-exported from [`parrot.observability.attributes.resolve_gen_ai_system`](API-Reference-parrot.observability.attributes).
+
+## Alias `tenant_label`
+
+Re-exported from [`parrot.observability.attributes.tenant_label`](API-Reference-parrot.observability.attributes).

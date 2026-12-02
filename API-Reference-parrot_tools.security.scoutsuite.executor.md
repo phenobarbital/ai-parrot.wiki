@@ -1,6 +1,6 @@
 # parrot_tools.security.scoutsuite.executor
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/security/scoutsuite/executor.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/security/scoutsuite/executor.py)
 
 ScoutSuite executor for running cloud security scans.
 

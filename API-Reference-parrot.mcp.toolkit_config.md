@@ -1,6 +1,6 @@
 # parrot.mcp.toolkit_config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/mcp/toolkit_config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/mcp/toolkit_config.py)
 
 Configuration models and loader for local MCP toolkit servers.
 
@@ -12,6 +12,14 @@ include/exclude, and optional LLM wiring.
 
 The loader enforces Pydantic validation with clear error messages naming the file
 and offending section/key.
+
+## Attribute `AGENT_SECTION_PREFIX`
+
+Type: `str`
+
+## Attribute `AGENT_TOOLKIT_CLASS_PATH`
+
+Type: `str`
 
 ## Class `MCPToolkitsConfig`
 
@@ -39,6 +47,37 @@ Fields:
 | `llm` | `str \| None` | `None` | Optional LLM identifier string (e.g., "openai:gpt-4o", "anthropic:claude-3-opus"). When set, the runner passes an LLMFactory-created client to the toolkit constructor as `llm_client`. When unset, tools named in the toolkit's `llm_dependent_tools` metadata are automatically excluded from exposure. |
 | `llm_kwargs` | `dict[str, Any]` |  | Optional constructor keyword arguments forwarded verbatim to `LLMFactory.create(llm, **llm_kwargs)` — e.g. `fallback_model: null`, `max_retries`, `read_timeout`. This is trusted server configuration, never an LLM-callable argument. Requires `llm` to be set, and may not contain an `llm` key (it would collide with the factory's first argument). See `examples/tool-optimizations-mcp.yaml`. |
 | `env` | `dict[str, str]` |  | Dictionary of environment variables to pass to the toolkit server process (via installer entries). Useful for API keys or secrets. |
+
+## Function `agent_section_name`
+
+Return the `.parrot/mcp-toolkits.yaml` section name for an agent.
+
+Lower-cases the name, collapses every run of characters outside ``[a-z0-9]``
+into one ``-`` and strips leading/trailing ``-``.
+
+`agent_section_name(agent_name: str) -> str`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `agent_name` | `str` |  | Registered agent name. |
+
+Returns: `str` — ``"agent-<slug>"``.
+
+Raises:
+
+- `ValueError` — The name has no ``[a-z0-9]`` character.
+
+## Function `is_agent_section`
+
+Return whether the section serves an agent through AgentToolkit.
+
+`is_agent_section(section: ToolkitSection) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `section` | `ToolkitSection` |  |  |
+
+Returns: `bool`
 
 ## Function `load_toolkits_config`
 

@@ -1,6 +1,6 @@
 # parrot.metrics.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/metrics/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/metrics/models.py)
 
 Metric definition models (FEAT-756 §2). Pure Pydantic — no a2ui / tools imports.
 

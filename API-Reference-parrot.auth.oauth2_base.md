@@ -1,6 +1,6 @@
 # parrot.auth.oauth2_base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/auth/oauth2_base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/auth/oauth2_base.py)
 
 Generic OAuth 2.0 / PKCE manager for AI-Parrot toolkits.
 

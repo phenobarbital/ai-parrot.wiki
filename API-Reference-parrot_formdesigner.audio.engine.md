@@ -1,6 +1,6 @@
 # parrot_formdesigner.audio.engine
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/parrot-formdesigner/src/parrot_formdesigner/audio/engine.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/parrot-formdesigner/src/parrot_formdesigner/audio/engine.py)
 
 Pure audio form session engine (FEAT-649, spec §3 Module 10).
 
@@ -447,6 +447,10 @@ Re-exported from [`parrot_formdesigner.core.llm_validation.LLMValidationConfig`]
 ## Alias `Lexicon`
 
 Re-exported from [`parrot_formdesigner.audio.narration.lexicon.Lexicon`](API-Reference-parrot_formdesigner.audio.narration.lexicon).
+
+## Alias `NOT_EXAMINED_MAX_FIELDS`
+
+Re-exported from [`parrot_formdesigner.core.llm_validation.NOT_EXAMINED_MAX_FIELDS`](API-Reference-parrot_formdesigner.core.llm_validation).
 
 ## Alias `Narrator`
 

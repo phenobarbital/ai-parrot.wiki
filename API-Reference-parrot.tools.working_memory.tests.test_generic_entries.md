@@ -1,6 +1,6 @@
 # parrot.tools.working_memory.tests.test_generic_entries
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/tools/working_memory/tests/test_generic_entries.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/working_memory/tests/test_generic_entries.py)
 
 Tests for generic (non-DataFrame) entry support in WorkingMemoryToolkit.
 

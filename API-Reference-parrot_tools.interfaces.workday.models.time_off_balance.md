@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.workday.models.time_off_balance
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/models/time_off_balance.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/models/time_off_balance.py)
 
 ## Class `TimeOffBalance`
 
@@ -23,5 +23,3 @@ Fields:
 | `position_id` | `Optional[str]` | `None` |  |
 | `position_title` | `Optional[str]` | `None` |  |
 | `raw_data` | `Dict[str, Any]` |  |  |
-
-### Class `TimeOffBalance.Config`

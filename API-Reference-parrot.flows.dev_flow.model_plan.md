@@ -1,6 +1,6 @@
 # parrot.flows.dev_flow.model_plan
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_flow/model_plan.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_flow/model_plan.py)
 
 Per-seat LLM configuration for a dev-flow run (FEAT-486, Module 1).
 

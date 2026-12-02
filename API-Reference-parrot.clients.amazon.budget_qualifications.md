@@ -1,6 +1,6 @@
 # parrot.clients.amazon.budget_qualifications
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/budget_qualifications.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/budget_qualifications.py)
 
 Strict-qualification registry for Bedrock/Mantle question budgets (FEAT-550, spec §2.5).
 

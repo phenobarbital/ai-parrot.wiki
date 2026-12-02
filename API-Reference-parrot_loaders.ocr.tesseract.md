@@ -1,6 +1,6 @@
 # parrot_loaders.ocr.tesseract
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-loaders/src/parrot_loaders/ocr/tesseract.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-loaders/src/parrot_loaders/ocr/tesseract.py)
 
 Tesseract OCR backend for parrot_loaders.
 

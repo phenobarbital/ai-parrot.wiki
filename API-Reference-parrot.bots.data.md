@@ -1,6 +1,6 @@
 # parrot.bots.data
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/bots/data.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/data.py)
 
 PandasAgent.
 A specialized agent for data analysis using pandas DataFrames.
@@ -25,10 +25,6 @@ Re-exported from [`parrot.models.responses.AgentResponse`](API-Reference-parrot.
 
 Re-exported from [`parrot.bots.agent.BasicAgent`](API-Reference-parrot.bots.agent).
 
-## Alias `ConversationTurn`
-
-Re-exported from [`parrot.memory.abstract.ConversationTurn`](API-Reference-parrot.memory.abstract).
-
 ## Alias `DATAFRAME_CONTEXT_LAYER`
 
 Re-exported from [`parrot.bots.prompts.domain_layers.DATAFRAME_CONTEXT_LAYER`](API-Reference-parrot.bots.prompts.domain_layers).
@@ -40,6 +36,21 @@ Re-exported from [`parrot.bots.prompts.domain_layers.DATA_INSTRUCTIONS_LAYER`](A
 ## Attribute `DEFAULT_OUTPUT_MODE_ROUTES`
 
 Type: `Dict[str, List[str]]`
+
+## Class `DataRouteDecision`
+
+Structured decision returned by the lightweight DatasetManager router.
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `route` | `DataToolRoute` | `DataToolRoute.DATA_ANALYSIS` | 'conversational' for greetings, introductions, thanks, or general capability/meta questions answerable without tools; 'non_data_tools' for glossary, skill, or memory operations that do not touch datasets; 'data_analysis' for any question requiring dataset inspection, querying, calculations, forecasting, or charts. |
+| `reason` | `str` | `''` | Short 1-sentence rationale for logging. |
+
+## Class `DataToolRoute`
+
+Per-turn tool-injection route decided by the PandasAgent dataset router.
 
 ## Alias `DatasetManager`
 
@@ -61,6 +72,14 @@ Fields:
 | `data` | `List[Dict[str, Any]]` |  | Records (list of row dicts) |
 | `shape` | `Tuple[int, int]` |  | (rows, columns) |
 | `columns` | `List[str]` |  | Column names |
+
+## Alias `GuardrailContext`
+
+Re-exported from [`parrot.bots.guardrails.base.GuardrailContext`](API-Reference-parrot.bots.guardrails.base).
+
+## Alias `GuardrailStage`
+
+Re-exported from [`parrot.bots.guardrails.base.GuardrailStage`](API-Reference-parrot.bots.guardrails.base).
 
 ## Alias `IntentRouterConfig`
 
@@ -112,13 +131,41 @@ Features:
 | `output_routing` | `bool` | `False` | When True, activate the pre-LLM embedding-based output-mode router (FEAT-224) so the agent auto-selects STRUCTURED_CHART/TABLE/MAP from the user's phrasing. Opt-in because it lazy-loads a SentenceTransformer (``embeddings`` extra) and encodes a phrase bank at ``configure()`` time. |
 | `output_routing_config` | `Optional[IntentRouterConfig]` | `None` | Optional :class:`IntentRouterConfig` to override the default bilingual phrase bank / thresholds. When provided, it takes precedence over the ``output_routing`` flag's default config (and must set ``enable_output_mode_routing=True`` to activate). |
 | `python_repl_execution_mode` | `Optional[str]` | `None` | Forwarded to the internal ``PythonPandasTool`` as its ``execution_mode`` — ``"worker"`` (default, persistent sandboxed worker process) or ``"inprocess"`` (escape hatch: generated code runs inside the host process, no process isolation/rlimits/SIGKILL deadline; see ``PythonREPLTool.__init__``). ``None`` (the default) falls through to that tool's own resolution, which reads the ``PYTHON_REPL_EXECUTION_MODE`` environment variable (fallback ``"worker"``) — so a subclass or caller can pin a mode per-agent, per-instance, without touching the deployment environment. |
+| `python_repl_executor_max_workers` | `Optional[int]` | `None` | Forwarded to the internal ``PythonPandasTool`` as ``executor_max_workers``. ``None`` (the default) auto-sizes the REPL thread pool to the ``WorkerPool`` capacity (max workers + prewarm), avoiding the "shared executor undersized" warning. |
+| `dataset_router` | `bool` | `False` | When True (or when the class attribute ``dataset_router`` is True), hold the REPL/Prophet/ToJson and DatasetManager tools out of the persistent tool registry and inject them per request only when the router classifies the turn as data analysis (FEAT-931). |
+| `dataset_router_model` | `Optional[str]` | `None` | Model used by the Tier 1 router call. ``None`` falls back to the client's lightweight model. |
+| `dataset_router_timeout` | `Optional[float]` | `None` | Seconds before the Tier 1 router call fails open to ``data_analysis``. ``None`` uses the class attribute ``dataset_router_timeout`` (3.0 by default); any explicit value, 3.0 included, overrides it. |
 | `**kwargs` |  | `{}` | Additional configuration |
 
 Attributes:
 
 | Attribute | Type | Description |
 | --- | --- | --- |
+| `dataset_router` | `bool` |  |
+| `dataset_router_model` | `Optional[str]` |  |
+| `dataset_router_timeout` | `float` |  |
 | `queries` | `Union[List[str], dict]` |  |
+| `dataframes` | `Dict[str, pd.DataFrame]` | The active DataFrames the current call sees.  Inside :meth:`session_dataset_manager_scope` these are the bound session DatasetManager's active frames; elsewhere the agent's own mirror, rebuilt by :meth:`_sync_dataframes_from_dm`. Concurrent requests on one shared agent never read each other's frames. |
+| `df_metadata` | `Dict[str, Dict[str, Any]]` | Metadata for :attr:`dataframes`: built per read inside a session scope, else the agent's own mirror. |
+
+### Method `PandasAgent.session_dataset_manager_scope`
+
+Use ``dm`` as this request's DatasetManager without attaching it to the shared agent.
+
+Every read of ``self._dataset_manager``, ``self.dataframes`` and ``self.df_metadata`` in the current
+context (the per-request data tool bundle, the prompt catalog, Prophet, drained artifacts) reads ``dm``
+until the block exits; other requests keep their own. The caller wires ``dm``'s change callbacks.
+Nothing on the shared agent is written while ``dm`` is bound, so exit only unbinds it, unless
+:meth:`attach_dm` replaced the agent's own DatasetManager meanwhile: then the agent-level state is
+synced from the new one.
+
+`session_dataset_manager_scope(dm: DatasetManager) -> Iterator[DatasetManager]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `dm` | `DatasetManager` |  | The session-scoped DatasetManager for this request. |
+
+Returns: `Iterator[DatasetManager]`
 
 ### Method `PandasAgent.attach_dm`
 
@@ -126,6 +173,10 @@ Attach a DatasetManager to this agent.
 
 The DatasetManager provides the data catalog. Active datasets
 will be registered to PythonPandasTool when the agent is configured.
+This replaces the agent's own DatasetManager for every caller; to
+give one request a session DatasetManager on a shared agent, use
+:meth:`session_dataset_manager_scope` instead. Called inside such a
+scope, the sync is deferred to the scope's exit.
 
 `attach_dm(dm: DatasetManager) -> None`
 
@@ -250,6 +301,18 @@ Remove a DataFrame from the agent's context via DatasetManager.
 
 Returns: `str` — Success message
 
+### Method `PandasAgent.session_data_tool_scope`
+
+Use ``pandas_tool`` as this request's REPL without registering it anywhere (router-enabled agents).
+
+`session_data_tool_scope(pandas_tool: Optional[PythonPandasTool]) -> Iterator[None]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `pandas_tool` | `Optional[PythonPandasTool]` |  |  |
+
+Returns: `Iterator[None]`
+
 ### Method `PandasAgent.list_dataframes`
 
 Get a list of all DataFrames loaded in the agent's context.
@@ -289,9 +352,33 @@ Fields:
 | --- | --- | --- | --- |
 | `explanation` | `str` |  | Clear, text-based explanation of the analysis performed. Include insights, findings, and interpretation of the data. Do NOT embed the full result table here — the table is delivered separately via 'data'/'data_variable'. A short highlight of a few rows is acceptable when it aids the narrative. |
 | `data` | `Optional[PandasTable]` | `None` | Set to null. ALWAYS use `data_variable` instead — the system retrieves ALL rows automatically. Only populate this field when the result is a tiny inline table (≤5 rows) not backed by a variable.\nFormat when used: {'columns': [...], 'rows': [[...], [...], ...]}.\nCRITICAL: All numeric values in rows MUST be raw numbers. NEVER include currency symbols ($, €, £), percent signs (%), thousands separators (commas), or any other formatting. Return 764539.74 NOT '$764,539.74'. Return 85.3 NOT '85.3%'. |
-| `data_variable` | `Optional[str]` | `None` | PREFERRED way to return tabular results: the exact variable name your executed Python code assigned the result DataFrame to (e.g. 'result_df'). ALWAYS set this when your code produced a result DataFrame this turn, regardless of its size — the system retrieves the full DataFrame from memory automatically. Only declare variables your executed code actually created. |
-| `data_variables` | `Optional[List[str]]` | `None` | List of variable names holding result DataFrames when the response involves multiple datasets. Each variable is resolved and included as a separate entry in the response data. Use this instead of 'data_variable' when 2 or more datasets are involved. |
+| `data_variable` | `Optional[str]` | `None` | PREFERRED way to return tabular results: the exact variable name your executed Python code assigned the result DataFrame to (e.g. 'result_df'). ALWAYS set this when your code produced a result DataFrame this turn, regardless of its size — the system retrieves the full DataFrame from memory automatically. Only declare variables your executed code actually created. Use JSON null (not the string 'None' or 'null') when no variable applies. |
+| `data_variables` | `Optional[List[str]]` | `None` | List of variable names holding result DataFrames when the response involves multiple datasets. Each variable is resolved and included as a separate entry in the response data. Use this instead of 'data_variable' when 2 or more datasets are involved. Use JSON null when no variables apply; omit null entries from the list. |
 | `code` | `Optional[Union[str, Dict[str, Any]]]` | `None` | The Python code used for analysis OR the Code generated under request (e.g. JSON definition for a Altair/Vega Chart). |
+
+### Method `PandasAgentResponse.normalize_data_variable`
+
+Normalize textual nulls without changing actual variable references.
+
+`normalize_data_variable(value: Any) -> Any`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `value` | `Any` |  | Raw variable reference from the structured response. |
+
+Returns: `Any` — None for empty or textual null values, otherwise the original value.
+
+### Method `PandasAgentResponse.normalize_data_variables`
+
+Remove null references while preserving order and type validation.
+
+`normalize_data_variables(value: Any) -> Any`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `value` | `Any` |  | Raw variable list from the structured response. |
+
+Returns: `Any` — References without null entries, or None when none remain. Unsupported input types pass through to Pydantic validation.
 
 ### Method `PandasAgentResponse.parse_data`
 
@@ -332,6 +419,10 @@ Re-exported from [`parrot.bots.prompts.builder.PromptBuilder`](API-Reference-par
 ## Alias `PythonPandasTool`
 
 Re-exported from [`parrot.tools.pythonpandas.PythonPandasTool`](API-Reference-parrot.tools.pythonpandas).
+
+## Alias `RequestToolPreparation`
+
+Re-exported from [`parrot.bots.base.RequestToolPreparation`](API-Reference-parrot.bots.base).
 
 ## Alias `STATIC_DIR`
 
@@ -376,6 +467,14 @@ Re-exported from [`parrot.tools.json_tool.ToJsonTool`](API-Reference-parrot.tool
 
 Re-exported from [`parrot.outputs.a2ui.artifacts.attach_structured_artifact`](API-Reference-parrot.outputs.a2ui.artifacts).
 
+## Alias `bind_memory_exposure`
+
+Re-exported from [`parrot.memory.agent_memory.runtime.bind_memory_exposure`](API-Reference-parrot.memory.agent_memory.runtime).
+
+## Alias `bind_memory_scope`
+
+Re-exported from [`parrot.memory.agent_memory.runtime.bind_memory_scope`](API-Reference-parrot.memory.agent_memory.runtime).
+
 ## Alias `build_component_prompt`
 
 Re-exported from [`parrot.outputs.a2ui.inline.prompt.build_component_prompt`](API-Reference-parrot.outputs.a2ui.inline.prompt).
@@ -383,6 +482,10 @@ Re-exported from [`parrot.outputs.a2ui.inline.prompt.build_component_prompt`](AP
 ## Alias `component_model`
 
 Re-exported from [`parrot.outputs.a2ui.catalog._model.component_model`](API-Reference-parrot.outputs.a2ui.catalog._model).
+
+## Alias `current_memory_exposure`
+
+Re-exported from [`parrot.memory.agent_memory.runtime.current_memory_exposure`](API-Reference-parrot.memory.agent_memory.runtime).
 
 ## Alias `current_memory_key_id`
 
@@ -400,6 +503,14 @@ Re-exported from [`parrot.observability.context.current_user_id`](API-Reference-
 
 Re-exported from [`parrot.outputs.a2ui.inline.emitter.emit_inline_component`](API-Reference-parrot.outputs.a2ui.inline.emitter).
 
+## Alias `enter_active_skill_scope`
+
+Re-exported from [`parrot.skills.tenancy.enter_active_skill_scope`](API-Reference-parrot.skills.tenancy).
+
+## Alias `exit_active_skill_scope`
+
+Re-exported from [`parrot.skills.tenancy.exit_active_skill_scope`](API-Reference-parrot.skills.tenancy).
+
 ## Alias `finalize_a2ui_response`
 
 Re-exported from [`parrot.outputs.a2ui.emission.finalize_a2ui_response`](API-Reference-parrot.outputs.a2ui.emission).
@@ -414,6 +525,14 @@ Re-exported from [`parrot.registry.routing.route_labels.is_inline_component`](AP
 
 ## Attribute `logger`
 
+## Alias `reset_memory_exposure`
+
+Re-exported from [`parrot.memory.agent_memory.runtime.reset_memory_exposure`](API-Reference-parrot.memory.agent_memory.runtime).
+
+## Alias `reset_memory_scope`
+
+Re-exported from [`parrot.memory.agent_memory.runtime.reset_memory_scope`](API-Reference-parrot.memory.agent_memory.runtime).
+
 ## Alias `resolve_route_banks`
 
 Re-exported from [`parrot.registry.routing.route_bank.resolve_route_banks`](API-Reference-parrot.registry.routing.route_bank).
@@ -425,3 +544,7 @@ Re-exported from [`parrot.utils.paths.secure_path`](API-Reference-parrot.utils.p
 ## Alias `set_output_shape`
 
 Re-exported from [`parrot.registry.routing.route_labels.set_output_shape`](API-Reference-parrot.registry.routing.route_labels).
+
+## Alias `with_call_identity`
+
+Re-exported from [`parrot.bots.base.with_call_identity`](API-Reference-parrot.bots.base).

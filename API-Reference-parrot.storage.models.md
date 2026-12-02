@@ -1,6 +1,6 @@
 # parrot.storage.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/storage/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/storage/models.py)
 
 Data models for chat persistence.
 
@@ -216,6 +216,103 @@ Deserialize from dictionary.
 
 Returns: `ChatMessage`
 
+## Class `ChatStorageTurn`
+
+Full audit record of one conversation turn (spec FEAT-886 §2 Data Models).
+
+``agent_id`` is the agent NAME (the ChatStorage key); ``chatbot_id`` is the bot's
+``memory_key_id`` and may differ. ``timestamp`` and ``sequence`` are emitter-owned
+and immutable once stored.
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `schema_version` | `int` | `2` |  |
+| `turn_id` | `str` |  |  |
+| `user_id` | `str` |  |  |
+| `session_id` | `str` |  |  |
+| `agent_id` | `str` |  |  |
+| `chatbot_id` | `Optional[str]` | `None` |  |
+| `timestamp` | `datetime` |  |  |
+| `sequence` | `int` | `0` |  |
+| `user_message` | `str` |  |  |
+| `assistant_response` | `str` |  |  |
+| `context_used` | `Optional[str]` | `None` |  |
+| `tools_used` | `List[str]` |  |  |
+| `tool_invocations` | `List[Dict[str, Any]]` |  |  |
+| `error` | `Optional[str]` | `None` |  |
+| `token_count` | `Optional[Dict[str, Any]]` | `None` |  |
+| `state` | `str` | `'raw'` |  |
+| `norm_version` | `Optional[str]` | `None` |  |
+| `metadata` | `Dict[str, Any]` |  |  |
+| `presentation` | `TurnPresentation` |  |  |
+
+### Method `ChatStorageTurn.from_event_payload`
+
+Build from a ``TurnCompletedEvent`` payload.
+
+`from_event_payload(payload: Dict[str, Any]) -> ChatStorageTurn`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `payload` | `Dict[str, Any]` |  |  |
+
+Returns: `ChatStorageTurn`
+
+Raises:
+
+- `InvalidTurnPayloadError` — ``turn_id``, ``user_id``, ``session_id``, ``agent_name``
+or a parseable timestamp is missing (permanent defect — never retried).
+
+### Method `ChatStorageTurn.from_row`
+
+Tolerant reader for rows written before and after FEAT-886.
+
+A row carrying ``schema_version >= 2`` is the current layout. A row without it is
+legacy: missing fields default, ``tool_calls`` map to ``tool_invocations`` and the
+reported ``schema_version`` is ``1``. ``user_id`` / ``agent_id`` / ``session_id`` are
+used only when the row itself does not carry them (legacy rows don't: they are key
+parts of the backend row).
+
+`from_row(row: Dict[str, Any], *, user_id: str = '', agent_id: str = '', session_id: str = '') -> ChatStorageTurn`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `row` | `Dict[str, Any]` |  |  |
+| `user_id` | `str` | `''` |  |
+| `agent_id` | `str` | `''` |  |
+| `session_id` | `str` | `''` |  |
+
+Returns: `ChatStorageTurn`
+
+### Method `ChatStorageTurn.to_row`
+
+JSON-safe dict for ``ConversationBackend.put_turn``.
+
+``timestamp`` is ISO-8601 UTC and ``sequence`` an int: the backends derive their
+chronological index from exactly these two keys.
+
+`to_row() -> Dict[str, Any]`
+
+Returns: `Dict[str, Any]`
+
+### Method `ChatStorageTurn.to_conversation_turn`
+
+Project onto the working-memory turn; ``presentation`` is dropped.
+
+`to_conversation_turn() -> ConversationTurn`
+
+Returns: `ConversationTurn`
+
+### Method `ChatStorageTurn.to_messages`
+
+The user + assistant dicts ``ChatStorage.load_conversation`` returns, with rich fields.
+
+`to_messages() -> List[Dict[str, Any]]`
+
+Returns: `List[Dict[str, Any]]`
+
 ## Class `Conversation`
 
 Conversation metadata — one document per session in DocumentDB.
@@ -274,6 +371,14 @@ Deserialize from dictionary.
 | `data` | `Dict[str, Any]` |  |  |
 
 Returns: `Conversation`
+
+## Alias `ConversationTurn`
+
+Re-exported from [`parrot.memory.abstract.ConversationTurn`](API-Reference-parrot.memory.abstract).
+
+## Alias `InvalidTurnPayloadError`
+
+Re-exported from [`parrot.storage.errors.InvalidTurnPayloadError`](API-Reference-parrot.storage.errors).
 
 ## Class `MessageRole`
 
@@ -337,6 +442,10 @@ Fields:
 | `archived` | `bool` | `False` |  |
 | `tags` | `List[str]` |  |  |
 
+## Alias `TokenCount`
+
+Re-exported from [`parrot.memory.compaction.models.TokenCount`](API-Reference-parrot.memory.compaction.models).
+
 ## Class `ToolCall`
 
 A single tool invocation within a turn.
@@ -376,3 +485,19 @@ Deserialize from dictionary.
 | `data` | `Dict[str, Any]` |  |  |
 
 Returns: `ToolCall`
+
+## Alias `ToolInvocation`
+
+Re-exported from [`parrot.memory.compaction.models.ToolInvocation`](API-Reference-parrot.memory.compaction.models).
+
+## Alias `ToolStatus`
+
+Re-exported from [`parrot.memory.compaction.models.ToolStatus`](API-Reference-parrot.memory.compaction.models).
+
+## Alias `TurnPresentation`
+
+Re-exported from [`parrot.memory.persistence.TurnPresentation`](API-Reference-parrot.memory.persistence).
+
+## Alias `TurnState`
+
+Re-exported from [`parrot.memory.compaction.models.TurnState`](API-Reference-parrot.memory.compaction.models).

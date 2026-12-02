@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.nodes.bug_intake
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/nodes/bug_intake.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/nodes/bug_intake.py)
 
 BugIntakeNode — bug-specific intake hook for the dev-loop flow.
 

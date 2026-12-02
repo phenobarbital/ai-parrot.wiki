@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.review_checkpoint
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/sdd/scripts/review_checkpoint.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/sdd/scripts/review_checkpoint.py)
 
 Prepare, validate, or record the durable review handoff from authoritative local state.
 

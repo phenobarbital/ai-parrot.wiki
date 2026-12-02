@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.pdf_to_markdown
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/pageindex/pdf_to_markdown.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/pageindex/pdf_to_markdown.py)
 
 PDF → per-page markdown extraction for PageIndex.
 
@@ -103,3 +103,7 @@ Raises:
 - `FileNotFoundError` — pdf_path missing.
 
 ## Attribute `logger`
+
+## Alias `pymupdf`
+
+Re-exported from [`parrot.knowledge.pageindex._pymupdf.pymupdf`](API-Reference-parrot.knowledge.pageindex._pymupdf).

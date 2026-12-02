@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.sources.deltatable
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/deltatable.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/deltatable.py)
 
 DeltaTableSource — DataSource subclass for Delta Lake tables.
 

@@ -1,12 +1,16 @@
 # parrot.sdd.techwiki.api
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/sdd/techwiki/api.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/sdd/techwiki/api.py)
 
 API reference generator — static analysis via griffe, one Markdown page per module.
 
 ## Class `GriffeUnavailable`
 
 Raised when the optional static-analysis dependency is unavailable.
+
+## Attribute `NATIVE_SKIP_KIND`
+
+## Attribute `NATIVE_SKIP_REASON`
 
 ## Class `RenderedPage`
 
@@ -69,6 +73,10 @@ clients, server handlers...). Loading each portion on its own and merging the *p
 (see :func:`generate`) keeps every satellite module in the reference. A root that a distribution does
 not contain is skipped, so griffe is never allowed to fall back to an installed copy.
 
+Inspection is disabled: griffe only visits ``.py`` / ``.pyi`` files, so a configured module is never
+imported. A compiled module without a source or stub is dropped by griffe and reported by
+:func:`_native_modules` instead.
+
 `load_packages(cfg: TechwikiConfig, root: Path) -> 'list[griffe.Module]'`
 
 | Parameter | Type | Default | Description |
@@ -101,3 +109,15 @@ disappearing, so re-exports elsewhere can link it.
 | `section` | `str` | `'API Reference'` | Wiki section the page belongs to (``TechwikiConfig.reference_section``). |
 
 Returns: `RenderedPage | None` — A rendered page, or ``None`` for a module with neither public members nor a child module page. The page title is the bare module name: it becomes part of the wiki page name, which must stay free of ``:`` and the other characters ``actions/upload-artifact`` rejects.
+
+## Function `strict_failures`
+
+Return the skipped entries that fail ``--strict``: every entry except native-module ones.
+
+`strict_failures(skipped: Sequence[Mapping[str, Any]]) -> list[Mapping[str, Any]]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `skipped` | `Sequence[Mapping[str, Any]]` |  | Skipped-module entries as returned by :func:`generate`. |
+
+Returns: `list[Mapping[str, Any]]` — The entries whose ``kind`` is not ``"native"``, in input order.

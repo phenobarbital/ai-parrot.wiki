@@ -1,6 +1,6 @@
 # parrot_tools.legal.librarian.flow
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-tools/src/parrot_tools/legal/librarian/flow.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/legal/librarian/flow.py)
 
 The retrieval DAG (FEAT-449 §2 Overview flow, §3 M6).
 

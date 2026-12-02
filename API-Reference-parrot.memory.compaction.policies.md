@@ -1,6 +1,6 @@
 # parrot.memory.compaction.policies
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/memory/compaction/policies.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/compaction/policies.py)
 
 Per-tool prune policies for per-turn conversation compaction (FEAT-525).
 
@@ -71,6 +71,10 @@ Returns: `PrunedInvocation`
 
 Re-exported from [`parrot.memory.compaction.models.Limit`](API-Reference-parrot.memory.compaction.models).
 
+## Alias `MessagePart`
+
+Re-exported from [`parrot.memory.parts.MessagePart`](API-Reference-parrot.memory.parts).
+
 ## Alias `Omission`
 
 Re-exported from [`parrot.memory.compaction.models.Omission`](API-Reference-parrot.memory.compaction.models).
@@ -107,10 +111,14 @@ Returns: `PrunedInvocation` — The rendered line plus any newly created omissio
 
 One invocation's rendered PRUNED-view line, plus any new omissions.
 
+``parts`` are the ``tool_use`` + ``tool_result`` parts matching ``notice``; a custom policy may leave it
+empty (the caller then wraps ``notice`` in one ``text`` part).
+
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `notice` | `str` |  |  |
 | `omissions` | `Tuple[Omission, ...]` |  |  |
+| `parts` | `Tuple[MessagePart, ...]` | `()` |  |
 
 Fields:
 
@@ -118,6 +126,7 @@ Fields:
 | --- | --- | --- | --- |
 | `notice` | `str` |  |  |
 | `omissions` | `Tuple[Omission, ...]` |  |  |
+| `parts` | `Tuple[MessagePart, ...]` | `()` |  |
 
 ## Class `QueryPolicy`
 
@@ -183,15 +192,31 @@ Re-exported from [`parrot.memory.compaction.omission.content_id`](API-Reference-
 
 Build the shared ``"- {tool} {ok|error}[ {Ns}] in=... {body}"`` line.
 
+Derived from :func:`format_invocation_parts` so a line and its parts cannot drift apart.
+
 `format_invocation_line(inv: ToolInvocation, *, limit: Limit, body: str) -> str`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `inv` | `ToolInvocation` |  | The invocation being rendered. Its ``input`` is canonicalized and truncated for the ``in=`` field — pass a copy with a narrowed ``input`` (e.g. via :func:`dataclasses.replace`) to show a restricted summary instead of the full arguments. |
+| `inv` | `ToolInvocation` |  | The invocation being rendered. Pass a copy with a narrowed ``input`` (e.g. via :func:`dataclasses.replace`) to show a restricted summary instead of the full arguments. |
 | `limit` | `Limit` |  | ``limit.max_input_chars`` bounds the ``in=`` field. |
-| `body` | `str` |  | Already-rendered notice / error fragment(s), joined with a single space and appended after ``in=...``. |
+| `body` | `str` |  | Already-rendered notice / error fragment(s), appended after ``in=...``. |
 
 Returns: `str` — The formatted line.
+
+## Function `format_invocation_parts`
+
+The ``tool_use`` header part and, when ``body`` is non-empty, the ``tool_result`` part of one line.
+
+`format_invocation_parts(inv: ToolInvocation, *, limit: Limit, body: str) -> Tuple[MessagePart, ...]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `inv` | `ToolInvocation` |  | The invocation being rendered (its ``input`` is canonicalized and truncated for ``in=``). |
+| `limit` | `Limit` |  | ``limit.max_input_chars`` bounds the ``in=`` field. |
+| `body` | `str` |  | Already-rendered notice / error fragment(s), joined with a single space. |
+
+Returns: `Tuple[MessagePart, ...]` — ``(tool_use,)`` or ``(tool_use, tool_result)``.
 
 ## Function `get_policy`
 
@@ -224,9 +249,7 @@ Returns: `str` — ``<tool-output-omitted tool="..." chars="..." id="..."[ wm=".
 
 ## Function `prune_turn`
 
-Render the PRUNED-view ``<tool-activity>`` suffix for a turn.
-
-Pure: does not read ``context_used`` and does not mutate ``turn``.
+Render the PRUNED-view ``<tool-activity>`` suffix for a turn (derived from :func:`prune_turn_parts`).
 
 `prune_turn(turn: ConversationTurn, *, limit: Limit = Limit(), policies: Optional[Dict[str, PrunePolicy]] = None) -> Tuple[str, Tuple[Omission, ...]]`
 
@@ -234,9 +257,27 @@ Pure: does not read ``context_used`` and does not mutate ``turn``.
 | --- | --- | --- | --- |
 | `turn` | `ConversationTurn` |  | The turn to render. |
 | `limit` | `Limit` | `Limit()` | Bounds on each rendered line. |
-| `policies` | `Optional[Dict[str, PrunePolicy]]` | `None` | When given, consulted before the module registry / built-in alias table for each invocation's tool name. |
+| `policies` | `Optional[Dict[str, PrunePolicy]]` | `None` | Consulted before the module registry for each tool name. |
 
-Returns: `Tuple[str, Tuple[Omission, ...]]` — A tuple of ``(assistant_suffix, omissions)``. ``assistant_suffix`` is ``""`` for a turn with no invocations; otherwise it wraps one line per invocation in ``<tool-activity>...</tool-activity>``, followed by a recovery hint line **iff** at least one ``<tool-output-omitted`` notice was emitted.
+Returns: `Tuple[str, Tuple[Omission, ...]]` — ``(assistant_suffix, omissions)``; ``assistant_suffix`` is ``""`` for a turn with no invocations.
+
+## Function `prune_turn_parts`
+
+PRUNED-view parts of a turn (``()`` for a turn with no invocations) plus new omissions.
+
+Pure: does not read ``context_used`` and does not mutate ``turn``. A custom policy that returns no
+``parts`` contributes one ``text`` part holding its rendered line. When at least one
+``<tool-output-omitted`` notice was emitted, a trailing recovery-hint ``text`` part is appended.
+
+`prune_turn_parts(turn: ConversationTurn, *, limit: Limit = Limit(), policies: Optional[Dict[str, PrunePolicy]] = None) -> Tuple[Tuple[MessagePart, ...], Tuple[Omission, ...]]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `turn` | `ConversationTurn` |  | The turn to render. |
+| `limit` | `Limit` | `Limit()` | Bounds on each rendered line. |
+| `policies` | `Optional[Dict[str, PrunePolicy]]` | `None` | When given, consulted before the module registry / built-in alias table. |
+
+Returns: `Tuple[Tuple[MessagePart, ...], Tuple[Omission, ...]]` — ``(parts, omissions)``.
 
 ## Function `register_policy`
 
@@ -248,3 +289,7 @@ Register (or override) the policy used for ``tool_name``.
 | --- | --- | --- | --- |
 | `tool_name` | `str` |  | The exact tool name to match. |
 | `policy` | `PrunePolicy` |  | The policy to use for it. |
+
+## Alias `render_parts_text`
+
+Re-exported from [`parrot.memory.parts.render_parts_text`](API-Reference-parrot.memory.parts).

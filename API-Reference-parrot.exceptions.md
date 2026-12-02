@@ -1,6 +1,6 @@
 # parrot.exceptions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/exceptions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/exceptions.py)
 
 Parrot exception hierarchy.
 
@@ -61,6 +61,27 @@ Return the message of the exception.
 `get() -> str`
 
 Returns: `str` — The exception message as a string.
+
+## Class `ResponseRefusedError`
+
+Raised when a provider refuses a request instead of returning a parsed result.
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `message` | `str` |  |  |
+| `*args` | `Any` | `()` |  |
+| `category` | `Optional[str]` | `None` |  |
+| `explanation` | `Optional[str]` | `None` |  |
+| `model` | `Optional[str]` | `None` |  |
+| `**kwargs` | `Any` | `{}` |  |
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `category` |  | Provider refusal category, when supplied. |
+| `explanation` |  | Provider explanation text, when supplied. |
+| `model` |  | Model identifier used for the call, when supplied. |
 
 ## Class `SpeechGenerationError`
 

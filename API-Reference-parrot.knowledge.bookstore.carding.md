@@ -1,6 +1,6 @@
 # parrot.knowledge.bookstore.carding
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/bookstore/carding.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/bookstore/carding.py)
 
 Card derivation helpers — slugs, ToC digests, and LLM carding.
 
@@ -59,15 +59,16 @@ Returns: `str`
 
 Deterministic card draft when no LLM is configured.
 
-Title comes from the de-slugified filename stem; topics from the
-top-level chapter titles.
+Title comes from the ebook metadata when available, otherwise from the
+de-slugified filename stem; topics from the top-level chapter titles.
 
-`fallback_card_fields(file_path: Path, toc_entries: list[TocEntry]) -> CardDraft`
+`fallback_card_fields(file_path: Path, toc_entries: list[TocEntry], *, metadata_title: str | None = None) -> CardDraft`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `file_path` | `Path` |  | The ingested source file. |
 | `toc_entries` | `list[TocEntry]` |  | Structured ToC from :func:`derive_toc`. |
+| `metadata_title` | `str \| None` | `None` | Book title extracted from EPUB/MOBI metadata. |
 
 Returns: `CardDraft`
 

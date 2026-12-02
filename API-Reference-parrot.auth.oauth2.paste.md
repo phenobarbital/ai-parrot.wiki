@@ -1,6 +1,6 @@
 # parrot.auth.oauth2.paste
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/auth/oauth2/paste.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/auth/oauth2/paste.py)
 
 Parse a pasted OAuth redirect URL (moved from parrot_tools/jira_cli.py, FEAT-774 M6).
 

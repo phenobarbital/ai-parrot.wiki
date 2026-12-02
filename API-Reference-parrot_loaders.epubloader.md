@@ -1,6 +1,6 @@
 # parrot_loaders.epubloader
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-loaders/src/parrot_loaders/epubloader.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-loaders/src/parrot_loaders/epubloader.py)
 
 EPUB ingestion preserving navigation identities and section relationships.
 

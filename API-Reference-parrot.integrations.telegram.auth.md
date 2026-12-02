@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.auth
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/telegram/auth.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/auth.py)
 
 Telegram user authentication — strategies and session management.
 

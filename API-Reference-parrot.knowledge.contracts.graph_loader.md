@@ -1,6 +1,6 @@
 # parrot.knowledge.contracts.graph_loader
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/contracts/graph_loader.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/contracts/graph_loader.py)
 
 Full-catalog contracts graph publication (FEAT-539 M5).
 

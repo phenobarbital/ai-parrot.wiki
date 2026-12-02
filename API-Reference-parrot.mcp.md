@@ -1,6 +1,6 @@
 # parrot.mcp
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/mcp/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/mcp/__init__.py)
 
 MCP integration for AI-Parrot.
 
@@ -55,6 +55,7 @@ pages listed below rather than here.
 ## Submodules
 
 - [`parrot.mcp.adapter`](API-Reference-parrot.mcp.adapter)
+- [`parrot.mcp.agent_toolkit`](API-Reference-parrot.mcp.agent_toolkit)
 - [`parrot.mcp.agent_tools`](API-Reference-parrot.mcp.agent_tools)
 - [`parrot.mcp.client`](API-Reference-parrot.mcp.client)
 - [`parrot.mcp.context`](API-Reference-parrot.mcp.context)

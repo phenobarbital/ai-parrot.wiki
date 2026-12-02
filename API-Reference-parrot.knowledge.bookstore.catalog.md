@@ -1,6 +1,6 @@
 # parrot.knowledge.bookstore.catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/bookstore/catalog.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/bookstore/catalog.py)
 
 SQLite + FTS5 catalog store for Bookstore cards.
 
@@ -116,15 +116,42 @@ Returns: `Optional[BookCard]`
 
 ### Method `CatalogStore.list_cards`
 
-All cards, ordered by title.
+Cards of one ``kind`` ordered by title; ``None`` returns every row.
 
-`list_cards() -> list[BookCard]`
+`list_cards(kind: Optional[str] = 'book') -> list[BookCard]`
 
-Returns: `list[BookCard]`
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `kind` | `Optional[str]` | `'book'` | ``"book"`` (default), ``"notes"``, or ``None`` for all rows. |
+
+Returns: `list[BookCard]` — The matching cards, ordered by title.
+
+### Method `CatalogStore.notebook_for`
+
+The ``kind='notes'`` row whose ``notes_for == book_id``, or ``None``.
+
+`notebook_for(book_id: str) -> Optional[BookCard]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `book_id` | `str` |  | The book whose notebook is wanted. |
+
+Returns: `Optional[BookCard]` — The notebook card, or ``None`` when the book has none.
+
+### Method `CatalogStore.library_notebook`
+
+The ``kind='notes'`` row with ``notes_for IS NULL`` (tree ``_library_notes``), or ``None``.
+
+`library_notebook() -> Optional[BookCard]`
+
+Returns: `Optional[BookCard]`
 
 ### Method `CatalogStore.taken_slugs`
 
-Book ids already used in this catalog.
+Every id already used in this catalog — books AND notebooks.
+
+Deliberately not kind-filtered (unlike :meth:`list_cards` / :meth:`search`): a notebook's tree name
+(``<book>_notes``) must stay taken so slug allocation can never reuse it.
 
 `taken_slugs() -> set[str]`
 
@@ -155,7 +182,7 @@ Insert or replace edges, canonicalising symmetric pairs.
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `relations` | `list[BookRelation]` |  | Edges to persist. Existing rows sharing the canonical ``(src, dst, rel)`` key are replaced. |
+| `relations` | `list[BookRelation]` |  | Edges to persist. Existing rows sharing the canonical ``(src, dst, rel)`` key are replaced, except a ``origin="manual"`` row by a computed (non-manual) edge. |
 
 ### Method `CatalogStore.delete_relations`
 

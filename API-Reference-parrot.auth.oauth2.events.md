@@ -1,6 +1,6 @@
 # parrot.auth.oauth2.events
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/auth/oauth2/events.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/auth/oauth2/events.py)
 
 Connection lifecycle events (FEAT-773 M4): notifier registry + audit + optional bus.
 

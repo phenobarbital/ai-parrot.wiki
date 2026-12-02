@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.decisions.inventory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/inventory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/inventory.py)
 
 Consistent decision inventory snapshot and eligibility predicate (FEAT-784 M5).
 

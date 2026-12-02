@@ -1,6 +1,6 @@
 # parrot.skills.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/skills/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/skills/models.py)
 
 SkillRegistry Models for AI-Parrot Framework.
 
@@ -157,19 +157,35 @@ Fields:
 | `assets_dir` | `Path \| None` | `None` | Filesystem dir for composite skills; None for single-file. |
 | `global_only` | `bool` | `False` | Tenant skill trees may not shadow this skill by name or trigger (FEAT-707). |
 | `suggestions` | `list[SkillSuggestion]` |  | Follow-up chips emitted when this skill is the turn's skill (FEAT-752). |
-| `MAX_TOKENS` | `int` | `1000` |  |
+| `procedure` | `dict[str, Any] \| None` | `None` | Optional graph fields (FEAT-891); validated into a ProcedureSpec by the producer. |
+| `MAX_TOKENS` | `int` | `1500` |  |
 
-### Method `SkillDefinition.validate_token_count`
+## Class `SkillLoadReject`
 
-Reject skills whose body exceeds the token limit.
+One rejected file with an inspectable reason.
 
-`validate_token_count(v: int) -> int`
+Fields:
 
-| Parameter | Type | Default | Description |
+| Field | Type | Default | Description |
 | --- | --- | --- | --- |
-| `v` | `int` |  |  |
+| `path` | `Path` |  |  |
+| `name` | `str \| None` | `None` |  |
+| `reason` | `Literal['token_limit', 'invalid']` |  |  |
+| `detail` | `str` |  |  |
+| `token_count` | `int \| None` | `None` |  |
+| `max_tokens` | `int \| None` | `None` |  |
 
-Returns: `int`
+## Class `SkillLoadReport`
+
+Agent/view discovery result at the effective body limit.
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `max_tokens` | `int` |  |  |
+| `loaded` | `list[str]` |  |  |
+| `rejected` | `list[SkillLoadReject]` |  |  |
 
 ## Class `SkillMetadata`
 
@@ -256,6 +272,16 @@ Fields:
 | `label` | `str` |  |  |
 | `prompt` | `str` |  |  |
 | `output_mode` | `str \| None` | `None` |  |
+
+## Class `SkillTokenLimitError`
+
+A parsed skill body exceeds the effective limit.
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `name` | `str` |  |  |
+| `token_count` | `int` |  |  |
+| `max_tokens` | `int` |  |  |
 
 ## Class `SkillVersion`
 

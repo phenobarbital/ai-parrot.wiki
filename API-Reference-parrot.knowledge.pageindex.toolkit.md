@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/knowledge/pageindex/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/pageindex/toolkit.py)
 
 Agent-facing toolkit for PageIndex.
 
@@ -108,12 +108,14 @@ Toolkit exposing search / retrieve / insert tools over PageIndex trees.
 | `optimizer_settings` | `Optional['OptimizerSettings \| dict']` | `None` |  |
 | `llm_client` | `Optional[AbstractClient]` | `None` | An :class:`AbstractClient` (what ``parrot mcp-local`` passes); wrapped into ``PageIndexLLMAdapter(client=llm_client, model=model)``. Mutually exclusive with ``adapter``. |
 | `max_result_chars` | `Optional[int]` | `None` | Upper bound on the text :meth:`retrieve` returns; ``None`` = unbounded. |
+| `read_only` | `bool` | `False` | Hide every tool in :attr:`write_tools` from :meth:`get_tools` and refuse direct write calls with :class:`PageIndexWriteDenied`. |
 | `**kwargs` | `Any` | `{}` |  |
 
 Attributes:
 
 | Attribute | Type | Description |
 | --- | --- | --- |
+| `write_tools` | `frozenset[str]` |  |
 | `llm_dependent_tools` | `frozenset[str]` |  |
 | `has_llm` | `bool` | True when an LLM adapter is configured (LLM walk and ingest tools available). |
 
@@ -698,6 +700,10 @@ Raises:
 
 - `KeyError` — If ``node_id`` does not exist.
 - `ValueError` — If no update field is set.
+
+## Class `PageIndexWriteDenied`
+
+A write tool was refused for ``tree_name`` by the active write policy.
 
 ## Alias `PromptInjectionDetector`
 

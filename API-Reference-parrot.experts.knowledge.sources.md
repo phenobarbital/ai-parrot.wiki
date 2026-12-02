@@ -1,6 +1,6 @@
 # parrot.experts.knowledge.sources
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot/src/parrot/experts/knowledge/sources/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/experts/knowledge/sources/__init__.py)
 
 Knowledge source adapters, one per KnowledgeSourceKind (FEAT-778 M5).
 
@@ -10,6 +10,7 @@ Knowledge source adapters, one per KnowledgeSourceKind (FEAT-778 M5).
 - [`parrot.experts.knowledge.sources.base`](API-Reference-parrot.experts.knowledge.sources.base)
 - [`parrot.experts.knowledge.sources.bookstore`](API-Reference-parrot.experts.knowledge.sources.bookstore)
 - [`parrot.experts.knowledge.sources.bundled`](API-Reference-parrot.experts.knowledge.sources.bundled)
+- [`parrot.experts.knowledge.sources.episodes`](API-Reference-parrot.experts.knowledge.sources.episodes)
 - [`parrot.experts.knowledge.sources.graphindex`](API-Reference-parrot.experts.knowledge.sources.graphindex)
 - [`parrot.experts.knowledge.sources.kb`](API-Reference-parrot.experts.knowledge.sources.kb)
 - [`parrot.experts.knowledge.sources.wiki`](API-Reference-parrot.experts.knowledge.sources.wiki)

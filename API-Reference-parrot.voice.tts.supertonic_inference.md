@@ -1,6 +1,6 @@
 # parrot.voice.tts.supertonic_inference
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/voice/tts/supertonic_inference.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/voice/tts/supertonic_inference.py)
 
 Supertonic ONNX inference wiring (4-graph flow-matching TTS).
 

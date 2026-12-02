@@ -1,6 +1,6 @@
 # parrot.integrations.telegram
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-integrations/src/parrot/integrations/telegram/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/__init__.py)
 
 Telegram Integration for AI-Parrot Agents.
 
@@ -43,6 +43,7 @@ Example YAML configuration (env/telegram_bots.yaml):
 - [`parrot.integrations.telegram.manager`](API-Reference-parrot.integrations.telegram.manager)
 - [`parrot.integrations.telegram.mcp_commands`](API-Reference-parrot.integrations.telegram.mcp_commands)
 - [`parrot.integrations.telegram.mcp_persistence`](API-Reference-parrot.integrations.telegram.mcp_persistence)
+- [`parrot.integrations.telegram.mcp_persistence_redis`](API-Reference-parrot.integrations.telegram.mcp_persistence_redis)
 - [`parrot.integrations.telegram.models`](API-Reference-parrot.integrations.telegram.models)
 - [`parrot.integrations.telegram.oauth2_callback`](API-Reference-parrot.integrations.telegram.oauth2_callback)
 - [`parrot.integrations.telegram.office365_commands`](API-Reference-parrot.integrations.telegram.office365_commands)

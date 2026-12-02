@@ -1,6 +1,6 @@
 # parrot.squawk.config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-squawk/src/parrot/squawk/config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-squawk/src/parrot/squawk/config.py)
 
 Deployment settings for Squawk, read through ``parrot.conf.config`` (env / navconfig).
 

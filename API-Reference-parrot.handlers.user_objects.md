@@ -1,6 +1,6 @@
 # parrot.handlers.user_objects
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-server/src/parrot/handlers/user_objects.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/user_objects.py)
 
 UserObjectsHandler - Session-Scoped User Object Management
 ===========================================================
@@ -8,6 +8,10 @@ Manages session-scoped ToolManager and DatasetManager instances for users.
 
 Extracted from AgentTalk to reduce complexity and centralize user object
 configuration logic.
+
+## Alias `DatasetEntry`
+
+Re-exported from [`parrot.tools.dataset_manager.DatasetEntry`](API-Reference-parrot.tools.dataset_manager).
 
 ## Alias `DatasetManager`
 
@@ -114,3 +118,7 @@ Returns: `DatasetManager` — DatasetManager instance (either existing from sess
 ## Alias `list_users_integrations`
 
 Re-exported from [`parrot.auth.oauth2.persistence.list_users_integrations`](API-Reference-parrot.auth.oauth2.persistence).
+
+## Alias `request_scoped_copy`
+
+Re-exported from [`parrot.tools.dataset_manager.sources.request_scoped_copy`](API-Reference-parrot.tools.dataset_manager.sources).

@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.comparison.projection
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.1.3/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/comparison/projection.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/comparison/projection.py)
 
 Projection of shelf scores onto the public ComplianceResult vocabulary (FEAT-574).
 
