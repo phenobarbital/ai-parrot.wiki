@@ -1,6 +1,6 @@
 # parrot.roost.codec
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/roost/codec.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/roost/codec.py)
 
 Envelope codecs (FEAT-747 M9, resolved Q2). Sync, bytes-safe.
 

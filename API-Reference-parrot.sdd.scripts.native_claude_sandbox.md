@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.native_claude_sandbox
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/sdd/scripts/native_claude_sandbox.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/sdd/scripts/native_claude_sandbox.py)
 
 Compile the strict Claude Code native sandbox policy for SDD sessions (FEAT-768).
 
@@ -42,6 +42,22 @@ Public entry point to probe whether Bubblewrap can create the namespaces a sandb
 | `executable` | `str` |  | Resolved path to the Bubblewrap executable. |
 
 Returns: `tuple[bool, str]` — Whether Bubblewrap is usable and a human-readable failure reason.
+
+## Function `configure_codex_review`
+
+Provision an opt-in, worktree-bound review exception from primary-checkout policy.
+
+No exception is installed in legacy, off or degraded modes. The private runtime and
+all its control paths must be outside every worker-writable root. Credentials stay
+in the operator's existing Codex home; the policy contains paths only.
+
+`configure_codex_review(cwd: Path, settings: dict[str, Any], env: dict[str, str]) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `cwd` | `Path` |  |  |
+| `settings` | `dict[str, Any]` |  |  |
+| `env` | `dict[str, str]` |  |  |
 
 ## Function `experience_isolation_env`
 
@@ -331,6 +347,18 @@ Reject paths outside native allowances or in protected control areas.
 Raises:
 
 - `ValueError` — If the destination is not permitted.
+
+## Function `validate_review_command`
+
+Validate the single launcher-owned exception before the hook rewrites Bash.
+
+`validate_review_command(command: str) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `command` | `str` |  |  |
+
+Returns: `bool`
 
 ## Function `warm_tiktoken_cache`
 

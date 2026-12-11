@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.graph_store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/ontology/graph_store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/ontology/graph_store.py)
 
 ArangoDB wrapper for ontology graph operations.
 
@@ -369,17 +369,9 @@ Re-exported from [`parrot.knowledge.ontology.schema.TraversalPattern`](API-Refer
 
 Re-exported from [`parrot.knowledge.ontology.exceptions.TraversalPatternUnavailable`](API-Reference-parrot.knowledge.ontology.exceptions).
 
-## Class `UpsertResult`
+## Alias `UpsertResult`
 
-Result of a batch upsert operation.
-
-Fields:
-
-| Field | Type | Default | Description |
-| --- | --- | --- | --- |
-| `inserted` | `int` | `0` |  |
-| `updated` | `int` | `0` |  |
-| `unchanged` | `int` | `0` |  |
+Re-exported from [`parrot.knowledge.ontology.contracts.UpsertResult`](API-Reference-parrot.knowledge.ontology.contracts).
 
 ## Attribute `logger`
 

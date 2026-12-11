@@ -1,6 +1,6 @@
 # parrot.clients.amazon.nova.generation
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/nova/generation.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/nova/generation.py)
 
 NovaGeneration — Nova Canvas image + Nova Reel video generation (FEAT-315).
 
@@ -23,6 +23,12 @@ AWS facts (verified 2026-07-17, spec §6 "Verified AWS Facts"):
 
 See ``sdd/specs/novaclient-amazon-aws.spec.md`` (§3 Module 4) for the full
 design.
+
+Retired (2026-12-07): AWS took Nova Canvas and Nova Reel out of service on
+2026-09-30 and names no replacement. Both stay the defaults so the methods
+fail fast: ``translate()`` raises
+:class:`~parrot.clients.amazon.models.RetiredModelError` before any S3 or
+Bedrock call is made.
 
 ## Alias `AIMessage`
 
@@ -78,6 +84,11 @@ Generate image(s) via Amazon Nova Canvas.
 
 Returns: `AIMessage` — class:`AIMessage` with ``images`` (saved file paths, if ``output_directory`` was given) and ``output`` (base64 strings or file paths per ``as_base64``).
 
+Raises:
+
+- `RetiredModelError` — When the model has reached end of life — the
+default ``"nova-canvas"`` has, since 2026-09-30.
+
 ### Method `NovaGeneration.video_generation`
 
 Generate a video via Amazon Nova Reel.
@@ -104,6 +115,9 @@ Returns: `AIMessage` — class:`AIMessage` whose ``output``/``images`` (well, th
 
 Raises:
 
+- `RetiredModelError` — When the model has reached end of life — the
+default ``"nova-reel"`` has, since 2026-09-30. Raised before
+the S3 output location is resolved.
 - `ValueError` — When no S3 output location can be resolved.
 - `InvokeError` — When the Reel job reaches ``Failed`` status or
 does not complete within *timeout*.

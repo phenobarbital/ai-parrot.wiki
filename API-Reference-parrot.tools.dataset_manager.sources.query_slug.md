@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.sources.query_slug
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/query_slug.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/query_slug.py)
 
 QuerySlugSource and MultiQuerySlugSource implementations.
 
@@ -93,6 +93,7 @@ Schema prefetch performs a 1-row query to infer column names and dtypes.
 | `multi_output` | `Optional[str]` | `None` | When ``is_multiquery`` is True, the name of the output frame to select from a MultiQS dict result. Falls back to ``"result"``, then to the single frame when there is only one. |
 | `principal` | `Optional['QSPrincipal']` | `None` | Optional FEAT-150 ``QSPrincipal`` forwarded to QS/MultiQS for in-process slug PBAC enforcement. Never part of ``cache_key``. |
 | `definition` | `Optional['LoadedDefinition']` | `None` | Optional pre-resolved QuerySource ``LoadedDefinition``, forwarded to QS/MultiQS. |
+| `require_filterable` | `bool` | `False` | When True, refuse to run a definition that would ignore ``permanent_filter`` (raw or non-SQL), so a tenant filter is never dropped. |
 
 Attributes:
 
@@ -100,6 +101,7 @@ Attributes:
 | --- | --- | --- |
 | `has_builtin_cache` | `bool` |  |
 | `cache_key` | `str` | Stable Redis cache key for this source. |
+| `catalog_confined` | `bool` |  |
 
 ### Method `QuerySlugSource.describe`
 

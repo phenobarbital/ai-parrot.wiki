@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.builders
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/outputs/a2ui/builders.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/outputs/a2ui/builders.py)
 
 Typed deterministic A2UI v1.0 envelope builders (Module 5, decision D1a).
 
@@ -302,7 +302,7 @@ component, any unknown component, and (FEAT-473 G8) any inlined ``data``/
 directly. ``component_id`` defaults to ``"root"`` so the envelope
 satisfies the v1.0 wire's root requirement (spec G6) out of the box.
 
-`build_surface(component: str, properties: dict[str, Any], *, surface_id: str, component_id: str = _ROOT_COMPONENT_ID, data_model: dict[str, Any] | None = None, origin: ProducerOrigin = ProducerOrigin.LLM, metadata: ComponentMetadata | None = None, surface_metadata: SurfaceMetadata | None = None) -> CreateSurface`
+`build_surface(component: str, properties: dict[str, Any], *, surface_id: str, component_id: str = _ROOT_COMPONENT_ID, data_model: dict[str, Any] | None = None, origin: ProducerOrigin = ProducerOrigin.LLM, props_mode: Literal['report', 'raise'] = 'report', allow_interactions: bool = True, metadata: ComponentMetadata | None = None, surface_metadata: SurfaceMetadata | None = None) -> CreateSurface`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -312,6 +312,8 @@ satisfies the v1.0 wire's root requirement (spec G6) out of the box.
 | `component_id` | `str` | `_ROOT_COMPONENT_ID` |  |
 | `data_model` | `dict[str, Any] \| None` | `None` |  |
 | `origin` | `ProducerOrigin` | `ProducerOrigin.LLM` |  |
+| `props_mode` | `Literal['report', 'raise']` | `'report'` | ``"report"`` (default) only logs cosmetic prop findings, so every deterministic wrapper keeps working; tests pass ``"raise"`` (FEAT-950 D8). |
+| `allow_interactions` | `bool` | `True` | ``False`` for inline-authored surfaces: ``interactions`` is rejected with ``INTERACTION_NOT_ALLOWED_INLINE`` (D14). |
 | `metadata` | `ComponentMetadata \| None` | `None` | Optional component-level metadata (e.g. carrying ``extensions.parrot_optional``) to attach to the root component (FEAT-499). Wins over any ``"metadata"`` key inside ``properties``. Omitted entirely (no key emitted) when ``None``. |
 | `surface_metadata` | `SurfaceMetadata \| None` | `None` | Optional SURFACE-level metadata (FEAT-598) set on ``CreateSurface.metadata``; independent of the root component's metadata. |
 

@@ -1,6 +1,6 @@
 # parrot.memory.agent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/agent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/memory/agent.py)
 
 Simple in-memory storage for agent question/answer pairs keyed by turn_id.
 

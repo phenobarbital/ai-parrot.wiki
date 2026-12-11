@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.browser_login
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/browser_login.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/browser_login.py)
 
 Browser-mode Telegram login (FEAT-854).
 

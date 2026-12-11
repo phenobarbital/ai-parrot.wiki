@@ -1,6 +1,6 @@
 # parrot.integrations.liveavatar.broadcast.voice_relay
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/broadcast/voice_relay.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/broadcast/voice_relay.py)
 
 Broadcast-owned voice session and response relay (FEAT-537 — Module 4).
 

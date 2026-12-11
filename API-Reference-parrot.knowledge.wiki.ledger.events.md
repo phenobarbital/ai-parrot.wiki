@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.ledger.events
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/events.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/events.py)
 
 ## Class `InsightRecordedPayload`
 
@@ -46,6 +46,23 @@ Fields:
 | `resolved_by` | `str \| None` | `None` |  |
 
 ## Attribute `IssueKind`
+
+## Class `IssueLinkedPayload`
+
+Link a ledger issue to its external tracker ticket (FEAT-986).
+
+Carries ticket keys only. Never put a URL, a host or a credential here: the event
+is committed to the shared log.
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `system` | `Literal['jira']` | `'jira'` |  |
+| `key` | `str` |  | External ticket key, e.g. NAV-1234 |
+| `parent_key` | `str \| None` | `None` | Parent (Epic) key |
+| `group` | `str` |  | Feature group: FEAT-<NNN> or 'unassigned' |
+| `done` | `bool` | `False` | True once the ticket was finished in the tracker |
 
 ## Class `IssueOpenedPayload`
 

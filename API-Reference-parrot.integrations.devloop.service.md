@@ -1,6 +1,6 @@
 # parrot.integrations.devloop.service
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/devloop/service.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/devloop/service.py)
 
 Channel-neutral dispatch service (spec §3 Module 8, FEAT-555).
 

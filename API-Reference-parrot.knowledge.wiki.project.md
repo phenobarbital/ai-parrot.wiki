@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.project
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/project.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/project.py)
 
 Per-repository wiki configuration for the ``wikitoolkit`` CLI.
 
@@ -631,14 +631,21 @@ Returns: `dict[str, Any]` — Connection params dict for ``AsyncDB("arangodb", p
 
 Directory a namespace entry's relative paths resolve against.
 
-`resolve_entry_base(origin: str, root: Path) -> Path`
+A repo entry normally resolves against ``root``. Parrot's local state (``.parrot/``) lives only in
+the primary checkout, so when ``root`` is a linked worktree and a relative ``target`` is missing
+under it but present under the primary checkout, the primary checkout is the base. That lets a
+committed ``.parrot/wiki.json`` carry a machine-independent entry such as
+``{"store": ".parrot/experience"}``.
+
+`resolve_entry_base(origin: str, root: Path, target: str | None = None) -> Path`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `origin` | `str` |  | ``"repo"`` or ``"global"`` (as returned by :func:`merge_namespaces`). |
 | `root` | `Path` |  | The repository root, used for ``"repo"`` entries. |
+| `target` | `str \| None` | `None` | The entry's path/store/vault value, when the caller has one. |
 
-Returns: `Path` — The repo root for repo entries, :func:`parrot_home` for global ones.
+Returns: `Path` — The repo root (or the primary checkout, see above) for repo entries, :func:`parrot_home` for global ones.
 
 ## Function `resolve_git_common_dir`
 

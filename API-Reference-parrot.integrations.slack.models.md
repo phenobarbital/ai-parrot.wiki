@@ -1,6 +1,6 @@
 # parrot.integrations.slack.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/slack/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/slack/models.py)
 
 Data models for Slack bot configuration.
 

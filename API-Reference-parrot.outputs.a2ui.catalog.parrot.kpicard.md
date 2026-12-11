@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog.parrot.kpicard
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/kpicard.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/kpicard.py)
 
 A2UI ``KPICard`` catalog component (Module 5, FEAT-470 TASK-2539 — v1.0 lowering).
 
@@ -41,6 +41,18 @@ Lower a KPICard to a Basic Catalog ``Card{child: Column}`` tree.
 | `data_model` | `dict[str, Any]` |  |  |
 
 Returns: `BasicTree`
+
+## Alias `LENGTH_CAPS`
+
+Re-exported from [`parrot.outputs.a2ui.catalog.parrot._interactions.LENGTH_CAPS`](API-Reference-parrot.outputs.a2ui.catalog.parrot._interactions).
+
+## Alias `TONE_THRESHOLDS_SCHEMA`
+
+Re-exported from [`parrot.outputs.a2ui.catalog.parrot._interactions.TONE_THRESHOLDS_SCHEMA`](API-Reference-parrot.outputs.a2ui.catalog.parrot._interactions).
+
+## Alias `interactions_schema`
+
+Re-exported from [`parrot.outputs.a2ui.catalog.parrot._interactions.interactions_schema`](API-Reference-parrot.outputs.a2ui.catalog.parrot._interactions).
 
 ## Alias `register_component`
 

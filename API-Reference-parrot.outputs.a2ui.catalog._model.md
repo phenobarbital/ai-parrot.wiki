@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog._model
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/_model.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/_model.py)
 
 Catalog JSON Schema -> Pydantic model, for ``structured_output`` (FEAT-755).
 
@@ -25,12 +25,13 @@ Returns ``component_cls.SOURCE_MODEL`` verbatim when the component declares one
 (only ``Graph`` does in v1 — round-tripping ``GraphSpec`` through ``GRAPH_SCHEMA``
 would discard its validators), else generates from ``definition.schema_``.
 
-`component_model(component: str, catalog_id: Optional[str] = None) -> type[BaseModel]`
+`component_model(component: str, catalog_id: Optional[str] = None, *, exclude: tuple[str, ...] = ()) -> type[BaseModel]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `component` | `str` |  | The registered component name. |
 | `catalog_id` | `Optional[str]` | `None` | Optional catalog id for an exact lookup. |
+| `exclude` | `tuple[str, ...]` | `()` | Property names to drop from the generated model (ignored for SOURCE_MODEL). |
 
 Returns: `type[BaseModel]` — The (cached) Pydantic model class.
 

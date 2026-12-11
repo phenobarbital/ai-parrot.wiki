@@ -1,6 +1,6 @@
 # parrot.stores.kb.redis
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/stores/kb/redis.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/stores/kb/redis.py)
 
 Redis-backed knowledge base primitives.
 

@@ -1,8 +1,12 @@
 # parrot.flows.dev_loop.test_scope.mirror
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/mirror.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/mirror.py)
 
 Mirror-of-directories test selection, moved verbatim from QANode (FEAT-563 M1).
+
+## Alias `PythonLayout`
+
+Re-exported from [`parrot.flows.dev_loop.test_scope.layout.PythonLayout`](API-Reference-parrot.flows.dev_loop.test_scope.layout).
 
 ## Function `deepest_existing_dir`
 
@@ -52,14 +56,17 @@ Resolve one changed path to an existing test module, never a directory.
 
 A changed test module maps to itself. A source module maps to the first
 existing ``test_<name>.py`` at the corresponding package-test depth,
-walking towards the distribution's tests root.
+walking towards the distribution's tests root: ``packages/<dist>/tests``
+for ``packages/<dist>/src/…``, the repository-root ``tests/`` for a src or
+flat layout (FEAT-916).
 
-`pytest_file_target_for(path: str, worktree_path: str) -> str | None`
+`pytest_file_target_for(path: str, worktree_path: str, layout: PythonLayout | None = None) -> str | None`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `path` | `str` |  | A repo-relative changed file path. |
 | `worktree_path` | `str` |  | Root the path is relative to. |
+| `layout` | `PythonLayout \| None` | `None` | The tree's Python layout; detected from ``worktree_path`` when omitted. |
 
 Returns: `str | None` — An existing repo-relative test file, or ``None`` when no file maps.
 
@@ -67,14 +74,15 @@ Returns: `str | None` — An existing repo-relative test file, or ``None`` when 
 
 Map changed files to existing test files only, sorted and de-duplicated.
 
-`pytest_file_targets(files: Sequence[str], worktree_path: str) -> list[str]`
+`pytest_file_targets(files: Sequence[str], worktree_path: str, layout: PythonLayout | None = None) -> list[str]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `files` | `Sequence[str]` |  |  |
-| `worktree_path` | `str` |  |  |
+| `files` | `Sequence[str]` |  | Changed file paths, repo-relative. |
+| `worktree_path` | `str` |  | Root the paths are relative to. |
+| `layout` | `PythonLayout \| None` | `None` | The tree's Python layout; detected once from ``worktree_path`` when omitted. |
 
-Returns: `list[str]`
+Returns: `list[str]` — Existing repo-relative test files.
 
 ## Function `pytest_target_for`
 

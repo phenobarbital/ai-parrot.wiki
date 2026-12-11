@@ -1,6 +1,6 @@
 # parrot_tools.querysource.config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/querysource/config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/querysource/config.py)
 
 QuerysourceToolkit configuration model (FEAT-593).
 
@@ -21,3 +21,5 @@ Fields:
 | `forced_conditions` | `dict[str, Any] \| None` | `None` |  |
 | `dsn` | `str \| None` | `None` |  |
 | `multiquery_timeout` | `float` | `600.0` |  |
+| `data_catalog` | `CatalogGrant \| None` | `None` |  |
+| `allow_uncataloged` | `bool` | `False` |  |

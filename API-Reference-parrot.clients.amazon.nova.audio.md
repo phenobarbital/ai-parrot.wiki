@@ -1,6 +1,6 @@
 # parrot.clients.amazon.nova.audio
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/nova/audio.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/nova/audio.py)
 
 NovaAudio — bidirectional voice streaming mixin for NovaClient (FEAT-315).
 
@@ -46,6 +46,10 @@ is composed into :class:`~parrot.clients.google.client.GoogleGenAIClient`.
 
 See ``sdd/specs/novaclient-amazon-aws.spec.md`` (§3 Module 3) for the full
 design.
+
+## Alias `HitlAuditUnavailable`
+
+Re-exported from [`parrot.human.journal.HitlAuditUnavailable`](API-Reference-parrot.human.journal).
 
 ## Alias `LiveCompletionUsage`
 

@@ -1,6 +1,6 @@
 # parrot.memory.dream.service
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/dream/service.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/memory/dream/service.py)
 
 BrainService — the single object the memory integration layer builds (FEAT-889 M5).
 
@@ -76,7 +76,7 @@ Returns: `list[DreamCycleReport]`
 
 ### Method `BrainService.forget_derived`
 
-Delete pages named by the episodes' ``consolidated_into`` metadata.
+Delete finalized pages and every page an interrupted publication may have written.
 
 `forget_derived(tenant_id: str, episodes: Sequence[EpisodicMemory]) -> list[str]`
 

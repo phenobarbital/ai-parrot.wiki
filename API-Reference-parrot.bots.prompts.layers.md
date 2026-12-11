@@ -1,6 +1,6 @@
 # parrot.bots.prompts.layers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/prompts/layers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/prompts/layers.py)
 
 Composable prompt layer system.
 
@@ -103,5 +103,7 @@ When a layer's variables get resolved.
 ## Attribute `SECURITY_LAYER`
 
 ## Attribute `TOOLS_LAYER`
+
+## Attribute `USERDATA_LAYER`
 
 ## Attribute `USER_SESSION_LAYER`

@@ -1,6 +1,6 @@
 # parrot_tools.s3
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/s3/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/s3/__init__.py)
 
 parrot_tools.s3 — Agnostic S3 report reader toolkit and utilities.
 

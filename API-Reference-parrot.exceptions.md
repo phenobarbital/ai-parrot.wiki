@@ -1,6 +1,6 @@
 # parrot.exceptions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/exceptions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/exceptions.py)
 
 Parrot exception hierarchy.
 
@@ -62,6 +62,27 @@ Return the message of the exception.
 
 Returns: `str` — The exception message as a string.
 
+## Class `PublicAgentError`
+
+An error an agent reports to its client on purpose (FEAT-973).
+
+Everything on it is shown to the caller: never put internal text, paths or secrets in it.
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `message` | `str` |  | Text for the client. |
+| `code` | `str` |  | Machine-readable code, ``^[a-z][a-z0-9_]{0,63}$``. |
+| `details` | `Optional[Mapping[str, Any]]` | `None` | Extra public fields (JSON object). Copied into a plain dict. |
+| `status` | `int` | `422` | HTTP status of the non-streaming response (400–599). |
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `code` | `str` |  |
+| `details` | `dict[str, Any]` |  |
+| `status` | `int` |  |
+
 ## Class `ResponseRefusedError`
 
 Raised when a provider refuses a request instead of returning a parsed result.
@@ -115,3 +136,31 @@ Attributes:
 | --- | --- | --- |
 | `finish_reason` | `Optional[str]` | Normalised finish reason (e.g. ``"max_tokens"``). |
 | `model` | `Optional[str]` | Model identifier used for the call, or ``None``. |
+
+## Function `find_public_error`
+
+Return the first ``PublicAgentError`` in ``exc`` or its ``__cause__``/``__context__`` chain.
+
+``exc`` itself counts; at most 8 links; cycle-safe. None when there is none or when ``exc`` is an
+instance of ``typed_reply_errors()`` (Q5). Never raises.
+
+`find_public_error(exc: BaseException) -> Optional[PublicAgentError]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `exc` | `BaseException` |  |  |
+
+Returns: `Optional[PublicAgentError]`
+
+## Function `typed_reply_errors`
+
+Exception types AgentTalk answers with a dedicated reply (FEAT-973 Q5).
+
+``SessionDeletedError``, ``HydrationUnavailableError`` (``parrot.memory.hydration``),
+``AuthorizationRequired`` (``parrot.auth.exceptions``), ``CredentialRequired``
+(``parrot.auth.credentials``), ``HumanInteractionInterrupt`` (``parrot.core.exceptions``).
+Imports are function-scoped: ``parrot.core.exceptions`` imports this module.
+
+`typed_reply_errors() -> tuple[type[BaseException], ...]`
+
+Returns: `tuple[type[BaseException], ...]`

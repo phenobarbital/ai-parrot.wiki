@@ -1,6 +1,6 @@
 # parrot.bots.mixins.intent_router
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/mixins/intent_router.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/mixins/intent_router.py)
 
 IntentRouterMixin — pre-RAG query routing for AI-Parrot bots.
 
@@ -115,6 +115,10 @@ Re-exported from [`parrot.registry.routing.route_labels.OutputShape`](API-Refere
 
 Re-exported from [`parrot.registry.routing.embedding_router.RouteScore`](API-Reference-parrot.registry.routing.embedding_router).
 
+## Alias `RoutedContext`
+
+Re-exported from [`parrot.registry.capabilities.models.RoutedContext`](API-Reference-parrot.registry.capabilities.models).
+
 ## Alias `RouterCandidate`
 
 Re-exported from [`parrot.registry.capabilities.models.RouterCandidate`](API-Reference-parrot.registry.capabilities.models).
@@ -142,6 +146,10 @@ Re-exported from [`parrot.skills.tenancy.current_skill_tenant`](API-Reference-pa
 ## Alias `extract_json_from_response`
 
 Re-exported from [`parrot.registry.routing.llm_helper.extract_json_from_response`](API-Reference-parrot.registry.routing.llm_helper).
+
+## Alias `internal_llm_call`
+
+Re-exported from [`parrot.bots.internal_call.internal_llm_call`](API-Reference-parrot.bots.internal_call).
 
 ## Alias `is_inline_component`
 

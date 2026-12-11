@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.flow
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/flow.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/flow.py)
 
 build_dev_loop_flow — wire the eight dev-loop nodes into an AgentsFlow.
 

@@ -1,6 +1,6 @@
 # parrot.bots.mixins.model_switching
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/mixins/model_switching.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/mixins/model_switching.py)
 
 ModelSwitchingMixin — dual-LLM model switching for AbstractBot.
 
@@ -10,7 +10,9 @@ primary one, and use it in one of two modes:
 - **fallback**: the primary client serves every call; when it raises, the
   same call is retried once on the secondary client (cross-provider
   failover — complementary to the client-level same-provider
-  ``fallback_model`` retries).
+  ``fallback_model`` retries). Since FEAT-968 this mode is served by
+  ``AbstractBot.resilience``: the mixin only translates its configuration
+  into ``resilience.secondary_llm``.
 - **contrastive**: both clients answer the same prompt concurrently and the
   results are merged into a single :class:`~parrot.models.responses.AIMessage`
   whose ``metadata['model_switching']`` attributes each answer to the model
@@ -35,8 +37,9 @@ Usage::
         model_switch_mode=ModelSwitchMode.CONTRASTIVE,
     )
 
-Limitations (v1): only non-streaming calls (``ask``) are switched;
-``ask_stream`` always uses the primary client.
+Streaming (FEAT-968): ``ask_stream`` is guarded at the first chunk only — when the primary fails (or
+exceeds ``resilience.timeout``) before yielding anything, the secondary's stream is used instead. Once a
+chunk has been yielded the stream is a passthrough. In ``contrastive`` mode ``ask_stream`` uses the primary.
 
 ## Alias `AbstractClient`
 
@@ -49,10 +52,6 @@ Re-exported from [`parrot.core.exceptions.BudgetError`](API-Reference-parrot.cor
 ## Alias `CompletionUsage`
 
 Re-exported from [`parrot.models.basic.CompletionUsage`](API-Reference-parrot.models.basic).
-
-## Alias `ConfigError`
-
-Re-exported from [`parrot.exceptions.ConfigError`](API-Reference-parrot.exceptions).
 
 ## Class `ModelSwitchMode`
 
@@ -92,45 +91,13 @@ Attributes:
 | `model_switch_mode` | `ModelSwitchMode` | :class:`ModelSwitchMode` (or its string value) selecting fallback or contrastive behavior. Default ``fallback``. |
 | `secondary_llm` | `Union[str, dict, AbstractClient, None]` | Specification of the secondary client, in any format :meth:`~parrot.bots.abstract.AbstractBot._resolve_llm_config` accepts — ``"provider:model"`` string, ``AbstractClient`` subclass or instance, or a ``model_config`` dict. Default ``None`` (switching disabled until provided). |
 
-### Method `ModelSwitchingMixin.post_configure`
-
-Build the secondary client after base configuration completes.
-
-Chains ``super().post_configure()`` first (documented contract of
-:meth:`AbstractBot.post_configure`), then resolves
-:attr:`secondary_llm` through the existing
-:meth:`~parrot.interfaces.tools.ToolInterface.configure_llm` helper so
-the secondary client gets the same tool sync and conversation memory
-as the primary.
-
-`post_configure() -> None`
-
-Raises:
-
-- `ConfigError` — If switching is enabled with a ``secondary_llm``
-spec that cannot be resolved into a client.
-
-### Method `ModelSwitchingMixin.should_switch_on`
-
-Decide whether an error from the primary triggers the secondary.
-
-Default: switch on any exception except ``asyncio.CancelledError``.
-Override for finer control (e.g. only capacity errors).
-
-`should_switch_on(error: Exception) -> bool`
-
-| Parameter | Type | Default | Description |
-| --- | --- | --- | --- |
-| `error` | `Exception` |  | The exception raised by the primary client's call. |
-
-Returns: `bool` — ``True`` to retry the call on the secondary client.
-
 ### Method `ModelSwitchingMixin.execute_llm_call`
 
-Execute the LLM call with fallback or contrastive switching.
+Run the LLM call, serving ``contrastive`` mode here and delegating the rest to the bot.
 
-Passes straight through to the primary when switching is disabled,
-no secondary client is configured, or the call is not an ``ask``.
+``contrastive`` mode with a secondary client and ``method == "ask"`` runs
+:meth:`_contrastive_call`. Everything else goes to ``super().execute_llm_call`` — in ``fallback``
+mode the bot (``AbstractBot.resilience``) performs the cross-provider fallback.
 
 `execute_llm_call(client: AbstractClient, method: str = 'ask', **llm_kwargs: Any) -> Any`
 
@@ -142,8 +109,10 @@ no secondary client is configured, or the call is not an ``ask``.
 
 Returns: `Any` — The (possibly merged/annotated) ``AIMessage``.
 
-### Method `ModelSwitchingMixin.cleanup`
+## Alias `ResiliencePolicy`
 
-Close the secondary client, then continue the cleanup chain.
+Re-exported from [`parrot.clients.models.ResiliencePolicy`](API-Reference-parrot.clients.models).
 
-`cleanup() -> None`
+## Alias `find_public_error`
+
+Re-exported from [`parrot.exceptions.find_public_error`](API-Reference-parrot.exceptions).

@@ -1,6 +1,6 @@
 # parrot.openapi
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/openapi/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/openapi/__init__.py)
 
 ## Alias `TAGS_METADATA`
 

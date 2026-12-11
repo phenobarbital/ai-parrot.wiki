@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.event_registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/event_registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/event_registry.py)
 
 Tenant-scoped form lifecycle event handler registry (FEAT-188).
 

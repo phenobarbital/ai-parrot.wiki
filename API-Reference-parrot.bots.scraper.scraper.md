@@ -1,6 +1,6 @@
 # parrot.bots.scraper.scraper
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/scraper/scraper.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/scraper/scraper.py)
 
 ScrapingAgent for AI-Parrot
 LLM-powered agent that makes intelligent decisions about web scraping

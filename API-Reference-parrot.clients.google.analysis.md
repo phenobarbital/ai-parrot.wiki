@@ -1,6 +1,6 @@
 # parrot.clients.google.analysis
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-client-google/src/parrot/clients/google/analysis.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-google/src/parrot/clients/google/analysis.py)
 
 ## Alias `AIMessage`
 
@@ -193,7 +193,7 @@ This method sends the full image, reference images, and individual crops of each
 detection to Gemini for precise identification, returning a structured list of
 IdentifiedProduct objects.
 
-`image_identification(prompt: str, image: Union[Path, bytes, Image.Image], detections: List[DetectionBox], shelf_regions: List[ShelfRegion], reference_images: Optional[Dict[str, Union[Path, bytes, Image.Image]]] = None, model: Union[str, GoogleModel] = GoogleModel.GEMINI_4_ARGON, temperature: float = 0.0, user_id: Optional[str] = None, session_id: Optional[str] = None) -> List[IdentifiedProduct]`
+`image_identification(prompt: str, image: Union[Path, bytes, Image.Image], detections: List[DetectionBox], shelf_regions: List[ShelfRegion], reference_images: Optional[Dict[str, Union[Path, bytes, Image.Image]]] = None, model: Union[str, GoogleModel] = GoogleModel.GEMINI_4_NEON, temperature: float = 0.0, user_id: Optional[str] = None, session_id: Optional[str] = None) -> List[IdentifiedProduct]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -202,7 +202,7 @@ IdentifiedProduct objects.
 | `detections` | `List[DetectionBox]` |  | A list of `DetectionBox` objects from the initial detection step. |
 | `shelf_regions` | `List[ShelfRegion]` |  | A list of `ShelfRegion` objects defining shelf boundaries. |
 | `reference_images` | `Optional[Dict[str, Union[Path, bytes, Image.Image]]]` | `None` | Optional list of images showing ideal products. |
-| `model` | `Union[str, GoogleModel]` | `GoogleModel.GEMINI_4_ARGON` | The Gemini model to use, defaulting to Gemini 2.5 Pro for its advanced vision capabilities. |
+| `model` | `Union[str, GoogleModel]` | `GoogleModel.GEMINI_4_NEON` | The Gemini model to use, defaulting to Gemini 4 Neon for its advanced vision capabilities. |
 | `temperature` | `float` | `0.0` | The sampling temperature for the model's response. |
 | `user_id` | `Optional[str]` | `None` |  |
 | `session_id` | `Optional[str]` | `None` |  |

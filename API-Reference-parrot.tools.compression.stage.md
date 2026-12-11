@@ -1,6 +1,6 @@
 # parrot.tools.compression.stage
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/compression/stage.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/compression/stage.py)
 
 ``CompressionStage`` — the pure, independently testable core of the
 tool-result compression pipeline (spec Sec 3 Module 2).

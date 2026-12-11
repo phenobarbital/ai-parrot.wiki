@@ -1,6 +1,6 @@
 # parrot.handlers.web_hitl
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/web_hitl.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/web_hitl.py)
 
 Web HITL (Human-in-the-Loop) support for AI-Parrot.
 
@@ -41,6 +41,9 @@ Fields:
 | `interaction_id` | `str` |  | UUID of the pending interaction to resolve. |
 | `value` | `Any` |  | The human's response value (type depends on ``interaction_type``). |
 | `response_type` | `Optional[str]` | `None` | Optional override for the response type. Defaults to the interaction's declared type. |
+| `delivery_id` | `str \| None` | `None` | Optional delivery correlation hint. |
+| `response_id` | `str \| None` | `None` | Optional stable source response identifier. |
+| `comment` | `Optional[str]` | `None` | Optional rationale for the decision (FEAT-996); the manager normalizes it. |
 
 ## Class `HITLResponseHandler`
 
@@ -57,8 +60,17 @@ Handle a human response submission.
 
 `post() -> web.Response`
 
-Returns: `web.Response` — 200 — ``{"ok": true, "interaction_id": "..."}`` on success. 400 — ``{"error": "..."}`` on missing/invalid request body. 404 — ``{"error": "interaction not found"}`` for unknown IDs. 503 — ``{"error": "service unavailable"}`` when the manager is not
-  configured.
+Returns: `web.Response` — 200 — ``{"ok": true, "interaction_id": "..."}`` when receipt is recorded. 400 — ``{"error": "..."}`` on missing/invalid request body. 404 — ``{"error": "interaction not found"}`` for unknown IDs. 422 — ``{"error": "comment_required", "interaction_id": "..."}`` when the
+  decision requires a comment and strict enforcement refuses it. 503 — ``{"error": "... unavailable"}`` when the manager or audit
+  journal is unavailable.
+
+## Alias `HitlAuditUnavailable`
+
+Re-exported from [`parrot.human.journal.HitlAuditUnavailable`](API-Reference-parrot.human.journal).
+
+## Alias `HitlCommentRequired`
+
+Re-exported from [`parrot.human.models.HitlCommentRequired`](API-Reference-parrot.human.models).
 
 ## Alias `HumanInteractionManager`
 

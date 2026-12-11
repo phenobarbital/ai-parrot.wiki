@@ -1,6 +1,6 @@
 # parrot.outputs.formats.slack
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-visualizations/src/parrot/outputs/formats/slack.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-visualizations/src/parrot/outputs/formats/slack.py)
 
 Slack output renderer.
 

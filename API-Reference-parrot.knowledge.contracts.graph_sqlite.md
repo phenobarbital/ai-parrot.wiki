@@ -1,6 +1,6 @@
 # parrot.knowledge.contracts.graph_sqlite
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/contracts/graph_sqlite.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/contracts/graph_sqlite.py)
 
 Async SQLite projection for the contracts ontology.
 

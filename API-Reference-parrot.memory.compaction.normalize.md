@@ -1,6 +1,6 @@
 # parrot.memory.compaction.normalize
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/compaction/normalize.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/memory/compaction/normalize.py)
 
 Stage 0 normalization for conversation turns (FEAT-525).
 

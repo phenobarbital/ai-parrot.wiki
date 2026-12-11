@@ -1,6 +1,6 @@
 # parrot.storage.hydration
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/storage/hydration.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/storage/hydration.py)
 
 ``HydrationSource`` over a ``ConversationBackend`` (FEAT-886 M14).
 
@@ -35,6 +35,7 @@ Raises:
 
 - `ValueError` — ``max_turns < 1``.
 - `HydrationNotReadyError` — the chronological index is not ready.
+- `HydrationInvalidError` — the chronological index is invalid (terminal).
 - `SessionDeletedError` — the session is tombstoned.
 - `HydrationUnavailableError` — the backend failed or a row could not be read.
 
@@ -81,6 +82,10 @@ Re-exported from [`parrot.storage.errors.ConversationDeletedError`](API-Referenc
 ## Alias `ConversationTurn`
 
 Re-exported from [`parrot.memory.abstract.ConversationTurn`](API-Reference-parrot.memory.abstract).
+
+## Alias `HydrationInvalidError`
+
+Re-exported from [`parrot.memory.hydration.HydrationInvalidError`](API-Reference-parrot.memory.hydration).
 
 ## Alias `HydrationNotReadyError`
 

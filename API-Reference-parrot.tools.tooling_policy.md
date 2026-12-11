@@ -1,6 +1,6 @@
 # parrot.tools.tooling_policy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/tooling_policy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/tooling_policy.py)
 
 Host-owned tenant tooling policy (FEAT-622 M7, review R1). Pure and synchronous: no I/O.
 

@@ -1,6 +1,6 @@
 # parrot.integrations.msteams.formdesigner_local
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/formdesigner_local.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/formdesigner_local.py)
 
 In-process FormDesigner reader for mode="local" (FEAT-734): authorize, then FormRegistry + TeamsFormRenderer.
 

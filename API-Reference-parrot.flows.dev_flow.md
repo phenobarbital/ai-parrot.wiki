@@ -1,6 +1,6 @@
 # parrot.flows.dev_flow
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_flow/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_flow/__init__.py)
 
 Dev-flow — SDD-oriented AgentsFlow for feature development (FEAT-412).
 

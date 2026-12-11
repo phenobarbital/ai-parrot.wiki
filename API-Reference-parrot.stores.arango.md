@@ -1,6 +1,6 @@
 # parrot.stores.arango
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-embeddings/src/parrot/stores/arango.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-embeddings/src/parrot/stores/arango.py)
 
 ArangoDBStore: Vector Store implementation for ArangoDB.
 
@@ -264,6 +264,33 @@ Save documents with upsert (alias for add_documents with upsert=True).
 
 Returns: `int` — Number of documents saved
 
+### Method `ArangoDBStore.delete_documents`
+
+Delete documents whose metadata field ``pk`` matches one of the given values.
+
+Connects first when the store has no connection yet. Deleting values that match
+nothing returns ``0``.
+
+`delete_documents(documents: Optional[List[Document]] = None, pk: str = 'source_type', values: Optional[Union[str, List[str]]] = None, table: Optional[str] = None, schema: Optional[str] = None, collection: Optional[str] = None, **kwargs) -> int`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `documents` | `Optional[List[Document]]` | `None` | Documents whose ``metadata[pk]`` values select what to delete; empty values are skipped. Ignored when ``values`` is given. |
+| `pk` | `str` | `'source_type'` | Metadata key to match. A dotted path such as ``source.kind`` addresses a nested attribute, as in this store's metadata filters. |
+| `values` | `Optional[Union[str, List[str]]]` | `None` | Value or values to match; takes precedence over ``documents``. |
+| `table` | `Optional[str]` | `None` | Collection name, used when ``collection`` is not given. |
+| `schema` | `Optional[str]` | `None` | Accepted for interface compatibility; ArangoDB has no schemas. |
+| `collection` | `Optional[str]` | `None` | Collection name; defaults to ``self.collection_name``. |
+| `**kwargs` |  | `{}` | Additional arguments (unused). |
+
+Returns: `int` — Number of documents deleted.
+
+Raises:
+
+- `ValueError` — If ``pk`` is not a plain attribute path, or neither ``documents``
+nor ``values`` is provided.
+- `RuntimeError` — If ArangoDB reports an error for the delete query.
+
 ### Method `ArangoDBStore.delete_documents_by_filter`
 
 Delete documents matching filter conditions.
@@ -389,10 +416,6 @@ Re-exported from [`parrot.stores.models.DistanceStrategy`](API-Reference-parrot.
 ## Alias `Document`
 
 Re-exported from [`parrot.stores.models.Document`](API-Reference-parrot.stores.models).
-
-## Alias `EMBEDDING_DEFAULT_MODEL`
-
-Re-exported from [`parrot.conf.EMBEDDING_DEFAULT_MODEL`](API-Reference-parrot.conf).
 
 ## Alias `SearchResult`
 

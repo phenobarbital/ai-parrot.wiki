@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.snippets
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/snippets/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/snippets/__init__.py)
 
 Snippet source protocol and resolver machinery (FEAT-459).
 

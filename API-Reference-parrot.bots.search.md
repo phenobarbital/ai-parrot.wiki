@@ -1,6 +1,6 @@
 # parrot.bots.search
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/search.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/search.py)
 
 WebSearchAgent implementation for the ai-parrot framework.
 
@@ -52,7 +52,7 @@ analyzes and synthesizes the search results using a synthesis prompt.
 | `name` | `str` | `'WebSearchAgent'` |  |
 | `agent_id` | `str` | `'web_search_agent'` |  |
 | `use_llm` | `str` | `'google'` |  |
-| `llm` | `str` | `'google:gemini-3-flash'` |  |
+| `llm` | `str` | `'google:gemini-3.8-flash'` |  |
 | `tools` | `Optional[List[Any]]` | `None` |  |
 | `use_builtin_search` | `bool` | `False` |  |
 | `contrastive_search` | `bool` | `False` |  |

@@ -1,6 +1,6 @@
 # parrot.server
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/server/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/server/__init__.py)
 
 AI-Parrot Server package metadata.
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.federation
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/federation.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/federation.py)
 
 Multi-wiki federation for the LLM Wiki (FEAT-450).
 

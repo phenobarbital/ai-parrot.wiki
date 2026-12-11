@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.brief_meta
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/sdd/scripts/brief_meta.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/sdd/scripts/brief_meta.py)
 
 Brief frontmatter model and worktree/index planning for ``/sdd-brief`` (FEAT-698).
 
@@ -35,12 +35,15 @@ Fields:
 | `source` | `BriefSource` |  |  |
 | `jira_issue_key` | `str \| None` | `None` |  |
 | `ledger_issue` | `str \| None` | `None` |  |
+| `ledger_issues` | `list[str]` |  |  |
+| `claim_actor` | `str \| None` | `None` |  |
 | `created` | `str` |  |  |
 
 Attributes:
 
 | Attribute | Type | Description |
 | --- | --- | --- |
+| `issue_ids` | `list[str]` | Every ledger issue of the brief, primary first, de-duplicated.  ``ledger_issues`` when set (with ``ledger_issue`` moved first), else ``[ledger_issue]``, else ``[]``. |
 | `feature_id` | `str` | Index identity: ``BRIEF-<KEY>``. |
 | `brief_path` | `str` | Repo-relative path of the brief document. |
 | `index_path` | `str` | Repo-relative path of the per-brief index. |
@@ -57,6 +60,8 @@ Fields:
 | `type` | `SourceType` |  |  |
 | `ref` | `str` |  |  |
 | `url` | `str \| None` | `None` |  |
+
+## Attribute `ReviewProfile`
 
 ## Alias `SddConfig`
 
@@ -117,6 +122,26 @@ Raises:
 
 - `ValueError` — When ``slug``/``key`` are not safe ref components, or
 ``base_branch`` is not one of the configured long-lived branches.
+
+## Function `decide_review_profile`
+
+Return the sdd-worker review profile for a brief (FEAT-965).
+
+"light" only when ALL hold: ``task_count == 1``; ``base_branch`` is not the configured
+``hotfix_base``; ``max_severity`` is None, "minor" or "low"; "vulnerability" is not in ``kinds``.
+Otherwise "full". Pure.
+
+`decide_review_profile(*, task_count: int, base_branch: str, max_severity: str | None = None, kinds: Sequence[str] = (), config: SddConfig | None = None) -> ReviewProfile`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `task_count` | `int` |  |  |
+| `base_branch` | `str` |  |  |
+| `max_severity` | `str \| None` | `None` |  |
+| `kinds` | `Sequence[str]` | `()` |  |
+| `config` | `SddConfig \| None` | `None` |  |
+
+Returns: `ReviewProfile`
 
 ## Function `emit_brief_frontmatter`
 
@@ -187,12 +212,14 @@ Re-exported from [`parrot.sdd.config.worktree_root_setting`](API-Reference-parro
 
 Write ``sdd/briefs/<slug>.index.json`` and return its path.
 
-`write_brief_index(meta: BriefMeta, tasks: list[dict[str, Any]], worktree_root: Path) -> Path`
+`write_brief_index(meta: BriefMeta, tasks: list[dict[str, Any]], worktree_root: Path, *, max_severity: str | None = None, kinds: Sequence[str] = ()) -> Path`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `meta` | `BriefMeta` |  | Validated metadata which supplies the index header. |
 | `tasks` | `list[dict[str, Any]]` |  | Partial task records containing ``id``, ``slug``, ``title``, and ``file``. |
 | `worktree_root` | `Path` |  | Root directory in which the brief artifacts are written. |
+| `max_severity` | `str \| None` | `None` | Highest severity from the issues feeding ``decide_review_profile``. |
+| `kinds` | `Sequence[str]` | `()` | Ledger issue kinds feeding ``decide_review_profile``. |
 
 Returns: `Path`

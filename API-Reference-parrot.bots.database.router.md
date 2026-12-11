@@ -1,6 +1,6 @@
 # parrot.bots.database.router
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/database/router.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/database/router.py)
 
 ## Alias `INTENT_COMPONENT_MAPPING`
 

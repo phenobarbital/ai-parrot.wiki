@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.feature_launcher
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/feature_launcher.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/feature_launcher.py)
 
 Host-side launcher for one prepared SDD feature worktree.
 
@@ -205,6 +205,22 @@ Return the pre-TASK-5119 session name ``sdd-<FEAT-ID>``, still honoured for live
 | `feature_id` | `str` |  |  |
 
 Returns: `str`
+
+## Function `live_worker_sessions`
+
+Names (sorted) of this repository's live worker tmux sessions (FEAT-965).
+
+A session counts when its name starts with ``sdd-``, its start directory is inside ``primary``
+(``_session_path``) and its pane is not dead (``_dead_worker_status``). No tmux, or no server ⇒ ``[]``.
+Read-only.
+
+`live_worker_sessions(primary: Path) -> list[str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `primary` | `Path` |  | The repository's primary checkout. |
+
+Returns: `list[str]` — Sorted session names.
 
 ## Attribute `logger`
 

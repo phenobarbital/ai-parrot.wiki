@@ -1,6 +1,6 @@
 # parrot.bots.flows.authoring.blueprint
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/flows/authoring/blueprint.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/flows/authoring/blueprint.py)
 
 ``WorkflowBlueprint`` — the one artifact an authoring model produces.
 

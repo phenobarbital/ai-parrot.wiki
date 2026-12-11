@@ -1,6 +1,6 @@
 # parrot.integrations.core.queued.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/core/queued/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/core/queued/models.py)
 
 Platform-neutral queued command value contracts.
 

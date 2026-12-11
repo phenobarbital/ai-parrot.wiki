@@ -1,6 +1,6 @@
 # parrot_tools.dftohtml
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/dftohtml.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/dftohtml.py)
 
 DataFrame to HTML Tool - Convert pandas DataFrames to styled HTML tables.
 

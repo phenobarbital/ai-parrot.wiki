@@ -1,6 +1,6 @@
 # parrot_tools.tool_optimizations.writer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/tool_optimizations/writer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/tool_optimizations/writer.py)
 
 Targeted patch generation for already-decided TASK work (FEAT-543).
 

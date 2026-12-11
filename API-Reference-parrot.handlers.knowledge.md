@@ -1,6 +1,6 @@
 # parrot.handlers.knowledge
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/knowledge.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/knowledge.py)
 
 HTTP handler to manage an agent's knowledge index (PageIndex / GraphIndex).
 
@@ -74,3 +74,7 @@ Delete a node (``?node_id=``) or a whole tree from the index.
 `delete() -> web.Response`
 
 Returns: `web.Response`
+
+## Alias `with_request_caller`
+
+Re-exported from [`parrot.handlers.caller_context.with_request_caller`](API-Reference-parrot.handlers.caller_context).

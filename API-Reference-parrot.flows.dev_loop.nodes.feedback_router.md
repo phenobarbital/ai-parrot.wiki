@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.nodes.feedback_router
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/nodes/feedback_router.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/nodes/feedback_router.py)
 
 FeedbackRouterNode — bounded retry / escalate / accept routing on QA failure.
 

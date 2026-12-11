@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.engine
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/engine.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/engine.py)
 
 SddCoderEngine — stateless-by-design orchestration kernel (FEAT-549, spec §3 M4).
 
@@ -957,9 +957,17 @@ Re-exported from [`parrot.core.events.lifecycle.get_global_registry`](API-Refere
 
 Re-exported from [`parrot.flows.dev_loop.procs.git_env`](API-Reference-parrot.flows.dev_loop.procs).
 
+## Alias `is_protected_agent_config`
+
+Re-exported from [`parrot.flows.dev_loop.protected_paths.is_protected_agent_config`](API-Reference-parrot.flows.dev_loop.protected_paths).
+
 ## Alias `is_protected_sdd_path`
 
 Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.is_protected_sdd_path`](API-Reference-parrot.flows.dev_loop.sdd_coder.fidelity).
+
+## Alias `is_strong_seat`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.roster.is_strong_seat`](API-Reference-parrot.flows.dev_loop.sdd_coder.roster).
 
 ## Alias `iter_index_files`
 

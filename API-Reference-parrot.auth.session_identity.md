@@ -1,6 +1,6 @@
 # parrot.auth.session_identity
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/auth/session_identity.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/auth/session_identity.py)
 
 Backend-independent resolution of the authenticated user's id.
 
@@ -19,6 +19,24 @@ views, to ``self.user``). ``Identity.id`` is typed ``Any``: an ``int``
 primary key for DB-backed users, a string for token/external identities —
 so callers that key caches, memory, or permission principals by it must
 normalize it to ``str``, which :func:`resolve_user_id` does.
+
+## Function `resolve_session_email`
+
+Return the authenticated user's email, or ``None``.
+
+Order: ``email`` attribute of ``resolve_session_user(request)``; then, when ``session`` is
+``None``, ``getattr(request, "session", None)``; then ``session["email"]``; then
+``session[AUTH_SESSION_OBJECT]["email"]`` (key from ``_conf("AUTH_SESSION_OBJECT", "session")``).
+A value without ``"@"`` is treated as absent. Never raises (fail-open, debug log).
+
+`resolve_session_email(request: Any, session: Any = None) -> str | None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `request` | `Any` |  | The incoming aiohttp request (may be ``None``). |
+| `session` | `Any` | `None` | An already-resolved session, when the caller has one. |
+
+Returns: `str | None` — The email address, or ``None`` when none can be resolved.
 
 ## Function `resolve_session_user`
 

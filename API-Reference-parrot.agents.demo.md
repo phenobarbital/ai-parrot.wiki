@@ -1,6 +1,6 @@
 # parrot.agents.demo
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/agents/demo.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/agents/demo.py)
 
 HITL Demo Agent — Travel Concierge.
 

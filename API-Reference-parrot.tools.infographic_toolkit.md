@@ -1,6 +1,6 @@
 # parrot.tools.infographic_toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/infographic_toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/infographic_toolkit.py)
 
 InfographicToolkit — Frozen multi-dataset HTML infographic artifacts (FEAT-197).
 
@@ -47,14 +47,6 @@ Re-exported from [`parrot.storage.models.ArtifactType`](API-Reference-parrot.sto
 ## Alias `BlockSpec`
 
 Re-exported from [`parrot.models.infographic_templates.BlockSpec`](API-Reference-parrot.models.infographic_templates).
-
-## Alias `FreezeProvenanceError`
-
-Re-exported from [`parrot.tools.infographic_recipes.freeze.FreezeProvenanceError`](API-Reference-parrot.tools.infographic_recipes.freeze).
-
-## Alias `FreezeValidationError`
-
-Re-exported from [`parrot.tools.infographic_recipes.freeze.FreezeValidationError`](API-Reference-parrot.tools.infographic_recipes.freeze).
 
 ## Alias `InfographicBlock`
 
@@ -479,18 +471,6 @@ Re-exported from [`parrot.template.engine.JinjaConfig`](API-Reference-parrot.tem
 
 Type: `int`
 
-## Alias `OutputMode`
-
-Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
-
-## Alias `RecipeNotFoundError`
-
-Re-exported from [`parrot.outputs.a2ui.recipes.store.RecipeNotFoundError`](API-Reference-parrot.outputs.a2ui.recipes.store).
-
-## Alias `RecipeRunException`
-
-Re-exported from [`parrot.tools.infographic_recipes.runner.RecipeRunException`](API-Reference-parrot.tools.infographic_recipes.runner).
-
 ## Alias `RecipeRunner`
 
 Re-exported from [`parrot.tools.infographic_recipes.runner.RecipeRunner`](API-Reference-parrot.tools.infographic_recipes.runner).
@@ -515,10 +495,6 @@ Re-exported from [`parrot.auth.permission.build_principal_context`](API-Referenc
 
 Re-exported from [`parrot.storage.artifact_signing.build_public_html_url`](API-Reference-parrot.storage.artifact_signing).
 
-## Alias `freeze_session_envelope`
-
-Re-exported from [`parrot.tools.infographic_recipes.freeze.freeze_session_envelope`](API-Reference-parrot.tools.infographic_recipes.freeze).
-
 ## Alias `get_infographic_html_renderer`
 
 Re-exported from [`parrot.outputs.formats.get_infographic_html_renderer`](API-Reference-parrot.outputs.formats).
@@ -530,7 +506,3 @@ Re-exported from [`parrot.models.infographic_templates.infographic_registry`](AP
 ## Alias `theme_registry`
 
 Re-exported from [`parrot.models.infographic.theme_registry`](API-Reference-parrot.models.infographic).
-
-## Alias `transformer_registry`
-
-Re-exported from [`parrot.outputs.a2ui.recipes.transformers.transformer_registry`](API-Reference-parrot.outputs.a2ui.recipes.transformers).

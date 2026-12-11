@@ -1,6 +1,6 @@
 # parrot.manager.manager
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/manager/manager.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/manager/manager.py)
 
 Chatbot Manager.
 
@@ -9,6 +9,18 @@ Tool for instanciate, managing and interacting with Chatbot through APIs.
 ## Alias `A2UIHandler`
 
 Re-exported from [`parrot.handlers.a2ui.A2UIHandler`](API-Reference-parrot.handlers.a2ui).
+
+## Alias `AGENT_TALK_SCOPED_AGENTS`
+
+Re-exported from [`parrot.conf.AGENT_TALK_SCOPED_AGENTS`](API-Reference-parrot.conf).
+
+## Alias `AGENT_TALK_SCOPED_IDLE_TTL`
+
+Re-exported from [`parrot.conf.AGENT_TALK_SCOPED_IDLE_TTL`](API-Reference-parrot.conf).
+
+## Alias `AGENT_TALK_SCOPED_MAX_PER_USER`
+
+Re-exported from [`parrot.conf.AGENT_TALK_SCOPED_MAX_PER_USER`](API-Reference-parrot.conf).
 
 ## Alias `AbstractBot`
 
@@ -25,6 +37,10 @@ Re-exported from [`parrot.bots.flows.crew.AgentCrew`](API-Reference-parrot.bots.
 ## Alias `AgentFactoryHandler`
 
 Re-exported from [`parrot.handlers.agents.factory.AgentFactoryHandler`](API-Reference-parrot.handlers.agents.factory).
+
+## Alias `AgentKind`
+
+Re-exported from [`parrot.registry.registry.AgentKind`](API-Reference-parrot.registry.registry).
 
 ## Alias `AgentKnowledgeHandler`
 
@@ -281,6 +297,40 @@ Raises:
 error, invalid DB config, or an agent whose registration
 has no reloadable origin. The previous registration and
 instance are left untouched.
+
+### Method `BotManager.lease_scoped_bot`
+
+Lease the scoped instance of ``base`` for ``(tenant, base.name, user_id, session_id)`` (FEAT-969).
+
+Returns the cached entry with one more lease, building it on first use (single-flight per scope:
+concurrent first requests await one build). The caller MUST call :meth:`release_scoped_bot` in a
+``finally``. Returns ``None`` — meaning "use the shared ``base``" — when scoping is disabled by
+setting or by the agent class (``scoped_instances = False``), when ``user_context.user_id`` is empty
+(anonymous) or when the agent has no scoped construction path.
+
+`lease_scoped_bot(base: AbstractBot, user_context: UserContext) -> ScopedBotEntry | None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `base` | `AbstractBot` |  |  |
+| `user_context` | `UserContext` |  |  |
+
+Returns: `ScopedBotEntry | None`
+
+Raises:
+
+- `ScopedBotLimitError` — the user is at the per-user cap and every instance is in use (HTTP 429).
+- `ScopedBotBuildError` — the build of a rebuildable agent failed (HTTP 503); never falls back to ``base``.
+
+### Method `BotManager.release_scoped_bot`
+
+Release one lease; clean the instance when it was retired and this was its last lease. Never raises.
+
+`release_scoped_bot(entry: ScopedBotEntry) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `entry` | `ScopedBotEntry` |  |  |
 
 ### Method `BotManager.get_user_bot`
 
@@ -656,6 +706,10 @@ Returns: `Dict[str, Any]` — Dictionary with crew statistics
 
 Re-exported from [`parrot.handlers.models.BotModel`](API-Reference-parrot.handlers.models).
 
+## Alias `BotScope`
+
+Re-exported from [`parrot.manager.scoped.BotScope`](API-Reference-parrot.manager.scoped).
+
 ## Alias `CREW_DEFINITION_MIGRATION`
 
 Re-exported from [`parrot.conf.CREW_DEFINITION_MIGRATION`](API-Reference-parrot.conf).
@@ -763,6 +817,10 @@ Re-exported from [`parrot.handlers.dashboard_handler.DashboardTabHandler`](API-R
 ## Alias `DataAnalystHandler`
 
 Re-exported from [`parrot.handlers.agents.data.DataAnalystHandler`](API-Reference-parrot.handlers.agents.data).
+
+## Alias `DataCatalogHandler`
+
+Re-exported from [`parrot.handlers.datacatalog.DataCatalogHandler`](API-Reference-parrot.handlers.datacatalog).
 
 ## Alias `DatabaseDriversHandler`
 
@@ -893,6 +951,18 @@ Fields:
 | `previous_instance_closed` | `bool` |  | ``True`` when the previous instance's ``cleanup()``/``close()`` was found and invoked successfully. |
 | `warnings` | `List[str]` |  | Non-fatal issues encountered during the reload (e.g. the previous instance's close raised). |
 
+## Class `ScopedBotBuildError`
+
+A scoped instance could not be built for a rebuildable agent.
+
+## Alias `ScopedBotCache`
+
+Re-exported from [`parrot.manager.scoped.ScopedBotCache`](API-Reference-parrot.manager.scoped).
+
+## Alias `ScopedBotEntry`
+
+Re-exported from [`parrot.manager.scoped.ScopedBotEntry`](API-Reference-parrot.manager.scoped).
+
 ## Alias `StreamHandler`
 
 Re-exported from [`parrot.handlers.stream.StreamHandler`](API-Reference-parrot.handlers.stream).
@@ -932,6 +1002,14 @@ Re-exported from [`parrot.handlers.agents.users.UserAgentHandler`](API-Reference
 ## Alias `UserBotModel`
 
 Re-exported from [`parrot.handlers.models.UserBotModel`](API-Reference-parrot.handlers.models).
+
+## Alias `UserContext`
+
+Re-exported from [`parrot.auth.context.UserContext`](API-Reference-parrot.auth.context).
+
+## Alias `UserdataConfig`
+
+Re-exported from [`parrot.auth.session_profile.UserdataConfig`](API-Reference-parrot.auth.session_profile).
 
 ## Alias `agent_registry`
 
@@ -987,6 +1065,10 @@ Re-exported from [`parrot.bots.flows.core.checkpoint.recovery.get_recovery_servi
 ## Alias `has_installed_resolver`
 
 Re-exported from [`parrot.handlers.scope.has_installed_resolver`](API-Reference-parrot.handlers.scope).
+
+## Alias `register_catalog_clearance`
+
+Re-exported from [`parrot.handlers.datacatalog.register_catalog_clearance`](API-Reference-parrot.handlers.datacatalog).
 
 ## Alias `setup_admin_ui`
 

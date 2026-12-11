@@ -1,6 +1,6 @@
 # parrot.knowledge.bookstore.mcp_server
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/bookstore/mcp_server.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/bookstore/mcp_server.py)
 
 Bookstore MCP server entry point (``bookstore mcp``).
 

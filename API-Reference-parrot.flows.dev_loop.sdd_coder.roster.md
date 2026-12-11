@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.roster
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/roster.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/roster.py)
 
 Roster probe + distinct-seat chunk assigner (spec §3 M2; G2, G6, G8).
 
@@ -148,8 +148,8 @@ Re-exported from [`parrot.conf`](API-Reference-parrot).
 
 Filter `seats` to those permitted for `assessment`'s classification (spec §2).
 
-Only `standard` tasks may use any of the supplied seats, unchanged and in
-order ("Standard tasks retain the configured roster rotation behavior").
+`standard` tasks may use only seats that are not configured in
+`policy.strong_models`, keeping their supplied roster order.
 
 `complex` AND `unknown` tasks are both restricted to seats whose exact
 `(backend, model)` pair -- `backend="native"` for `kind="native"` seats --
@@ -191,10 +191,12 @@ The tier is mapped through ``config.expert_tier_seats``:
 
 * ``complex``: reuse :func:`eligible_seats` with a synthetic complex assessment
   (only strong-model seats).
-* ``standard``: seats unchanged, in order.
-* ``cheap``: seats ordered cheapest-first. Seats carry no cost data, so cost is
-  approximated by the strong-model allowlist: non-strong seats come first and
-  strong seats last, each group keeping roster order (stable).
+* ``standard``: plain seats only, in roster order.
+* ``cheap``: plain seats only, in roster order. Seats carry no cost data, so
+  there is no further ordering among the plain seats.
+
+This restriction MUST stay in step with `SddCoderEngine._run_attempt`'s
+dispatch-time admission check.
 
 `eligible_seats_for_tier(tier: str, seats: List[RosterSeat], policy: ComplexityPolicy, config: RosterConfig) -> List[RosterSeat]`
 
@@ -206,3 +208,21 @@ The tier is mapped through ``config.expert_tier_seats``:
 | `config` | `RosterConfig` |  |  |
 
 Returns: `List[RosterSeat]`
+
+## Function `is_strong_seat`
+
+Return True when `seat` is one of `policy.strong_models` (FEAT-987).
+
+A seat is strong when its exact `(backend, model)` pair -- `backend="native"`
+for `kind="native"` seats -- matches a configured strong-model identity. A
+strong seat serves only complex/unknown tasks; every other seat serves only
+standard tasks. Never matches a seat label or an inferred alias.
+
+`is_strong_seat(seat: RosterSeat, policy: ComplexityPolicy) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `seat` | `RosterSeat` |  | The roster seat to test. |
+| `policy` | `ComplexityPolicy` |  | The complexity policy holding `strong_models`. |
+
+Returns: `bool` — True when the seat is a strong seat.

@@ -1,6 +1,6 @@
 # parrot.autonomous.admin
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/autonomous/admin.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/autonomous/admin.py)
 
 Admin login page for the Autonomous Orchestrator.
 

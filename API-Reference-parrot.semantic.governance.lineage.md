@@ -1,6 +1,6 @@
 # parrot.semantic.governance.lineage
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-semantic/src/parrot/semantic/governance/lineage.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-semantic/src/parrot/semantic/governance/lineage.py)
 
 Column-usage lineage: projection rights are distinct from usage rights.
 
@@ -27,6 +27,10 @@ Re-exported from [`parrot.semantic.loader.PhysicalSchema`](API-Reference-parrot.
 ## Alias `SemanticAccessError`
 
 Re-exported from [`parrot.semantic.errors.SemanticAccessError`](API-Reference-parrot.semantic.errors).
+
+## Alias `SqlAnalysisError`
+
+Re-exported from [`parrot.security.sql_analysis.SqlAnalysisError`](API-Reference-parrot.security.sql_analysis).
 
 ## Function `enforce_usage_rights`
 
@@ -66,3 +70,7 @@ Returns: `list[ColumnUse]` — Deterministic, de-duplicated physical column uses
 Raises:
 
 - `SemanticAccessError` — If any column cannot be traced safely.
+
+## Alias `resolve_qualified_uses`
+
+Re-exported from [`parrot.security.sql_analysis.resolve_qualified_uses`](API-Reference-parrot.security.sql_analysis).

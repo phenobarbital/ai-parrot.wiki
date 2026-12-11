@@ -1,6 +1,6 @@
 # parrot_tools.gigsmart.schemas
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/gigsmart/schemas.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/gigsmart/schemas.py)
 
 Pydantic input schemas for GigSmartToolkit @tool_schema decorators.
 

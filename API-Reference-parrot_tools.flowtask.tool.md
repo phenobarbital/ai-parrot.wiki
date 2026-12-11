@@ -1,6 +1,6 @@
 # parrot_tools.flowtask.tool
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/flowtask/tool.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/flowtask/tool.py)
 
 FlowtaskToolkit for AI-Parrot - Execute Flowtask components and tasks dynamically.
 

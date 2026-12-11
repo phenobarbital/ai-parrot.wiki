@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.operations
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/operations.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/operations.py)
 
 Framework-free wiki operations shared by the framework tools and the SDK MCP transport (FEAT-540 M3).
 

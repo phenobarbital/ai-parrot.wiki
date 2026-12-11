@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.shell_prefix
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/sdd/scripts/shell_prefix.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/sdd/scripts/shell_prefix.py)
 
 Apply the SDD sandbox after auto mode has reviewed a shell command.
 

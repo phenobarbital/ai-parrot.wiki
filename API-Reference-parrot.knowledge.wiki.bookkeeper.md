@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.bookkeeper
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/bookkeeper.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/bookkeeper.py)
 
 Wiki bookkeeper — index.md and log.md lifecycle management (FEAT-260).
 

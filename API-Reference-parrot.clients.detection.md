@@ -1,6 +1,6 @@
 # parrot.clients.detection
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/clients/detection.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/clients/detection.py)
 
 Safe, non-invasive detection of a usable coding-agent CLI LLM.
 

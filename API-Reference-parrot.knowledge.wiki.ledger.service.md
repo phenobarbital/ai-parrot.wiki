@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.ledger.service
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/service.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/service.py)
 
 LedgerService — application facade for the SDD work ledger (spec §3 Module 6).
 
@@ -15,6 +15,10 @@ through ``LedgerStore._read()`` (the same protected-but-in-package pattern
 ## Alias `IssueKind`
 
 Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueKind`](API-Reference-parrot.knowledge.wiki.ledger.events).
+
+## Alias `IssueLinkedPayload`
+
+Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueLinkedPayload`](API-Reference-parrot.knowledge.wiki.ledger.events).
 
 ## Alias `IssueOpenedPayload`
 
@@ -134,7 +138,7 @@ Returns: `list[dict[str, Any]]`
 
 ### Method `LedgerService.list_issues`
 
-List issues by status, optional kind and about-path prefix, severity first.
+Return filtered issue rows with group and source feature identifiers.
 
 `list_issues(statuses: Sequence[str] = ('open', 'claimed'), *, kind: IssueKind | None = None, severity: IssueSeverity | None = None, about_prefix: str | None = None) -> list[dict[str, Any]]`
 
@@ -145,7 +149,7 @@ List issues by status, optional kind and about-path prefix, severity first.
 | `severity` | `IssueSeverity \| None` | `None` | Restrict to one severity when given. |
 | `about_prefix` | `str \| None` | `None` | Keep issues having any ``about`` entry starting with this prefix. |
 
-Returns: `list[dict[str, Any]]` — Public issue dicts (including ``claimed_by``) sorted by ``(SEVERITY_ORDER, issue_id)``.
+Returns: `list[dict[str, Any]]` — Public issue dicts with listing-only metadata, sorted by ``(SEVERITY_ORDER, issue_id)``.
 
 ### Method `LedgerService.get_issue`
 
@@ -228,6 +232,20 @@ Delegate to :meth:`LedgerIndex.unclaim_issue` (atomic transaction; claimant-only
 | `force` | `bool` | `False` |  |
 
 Returns: `bool`
+
+### Method `LedgerService.link_issue`
+
+Record ``issue.linked`` for an existing issue (FEAT-986).
+
+`link_issue(issue_id: str, link: IssueLinkedPayload, actor: str) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `issue_id` | `str` |  | Canonical issue id, e.g. ``issue:3f8a1c9e0b12``. |
+| `link` | `IssueLinkedPayload` |  | The external-tracker link to record. |
+| `actor` | `str` |  | Actor writing the link, e.g. ``agent:ledger-jira``. |
+
+Returns: `bool` — ``True`` when the event was appended; ``False``, appending nothing, when the issue does not exist.
 
 ### Method `LedgerService.get_context`
 
@@ -398,6 +416,10 @@ Re-exported from [`parrot.knowledge.wiki.ledger.log.append_durably`](API-Referen
 ## Alias `compute_issue_id`
 
 Re-exported from [`parrot.knowledge.wiki.ledger.events.compute_issue_id`](API-Reference-parrot.knowledge.wiki.ledger.events).
+
+## Alias `enrich_issue_listing`
+
+Re-exported from [`parrot.knowledge.wiki.ledger.listing.enrich_issue_listing`](API-Reference-parrot.knowledge.wiki.ledger.listing).
 
 ## Alias `estimate_tokens`
 

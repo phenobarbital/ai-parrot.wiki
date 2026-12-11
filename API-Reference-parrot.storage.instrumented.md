@@ -1,6 +1,6 @@
 # parrot.storage.instrumented
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/storage/instrumented.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/storage/instrumented.py)
 
 InstrumentedBackend — transparent ConversationBackend wrapper.
 

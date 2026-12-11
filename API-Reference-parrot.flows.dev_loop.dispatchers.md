@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.dispatchers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/__init__.py)
 
 Code-agent dispatchers — orchestration glue between AgentsFlow and each
 supported LLM coding backend (FEAT-129/270/375).
@@ -39,6 +39,10 @@ Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.DispatchOutputValid
 ## Alias `GeminiCodeDispatcher`
 
 Re-exported from [`parrot.flows.dev_loop.dispatchers.gemini.GeminiCodeDispatcher`](API-Reference-parrot.flows.dev_loop.dispatchers.gemini).
+
+## Alias `GoogleAntigravityDispatcher`
+
+Re-exported from [`parrot.flows.dev_loop.dispatchers.google_antigravity.GoogleAntigravityDispatcher`](API-Reference-parrot.flows.dev_loop.dispatchers.google_antigravity).
 
 ## Alias `GoogleCodingDispatcher`
 

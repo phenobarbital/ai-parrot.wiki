@@ -1,6 +1,6 @@
 # parrot.tools.databasequery.sources.atlas
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/databasequery/sources/atlas.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/databasequery/sources/atlas.py)
 
 MongoDB Atlas database source for DatabaseToolkit.
 

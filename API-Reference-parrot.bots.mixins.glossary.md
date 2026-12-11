@@ -1,6 +1,6 @@
 # parrot.bots.mixins.glossary
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/mixins/glossary.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/mixins/glossary.py)
 
 GlossaryMixin — inject definitions of internal terms found in the question (FEAT-917).
 
@@ -61,20 +61,6 @@ Stream the base ``ask_stream`` with the glossary block bound.
 | `**kwargs` | `Any` | `{}` | Keyword arguments of the base method. |
 
 Returns: `AsyncIterator[Any]`
-
-### Method `GlossaryMixin.invoke`
-
-Run the base ``invoke`` with the glossary block bound.
-
-`invoke(question: str, *args: Any, **kwargs: Any) -> Any`
-
-| Parameter | Type | Default | Description |
-| --- | --- | --- | --- |
-| `question` | `str` |  | The user's question. |
-| `*args` | `Any` | `()` | Positional arguments of the base method. |
-| `**kwargs` | `Any` | `{}` | Keyword arguments of the base method. |
-
-Returns: `Any` — The base method's response.
 
 ### Method `GlossaryMixin.create_system_prompt`
 

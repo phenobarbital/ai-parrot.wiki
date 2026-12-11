@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.linked.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/outputs/a2ui/linked/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/outputs/a2ui/linked/models.py)
 
 Wire models of ``parrot_data_sources`` and the transform DSL v1 (FEAT-598).
 
@@ -68,6 +68,29 @@ Fields:
 | `op` | `Literal['group_by']` | `'group_by'` |  |
 | `by` | `list[str]` |  |  |
 | `aggregate` | `dict[str, Aggregate]` |  |  |
+
+## Class `HostDataSource`
+
+A source the host application serves from its own backend (FEAT-972).
+
+The renderer POSTs ``{"params": …}`` to the host base URL it is configured with, joined with
+``endpoint``. Never executed by the Python lanes.
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `kind` | `Literal['host_endpoint']` |  |  |
+| `host` | `str` | `'default'` |  |
+| `name` | `str` |  |  |
+| `endpoint` | `str` |  |  |
+| `params` | `dict[str, ParamSpec]` |  |  |
+| `locked` | `list[str]` |  |  |
+| `transform` | `TransformSpec \| None` | `None` |  |
+| `target` | `str` |  |  |
+| `snapshot_at` | `datetime \| None` | `None` |  |
+| `snapshot_truncated` | `bool` | `False` |  |
+| `refresh` | `RefreshPolicy` |  |  |
 
 ## Class `Join`
 

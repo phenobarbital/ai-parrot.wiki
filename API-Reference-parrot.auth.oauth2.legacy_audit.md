@@ -1,6 +1,6 @@
 # parrot.auth.oauth2.legacy_audit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/auth/oauth2/legacy_audit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/auth/oauth2/legacy_audit.py)
 
 Read-only audit of legacy channel-scoped OAuth2 keys (FEAT-773 M10, U3 cutover metric).
 

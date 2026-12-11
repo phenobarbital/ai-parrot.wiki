@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/models.py)
 
 Pydantic payloads of the sdd_coder kernel (spec §2 "Data Models"). No logic, no I/O.
 
@@ -501,6 +501,7 @@ Fields:
 | `formatter` | `LintFormatter` | `'auto'` | ``auto`` picks black when the repo's ``pyproject.toml`` has ``[tool.black]``, ``ruff format`` when it has ruff format settings, and no formatter otherwise (so a repo with no declared style is never reformatted to a default line length). |
 | `error_select` | `List[str]` |  | Correctness rules (syntax errors, undefined names) reported separately as ``LintReport.errors`` so the orchestrator fixes them; everything else is residual style debt left for the full pass in ``/sdd-done``. Never blocks the merge. |
 | `format_scope` | `Literal['changed-lines', 'file']` | `'changed-lines'` | ``changed-lines`` formats only the task's changed hunks (black ``--line-ranges`` / ``ruff format --range``) so an unclean base file is not reformatted wholesale under the task's name; ``file`` restores whole-file formatting. Files the task added are always formatted whole (FEAT-702). |
+| `autofix_unfixable` | `List[str]` |  | Ruff rule codes the autofix passes as ``--unfixable``; ruff adds them to the repository's own ``lint.unfixable`` and never fixes them, but they are still reported as findings. ``F401`` by default: in an ordinary module ruff's safe fix deletes intentional re-exports (issue:681bedd01be1). ``[]`` restores the old behaviour. |
 
 ## Attribute `LintFormatter`
 

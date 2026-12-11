@@ -1,6 +1,6 @@
 # parrot.security.groundedness.policy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/security/groundedness/policy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/security/groundedness/policy.py)
 
 Policy and report models for deterministic groundedness scoring.
 

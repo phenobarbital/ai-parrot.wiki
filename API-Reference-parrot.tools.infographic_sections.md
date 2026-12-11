@@ -1,6 +1,6 @@
 # parrot.tools.infographic_sections
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/infographic_sections.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/infographic_sections.py)
 
 Section descriptor contract and fail-fast validation gate (FEAT-326, Module 1).
 

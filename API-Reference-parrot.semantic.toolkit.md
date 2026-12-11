@@ -1,6 +1,6 @@
 # parrot.semantic.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-semantic/src/parrot/semantic/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-semantic/src/parrot/semantic/toolkit.py)
 
 Governed semantic tools with trusted host-bound request identity.
 
@@ -273,6 +273,10 @@ Re-exported from [`parrot.semantic.context.SemanticRequestIdentity`](API-Referen
 ## Alias `SemanticResultError`
 
 Re-exported from [`parrot.semantic.errors.SemanticResultError`](API-Reference-parrot.semantic.errors).
+
+## Alias `TRUSTED_INTERNAL`
+
+Re-exported from [`parrot.datacatalog.models.TRUSTED_INTERNAL`](API-Reference-parrot.datacatalog.models).
 
 ## Alias `build_read_authorizer`
 

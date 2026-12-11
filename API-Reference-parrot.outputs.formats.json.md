@@ -1,6 +1,6 @@
 # parrot.outputs.formats.json
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/outputs/formats/json.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/outputs/formats/json.py)
 
 ## Alias `BaseRenderer`
 

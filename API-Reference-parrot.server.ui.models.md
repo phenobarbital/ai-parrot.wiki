@@ -1,6 +1,6 @@
 # parrot.server.ui.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/server/ui/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/server/ui/models.py)
 
 Codegen-side response models for Admin UI endpoints without a native
 Pydantic response model.
@@ -33,6 +33,7 @@ Fields:
 | --- | --- | --- | --- |
 | `name` | `str` |  |  |
 | `source` | `Literal['database', 'registry']` |  |  |
+| `can_override_llm` | `bool` | `False` |  |
 
 ## Class `BotMutationResponse`
 
@@ -87,6 +88,7 @@ Fields:
 | `pre_instructions` | `list[str] \| None` | `None` |  |
 | `prompt_config` | `dict[str, Any] \| None` | `None` |  |
 | `llm` | `str \| None` | `None` |  |
+| `allow_custom_llm` | `bool \| None` | `None` |  |
 | `model_config_` | `dict[str, Any] \| None` | `None` |  |
 | `tools_enabled` | `bool \| None` | `None` |  |
 | `auto_tool_detection` | `bool \| None` | `None` |  |

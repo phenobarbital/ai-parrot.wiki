@@ -1,6 +1,6 @@
 # parrot.tools.abstract
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/abstract.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/abstract.py)
 
 Abstract Tool base class for all function-calling tools.in ai-parrot framework.
 

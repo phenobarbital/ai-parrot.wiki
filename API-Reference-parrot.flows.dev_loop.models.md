@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/models/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/models/__init__.py)
 
 Pydantic v2 contracts for the dev-loop orchestration flow (FEAT-129).
 
@@ -114,6 +114,10 @@ Re-exported from [`parrot.flows.dev_loop.models.base.FlowtaskCriterion`](API-Ref
 ## Alias `GeminiCodeDispatchProfile`
 
 Re-exported from [`parrot.flows.dev_loop.models.gemini.GeminiCodeDispatchProfile`](API-Reference-parrot.flows.dev_loop.models.gemini).
+
+## Alias `GoogleAntigravityDispatchProfile`
+
+Re-exported from [`parrot.flows.dev_loop.models.google_antigravity.GoogleAntigravityDispatchProfile`](API-Reference-parrot.flows.dev_loop.models.google_antigravity).
 
 ## Alias `GoogleCodingDispatchProfile`
 

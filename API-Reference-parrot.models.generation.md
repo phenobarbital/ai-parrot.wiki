@@ -1,6 +1,6 @@
 # parrot.models.generation
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/models/generation.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/models/generation.py)
 
 ## Class `VideoGenInput`
 
@@ -42,7 +42,7 @@ Fields:
 | Field | Type | Default | Description |
 | --- | --- | --- | --- |
 | `prompt` | `str` |  | The text prompt describing the desired video content. |
-| `model` | `Optional[str]` |  | Video model id; None uses the registry default for the API surface (e.g. 'gemini-omni-1.1-flash'). |
+| `model` | `Optional[str]` |  | Video model id; None uses the registry default for the API surface (e.g. 'gemini-omni-1.2-flash'). |
 | `aspect_ratio` | `str` | `'16:9'` | The desired aspect ratio (e.g., '16:9', '9:16'). |
 | `resolution` | `Optional[str]` | `None` | Optional video resolution ('720p', '1080p', or '4k'); leave unset for models that reject it. |
 | `negative_prompt` | `Optional[str]` | `''` | A description of what to avoid in the video. |

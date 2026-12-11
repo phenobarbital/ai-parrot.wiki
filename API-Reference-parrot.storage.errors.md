@@ -1,6 +1,6 @@
 # parrot.storage.errors
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/storage/errors.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/storage/errors.py)
 
 Typed storage errors (FEAT-886).
 

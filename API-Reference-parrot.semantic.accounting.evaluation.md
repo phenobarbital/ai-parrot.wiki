@@ -1,6 +1,6 @@
 # parrot.semantic.accounting.evaluation
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-semantic/src/parrot/semantic/accounting/evaluation.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-semantic/src/parrot/semantic/accounting/evaluation.py)
 
 Shared exact formula evaluation (FEAT-713, spec numeric contract rev 0.3). Standard library only.
 

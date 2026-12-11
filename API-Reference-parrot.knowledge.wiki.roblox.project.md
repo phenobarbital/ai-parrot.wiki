@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.roblox.project
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/roblox/project.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/roblox/project.py)
 
 Bounded Roblox mapping reader and unique require resolver (FEAT-532 TASK-2898).
 

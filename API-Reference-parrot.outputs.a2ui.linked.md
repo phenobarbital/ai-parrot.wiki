@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.linked
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/outputs/a2ui/linked/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/outputs/a2ui/linked/__init__.py)
 
 Linked-surface descriptors (FEAT-598).
 
@@ -25,6 +25,10 @@ Re-exported from [`parrot.outputs.a2ui.linked.models.Filter`](API-Reference-parr
 ## Alias `GroupBy`
 
 Re-exported from [`parrot.outputs.a2ui.linked.models.GroupBy`](API-Reference-parrot.outputs.a2ui.linked.models).
+
+## Alias `HostDataSource`
+
+Re-exported from [`parrot.outputs.a2ui.linked.models.HostDataSource`](API-Reference-parrot.outputs.a2ui.linked.models).
 
 ## Alias `Join`
 

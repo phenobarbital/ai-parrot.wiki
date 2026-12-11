@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.dispatchers.llm
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/llm.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/llm.py)
 
 LLMCodeDispatcher — local coding-agent loop for OpenAI-compatible clients.
 
@@ -211,6 +211,10 @@ Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.normalize_payload`]
 ## Alias `protected_argv`
 
 Re-exported from `parrot.flows.dev_loop.worktree_environment.protected_argv`.
+
+## Alias `refuse_protected_write`
+
+Re-exported from [`parrot.flows.dev_loop.protected_paths.refuse_protected_write`](API-Reference-parrot.flows.dev_loop.protected_paths).
 
 ## Alias `usage_attribution`
 

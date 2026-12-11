@@ -1,6 +1,6 @@
 # parrot_formdesigner.audio.normalize.phone
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/parrot-formdesigner/src/parrot_formdesigner/audio/normalize/phone.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/parrot-formdesigner/src/parrot_formdesigner/audio/normalize/phone.py)
 
 PHONE post-processor: spoken or written phone → '+'? digits, valid for the submit gate (FEAT-653).
 

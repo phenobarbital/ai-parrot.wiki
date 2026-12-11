@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.dispatchers.nova
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/nova.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/nova.py)
 
 NovaCodeDispatcher — local coding-agent loop bound to bedrock-mantle.
 
@@ -58,6 +58,10 @@ Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.DispatchExecutionEr
 ## Alias `DispatchLabels`
 
 Re-exported from [`parrot.flows.dev_loop.models.DispatchLabels`](API-Reference-parrot.flows.dev_loop.models).
+
+## Alias `FIXED_TEMPERATURE_MODELS`
+
+Re-exported from [`parrot.flows.dev_loop.models.nova.FIXED_TEMPERATURE_MODELS`](API-Reference-parrot.flows.dev_loop.models.nova).
 
 ## Alias `LLMCodeDispatcher`
 
@@ -187,6 +191,10 @@ Returns: `T`
 
 Re-exported from [`parrot.flows.dev_loop.models.NovaMechanicalProfile`](API-Reference-parrot.flows.dev_loop.models).
 
+## Alias `RUNTIME_OPENAI_MODELS`
+
+Re-exported from [`parrot.flows.dev_loop.models.nova.RUNTIME_OPENAI_MODELS`](API-Reference-parrot.flows.dev_loop.models.nova).
+
 ## Alias `SessionHost`
 
 Re-exported from [`parrot.flows.dev_loop.session_state.SessionHost`](API-Reference-parrot.flows.dev_loop.session_state).
@@ -194,6 +202,10 @@ Re-exported from [`parrot.flows.dev_loop.session_state.SessionHost`](API-Referen
 ## Alias `T`
 
 Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.T`](API-Reference-parrot.flows.dev_loop.dispatchers._shared).
+
+## Alias `bare_model_id`
+
+Re-exported from [`parrot.flows.dev_loop.models.nova.bare_model_id`](API-Reference-parrot.flows.dev_loop.models.nova).
 
 ## Alias `conf`
 

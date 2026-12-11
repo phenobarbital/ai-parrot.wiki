@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.types.graphic_panel_display
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/types/graphic_panel_display.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/types/graphic_panel_display.py)
 
 GraphicPanelDisplay — zone-only graphic/signage panels on the shared cycle (FEAT-612).
 

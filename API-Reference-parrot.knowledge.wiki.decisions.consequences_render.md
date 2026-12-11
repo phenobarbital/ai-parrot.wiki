@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.decisions.consequences_render
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/consequences_render.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/consequences_render.py)
 
 Deterministic Markdown for the generated spec sections (FEAT-784 Module 7).
 

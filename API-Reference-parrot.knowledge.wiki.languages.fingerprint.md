@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.languages.fingerprint
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/languages/fingerprint.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/languages/fingerprint.py)
 
 Extractor fingerprint: which tier + rule file produced a plane's symbols (FEAT-609 M2).
 

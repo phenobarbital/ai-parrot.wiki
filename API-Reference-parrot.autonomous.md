@@ -1,6 +1,6 @@
 # parrot.autonomous
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/[PosixPath('/home/runner/work/ai-parrot/ai-parrot/packages/ai-parrot-server/src/parrot/autonomous')])
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/[PosixPath('/home/runner/work/ai-parrot/ai-parrot/packages/ai-parrot-server/src/parrot/autonomous')])
 
 ## Submodules
 

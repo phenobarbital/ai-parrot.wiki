@@ -1,6 +1,6 @@
 # parrot.handlers.models.understanding
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/models/understanding.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/models/understanding.py)
 
 Pydantic request/response models for the image & video understanding handler.
 
@@ -23,7 +23,7 @@ Fields:
 | `media_url` | `Optional[str]` | `None` | URL of a remote image or video to analyse. Used in JSON mode when no file is uploaded. |
 | `media_urls` | `Optional[list[str]]` | `None` | List of URLs to analyse together. Use this to pass multiple images to image_understanding, or a single video plus reference images to video_understanding. Merged with 'media_url' when both are provided. |
 | `media_type` | `Optional[str]` | `None` | Explicit media-type hint: 'image' or 'video'. Auto-detected from file extension / content-type when omitted. |
-| `model` | `Optional[str]` | `None` | GoogleModel override (e.g. 'gemini-3.1-flash-lite-preview'). |
+| `model` | `Optional[str]` | `None` | GoogleModel override (e.g. 'gemini-3.5-flash-lite'). |
 | `detect_objects` | `bool` | `True` | Enable object detection bounding boxes for image analysis. |
 | `as_image` | `bool` | `True` | Extract video frames as images for analysis (video path only). |
 | `temperature` | `Optional[float]` | `None` | Sampling temperature passed to the model (0.0 – 2.0). |

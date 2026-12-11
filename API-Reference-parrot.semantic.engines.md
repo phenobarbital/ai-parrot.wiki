@@ -1,6 +1,6 @@
 # parrot.semantic.engines
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-semantic/src/parrot/semantic/engines/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-semantic/src/parrot/semantic/engines/__init__.py)
 
 Single native compiler entry point; caches contain pre-governance output only.
 

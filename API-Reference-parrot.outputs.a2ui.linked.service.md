@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.linked.service
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/outputs/a2ui/linked/service.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/outputs/a2ui/linked/service.py)
 
 LinkedSurfaceService — the ONE persistence/refresh entry point for linked surfaces (FEAT-598 S1/S2/S11).
 
@@ -25,6 +25,10 @@ Re-exported from [`parrot.outputs.a2ui.linked.models.DerivedDataSource`](API-Ref
 ## Alias `ExecutionOutcome`
 
 Re-exported from [`parrot.outputs.a2ui.linked.executor.ExecutionOutcome`](API-Reference-parrot.outputs.a2ui.linked.executor).
+
+## Alias `HostDataSource`
+
+Re-exported from [`parrot.outputs.a2ui.linked.models.HostDataSource`](API-Reference-parrot.outputs.a2ui.linked.models).
 
 ## Alias `LinkedDataSource`
 
@@ -61,12 +65,16 @@ see TASK-3781's Codebase Contract; not ``dataset:<slug>``, no new ``slug:execute
 
 No-op for baked envelopes (AC11); for linked ones: TOOL-origin validation + guard + owner check (AC14).
 
-`validate_for_persistence(envelope: CreateSurface, *, owner_pctx: 'PermissionContext') -> None`
+Static sources (host-served, and every source depending on one) are never authorized or executed: each
+needs a snapshot to be pinned. ``recipe_backed`` surfaces refuse host sources outright (FEAT-972).
+
+`validate_for_persistence(envelope: CreateSurface, *, owner_pctx: 'PermissionContext', recipe_backed: bool = False) -> None`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `envelope` | `CreateSurface` |  |  |
 | `owner_pctx` | `'PermissionContext'` |  |  |
+| `recipe_backed` | `bool` | `False` |  |
 
 ### Method `LinkedSurfaceService.ensure_snapshot`
 

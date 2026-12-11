@@ -1,6 +1,6 @@
 # parrot.interfaces.tools
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/interfaces/tools.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/interfaces/tools.py)
 
 ToolInterface - Interface for tool management functionality.
 
@@ -98,9 +98,21 @@ Hydrate and register pending toolkit / MCP specs once (FEAT-593). Never raises.
 
 Returns: `list[str]`
 
+### Method `ToolInterface.tool_clients`
+
+Return the LLM clients that run this bot's tools.
+
+:meth:`sync_tools` points each of them at the bot's ``tool_manager``. A request that binds its own
+manager context-locally (``local_attributes``) binds every one of them, so none keeps serving the
+shared tool set inside that request. Mixins that add clients extend this list.
+
+`tool_clients() -> List[AbstractClient]`
+
+Returns: `List[AbstractClient]` — The bot's main client, or an empty list before one is configured.
+
 ### Method `ToolInterface.sync_tools`
 
-Assign Bot's ToolManager as a reference to LLM's ToolManager.
+Assign Bot's ToolManager as a reference to the LLM clients' ToolManager.
 
 Instead of copying tools via sync(), we share the same ToolManager instance
 so that changes to tools are immediately reflected in both places.
@@ -110,7 +122,7 @@ This allows users to swap the tool_manager at runtime for session-specific tools
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `llm` | `AbstractClient` | `None` |  |
+| `llm` | `AbstractClient` | `None` | The one client to point at the bot's ToolManager; by default every client of :meth:`tool_clients`. |
 
 ### Method `ToolInterface.get_tools_summary`
 

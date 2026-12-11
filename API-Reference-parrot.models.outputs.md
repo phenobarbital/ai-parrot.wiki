@@ -1,6 +1,6 @@
 # parrot.models.outputs
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/models/outputs.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/models/outputs.py)
 
 ## Class `BoundingBox`
 
@@ -17,6 +17,27 @@ Fields:
 | `description` | `str` |  | Brief description of the product |
 | `confidence` | `float` |  | Confidence level (0.0 to 1.0) |
 | `bbox` | `List[float]` |  | Bounding box coordinates [x1, y1, x2, y2] as normalized values (0.0-1.0) |
+
+## Class `ChartCenterText`
+
+Centre label of a donut chart (FEAT-950).
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `value` | `Optional[str]` | `None` | 'total' (the sum of the slices) or a short literal. |
+| `caption` | `Optional[str]` | `None` | Small caption under the value. |
+
+## Class `ChartSeriesStyle`
+
+Per-series line style of a Chart (FEAT-977 D5).
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `line` | `Literal['solid', 'dashed', 'dotted']` | `'solid'` | Line dash of the series. |
 
 ## Attribute `ChartType`
 
@@ -49,6 +70,30 @@ Fields:
 | `add_watermark` | `bool` | `False` | Whether to add a SynthID watermark (Imagen only). |
 | `output_mime_type` | `str` | `'image/png'` | Output image MIME type (e.g., 'image/png', 'image/jpeg'). |
 | `service_tier` | `Optional[str]` | `None` | Optional service tier (e.g., 'flex'); applies to the Gemini backend. |
+
+## Class `MapAggregateHue`
+
+Dominant-category rule of an aggregated region layer (FEAT-985 D6).
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `field` | `str` |  | Category column of the rows; the region takes the value with the largest weight. |
+| `weight` | `Optional[str]` | `None` | Numeric column summed per category; None = row count. |
+
+## Class `MapAggregateMeasure`
+
+One aggregated region property (FEAT-985 D6).
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `aggregate` | `Literal['sum', 'ratio', 'countDistinct']` |  | sum \| ratio (Σnum/Σden) \| countDistinct. |
+| `field` | `Optional[str]` | `None` | sum / countDistinct: the row column. |
+| `numerator` | `Optional[str]` | `None` | ratio: column summed above the line. |
+| `denominator` | `Optional[str]` | `None` | ratio: column summed below the line. |
 
 ## Class `MapColumn`
 
@@ -84,6 +129,34 @@ Fields:
 | `capped` | `bool` | `False` | True when the per-dataset result was truncated at the hard cap. |
 | `geodesic` | `Optional[bool]` | `None` | Whether the executed path was geodesic (True) or spherical-approximate (False). Sourced from ``SpatialLayerResult``. |
 | `marker_color` | `Optional[str]` | `None` | Optional marker/pin color for every feature in this layer, derived from the user's request (piggyback — no extra LLM call). A canonical CSS color name (e.g. ``"red"``, ``"blue"``) or a hex string (e.g. ``"#1f77b4"``). ``None`` = the frontend uses its default marker color. |
+| `size_field` | `Optional[str]` | `None` | Numeric column sizing each marker (radius ~ sqrt(value)). |
+| `color_field` | `Optional[str]` | `None` | Categorical column colouring each marker; the renderer adds a legend. |
+| `regions` | `Optional[Literal['us-states', 'ca-provinces']]` | `None` | Renderer-provided region geometry; rows join by regionField. |
+| `region_field` | `Optional[str]` | `None` | Column with the region code or name (USPS code / state name; CA postal abbreviation / province name). |
+| `value_field` | `Optional[str]` | `None` | Numeric column filling each region on a sequential scale. |
+| `color_scale` | `Optional[Literal['blues', 'heat']]` | `None` | Sequential palette for valueField; renderer default 'blues'. |
+| `label` | `Optional[str]` | `None` | Display name of the layer (legend, layer control); default = layer. |
+| `category_order` | `Optional[List[str]]` | `None` | colorField values in colour-assignment order (theme categorical role; first 8 coloured, rest 'Others'). |
+| `neutral_values` | `Optional[List[str]]` | `None` | colorField values drawn in the theme's neutral colour (no categorical slot). |
+| `intensity_field` | `Optional[str]` | `None` | Region layers with colorField: numeric 0..1 column lightening/darkening each region's hue. |
+| `marker_shape` | `Optional[Literal['dot', 'flag']]` | `None` | Point marker shape; renderer default 'dot'. |
+| `toggle` | `Optional[bool]` | `None` | List the layer in the map's layer control (checkbox). |
+| `visible` | `Optional[bool]` | `None` | Initial visibility of a toggle layer; default true. |
+| `aggregate` | `Optional[MapLayerAggregate]` | `None` | Region layers: group the (filtered) rows by regionField into hue + measures. |
+| `tone` | `Optional[Literal['primary', 'positive', 'negative']]` | `None` | Single hue of a region layer without colorField/splitFields (theme role). |
+| `split_fields` | `Optional[List[MapSplitField]]` | `None` | Insets framings: vertical bands per region, widths proportional to these numeric fields. |
+| `split_domain` | `Optional[str]` | `None` | Colour domain (a category column name) of the band labels. |
+
+## Class `MapLayerAggregate`
+
+Region layers: group the (filtered) rows by regionField into hue + measures (FEAT-985 D6).
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `hue` | `Optional[MapAggregateHue]` | `None` | Dominant category per region. |
+| `measures` | `dict[str, MapAggregateMeasure]` |  | Aggregated property name -> measure. |
 
 ## Class `MapQuery`
 
@@ -96,6 +169,17 @@ Fields:
 | `point` | `Tuple[float, float]` |  | (lat, lng) echoed from ``SpatialFilterSpec.point``. |
 | `radius` | `float` |  | Search radius. |
 | `unit` | `Literal['mi', 'km', 'm']` |  | Distance unit. |
+
+## Class `MapSplitField`
+
+One band of a split-fill region (FEAT-985 D15).
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `field` | `str` |  | Numeric column; the band width is its share of the region's sum. |
+| `label` | `str` |  | Band label; its colour comes from the splitDomain domain. |
 
 ## Class `MapViewport`
 
@@ -225,6 +309,24 @@ Fields:
 | `description` | `Optional[str]` | `None` | One short paragraph (natural language) summarizing the chart's key takeaway; shown as the message text alongside the chart. |
 | `data` | `List[dict]` |  | Flat row list — INPUT-ONLY; excluded from output by the renderer. |
 | `data_variable` | `Optional[str]` | `None` | The name of the pandas DataFrame variable you created in a tool (e.g. 'expense_breakdown') that holds the rows to chart. ALWAYS set this to the variable that contains the chart data. It is REQUIRED when the turn produced more than one DataFrame, so the system knows which one to use; x and y must be columns of that DataFrame. |
+| `center_text` | `Optional[ChartCenterText]` | `None` | Centre label of a `donut` chart only; ignored by every other type and variant. |
+| `end_labels` | `Optional[Union[bool, Literal['value', 'value-pct']]]` | `None` | Value labels at the bar ends of a horizontalBar: true, 'value' or 'value-pct'. |
+| `rank` | `Optional[bool]` | `None` | Draw the first bar in the accent colour. |
+| `thresholds` | `Optional[ToneThresholds]` | `None` | Colours bars or gauge bands by tone (goodAt / warnAt / direction). |
+| `variant` | `Optional[Literal['half', 'split', 'ranked', 'minibars', 'dots', 'thermometer']]` | `None` | 'half' = half gauge (gauge only), 'split' = segmented bar, 'ranked' = top-N list. A chart with a variant emits no point clicks. |
+| `limit` | `Optional[int]` | `None` | Top-N for the `ranked` variant. |
+| `value_format` | `Optional[Literal['number', 'currency', 'percent']]` | `None` | Meaning of the y values for axis, tooltip and labels; percent values are ratios (0.05 = 5%). |
+| `notation` | `Optional[Literal['full', 'compact']]` | `None` | Default full. compact: >= 1M -> 2 decimals + M, >= 1K -> 1 decimal + K; percent never compacted. |
+| `sign_display` | `Optional[Literal['auto', 'always']]` | `None` | Default auto. always: positive values carry '+', for variance charts. |
+| `point_labels` | `Optional[Union[bool, Literal['last', 'value-pct']]]` | `None` | Value label on every point (true) or only the last ('last'). |
+| `series_styles` | `Optional[dict[str, ChartSeriesStyle]]` | `None` | Per y column style, e.g. {'budget': {'line': 'dashed'}}. |
+| `color_by` | `Optional[Literal['series', 'category']]` | `None` | Default series. category: one palette colour per x category. |
+| `category_order` | `Optional[List[str]]` | `None` | Category/series values in colour-assignment order. |
+| `neutral_values` | `Optional[List[str]]` | `None` | Values drawn in the theme's neutral colour. |
+| `legend_position` | `Optional[Literal['bottom', 'right']]` | `None` | Legend below (default) or right of the chart. |
+| `series_domain` | `Optional[str]` | `None` | Category column the y series come from (colour domain of the series), e.g. worker_type. |
+| `tone` | `Optional[Literal['primary', 'neutral', 'positive', 'negative']]` | `None` | Colour role of a single-series, non-category chart (default primary). |
+| `legend_values` | `Optional[Literal['value', 'pct', 'value-pct']]` | `None` | Pie/donut legend rows: value, pct or value-pct. |
 
 ## Class `StructuredMapConfig`
 
@@ -245,6 +347,9 @@ Fields:
 | `viewport` | `Optional[MapViewport]` | `None` | Viewport hints (bbox + optional center/zoom). |
 | `query` | `Optional[MapQuery]` | `None` | Echoed ``SpatialFilterSpec`` parameters (point / radius / unit). |
 | `base_layer` | `Optional[str]` | `None` | Optional base-tile/style hint for the frontend (e.g. an OSM tile URL template or a Mapbox style id). |
+| `legend_placement` | `Optional[Literal['overlay', 'side']]` | `None` | Legend as an overlay (default) or a column left of the map. |
+| `base_layer_attribution` | `Optional[str]` | `None` | Plain-text attribution shown with baseLayer (no HTML). |
+| `framing` | `Optional[Literal['geo', 'us-ca-insets', 'us-insets']]` | `None` | geo (default) or a static insets picture of region layers (no tiles, no zoom). |
 | `title` | `Optional[str]` | `None` | Short map title. |
 | `description` | `Optional[str]` | `None` | Short prose description. |
 | `explanation` | `Optional[str]` | `None` | Longer LLM-authored prose explanation of the spatial result. |
@@ -319,6 +424,21 @@ Fields:
 | `title` | `str` |  | Human-readable column label (defaults to ``name`` as-is; the renderer may refine it via a narrow LLM pass). |
 | `format` | `Optional[str]` | `None` | Optional display hint for ambiguous columns: ``currency`` \| ``percent`` \| ``email`` \| ``uri`` \| ``enum`` \| ``id`` \| ``code``. This is a *hint* for the frontend — it does NOT change the base storage type. |
 
+## Class `ToneThresholds`
+
+Tone thresholds shared by KPICard, Chart and the ``threshold`` cell format (FEAT-950 D11).
+
+``goodAt``/``warnAt`` are compared against the raw value as sent; their
+order must suit ``direction`` (checked by the catalog validator, not here).
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `good_at` | `float` |  |  |
+| `warn_at` | `float` |  |  |
+| `direction` | `Literal['higher', 'lower']` |  |  |
+
 ## Class `VideoGenerationPrompt`
 
 Input schema for generating video content.
@@ -329,7 +449,7 @@ Fields:
 | --- | --- | --- | --- |
 | `prompt` | `str` |  | The text prompt describing the desired video content. |
 | `number_of_videos` | `int` | `1` | The number of videos to generated per request. |
-| `model` | `Optional[str]` | `None` | Video model id; None uses the registry default (e.g. 'gemini-omni-1.1-flash'). |
+| `model` | `Optional[str]` | `None` | Video model id; None uses the registry default (e.g. 'gemini-omni-1.2-flash'). |
 | `aspect_ratio` | `str` | `'16:9'` | The desired aspect ratio (e.g., '16:9', '9:16'). |
 | `duration` | `Optional[int]` |  | Optional duration in seconds for the video. |
 | `negative_prompt` | `Optional[str]` | `''` | A description of what to avoid in the video. |

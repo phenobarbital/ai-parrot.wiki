@@ -1,6 +1,6 @@
 # parrot.launcher
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/launcher.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/launcher.py)
 
 Stdlib-only launch-time venv resolution for parrot console scripts (FEAT-633 M1).
 

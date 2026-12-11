@@ -1,6 +1,6 @@
 # parrot_tools.odoo.smart_fields
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/odoo/smart_fields.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/odoo/smart_fields.py)
 
 Smart field selection heuristic for OdooToolkit.
 

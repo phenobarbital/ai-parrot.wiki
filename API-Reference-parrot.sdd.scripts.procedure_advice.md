@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.procedure_advice
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/sdd/scripts/procedure_advice.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/sdd/scripts/procedure_advice.py)
 
 Hook-side procedure advice (FEAT-891): stdlib only, no parrot import, never raises.
 

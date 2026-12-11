@@ -1,6 +1,6 @@
 # parrot.loaders.obsidian.loader
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/loaders/obsidian/loader.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/loaders/obsidian/loader.py)
 
 ObsidianVaultLoader — Phase-1 raw vault ingest into PageIndex (FEAT-392).
 

@@ -1,6 +1,6 @@
 # parrot.clients.openai.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-client-openai/src/parrot/clients/openai/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-openai/src/parrot/clients/openai/client.py)
 
 ## Alias `AIMessage`
 
@@ -327,6 +327,10 @@ Re-exported from [`parrot.clients.openai.models.is_deprecated`](API-Reference-pa
 ## Alias `lazy_import`
 
 Re-exported from [`parrot._imports.lazy_import`](API-Reference-parrot._imports).
+
+## Alias `request_scoped_tools`
+
+Re-exported from [`parrot.clients.base.request_scoped_tools`](API-Reference-parrot.clients.base).
 
 ## Alias `resolve_alias`
 

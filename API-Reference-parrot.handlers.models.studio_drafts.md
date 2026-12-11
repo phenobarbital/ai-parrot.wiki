@@ -1,6 +1,6 @@
 # parrot.handlers.models.studio_drafts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/models/studio_drafts.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/models/studio_drafts.py)
 
 ``StudioDraft`` asyncdb model — lifecycle state/audit for generated
 agent drafts (FEAT-467 TASK-2513).

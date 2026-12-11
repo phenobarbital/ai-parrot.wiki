@@ -1,6 +1,6 @@
 # parrot.clients.anthropic.backends
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-client-anthropic/src/parrot/clients/anthropic/backends.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-anthropic/src/parrot/clients/anthropic/backends.py)
 
 Composable backend strategy objects for AnthropicClient (FEAT-232).
 
@@ -130,6 +130,7 @@ through :class:`~parrot.clients.amazon.bedrock.BedrockConverseClient`.
 | `aws_secret_key` | `Optional[str]` | `None` | AWS secret access key.  ``None`` → SDK chain. |
 | `aws_session_token` | `Optional[str]` | `None` | Optional STS session token.  ``None`` → omitted. |
 | `region_prefix` | `Optional[str]` | `None` | Cross-region inference-profile prefix (``"us"``, ``"eu"``, ``"apac"``).  ``None`` → no prefix. |
+| `api_key` | `Optional[str]` | `None` | Bedrock API key (bearer token).  When set it is the only credential passed to the SDK: the AWS keys are dropped, because the SDK refuses both together.  ``None`` → the SDK reads ``AWS_BEARER_TOKEN_BEDROCK`` from the process env itself. |
 
 ### Method `BedrockBackend.build_client`
 

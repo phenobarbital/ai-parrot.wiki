@@ -1,6 +1,6 @@
 # parrot_tools.shell_tool.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/shell_tool/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/shell_tool/models.py)
 
 ## Alias `AbstractToolArgsSchema`
 
@@ -60,7 +60,15 @@ Base class for shell and utility actions.
 | `live_callback` |  | `None` |  |
 | `sanitizer` | `Optional[Any]` | `None` |  |
 
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `sandboxed` | `bool` | Whether the action runs under a security policy that sets ``sandbox_dir``. |
+
 ### Method `BaseAction.run`
+
+Run the action; under a ``sandbox_dir``, one action at a time per sandbox.
 
 `run() -> ActionResult`
 
@@ -83,6 +91,12 @@ Fields:
 | `non_interactive` | `Optional[bool]` | `None` | If true, do not wait for interactive prompts |
 | `ignore_errors` | `Optional[bool]` | `None` | If true, do not stop pipeline on failure |
 
+## Attribute `GIT_PREFLIGHT_MAX_ENTRIES`
+
+## Attribute `GIT_PREFLIGHT_MAX_REPOSITORIES`
+
+## Attribute `GIT_PREFLIGHT_TIMEOUT`
+
 ## Class `PlanStep`
 
 Represents a step in a shell command plan.
@@ -97,6 +111,7 @@ Fields:
 | `command` | `Optional[Union[str, List[Union[str, CommandObject]]]]` | `None` |  |
 | `path` | `Optional[str]` | `None` |  |
 | `max_bytes` | `Optional[int]` | `None` |  |
+| `encoding` | `Optional[str]` | `'utf-8'` |  |
 | `eval_type` | `Optional[str]` |  | regex \| jsonpath \| jq |
 | `expr` | `Optional[str]` |  | Pattern or path for evaluation |
 | `group` | `Optional[Union[int, str]]` |  | Regex group to extract |
@@ -109,13 +124,14 @@ Fields:
 | `non_interactive` | `Optional[bool]` | `None` |  |
 | `ignore_errors` | `Optional[bool]` | `None` |  |
 | `content` | `Optional[str]` | `None` |  |
-| `encoding` | `Optional[str]` | `'utf-8'` |  |
 | `append` | `Optional[bool]` | `False` |  |
+| `make_dirs` | `Optional[bool]` | `True` |  |
 | `overwrite` | `Optional[bool]` | `True` |  |
 | `dest` | `Optional[str]` | `None` |  |
 | `recursive` | `Optional[bool]` | `False` |  |
 | `missing_ok` | `Optional[bool]` | `True` |  |
-| `make_dirs` | `Optional[bool]` | `True` |  |
+
+## Attribute `SANDBOX_HOME`
 
 ## Class `ShellToolArgs`
 

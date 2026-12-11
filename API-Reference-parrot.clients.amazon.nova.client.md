@@ -1,6 +1,6 @@
 # parrot.clients.amazon.nova.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/nova/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/nova/client.py)
 
 NovaClient — unified client for all Amazon Nova models (FEAT-315).
 
@@ -96,11 +96,16 @@ Attributes:
 | `client_name` | `str` |  |
 | `provider_keys` | `tuple[str, ...]` |  |
 | `models` | `type[Enum]` |  |
+| `deprecated_models` | `dict` |  |
 | `voice_capabilities` | `VoiceCapabilities` | Describe what Nova 2 Sonic natively supports today (FEAT-418).  This descriptor reflects *current* behavior only. Nova already honors per-call ``temperature``/``max_tokens``/``top_p`` and ``parallel_tool_execution`` via ``**kwargs``/``options`` (``nova/audio.py``) and already emits ``metadata["reconnect_required"]`` at its ``_CONNECTION_LIMIT_SECONDS`` session limit (``nova/audio.py``) — so those flags are ``True`` from day one, unlike Gemini's. ``native_stt_only`` is ``False``: Nova always generates a spoken response even when ``stt_only=True`` is requested — accepted explicitly as of TASK-2170, never filtered (spec §8 resolved decision). ``supports_per_call_voice``/``supports_top_p`` are already exercised today, and as of TASK-2169 the requested voice is also validated against :data:`~parrot.clients.nova.audio.NOVA_VOICE_CATALOG` (with a warned fallback) instead of being passed through unchecked. |
 
 ## Alias `NovaGeneration`
 
 Re-exported from [`parrot.clients.amazon.nova.generation.NovaGeneration`](API-Reference-parrot.clients.amazon.nova.generation).
+
+## Alias `RETIRED_MODELS`
+
+Re-exported from [`parrot.clients.amazon.models.RETIRED_MODELS`](API-Reference-parrot.clients.amazon.models).
 
 ## Alias `VoiceCapabilities`
 

@@ -1,6 +1,6 @@
 # parrot.clients.google.reel.music
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-client-google/src/parrot/clients/google/reel/music.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-google/src/parrot/clients/google/reel/music.py)
 
 Music policy, isolated Lyria session and verified PCM->WAV encoding (FEAT-564, spec module M5).
 

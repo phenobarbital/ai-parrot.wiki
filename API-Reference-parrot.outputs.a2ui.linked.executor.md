@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.linked.executor
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/outputs/a2ui/linked/executor.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/outputs/a2ui/linked/executor.py)
 
 Python reference executor for linked A2UI surfaces (FEAT-598 spec §3 M5).
 
@@ -34,6 +34,10 @@ Fields:
 `data_model_patch() -> dict[str, Any]`
 
 Returns: `dict[str, Any]`
+
+## Alias `HostDataSource`
+
+Re-exported from [`parrot.outputs.a2ui.linked.models.HostDataSource`](API-Reference-parrot.outputs.a2ui.linked.models).
 
 ## Alias `Join`
 
@@ -163,3 +167,17 @@ Map a fetch exception to ``(http_status, code)`` (spec §3 M5 table; walks __cau
 | `exc` | `BaseException` |  |  |
 
 Returns: `tuple[int, str]`
+
+## Function `static_source_keys`
+
+Keys the server lanes never execute (FEAT-972): every host source and every source that
+depends on one, directly or transitively, through ``dependencies_of``. Unknown references and
+cycles are ignored here (``execution_order`` reports them).
+
+`static_source_keys(sources: Mapping[str, LinkedSource]) -> set[str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `sources` | `Mapping[str, LinkedSource]` |  |  |
+
+Returns: `set[str]`

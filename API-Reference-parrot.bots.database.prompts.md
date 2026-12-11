@@ -1,6 +1,6 @@
 # parrot.bots.database.prompts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/database/prompts.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/database/prompts.py)
 
 Database agent prompt layers and builder factory.
 

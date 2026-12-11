@@ -1,6 +1,6 @@
 # parrot.knowledge.retrieval.policies.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/retrieval/policies/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/retrieval/policies/base.py)
 
 The four-stage retrieval policy protocol (spec §5).
 

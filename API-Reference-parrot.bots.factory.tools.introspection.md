@@ -1,6 +1,6 @@
 # parrot.bots.factory.tools.introspection
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/factory/tools/introspection.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/factory/tools/introspection.py)
 
 Introspection helpers — the catalog the builders show to their LLM.
 

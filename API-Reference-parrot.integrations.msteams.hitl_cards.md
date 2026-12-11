@@ -1,12 +1,13 @@
 # parrot.integrations.msteams.hitl_cards
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/hitl_cards.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/hitl_cards.py)
 
 Adaptive Card renderer for the Teams HITL channel.
 
 Maps every :class:`~parrot.human.models.InteractionType` value to an
 Adaptive Card dict that includes ``interaction_id`` in every
-``Action.Submit.data`` payload.  The cards are designed for
+``Action.Submit.data`` payload and echoes the interaction snapshot's
+``delivery_id``.  The cards are designed for
 deterministic correlation: even when multiple pending interactions
 exist in the same 1:1 chat, the ``interaction_id`` field uniquely
 binds each card submit to its originating interaction.
@@ -20,10 +21,11 @@ Card structure (all cards):
       {
           "hitl": true,
           "interaction_id": "<uuid>",
+          "delivery_id": "<delivery-attempt-id>",
           # type-specific fields
       }
 
-Policy-bound interactions can optionally include an "Escalar" action
+Policy-bound interactions can optionally include an "Escalate" action
 (``data.value == ESCALATE_OPTION_KEY``) when the channel's
 ``render_reject_button`` flag is ``True``.
 
@@ -38,10 +40,6 @@ OQ-5 resolution -- ``form_schema`` -> ``Input.*`` mapping:
   - ``"time"`` -> ``Input.Time``
   - unknown / unrecognised -> ``Input.Text`` (fallback)
   Field ``required`` and ``placeholder`` keys are forwarded if present.
-
-## Alias `ACElement`
-
-Re-exported from [`parrot.outputs.cards.elements.ACElement`](API-Reference-parrot.outputs.cards.elements).
 
 ## Alias `ActionSubmit`
 
@@ -66,6 +64,15 @@ Re-exported from [`parrot.human.models.ChoiceOption`](API-Reference-parrot.human
 ## Alias `DEFAULT_ADAPTIVE_CARD_VERSION`
 
 Re-exported from [`parrot.outputs.cards.DEFAULT_ADAPTIVE_CARD_VERSION`](API-Reference-parrot.outputs.cards).
+
+## Attribute `DEFAULT_TEXTS`
+
+English defaults for resolved states, metadata, replies, and live-card labels.
+
+``decided_by``, ``decided_at``, and ``disabled`` retain their named format
+placeholders for the renderer to interpolate at the point of use.
+
+Type: `Dict[str, str]`
 
 ## Alias `ESCALATE_OPTION_KEY`
 
@@ -95,6 +102,10 @@ Re-exported from [`parrot.outputs.cards.InputText`](API-Reference-parrot.outputs
 
 Re-exported from [`parrot.human.models.InteractionType`](API-Reference-parrot.human.models).
 
+## Alias `PromptState`
+
+Re-exported from [`parrot.human.models.PromptState`](API-Reference-parrot.human.models).
+
 ## Alias `RawElementsSection`
 
 Re-exported from [`parrot.outputs.cards.RawElementsSection`](API-Reference-parrot.outputs.cards).
@@ -110,6 +121,7 @@ or used in an ``Attachment`` body.
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `render_reject_button` | `bool` | `True` | When ``True``, policy-bound interactions receive an "escalate" submit action.  Matches ``TeamsHumanChannel.render_reject_button``. |
+| `texts` | `Optional[Dict[str, str]]` | `None` | Text overrides. Unknown keys are ignored. |
 
 ### Method `TeamsCardRenderer.render`
 
@@ -123,6 +135,43 @@ Render an Adaptive Card for the given interaction.
 | `render_reject_button` | `Optional[bool]` | `None` | Override the instance-level flag for this call only.  Defaults to the constructor value. |
 
 Returns: `Dict[str, Any]` — An Adaptive Card dict ready for ``CardFactory.adaptive_card``.
+
+### Method `TeamsCardRenderer.text`
+
+Return configured text for a known key.
+
+`text(key: str) -> str`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `key` | `str` |  | Key from :data:`DEFAULT_TEXTS`. |
+
+Returns: `str` — The configured text.
+
+Raises:
+
+- `KeyError` — If ``key`` is not present in :data:`DEFAULT_TEXTS`.
+
+### Method `TeamsCardRenderer.render_resolved`
+
+Render a closed prompt with no available actions.
+
+Decision metadata (``decided_by`` / ``decided_at``) is rendered only
+for actual decision states (APPROVED, REJECTED, COMPLETED); Expired,
+Cancelled, Escalated and Recorded cards omit both lines even when a
+caller supplies them.
+
+`render_resolved(interaction_id: str, state: PromptState, *, question: Optional[str] = None, respondent: Optional[str] = None, decided_at: Optional[datetime] = None) -> Dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `interaction_id` | `str` |  | ID of the resolved interaction. |
+| `state` | `PromptState` |  | State shown as the resolved-card headline. |
+| `question` | `Optional[str]` | `None` | Original interaction question, when available. |
+| `respondent` | `Optional[str]` | `None` | Display name or ID of the person who decided. |
+| `decided_at` | `Optional[datetime]` | `None` | Time at which the state was reached. |
+
+Returns: `Dict[str, Any]` — An Adaptive Card containing the resolution details.
 
 ### Method `TeamsCardRenderer.render_disabled`
 
@@ -144,10 +193,6 @@ Returns: `Dict[str, Any]` — An Adaptive Card dict in a greyed-out disabled sty
 ## Alias `TextBlock`
 
 Re-exported from [`parrot.outputs.cards.TextBlock`](API-Reference-parrot.outputs.cards).
-
-## Alias `escalate_option`
-
-Re-exported from [`parrot.human.channels.base.escalate_option`](API-Reference-parrot.human.channels.base).
 
 ## Alias `render_card`
 

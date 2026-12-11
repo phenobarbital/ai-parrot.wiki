@@ -1,6 +1,6 @@
 # parrot.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/models/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/models/__init__.py)
 
 Models for the Parrot application.
 Includes definitions for various data structures used in the application,
@@ -193,6 +193,38 @@ Re-exported from [`parrot.models.infographic_templates.InfographicTemplate`](API
 ## Alias `InfographicTemplateRegistry`
 
 Re-exported from [`parrot.models.infographic_templates.InfographicTemplateRegistry`](API-Reference-parrot.models.infographic_templates).
+
+## Alias `LyriaAudioFormat`
+
+Re-exported from [`parrot.models.google.LyriaAudioFormat`](API-Reference-parrot.models.google).
+
+## Alias `LyriaAudioMimeType`
+
+Re-exported from [`parrot.models.google.LyriaAudioMimeType`](API-Reference-parrot.models.google).
+
+## Alias `LyriaGenerationRequest`
+
+Re-exported from [`parrot.models.google.LyriaGenerationRequest`](API-Reference-parrot.models.google).
+
+## Alias `LyriaGenerationResult`
+
+Re-exported from [`parrot.models.google.LyriaGenerationResult`](API-Reference-parrot.models.google).
+
+## Alias `LyriaModel`
+
+Re-exported from [`parrot.models.google.LyriaModel`](API-Reference-parrot.models.google).
+
+## Alias `LyriaMusicMode`
+
+Re-exported from [`parrot.models.google.LyriaMusicMode`](API-Reference-parrot.models.google).
+
+## Alias `LyriaScale`
+
+Re-exported from [`parrot.models.google.LyriaScale`](API-Reference-parrot.models.google).
+
+## Alias `LyriaWeightedPrompt`
+
+Re-exported from [`parrot.models.google.LyriaWeightedPrompt`](API-Reference-parrot.models.google).
 
 ## Alias `MessageResponse`
 

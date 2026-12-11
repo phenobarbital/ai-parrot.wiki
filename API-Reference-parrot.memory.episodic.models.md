@@ -1,6 +1,6 @@
 # parrot.memory.episodic.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/episodic/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/memory/episodic/models.py)
 
 Episodic Memory data models, enums, and namespace types.
 

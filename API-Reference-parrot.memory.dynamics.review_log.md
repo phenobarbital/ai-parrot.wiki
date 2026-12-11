@@ -1,6 +1,6 @@
 # parrot.memory.dynamics.review_log
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/dynamics/review_log.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/memory/dynamics/review_log.py)
 
 Optional durable review capability; baseline episode backends remain valid.
 

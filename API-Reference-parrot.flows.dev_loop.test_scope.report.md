@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.report
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/report.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/report.py)
 
 Structured pytest result recording for the SDD cycle (FEAT-695).
 
@@ -256,6 +256,25 @@ FEAT-699: re-run whenever the feature has at least one task.
 | `task_count` | `int` |  |  |
 
 Returns: `bool`
+
+## Function `suite_from_run_report`
+
+Convert a runner adapter's normalized report into the recorded suite shape.
+
+Non-pytest runners (``parrot-techwiki``, ``parrot-e2e``, ...) report through their own adapter's
+``parse_report`` -- stdout, exit code or a runner-specific file -- never through a pytest junit file.
+An adapter signals missing or unusable evidence with ``no_report``: that becomes ``report_parse_error``
+when a report file exists and ``no_junit`` otherwise, so a run without evidence is never recorded green.
+
+`suite_from_run_report(report: RunReport, *, argv: tuple[str, ...], report_path: Path | None) -> SuiteResult`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `report` | `RunReport` |  | The adapter's normalized outcome for one invocation. |
+| `argv` | `tuple[str, ...]` |  | The command line that produced it, recorded verbatim. |
+| `report_path` | `Path \| None` |  | The report file the runner was told to write, if any. |
+
+Returns: `SuiteResult` — The suite result to record for the invocation.
 
 ## Function `suite_name`
 

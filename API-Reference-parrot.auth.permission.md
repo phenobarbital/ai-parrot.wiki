@@ -1,6 +1,6 @@
 # parrot.auth.permission
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/auth/permission.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/auth/permission.py)
 
 Permission data models for granular tool/toolkit access control.
 
@@ -144,6 +144,38 @@ and friends, all guarded by ``if not self._policy_guard or not pctx``).
 | `roles` | `Optional[frozenset[str]]` | `None` | Role claims for policy evaluation. Defaults to an empty ``frozenset`` when not given — role-gated PBAC policies will deny by default until real roles are threaded in by the caller. |
 
 Returns: `PermissionContext` — A ``PermissionContext`` wrapping a minimal ``UserSession``.
+
+## Function `identity_eval_context`
+
+EvalContext and tenant pair for a host-authorized identity (FEAT-975).
+
+`identity_eval_context(context: PermissionContext, request: Optional[web.Request]) -> tuple[EvalContext, int, int]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `context` | `PermissionContext` |  | The identity the host authorized. |
+| `request` | `Optional[web.Request]` |  | The live request, or ``None`` when the caller has none. |
+
+Returns: `tuple[EvalContext, int, int]` — ``(eval_context, org_id, client_id)``. The pair is the identity's own ``org_id`` / ``client_id`` when it carries one, else the one navigator-auth resolves for ``request``, else ``(1, 1)``. ``0`` is a valid tenant id and is kept.
+
+Raises:
+
+- `TypeError` — ``metadata["groups"]`` / ``["programs"]`` (when present) is not a
+list/tuple/set/frozenset, they or ``session.roles`` hold a non-``str`` element, or
+exactly one of ``metadata["org_id"]`` / ``["client_id"]`` is given, or either is
+not an ``int`` (``bool`` is rejected).
+
+## Function `permission_userinfo`
+
+The userinfo mapping the PDP evaluates for ``context`` (the mapping ``to_eval_context`` builds).
+
+`permission_userinfo(context: PermissionContext) -> dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `context` | `PermissionContext` |  | The AI-Parrot permission context carrying user session data. |
+
+Returns: `dict[str, Any]` — ``username``, ``user_id``, ``tenant_id``, ``groups``, ``roles`` and ``programs``.
 
 ## Function `to_eval_context`
 

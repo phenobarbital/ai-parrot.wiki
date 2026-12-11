@@ -50,6 +50,7 @@ Every entry carries a `kind` discriminator (a descriptor without one is a `query
 |---|---|---|
 | `query_slug` | A fetched source: one QuerySource call per run | the table above |
 | `derived` | A **view computed from a sibling source's frame** with the transform DSL — never fetched, no params, no refresh policy of its own | `from` (sibling key), `transform` (`ops` only; `ref` is rejected), `target`, `snapshot_at`, `snapshot_truncated` |
+| `host_endpoint` | A source the **host application serves** from its own backend; the renderer fetches it, ai-parrot's server lanes never execute it | `host`, `name`, `endpoint`, `params`, `locked`, `transform` (`ops` or `ref`; `python` is rejected), `target`, `snapshot_at`, `snapshot_truncated`, `refresh` |
 
 A derived source is the wire form of "my data comes from the Dashboard": the dashboard fetches `from` once, and
 any number of derived views (and any number of components bound directly to `/<from>/rows`) reuse that frame.
@@ -57,6 +58,83 @@ Its base is the parent's **full fetched frame** (bounded by the 5000-row fetch c
 snapshot; its own rows are snapshotted like any other source, so bake/HTML lanes and renderers without a lane see
 the computed view. Validation (`DATA_SOURCE_INVALID`) requires `from` to name another key of the same surface, a
 parent without a `transform.ref`, and no dependency cycle; a FilterBar `parrot_param` may not target a derived key.
+
+#### `host_endpoint` (FEAT-972)
+
+```json
+"sales": {
+  "kind": "host_endpoint",
+  "host": "reportbuilder",
+  "name": "entity:sales",
+  "endpoint": "/reports/42/sources/sales/data",
+  "params": {"region": {"type": "string", "editable": true, "required": false}},
+  "locked": [],
+  "transform": {"ops": [{"op": "group_by", "by": ["region"], "aggregate": {"amount": "sum"}}]},
+  "target": "/sales/rows",
+  "snapshot_at": null, "snapshot_truncated": false,
+  "refresh": {"policy": "on_mount"}
+}
+```
+
+Choose it over `query_slug` when the data does not live in QuerySource but behind the host application's own
+API (for example a report builder's entity sources): the renderer POSTs to the host, with the viewer's own
+credentials, and ai-parrot never sees the request.
+
+**`host` is an identifier, never an address.** It matches `^[a-z][a-z0-9_-]{0,63}$` and defaults to `default`.
+The renderer holds a map from identifier to `{baseUrl, headers, allowedPrefixes}` supplied by the embedding application (the
+`hosts` prop of `A2UISurface` / `hosts` option of `createLinkedLane`) — never taken from the envelope. A source
+whose host is not configured keeps its snapshot and is never fetched.
+
+**`allowedPrefixes` is a fail-closed allow-list (FEAT-1004).** It is a non-empty array whose every entry passes the endpoint regex. An endpoint is admitted when it equals an entry or starts with `entry + '/'`. A host whose list is missing, empty or malformed is treated as not configured: its sources stay on their snapshot and a `console.warn` names the host id. An endpoint outside the list reports `error`, keeps rows and sends nothing.
+
+**Host endpoints must be read-only and POST-safe** (idempotent, no side effects), because every viewer POSTs to them on open and on each refresh.
+
+**Upgrade note for FEAT-972 embedders:** `allowedPrefixes` is now required. A TypeScript compile error flags it, and JavaScript callers fall back to snapshots until they add it.
+
+**Replacing the `hosts` prop recreates the lane**, refetching every source; in-place mutation is not observed. Pass a stable object. Host-fed rows return to the saved snapshot until the new lane fetches them, so removing a host never leaves its data on screen.
+
+**`endpoint` is a path, never an address.** It must match
+`^(?:/[A-Za-z0-9_~-][A-Za-z0-9._~-]{0,127}){1,32}$` — an allow-list identical in Python (`HostDataSource`) and
+TypeScript (`isSafeHostEndpoint`), exercised from one shared case list
+(`linked/contract/fixtures/host_endpoints.json`). It excludes by construction a scheme or host (`:` `@`), `//`,
+`.` / `..` segments, `?`, `#`, backslashes, whitespace, non-ASCII and every `%` (so no percent-encoded
+separator or traversal, no double encoding). A deny-list is not enough: `/.%2e%2fadmin` has no literal `..`
+segment yet a decoding proxy can normalise it out of the base path. The renderer re-checks the rule itself
+because a descriptor can reach it without ever passing Python validation.
+
+Wire contract of the host endpoint:
+
+| | |
+|---|---|
+| Request | `POST <hostBaseUrl><endpoint>`, JSON `{"params": {…}, "refresh": true?}` — `refresh` only on a manual refresh |
+| `params` | current overrides of parameters declared in `params`, not `locked` and not `editable: false` (defaults and locked values are the host's to apply) |
+| Auth | the headers from the renderer's host configuration |
+| 200 | `{"rows": [ … ]}`; other keys are ignored. At most 5000 rows are kept (the first ones); beyond that the renderer warns. |
+| 204 | zero rows |
+| 404 | "unavailable", never "denied" |
+| other | the source reports `error` and keeps its last rows |
+
+**Static on a pinned surface.** For the Python server a host source — and every source that depends on one
+through `from`, `join.with` or `union.sources` — is *static*: it is never authorized, executed or re-fetched.
+
+| Lane | Static sources |
+|---|---|
+| pin (`validate_for_persistence`) | must already carry a snapshot (`snapshot_at` and `dataModel[<key>].rows`), else 422 `HOST_SOURCE_SNAPSHOT_REQUIRED`; no authorization call |
+| `/refresh` | rows and `snapshot_at` untouched; warning `source <key>: static` |
+| `/sources/{key}/data` | 404 `source_not_found`, decided before any authorization |
+| pin with `recipe_name` | a host source is refused: 422 `HOST_SOURCE_RECIPE_BACKED` (the recipe refresh lane would replace the envelope and bypass the static rule) |
+
+The renderer still fetches a pinned host source live when it has the host configured; the server's `/refresh`
+response never overwrites those keys. Envelope validation applies the target-root, sibling-key, `locked` and
+`transform.ref` manifest checks to a host source but skips the `conditions == derive_conditions(request)` check
+(a host source has no `request`). A FilterBar `param` naming a host parameter with `editable: false` is
+`FILTER_PARAM_UNDECLARED` (slug sources keep today's rule).
+
+Compatibility: a renderer that predates the kind (including `examples/a2ui/static/linked.js`) is not guaranteed
+to show the snapshot, so producers should emit `host_endpoint` only to renderers known to implement it. The
+catalog artifact version was bumped with this feature (KPICard `trend` / `comparisonPeriod` are now bindable);
+consumers re-vendor with `scripts/a2ui/revendor.py`. Worked example:
+`linked/contract/fixtures/envelopes/linked_host_endpoint.json`.
 
 ## 2b. Linked dashboards — dashboard-owned sources
 
@@ -135,7 +213,15 @@ registered on the server). The response returns the transformed rows (up to 5000
 
 With JWT authentication from the viewer's session. The request includes:
 - `refresh: true` only on a manual refresh; the field is omitted otherwise (never sent as false)
-- `querylimit` capped at 5000 rows per fetch (`DEFAULT_MAX_FETCH_ROWS`); `request.limit` may lower it, never raise it
+- `querylimit` is computed at fetch time as `min(request.limit or cap, cap)` where `cap` is the configured fetch cap
+  (default 5000, `DEFAULT_MAX_FETCH_ROWS`): a missing, `null` or zero `request.limit` selects the cap; a smaller
+  positive limit wins; a larger limit is clamped down to the cap. Canonical `conditions` never represent
+  `request.limit` — `deriveConditions`/`derive_conditions` never emit it — so every fetch lane calculates
+  `querylimit` itself, and conditions passed to `fetchSource` cannot override the computed value. `_offset` is
+  derived independently from `request.offset` and is omitted when the offset is absent or zero. The builder's
+  one-row probe (`querylimit=1`, §1) is separate from this rule. Both lanes are pinned to the shared fixture
+  [`fetch_limits.json`](https://github.com/phenobarbital/ai-parrot/blob/a93636c3652be47c84a4ea0a7454ae88d8339867/packages/ai-parrot/src/parrot/outputs/a2ui/linked/contract/fixtures/fetch_limits.json)
+  (absent/null/zero/smaller/equal/larger limits, with omitted, zero and nonzero offsets)
 - All other request parameters from the descriptor
 
 An empty result is answered with HTTP 204 (`x-status: Empty Result`) and no body; the lane treats it as zero

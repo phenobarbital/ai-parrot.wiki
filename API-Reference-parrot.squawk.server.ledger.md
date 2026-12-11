@@ -1,6 +1,6 @@
 # parrot.squawk.server.ledger
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-squawk/src/parrot/squawk/server/ledger.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-squawk/src/parrot/squawk/server/ledger.py)
 
 Signed served ledger with fail-closed durable persistence.
 

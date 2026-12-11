@@ -1,6 +1,6 @@
 # parrot.bots.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/base.py)
 
 BaseBot - Concrete implementation of AbstractBot.
 
@@ -40,6 +40,19 @@ with support for:
 
 Subclasses can override these methods to customize behavior or use them
 as-is for standard bot functionality.
+
+### Method `BaseBot.bind_hitl_journal`
+
+Bind the shared journal service without storing request-scoped identity.
+
+Public method overrides that do not call ``super()`` must open
+:func:`hitl_message_scope` at their trusted adapter boundary.
+
+`bind_hitl_journal(journal: HitlEventJournal) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `journal` | `HitlEventJournal` |  |  |
 
 ### Method `BaseBot.conversation`
 
@@ -93,9 +106,21 @@ Returns: `AIMessage`
 
 ### Method `BaseBot.invoke`
 
-Simplified conversation method with adaptive mode and conversation history.
+Delegate to :meth:`ask` with the ``invoke()`` defaults pinned.
 
-`invoke(question: str, session_id: Optional[str] = None, user_id: Optional[str] = None, use_conversation_history: bool = True, memory: Optional[Callable] = None, ctx: Optional[RequestContext] = None, response_model: Optional[Type[BaseModel]] = None, **kwargs) -> AIMessage`
+``invoke()`` is a thin wrapper over ``self.ask`` (subclass and mixin
+``ask()`` overrides apply): it pins ``use_vector_context=False`` and
+``return_sources=False`` unless the caller passes them, and maps
+``response_model`` onto ``ask()``'s ``structured_output`` (an explicit
+``structured_output=`` keyword wins). Every other ``ask()`` keyword is
+accepted and forwarded unchanged. Intent routing runs as it does for
+``ask()``.
+
+A call made inside :func:`parrot.bots.internal_call.internal_llm_call`
+is framework-internal (a routing decision) and does not reach ``ask()``:
+it runs :meth:`_internal_completion` instead.
+
+`invoke(question: str, session_id: Optional[str] = None, user_id: Optional[str] = None, use_conversation_history: bool = True, memory: Optional[Callable] = None, ctx: Optional[RequestContext] = None, response_model: Optional[Type[BaseModel]] = None, permission_context: Optional[Any] = None, **kwargs) -> AIMessage`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -104,9 +129,10 @@ Simplified conversation method with adaptive mode and conversation history.
 | `user_id` | `Optional[str]` | `None` | User identifier |
 | `use_conversation_history` | `bool` | `True` | Whether to use conversation history |
 | `memory` | `Optional[Callable]` | `None` | Optional memory callable override |
-| `ctx` | `Optional[RequestContext]` | `None` |  |
-| `response_model` | `Optional[Type[BaseModel]]` | `None` |  |
-| `**kwargs` |  | `{}` | Additional arguments for LLM |
+| `ctx` | `Optional[RequestContext]` | `None` | Request context |
+| `response_model` | `Optional[Type[BaseModel]]` | `None` | Pydantic model for structured output; forwarded to ``ask()`` as ``structured_output``. |
+| `permission_context` | `Optional[Any]` | `None` | Caller identity bound for the call (and restored after it) by ``@scoped_permission_context``. |
+| `**kwargs` |  | `{}` | Additional arguments for ``ask()`` / the LLM |
 
 Returns: `AIMessage` — The response from the LLM
 
@@ -114,7 +140,7 @@ Returns: `AIMessage` — The response from the LLM
 
 Ask method with tools always enabled and output formatting support.
 
-`ask(question: str, session_id: Optional[str] = None, user_id: Optional[str] = None, search_type: str = 'similarity', search_kwargs: dict = None, metric_type: Optional[str] = None, use_vector_context: bool = True, use_conversation_history: bool = True, return_sources: bool = True, memory: Optional[Callable] = None, ensemble_config: dict = None, ctx: Optional[RequestContext] = None, permission_context: Optional[Any] = None, a2ui_surface_state: Optional[Any] = None, structured_output: Optional[Union[Type[BaseModel], StructuredOutputConfig]] = None, system_prompt: Optional[str] = None, output_mode: OutputMode = OutputMode.DEFAULT, format_kwargs: dict = None, use_tools: bool = True, trace_context=None, tenant: Optional[str] = None, **kwargs) -> AIMessage`
+`ask(question: str, session_id: Optional[str] = None, user_id: Optional[str] = None, search_type: str = 'similarity', search_kwargs: dict = None, metric_type: Optional[str] = None, use_vector_context: bool = True, use_conversation_history: bool = True, return_sources: bool = True, memory: Optional[Callable] = None, ensemble_config: dict = None, ctx: Optional[RequestContext] = None, permission_context: Optional[Any] = None, a2ui_surface_state: Optional[Any] = None, structured_output: Optional[Union[Type[BaseModel], StructuredOutputConfig]] = None, system_prompt: Optional[str] = None, output_mode: OutputMode = OutputMode.DEFAULT, format_kwargs: dict = None, use_tools: bool = True, trace_context=None, tenant: Optional[str] = None, *, persist_turn: bool = True, **kwargs) -> AIMessage`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -139,6 +165,7 @@ Ask method with tools always enabled and output formatting support.
 | `use_tools` | `bool` | `True` |  |
 | `trace_context` |  | `None` |  |
 | `tenant` | `Optional[str]` | `None` | Per-tenant skill scope (FEAT-707); consumed here, never forwarded. Ignored by bots without SkillRegistryMixin. |
+| `persist_turn` | `bool` | `True` | When False the turn is neither saved to conversation memory nor published to the turn bus, and its agent-memory response event is not recorded — whatever ``use_conversation_history`` says. Everything else (LLM input, guardrails, tools, lifecycle events, usage) is unchanged. For internal passes such as a repair prompt; never set it from a client request. |
 | `**kwargs` |  | `{}` | Additional arguments for LLM |
 
 Returns: `AIMessage` — AIMessage or formatted output based on output_mode
@@ -150,7 +177,7 @@ Stream responses using the same preparation logic as :meth:`ask`.
 ``use_tools`` follows the :meth:`ask` contract: ``False`` sends no
 function declarations and drops the tool-dependent prompt layers.
 
-`ask_stream(question: str, session_id: Optional[str] = None, user_id: Optional[str] = None, search_type: str = 'similarity', search_kwargs: dict = None, metric_type: Optional[str] = None, use_vector_context: bool = True, use_conversation_history: bool = True, return_sources: bool = True, memory: Optional[Callable] = None, ensemble_config: dict = None, ctx: Optional[RequestContext] = None, permission_context: Optional[Any] = None, structured_output: Optional[Union[Type[BaseModel], StructuredOutputConfig]] = None, output_mode: OutputMode = OutputMode.DEFAULT, system_prompt: Optional[str] = None, use_tools: bool = True, trace_context=None, tenant: Optional[str] = None, **kwargs) -> AsyncIterator[Union[str, AIMessage]]`
+`ask_stream(question: str, session_id: Optional[str] = None, user_id: Optional[str] = None, search_type: str = 'similarity', search_kwargs: dict = None, metric_type: Optional[str] = None, use_vector_context: bool = True, use_conversation_history: bool = True, return_sources: bool = True, memory: Optional[Callable] = None, ensemble_config: dict = None, ctx: Optional[RequestContext] = None, permission_context: Optional[Any] = None, structured_output: Optional[Union[Type[BaseModel], StructuredOutputConfig]] = None, output_mode: OutputMode = OutputMode.DEFAULT, system_prompt: Optional[str] = None, use_tools: bool = True, trace_context=None, *, persist_turn: bool = True, tenant: Optional[str] = None, **kwargs) -> AsyncIterator[Union[str, AIMessage]]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -172,6 +199,7 @@ function declarations and drops the tool-dependent prompt layers.
 | `system_prompt` | `Optional[str]` | `None` |  |
 | `use_tools` | `bool` | `True` |  |
 | `trace_context` |  | `None` |  |
+| `persist_turn` | `bool` | `True` | When False the turn is neither saved to conversation memory nor published to the turn bus, and its agent-memory response event is not recorded — whatever ``use_conversation_history`` says. Everything else (LLM input, guardrails, tools, lifecycle events, usage) is unchanged. For internal passes such as a repair prompt; never set it from a client request. |
 | `tenant` | `Optional[str]` | `None` | Per-tenant skill scope (FEAT-707); consumed here, never forwarded. Ignored by bots without SkillRegistryMixin. |
 | `**kwargs` |  | `{}` |  |
 
@@ -207,6 +235,10 @@ Re-exported from [`parrot.models.CompletionUsage`](API-Reference-parrot.models).
 ## Alias `ConversationTurn`
 
 Re-exported from [`parrot.memory.ConversationTurn`](API-Reference-parrot.memory).
+
+## Alias `HitlEventJournal`
+
+Re-exported from [`parrot.human.journal.HitlEventJournal`](API-Reference-parrot.human.journal).
 
 ## Alias `InvokeFailedEvent`
 
@@ -262,6 +294,10 @@ Re-exported from [`parrot.models.StructuredOutputConfig`](API-Reference-parrot.m
 
 Re-exported from [`parrot.core.events.lifecycle.TraceContext`](API-Reference-parrot.core.events.lifecycle).
 
+## Alias `bind_ambient_permission_context`
+
+Re-exported from [`parrot.tools.ambient_context.bind_ambient_permission_context`](API-Reference-parrot.tools.ambient_context).
+
 ## Alias `bind_memory_exposure`
 
 Re-exported from [`parrot.memory.agent_memory.runtime.bind_memory_exposure`](API-Reference-parrot.memory.agent_memory.runtime).
@@ -277,6 +313,10 @@ Re-exported from [`parrot.memory.agent_memory.attribution.bind_tool_event_captur
 ## Alias `current_agent_name`
 
 Re-exported from [`parrot.observability.context.current_agent_name`](API-Reference-parrot.observability.context).
+
+## Alias `current_hitl_message`
+
+Re-exported from [`parrot.human.ingress.current_hitl_message`](API-Reference-parrot.human.ingress).
 
 ## Alias `current_memory_key_id`
 
@@ -298,9 +338,21 @@ Re-exported from [`parrot.observability.context.current_user_id`](API-Reference-
 
 Re-exported from [`parrot.outputs.a2ui.emission.finalize_a2ui_response`](API-Reference-parrot.outputs.a2ui.emission).
 
+## Alias `find_public_error`
+
+Re-exported from [`parrot.exceptions.find_public_error`](API-Reference-parrot.exceptions).
+
 ## Alias `flush_tool_events`
 
 Re-exported from [`parrot.memory.agent_memory.attribution.flush_tool_events`](API-Reference-parrot.memory.agent_memory.attribution).
+
+## Alias `hitl_message_scope`
+
+Re-exported from [`parrot.human.ingress.hitl_message_scope`](API-Reference-parrot.human.ingress).
+
+## Alias `in_internal_llm_call`
+
+Re-exported from [`parrot.bots.internal_call.in_internal_llm_call`](API-Reference-parrot.bots.internal_call).
 
 ## Alias `note_memory_exposure`
 
@@ -317,6 +369,10 @@ Re-exported from [`parrot.memory.agent_memory.runtime.reset_memory_scope`](API-R
 ## Alias `reset_tool_event_capture`
 
 Re-exported from [`parrot.memory.agent_memory.attribution.reset_tool_event_capture`](API-Reference-parrot.memory.agent_memory.attribution).
+
+## Alias `scoped_permission_context`
+
+Re-exported from [`parrot.tools.ambient_context.scoped_permission_context`](API-Reference-parrot.tools.ambient_context).
 
 ## Function `with_call_identity`
 

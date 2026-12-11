@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.pool
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/pool.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/pool.py)
 
 Execution pool runtime with private state, reservations and suspensions (FEAT-559 M2).
 
@@ -331,6 +331,10 @@ Returns: `Optional[ModelKey]`
 ## Alias `eligible_seats`
 
 Re-exported from [`parrot.flows.dev_loop.sdd_coder.roster.eligible_seats`](API-Reference-parrot.flows.dev_loop.sdd_coder.roster).
+
+## Alias `is_strong_seat`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.roster.is_strong_seat`](API-Reference-parrot.flows.dev_loop.sdd_coder.roster).
 
 ## Attribute `logger`
 

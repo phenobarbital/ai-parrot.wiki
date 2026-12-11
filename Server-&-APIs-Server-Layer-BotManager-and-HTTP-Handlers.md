@@ -39,7 +39,7 @@ an `AbstractBot`.
 - [`parrot.handlers.infographic`](API-Reference-parrot.handlers.infographic) — `InfographicTalk(AgentTalk)`: infographic generation, templates, themes, render jobs.
 - [`parrot.handlers.crew`](API-Reference-parrot.handlers.crew) — `CrewHandler`, `CrewExecutionHandler`, `CrewExecutionHistoryHandler`, `CrewToolCatalogHandler`, `CrewSpecialNodeCatalogHandler`.
 - [`parrot.handlers.studio`](API-Reference-parrot.handlers.studio) — Agent Studio route registration: `setup_studio_routes`, `STUDIO_PREFIX`.
-- [`parrot.handlers.scope`](API-Reference-parrot.handlers.scope) — `RequestScope`, `ScopeResolver`, `SessionScopeResolver`, `get_scope_resolver`, `resolve_request_tenant`.
+- [`parrot.handlers.scope`](API-Reference-parrot.handlers.scope) — `RequestScope`, `ScopeResolver`, `SessionScopeResolver`, `get_scope_resolver`, `resolve_request_tenant`, `scope_grants`, `scope_grants_read`.
 - `parrot.server` — distribution metadata only (`__version__`).
 
 Key `BotManager` methods (all verified in `manager/manager.py`):
@@ -170,6 +170,37 @@ returned; `AgentAccessDenied` propagates.
 - The default `SessionScopeResolver` reads the navigator-auth session object and yields a tenant only when `programs` has exactly one entry.
 - `BotManager` itself keys crews as `"{tenant}:{name}"` with `"global"` as the default tenant.
 
+`RequestScope.tenants` is the immutable set of non-empty tenant memberships for
+read filters that explicitly opt in through `scope_grants_read`. Membership
+input is normalized to a `frozenset`; empty strings are dropped, while a
+string/bytes collection or a non-string member raises `TypeError`. Every
+non-empty `scope.tenant` belongs to this set; `tenant=None` and `tenant=""`
+add nothing and remain unchanged. A host resolver supplying only a non-empty
+`tenant` therefore gets a singleton set. The default `SessionScopeResolver`
+populates memberships from every non-empty string program while preserving
+its exactly-one-program rule for `tenant`. `scope_grants_read` first denies
+missing or non-member record tenants, even for superusers. Within the set,
+superusers bypass visibility; `may_administer` bypasses it only for
+`scope.tenant`. Otherwise tenant visibility grants, groups visibility requires
+an intersection, and private or unknown visibility denies; ownership is
+handled separately by callers. Writes and partition keys continue to use
+the single `tenant`, never an arbitrary member of `tenants`; existing
+`scope_grants`, UI surfaces, Studio and metrics keep their behavior. The
+membership set can feed the planned FEAT-442 active `TenantContext` by
+validating a selected tenant; it does not replace that context or introduce
+an active-tenant parameter.
+
+### Scoped AgentTalk instances (FEAT-969)
+
+`AgentTalk._run_agent_request` leases a per-`(tenant, agent, user, session)` instance from the manager so users do not queue behind each other:
+
+- `BotManager.lease_scoped_bot(base, user_context)` returns the cached instance (or builds it, once per scope) with one lease, or `None` to use the shared bot (opt-out, anonymous, user bot, unbuildable). `ScopedBotLimitError` becomes HTTP 429, `ScopedBotBuildError` HTTP 503.
+- `BotManager.release_scoped_bot(entry)` runs in a `finally`; it cleans the instance only when it was retired and this was the last lease.
+- Sweep: `_cleanup_expired_bots` cleans unleased instances idle past `AGENT_TALK_SCOPED_IDLE_TTL`.
+- `reload_agent(name)` retires the agent's scoped instances; shutdown (`_cleanup_all_bots`) cleans all of them.
+
+Details and settings: [AgentTalk scoped agent instances](Server-%26-APIs-AgentTalk-scoped-agent-instances).
+
 ## Gotchas
 
 - `BotManager.get_bot` is a coroutine; forgetting `await` returns a coroutine, not a bot.
@@ -184,6 +215,7 @@ returned; `AgentAccessDenied` propagates.
 
 ## Related
 
+- [AgentTalk scoped agent instances](Server-%26-APIs-AgentTalk-scoped-agent-instances) — per-scope agent instances, settings, 429/503.
 - [Infographic Handler Frontend API Contract](Server-%26-APIs-Infographic-Handler-%E2%80%94-Frontend-API-Contract) — full endpoint map for `InfographicTalk`.
 - [Admin UI](Server-%26-APIs-Admin-UI-%28FEAT-468%29) — the web UI that consumes these endpoints.
 - [API Endpoints](Server-%26-APIs-API-Endpoints-Reference) — HTTP endpoint notes for the server.

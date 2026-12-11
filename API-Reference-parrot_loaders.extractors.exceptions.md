@@ -1,6 +1,6 @@
 # parrot_loaders.extractors.exceptions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-loaders/src/parrot_loaders/extractors/exceptions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-loaders/src/parrot_loaders/extractors/exceptions.py)
 
 Exceptions for the ExtractDataSource framework.
 

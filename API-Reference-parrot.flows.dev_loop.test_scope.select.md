@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.select
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/select.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/select.py)
 
 Tier entry point for the test-scope kernel (FEAT-563).
 
@@ -11,6 +11,10 @@ Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.CoreHit`](API-Refe
 ## Alias `ImportIndex`
 
 Re-exported from [`parrot.flows.dev_loop.test_scope.impact.ImportIndex`](API-Reference-parrot.flows.dev_loop.test_scope.impact).
+
+## Alias `PythonLayout`
+
+Re-exported from [`parrot.flows.dev_loop.test_scope.layout.PythonLayout`](API-Reference-parrot.flows.dev_loop.test_scope.layout).
 
 ## Alias `RunnerRegistry`
 
@@ -68,10 +72,6 @@ Re-exported from [`parrot.flows.dev_loop.test_scope.impact.impacted_tests`](API-
 ## Alias `load_registry`
 
 Re-exported from [`parrot.flows.dev_loop.test_scope.runners.registry.load_registry`](API-Reference-parrot.flows.dev_loop.test_scope.runners.registry).
-
-## Alias `module_name_for`
-
-Re-exported from [`parrot.flows.dev_loop.test_scope.impact.module_name_for`](API-Reference-parrot.flows.dev_loop.test_scope.impact).
 
 ## Function `plan_tests`
 

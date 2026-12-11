@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.ledger.operations
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/operations.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/operations.py)
 
 Framework-free ledger operations (FEAT-540 M3).
 
@@ -73,7 +73,7 @@ Fields:
 | --- | --- | --- | --- |
 | `title` | `str` |  | One-line issue title |
 | `body` | `str` |  | What is wrong, where (file + symbol), why it matters, suggested fix |
-| `kind` | `IssueKind` | `'bug'` | Issue kind: bug\|tech_debt\|feature_gap\|vulnerability |
+| `kind` | `IssueKind` | `'bug'` | Issue kind: bug\|tech_debt\|feature_gap\|vulnerability\|lint |
 | `severity` | `IssueSeverity` | `'minor'` | Issue severity: critical\|major\|minor\|low |
 | `discovered_from` | `str` |  | Source: spec:<FEAT-ID>, task:<TASK-ID> or review:<TASK-ID> |
 | `about` | `list[str] \| None` | `None` | Affected symbols/files, repo-relative, e.g. sym:pkg/mod.py#Func |
@@ -84,7 +84,7 @@ Fields:
 
 | Field | Type | Default | Description |
 | --- | --- | --- | --- |
-| `kind` | `IssueKind \| None` | `None` | Filter by issue kind: bug\|tech_debt\|feature_gap\|vulnerability |
+| `kind` | `IssueKind \| None` | `None` | Filter by issue kind: bug\|tech_debt\|feature_gap\|vulnerability\|lint |
 
 ## Alias `LedgerService`
 
@@ -155,17 +155,17 @@ Returns: `OperationResult`
 
 ## Function `op_ledger_list`
 
-ledger_list — list issues by status/kind/severity/about prefix → data={"issues": [...]}.
+Return enriched ledger issues as consistent human text and structured data.
 
 `op_ledger_list(service: LedgerService, params: LedgerListInput, **context: Any) -> OperationResult`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `service` | `LedgerService` |  |  |
-| `params` | `LedgerListInput` |  |  |
-| `**context` | `Any` | `{}` |  |
+| `service` | `LedgerService` |  | Ledger service used to retrieve the filtered issue rows. |
+| `params` | `LedgerListInput` |  | Validated list filters matching the CLI options. |
+| `**context` | `Any` | `{}` | Transport context accepted for operation compatibility. |
 
-Returns: `OperationResult`
+Returns: `OperationResult` — Rendered issue text alongside the structured ``{"issues": ...}`` payload.
 
 ## Function `op_ledger_open`
 
@@ -208,6 +208,10 @@ ledger_show — one issue with body (+ history) → data={"issue":…, "history"
 | `**context` | `Any` | `{}` |  |
 
 Returns: `OperationResult`
+
+## Alias `render_issue_listing`
+
+Re-exported from [`parrot.knowledge.wiki.ledger.listing.render_issue_listing`](API-Reference-parrot.knowledge.wiki.ledger.listing).
 
 ## Alias `scoped_actor`
 

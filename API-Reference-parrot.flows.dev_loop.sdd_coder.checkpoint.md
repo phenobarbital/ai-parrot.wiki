@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.checkpoint
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/checkpoint.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/checkpoint.py)
 
 Durable neutral handoff after authoritative execution settlement.
 
@@ -106,6 +106,10 @@ Re-exported from [`parrot.flows.dev_loop.task_scheduler.TaskScheduler`](API-Refe
 ## Alias `git_env`
 
 Re-exported from [`parrot.flows.dev_loop.procs.git_env`](API-Reference-parrot.flows.dev_loop.procs).
+
+## Alias `iter_index_files`
+
+Re-exported from [`parrot.flows.dev_loop.task_scheduler.iter_index_files`](API-Reference-parrot.flows.dev_loop.task_scheduler).
 
 ## Function `load_review_checkpoint`
 

@@ -1,6 +1,6 @@
 # parrot.handlers.agents.sharing
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/agents/sharing.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/agents/sharing.py)
 
 Agent sharing scaffold — deferred to a follow-up FEAT.
 

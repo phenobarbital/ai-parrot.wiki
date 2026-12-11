@@ -1,6 +1,6 @@
 # parrot.bots.voice
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/voice.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/voice.py)
 
 VoiceBot - Bot implementation with voice interaction capabilities.
 
@@ -10,6 +10,10 @@ models like Gemini Live API.
 ## Alias `A2AEnabledMixin`
 
 Re-exported from [`parrot.a2a.server.A2AEnabledMixin`](API-Reference-parrot.a2a.server).
+
+## Alias `AIMessage`
+
+Re-exported from [`parrot.models.responses.AIMessage`](API-Reference-parrot.models.responses).
 
 ## Alias `AbstractClient`
 
@@ -28,6 +32,10 @@ Re-exported from [`parrot.bots.base.BaseBot`](API-Reference-parrot.bots.base).
 ## Alias `ConversationTurn`
 
 Re-exported from [`parrot.memory.ConversationTurn`](API-Reference-parrot.memory).
+
+## Alias `HitlAuditUnavailable`
+
+Re-exported from [`parrot.human.journal.HitlAuditUnavailable`](API-Reference-parrot.human.journal).
 
 ## Alias `LayerPriority`
 
@@ -245,6 +253,10 @@ Factory to create a configured VoiceBot.
 | `**kwargs` |  | `{}` | Additional configuration |
 
 Returns: `VoiceBot` — Configured VoiceBot
+
+## Alias `current_hitl_message`
+
+Re-exported from [`parrot.human.ingress.current_hitl_message`](API-Reference-parrot.human.ingress).
 
 ## Alias `current_memory_key_id`
 

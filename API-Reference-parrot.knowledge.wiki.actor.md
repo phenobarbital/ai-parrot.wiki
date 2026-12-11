@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.actor
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/actor.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/actor.py)
 
 Request-scoped write identity for the wiki tools (FEAT-569).
 

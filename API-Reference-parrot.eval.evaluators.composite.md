@@ -1,6 +1,6 @@
 # parrot.eval.evaluators.composite
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/eval/evaluators/composite.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/eval/evaluators/composite.py)
 
 CompositeEvaluator — combine any registered metrics (FEAT-652, Module 2).
 

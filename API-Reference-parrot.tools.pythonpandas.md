@@ -1,6 +1,6 @@
 # parrot.tools.pythonpandas
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/pythonpandas.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/pythonpandas.py)
 
 ## Alias `AbstractTool`
 
@@ -53,6 +53,30 @@ FEAT-380 (TASK-1944): a reset kills and replaces the worker
 re-pushed into the fresh worker's empty namespace.
 
 `reset_environment() -> None`
+
+### Method `PythonPandasTool.active_instance`
+
+Return the instance serving this tool in the current context: a bound session clone, or ``self``.
+
+`active_instance() -> 'PythonPandasTool'`
+
+Returns: `'PythonPandasTool'`
+
+### Method `PythonPandasTool.redirect_to`
+
+Serve this shared tool from ``session_tool`` in the current context only.
+
+Executions, the LLM-facing description and DataFrames pushed with :meth:`add_dataframe` go to
+``session_tool`` until the block exits. Other contexts (other requests, schedulers, programmatic
+callers) keep using this instance, and nothing is written to any tool registry.
+
+`redirect_to(session_tool: 'PythonPandasTool') -> Iterator['PythonPandasTool']`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `session_tool` | `'PythonPandasTool'` |  | A clone from :meth:`create_session_clone`. |
+
+Returns: `Iterator['PythonPandasTool']`
 
 ### Method `PythonPandasTool.create_session_clone`
 

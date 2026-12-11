@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.standup.render
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/standup/render.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/standup/render.py)
 
 Pure localized Markdown rendering for daily and period briefs.
 

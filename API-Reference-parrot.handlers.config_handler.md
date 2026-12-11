@@ -1,11 +1,15 @@
 # parrot.handlers.config_handler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/config_handler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/config_handler.py)
 
 REST API Handler for BotConfig Management.
 
 Provides CRUD endpoints for managing agent configurations
 via the AgentRegistry and BotConfigStorage (Redis).
+
+## Alias `AgentKind`
+
+Re-exported from [`parrot.registry.AgentKind`](API-Reference-parrot.registry).
 
 ## Alias `AgentRegistry`
 
@@ -57,7 +61,9 @@ Returns: `web.Response`
 
 Insert a new agent config into Redis and register in runtime.
 
-Body: full BotConfig JSON.
+Body: full BotConfig JSON. Remote kinds (a2a / squawk) are registered with
+``AgentRegistry.register_remote`` (no factory) and keep ``file_path`` ``redis``;
+a failed remote registration answers 500, never a silent 201.
 
 `put() -> web.Response`
 
@@ -77,7 +83,9 @@ Returns: `web.Response`
 
 Partially update fields on an existing agent config.
 
-Body: JSON with fields to merge (e.g. ``{"priority": 5}``).
+Body: JSON with fields to merge (e.g. ``{"priority": 5}``). A registered remote
+(a2a / squawk) entry is re-registered with ``AgentRegistry.register_remote``,
+keeping its ``file_path``; a failed re-registration answers 500.
 
 `patch() -> web.Response`
 

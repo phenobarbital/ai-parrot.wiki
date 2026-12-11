@@ -1,6 +1,6 @@
 # parrot.clients.gemma4.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-client-gemma4/src/parrot/clients/gemma4/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-gemma4/src/parrot/clients/gemma4/client.py)
 
 Gemma4Client for ai-parrot framework.
 
@@ -178,6 +178,10 @@ Re-exported from [`parrot.clients.gemma4.models.Gemma4Model`](API-Reference-parr
 ## Alias `HistoryMessage`
 
 Re-exported from [`parrot.memory.render.HistoryMessage`](API-Reference-parrot.memory.render).
+
+## Alias `HitlAuditUnavailable`
+
+Re-exported from [`parrot.human.journal.HitlAuditUnavailable`](API-Reference-parrot.human.journal).
 
 ## Alias `InvokeResult`
 

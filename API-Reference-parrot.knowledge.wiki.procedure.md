@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.procedure
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/procedure/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/procedure/__init__.py)
 
 Procedure plane — what to do next, as a wikitoolkit overlay plane (FEAT-891).
 

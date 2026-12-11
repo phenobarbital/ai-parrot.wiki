@@ -1,6 +1,6 @@
 # parrot.memory.dynamics.ranking
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/dynamics/ranking.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/memory/dynamics/ranking.py)
 
 Deterministic ranking for experiential candidates, separate from fact validity.
 

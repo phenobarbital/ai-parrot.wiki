@@ -1,6 +1,6 @@
 # parrot.bots.chatbot
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/chatbot.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/chatbot.py)
 
 Foundational base of every Chatbot and Agent in ai-parrot.
 
@@ -139,6 +139,10 @@ Re-exported from [`parrot.conf.DEFAULT_LLM_MODEL`](API-Reference-parrot.conf).
 ## Alias `KB_DEFAULT_MODEL`
 
 Re-exported from [`parrot.conf.KB_DEFAULT_MODEL`](API-Reference-parrot.conf).
+
+## Alias `UserdataConfig`
+
+Re-exported from [`parrot.auth.session_profile.UserdataConfig`](API-Reference-parrot.auth.session_profile).
 
 ## Alias `default_dsn`
 

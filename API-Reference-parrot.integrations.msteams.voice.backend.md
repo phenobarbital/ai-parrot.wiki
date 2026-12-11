@@ -1,6 +1,6 @@
 # parrot.integrations.msteams.voice.backend
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/voice/backend.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/voice/backend.py)
 
 Abstract Transcriber Backend — backward compatibility re-export.
 

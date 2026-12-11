@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.contracts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/ontology/contracts.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/ontology/contracts.py)
 
 Backend-neutral ontology graph-store contracts (FEAT-540 M8).
 
@@ -318,22 +318,30 @@ Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](API-Referenc
 
 Re-exported from [`parrot.knowledge.ontology.schema.TraversalPattern`](API-Reference-parrot.knowledge.ontology.schema).
 
-## Alias `UpsertResult`
+## Class `UpsertResult`
 
-Re-exported from [`parrot.knowledge.ontology.graph_store.UpsertResult`](API-Reference-parrot.knowledge.ontology.graph_store).
+Result of a batch upsert operation, independent of the database backend.
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `inserted` | `int` | `0` |  |
+| `updated` | `int` | `0` |  |
+| `unchanged` | `int` | `0` |  |
 
 ## Function `create_ontology_graph_store`
 
 Create an ontology graph store from the registered backend name.
 
-The built-in ArangoDB store is imported only when requested so importing
-the contracts does not load optional database dependencies.
+The built-in SQLite and ArangoDB stores are imported only when requested
+so importing the contracts does not load optional database dependencies.
 
 `create_ontology_graph_store(backend: str, **options: Any) -> GraphDocumentStore`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `backend` | `str` |  | Registered backend name, or ``"arangodb"``. |
+| `backend` | `str` |  | Registered backend name, ``"sqlite"``, or ``"arangodb"``. |
 | `**options` | `Any` | `{}` | Backend constructor keyword arguments. |
 
 Returns: `GraphDocumentStore` — The requested graph document store.

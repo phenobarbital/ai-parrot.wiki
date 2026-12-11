@@ -1,6 +1,6 @@
 # parrot.human.suspended_store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/human/suspended_store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/human/suspended_store.py)
 
 Suspended-execution store for the stateless Web HITL suspend/resume path.
 
@@ -42,6 +42,8 @@ Fields:
 | `agent_name` | `str` |  | Name of the agent that was running when the interrupt fired. |
 | `tool_call_id` | `str` |  | LLM tool-call ID of the pending ``ask_human`` invocation. |
 | `messages` | `list[dict[str, Any]]` |  | Provider-shaped message history at the point of suspension. Stored as-is; ``agent.resume`` replays them without re-encoding. |
+| `dataset_context` | `str \| None` | `None` | Dataset context the suspended turn used (FEAT-949), ``None`` for the default catalog. |
+| `bot_name` | `str \| None` | `None` | Name of the bot that ran the turn; ``agent_name`` may hold a model or client name. |
 | `created_at` | `datetime` |  | UTC timestamp of when this record was created. |
 
 ## Class `SuspendedExecutionStore`

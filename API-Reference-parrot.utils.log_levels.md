@@ -1,6 +1,6 @@
 # parrot.utils.log_levels
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/utils/log_levels.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/utils/log_levels.py)
 
 Resolve a logging level from a name, a number, or an environment string.
 

@@ -1,6 +1,6 @@
 # parrot_tools.odoo.helpdesk
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/odoo/helpdesk.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/odoo/helpdesk.py)
 
 Typed helpdesk tools for Softhealer ``sh_all_in_one_helpdesk`` on Odoo 19.
 

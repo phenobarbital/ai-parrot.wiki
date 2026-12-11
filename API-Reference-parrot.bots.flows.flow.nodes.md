@@ -1,6 +1,6 @@
 # parrot.bots.flows.flow.nodes
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/flows/flow/nodes.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/flows/flow/nodes.py)
 
 flows/flow/nodes.py — Decision + Interactive node types (FEAT-196 / TASK-1311).
 

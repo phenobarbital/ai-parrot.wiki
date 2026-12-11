@@ -1,6 +1,6 @@
 # parrot.storage.backends.mongodb
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/storage/backends/mongodb.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/storage/backends/mongodb.py)
 
 MongoDB conversation backend using motor (via asyncdb[mongo]).
 
@@ -43,6 +43,8 @@ DynamoDB's overwrite-or-create semantics.
 | `dsn` | `str` |  | MongoDB connection string, e.g. ``"mongodb://user:pw@host:27017/parrot"``. |
 | `database` | `str` | `'parrot'` | Database name (default ``"parrot"``). |
 | `default_ttl_days` | `int` | `180` | TTL for new documents in days (default 180). |
+| `server_selection_timeout_ms` | `int` | `DEFAULT_SERVER_SELECTION_TIMEOUT_MS` | How long an operation waits for a reachable server (default 5000; the driver default is 30000). A value in the DSN wins. |
+| `connect_timeout_ms` | `int` | `DEFAULT_CONNECT_TIMEOUT_MS` | How long one connection attempt may take (default 5000; the driver default is 20000). A value in the DSN wins. |
 
 Attributes:
 

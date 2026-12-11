@@ -1,6 +1,6 @@
 # parrot.clients.amazon.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/models.py)
 
 Bedrock model-ID translator for AI-Parrot.
 
@@ -9,9 +9,13 @@ Translates public Anthropic/Amazon model IDs (e.g. ``claude-sonnet-4-6``,
 ``us.anthropic.claude-sonnet-4-5-20250929-v1:0``, ``amazon.nova-2-sonic-v1:0``).
 
 Translation strategy (applied in order):
+0. **Retired**: a model AWS has taken out of service (:data:`RETIRED_MODELS`),
+   asked for by its public ID or by its Bedrock ID with or without a region
+   prefix, raises :class:`RetiredModelError` naming the end-of-life date —
+   the request would only fail at AWS with ``ResourceNotFoundException``.
 1. **Pass-through**: IDs that are already Bedrock-shaped (contain ``anthropic.``
    or ``amazon.``, start with ``arn:``, begin with a known region prefix like
-   ``us.`` / ``eu.`` / ``apac.`` / ``au.`` / ``global.``, or begin with a
+   ``us.`` / ``eu.`` / ``apac.`` / ``au.`` / ``jp.`` / ``global.``, or begin with a
    vendor namespace served natively on Bedrock — ``minimax.`` / ``zai.`` /
    ``moonshotai.`` — FEAT-405) are returned verbatim. If the caller also
    passed an explicit *region_prefix* for one of these, and the id is not in
@@ -25,7 +29,9 @@ Translation strategy (applied in order):
    guesses a ``-vN:0`` suffix: an ID absent from the maps is passed through.
 3. **Map**: public ID looked up in a static ``PUBLIC_TO_BEDROCK`` dict; the map
    values are the Bedrock base IDs (``anthropic.<id>-vN:0`` form — except
-   Claude Opus 5 / Fable 5, which carry no version suffix).
+   the Claude 4.6+ / 5 generation, whose ids carry no dated ``-vN:0`` suffix:
+   ``anthropic.claude-opus-5-5``, ``anthropic.claude-sonnet-4-6``,
+   ``anthropic.claude-opus-4-6-v1``).
 4. **Region prefix (explicit)**: when *region_prefix* is provided (e.g.
    ``"us"``), the prefix ``"<prefix>."`` is prepended to the mapped base ID to
    form a cross-region inference-profile ID. Applied unconditionally for any
@@ -37,6 +43,11 @@ Translation strategy (applied in order):
    automatically. Models absent from the allowlist are NEVER auto-prefixed —
    this is the inversion that keeps ``NovaClient``'s ``region_prefix="us"``
    default from leaking onto prefix-less vendor models (e.g. MiniMax M2.5).
+   The ``BEDROCK_REGION_PREFIX`` environment variable (navconfig exports
+   ``env/.env`` into the process environment) replaces that default
+   process-wide — e.g. ``global`` — for every allowlisted model whose
+   :data:`REGION_PREFIX_PROFILES` entry publishes it; any other model keeps
+   its own default.
 6. **Unknown fallback**: IDs not in the map and not Bedrock-shaped are returned
    unchanged and a warning is logged — no exception is raised.
 
@@ -49,6 +60,12 @@ string, not just these members).
 ## Attribute `PUBLIC_TO_BEDROCK`
 
 Type: `dict[str, str]`
+
+## Attribute `REGION_PREFIX_ENV`
+
+## Attribute `REGION_PREFIX_PROFILES`
+
+Type: `dict[str, frozenset[str]]`
 
 ## Attribute `REQUIRES_REGION_PREFIX`
 
@@ -66,3 +83,8 @@ Translate a public Anthropic model ID to its AWS Bedrock equivalent.
 | `region_prefix` | `str \| None` | `None` | Optional cross-region inference-profile prefix, e.g. ``"us"``, ``"eu"``, ``"apac"``, ``"au"``, or ``"global"``. When provided, the translated base ID is prefixed with ``"<region_prefix>."``. For an already Bedrock-shaped/vendor id NOT present in :data:`REQUIRES_REGION_PREFIX`, the prefix is ignored and a warning is logged instead of being applied. When omitted, a default prefix is applied automatically ONLY for models present in :data:`REQUIRES_REGION_PREFIX` — models absent from that allowlist are NEVER prefixed (FEAT-405 [R6]). |
 
 Returns: `str` — The corresponding Bedrock model ID string.
+
+Raises:
+
+- `RetiredModelError` — When ``public_id`` names a model in
+:data:`RETIRED_MODELS`, in any of its accepted forms.

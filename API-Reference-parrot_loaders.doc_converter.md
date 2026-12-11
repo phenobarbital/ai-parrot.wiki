@@ -1,6 +1,6 @@
 # parrot_loaders.doc_converter
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-loaders/src/parrot_loaders/doc_converter.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-loaders/src/parrot_loaders/doc_converter.py)
 
 DocumentConverterLoader - Load documents via Docling into Document objects.
 

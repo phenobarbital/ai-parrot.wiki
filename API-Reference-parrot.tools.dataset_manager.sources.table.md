@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.sources.table
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/table.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/table.py)
 
 TableSource — schema-prefetch DataSource for database tables.
 
@@ -45,6 +45,7 @@ Attributes:
 | `schema_name` | `Optional[str]` | Return the schema/dataset prefix, or None if unqualified.  For BigQuery this is the dataset name (e.g. ``census_data``), for PostgreSQL/MySQL it is the schema (e.g. ``public``). |
 | `short_table_name` | `str` | Return the unqualified table name (part after the last dot). |
 | `allowed_columns` | `Optional[List[str]]` | Return the allowed columns list, or None if unrestricted. |
+| `catalog_confined` | `bool` |  |
 | `cache_key` | `str` | Stable Redis cache key for this table source.  Format: ``table:{driver}:{table}`` or ``table:{driver}:{table}:f={hash}`` when a permanent filter is set, with an optional ``:ac={hash}`` suffix when allowed_columns is set. |
 
 ### Method `TableSource.prefetch_schema`

@@ -1,6 +1,6 @@
 # parrot.e2e.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/e2e/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/e2e/models.py)
 
 Strict persisted schemas for the deterministic E2E gate (FEAT-581, M2).
 
@@ -70,7 +70,7 @@ Fields:
 
 | Field | Type | Default | Description |
 | --- | --- | --- | --- |
-| `model` | `str` | `'google:gemini-2.5-flash-lite'` | Google model ID the budget is enforced against. |
+| `model` | `str` | `'google:gemini-3.5-flash-lite'` | Google model ID the budget is enforced against. |
 | `max_calls` | `int` | `4` | Maximum generation attempts across initial/continuation/repair/retry sends. |
 | `max_output_tokens` | `int` | `512` | Output token ceiling; growth on ``MAX_TOKENS`` is clamped to this value. |
 | `max_request_bytes` | `int` | `16384` | Serialized request byte ceiling (history + system + tools + prompt). |

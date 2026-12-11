@@ -1,6 +1,6 @@
 # parrot.a2a.server
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/a2a/server.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/a2a/server.py)
 
 A2A Server - Wraps an AI-Parrot Agent as an A2A-compliant HTTP service.
 
@@ -262,6 +262,10 @@ Re-exported from [`parrot.a2a.models.TaskStatus`](API-Reference-parrot.a2a.model
 
 Re-exported from [`parrot.outputs.a2ui.runtime.adapters.ToolManagerExecutor`](API-Reference-parrot.outputs.a2ui.runtime.adapters).
 
+## Alias `UNVERIFIED_IDENTITY`
+
+Re-exported from [`parrot.datacatalog.caller.UNVERIFIED_IDENTITY`](API-Reference-parrot.datacatalog.caller).
+
 ## Alias `markdown_to_plain`
 
 Re-exported from [`parrot.outputs.formats.text.markdown_to_plain`](API-Reference-parrot.outputs.formats.text).
@@ -273,6 +277,10 @@ Re-exported from [`parrot.a2a.models.parse_task_state`](API-Reference-parrot.a2a
 ## Alias `register_a2ui_extension`
 
 Re-exported from [`parrot.a2a.models.register_a2ui_extension`](API-Reference-parrot.a2a.models).
+
+## Alias `request_caller`
+
+Re-exported from [`parrot.datacatalog.caller.request_caller`](API-Reference-parrot.datacatalog.caller).
 
 ## Alias `serialize_role`
 

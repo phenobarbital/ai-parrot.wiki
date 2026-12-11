@@ -1,6 +1,6 @@
 # parrot.integrations.msagentsdk.agent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/msagentsdk/agent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/msagentsdk/agent.py)
 
 Bridge between ai-parrot AbstractBot and the Microsoft 365 Agents SDK protocol.
 

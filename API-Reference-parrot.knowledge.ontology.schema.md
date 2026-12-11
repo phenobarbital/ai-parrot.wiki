@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.schema
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/ontology/schema.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/ontology/schema.py)
 
 Pydantic v2 models for ontology YAML validation and runtime representation.
 
@@ -178,6 +178,24 @@ Fields:
 | `required` | `bool` | `True` |  |
 | `description` | `str \| None` | `None` |  |
 
+## Class `GovernanceDef`
+
+Entities for policies, knowledge and optional group titles, plus operation groups.
+
+``group_entity=None`` means titles fall back to the YAML group id. When set, its entity's
+``key_field`` stores that id and ``group_title_field`` names the declared title property.
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `policy_entity` | `str` |  |  |
+| `knowledge_entity` | `str` |  |  |
+| `group_entity` | `str \| None` | `None` |  |
+| `group_title_field` | `str` | `'title'` |  |
+| `principal` | `PrincipalDef \| None` | `None` |  |
+| `groups` | `dict[str, str]` |  |  |
+
 ## Class `MergedOntology`
 
 Fully resolved ontology after merging all YAML layers.
@@ -195,6 +213,8 @@ Fields:
 | `relations` | `dict[str, RelationDef]` |  |  |
 | `traversal_patterns` | `dict[str, TraversalPattern]` |  |  |
 | `search_views` | `dict[str, SearchViewDef]` |  |  |
+| `operations` | `dict[str, OperationDef]` |  |  |
+| `governance` | `GovernanceDef \| None` | `None` |  |
 | `layers` | `list[str]` |  |  |
 | `merge_timestamp` | `datetime` |  |  |
 
@@ -256,6 +276,33 @@ Fields:
 | `relations` | `dict[str, RelationDef]` |  |  |
 | `traversal_patterns` | `dict[str, TraversalPattern]` |  |  |
 | `search_views` | `dict[str, SearchViewDef]` |  |  |
+| `operations` | `dict[str, OperationDef]` |  |  |
+| `governance` | `GovernanceDef \| None` | `None` |  |
+
+## Class `OperationDef`
+
+Contract of one governed operation (YAML ``operations.<id>``).
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `group` | `str` |  |  |
+| `description` | `str` |  |  |
+| `skill` | `str \| None` | `None` |  |
+| `tools` | `list[ToolGrant]` |  |  |
+
+## Class `PrincipalDef`
+
+Which entity represents the authenticated caller and how to find it.
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `entity` | `str` |  |  |
+| `user_field` | `str` | `'user_id'` |  |
+| `display_fields` | `list[str]` |  |  |
 
 ## Class `PropertyDef`
 
@@ -379,6 +426,21 @@ Fields:
 | `parameters` | `dict[str, Any]` |  |  |
 | `result_binding` | `str` |  |  |
 | `empty_team_behavior` | `Literal['short_circuit', 'call_anyway', 'fail']` | `'short_circuit'` |  |
+
+## Class `ToolGrant`
+
+One tool an operation grants, with its declarative guards.
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `toolkit` | `str` |  |  |
+| `method` | `str` |  |  |
+| `allowed_from` | `dict[str, str]` |  |  |
+| `principal_argument` | `str \| None` | `None` |  |
+| `max_rows_argument` | `str \| None` | `None` |  |
+| `guards` | `list[str]` |  |  |
 
 ## Class `TraversalPattern`
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.repo_cache
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/repo_cache.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/repo_cache.py)
 
 Repository cache data contracts and asynchronous process locking.
 

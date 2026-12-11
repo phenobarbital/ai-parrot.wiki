@@ -1,6 +1,6 @@
 # parrot.roost.carriers.bus
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/roost/carriers/bus.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/roost/carriers/bus.py)
 
 navigator-eventbus carrier on a dedicated instance (FEAT-747 M9).
 

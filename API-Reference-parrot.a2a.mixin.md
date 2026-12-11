@@ -1,6 +1,6 @@
 # parrot.a2a.mixin
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/a2a/mixin.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/a2a/mixin.py)
 
 A2A Client Mixin - Add A2A client capabilities to AI-Parrot agents.
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.schema.operations
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/schema/operations.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/schema/operations.py)
 
 Framework-free schema-plane operations (FEAT-540 M3).
 

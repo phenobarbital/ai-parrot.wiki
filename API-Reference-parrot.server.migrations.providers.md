@@ -1,6 +1,6 @@
 # parrot.server.migrations.providers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/server/migrations/providers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/server/migrations/providers.py)
 
 Fixed navigator ownership for optional server sets.
 
@@ -13,6 +13,14 @@ Re-exported from [`parrot.migrations.models.MigrationSet`](API-Reference-parrot.
 Own navigator.crew_definitions only.
 
 `crew_definitions_set() -> MigrationSet`
+
+Returns: `MigrationSet`
+
+## Function `data_catalog_set`
+
+Own navigator.data_catalog only.
+
+`data_catalog_set() -> MigrationSet`
 
 Returns: `MigrationSet`
 

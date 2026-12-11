@@ -1,6 +1,6 @@
 # parrot_tools.lsp.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/lsp/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/lsp/toolkit.py)
 
 Hash-verified navigation and checkpoint-diagnostic tools (FEAT-580, M3).
 

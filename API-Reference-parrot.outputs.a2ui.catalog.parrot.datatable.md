@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog.parrot.datatable
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/datatable.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/datatable.py)
 
 A2UI ``DataTable`` catalog component (Module 5, FEAT-470 TASK-2539 — v1.0 lowering).
 
@@ -39,6 +39,10 @@ Re-exported from [`parrot.outputs.a2ui.models.Component`](API-Reference-parrot.o
 
 Type: `dict[str, Any]`
 
+## Alias `DATE_RECIPE_SCHEMA`
+
+Re-exported from [`parrot.outputs.a2ui.catalog.parrot._interactions.DATE_RECIPE_SCHEMA`](API-Reference-parrot.outputs.a2ui.catalog.parrot._interactions).
+
 ## Class `DataTableComponent`
 
 The ``DataTable`` catalog component (display-only, ``requires_actions=False``).
@@ -60,9 +64,17 @@ Returns: `BasicTree`
 
 Re-exported from [`parrot.models.outputs.StructuredTableConfig`](API-Reference-parrot.models.outputs).
 
+## Alias `TONE_THRESHOLDS_SCHEMA`
+
+Re-exported from [`parrot.outputs.a2ui.catalog.parrot._interactions.TONE_THRESHOLDS_SCHEMA`](API-Reference-parrot.outputs.a2ui.catalog.parrot._interactions).
+
 ## Alias `derive_schema`
 
 Re-exported from [`parrot.outputs.a2ui.catalog.parrot._derive.derive_schema`](API-Reference-parrot.outputs.a2ui.catalog.parrot._derive).
+
+## Alias `interactions_schema`
+
+Re-exported from [`parrot.outputs.a2ui.catalog.parrot._interactions.interactions_schema`](API-Reference-parrot.outputs.a2ui.catalog.parrot._interactions).
 
 ## Alias `register_component`
 

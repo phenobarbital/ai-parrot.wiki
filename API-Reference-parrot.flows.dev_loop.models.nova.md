@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.models.nova
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/models/nova.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/models/nova.py)
 
 Nova (AWS Bedrock) dispatch profiles for the dev-loop flow (FEAT-405).
 
@@ -17,11 +17,19 @@ Three seats, three shapes:
 - :class:`NovaMechanicalProfile` — short, no-tools text generation for PR
   summary enrichment (TASK-2092).
 
+## Attribute `FIXED_TEMPERATURE_MODELS`
+
+Type: `frozenset[str]`
+
 ## Alias `LLMCodeDispatchProfile`
 
 Re-exported from [`parrot.flows.dev_loop.models.llm.LLMCodeDispatchProfile`](API-Reference-parrot.flows.dev_loop.models.llm).
 
 ## Attribute `MODEL_MAX_OUTPUT_TOKENS`
+
+Type: `dict[str, int]`
+
+## Attribute `MODEL_MIN_OUTPUT_TOKENS`
 
 Type: `dict[str, int]`
 
@@ -84,20 +92,36 @@ Fields:
 | `max_tokens` | `int` | `1024` | Output token budget — short PR-summary text only. |
 | `timeout_seconds` | `int` | `60` | Call timeout; any failure/timeout falls back to the deterministic template. |
 
+## Attribute `RUNTIME_OPENAI_MODELS`
+
+Type: `frozenset[str]`
+
+## Function `bare_model_id`
+
+Return *model* without a leading Bedrock inference-profile prefix.
+
+`bare_model_id(model: str) -> str`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `model` | `str` |  | A Bedrock model id, possibly prefixed (``us.amazon.ergo-1.0``). |
+
+Returns: `str` — The id with one leading ``us.``/``eu.``/``apac.``/``au.``/``global.`` removed; any other id (``qwen.…``, ``zai.…``, ``amazon.ergo-1.0``) is returned unchanged.
+
 ## Function `effective_max_tokens`
 
-Clamp ``requested`` to ``model``'s verified output ceiling.
+Apply ``model``'s verified output floor and ceiling to ``requested``.
 
-Clamps — never raises (spec Q5): a profile requesting more tokens than
-a model can return must still run, at the model's actual ceiling,
-rather than fail mid-dispatch against Bedrock.
+Adjusts — never raises (spec Q5): a profile requesting more tokens than
+a model can return must still run at the model's actual ceiling. A request
+below a verified minimum is raised to that floor.
 
 `effective_max_tokens(model: str, requested: int, logger: logging.Logger) -> int`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `model` | `str` |  | The bare Bedrock model id (no ``nova:`` provider prefix, no geo/global inference-profile prefix). |
+| `model` | `str` |  | A Bedrock model id without the ``nova:`` provider prefix; it may carry a geo/global inference-profile prefix. |
 | `requested` | `int` |  | The profile's requested ``max_tokens``. |
-| `logger` | `logging.Logger` |  | Logger used to warn when a clamp takes effect. Silent on the happy path (requested within the ceiling, or the model is absent from :data:`MODEL_MAX_OUTPUT_TOKENS`). |
+| `logger` | `logging.Logger` |  | Logger used to report when a floor or clamp takes effect. Silent on the happy path. |
 
-Returns: `int` — ``requested`` unchanged when it fits (or the model is unmapped); otherwise the model's ceiling.
+Returns: `int` — ``requested`` adjusted to the model's verified bounds, or unchanged when the model is unmapped or the request already fits.

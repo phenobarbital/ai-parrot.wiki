@@ -1,6 +1,6 @@
 # parrot.bots.abstract
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/abstract.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/abstract.py)
 
 Abstract Bot interface.
 
@@ -24,6 +24,7 @@ Inherits from ToolInterface for tool management and VectorInterface for vector s
 | `tools` | `List[Union[str, AbstractTool, ToolDefinition]]` | `None` | List of tools to initialize. |
 | `tool_threshold` | `float` | `0.7` | Confidence threshold for tool usage. |
 | `use_kb` | `bool` | `False` | Whether to use knowledge bases. |
+| `userdata` | `'UserdataConfig \| dict \| bool \| None'` | `None` |  |
 | `local_kb` | `bool` | `False` |  |
 | `debug` | `bool` | `False` | Enable debug mode. |
 | `strict_mode` | `bool` | `True` | Enable strict security mode. |
@@ -43,12 +44,17 @@ Attributes:
 
 | Attribute | Type | Description |
 | --- | --- | --- |
+| `scoped_instances` | `bool` | False keeps this agent a single shared instance on AgentTalk (requests are serialized). |
+| `expose_caller_identity` | `bool` | True puts the host-authenticated caller (id, login, tenant, roles) in ``<user_session>`` on every turn. |
+| `finish_turn_on_disconnect` | `bool` | True keeps reading the agent's stream after the AgentTalk client disconnects, writing nothing more (FEAT-973). |
 | `policy_rules` | `list` |  |
 | `llm_client` | `str` |  |
 | `default_model` | `str` |  |
 | `temperature` | `float` |  |
+| `resilience` | `Optional[ResiliencePolicy]` | Timeout, retry and fallback of the bot's LLM calls (FEAT-968). None = today's behaviour. |
 | `chatbot_id` | `uuid.UUID` |  |
 | `name` | `str` |  |
+| `agent_id` | `str` |  |
 | `enable_redaction` | `bool` |  |
 | `tool_manager` | `ToolManager` |  |
 | `enable_tools` | `bool` |  |
@@ -57,6 +63,7 @@ Attributes:
 | `description` | `str` |  |
 | `language` | `Optional[str]` |  |
 | `pre_instructions` | `list` |  |
+| `allow_custom_llm` | `bool` |  |
 | `operation_mode` | `str` |  |
 | `suggest_followups` | `bool` |  |
 | `enable_suggestions` | `bool` |  |
@@ -66,6 +73,7 @@ Attributes:
 | `kb_store` | `Any` |  |
 | `knowledge_bases` | `List[AbstractKnowledgeBase]` |  |
 | `use_kb` | `bool` |  |
+| `userdata_config` | `UserdataConfig` |  |
 | `kb_selector` | `Optional[KBSelector]` |  |
 | `use_kb_selector` | `bool` |  |
 | `warmup_on_configure` | `bool` |  |
@@ -79,6 +87,7 @@ Attributes:
 | `turn_publisher` | `Optional[TurnPublisher]` |  |
 | `hydration_source` | `Optional[HydrationSource]` |  |
 | `sequence_allocator` | `Optional[SequenceAllocator]` | All three default to None and are also accepted as constructor kwargs (FEAT-886). |
+| `durable_floor_timeout_s` | `float` | Seconds a save waits for the durable sequence floor before using the local allocator (0 = unbounded). |
 | `max_context_turns` | `Optional[int]` |  |
 | `context_search_limit` | `int` |  |
 | `context_score_threshold` | `float` |  |
@@ -92,6 +101,9 @@ Attributes:
 | `prompt_pipeline` | `Optional['PromptPipeline']` |  |
 | `status` | `AgentStatus` | Get the current status of the agent. |
 | `system_prompt` | `str` | Get Current System Prompt Template. |
+| `agents_dir` | `Path` | Root directory holding all agent folders (``self._agents_dir`` or ``parrot.conf.AGENTS_DIR``). |
+| `assets_dir` | `Path` | Per-agent directory encapsulating identity, skills, kb, ontology, and other assets.  Returns an explicit ``_assets_dir`` / ``assets_dir`` override when configured, otherwise ``self.agents_dir / <agent_id>``. |
+| `skills_dir` | `Path` | Per-agent skills directory (explicit override or ``self.assets_dir / "skills"``). |
 | `llm` |  |  |
 | `prompt_builder` | `Optional[PromptBuilder]` | Get the composable prompt builder, if set. |
 | `is_configured` | `bool` | Return whether the bot has completed its configuration. |
@@ -198,11 +210,13 @@ Returns: `AbstractClient` — class:`AbstractClient` the caller should enter and
 
 Execute a single LLM call through an overridable hook.
 
-Default implementation delegates straight to the client — behavior is
+Without a ``resilience`` policy this delegates straight to the client — behavior is
 identical to the previous inline ``await client.ask(**llm_kwargs)``.
-Mixins (e.g. ``ModelSwitchingMixin``) override this to add
-cross-provider fallback or contrastive dual-model calls, chaining
-``super().execute_llm_call(...)`` for the primary call.
+With one (FEAT-968) the call runs under ``resilience.timeout`` and, when a secondary
+client is configured, fails over to it once (``ask`` only). ``BudgetError`` and
+``asyncio.CancelledError`` never switch; a deadline raises ``TimeoutError``.
+Mixins (e.g. ``ModelSwitchingMixin``) override this to add contrastive
+dual-model calls, chaining ``super().execute_llm_call(...)`` for the primary call.
 
 `execute_llm_call(client: AbstractClient, method: str = 'ask', **llm_kwargs: Any) -> Any`
 
@@ -213,6 +227,47 @@ cross-provider fallback or contrastive dual-model calls, chaining
 | `**llm_kwargs` | `Any` | `{}` | Keyword arguments forwarded to the client method. |
 
 Returns: `Any` — class:`~parrot.models.responses.AIMessage` from the client.
+
+### Method `AbstractBot.execute_llm_stream`
+
+Yield the chunks of ``client.ask_stream(**llm_kwargs)``.
+
+No policy: plain passthrough. With a policy: the first chunk is awaited under ``policy.timeout``
+(when set). If that raises before anything was yielded, ``_fallback_client()`` is not None and
+``should_switch_on(error)``: the primary stream is closed and the secondary's stream is yielded instead
+(first chunk under the deadline again; its failure raises the PRIMARY error). After the first chunk:
+passthrough, no deadline, no retry.
+
+`execute_llm_stream(client: AbstractClient, **llm_kwargs: Any) -> AsyncIterator[Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `client` | `AbstractClient` |  |  |
+| `**llm_kwargs` | `Any` | `{}` |  |
+
+Returns: `AsyncIterator[Any]`
+
+### Method `AbstractBot.tool_clients`
+
+``super().tool_clients()`` plus the bot-level secondary client once configured.
+
+`tool_clients() -> List[AbstractClient]`
+
+Returns: `List[AbstractClient]`
+
+### Method `AbstractBot.should_switch_on`
+
+True for any exception except ``asyncio.CancelledError`` and ``BudgetError``; ``TimeoutError`` switches.
+
+A ``PublicAgentError`` (direct or wrapped) never switches (FEAT-973).
+
+`should_switch_on(error: Exception) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `error` | `Exception` |  |  |
+
+Returns: `bool`
 
 ### Method `AbstractBot.configure_conversation_memory`
 
@@ -282,6 +337,9 @@ reconfigure(). An override MUST be safe to run more than once per instance:
 adopt an already-registered toolkit via
 ``self.tool_manager.find_registered_toolkit(...)`` instead of building a
 second one. See ``wiki/bots/agent-configure-lifecycle.md``.
+
+FEAT-968: builds the cross-provider secondary client from ``resilience.secondary_llm``
+(once — a second run builds nothing).
 
 `post_configure() -> None`
 
@@ -658,7 +716,7 @@ Retrieve user-specific context for the database interaction.
 | `user_id` | `str` |  | User identifier |
 | `session_id` | `str` |  | Session identifier |
 
-Returns: `str` — User-specific context
+Returns: `str` — User-specific context. Empty unless ``expose_caller_identity`` is set, in which case it is the ``<caller_identity>`` block built from the host-bound permission context (see ``_describe_caller``).
 
 ### Method `AbstractBot.conversation`
 
@@ -751,10 +809,28 @@ Delegates access control entirely to the PDP evaluator (PBAC). When no
 PDP is configured (e.g. during development or when policies/ dir is
 absent), this method is fail-open and allows all requests.
 
+Tenant scoping: the HTTP-session branch forwards the tenant pair the
+EvalContext resolved (explicit kwargs, trusted headers, then userinfo —
+navigator-auth owns that precedence, including zero IDs) to
+``check_access``; the explicit-identity branch forwards the pair
+returned by ``identity_eval_context``.
+
+Fresh decisions: navigator-auth's cache key has no roles, so both
+branches evaluate through ``check_access_fresh``, which drops the
+user's cached decisions right before and right after the check (an
+empty user component clears the whole cache). The explicit branch
+still rejects a non-str/blank username first.
+
+Assurance conditions: navigator-auth's engine ignores
+``conditions.context``; an allow whose winning policy has an unmet
+``mfa``/``amr``/``auth_method`` condition
+(``unmet_assurance_conditions``) is a 401. Explicit identities carry
+no assurance and never satisfy one.
+
 Superuser bypass is handled by ``policies/defaults.yaml:allow_superuser_all``
 at ``priority=100`` — no hardcoded superuser check here.
 
-`session(ctx: Optional[RequestContext] = None, *, request: 'web.Request' = None, app: Optional[Any] = None, llm: Optional[Any] = None, user_id: Union[str, int, None] = None, session_id: Optional[str] = None, **ctx_kwargs) -> AsyncIterator['AbstractBot']`
+`session(ctx: Optional[RequestContext] = None, *, request: 'web.Request' = None, app: Optional[Any] = None, llm: Optional[Any] = None, user_id: Union[str, int, None] = None, session_id: Optional[str] = None, authorized_identity: Optional[PermissionContext] = None, **ctx_kwargs) -> AsyncIterator['AbstractBot']`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -764,6 +840,7 @@ at ``priority=100`` — no hardcoded superuser check here.
 | `llm` | `Optional[Any]` | `None` | Optional LLM override for this request. |
 | `user_id` | `Union[str, int, None]` | `None` | User identifier stored on the RequestContext. |
 | `session_id` | `Optional[str]` | `None` | Session identifier stored on the RequestContext. |
+| `authorized_identity` | `Optional[PermissionContext]` | `None` | Keyword-only. A host-authorized identity (FEAT-975). When given and a PDP evaluator is installed, ``agent:chat`` is evaluated for this identity (groups, roles, tenant pair) instead of the HTTP session, which is then not read; evaluator errors and malformed identities fail closed (401). ``None`` keeps the HTTP-session check. Build it on the host from your own authorization, never from a request body, query or header. |
 | `**ctx_kwargs` |  | `{}` | Additional context passed to RequestContext. |
 
 Returns: `AsyncIterator['AbstractBot']`
@@ -772,6 +849,7 @@ Raises:
 
 - `web.HTTPUnauthorized` — When the PDP evaluator explicitly denies access
 for this agent and action ``"agent:chat"``.
+- `TypeError` — ``authorized_identity`` is not a ``PermissionContext``.
 
 ### Method `AbstractBot.shutdown`
 
@@ -791,9 +869,14 @@ Args:
 
 ### Method `AbstractBot.invoke`
 
-Simplified conversation method with adaptive mode and conversation history.
+Run one turn through ``ask()`` without vector context or sources.
 
-`invoke(question: str, session_id: Optional[str] = None, user_id: Optional[str] = None, use_conversation_history: bool = True, memory: Optional[Callable] = None, ctx: Optional[RequestContext] = None, response_model: Optional[Type[BaseModel]] = None, **kwargs) -> AIMessage`
+The ``ask()`` pipeline applies, including intent routing and subclass
+overrides. A call made inside
+:func:`parrot.bots.internal_call.internal_llm_call` is instead a bare
+LLM call with no tools.
+
+`invoke(question: str, session_id: Optional[str] = None, user_id: Optional[str] = None, use_conversation_history: bool = True, memory: Optional[Callable] = None, ctx: Optional[RequestContext] = None, response_model: Optional[Type[BaseModel]] = None, permission_context: Optional[Any] = None, **kwargs) -> AIMessage`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -802,8 +885,9 @@ Simplified conversation method with adaptive mode and conversation history.
 | `user_id` | `Optional[str]` | `None` | User identifier |
 | `use_conversation_history` | `bool` | `True` | Whether to use conversation history |
 | `memory` | `Optional[Callable]` | `None` | Optional memory callable override |
-| `ctx` | `Optional[RequestContext]` | `None` |  |
-| `response_model` | `Optional[Type[BaseModel]]` | `None` |  |
+| `ctx` | `Optional[RequestContext]` | `None` | Request context |
+| `response_model` | `Optional[Type[BaseModel]]` | `None` | Pydantic model for structured output |
+| `permission_context` | `Optional[Any]` | `None` | Caller identity bound for the call (and restored after it) by the implementation. |
 | `**kwargs` |  | `{}` | Additional arguments for LLM |
 
 Returns: `AIMessage`
@@ -812,13 +896,14 @@ Returns: `AIMessage`
 
 Resume a suspended conversation turn using the underlying client.
 
-`resume(session_id: str, user_input: str, state: Dict[str, Any]) -> AIMessage`
+`resume(session_id: str, user_input: str, state: Dict[str, Any], permission_context: Optional[Any] = None) -> AIMessage`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `session_id` | `str` |  | Session identifier |
 | `user_input` | `str` |  | The user input text |
 | `state` | `Dict[str, Any]` |  | The suspended state dictionary |
+| `permission_context` | `Optional[Any]` | `None` | Caller identity for tool calls in the resumed turn; pass the one given to ``ask()``. It is never read from ``state``. |
 
 Returns: `AIMessage` — The response from the LLM
 
@@ -930,7 +1015,7 @@ concrete agent class.
 
 Ask method with tools always enabled and output formatting support.
 
-`ask(question: str, session_id: Optional[str] = None, user_id: Optional[str] = None, search_type: str = 'similarity', search_kwargs: dict = None, metric_type: str = 'COSINE', use_vector_context: bool = True, use_conversation_history: bool = True, return_sources: bool = True, memory: Optional[Callable] = None, ensemble_config: dict = None, ctx: Optional[RequestContext] = None, structured_output: Optional[Union[Type[BaseModel], StructuredOutputConfig]] = None, output_mode: OutputMode = OutputMode.DEFAULT, format_kwargs: dict = None, use_tools: bool = True, trace_context: Optional[TraceContext] = None, **kwargs) -> AIMessage`
+`ask(question: str, session_id: Optional[str] = None, user_id: Optional[str] = None, search_type: str = 'similarity', search_kwargs: dict = None, metric_type: str = 'COSINE', use_vector_context: bool = True, use_conversation_history: bool = True, return_sources: bool = True, memory: Optional[Callable] = None, ensemble_config: dict = None, ctx: Optional[RequestContext] = None, structured_output: Optional[Union[Type[BaseModel], StructuredOutputConfig]] = None, output_mode: OutputMode = OutputMode.DEFAULT, format_kwargs: dict = None, use_tools: bool = True, trace_context: Optional[TraceContext] = None, *, persist_turn: bool = True, **kwargs) -> AIMessage`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -951,6 +1036,7 @@ Ask method with tools always enabled and output formatting support.
 | `format_kwargs` | `dict` | `None` | Additional kwargs for formatter (show_metadata, show_sources, etc.) |
 | `use_tools` | `bool` | `True` |  |
 | `trace_context` | `Optional[TraceContext]` | `None` |  |
+| `persist_turn` | `bool` | `True` | When False the turn is not saved to conversation memory nor published to the turn bus (honoured by BaseBot.ask). Never set it from a client request. |
 | `**kwargs` |  | `{}` | Additional arguments for LLM |
 
 Returns: `AIMessage` — AIMessage or formatted output based on output_mode
@@ -963,8 +1049,10 @@ Yields successive string chunks of the response. The final yielded
 element is an :class:`~parrot.models.responses.AIMessage` containing
 the full response text together with response metadata (token usage,
 model information, etc.).
+``persist_turn=False`` (keyword-only) neither saves nor publishes the turn (honoured by
+BaseBot.ask_stream); never set it from a client request.
 
-`ask_stream(question: str, session_id: Optional[str] = None, user_id: Optional[str] = None, search_type: str = 'similarity', search_kwargs: dict = None, metric_type: str = 'COSINE', use_vector_context: bool = True, use_conversation_history: bool = True, return_sources: bool = True, memory: Optional[Callable] = None, ensemble_config: dict = None, ctx: Optional[RequestContext] = None, structured_output: Optional[Union[Type[BaseModel], StructuredOutputConfig]] = None, output_mode: OutputMode = OutputMode.DEFAULT, use_tools: bool = True, trace_context: Optional[TraceContext] = None, **kwargs) -> AsyncIterator[Union[str, AIMessage]]`
+`ask_stream(question: str, session_id: Optional[str] = None, user_id: Optional[str] = None, search_type: str = 'similarity', search_kwargs: dict = None, metric_type: str = 'COSINE', use_vector_context: bool = True, use_conversation_history: bool = True, return_sources: bool = True, memory: Optional[Callable] = None, ensemble_config: dict = None, ctx: Optional[RequestContext] = None, structured_output: Optional[Union[Type[BaseModel], StructuredOutputConfig]] = None, output_mode: OutputMode = OutputMode.DEFAULT, use_tools: bool = True, trace_context: Optional[TraceContext] = None, *, persist_turn: bool = True, **kwargs) -> AsyncIterator[Union[str, AIMessage]]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -984,6 +1072,7 @@ model information, etc.).
 | `output_mode` | `OutputMode` | `OutputMode.DEFAULT` |  |
 | `use_tools` | `bool` | `True` |  |
 | `trace_context` | `Optional[TraceContext]` | `None` |  |
+| `persist_turn` | `bool` | `True` |  |
 | `**kwargs` |  | `{}` |  |
 
 Returns: `AsyncIterator[Union[str, AIMessage]]`
@@ -1138,6 +1227,10 @@ Re-exported from [`parrot.core.events.lifecycle.events.AgentStatusChangedEvent`]
 
 Re-exported from [`parrot.bots.prompts.BASIC_SYSTEM_PROMPT`](API-Reference-parrot.bots.prompts).
 
+## Alias `BudgetError`
+
+Re-exported from [`parrot.core.exceptions.BudgetError`](API-Reference-parrot.core.exceptions).
+
 ## Alias `BudgetExhausted`
 
 Re-exported from [`parrot.core.exceptions.BudgetExhausted`](API-Reference-parrot.core.exceptions).
@@ -1153,6 +1246,10 @@ Re-exported from [`parrot.memory.compaction.models.CompactionResult`](API-Refere
 ## Alias `ConfigError`
 
 Re-exported from [`parrot.exceptions.ConfigError`](API-Reference-parrot.exceptions).
+
+## Alias `ContextBoundAttribute`
+
+Re-exported from [`parrot.tools.context_bound.ContextBoundAttribute`](API-Reference-parrot.tools.context_bound).
 
 ## Alias `ContextBudget`
 
@@ -1242,6 +1339,10 @@ Re-exported from [`parrot.memory.HistoryMessage`](API-Reference-parrot.memory).
 
 Re-exported from [`parrot.memory.hydration.HydrationError`](API-Reference-parrot.memory.hydration).
 
+## Alias `HydrationInvalidError`
+
+Re-exported from [`parrot.memory.hydration.HydrationInvalidError`](API-Reference-parrot.memory.hydration).
+
 ## Alias `HydrationNotReadyError`
 
 Re-exported from [`parrot.memory.hydration.HydrationNotReadyError`](API-Reference-parrot.memory.hydration).
@@ -1306,6 +1407,10 @@ Re-exported from [`parrot.outputs.OutputFormatter`](API-Reference-parrot.outputs
 
 Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
+## Alias `PermissionContext`
+
+Re-exported from [`parrot.auth.permission.PermissionContext`](API-Reference-parrot.auth.permission).
+
 ## Alias `PipelineOutcome`
 
 Re-exported from [`parrot.bots.guardrails.pipeline.PipelineOutcome`](API-Reference-parrot.bots.guardrails.pipeline).
@@ -1346,6 +1451,14 @@ Re-exported from [`parrot.memory.RedisConversation`](API-Reference-parrot.memory
 
 Re-exported from [`parrot.utils.helpers.RequestContext`](API-Reference-parrot.utils.helpers).
 
+## Alias `ResiliencePolicy`
+
+Re-exported from [`parrot.clients.models.ResiliencePolicy`](API-Reference-parrot.clients.models).
+
+## Alias `RoutedContext`
+
+Re-exported from [`parrot.registry.capabilities.models.RoutedContext`](API-Reference-parrot.registry.capabilities.models).
+
 ## Alias `SecurityEventLogger`
 
 Re-exported from [`parrot.security.SecurityEventLogger`](API-Reference-parrot.security).
@@ -1357,6 +1470,10 @@ Re-exported from [`parrot.memory.hydration.SequenceAllocator`](API-Reference-par
 ## Alias `SessionDeletedError`
 
 Re-exported from [`parrot.memory.hydration.SessionDeletedError`](API-Reference-parrot.memory.hydration).
+
+## Alias `SessionProfileResolver`
+
+Re-exported from [`parrot.auth.session_profile.SessionProfileResolver`](API-Reference-parrot.auth.session_profile).
 
 ## Alias `SourceDocument`
 
@@ -1430,13 +1547,29 @@ Re-exported from [`parrot.memory.persistence.TurnPresentation`](API-Reference-pa
 
 Re-exported from [`parrot.memory.persistence.TurnPublisher`](API-Reference-parrot.memory.persistence).
 
+## Alias `USERDATA_LAYER`
+
+Re-exported from [`parrot.bots.prompts.layers.USERDATA_LAYER`](API-Reference-parrot.bots.prompts.layers).
+
 ## Alias `UserContext`
 
 Re-exported from [`parrot.auth.context.UserContext`](API-Reference-parrot.auth.context).
 
+## Alias `UserdataConfig`
+
+Re-exported from [`parrot.auth.session_profile.UserdataConfig`](API-Reference-parrot.auth.session_profile).
+
 ## Alias `VectorInterface`
 
 Re-exported from [`parrot.interfaces.VectorInterface`](API-Reference-parrot.interfaces).
+
+## Alias `ambient_permission_context`
+
+Re-exported from [`parrot.tools.ambient_context.ambient_permission_context`](API-Reference-parrot.tools.ambient_context).
+
+## Alias `bind_ambient_permission_context`
+
+Re-exported from [`parrot.tools.ambient_context.bind_ambient_permission_context`](API-Reference-parrot.tools.ambient_context).
 
 ## Alias `bind_read_omitted_content`
 
@@ -1449,6 +1582,10 @@ Re-exported from [`parrot.memory.compaction.budget.build_default_budget`](API-Re
 ## Alias `build_pipelines_from_config`
 
 Re-exported from [`parrot.bots.guardrails.config.build_pipelines_from_config`](API-Reference-parrot.bots.guardrails.config).
+
+## Alias `check_access_fresh`
+
+Re-exported from [`parrot.auth.session_pdp.check_access_fresh`](API-Reference-parrot.auth.session_pdp).
 
 ## Alias `compact_history`
 
@@ -1474,6 +1611,10 @@ Re-exported from [`parrot.observability.context.current_tenant`](API-Reference-p
 
 Re-exported from [`parrot.bots.dynamic_values.dynamic_values`](API-Reference-parrot.bots.dynamic_values).
 
+## Alias `find_public_error`
+
+Re-exported from [`parrot.exceptions.find_public_error`](API-Reference-parrot.exceptions).
+
 ## Alias `get_default_counter`
 
 Re-exported from [`parrot.memory.compaction.tokens.get_default_counter`](API-Reference-parrot.memory.compaction.tokens).
@@ -1482,10 +1623,30 @@ Re-exported from [`parrot.memory.compaction.tokens.get_default_counter`](API-Ref
 
 Re-exported from [`parrot.embeddings.get_model_recommendations`](API-Reference-parrot.embeddings).
 
+## Alias `identity_eval_context`
+
+Re-exported from [`parrot.auth.permission.identity_eval_context`](API-Reference-parrot.auth.permission).
+
+## Alias `internal_llm_call`
+
+Re-exported from [`parrot.bots.internal_call.internal_llm_call`](API-Reference-parrot.bots.internal_call).
+
 ## Alias `render_history`
 
 Re-exported from [`parrot.memory.render_history`](API-Reference-parrot.memory).
 
+## Alias `render_userdata`
+
+Re-exported from [`parrot.auth.session_profile.render_userdata`](API-Reference-parrot.auth.session_profile).
+
 ## Alias `resolve_window`
 
 Re-exported from [`parrot.memory.compaction.budget.resolve_window`](API-Reference-parrot.memory.compaction.budget).
+
+## Alias `scoped_permission_context`
+
+Re-exported from [`parrot.tools.ambient_context.scoped_permission_context`](API-Reference-parrot.tools.ambient_context).
+
+## Alias `unmet_assurance_conditions`
+
+Re-exported from [`parrot.auth.session_pdp.unmet_assurance_conditions`](API-Reference-parrot.auth.session_pdp).

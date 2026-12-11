@@ -1,11 +1,15 @@
 # parrot.bots.database.toolkits.elastic
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/database/toolkits/elastic.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/database/toolkits/elastic.py)
 
 ElasticToolkit — Elasticsearch DSL query support.
 
 Inherits directly from ``DatabaseToolkit`` since Elasticsearch uses
 its own DSL, not SQL.
+
+## Alias `CatalogAccessDenied`
+
+Re-exported from [`parrot.datacatalog.models.CatalogAccessDenied`](API-Reference-parrot.datacatalog.models).
 
 ## Alias `DatabaseToolkit`
 
@@ -33,6 +37,9 @@ Attributes:
 
 Search for Elasticsearch indices matching the search term.
 
+Denied with :class:`CatalogAccessDenied` unless ``data_catalog`` is
+``TRUSTED_INTERNAL``.
+
 `search_schema(search_term: str, schema_name: Optional[str] = None, limit: int = 10) -> List[TableMetadata]`
 
 | Parameter | Type | Default | Description |
@@ -46,6 +53,9 @@ Returns: `List[TableMetadata]`
 ### Method `ElasticToolkit.execute_query`
 
 Execute an Elasticsearch DSL query (as JSON string).
+
+Denied with :class:`CatalogAccessDenied` unless ``data_catalog`` is
+``TRUSTED_INTERNAL``.
 
 `execute_query(query: str, limit: int = 1000, timeout: int = 30) -> QueryExecutionResponse`
 
@@ -61,6 +71,9 @@ Returns: `QueryExecutionResponse`
 
 Search for Elasticsearch indices matching *search_term*.
 
+Denied with :class:`CatalogAccessDenied` unless ``data_catalog`` is
+``TRUSTED_INTERNAL``.
+
 `search_indices(search_term: str, limit: int = 10) -> List[TableMetadata]`
 
 | Parameter | Type | Default | Description |
@@ -70,9 +83,16 @@ Search for Elasticsearch indices matching *search_term*.
 
 Returns: `List[TableMetadata]` — List of ``TableMetadata`` representing indices.
 
+Raises:
+
+- `CatalogAccessDenied` — If ``data_catalog`` is not ``TRUSTED_INTERNAL``.
+
 ### Method `ElasticToolkit.generate_dsl_query`
 
 Generate context for Elasticsearch DSL query generation.
+
+Denied with :class:`CatalogAccessDenied` unless ``data_catalog`` is
+``TRUSTED_INTERNAL``.
 
 `generate_dsl_query(natural_language: str, index: Optional[str] = None) -> str`
 
@@ -83,9 +103,16 @@ Generate context for Elasticsearch DSL query generation.
 
 Returns: `str` — Context string for DSL generation.
 
+Raises:
+
+- `CatalogAccessDenied` — If ``data_catalog`` is not ``TRUSTED_INTERNAL``.
+
 ### Method `ElasticToolkit.run_aggregation`
 
 Run an Elasticsearch aggregation.
+
+Denied with :class:`CatalogAccessDenied` unless ``data_catalog`` is
+``TRUSTED_INTERNAL``.
 
 `run_aggregation(index: str, agg_body: str) -> QueryExecutionResponse`
 
@@ -95,6 +122,10 @@ Run an Elasticsearch aggregation.
 | `agg_body` | `str` |  | Aggregation JSON body. |
 
 Returns: `QueryExecutionResponse` — ``QueryExecutionResponse`` with aggregation results.
+
+Raises:
+
+- `CatalogAccessDenied` — If ``data_catalog`` is not ``TRUSTED_INTERNAL``.
 
 ## Alias `QueryExecutionResponse`
 

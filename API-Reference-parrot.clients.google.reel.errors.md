@@ -1,6 +1,6 @@
 # parrot.clients.google.reel.errors
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-client-google/src/parrot/clients/google/reel/errors.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-google/src/parrot/clients/google/reel/errors.py)
 
 Structured error taxonomy and provider-error classification for video reels.
 

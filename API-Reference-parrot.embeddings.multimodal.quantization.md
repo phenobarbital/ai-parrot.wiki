@@ -1,6 +1,6 @@
 # parrot.embeddings.multimodal.quantization
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/embeddings/multimodal/quantization.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/embeddings/multimodal/quantization.py)
 
 Quantization and Matryoshka post-processing utilities.
 

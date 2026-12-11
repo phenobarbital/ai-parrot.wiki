@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.concept_catalog.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/ontology/concept_catalog/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/ontology/concept_catalog/models.py)
 
 Pydantic v2 row models for the Concept Catalog tables.
 

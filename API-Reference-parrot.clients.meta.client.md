@@ -1,6 +1,6 @@
 # parrot.clients.meta.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-client-meta/src/parrot/clients/meta/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-meta/src/parrot/clients/meta/client.py)
 
 Meta Model API client for AI-Parrot.
 
@@ -198,3 +198,7 @@ Re-exported from [`parrot.observability.context.current_session_id`](API-Referen
 Re-exported from [`parrot.observability.context.current_user_id`](API-Reference-parrot.observability.context).
 
 ## Attribute `logger`
+
+## Alias `request_scoped_tools`
+
+Re-exported from [`parrot.clients.base.request_scoped_tools`](API-Reference-parrot.clients.base).

@@ -1,6 +1,6 @@
 # parrot.tools.databasequery.sources.oracle
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/databasequery/sources/oracle.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/databasequery/sources/oracle.py)
 
 Oracle database source for DatabaseToolkit.
 

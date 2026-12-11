@@ -1,6 +1,6 @@
 # parrot.auth.broker.byok
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/auth/broker/byok.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/auth/broker/byok.py)
 
 Per-user "bring your own key" LLM key resolver (FEAT-467 TASK-2516).
 

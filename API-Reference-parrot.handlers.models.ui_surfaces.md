@@ -1,6 +1,6 @@
 # parrot.handlers.models.ui_surfaces
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/models/ui_surfaces.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/models/ui_surfaces.py)
 
 PgUISurfaceStore — persistence for the ui_surfaces plane (FEAT-492).
 

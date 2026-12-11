@@ -1,6 +1,6 @@
 # parrot.handlers.datasets
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/datasets.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/datasets.py)
 
 HTTP handler for managing user's DatasetManager.
 
@@ -11,6 +11,10 @@ Provides REST endpoints for dataset operations:
 - POST   /api/v1/agents/datasets/{agent_id}              - Add SQL query or query slug
 - DELETE /api/v1/agents/datasets/{agent_id}              - Delete dataset
 - GET    /api/v1/agents/datasets/{agent_id}/{dataset_id} - Describe a single dataset
+
+## Alias `CONTEXT_NAME_PATTERN`
+
+Re-exported from [`parrot.tools.dataset_manager.config.CONTEXT_NAME_PATTERN`](API-Reference-parrot.tools.dataset_manager.config).
 
 ## Alias `DatasetAction`
 
@@ -94,6 +98,10 @@ Returns: `web.Response`
 
 Re-exported from [`parrot.models.datasets.DatasetPatchRequest`](API-Reference-parrot.models.datasets).
 
+## Alias `DatasetPolicyError`
+
+Re-exported from [`parrot.handlers.dataset_policy.DatasetPolicyError`](API-Reference-parrot.handlers.dataset_policy).
+
 ## Alias `DatasetQueryRequest`
 
 Re-exported from [`parrot.models.datasets.DatasetQueryRequest`](API-Reference-parrot.models.datasets).
@@ -104,9 +112,21 @@ Re-exported from [`parrot.models.datasets.DatasetUploadResponse`](API-Reference-
 
 ## Attribute `MAX_FILE_SIZE`
 
+## Alias `POLICY_ERROR_MESSAGE`
+
+Re-exported from [`parrot.handlers.dataset_policy.POLICY_ERROR_MESSAGE`](API-Reference-parrot.handlers.dataset_policy).
+
+## Alias `UnknownDatasetContextError`
+
+Re-exported from [`parrot.handlers.user_objects.UnknownDatasetContextError`](API-Reference-parrot.handlers.user_objects).
+
 ## Alias `UserObjectsHandler`
 
 Re-exported from [`parrot.handlers.user_objects.UserObjectsHandler`](API-Reference-parrot.handlers.user_objects).
+
+## Alias `filter_datasets_for_request`
+
+Re-exported from [`parrot.handlers.dataset_policy.filter_datasets_for_request`](API-Reference-parrot.handlers.dataset_policy).
 
 ## Alias `request_scoped_copy`
 

@@ -1,6 +1,6 @@
 # parrot.bots.database.agent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/database/agent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/database/agent.py)
 
 DatabaseAgent — LLM-backed unified agent with structured output.
 
@@ -14,6 +14,10 @@ Re-exported from [`parrot.models.AIMessage`](API-Reference-parrot.models).
 ## Alias `AbstractStore`
 
 Re-exported from [`parrot.stores.abstract.AbstractStore`](API-Reference-parrot.stores.abstract).
+
+## Alias `BaseBot`
+
+Re-exported from [`parrot.bots.base.BaseBot`](API-Reference-parrot.bots.base).
 
 ## Alias `BasicAgent`
 
@@ -49,6 +53,7 @@ DatabaseAgentToolkit exposes formatting helpers as LLM tools.
 | `retry_config` | `Optional[QueryRetryConfig]` | `None` | Optional query retry configuration. |
 | `cache_ttl_by_completeness` | `Optional[Dict[int, int]]` | `None` |  |
 | `schema_plane` | `Any` | `None` | Optional schema plane service or directory path. |
+| `graph_runtime` | `GraphQueryRuntime \| None` | `None` | Optional host-owned ``GraphQueryRuntime``. Selects graph mode, which is exclusive with ``toolkits`` and ``schema_plane``: only the five governed ``graphdb_*`` tools are registered, no legacy cache, router, retry or CRUD path runs, and the agent closes the runtime. ``user_role`` and ``context`` never grant authorization. |
 | `**kwargs` | `Any` | `{}` | Forwarded to ``BasicAgent.__init__``. |
 
 Attributes:
@@ -57,6 +62,7 @@ Attributes:
 | --- | --- | --- |
 | `max_tokens` | `int` |  |
 | `toolkits` | `List[DatabaseToolkit]` |  |
+| `cache_manager` | `Optional[CacheManager]` |  |
 | `query_router` | `Optional[SchemaQueryRouter]` |  |
 
 ### Method `DatabaseAgent.configure`
@@ -82,6 +88,10 @@ On any validation failure ``self._internal_toolkit`` remains ``None``.
 Callers must construct a fresh ``DatabaseAgent`` instance after a
 ``ValueError`` — a failed agent must not be re-used.
 
+In graph mode none of the above runs: only the five ``graphdb_*`` tools
+are registered before delegating to the base configuration. A failed or
+cancelled graph setup closes the runtime and re-raises.
+
 `configure(app: Any = None) -> None`
 
 | Parameter | Type | Default | Description |
@@ -90,6 +100,7 @@ Callers must construct a fresh ``DatabaseAgent`` instance after a
 
 Raises:
 
+- `RuntimeError` — If graph mode is reconfigured after its runtime closed.
 - `ValueError` — If a toolkit's ``tool_prefix`` is empty or ``None``.
 - `ValueError` — If a toolkit's ``tool_prefix`` is not identifier-safe.
 - `ValueError` — If two toolkits register the same fully-qualified tool
@@ -105,6 +116,9 @@ down first, then ``super().cleanup()`` releases the resources owned by
 the base agent — LLM client/session, ``self.store``, knowledge bases,
 and MCP client sessions. Each phase is isolated so a failure in one
 does not prevent the others from running (teardown must not raise).
+
+In graph mode the graph runtime and the base resources are released
+exactly once, however many times (or concurrently) this is called.
 
 `cleanup() -> None`
 
@@ -146,6 +160,11 @@ Role resolution (three-tier):
   2. Inferred from query intent by the router
   3. ``default_user_role`` fallback
 
+In graph mode the request goes to the parent agent reasoning path with
+only the governed tools: no router, retry loop or direct execution.
+``user_role`` and ``output_components`` are ignored, and ``database`` and
+``context`` are informational text that grants no authorization.
+
 `ask(question: str, user_role: Optional[UserRole] = None, database: Optional[str] = None, context: Optional[str] = None, output_components: Optional[Union[str, OutputComponent]] = None, output_format: Optional[Any] = None, session_id: Optional[str] = None, user_id: Optional[str] = None, structured_output: Optional[Any] = None, output_mode: Optional[OutputMode] = None, **kwargs: Any) -> AIMessage`
 
 | Parameter | Type | Default | Description |
@@ -179,7 +198,7 @@ Returns: `AIMessage`
 
 ### Method `DatabaseAgent.invoke`
 
-Invoke method — delegates to ``ask()``.
+Invoke method — delegates to ``ask()``, except for internal LLM calls.
 
 `invoke(question: str, **kwargs: Any) -> AIMessage`
 
@@ -209,6 +228,14 @@ Re-exported from [`parrot.bots.database.toolkits.DatabaseAgentToolkit`](API-Refe
 
 Re-exported from [`parrot.bots.database.toolkits.base.DatabaseToolkit`](API-Reference-parrot.bots.database.toolkits.base).
 
+## Alias `GraphQueryRuntime`
+
+Re-exported from [`parrot.knowledge.wiki.schema.graph_runtime.GraphQueryRuntime`](API-Reference-parrot.knowledge.wiki.schema.graph_runtime).
+
+## Alias `LayerPriority`
+
+Re-exported from [`parrot.bots.prompts.layers.LayerPriority`](API-Reference-parrot.bots.prompts.layers).
+
 ## Alias `OutputComponent`
 
 Re-exported from [`parrot.bots.database.models.OutputComponent`](API-Reference-parrot.bots.database.models).
@@ -221,6 +248,10 @@ Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.model
 
 Re-exported from [`parrot.bots.prompts.builder.PromptBuilder`](API-Reference-parrot.bots.prompts.builder).
 
+## Alias `PromptLayer`
+
+Re-exported from [`parrot.bots.prompts.layers.PromptLayer`](API-Reference-parrot.bots.prompts.layers).
+
 ## Alias `QueryResponse`
 
 Re-exported from [`parrot.bots.database.models.QueryResponse`](API-Reference-parrot.bots.database.models).
@@ -228,6 +259,10 @@ Re-exported from [`parrot.bots.database.models.QueryResponse`](API-Reference-par
 ## Alias `QueryRetryConfig`
 
 Re-exported from [`parrot.bots.database.retries.QueryRetryConfig`](API-Reference-parrot.bots.database.retries).
+
+## Alias `RenderPhase`
+
+Re-exported from [`parrot.bots.prompts.layers.RenderPhase`](API-Reference-parrot.bots.prompts.layers).
 
 ## Alias `RetryContext`
 
@@ -256,6 +291,14 @@ Re-exported from [`parrot.bots.database.models.components_from_string`](API-Refe
 ## Alias `get_default_components`
 
 Re-exported from [`parrot.bots.database.models.get_default_components`](API-Reference-parrot.bots.database.models).
+
+## Alias `in_internal_llm_call`
+
+Re-exported from [`parrot.bots.internal_call.in_internal_llm_call`](API-Reference-parrot.bots.internal_call).
+
+## Alias `with_call_caller`
+
+Re-exported from [`parrot.datacatalog.caller.with_call_caller`](API-Reference-parrot.datacatalog.caller).
 
 ## Alias `with_call_identity`
 

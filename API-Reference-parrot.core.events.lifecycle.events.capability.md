@@ -1,6 +1,6 @@
 # parrot.core.events.lifecycle.events.capability
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/core/events/lifecycle/events/capability.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/core/events/lifecycle/events/capability.py)
 
 Capability-call lifecycle event (FEAT-746 M12).
 

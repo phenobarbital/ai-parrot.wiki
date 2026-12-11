@@ -1,6 +1,6 @@
 # parrot.integrations.msteams.proactive
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/proactive.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/proactive.py)
 
 Proactive 1:1 bootstrap and Redis-backed conversation-reference cache.
 
@@ -14,9 +14,10 @@ It implements two capabilities that do not exist anywhere else in the repo:
    bootstrap again.
 
 2. **SentActivityStore** — Redis map
-   ``hitl:teams:sent:{interaction_id}`` that records
-   ``{conversation_reference, activity_id, recipient}`` for every sent
-   card.  Used by ``cancel_interaction`` (``update_activity``) and for
+   ``hitl:teams:sent:{interaction_id}`` for the latest card and
+   ``hitl:teams:sent:{interaction_id}:{delivery_id}`` for each delivery.
+   Records contain ``{conversation_reference, activity_id, recipient}``
+   plus the question when supplied. Used by card updates and for
    cross-worker stateless delivery.
 
 3. **ProactiveMessenger** — orchestrates the proactive 1:1:
@@ -170,8 +171,10 @@ Re-exported from [`parrot.integrations.msteams.graph.ResolvedTeamsUser`](API-Ref
 
 Redis-backed map of sent HITL activities.
 
-Keys: ``hitl:teams:sent:{interaction_id}`` → JSON dict with
-``{conversation_reference, activity_id, recipient}``.
+Keys: ``hitl:teams:sent:{interaction_id}`` for the latest send and
+``hitl:teams:sent:{interaction_id}:{delivery_id}`` for one delivery.
+Values are JSON dicts containing ``conversation_reference``,
+``activity_id``, ``recipient`` and, when supplied, ``question``.
 
 Used by ``cancel_interaction`` to call ``update_activity`` on the
 exact card that was sent, and by cross-worker deployments to look up
@@ -184,9 +187,9 @@ sent cards without local state.
 
 ### Method `SentActivityStore.set`
 
-Store the sent-activity metadata for an interaction.
+Store latest-send metadata and, when supplied, one delivery.
 
-`set(interaction_id: str, conversation_reference: ConversationReference, activity_id: str, recipient: str) -> None`
+`set(interaction_id: str, conversation_reference: ConversationReference, activity_id: str, recipient: str, delivery_id: Optional[str] = None, question: Optional[str] = None) -> None`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -194,25 +197,29 @@ Store the sent-activity metadata for an interaction.
 | `conversation_reference` | `ConversationReference` |  | The conversation reference used to send. |
 | `activity_id` | `str` |  | The ``activity.id`` returned by the send call. |
 | `recipient` | `str` |  | The recipient email address. |
+| `delivery_id` | `Optional[str]` | `None` | Delivery attempt identifier for a recipient card. |
+| `question` | `Optional[str]` | `None` | Original interaction question, when available. |
 
 ### Method `SentActivityStore.get`
 
-Retrieve the sent-activity metadata for an interaction.
+Retrieve metadata for a delivery or the latest send.
 
-`get(interaction_id: str) -> Optional[Dict[str, Any]]`
+`get(interaction_id: str, delivery_id: Optional[str] = None) -> Optional[Dict[str, Any]]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `interaction_id` | `str` |  | The HITL interaction UUID. |
+| `delivery_id` | `Optional[str]` | `None` | Delivery to retrieve. A missing delivery falls back to the latest-send record only when that record names no delivery (written before per-delivery storage). |
 
-Returns: `Optional[Dict[str, Any]]` — Dict with keys ``conversation_reference`` (deserialized), ``activity_id``, and ``recipient``; or ``None`` on miss.
+Returns: `Optional[Dict[str, Any]]` — Dict with keys ``conversation_reference`` (deserialized), ``activity_id``, ``recipient`` and optional ``question``; or ``None`` on miss.
 
 ### Method `SentActivityStore.delete`
 
-Delete a sent-activity entry (e.g. after successful cancel).
+Delete one delivery or the legacy latest-send entry.
 
-`delete(interaction_id: str) -> None`
+`delete(interaction_id: str, delivery_id: Optional[str] = None) -> None`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `interaction_id` | `str` |  | The HITL interaction UUID. |
+| `delivery_id` | `Optional[str]` | `None` | Delivery to delete. When omitted, delete only the legacy latest-send record. |

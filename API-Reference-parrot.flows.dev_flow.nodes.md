@@ -1,6 +1,6 @@
 # parrot.flows.dev_flow.nodes
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_flow/nodes/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_flow/nodes/__init__.py)
 
 Dev-flow node types (FEAT-412).
 

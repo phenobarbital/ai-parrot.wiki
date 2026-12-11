@@ -1,6 +1,6 @@
 # parrot.experts.stages.inline
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/experts/stages/inline.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/experts/stages/inline.py)
 
 Inline multi-expert composition into a conductor (FEAT-890 M4).
 

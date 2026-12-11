@@ -1,6 +1,6 @@
 # parrot_tools.materialize_widget
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/materialize_widget.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/materialize_widget.py)
 
 Turn a chat turn into a refreshable linked widget without an LLM round-trip (FEAT-757).
 

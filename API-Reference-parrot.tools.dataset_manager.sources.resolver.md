@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.sources.resolver
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/resolver.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/resolver.py)
 
 Physical-Resource Resolver for FEAT-228 Data-Plane Authorization.
 
@@ -50,6 +50,10 @@ Raised when a SQL statement is not read-only (DML/DDL detected).
 
 The read-only gate is enforced before any network round-trip so that
 mutation attempts are caught at parse time.
+
+## Alias `is_cte_reference`
+
+Re-exported from [`parrot.utils.sql_cte.is_cte_reference`](API-Reference-parrot.utils.sql_cte).
 
 ## Function `physical_tables`
 

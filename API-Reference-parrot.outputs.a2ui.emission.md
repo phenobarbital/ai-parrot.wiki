@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.emission
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/outputs/a2ui/emission.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/outputs/a2ui/emission.py)
 
 A2UI emission helper (Module 10).
 

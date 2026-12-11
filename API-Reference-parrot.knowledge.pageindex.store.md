@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/pageindex/store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/pageindex/store.py)
 
 On-disk JSON persistence for PageIndex trees.
 

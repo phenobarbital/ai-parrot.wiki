@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.ledger.index
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/index.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/index.py)
 
 LedgerIndex — materialized query view over ``events.jsonl`` backed by ``LedgerStore``.
 
@@ -47,6 +47,10 @@ Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueClaimedPayload`](API
 ## Alias `IssueClosedPayload`
 
 Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueClosedPayload`](API-Reference-parrot.knowledge.wiki.ledger.events).
+
+## Alias `IssueLinkedPayload`
+
+Re-exported from [`parrot.knowledge.wiki.ledger.events.IssueLinkedPayload`](API-Reference-parrot.knowledge.wiki.ledger.events).
 
 ## Alias `IssueOpenedPayload`
 
@@ -224,4 +228,12 @@ Re-exported from [`parrot.knowledge.wiki.store.WikiPageRecord`](API-Reference-pa
 
 Re-exported from [`parrot.knowledge.wiki.ledger.log.append_durably`](API-Reference-parrot.knowledge.wiki.ledger.log).
 
+## Alias `emit_timing`
+
+Re-exported from [`parrot.knowledge.wiki.timing.emit_timing`](API-Reference-parrot.knowledge.wiki.timing).
+
 ## Attribute `logger`
+
+## Alias `timing_outcome`
+
+Re-exported from [`parrot.knowledge.wiki.timing.timing_outcome`](API-Reference-parrot.knowledge.wiki.timing).

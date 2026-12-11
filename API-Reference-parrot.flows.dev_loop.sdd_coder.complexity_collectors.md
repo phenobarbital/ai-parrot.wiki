@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.complexity_collectors
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/complexity_collectors.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/complexity_collectors.py)
 
 Collectors for deterministic complexity evidence (spec §2-§4).
 

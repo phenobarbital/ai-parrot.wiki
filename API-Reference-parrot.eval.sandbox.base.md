@@ -1,6 +1,6 @@
 # parrot.eval.sandbox.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/eval/sandbox/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/eval/sandbox/base.py)
 
 Sandbox ABCs and NoopSandbox for the Generic Agent Evaluation Harness.
 

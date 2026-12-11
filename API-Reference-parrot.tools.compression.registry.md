@@ -1,6 +1,6 @@
 # parrot.tools.compression.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/compression/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/compression/registry.py)
 
 Multi-source, immutable compressor configuration registry.
 

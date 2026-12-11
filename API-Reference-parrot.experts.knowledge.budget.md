@@ -1,6 +1,6 @@
 # parrot.experts.knowledge.budget
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/experts/knowledge/budget.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/experts/knowledge/budget.py)
 
 Knowledge budget and revision helpers (FEAT-778 M4, §8 Q1).
 

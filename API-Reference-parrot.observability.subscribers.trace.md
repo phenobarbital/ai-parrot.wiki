@@ -1,6 +1,6 @@
 # parrot.observability.subscribers.trace
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/observability/subscribers/trace.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/observability/subscribers/trace.py)
 
 GenAIOpenTelemetrySubscriber — rich GenAI SemConv span subscriber.
 

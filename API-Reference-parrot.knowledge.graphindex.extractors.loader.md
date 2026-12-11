@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.extractors.loader
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/graphindex/extractors/loader.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/graphindex/extractors/loader.py)
 
 Loader-based extractor for GraphIndex.
 

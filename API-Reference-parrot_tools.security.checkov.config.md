@@ -1,6 +1,6 @@
 # parrot_tools.security.checkov.config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/security/checkov/config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/security/checkov/config.py)
 
 Checkov configuration model.
 

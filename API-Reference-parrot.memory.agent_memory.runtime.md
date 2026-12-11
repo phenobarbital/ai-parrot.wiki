@@ -1,6 +1,6 @@
 # parrot.memory.agent_memory.runtime
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/agent_memory/runtime.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/memory/agent_memory/runtime.py)
 
 Request-local persistent-memory scope.
 

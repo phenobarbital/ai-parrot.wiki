@@ -1,6 +1,6 @@
 # parrot.observability.subscribers.metrics
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/observability/subscribers/metrics.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/observability/subscribers/metrics.py)
 
 MetricsSubscriber — OTel counters and histograms for LLM calls.
 

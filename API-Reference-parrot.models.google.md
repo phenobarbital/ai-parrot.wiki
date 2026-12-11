@@ -1,6 +1,6 @@
 # parrot.models.google
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/models/google.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/models/google.py)
 
 Google Related Models to be used in GenAI.
 
@@ -64,9 +64,144 @@ Returns: `List[str]`
 Supported resolutions for Gemini Image Generation.
 NOTE: Not all models enforce this, purely advisory/typed.
 
+## Class `LyriaAudioFormat`
+
+Audio output format options for Lyria Interactions API (``AudioResponseFormat``).
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `mime_type` | `Optional[LyriaAudioMimeType]` |  | Desired output MIME type (e.g. 'audio/mp3', 'audio/wav', 'audio/ogg_opus'). |
+| `sample_rate` | `Optional[int]` |  | Output sample rate in Hz (e.g. 44100 or 48000). |
+| `bit_rate` | `Optional[int]` |  | Bit rate in bits per second (bps) for compressed formats (MP3, Opus). |
+| `delivery` | `Optional[Literal['inline', 'uri']]` |  | Delivery mode for the generated audio ('inline' base64 or downloadable 'uri'). |
+
+### Method `LyriaAudioFormat.to_response_format`
+
+Serialize into an Interactions API ``AudioResponseFormat`` dict.
+
+`to_response_format() -> Dict[str, Any]`
+
+Returns: `Dict[str, Any]`
+
+## Class `LyriaAudioMimeType`
+
+Audio output MIME types supported by Gemini Interactions ``AudioResponseFormat``.
+
+## Class `LyriaGenerationRequest`
+
+Structured request for Lyria 3.5 / Lyria 3 Pro / Lyria 3 Clip via Interactions API.
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `prompt` | `str` |  | Text description of the desired song or clip. |
+| `model` | `str` | `LyriaModel.LYRIA_3_5.value` | Lyria model ID ('lyria-3.5', 'lyria-3-pro-preview', or 'lyria-3-clip-preview'). |
+| `genre` | `Optional[MusicGenre \| str]` |  | Optional genre hint. |
+| `mood` | `Optional[MusicMood \| str]` |  | Optional mood hint. |
+| `bpm` | `Optional[int]` |  | Optional tempo conditioning in BPM. |
+| `lyrics` | `Optional[str]` |  | Optional custom lyrics or section markers (e.g. '[Verse] ... [Chorus] ...'). |
+| `instrumental` | `bool` |  | When True, instructs Lyria to generate instrumental audio with no vocals. |
+| `duration_hint` | `Optional[str]` |  | Optional duration or timeline hint (e.g. '2 minutes', '[0:00-0:30] Intro'). Not applicable to 'lyria-3-clip-preview' (fixed 30s). |
+| `timeline` | `Optional[List[str]]` |  | Optional timestamped song structure cues (e.g. ['[0:00 - 0:10] Intro: soft lo-fi beat', '[0:10 - 0:30] Verse 1: warm Rhodes']). |
+| `language` | `Optional[str]` |  | Optional vocal/lyric language (e.g. 'English', 'Spanish', 'Japanese'). |
+| `negative_prompt` | `Optional[str]` |  | Musical elements or instruments to avoid (appended as an exclusion directive). |
+| `reference_images` | `Optional[List[str]]` |  | Up to 10 reference image paths, URIs, or data URLs to guide mood and aesthetic. |
+| `response_modalities` | `Optional[List[Literal['audio', 'text']]]` |  | Requested output modalities (e.g. ['audio', 'text'] or ['audio']). |
+| `audio_format` | `Optional[LyriaAudioFormat]` |  | Optional audio container/codec/rate preferences. |
+| `temperature` | `Optional[float]` |  | Sampling temperature. |
+| `top_p` | `Optional[float]` |  | Nucleus sampling probability. |
+| `seed` | `Optional[int]` |  | Optional random seed. |
+| `system_instruction` | `Optional[str]` |  | Optional system instruction. |
+| `previous_interaction_id` | `Optional[str]` |  | Previous interaction ID (forward-compatible; note current Lyria 3.5 release is single-turn per Google's music generation documentation). |
+| `store` | `Optional[bool]` |  | Whether Gemini persists the interaction server-side. |
+| `background` | `bool` |  | Run generation asynchronously in the background and poll until completion. |
+| `service_tier` | `Optional[Literal['flex', 'standard', 'priority', 'deferred']]` |  | Optional Gemini service tier. |
+| `timeout` | `int` |  | Max request/polling timeout in seconds. |
+
+## Class `LyriaGenerationResult`
+
+Typed result metadata for a Lyria 3.5 / 3 Pro / 3 Clip generation.
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `interaction_id` | `Optional[str]` |  | Gemini interaction ID for follow-up refinement. |
+| `model` | `str` |  | Lyria model ID used for generation. |
+| `status` | `str` | `'completed'` | Final interaction status. |
+| `file_path` | `Optional[str]` |  | Local file path where generated audio was saved. |
+| `audio_uri` | `Optional[str]` |  | Remote audio URI when returned by the provider. |
+| `mime_type` | `str` | `'audio/mp3'` | MIME type of the generated audio. |
+| `sample_rate` | `Optional[int]` |  | Sample rate in Hz, if reported. |
+| `channels` | `Optional[int]` |  | Number of audio channels, if reported. |
+| `size_bytes` | `int` | `0` | Size of the audio payload in bytes. |
+| `lyrics` | `Optional[str]` |  | Generated lyrics and song structure text, if returned. |
+| `duration_seconds` | `Optional[float]` |  | Known or fixed track duration in seconds. |
+| `prompt_used` | `str` | `''` | Final composed prompt sent to the model. |
+
 ## Class `LyriaModel`
 
 Available Lyria models for music generation.
+
+- ``LYRIA_3_5``: GA full-length music generation via Gemini Interactions API (up to ~3 min, vocals + lyrics).
+- ``LYRIA_3_PRO``: Lyria 3 Pro preview for full-length structured songs via Interactions API.
+- ``LYRIA_3_CLIP``: Lyria 3 Clip preview for fast 30-second audio clips via Interactions API.
+- ``LYRIA_REALTIME``: Low-latency interactive music streaming over Gemini Live WebSocket API.
+- ``LYRIA_002``: Legacy Vertex AI batch prediction model (``:predict``).
+
+### Method `LyriaModel.interactions_models`
+
+Return model IDs served via the Gemini Interactions API.
+
+`interactions_models() -> tuple[str, ...]`
+
+Returns: `tuple[str, ...]`
+
+### Method `LyriaModel.is_interactions_model`
+
+Return True if ``model`` targets the Lyria 3 / 3.5 Interactions API.
+
+`is_interactions_model(model: str) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `model` | `str` |  |  |
+
+Returns: `bool`
+
+### Method `LyriaModel.is_realtime_model`
+
+Return True if ``model`` targets the Lyria RealTime Live Music API.
+
+`is_realtime_model(model: str) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `model` | `str` |  |  |
+
+Returns: `bool`
+
+## Class `LyriaMusicMode`
+
+Generation modes supported by Lyria RealTime (matches ``google.genai.types.MusicGenerationMode``).
+
+## Class `LyriaScale`
+
+Musical scales supported by Lyria RealTime (matches ``google.genai.types.Scale``).
+
+## Class `LyriaWeightedPrompt`
+
+Weighted prompt entry for Lyria RealTime steering.
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `text` | `str` |  | Textual musical prompt or cue. |
+| `weight` | `float` |  | Non-zero prompt influence weight (typically 0.1–2.0). |
 
 ## Class `MusicBatchRequest`
 
@@ -94,20 +229,40 @@ Fields:
 
 ## Class `MusicGenerationRequest`
 
-Request payload for Lyria music generation.
+Request payload for Lyria music generation (Interactions API & Live RealTime).
 
 Fields:
 
 | Field | Type | Default | Description |
 | --- | --- | --- | --- |
 | `prompt` | `str` |  | Text description of the desired music. |
+| `model` | `Optional[str]` |  | Lyria model ID: 'lyria-3.5' (default), 'lyria-3-pro-preview', 'lyria-3-clip-preview' (30s clip), or 'lyria-realtime-exp' (Live streaming). |
 | `genre` | `Optional[MusicGenre]` |  | Music genre. |
 | `mood` | `Optional[MusicMood]` |  | Music mood. |
 | `bpm` | `int` |  | Beats per minute (60-200). |
 | `temperature` | `float` |  | Creativity (0.0-3.0). |
-| `density` | `float` |  | Note density (0.0-1.0). |
-| `brightness` | `float` |  | Tonal brightness (0.0-1.0). |
+| `density` | `float` |  | Note density (0.0-1.0, RealTime). |
+| `brightness` | `float` |  | Tonal brightness (0.0-1.0, RealTime). |
 | `timeout` | `int` |  | Max generation duration in seconds. |
+| `guidance` | `Optional[float]` |  | Prompt adherence (0.0-6.0, RealTime). |
+| `top_k` | `Optional[int]` |  | Top-K sampling (1-1000, RealTime). |
+| `seed` | `Optional[int]` |  | Random seed for reproducibility. |
+| `scale` | `Optional[LyriaScale]` |  | Musical key/scale (RealTime). |
+| `mute_bass` | `Optional[bool]` |  | Mute bass stem (RealTime). |
+| `mute_drums` | `Optional[bool]` |  | Mute drums stem (RealTime). |
+| `only_bass_and_drums` | `Optional[bool]` |  | Isolate bass and drums only (RealTime). |
+| `music_generation_mode` | `Optional[LyriaMusicMode]` |  | RealTime generation mode ('QUALITY', 'DIVERSITY', 'VOCALIZATION'). |
+| `weighted_prompts` | `Optional[List[LyriaWeightedPrompt]]` |  | Optional additional weighted prompts for RealTime steering. |
+| `lyrics` | `Optional[str]` |  | Custom lyrics or song structure tags (Lyria 3/3.5). |
+| `instrumental` | `bool` |  | Generate instrumental-only track with no vocals (Lyria 3/3.5). |
+| `duration_hint` | `Optional[str]` |  | Duration or timeline hint (Lyria 3.5/3 Pro). |
+| `timeline` | `Optional[List[str]]` |  | Timestamped structure cues (Lyria 3.5/3 Pro). |
+| `language` | `Optional[str]` |  | Vocal/lyric language (Lyria 3/3.5). |
+| `negative_prompt` | `Optional[str]` |  | Elements to exclude from generation. |
+| `reference_images` | `Optional[List[str]]` |  | Up to 10 reference image paths/URIs/data URLs (Lyria 3/3.5). |
+| `audio_format` | `Optional[LyriaAudioFormat]` |  | Desired output audio format for Lyria 3/3.5 Interactions API. |
+| `previous_interaction_id` | `Optional[str]` |  | Previous interaction ID for multi-turn music refinement (Lyria 3/3.5). |
+| `system_instruction` | `Optional[str]` |  | Optional system instruction (Lyria 3/3.5). |
 
 ## Class `MusicGenre`
 

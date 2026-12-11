@@ -1,6 +1,6 @@
 # parrot.utils.tenancy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/utils/tenancy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/utils/tenancy.py)
 
 Neutral per-request tenant resolution shared by skills and glossary (FEAT-917).
 

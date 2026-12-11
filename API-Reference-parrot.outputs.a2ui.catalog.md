@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/__init__.py)
 
 A2UI component catalog — public decorator, lookup, and envelope validation.
 
@@ -76,7 +76,8 @@ Unlike a component's per-name ``instructions`` (folded into
 catalog HEADER is guidance that applies to the whole catalog regardless
 of which (or how many) of its components are registered — e.g. the
 viz-core catalog's nine guideline rules (FEAT-529 Module 0). The Parrot
-and Basic catalogs have no header today.
+catalog's header is its agent guide (FEAT-950), rebuilt on every call so a
+flipped phase gate shows up at once; the Basic catalog has none.
 
 `catalog_header_instructions(catalog_id: str) -> str | None`
 
@@ -134,6 +135,18 @@ Raises:
 
 - `KeyError` — If ``name`` is not registered.
 
+## Function `instructions_text`
+
+A component's instructions with the Parrot phase-gated prose resolved against the current gate.
+
+`instructions_text(definition: ComponentDefinition) -> str`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `definition` | `ComponentDefinition` |  |  |
+
+Returns: `str`
+
 ## Function `list_components`
 
 Return the definitions of registered components (name-sorted).
@@ -153,6 +166,19 @@ Return all registered function definitions (name-sorted).
 `list_functions() -> list[FunctionDefinition]`
 
 Returns: `list[FunctionDefinition]`
+
+## Function `log_catalog_summary`
+
+Log ONE debug line with what ``catalog_id`` has registered so far.
+
+Called once by each catalog package (``basic``, ``parrot``, ``viz_core``) at the end of its
+import-time registration, instead of one line per component and per function.
+
+`log_catalog_summary(catalog_id: str) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `catalog_id` | `str` |  | The catalog to summarise. |
 
 ## Function `register_component`
 
@@ -260,14 +286,35 @@ Checks:
   adapter, are exempt and may inline rows directly).
 * Surface-level linked data-source descriptors are TOOL-origin only and
   structurally consistent with bindings, conditions, and transform refs.
+* FEAT-950 conformance (:mod:`parrot.outputs.a2ui.catalog._conformance`):
+  reactions, events, targets, ``KPICard.aggregate`` and overlay chains are
+  **hard** (always raised); cosmetic props are **soft** (logged in
+  ``props_mode="report"``, raised in ``"raise"``).
 
-`validate_envelope(envelope: CreateSurface | UpdateComponents, *, origin: ProducerOrigin = ProducerOrigin.TOOL, surface_catalog_id: str | None = None) -> None`
+**Partial updates (D24).** For an :class:`UpdateComponents` with a trusted
+``existing_components`` snapshot (id -> component), the patch is merged over
+it without mutating either input and the structural gates (root, references,
+parents/children, targets, overlays) run on the merged state; the origin
+gates (action, tool-only, inline data, ``Text`` extensions, ``event``
+actions) apply to the incoming components only, so unchanged TOOL-authored
+state is never retroactively rejected. Without a snapshot the root and
+references outside the patch are not provable: they are not raised, a
+``VALIDATION_CONTEXT_INCOMPLETE`` diagnostic is logged, and locally provable
+errors still raise. Creates keep today's strict checks.
+
+Raises (in addition to below):
+    ValueError: If ``existing_components`` is given for a ``CreateSurface``.
+
+`validate_envelope(envelope: CreateSurface | UpdateComponents, *, origin: ProducerOrigin = ProducerOrigin.TOOL, surface_catalog_id: str | None = None, props_mode: Literal['report', 'raise'] = 'report', allow_interactions: bool = True, existing_components: Mapping[str, Component] | None = None) -> None`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `envelope` | `CreateSurface \| UpdateComponents` |  | The :class:`CreateSurface`/:class:`UpdateComponents` envelope. |
 | `origin` | `ProducerOrigin` | `ProducerOrigin.TOOL` | Producer origin. The action gate applies ONLY to :attr:`ProducerOrigin.LLM` envelopes. |
 | `surface_catalog_id` | `str \| None` | `None` | The owning surface's default ``catalogId``. If omitted, falls back to ``envelope.catalog_id`` when present (``CreateSurface`` carries it; ``UpdateComponents`` does not, so callers updating an existing surface should pass it explicitly). |
+| `props_mode` | `Literal['report', 'raise']` | `'report'` | ``"report"`` (default) logs cosmetic findings; ``"raise"`` raises them. Chosen by call site, never inferred from ``origin``. |
+| `allow_interactions` | `bool` | `True` | ``False`` (inline surfaces) rejects ``interactions`` on incoming components (``INTERACTION_NOT_ALLOWED_INLINE``). |
+| `existing_components` | `Mapping[str, Component] \| None` | `None` | Update-only: the surface's complete id -> component snapshot (D24). |
 
 Raises:
 

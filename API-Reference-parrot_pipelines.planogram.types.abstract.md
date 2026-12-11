@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.types.abstract
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/types/abstract.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/types/abstract.py)
 
 Abstract base class for planogram type composables.
 

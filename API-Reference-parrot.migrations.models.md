@@ -1,6 +1,6 @@
 # parrot.migrations.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/migrations/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/migrations/models.py)
 
 Immutable migration metadata and safe reports.
 

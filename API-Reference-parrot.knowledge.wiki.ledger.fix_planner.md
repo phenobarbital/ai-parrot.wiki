@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.ledger.fix_planner
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/fix_planner.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/fix_planner.py)
 
 Pure fix planner for the SDD work ledger (FEAT-572 Module 1).
 
@@ -16,6 +16,8 @@ Type: `Final[frozenset[str]]`
 ## Attribute `CODE_PATH_EXCLUDE_PREFIXES`
 
 Type: `Final[tuple[str, ...]]`
+
+## Attribute `Execution`
 
 ## Attribute `FAST_LANE_KINDS`
 
@@ -43,6 +45,8 @@ Fields:
 | `max_severity` | `IssueSeverity` |  |  |
 | `lane` | `Lane` | `'sdd'` |  |
 | `lane_reason` | `str` | `''` |  |
+| `execution` | `Execution` | `'delegated'` |  |
+| `execution_reason` | `str` | `''` |  |
 | `suggested_slug` | `str` | `''` |  |
 | `parents` | `list[ParentFeature]` |  |  |
 
@@ -75,6 +79,10 @@ Fields:
 | `total_open` | `int` |  |  |
 | `groups` | `list[FixGroup]` |  |  |
 | `filters` | `dict[str, str \| None]` |  |  |
+
+## Attribute `INLINE_KINDS`
+
+Type: `Final[frozenset[str]]`
 
 ## Alias `IssueKind`
 
@@ -109,6 +117,22 @@ Fields:
 ## Alias `SEVERITY_ORDER`
 
 Re-exported from [`parrot.knowledge.wiki.ledger.events.SEVERITY_ORDER`](API-Reference-parrot.knowledge.wiki.ledger.events).
+
+## Function `decide_execution`
+
+Return how the group's fix is built, plus a one-line reason (FEAT-965).
+
+"inline" only when ``group.lane == "fast"`` AND every issue kind is in ``INLINE_KINDS``;
+"delegated" otherwise (any SDD-lane group, any Fast-lane group holding a non-lint issue).
+Pure; reads ``group.lane``, so it runs after ``decide_lane``.
+
+`decide_execution(group: FixGroup) -> tuple[Execution, str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `group` | `FixGroup` |  |  |
+
+Returns: `tuple[Execution, str]`
 
 ## Function `decide_lane`
 

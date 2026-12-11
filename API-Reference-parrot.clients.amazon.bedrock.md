@@ -1,6 +1,6 @@
 # parrot.clients.amazon.bedrock
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/bedrock.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/bedrock.py)
 
 Native AWS Bedrock Converse API client for AI-Parrot (FEAT-302, FEAT-315).
 
@@ -32,6 +32,10 @@ instead of delegating to a second internal client object, and fixed the
 
 See ``sdd/specs/bedrock-client-llm.spec.md`` and
 ``sdd/specs/novaclient-amazon-aws.spec.md`` for the full design.
+
+## Attribute `ADAPTIVE_THINKING_MODEL_FAMILIES`
+
+Type: `tuple[str, ...]`
 
 ## Alias `AIMessage`
 
@@ -100,6 +104,12 @@ delegation object, no reimplementation (spec ``novaclient-amazon-aws``
 | `aws_session_token` | `Optional[str]` | `None` | Optional STS session token. Same resolution order. |
 | `aws_bearer_token` | `Optional[str]` | `None` | Bedrock API key (bearer token, ``"ABSK..."`` prefix) — an alternative to the access/secret keypair. Resolution: kwarg → the ``aws_id`` profile's ``aws_bearer_token`` → ``AWS_NOVA_API_KEY`` (conf). Only consulted when no static access key resolves above (a caller providing both is assumed to want the access/secret keypair). When resolved, :meth:`get_client` exports it as ``AWS_BEARER_TOKEN_BEDROCK`` for botocore's own bearer-auth support (``botocore>=1.36``) to pick up — leave every resolution step ``None`` to instead rely on ``AWS_BEARER_TOKEN_BEDROCK`` already set in the process environment (the SDK's own default). |
 | `**kwargs` |  | `{}` | Forwarded to :class:`~parrot.clients.base.AbstractClient`. |
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `supports_enforced_request_tools` | `bool` |  |
 
 ### Method `BedrockConverseBase.get_client`
 
@@ -214,13 +224,16 @@ Returns: `AsyncIterator[Union[str, AIMessage]]`
 
 Resume a suspended Bedrock tool-use execution.
 
-`resume(session_id: str, user_input: str, state: Dict[str, Any]) -> AIMessage`
+``tools`` re-supplies the per-call tools of the suspended ``ask()``; they are not kept across the pause.
+
+`resume(session_id: str, user_input: str, state: Dict[str, Any], tools: list | None = None) -> AIMessage`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `session_id` | `str` |  | The session ID. |
 | `user_input` | `str` |  | The user's input, injected as the ``toolResult`` content for the pending ``toolUseId``. |
 | `state` | `Dict[str, Any]` |  | The suspended state — ``messages`` (Bedrock-shaped, as captured by :meth:`ask`'s ``HumanInteractionInterrupt`` path), ``tool_call_id``, and optional ``agent_name`` (model override). |
+| `tools` | `list \| None` | `None` |  |
 
 Returns: `AIMessage` — class:`AIMessage` produced once the resumed tool-use loop reaches a non-``tool_use`` stop reason.
 
@@ -272,6 +285,7 @@ Attributes:
 | `client_name` | `str` |  |
 | `provider_keys` | `tuple[str, ...]` |  |
 | `models` | `type[Enum]` |  |
+| `deprecated_models` | `dict` |  |
 
 ## Alias `BudgetAccountingError`
 
@@ -304,6 +318,10 @@ Re-exported from [`parrot.models.responses.InvokeResult`](API-Reference-parrot.m
 ## Attribute `NO_SAMPLING_MODEL_FAMILIES`
 
 Type: `tuple[str, ...]`
+
+## Alias `RETIRED_MODELS`
+
+Re-exported from [`parrot.clients.amazon.models.RETIRED_MODELS`](API-Reference-parrot.clients.amazon.models).
 
 ## Alias `StructuredOutputConfig`
 
@@ -344,6 +362,10 @@ Return True when *model_id* rejects sampling parameters.
 | `model_id` | `str` |  | A Bedrock model ID, already translated (it may carry a region prefix, a version suffix, or be a full ARN). |
 
 Returns: `bool` — ``True`` when ``temperature``/``topP``/``topK`` must be omitted from the request for this model.
+
+## Alias `request_scoped_tools`
+
+Re-exported from [`parrot.clients.base.request_scoped_tools`](API-Reference-parrot.clients.base).
 
 ## Alias `translate_bedrock_model`
 

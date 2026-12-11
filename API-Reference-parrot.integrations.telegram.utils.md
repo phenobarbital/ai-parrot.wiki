@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.utils
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/utils.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/utils.py)
 
 Utility functions for Telegram bot message processing.
 

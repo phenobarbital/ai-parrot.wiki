@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.sinks.postgres_table
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/sinks/postgres_table.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/sinks/postgres_table.py)
 
 `PostgresTableSink` — an arbitrary Postgres table owned by a single form.
 

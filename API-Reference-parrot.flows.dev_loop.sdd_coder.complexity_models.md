@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.complexity_models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/complexity_models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/complexity_models.py)
 
 Pydantic complexity models for deterministic SDD task routing (spec §2-§4).
 
@@ -8,7 +8,7 @@ No logic, no I/O. All structured values use Pydantic models, extra fields forbid
 
 ## Attribute `COMPLEXITY_ERROR_CODES`
 
-The four complexity-specific error codes (spec §2). Mirrored into
+The five complexity-specific error codes (spec §2). Mirrored into
 `sdd_coder.models.ERROR_CODES` (the closed set for `CoderError.code`); kept
 local here, rather than imported back from `models.py`, because `models.py`
 imports from this module and a reverse import would create a cycle.

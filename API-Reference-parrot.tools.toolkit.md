@@ -1,6 +1,6 @@
 # parrot.tools.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/toolkit.py)
 
 AbstractToolkit for creating collections of tools from class methods.
 

@@ -1,6 +1,6 @@
 # parrot.bots.flows.agents.a2a_orchestrator
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/flows/agents/a2a_orchestrator.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/flows/agents/a2a_orchestrator.py)
 
 A2A-Enhanced Orchestrator Agent.
 
@@ -35,7 +35,7 @@ Example::
 
     orchestrator = A2AOrchestratorAgent(
         name="HybridOrchestrator",
-        llm="google:gemini-3.1-flash-lite-preview"
+        llm="google:gemini-3.5-flash-lite"
     )
     await orchestrator.configure()
 

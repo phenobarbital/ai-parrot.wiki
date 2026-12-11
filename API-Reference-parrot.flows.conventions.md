@@ -1,6 +1,6 @@
 # parrot.flows.conventions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/conventions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/conventions.py)
 
 Project conventions injected into every external ``sdd-coder`` seat (FEAT-553).
 

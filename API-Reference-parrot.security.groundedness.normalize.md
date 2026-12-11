@@ -1,6 +1,6 @@
 # parrot.security.groundedness.normalize
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/security/groundedness/normalize.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/security/groundedness/normalize.py)
 
 Normalization helpers for groundedness atom extraction (FEAT-398).
 

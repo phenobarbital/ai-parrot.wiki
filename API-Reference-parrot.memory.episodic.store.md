@@ -1,6 +1,6 @@
 # parrot.memory.episodic.store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/episodic/store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/memory/episodic/store.py)
 
 EpisodicMemoryStore — main orchestrator for episodic memory.
 

@@ -1,6 +1,6 @@
 # parrot.clients.nvidia.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-client-nvidia/src/parrot/clients/nvidia/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-nvidia/src/parrot/clients/nvidia/client.py)
 
 Nvidia NIM client for AI-Parrot.
 

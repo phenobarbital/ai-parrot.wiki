@@ -1,6 +1,6 @@
 # navrules.ruleset
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/navrules/src/navrules/ruleset.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/navrules/src/navrules/ruleset.py)
 
 RuleSet: policy-driven evaluation over an ordered collection of rules.
 

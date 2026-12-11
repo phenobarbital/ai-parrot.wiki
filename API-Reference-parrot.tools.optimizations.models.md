@@ -1,6 +1,6 @@
 # parrot.tools.optimizations.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/optimizations/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/optimizations/models.py)
 
 Pydantic contracts for the tool-optimizations toolkits (FEAT-543).
 

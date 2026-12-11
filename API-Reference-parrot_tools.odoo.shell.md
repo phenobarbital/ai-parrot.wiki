@@ -1,6 +1,6 @@
 # parrot_tools.odoo.shell
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/odoo/shell.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/odoo/shell.py)
 
 Shell execution helpers for OdooToolkit odoo-bin / odoo-cli tools.
 

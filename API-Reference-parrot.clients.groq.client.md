@@ -1,6 +1,6 @@
 # parrot.clients.groq.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-client-groq/src/parrot/clients/groq/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-groq/src/parrot/clients/groq/client.py)
 
 ## Alias `AIMessage`
 
@@ -142,13 +142,16 @@ Raises:
 
 Resume a suspended model execution after HandoffTool pause.
 
-`resume(session_id: str, user_input: str, state: dict) -> AIMessage`
+``tools`` re-supplies the per-call tools of the suspended ``ask()``; they are not kept across the pause.
+
+`resume(session_id: str, user_input: str, state: dict, tools: list | None = None) -> AIMessage`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `session_id` | `str` |  | The session ID. |
 | `user_input` | `str` |  | The user's input to inject as tool result. |
 | `state` | `dict` |  | The suspended state containing messages and tool_call_id. |
+| `tools` | `list \| None` | `None` |  |
 
 Returns: `AIMessage` — The response from the LLM.
 
@@ -175,12 +178,12 @@ Returns: `AIMessage` — The summarized text.
 
 Analyze the sentiment of a given text.
 
-`analyze_sentiment(text: str, model: Union[GroqModel, str] = GroqModel.KIMI_K2_INSTRUCT, temperature: Optional[float] = 0.1, max_tokens: Optional[int] = None, top_p: float = 0.9, user_id: Optional[str] = None, session_id: Optional[str] = None, use_structured: bool = False) -> AIMessage`
+`analyze_sentiment(text: str, model: Union[GroqModel, str] = GroqModel.OPENAI_GPT_OSS_120B, temperature: Optional[float] = 0.1, max_tokens: Optional[int] = None, top_p: float = 0.9, user_id: Optional[str] = None, session_id: Optional[str] = None, use_structured: bool = False) -> AIMessage`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `text` | `str` |  | The text content to analyze. |
-| `model` | `Union[GroqModel, str]` | `GroqModel.KIMI_K2_INSTRUCT` | The model to use. |
+| `model` | `Union[GroqModel, str]` | `GroqModel.OPENAI_GPT_OSS_120B` | The model to use. |
 | `temperature` | `Optional[float]` | `0.1` | Sampling temperature for response generation. |
 | `max_tokens` | `Optional[int]` | `None` |  |
 | `top_p` | `float` | `0.9` |  |
@@ -194,14 +197,14 @@ Returns: `AIMessage`
 
 Analyze a product review and extract structured information.
 
-`analyze_product_review(review_text: str, product_id: str, product_name: str, model: Union[GroqModel, str] = GroqModel.KIMI_K2_INSTRUCT, temperature: Optional[float] = 0.1, max_tokens: Optional[int] = None, top_p: float = 0.9, user_id: Optional[str] = None, session_id: Optional[str] = None) -> AIMessage`
+`analyze_product_review(review_text: str, product_id: str, product_name: str, model: Union[GroqModel, str] = GroqModel.OPENAI_GPT_OSS_120B, temperature: Optional[float] = 0.1, max_tokens: Optional[int] = None, top_p: float = 0.9, user_id: Optional[str] = None, session_id: Optional[str] = None) -> AIMessage`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `review_text` | `str` |  | The product review text to analyze. |
 | `product_id` | `str` |  | Unique identifier for the product. |
 | `product_name` | `str` |  | Name of the product being reviewed. |
-| `model` | `Union[GroqModel, str]` | `GroqModel.KIMI_K2_INSTRUCT` | The model to use. |
+| `model` | `Union[GroqModel, str]` | `GroqModel.OPENAI_GPT_OSS_120B` | The model to use. |
 | `temperature` | `Optional[float]` | `0.1` | Sampling temperature for response generation. |
 | `max_tokens` | `Optional[int]` | `None` | Maximum tokens in response. ``None`` (the default) resolves via ``_resolve_max_tokens()`` — the per-instance ``max_tokens``, then ``_default_max_tokens`` (4095 for Groq). |
 | `top_p` | `float` | `0.9` | Top-p sampling parameter. |
@@ -294,3 +297,7 @@ Re-exported from [`parrot.observability.context.current_session_id`](API-Referen
 ## Alias `current_user_id`
 
 Re-exported from [`parrot.observability.context.current_user_id`](API-Reference-parrot.observability.context).
+
+## Alias `request_scoped_tools`
+
+Re-exported from [`parrot.clients.base.request_scoped_tools`](API-Reference-parrot.clients.base).

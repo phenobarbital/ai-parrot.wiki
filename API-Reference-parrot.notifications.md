@@ -1,6 +1,6 @@
 # parrot.notifications
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/notifications/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/notifications/__init__.py)
 
 Notification Mixin for AI-Parrot Agents.
 

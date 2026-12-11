@@ -1,6 +1,6 @@
 # parrot_tools.querysource.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/querysource/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/querysource/toolkit.py)
 
 QuerysourceToolkit — tenant-scoped QuerySource tools for agents (spec FEAT-558 §3 M5/M6).
 
@@ -75,6 +75,8 @@ Explain, list, describe and execute QuerySource query-slugs and MultiQuery pipel
 | `forced_conditions` | `dict[str, Any] \| None` | `None` |  |
 | `dsn` | `str \| None` | `None` |  |
 | `multiquery_timeout` | `float` | `600.0` |  |
+| `data_catalog` | `Any` | `None` | A catalog instance, declarative grant, ``TRUSTED_INTERNAL``, or ``None``. |
+| `allow_uncataloged` | `bool` | `False` | Temporarily admit uncatalogued slugs within ``programs``. |
 | `**kwargs` | `Any` | `{}` |  |
 
 Attributes:
@@ -85,6 +87,7 @@ Attributes:
 | `exclude_tools` | `tuple[str, ...]` |  |
 | `confirming_tools` | `frozenset[str]` |  |
 | `auto_open` | `bool` |  |
+| `data_catalog` | `Any` |  |
 | `restricted` | `bool` |  |
 
 ### Method `QuerysourceToolkit.config_options`

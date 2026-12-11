@@ -1,6 +1,6 @@
 # parrot.tools.databasequery.sources.mongodb
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/databasequery/sources/mongodb.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/databasequery/sources/mongodb.py)
 
 MongoDB database source for DatabaseToolkit.
 

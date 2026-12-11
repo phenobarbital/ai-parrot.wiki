@@ -1,6 +1,6 @@
 # parrot.mcp.cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/mcp/cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/mcp/cli.py)
 
 ## Alias `MCPServer`
 

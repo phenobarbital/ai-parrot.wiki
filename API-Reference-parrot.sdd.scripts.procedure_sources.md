@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.procedure_sources
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/sdd/scripts/procedure_sources.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/sdd/scripts/procedure_sources.py)
 
 Stdlib-only source discovery shared by procedure builds and hooks.
 

@@ -1,6 +1,6 @@
 # parrot.bots.database.toolkits.postgres
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/database/toolkits/postgres.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/database/toolkits/postgres.py)
 
 PostgresToolkit — PostgreSQL-specific overrides of ``SQLToolkit``.
 
@@ -14,6 +14,10 @@ Write tools are hidden from the LLM when ``read_only=True`` (the default)
 by extending ``exclude_tools`` before ``AbstractToolkit._generate_tools()``
 runs.
 
+## Alias `CatalogAccessDenied`
+
+Re-exported from [`parrot.datacatalog.models.CatalogAccessDenied`](API-Reference-parrot.datacatalog.models).
+
 ## Class `PostgresToolkit`
 
 PostgreSQL-specific toolkit with first-class CRUD tools.
@@ -23,9 +27,10 @@ EXPLAIN output.  When ``read_only=False``, five LLM-callable tools are
 exposed: ``db_insert_row``, ``db_upsert_row``, ``db_update_row``,
 ``db_delete_row``, and ``db_select_rows``.
 
-All write tools enforce a table whitelist (``self.tables``), validate
-input via a per-table dynamic Pydantic model, and cache parameterized
-SQL templates per instance.
+All CRUD tools authorize target tables against the caller's data catalog
+view intersected with the ``self.tables`` whitelist, enforce global
+template tenant constraints, validate input via a per-table dynamic
+Pydantic model, and cache parameterized SQL templates per instance.
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -42,8 +47,10 @@ SQL templates per instance.
 
 Insert a single row into *table*.
 
-Validates *data* against the table's dynamic Pydantic model
-(``extra="forbid"`` — unknown fields raise ``ValidationError``),
+Authorizes *table* against the caller's data catalog view and
+``self.tables`` whitelist, enforces effective-tenant binding on global
+template tables, validates *data* against the table's dynamic Pydantic
+model (``extra="forbid"`` — unknown fields raise ``ValidationError``),
 builds and caches the INSERT SQL, then executes via asyncdb.
 
 `insert_row(table: str, data: Dict[str, Any], returning: Optional[List[str]] = None, conn: Optional[Any] = None) -> Dict[str, Any]`
@@ -59,6 +66,9 @@ Returns: `Dict[str, Any]` — The RETURNING row as a dict, or ``{"status": "ok"}
 
 Raises:
 
+- `CatalogAccessDenied` — Table is outside the caller's catalog view,
+no catalog is configured, or supplied tenant data conflicts
+with the effective tenant.
 - `ValueError` — Table not in whitelist.
 - `pydantic.ValidationError` — Unknown or invalid field in *data*.
 
@@ -66,6 +76,9 @@ Raises:
 
 Upsert a single row into *table* using ``ON CONFLICT``.
 
+Authorizes *table* against the caller's data catalog view and
+``self.tables`` whitelist, and enforces effective-tenant binding on
+global template tables (including on the idempotent fallback SELECT).
 Defaults ``conflict_cols`` to ``meta.primary_keys`` when ``None``.
 Defaults ``update_cols`` to all non-conflict data keys when ``None``.
 
@@ -88,6 +101,9 @@ Returns: `Dict[str, Any]` — The upserted / existing row as dict, or ``{"status
 
 Raises:
 
+- `CatalogAccessDenied` — Table is outside the caller's catalog view,
+no catalog is configured, or supplied tenant data conflicts
+with the effective tenant.
 - `ValueError` — Table not in whitelist or conflict_cols is empty.
 - `pydantic.ValidationError` — Invalid field in *data*.
 
@@ -95,7 +111,10 @@ Raises:
 
 Update columns in *table* matching *where*.
 
-Enforces ``require_pk_in_where=True`` via
+Authorizes *table* against the caller's data catalog view and
+``self.tables`` whitelist, enforces effective-tenant constraints on
+*data* and *where* for global template tables, and enforces
+``require_pk_in_where=True`` via
 :meth:`parrot.security.QueryValidator.validate_sql_ast`.
 
 `update_row(table: str, data: Dict[str, Any], where: Dict[str, Any], returning: Optional[List[str]] = None, conn: Optional[Any] = None) -> Dict[str, Any]`
@@ -112,6 +131,9 @@ Returns: `Dict[str, Any]` — Updated row dict, or ``{"status": "ok"}``.
 
 Raises:
 
+- `CatalogAccessDenied` — Table is outside the caller's catalog view,
+no catalog is configured, or supplied tenant values conflict
+with the effective tenant.
 - `ValueError` — Table not in whitelist or WHERE lacks a PK column.
 - `pydantic.ValidationError` — Invalid field in *data*.
 - `RuntimeError` — QueryValidator rejects the generated SQL.
@@ -120,7 +142,9 @@ Raises:
 
 Delete rows from *table* matching *where*.
 
-Enforces ``require_pk_in_where=True`` via
+Authorizes *table* against the caller's data catalog view and
+``self.tables`` whitelist, enforces effective-tenant predicates on
+global template tables, and enforces ``require_pk_in_where=True`` via
 :meth:`parrot.security.QueryValidator.validate_sql_ast`.
 
 `delete_row(table: str, where: Dict[str, Any], returning: Optional[List[str]] = None, conn: Optional[Any] = None) -> Dict[str, Any]`
@@ -136,12 +160,19 @@ Returns: `Dict[str, Any]` — Deleted row dict, or ``{"status": "ok"}``.
 
 Raises:
 
+- `CatalogAccessDenied` — Table is outside the caller's catalog view,
+no catalog is configured, or supplied tenant filter conflicts
+with the effective tenant.
 - `ValueError` — Table not in whitelist or WHERE lacks a PK column.
 - `RuntimeError` — QueryValidator rejects the generated SQL.
 
 ### Method `PostgresToolkit.select_rows`
 
 Select rows from *table*.
+
+Authorizes *table* against the caller's data catalog view and
+``self.tables`` whitelist, and constrains global template reads to
+the caller's effective tenant(s).
 
 `select_rows(table: str, where: Optional[Dict[str, Any]] = None, columns: Optional[List[str]] = None, order_by: Optional[List[str]] = None, limit: Optional[int] = None, conn: Optional[Any] = None, distinct: bool = False, column_casts: Optional[Dict[str, str]] = None) -> List[Dict[str, Any]]`
 
@@ -160,6 +191,9 @@ Returns: `List[Dict[str, Any]]` — List of row dicts.
 
 Raises:
 
+- `CatalogAccessDenied` — Table is outside the caller's catalog view,
+no catalog is configured, or supplied tenant filter conflicts
+with the caller's effective tenants.
 - `ValueError` — Table not in whitelist, unsupported cast type, or
 cast column not present in *columns*.
 
@@ -167,14 +201,21 @@ cast column not present in *columns*.
 
 Execute a parameterized SQL statement, optionally within a transaction.
 
+Authorizes *sql* via :meth:`_gate_sql` before driver execution: under a
+data catalog only read-only statements referencing catalogued tables
+for this connection pass; DML requires ``TRUSTED_INTERNAL`` or the
+explicit table-authorized CRUD methods. Preserves *params*, *conn*,
+*returning*, and *single_row*.
+
 Unlike :meth:`execute_query` (which wraps results in a
 ``QueryExecutionResponse`` and always acquires its own connection),
 this method accepts positional *params*, honours *conn* for transaction
 reuse, and returns raw row dicts.
 
 Use this as the escape hatch for SQL that cannot be expressed through
-the CRUD primitives — e.g. ``INSERT … ON CONFLICT … DO UPDATE``,
-``SELECT … = ANY($1::int[])``, or scalar sub-queries.
+the CRUD primitives — e.g. ``SELECT … = ANY($1::int[])``, scalar
+sub-queries, or (for ``TRUSTED_INTERNAL`` consumers) ``INSERT … ON
+CONFLICT … DO UPDATE``.
 
 Example::
 
@@ -187,7 +228,7 @@ Example::
             conn=tx,
         )
 
-    # DML without returning (INSERT … ON CONFLICT … DO UPDATE)
+    # DML without returning (TRUSTED_INTERNAL consumers)
     async with self.transaction() as tx:
         await self.execute_sql(
             "INSERT INTO auth.program_clients "
@@ -214,6 +255,11 @@ Example::
 Returns: `Any` — * ``List[Dict[str, Any]]`` — when *returning=True* and
 *single_row=False*. * ``Dict[str, Any]`` (possibly ``{}``) — when *returning=True*
 and *single_row=True*. * ``{"status": "ok"}`` — when *returning=False*.
+
+Raises:
+
+- `CatalogAccessDenied` — If no data catalog is configured or
+:meth:`_gate_sql` denies the statement.
 
 ### Method `PostgresToolkit.transaction`
 

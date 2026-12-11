@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.ensure_worktree
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/sdd/scripts/ensure_worktree.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/sdd/scripts/ensure_worktree.py)
 
 Idempotent feature/hotfix worktree provisioning for SDD commands (FEAT-552).
 
@@ -34,9 +34,14 @@ Steps, in order:
      an error, never a silent reuse.
   2. Sync (skipped when ``sync`` is False) — ``git fetch origin
      <base_branch>``. No local branch is checked out; no local commit moves.
-  3. Refuse when a branch named ``plan.name`` exists but is checked out
-     nowhere — the operator decides (reuse it, or pick another slug).
-  4. Create — ``git worktree add -b <name> <path> <base_ref>``.
+  3. A branch named ``plan.name`` that exists but is checked out nowhere:
+     with no commits beyond ``<base_ref>`` it is a leftover (an interrupted
+     or failed creation) and is deleted, so Step 4 recreates it; with
+     commits of its own it is refused, and the error says how to re-attach
+     or drop it — the operator decides.
+  4. Create — ``git worktree add -b <name> <path> <base_ref>``. When that
+     fails or is interrupted before git registers the worktree, the branch
+     git already created is deleted again (issue:253bdf0b3c45).
   5. Verify — every ``require_paths`` entry must exist inside the worktree.
      A miss means the base does not carry the task artifacts yet: the new
      worktree and branch are discarded, and when the paths are only on an

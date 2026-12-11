@@ -1,6 +1,6 @@
 # parrot.memory.episodic.backends.sqlite
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/episodic/backends/sqlite.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/memory/episodic/backends/sqlite.py)
 
 SQLite episode persistence under the accepted local-store contract.
 
@@ -366,8 +366,8 @@ Returns: `list[EpisodicMemory]` — The matching episodes, ordered like :meth:`g
 
 Return forgotten episodes whose derived brain page is not removed yet, oldest first.
 
-An episode qualifies when its metadata has ``forgotten`` true, a ``consolidated_into`` page and
-no ``forgotten_page_removed`` flag (FEAT-889 R7).
+An episode qualifies when its metadata has ``forgotten`` true, a finalized or pending publication,
+and no ``forgotten_page_removed`` flag. Pending IDs cover interrupted dream publication.
 
 `get_forgotten_derivations(namespace_filter: dict[str, Any], limit: int = 500) -> list[EpisodicMemory]`
 

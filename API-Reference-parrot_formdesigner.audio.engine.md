@@ -1,6 +1,6 @@
 # parrot_formdesigner.audio.engine
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/parrot-formdesigner/src/parrot_formdesigner/audio/engine.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/parrot-formdesigner/src/parrot_formdesigner/audio/engine.py)
 
 Pure audio form session engine (FEAT-649, spec §3 Module 10).
 
@@ -667,6 +667,10 @@ Re-exported from [`parrot_formdesigner.audio.narration.lexicon.normalize`](API-R
 ## Alias `normalize_spoken`
 
 Re-exported from [`parrot_formdesigner.audio.normalize.normalize_spoken`](API-Reference-parrot_formdesigner.audio.normalize).
+
+## Alias `reject_key`
+
+Re-exported from [`parrot_formdesigner.audio.narration.engine.reject_key`](API-Reference-parrot_formdesigner.audio.narration.engine).
 
 ## Alias `validate_typed`
 

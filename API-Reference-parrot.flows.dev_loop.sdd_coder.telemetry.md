@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.telemetry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/telemetry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/telemetry.py)
 
 Durable per-attempt token telemetry for sdd-coder (FEAT-554).
 
@@ -54,6 +54,9 @@ Fields:
 | `calibration_eligible` | `bool` | `False` |  |
 | `turn_series` | `List[Tuple[int, Optional[int], Optional[int]]]` |  |  |
 | `execution_id` | `str` |  | FEAT-559: the execution this attempt ran under. Empty for historical records. |
+| `total_cost_usd` | `Optional[float]` | `None` |  |
+| `cost_source` | `str` |  |  |
+| `cost_coverage` | `str` |  |  |
 
 ## Class `CoderTelemetrySink`
 
@@ -170,6 +173,21 @@ so it is untrusted input to a path join (design research S6).
 Returns: `str`
 
 ## Attribute `logger`
+
+## Function `measurement_projection`
+
+Map one attempt row onto the report vocabulary (FEAT-966 G4).
+
+Keys: wall_clock_s, input_tokens, output_tokens, cost_usd, cost_source, cost_coverage, backend,
+configured_model, resolved_model, turns, outcome. Absent values stay ``None``; nothing becomes ``0``.
+
+`measurement_projection(row: AttemptUsageRow) -> Dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `row` | `AttemptUsageRow` |  | The persisted attempt row. |
+
+Returns: `Dict[str, Any]` — A JSON-serialisable dict for the MCP and live reports.
 
 ## Function `resolve_durable_root`
 

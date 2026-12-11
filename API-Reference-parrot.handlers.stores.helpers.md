@@ -1,6 +1,6 @@
 # parrot.handlers.stores.helpers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/stores/helpers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/stores/helpers.py)
 
 Vector Store Helper — public metadata endpoints for vector store configuration.
 

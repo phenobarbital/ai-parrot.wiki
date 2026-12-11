@@ -1,6 +1,6 @@
 # parrot.bots.suggestions.protocol
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/suggestions/protocol.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/suggestions/protocol.py)
 
 Suggestion provider protocol (FEAT-752).
 

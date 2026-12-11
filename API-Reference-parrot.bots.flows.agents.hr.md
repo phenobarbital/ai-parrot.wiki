@@ -1,6 +1,6 @@
 # parrot.bots.flows.agents.hr
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/flows/agents/hr.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/flows/agents/hr.py)
 
 HR-specific orchestrator and crew factories.
 

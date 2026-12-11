@@ -1,6 +1,6 @@
 # parrot.tools.compression.protocol
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/compression/protocol.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/compression/protocol.py)
 
 Frozen contract for the tool-result compression pipeline.
 

@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.models.telemetry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/models/telemetry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/models/telemetry.py)
 
 Per-attempt telemetry transport for coding-agent dispatch loops (FEAT-554).
 
@@ -27,6 +27,17 @@ Fields:
 | `turn_series` | `List[TurnUsage]` |  |  |
 | `turns_with_unknown_usage` | `int` |  |  |
 | `budget_report` | `Optional[Dict[str, Any]]` | `None` | `BudgetReport.model_dump()` when an observational ledger was bound, else None. |
+| `total_cost_usd` | `Optional[float]` |  | Terminal cost of this attempt; ``None`` when unknown — never ``0.0`` for unknown (FEAT-966). |
+| `cost_source` | `CostSource` | `'unavailable'` |  |
+| `cost_coverage` | `CostCoverage` | `'unknown'` |  |
+
+## Attribute `CostCoverage`
+
+What an attempt's cost covers. ``total_reported`` only where the provider documents that scope (FEAT-966).
+
+## Attribute `CostSource`
+
+Where an attempt's cost came from. ``mixed`` only appears in seat aggregates (FEAT-966).
 
 ## Attribute `MAX_TURN_SERIES`
 

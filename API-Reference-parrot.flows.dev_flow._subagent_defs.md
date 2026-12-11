@@ -1,6 +1,6 @@
 # parrot.flows.dev_flow._subagent_defs
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_flow/_subagent_defs.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_flow/_subagent_defs.py)
 
 Loader for SDD subagent definitions used by the dev-flow dispatcher.
 

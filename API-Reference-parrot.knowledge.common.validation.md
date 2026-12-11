@@ -1,6 +1,6 @@
 # parrot.knowledge.common.validation
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/common/validation.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/common/validation.py)
 
 Verbatim-quote validation helpers shared by knowledge carding passes (FEAT-601 M1).
 

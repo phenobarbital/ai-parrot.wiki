@@ -1,6 +1,6 @@
 # parrot.human.manager
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/human/manager.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/human/manager.py)
 
 Central engine for human-in-the-loop interactions.
 
@@ -24,6 +24,14 @@ Re-exported from [`parrot.human.models.EscalationPolicy`](API-Reference-parrot.h
 
 Re-exported from [`parrot.human.events.HitlChainExhaustedEvent`](API-Reference-parrot.human.events).
 
+## Alias `HitlEventJournal`
+
+Re-exported from [`parrot.human.journal.HitlEventJournal`](API-Reference-parrot.human.journal).
+
+## Alias `HitlLifecycleEvent`
+
+Re-exported from [`parrot.human.events.HitlLifecycleEvent`](API-Reference-parrot.human.events).
+
 ## Alias `HitlTierActionExecutedEvent`
 
 Re-exported from [`parrot.human.events.HitlTierActionExecutedEvent`](API-Reference-parrot.human.events).
@@ -39,6 +47,14 @@ Re-exported from [`parrot.human.events.HitlTierAdvancedEvent`](API-Reference-par
 ## Alias `HitlTierEnteredEvent`
 
 Re-exported from [`parrot.human.events.HitlTierEnteredEvent`](API-Reference-parrot.human.events).
+
+## Alias `HitlTierEvent`
+
+Re-exported from [`parrot.human.events.HitlTierEvent`](API-Reference-parrot.human.events).
+
+## Alias `HitlTransitionConflict`
+
+Re-exported from [`parrot.human.journal.HitlTransitionConflict`](API-Reference-parrot.human.journal).
 
 ## Alias `HumanChannel`
 
@@ -66,6 +82,7 @@ Responsibilities:
 | `redis_url` | `Optional[str]` | `None` |  |
 | `reject_detector` | `Optional[RejectIntentDetector]` | `None` |  |
 | `on_event` | `Optional[Callable[[str, Any], Awaitable[None]]]` | `None` |  |
+| `event_journal` | `HitlEventJournal \| None` | `None` |  |
 
 Attributes:
 
@@ -75,13 +92,17 @@ Attributes:
 
 ### Method `HumanInteractionManager.register_policy`
 
-Register an escalation policy by its ``policy_id``.
+Register a policy and its runtime-only callbacks and notify action.
 
-`register_policy(policy: EscalationPolicy) -> None`
+Re-registering a policy replaces its existing tier callbacks, policy
+callback, and policy-specific notify action.
+
+`register_policy(policy: EscalationPolicy, *, notify: Optional[NotifyConfig] = None) -> None`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `policy` | `EscalationPolicy` |  |  |
+| `notify` | `Optional[NotifyConfig]` | `None` |  |
 
 ### Method `HumanInteractionManager.set_action`
 
@@ -93,6 +114,31 @@ Set (or replace) the handler for *action_type*.
 | --- | --- | --- | --- |
 | `action_type` | `EscalationActionType` |  |  |
 | `action` | `Any` |  |  |
+
+### Method `HumanInteractionManager.get_event_journal`
+
+Return the durable journal bound to this manager's Redis database.
+
+`get_event_journal() -> HitlEventJournal`
+
+Returns: `HitlEventJournal` — The configured journal, creating one lazily when necessary.
+
+Raises:
+
+- `ValueError` — If an injected journal uses a different Redis database.
+
+### Method `HumanInteractionManager.delivery_id_for`
+
+Return the delivery ID of the single attempt at the current tier.
+
+`delivery_id_for(interaction_id: str, recipient: str | None = None) -> str | None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `interaction_id` | `str` |  | Pending interaction. |
+| `recipient` | `str \| None` | `None` | Restrict the lookup to this dispatched recipient. |
+
+Returns: `str | None` — The delivery ID, or ``None`` when it is absent or ambiguous.
 
 ### Method `HumanInteractionManager.is_valid_respondent`
 
@@ -214,27 +260,30 @@ and delegates to ``_escalate_to_next_tier`` with the given *cause*.
 If the interaction is not found (expired or unknown id), the call
 is silently ignored.
 
-`advance_chain(interaction_id: str, cause: Literal['timeout', 'reject', 'business_hours_off', 'action_failed'] = 'timeout') -> None`
+`advance_chain(interaction_id: str, cause: Literal['timeout', 'reject', 'business_hours_off', 'action_failed'] = 'timeout', *, actor_id: str | None = None, response: HumanResponse | None = None) -> None`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `interaction_id` | `str` |  | UUID of the interaction to advance. |
 | `cause` | `Literal['timeout', 'reject', 'business_hours_off', 'action_failed']` | `'timeout'` | Reason for advancing — used for logging and future event emission.  One of ``"timeout"``, ``"reject"``, ``"business_hours_off"``, ``"action_failed"``. |
+| `actor_id` | `str \| None` | `None` | Authenticated human actor for a manual transition. |
+| `response` | `HumanResponse \| None` | `None` | Accepted response that requested manual escalation. It is ignored when the tier it was submitted on has since changed. |
+
+Raises:
+
+- `HitlTransitionConflict` — If the same tier keeps changing underneath.
 
 ### Method `HumanInteractionManager.receive_response`
 
-Process an incoming human response.
+Record an authenticated submission and return its prompt verdict.
 
-1. Validate against interaction schema
-2. Accumulate (load from Redis for crash safety)
-3. Evaluate consensus
-4. Resolve future or persist result for rehydration
-
-`receive_response(response: HumanResponse) -> None`
+`receive_response(response: HumanResponse) -> Optional[PromptState]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `response` | `HumanResponse` |  |  |
+
+Returns: `Optional[PromptState]` — None for ignored submissions; ESCALATED for accepted escalation signals; RECORDED for committed partial consensus; the terminal state for a winner.
 
 ### Method `HumanInteractionManager.cancel_pending`
 
@@ -288,9 +337,21 @@ Re-exported from [`parrot.human.models.InteractionResult`](API-Reference-parrot.
 
 Re-exported from [`parrot.human.models.InteractionStatus`](API-Reference-parrot.human.models).
 
+## Alias `InteractionType`
+
+Re-exported from [`parrot.human.models.InteractionType`](API-Reference-parrot.human.models).
+
 ## Alias `NotifyAction`
 
-Re-exported from `parrot.human.actions.notify.NotifyAction`.
+Re-exported from [`parrot.human.actions.notify.NotifyAction`](API-Reference-parrot.human.actions.notify).
+
+## Alias `NotifyConfig`
+
+Re-exported from [`parrot.human.actions.notify.NotifyConfig`](API-Reference-parrot.human.actions.notify).
+
+## Alias `PromptState`
+
+Re-exported from [`parrot.human.models.PromptState`](API-Reference-parrot.human.models).
 
 ## Alias `RejectIntentDetector`
 
@@ -302,8 +363,16 @@ Re-exported from [`parrot.human.models.Severity`](API-Reference-parrot.human.mod
 
 ## Alias `TicketAction`
 
-Re-exported from `parrot.human.actions.ticket.TicketAction`.
+Re-exported from [`parrot.human.actions.ticket.TicketAction`](API-Reference-parrot.human.actions.ticket).
+
+## Alias `TierCallback`
+
+Re-exported from [`parrot.human.events.TierCallback`](API-Reference-parrot.human.events).
 
 ## Alias `TimeoutAction`
 
 Re-exported from [`parrot.human.models.TimeoutAction`](API-Reference-parrot.human.models).
+
+## Alias `current_hitl_message`
+
+Re-exported from [`parrot.human.ingress.current_hitl_message`](API-Reference-parrot.human.ingress).

@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/dataset_manager/config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/dataset_manager/config.py)
 
 DatasetManager configuration (FEAT-593): persisted datasource descriptors.
 
@@ -16,9 +16,15 @@ Attributes:
 | `view` | `str \| None` |  |
 | `api_key` | `str \| None` |  |
 
+## Attribute `CONTEXT_NAME_PATTERN`
+
+## Alias `CatalogGrant`
+
+Re-exported from [`parrot.datacatalog.models.CatalogGrant`](API-Reference-parrot.datacatalog.models).
+
 ## Class `DatasetManagerConfig`
 
-Constructor flags + the agent-level datasource list (replayed in memory on build).
+Constructor flags, optional catalog grant, and datasource lists.
 
 Fields:
 
@@ -30,6 +36,8 @@ Fields:
 | `auto_detect_types` | `bool` | `True` |  |
 | `usage_rules` | `str \| None` | `None` |  |
 | `datasources` | `list[DatasourceSpec]` |  |  |
+| `contexts` | `dict[str, list[DatasourceSpec]]` |  |  |
+| `data_catalog` | `CatalogGrant \| None` | `None` |  |
 
 ## Attribute `DatasourceSpec`
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.claude_code.hook
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/claude_code/hook.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/claude_code/hook.py)
 
 PreToolUse hook runtime for the Claude Code wiki integration.
 

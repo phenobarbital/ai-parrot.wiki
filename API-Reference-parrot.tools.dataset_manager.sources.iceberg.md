@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.sources.iceberg
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/iceberg.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/iceberg.py)
 
 IcebergSource — DataSource subclass for Apache Iceberg tables.
 
@@ -41,6 +41,7 @@ Attributes:
 
 | Attribute | Type | Description |
 | --- | --- | --- |
+| `catalog_confined` | `bool` |  |
 | `cache_key` | `str` | Stable Redis cache key for this Iceberg source.  Format: ``iceberg:{table_id}`` |
 
 ### Method `IcebergSource.prefetch_schema`

@@ -1,6 +1,6 @@
 # parrot.handlers.bots
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/bots.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/bots.py)
 
 ## Alias `BIGQUERY_CREDENTIALS`
 
@@ -250,6 +250,10 @@ Re-exported from [`parrot.utils.naming.deduplicate_name`](API-Reference-parrot.u
 ## Alias `get_toolkit_resolver`
 
 Re-exported from [`parrot.tools.resolver.get_toolkit_resolver`](API-Reference-parrot.tools.resolver).
+
+## Alias `llm_override_allowed`
+
+Re-exported from [`parrot.handlers.client_input.llm_override_allowed`](API-Reference-parrot.handlers.client_input).
 
 ## Alias `slugify_name`
 

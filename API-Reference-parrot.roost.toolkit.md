@@ -1,6 +1,6 @@
 # parrot.roost.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/roost/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/roost/toolkit.py)
 
 LLM-facing Roost origin tools (FEAT-747 M11). The harness maps each tool to a Performative.
 

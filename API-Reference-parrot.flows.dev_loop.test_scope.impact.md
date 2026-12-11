@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.impact
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/impact.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/impact.py)
 
 Import-impact selector and core detector (FEAT-563, spec Module 2).
 
@@ -26,6 +26,7 @@ Reverse import index over one worktree.
 | `src_importers` | `dict[str, set[str]]` | `dict()` |  |
 | `module_dist` | `dict[str, str]` | `dict()` |  |
 | `skipped` | `list[str]` | `list()` |  |
+| `layout` | `PythonLayout` | `PythonLayout()` |  |
 
 Fields:
 
@@ -35,10 +36,11 @@ Fields:
 | `src_importers` | `dict[str, set[str]]` | `field(default_factory=dict)` |  |
 | `module_dist` | `dict[str, str]` | `field(default_factory=dict)` |  |
 | `skipped` | `list[str]` | `field(default_factory=list)` |  |
+| `layout` | `PythonLayout` | `field(default_factory=PythonLayout)` |  |
 
 ### Method `ImportIndex.build`
 
-Parse every test and source module under `worktree` once.
+Parse every test and source module under `worktree` once, for its detected layout.
 
 `build(worktree: Path) -> 'ImportIndex'`
 
@@ -60,6 +62,10 @@ Reuse a cache keyed by `git rev-parse HEAD^{tree}` in the per-worktree git dir.
 
 Returns: `'ImportIndex'`
 
+## Alias `PythonLayout`
+
+Re-exported from [`parrot.flows.dev_loop.test_scope.layout.PythonLayout`](API-Reference-parrot.flows.dev_loop.test_scope.layout).
+
 ## Alias `ScopePolicy`
 
 Re-exported from [`parrot.flows.dev_loop.test_scope.policy.ScopePolicy`](API-Reference-parrot.flows.dev_loop.test_scope.policy).
@@ -77,10 +83,6 @@ CoreHit per changed source file with fan-in ≥ threshold or listed in `policy.c
 | `policy` | `ScopePolicy` |  |  |
 
 Returns: `list[CoreHit]`
-
-## Alias `distribution_of`
-
-Re-exported from [`parrot.flows.dev_loop.test_scope.mirror.distribution_of`](API-Reference-parrot.flows.dev_loop.test_scope.mirror).
 
 ## Function `impacted_tests`
 
@@ -111,16 +113,21 @@ Returns: `tuple[str, ...]`
 
 ## Function `module_name_for`
 
-Map `packages/<dist>/src/<top>/a/b.py` to `<top>.a.b` (`__init__.py` → package).
+Map a source path to its dotted module (`__init__.py` → package).
+
+Without a layout only `packages/<dist>/src/<top>/a/b.py` → `<top>.a.b` is recognised (the
+workspace layout, unchanged for callers such as `regen_core_paths.py`); with a detected
+`PythonLayout` the src and flat layouts map too (FEAT-916).
 
 A `parrot/tools/<x>` source path yields its dotted name; callers that need the
 `parrot_tools.<x>` alias use `module_aliases`. Returns None for non-source paths.
 
-`module_name_for(path: str) -> str | None`
+`module_name_for(path: str, layout: PythonLayout | None = None) -> str | None`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `path` | `str` |  |  |
+| `layout` | `PythonLayout \| None` | `None` |  |
 
 Returns: `str | None`
 

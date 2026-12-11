@@ -1,6 +1,6 @@
 # parrot.tools.working_memory.tests.test_thread_offload
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/working_memory/tests/test_thread_offload.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/working_memory/tests/test_thread_offload.py)
 
 Tests for the CPU-bound thread-offload optimisation in WorkingMemoryToolkit.
 

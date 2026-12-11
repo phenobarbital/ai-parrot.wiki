@@ -1,6 +1,6 @@
 # parrot.roost
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/roost/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/roost/__init__.py)
 
 Roost — local inter-agent sub-protocol over the Squawk envelope (FEAT-747).
 

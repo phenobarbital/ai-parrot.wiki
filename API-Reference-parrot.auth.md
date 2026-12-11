@@ -1,6 +1,6 @@
 # parrot.auth
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/auth/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/auth/__init__.py)
 
 Authentication and authorization module for AI-Parrot.
 
@@ -28,12 +28,15 @@ pages listed below rather than here.
 - `DatasetPolicyGuard`
 - `DefaultPermissionResolver`
 - `DenyAllResolver`
+- `EmployeeHierarchyService`
 - `EmployeeProfile`
+- `EmployeeRecord`
 - `Grant`
 - `GrantConfig`
 - `GrantGuard`
 - `GrantStore`
 - `GuardDecision`
+- `HierarchySummary`
 - `InMemoryConfirmationWindowStore`
 - `InMemoryGrantStore`
 - `NeedsAuth`
@@ -48,16 +51,24 @@ pages listed below rather than here.
 - `RlsPredicate`
 - `RlsRegistry`
 - `RlsRule`
+- `SessionProfile`
+- `SessionProfileResolver`
 - `StaticCredentialResolver`
 - `StaticCredentials`
 - `UserContext`
 - `UserInfoService`
 - `UserSession`
+- `UserdataConfig`
+- `bind_tool_caller`
 - `build_eval_context`
 - `compute_args_hash`
+- `current_session_profile`
+- `render_userdata`
 - `resolve_principal`
+- `resolve_session_user_id`
 - `set_principal_resolver`
 - `setup_pbac`
+- `tool_caller`
 
 ## Submodules
 
@@ -74,6 +85,7 @@ pages listed below rather than here.
 - [`parrot.auth.eval_context`](API-Reference-parrot.auth.eval_context)
 - [`parrot.auth.exceptions`](API-Reference-parrot.auth.exceptions)
 - [`parrot.auth.grants`](API-Reference-parrot.auth.grants)
+- [`parrot.auth.hierarchy`](API-Reference-parrot.auth.hierarchy)
 - [`parrot.auth.identity`](API-Reference-parrot.auth.identity)
 - [`parrot.auth.jira_oauth`](API-Reference-parrot.auth.jira_oauth)
 - [`parrot.auth.manifest`](API-Reference-parrot.auth.manifest)
@@ -91,6 +103,8 @@ pages listed below rather than here.
 - [`parrot.auth.rls_registry`](API-Reference-parrot.auth.rls_registry)
 - [`parrot.auth.routes`](API-Reference-parrot.auth.routes)
 - [`parrot.auth.session_identity`](API-Reference-parrot.auth.session_identity)
+- [`parrot.auth.session_pdp`](API-Reference-parrot.auth.session_pdp)
+- [`parrot.auth.session_profile`](API-Reference-parrot.auth.session_profile)
 - [`parrot.auth.system_account`](API-Reference-parrot.auth.system_account)
 - [`parrot.auth.token_exchange`](API-Reference-parrot.auth.token_exchange)
 - [`parrot.auth.userinfo`](API-Reference-parrot.auth.userinfo)

@@ -1,6 +1,6 @@
 # parrot.tools.execution_plan.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/execution_plan/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/execution_plan/toolkit.py)
 
 ``ExecutionPlanToolkit`` — lets a plain ``BasicAgent`` trigger a deterministic
 tool-call DAG (``ExecutionPlan``) through a bounded tool call, with zero LLM

@@ -1,6 +1,6 @@
 # parrot.handlers.stream
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/stream.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/stream.py)
 
 ## Alias `AIMessage`
 
@@ -17,6 +17,10 @@ Re-exported from [`parrot.core.events.lifecycle.AfterToolCallEvent`](API-Referen
 ## Alias `BeforeToolCallEvent`
 
 Re-exported from [`parrot.core.events.lifecycle.BeforeToolCallEvent`](API-Reference-parrot.core.events.lifecycle).
+
+## Alias `OutputMode`
+
+Re-exported from [`parrot.outputs.OutputMode`](API-Reference-parrot.outputs).
 
 ## Class `StreamHandler`
 
@@ -133,6 +137,8 @@ clients that can't rely on a session cookie or an
 ``Authorization`` header on a WS upgrade) still works now that
 the route is no longer excluded — see that method's docstring.
 
+FEAT-953: installs the opt-in AgentTalk rate limiter before the routes.
+
 `configure_routes(app: web.Application)`
 
 | Parameter | Type | Default | Description |
@@ -143,16 +149,50 @@ the route is no longer excluded — see that method's docstring.
 
 Re-exported from [`parrot.core.events.lifecycle.ToolCallFailedEvent`](API-Reference-parrot.core.events.lifecycle).
 
+## Alias `build_eval_context`
+
+Re-exported from [`parrot.auth.eval_context.build_eval_context`](API-Reference-parrot.auth.eval_context).
+
+## Alias `enforce_agent_talk_rate_limit`
+
+Re-exported from [`parrot.handlers.agent_rate_limit.enforce_agent_talk_rate_limit`](API-Reference-parrot.handlers.agent_rate_limit).
+
 ## Alias `get_global_registry`
 
 Re-exported from [`parrot.core.events.lifecycle.get_global_registry`](API-Reference-parrot.core.events.lifecycle).
+
+## Alias `get_scope_resolver`
+
+Re-exported from [`parrot.handlers.scope.get_scope_resolver`](API-Reference-parrot.handlers.scope).
+
+## Alias `has_installed_resolver`
+
+Re-exported from [`parrot.handlers.scope.has_installed_resolver`](API-Reference-parrot.handlers.scope).
 
 ## Alias `in_turn_scope`
 
 Re-exported from [`parrot.core.events.lifecycle.turn_scope.in_turn_scope`](API-Reference-parrot.core.events.lifecycle.turn_scope).
 
-## Attribute `logger`
+## Alias `install_agent_talk_rate_limit`
+
+Re-exported from [`parrot.handlers.agent_rate_limit.install_agent_talk_rate_limit`](API-Reference-parrot.handlers.agent_rate_limit).
+
+## Alias `resolve_agent_talk_principal`
+
+Re-exported from [`parrot.handlers.agent_rate_limit.resolve_agent_talk_principal`](API-Reference-parrot.handlers.agent_rate_limit).
+
+## Alias `resolve_user_id`
+
+Re-exported from [`parrot.auth.session_identity.resolve_user_id`](API-Reference-parrot.auth.session_identity).
+
+## Alias `sanitize_search_params`
+
+Re-exported from [`parrot.handlers.client_input.sanitize_search_params`](API-Reference-parrot.handlers.client_input).
 
 ## Alias `turn_scope`
 
 Re-exported from [`parrot.core.events.lifecycle.turn_scope.turn_scope`](API-Reference-parrot.core.events.lifecycle.turn_scope).
+
+## Alias `with_request_caller`
+
+Re-exported from [`parrot.handlers.caller_context.with_request_caller`](API-Reference-parrot.handlers.caller_context).

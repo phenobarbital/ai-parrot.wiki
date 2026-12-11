@@ -1,6 +1,6 @@
 # parrot.tools.databasequery.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/databasequery/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/databasequery/toolkit.py)
 
 DatabaseQueryToolkit — Multi-database tools as an AbstractToolkit.
 
@@ -14,11 +14,18 @@ Exposes LLM-callable tools via public async methods:
   - test_connection
   - save_result
 
-Every query method routes through ``parrot.security.QueryValidator``
-to block DDL/DML before reaching the underlying source.
+Every data call is default-deny unless constructed with a ``DataCatalog``
+(or grant config) or the explicit in-process ``TRUSTED_INTERNAL`` sentinel.
+Under a data catalog, caller-supplied credentials and non-SQL drivers are
+rejected before source resolution, SQL statements are authorized and
+tenant-scoped through ``CatalogView.authorize_sql``, and metadata discovery
+returns only tables visible in the caller's view. Every query method also
+routes through ``parrot.security.QueryValidator`` to block DDL/DML before
+reaching the underlying source.
 
 Part of FEAT-105 — databasetoolkit-clash.
 Part of FEAT-136 — database-toolkit-parity.
+Part of FEAT-988 — data-catalog.
 
 ## Alias `AbstractDatabaseSource`
 
@@ -27,6 +34,18 @@ Re-exported from [`parrot.tools.databasequery.base.AbstractDatabaseSource`](API-
 ## Alias `AbstractToolkit`
 
 Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.tools.toolkit).
+
+## Alias `CatalogAccessDenied`
+
+Re-exported from [`parrot.datacatalog.models.CatalogAccessDenied`](API-Reference-parrot.datacatalog.models).
+
+## Alias `CatalogView`
+
+Re-exported from [`parrot.datacatalog.catalog.CatalogView`](API-Reference-parrot.datacatalog.catalog).
+
+## Alias `DataCatalog`
+
+Re-exported from [`parrot.datacatalog.catalog.DataCatalog`](API-Reference-parrot.datacatalog.catalog).
 
 ## Class `DatabaseQueryToolkit`
 
@@ -60,7 +79,7 @@ Supported drivers (canonical names):
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `**kwargs` | `Any` | `{}` | Supported keyword arguments: - ``output_dir`` (str \| Path \| None): Directory for ``save_result``   output files. When not set, ``save_result`` is excluded from the   tool list and returns an error dict if called directly. - ``static_dir`` (str \| Path \| None): Optional public URL root for   generating ``file_url`` values in ``save_result`` responses. - All other kwargs are forwarded to ``AbstractToolkit.__init__``. |
+| `**kwargs` | `Any` | `{}` | Supported keyword arguments: - ``data_catalog`` (DataCatalog \| CatalogGrant \| dict \|   TRUSTED_INTERNAL \| None): Data catalog binding. Defaults to   ``None`` (default deny). Pass ``TRUSTED_INTERNAL`` only from   trusted in-process code. - ``output_dir`` (str \| Path \| None): Directory for ``save_result``   output files. When not set, ``save_result`` is excluded from the   tool list and returns an error dict if called directly. - ``static_dir`` (str \| Path \| None): Optional public URL root for   generating ``file_url`` values in ``save_result`` responses. - All other kwargs are forwarded to ``AbstractToolkit.__init__``. |
 
 Attributes:
 
@@ -68,6 +87,7 @@ Attributes:
 | --- | --- | --- |
 | `tool_prefix` | `Optional[str]` |  |
 | `exclude_tools` | `tuple[str, ...]` |  |
+| `data_catalog` | `Any` |  |
 
 ### Method `DatabaseQueryToolkit.get_source`
 
@@ -97,31 +117,43 @@ Not a tool — listed in ``exclude_tools``.  Called automatically by
 Discover database schema. Call this FIRST before writing queries.
 
 Returns table names, column names, and data types for the target
-database.  Use this to understand what data is available before
-attempting to run a query.
+database. Under a data catalog, caller-supplied credentials and non-SQL
+drivers are rejected and only tables visible in the caller's catalog
+view are returned.
 
 `get_database_metadata(driver: str, credentials: Optional[dict[str, Any]] = None, tables: Optional[list[str]] = None) -> MetadataResult`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `driver` | `str` |  | Canonical driver name (e.g. ``'pg'``, ``'mysql'``, ``'mongo'``, ``'elastic'``) or a supported alias (e.g. ``'postgres'``, ``'postgresql'``). |
-| `credentials` | `Optional[dict[str, Any]]` | `None` | Optional connection credentials dictionary. When omitted, the source falls back to environment-variable defaults. |
-| `tables` | `Optional[list[str]]` | `None` | Optional list of table or collection names to inspect. When omitted, the source returns metadata for all objects. |
+| `driver` | `str` |  | Canonical driver name (e.g. ``'pg'``, ``'mysql'``, ``'bigquery'``, ``'sqlite'``) or a supported alias (e.g. ``'postgres'``, ``'postgresql'``). Non-SQL drivers are only permitted when constructed with ``TRUSTED_INTERNAL``. |
+| `credentials` | `Optional[dict[str, Any]]` | `None` | Optional connection credentials dictionary. Rejected under a data catalog; only accepted when trusted. |
+| `tables` | `Optional[list[str]]` | `None` | Optional list of table or collection names to inspect. Under a data catalog, intersected with the caller's visible tables using exact name matching. |
 
-Returns: `MetadataResult` — ``MetadataResult`` containing ``tables`` (list of ``TableMeta``) and optionally an ``error`` field on failure. Serialized to dict via ``_post_execute``.
+Returns: `MetadataResult` — ``MetadataResult`` containing ``tables`` (list of ``TableMeta``) scoped to the caller's catalog view. Serialized to dict via ``_post_execute``.
+
+Raises:
+
+- `CatalogAccessDenied` — If no data catalog is configured, if
+credentials are supplied under a catalog, or if a non-SQL
+driver is requested under a catalog.
 
 ### Method `DatabaseQueryToolkit.validate_query`
 
-Validate a query for safety and syntax. Call BEFORE executing.
+Validate a query for catalog authorization, safety, and syntax.
 
-Applies a two-layer guard:
+Applies a three-layer guard:
 
-1. **DDL/DML safety check** (``parrot.security.QueryValidator``) —
+1. **Data catalog gate** (``_gate``) — enforces default-deny, rejects
+   non-SQL drivers, checks all referenced tables against the caller's
+   catalog view on a single connection, and injects tenant predicates
+   for global templates.
+2. **DDL/DML safety check** (``parrot.security.QueryValidator``) —
    rejects ``CREATE``, ``DROP``, ``INSERT``, ``UPDATE``, ``DELETE``,
-   ``TRUNCATE``, ``GRANT``, ``EXEC``, etc.  Returns immediately if
+   ``TRUNCATE``, ``GRANT``, ``EXEC``, etc. Returns immediately if
    the query is unsafe, *without* contacting the underlying database.
-2. **Syntactic check** (``source.validate_query`` via sqlglot) —
-   only reached for safe queries; returns dialect-aware parse errors.
+3. **Syntactic check** (``source.validate_query`` via sqlglot) —
+   only reached for authorized, safe queries; returns dialect-aware
+   parse errors.
 
 `validate_query(driver: str, query: str) -> ValidationResult`
 
@@ -132,13 +164,19 @@ Applies a two-layer guard:
 
 Returns: `ValidationResult` — ``ValidationResult`` with ``valid`` (bool), optional ``error`` (str), and ``dialect`` (str).  ``valid=False`` means the query MUST NOT be executed. Serialized to dict via ``_post_execute``.
 
+Raises:
+
+- `CatalogAccessDenied` — If the catalog gate denies the query or driver.
+
 ### Method `DatabaseQueryToolkit.get_table_metadata`
 
 Get detailed metadata for a specific table or collection.
 
 Fetches schema information (column names, types, constraints) for a
-single named table, view, or collection.  Useful when you already
-know which table to query and want to inspect its structure.
+single named table, view, or collection. Under a data catalog, calls
+``_gate`` first to reject caller credentials, non-SQL drivers,
+unauthorized tables, and multi-connection ambiguity before resolving
+the source.
 
 `get_table_metadata(driver: str, table: str, credentials: Optional[dict[str, Any]] = None) -> MetadataResult`
 
@@ -146,16 +184,22 @@ know which table to query and want to inspect its structure.
 | --- | --- | --- | --- |
 | `driver` | `str` |  | Canonical driver name or alias (see ``get_database_metadata``). |
 | `table` | `str` |  | The exact table, view, or collection name to inspect. |
-| `credentials` | `Optional[dict[str, Any]]` | `None` | Optional connection credentials dictionary. When omitted, the source falls back to environment-variable defaults. |
+| `credentials` | `Optional[dict[str, Any]]` | `None` | Optional connection credentials dictionary. Rejected under a data catalog; only accepted when trusted. |
 
 Returns: `MetadataResult` — ``MetadataResult`` scoped to the single requested table. Serialized to dict via ``_post_execute``.
 
+Raises:
+
+- `CatalogAccessDenied` — If the catalog gate denies access.
+
 ### Method `DatabaseQueryToolkit.test_connection`
 
-Test connectivity to the target database.
+Test connectivity to the target database (trusted internal only).
 
-Attempts a lightweight connection check appropriate for the driver
-(e.g. ``SELECT 1`` for SQL, ``ping`` for MongoDB, ``info()`` for
+Denied with ``CatalogAccessDenied`` unless the toolkit was constructed
+with ``data_catalog=TRUSTED_INTERNAL``. When trusted, attempts a
+lightweight connection check appropriate for the driver (e.g.
+``SELECT 1`` for SQL, ``ping`` for MongoDB, ``info()`` for
 Elasticsearch, ``buckets()`` for InfluxDB).
 
 `test_connection(driver: str, credentials: Optional[dict[str, Any]] = None) -> dict[str, Any]`
@@ -167,16 +211,21 @@ Elasticsearch, ``buckets()`` for InfluxDB).
 
 Returns: `dict[str, Any]` — ``{"status": "success"}`` on success, or ``{"status": "error", "message": "<description>"}`` on failure.
 
+Raises:
+
+- `CatalogAccessDenied` — Unless constructed with ``TRUSTED_INTERNAL``.
+
 ### Method `DatabaseQueryToolkit.execute_database_query`
 
-Execute a validated query and return all matching rows or documents.
+Execute an authorized, validated query and return matching rows.
 
-Re-applies the ``QueryValidator`` DDL/DML guard before contacting the
-source, so a malicious or mistaken caller cannot skip the validation
-step and run a destructive statement.
-
-Injects a row limit into the query (via ``add_row_limit()``) when
-``max_rows`` is positive, to prevent runaway result sets.
+Runs ``_gate`` first to enforce the data catalog (rejecting caller
+credentials, non-SQL drivers, tables outside the caller's view, and
+queries spanning multiple connections, while resolving server-side
+connection credentials and injecting tenant predicates for global
+templates). Re-applies the ``QueryValidator`` DDL/DML guard before
+contacting the source, and injects a row limit (via ``add_row_limit``)
+when ``max_rows`` is positive.
 
 `execute_database_query(driver: str, query: str, credentials: Optional[dict[str, Any]] = None, params: Optional[dict[str, Any]] = None, max_rows: int = 10000) -> Union[QueryResult, ValidationResult]`
 
@@ -184,18 +233,24 @@ Injects a row limit into the query (via ``add_row_limit()``) when
 | --- | --- | --- | --- |
 | `driver` | `str` |  | Canonical driver name or alias. |
 | `query` | `str` |  | Query string to execute (must be a read-only query). |
-| `credentials` | `Optional[dict[str, Any]]` | `None` | Optional explicit connection credentials. |
+| `credentials` | `Optional[dict[str, Any]]` | `None` | Optional explicit connection credentials. Rejected under a data catalog; only accepted when trusted. |
 | `params` | `Optional[dict[str, Any]]` | `None` | Optional parameterised query values (``{":name": value, ...}`` or driver-specific format). |
 | `max_rows` | `int` | `10000` | Maximum number of rows to return.  Defaults to 10000. Pass ``0`` to disable the limit. |
 
 Returns: `Union[QueryResult, ValidationResult]` — ``QueryResult`` with a ``rows`` list and execution metadata on success. When the DDL/DML guard blocks the query, returns a ``ValidationResult`` with ``valid=False`` instead — callers that rely on type narrowing should account for both types. Serialized to dict via ``_post_execute``.
 
+Raises:
+
+- `CatalogAccessDenied` — If the catalog gate denies the query, driver,
+or credentials.
+
 ### Method `DatabaseQueryToolkit.fetch_database_row`
 
-Execute a query and return at most one matching row or document.
+Execute an authorized query and return at most one matching row.
 
 Use this instead of ``execute_database_query`` when you expect a single
-result (e.g. lookup by primary key).  Applies the same DDL/DML guard.
+result (e.g. lookup by primary key). Runs ``_gate`` first and applies
+the same ``QueryValidator`` DDL/DML guard before contacting the source.
 
 `fetch_database_row(driver: str, query: str, credentials: Optional[dict[str, Any]] = None, params: Optional[dict[str, Any]] = None, max_rows: int = 1) -> Union[RowResult, ValidationResult]`
 
@@ -203,11 +258,16 @@ result (e.g. lookup by primary key).  Applies the same DDL/DML guard.
 | --- | --- | --- | --- |
 | `driver` | `str` |  | Canonical driver name or alias. |
 | `query` | `str` |  | Query string expected to return one row/document. |
-| `credentials` | `Optional[dict[str, Any]]` | `None` | Optional explicit connection credentials. |
+| `credentials` | `Optional[dict[str, Any]]` | `None` | Optional explicit connection credentials. Rejected under a data catalog; only accepted when trusted. |
 | `params` | `Optional[dict[str, Any]]` | `None` | Optional parameterised query values. |
 | `max_rows` | `int` | `1` | Maximum number of rows to consider (default 1). Passed to ``add_row_limit()`` before delegating to the source. |
 
 Returns: `Union[RowResult, ValidationResult]` — ``RowResult`` with a single ``row`` dict (or ``None``) on success. When the DDL/DML guard blocks the query, returns a ``ValidationResult`` with ``valid=False`` instead — callers that rely on type narrowing should account for both types. Serialized to dict via ``_post_execute``.
+
+Raises:
+
+- `CatalogAccessDenied` — If the catalog gate denies the query, driver,
+or credentials.
 
 ### Method `DatabaseQueryToolkit.save_result`
 
@@ -247,6 +307,14 @@ Re-exported from [`parrot.security.QueryValidator`](API-Reference-parrot.securit
 
 Re-exported from [`parrot.tools.databasequery.base.RowResult`](API-Reference-parrot.tools.databasequery.base).
 
+## Alias `TRUSTED_INTERNAL`
+
+Re-exported from [`parrot.datacatalog.models.TRUSTED_INTERNAL`](API-Reference-parrot.datacatalog.models).
+
+## Alias `TableMeta`
+
+Re-exported from [`parrot.tools.databasequery.base.TableMeta`](API-Reference-parrot.tools.databasequery.base).
+
 ## Alias `ValidationResult`
 
 Re-exported from [`parrot.tools.databasequery.base.ValidationResult`](API-Reference-parrot.tools.databasequery.base).
@@ -255,6 +323,14 @@ Re-exported from [`parrot.tools.databasequery.base.ValidationResult`](API-Refere
 
 Re-exported from [`parrot.tools.databasequery.base.add_row_limit`](API-Reference-parrot.tools.databasequery.base).
 
+## Alias `bind_caller`
+
+Re-exported from [`parrot.datacatalog.caller.bind_caller`](API-Reference-parrot.datacatalog.caller).
+
+## Alias `driver_to_dialect`
+
+Re-exported from [`parrot.tools.dataset_manager.sources.dialects.driver_to_dialect`](API-Reference-parrot.tools.dataset_manager.sources.dialects).
+
 ## Alias `get_source_class`
 
 Re-exported from [`parrot.tools.databasequery.sources.get_source_class`](API-Reference-parrot.tools.databasequery.sources).
@@ -262,3 +338,7 @@ Re-exported from [`parrot.tools.databasequery.sources.get_source_class`](API-Ref
 ## Alias `normalize_driver`
 
 Re-exported from [`parrot.tools.databasequery.sources.normalize_driver`](API-Reference-parrot.tools.databasequery.sources).
+
+## Alias `view_for_gate`
+
+Re-exported from [`parrot.datacatalog.catalog.view_for_gate`](API-Reference-parrot.datacatalog.catalog).

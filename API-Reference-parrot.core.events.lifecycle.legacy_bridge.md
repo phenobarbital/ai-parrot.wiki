@@ -1,6 +1,6 @@
 # parrot.core.events.lifecycle.legacy_bridge
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/core/events/lifecycle/legacy_bridge.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/core/events/lifecycle/legacy_bridge.py)
 
 _LegacyEventBridge — routes new typed events back to legacy _listeners callbacks.
 

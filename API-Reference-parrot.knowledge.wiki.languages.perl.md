@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.languages.perl
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/languages/perl.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/languages/perl.py)
 
 Perl plugin for the wiki repo scanner.
 

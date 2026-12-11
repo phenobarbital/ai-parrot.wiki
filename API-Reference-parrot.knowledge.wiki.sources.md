@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.sources
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/sources.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/sources.py)
 
 Source collection manager for the LLM Wiki feature (FEAT-260).
 

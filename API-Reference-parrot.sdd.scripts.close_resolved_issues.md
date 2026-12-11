@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.close_resolved_issues
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/sdd/scripts/close_resolved_issues.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/sdd/scripts/close_resolved_issues.py)
 
 ``close_resolved_issues.py`` — close the ledger issues a finished feature fixed.
 
@@ -30,9 +30,11 @@ It closes a linked ``open``/``claimed`` issue only with the same two keys
 
 Anything that fails a key is reported and left untouched.
 
-Prints a JSON report on stdout and exits 0 unless invoked wrongly; a ledger
-write failure is reported per issue (``read-only`` when the shared ledger is
-not writable), never raised — closing is bookkeeping and must not fail
+Prints a JSON report on stdout and exits 0. It exits 2, printing one line to
+stderr and nothing to stdout, when invoked wrongly or when the index cannot be
+read (missing, unreadable, not JSON, or not a JSON object). A ledger write
+failure is reported per issue (``read-only`` when the shared ledger is not
+writable), never raised — closing is bookkeeping and must not fail
 ``/sdd-done``.
 
 ## Class `CloseReport`
@@ -46,6 +48,17 @@ Fields:
 | `feature_id` | `str \| None` |  |  |
 | `base` | `str` |  |  |
 | `issues` | `list[IssueOutcome]` |  |  |
+| `jira` | `dict \| None` | `None` |  |
+| `jira_detail` | `str` | `''` |  |
+
+## Class `IndexReadError`
+
+The ``--index`` file is missing, unreadable, not JSON, or not a JSON object.
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `path` | `Path` |  | The index file the helper tried to read. |
+| `reason` | `str` |  | One-line description of the failure. |
 
 ## Class `IssueOutcome`
 
@@ -82,6 +95,10 @@ Close every linked issue that passes both keys; report the rest.
 
 Returns: `CloseReport` — The per-issue report.
 
+Raises:
+
+- `IndexReadError` — The index file is missing, unreadable, not JSON, or not a JSON object.
+
 ## Function `collect_links`
 
 Map each linked ``issue:<id>`` to the task ids that resolve it.
@@ -94,6 +111,10 @@ Map each linked ``issue:<id>`` to the task ids that resolve it.
 | `index` | `dict` |  | Parsed per-spec index (header + ``tasks[]``). |
 
 Returns: `dict[str, set[str]]` — ``{issue_id: {task_id, ...}}``.
+
+## Alias `load_sdd_config`
+
+Re-exported from [`parrot.sdd.config.load_sdd_config`](API-Reference-parrot.sdd.config).
 
 ## Function `main`
 

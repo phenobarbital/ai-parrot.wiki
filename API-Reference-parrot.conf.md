@@ -1,6 +1,6 @@
 # parrot.conf
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/conf.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/conf.py)
 
 ## Attribute `ACCEPTANCE_CRITERION_ALLOWLIST`
 
@@ -12,6 +12,12 @@ Type: `list[str]`
 
 ## Attribute `AGENT_CONTEXT_DIR`
 
+## Attribute `AGENT_TALK_SCOPED_AGENTS`
+
+## Attribute `AGENT_TALK_SCOPED_IDLE_TTL`
+
+## Attribute `AGENT_TALK_SCOPED_MAX_PER_USER`
+
 ## Attribute `ANTHROPIC_AWS_API_KEY`
 
 ## Attribute `ANTHROPIC_AWS_WORKSPACE_ID`
@@ -19,6 +25,8 @@ Type: `list[str]`
 ## Attribute `AWS_ACCESS_KEY`
 
 ## Attribute `AWS_ACCESS_KEY_ID`
+
+## Attribute `AWS_BEARER_TOKEN_BEDROCK`
 
 ## Attribute `AWS_BEDROCK_KEY_ID`
 

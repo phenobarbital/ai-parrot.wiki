@@ -1,30 +1,35 @@
 # parrot.auth.userinfo
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/auth/userinfo.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/auth/userinfo.py)
 
-UserInfoService — curated, structured employee profile (FEAT-406).
+UserInfoService — curated, structured employee profile (FEAT-406, FEAT-999).
 
 Single source of truth for a user's curated `EmployeeProfile`, loaded from
-`auth.vw_users` via asyncdb and TTL-cached per user. Feeds both (a) PBAC
-`EvalContext`/attribute enrichment (TASK-2114) and (b) `UserinfoTool`
-(TASK-2113), which exposes it to the LLM as JSON for the session user only.
+`auth.vw_users` via asyncdb and TTL-cached per user. It feeds (a) PBAC
+`EvalContext`/attribute enrichment (TASK-2114), (b) the FEAT-999
+`SessionProfileResolver`, which renders the `<userdata>` prompt layer and
+backs the `UserToolkit`/`EmployeeToolkit` session tools, and (c) the
+hierarchy bridge: `EmployeeProfile.employee_id` carries
+`auth.vw_users.associate_id`, the same key `EMPLOYEES_TABLE` uses, so
+consumers never guess a user-id prefix.
 
-Coexists, untouched, alongside the existing prose-based `UserInfo` /
-`UserProfileKB` knowledge bases (`parrot/stores/kb/user.py`), which flatten
-the same `auth.vw_users` view into `<userdata>` "facts" for the system
-prompt — those KBs are NOT modified or replaced by this module (spec §1
-non-goal: "Migration/removal of UserInfo/UserProfileKB").
+This module is the single structured source of truth for the session user's
+profile: the legacy prose-based `UserInfo`/`UserProfileKB` knowledge bases
+(`parrot/stores/kb/user.py`) are superseded for these consumers and are
+removed by the FEAT-999 hard cut — new code must read the profile through
+`UserInfoService`, never through the prose KBs.
 
-See `sdd/specs/pbac-guardrails.spec.md` §3 Module 4.
+See `sdd/specs/pbac-guardrails.spec.md` §3 Module 4 and
+`sdd/specs/session-userdata-layer.spec.md` §3 Module 1.
 
 ## Class `EmployeeProfile`
 
 Curated, structured employee profile from `auth.vw_users`.
 
 The single structured source of truth for PBAC `EvalContext`
-construction and for `UserinfoTool`'s JSON output — replacing ad hoc
-prose-fact flattening for these two consumers (existing KBs are
-unaffected).
+construction, for the FEAT-999 `SessionProfileResolver` (`<userdata>`
+prompt layer) and for the `UserToolkit`/`EmployeeToolkit` session
+tools — replacing ad hoc prose-fact flattening for these consumers.
 
 Fields:
 
@@ -41,6 +46,7 @@ Fields:
 | `programs` | `list[str]` | `[]` | The programs the user is enrolled in. |
 | `worker_type` | `str \| None` | `None` | The user's worker type (e.g. "FTE"), if known. |
 | `manager` | `ManagerRef \| None` | `None` | The user's manager, as a nested `ManagerRef`, or `None` if the user has no recorded manager. |
+| `employee_id` | `str \| None` | `None` | Hierarchy key: `auth.vw_users.associate_id` (= `EMPLOYEES_TABLE.associate_id`), or `None` when the row has no associate id. |
 
 ## Class `ManagerRef`
 

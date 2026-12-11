@@ -1,6 +1,6 @@
 # parrot.clients.openai_base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/clients/openai_base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/clients/openai_base.py)
 
 OpenAI-compatible wire protocol base client.
 
@@ -79,6 +79,7 @@ Attributes:
 
 | Attribute | Type | Description |
 | --- | --- | --- |
+| `supports_enforced_request_tools` | `bool` |  |
 | `tool_format` | `ToolFormat` |  |
 | `budget_adapter_factory` | `Callable[[], Any] \| None` |  |
 
@@ -138,13 +139,16 @@ override ``ask()`` to handle it.
 
 Resume a suspended model execution.
 
-`resume(session_id: str, user_input: str, state: dict[str, Any]) -> AIMessage`
+``tools`` re-supplies the per-call tools of the suspended ``ask()``; they are not kept across the pause.
+
+`resume(session_id: str, user_input: str, state: dict[str, Any], tools: list | None = None) -> AIMessage`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `session_id` | `str` |  | The session ID. |
 | `user_input` | `str` |  | The user's input to inject as a tool result. |
 | `state` | `dict[str, Any]` |  | The suspended state containing messages and tool_call_id. |
+| `tools` | `list \| None` | `None` |  |
 
 Returns: `AIMessage` — The response from the model.
 
@@ -272,3 +276,7 @@ Re-exported from [`parrot.observability.context.current_user_id`](API-Reference-
 ## Alias `quiet_http_loggers`
 
 Re-exported from [`parrot.utils.http_logging.quiet_http_loggers`](API-Reference-parrot.utils.http_logging).
+
+## Alias `request_scoped_tools`
+
+Re-exported from [`parrot.clients.base.request_scoped_tools`](API-Reference-parrot.clients.base).

@@ -1,6 +1,6 @@
 # parrot.stores.bigquery
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-embeddings/src/parrot/stores/bigquery.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-embeddings/src/parrot/stores/bigquery.py)
 
 ## Alias `AbstractStore`
 

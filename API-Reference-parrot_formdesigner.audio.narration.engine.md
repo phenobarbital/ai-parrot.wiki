@@ -1,6 +1,6 @@
 # parrot_formdesigner.audio.narration.engine
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/parrot-formdesigner/src/parrot_formdesigner/audio/narration/engine.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/parrot-formdesigner/src/parrot_formdesigner/audio/narration/engine.py)
 
 Deterministic narration for audio forms (FEAT-649, Module 3).
 
@@ -68,6 +68,27 @@ label → pause:<ms> → hint → options (single segment) | options_intro + opt
 
 Returns: `NarrationPlan`
 
+### Method `Narrator.reject_options`
+
+``(segment key, text)`` a NO_MATCH rejection says after ``sys:no_match`` (NAV-10726), or None.
+
+A yes/no question reuses its own ``q:<uid>:options`` segment ("Please answer yes or no."),
+already synthesised with the question. A choice question names its enabled labels, or says
+how many there are when the author chose ``count_only`` or the list is longer than
+``_MAX_SPOKEN_LABELS``; when the question itself already says that count (its
+``q:<uid>:options`` segment has the same text), that segment is reused. ``enumerate: never``
+(and a question with no enabled option) says nothing more.
+
+`reject_options(q: AudioQuestion, meta: FieldVoiceMeta, cfg: VoiceFormConfig) -> tuple[str, str] | None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `q` | `AudioQuestion` |  |  |
+| `meta` | `FieldVoiceMeta` |  |  |
+| `cfg` | `VoiceFormConfig` |  |  |
+
+Returns: `tuple[str, str] | None`
+
 ### Method `Narrator.plan_review`
 
 review_intro + one review_item / review_item_skipped per item (sensitive → "[hidden]").
@@ -96,6 +117,18 @@ Re-exported from [`parrot_formdesigner.audio.narration.lexicon.locale_chain`](AP
 ## Alias `locale_document_path`
 
 Re-exported from [`parrot_formdesigner.audio.narration.lexicon.locale_document_path`](API-Reference-parrot_formdesigner.audio.narration.lexicon).
+
+## Function `reject_key`
+
+Segment key of a question's spoken options for a rejected answer (NAV-10726).
+
+`reject_key(field_uid: Any) -> str`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `field_uid` | `Any` |  |  |
+
+Returns: `str`
 
 ## Function `render_author_prompt`
 

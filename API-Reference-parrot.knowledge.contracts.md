@@ -1,6 +1,6 @@
 # parrot.knowledge.contracts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/contracts/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/contracts/__init__.py)
 
 Contracts card & ontology — the core data plane (FEAT-539).
 

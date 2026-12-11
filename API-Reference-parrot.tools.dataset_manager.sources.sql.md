@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.sources.sql
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/sql.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/sql.py)
 
 SQLQuerySource — user-provided SQL with {param} interpolation.
 

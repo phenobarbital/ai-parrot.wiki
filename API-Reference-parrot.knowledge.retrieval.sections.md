@@ -1,6 +1,6 @@
 # parrot.knowledge.retrieval.sections
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/retrieval/sections.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/retrieval/sections.py)
 
 `SectionSelector` — derives which wiki sections a query needs (OQ-5).
 

@@ -1,6 +1,6 @@
 # parrot.registry.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/registry/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/registry/registry.py)
 
 Agent Auto-Registration System for AI-Parrot.
 
@@ -624,14 +624,18 @@ Fields:
 
 Get or create an instance of the bot.
 
-This implements lazy instantiation - instances are only created when needed.
-For singleton bots, the same instance is returned on subsequent calls.
+With ``fresh=True`` the singleton shortcut is skipped and the built instance is NOT stored in
+``self._instance``: the caller owns it. ``fresh`` is never forwarded to the factory. Every other
+step (kwargs merge, MCP servers, vector store, ``configure()`` for non-startup agents, lifecycle
+events) is identical. Raises ``RemoteAgentNotInstantiable`` for a non-LOCAL agent and
+``ValueError`` when the factory fails, as today.
 
-`get_instance(*args, **kwargs) -> AbstractBot`
+`get_instance(*args, fresh: bool = False, **kwargs) -> AbstractBot`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `*args` |  | `()` |  |
+| `fresh` | `bool` | `False` |  |
 | `**kwargs` |  | `{}` |  |
 
 Returns: `AbstractBot`
@@ -686,6 +690,7 @@ Fields:
 | `remove` | `List[str]` |  |  |
 | `add` | `List[Union[str, Dict[str, Any]]]` |  |  |
 | `customize` | `Dict[str, Dict[str, Any]]` |  |  |
+| `userdata` | `Optional[Union[bool, Dict[str, Any]]]` | `None` |  |
 
 ## Class `RemoteAgentNotInstantiable`
 
@@ -706,6 +711,10 @@ Re-exported from [`parrot.models.basic.ToolConfig`](API-Reference-parrot.models.
 ## Alias `ToolkitSpec`
 
 Re-exported from [`parrot.tools.spec.ToolkitSpec`](API-Reference-parrot.tools.spec).
+
+## Alias `UserdataConfig`
+
+Re-exported from [`parrot.auth.session_profile.UserdataConfig`](API-Reference-parrot.auth.session_profile).
 
 ## Alias `enforce_agent_access`
 

@@ -1,6 +1,6 @@
 # parrot.handlers.studio.testing._ask
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/studio/testing/_ask.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/studio/testing/_ask.py)
 
 Ask-request parsing/answering shared by the legacy and database test/ask paths.
 
@@ -19,3 +19,7 @@ Re-exported from [`parrot.handlers.studio.testing._models.TestAskRequest`](API-R
 ## Alias `client_session_id`
 
 Re-exported from [`parrot.handlers.studio.testing._models.client_session_id`](API-Reference-parrot.handlers.studio.testing._models).
+
+## Alias `with_request_caller`
+
+Re-exported from [`parrot.handlers.caller_context.with_request_caller`](API-Reference-parrot.handlers.caller_context).

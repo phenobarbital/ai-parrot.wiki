@@ -1,6 +1,6 @@
 # parrot.observability.fanout
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/observability/fanout.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/observability/fanout.py)
 
 FEAT-710 — fan-out of the four usage lifecycle events to a durable EventBus.
 
@@ -26,6 +26,10 @@ Type: `tuple[type, ...]`
 ## Attribute `FORWARD_DENYLIST`
 
 Type: `frozenset[str]`
+
+## Alias `INVOKE_CONTENT_FIELDS`
+
+Re-exported from [`parrot.core.events.lifecycle.events.invoke.INVOKE_CONTENT_FIELDS`](API-Reference-parrot.core.events.lifecycle.events.invoke).
 
 ## Alias `InvokeFailedEvent`
 

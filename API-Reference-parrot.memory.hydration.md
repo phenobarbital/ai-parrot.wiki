@@ -1,6 +1,6 @@
 # parrot.memory.hydration
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/hydration.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/memory/hydration.py)
 
 Hydration protocol: source interface, typed outcomes and sequence allocation (FEAT-886 M13).
 
@@ -14,6 +14,12 @@ Re-exported from [`parrot.memory.abstract.ConversationTurn`](API-Reference-parro
 ## Class `HydrationError`
 
 Base class for hydration outcomes that are neither a hit nor an empty history.
+
+## Class `HydrationInvalidError`
+
+The chronological index is invalid (a turn has a missing or unparseable timestamp).
+
+Terminal until the stored data is repaired: retrying the read cannot succeed.
 
 ## Class `HydrationNotReadyError`
 

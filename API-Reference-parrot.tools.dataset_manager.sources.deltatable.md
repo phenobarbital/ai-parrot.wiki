@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.sources.deltatable
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/deltatable.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/deltatable.py)
 
 DeltaTableSource — DataSource subclass for Delta Lake tables.
 
@@ -45,6 +45,7 @@ Attributes:
 | Attribute | Type | Description |
 | --- | --- | --- |
 | `cache_key` | `str` | Stable Redis cache key for this Delta table source.  Format: ``delta:{md5(path)[:12]}`` |
+| `catalog_confined` | `bool` |  |
 
 ### Method `DeltaTableSource.prefetch_schema`
 

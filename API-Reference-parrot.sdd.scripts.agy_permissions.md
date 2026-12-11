@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.agy_permissions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/sdd/scripts/agy_permissions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/sdd/scripts/agy_permissions.py)
 
 Antigravity (agy) PreToolUse permission policy for the SDD command surface (brief agy-permission-hook).
 

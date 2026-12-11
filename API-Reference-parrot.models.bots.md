@@ -1,6 +1,6 @@
 # parrot.models.bots
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/models/bots.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/models/bots.py)
 
 Database model for Managing Chatbots and Agents.
 
@@ -40,6 +40,7 @@ CREATE TABLE IF NOT EXISTS navigator.ai_bots (
 
     -- LLM configuration
     llm VARCHAR DEFAULT 'google',
+    allow_custom_llm BOOLEAN NOT NULL DEFAULT FALSE,
     model_config JSONB DEFAULT '{}'::JSONB,
 
     -- Tool and agent configuration
@@ -109,6 +110,7 @@ Attributes:
 | `human_prompt_template` | `Optional[str]` |  |
 | `pre_instructions` | `List[str]` |  |
 | `prompt_config` | `dict` |  |
+| `allow_custom_llm` | `bool` |  |
 | `llm` | `str` |  |
 | `model_config` | `dict` |  |
 | `tools_enabled` | `bool` |  |

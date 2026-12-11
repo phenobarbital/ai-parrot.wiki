@@ -1,6 +1,6 @@
 # parrot.memory.user.store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/user/store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/memory/user/store.py)
 
 Scoped user knowledge in independent tables of the configured SQLite database.
 
@@ -174,6 +174,45 @@ Returns: `UserMemoryReceipt` — A receipt for the committed erasure, duplicate,
 Raises:
 
 - `ValueError` — If identity is missing or the command is not a forget operation.
+
+### Method `UserMemoryStore.resolve_pending`
+
+Confirm or reject one ``pending`` record, idempotently by ``event_id``.
+
+Same transaction shape as ``correct``: ``BEGIN IMMEDIATE``, ``_event_replay``,
+``_record_event``. Unknown target or unavailable evidence -> ``ignored``. Target not
+``pending`` or revision mismatch -> ``conflict``.
+
+confirm: status -> ``active`` and ``confirmed_at`` = now, in place (same knowledge_id,
+same revision, provenance unchanged). An ``active`` record with the same kind,
+non-null normalized_key and context is superseded first and becomes ``supersedes_id``.
+reject: the record and its events are deleted and a suppression marker for its claim
+is written with the record's evidence hashes; no derivative forget is queued.
+
+`resolve_pending(command: UserKnowledgeCommand, *, scope: MemoryRequestScope) -> UserMemoryReceipt`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `command` | `UserKnowledgeCommand` |  | A ``confirm`` or ``reject`` command with target ID and expected revision. |
+| `scope` | `MemoryRequestScope` |  | Trusted principal used before any lookup or mutation. |
+
+Returns: `UserMemoryReceipt` — A receipt for the committed change, duplicate, conflict, or ignored target.
+
+Raises:
+
+- `ValueError` — missing identity, or an operation other than confirm/reject.
+
+### Method `UserMemoryStore.transaction`
+
+Yield the configured connection inside ``BEGIN IMMEDIATE`` under the lifecycle lock.
+
+Commits on normal exit and rolls back (via ``_rollback``) on any ``BaseException``.
+The lock is not re-entrant: a caller must never invoke another public method of this
+store inside the block.
+
+`transaction() -> AsyncIterator[aiosqlite.Connection]`
+
+Returns: `AsyncIterator[aiosqlite.Connection]`
 
 ### Method `UserMemoryStore.derivative_forget_principals`
 

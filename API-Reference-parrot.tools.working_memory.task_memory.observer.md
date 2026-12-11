@@ -1,6 +1,6 @@
 # parrot.tools.working_memory.task_memory.observer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/working_memory/task_memory/observer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/working_memory/task_memory/observer.py)
 
 The single canonical invocation observer (FEAT-538, decision D5).
 

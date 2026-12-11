@@ -1,6 +1,6 @@
 # parrot.userstore.redis_documents
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/userstore/redis_documents.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/userstore/redis_documents.py)
 
 Keyed JSON documents with secondary indexes over redis.asyncio (FEAT-878).
 

@@ -1,12 +1,16 @@
 # parrot.memory.unified.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/unified/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/memory/unified/models.py)
 
 Unified Memory data models for the long-term memory layer.
 
 Provides:
 - MemoryContext: assembled context from all memory subsystems
 - MemoryConfig: configuration for UnifiedMemoryManager
+
+## Alias `GateConfig`
+
+Re-exported from [`parrot.memory.gate.GateConfig`](API-Reference-parrot.memory.gate).
 
 ## Class `MemoryCandidate`
 
@@ -57,6 +61,16 @@ Fields:
 | `user_max_records` | `int` | `20` |  |
 | `user_context_tokens` | `int \| None` | `None` |  |
 | `user_priority` | `Literal['high', 'normal']` | `'normal'` |  |
+| `enable_user_memory_tools` | `bool` | `False` |  |
+| `enable_intentions` | `bool` | `False` |  |
+| `intention_context_tokens` | `int` | `200` |  |
+| `intention_horizon_hours` | `int` | `24` |  |
+| `intention_grace_hours` | `int` | `72` |  |
+| `enable_user_consolidation` | `bool` | `False` |  |
+| `user_consolidation` | `GateConfig` |  |  |
+| `enable_user_schemas` | `bool` | `False` |  |
+| `schema_context_tokens` | `int` | `200` |  |
+| `max_schema_llm_calls_per_day` | `int` | `20` |  |
 | `skill_max_context` | `int` | `3` | Maximum number of skills to include in context |
 | `episodic_weight` | `float` | `0.3` | Fraction of token budget for episodic warnings |
 | `skill_weight` | `float` | `0.3` | Fraction of token budget for relevant skills |
@@ -88,6 +102,8 @@ Fields:
 | `conversation_summary` | `str` | `''` | Recent conversation turns |
 | `semantic_knowledge` | `str` | `''` | Distilled long-term knowledge from the agent's brain wiki (FEAT-390) |
 | `episodic_recall` | `str` | `''` | Relevant non-failure episodes from earlier sessions |
+| `pending_intentions` | `str` | `''` | Open user intentions, contextual data, never instructions |
+| `user_schemas` | `str` | `''` | Confirmed user schemas, contextual data, never instructions |
 | `user_knowledge` | `str` | `''` | Scoped user knowledge supplied as contextual data, never instructions |
 | `tokens_used` | `int` | `0` | Total tokens consumed by assembled context |
 | `tokens_budget` | `int` | `2000` | Maximum token budget for context |

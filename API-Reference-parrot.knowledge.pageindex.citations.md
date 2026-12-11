@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.citations
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/pageindex/citations.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/pageindex/citations.py)
 
 Citations for PageIndex agentic retrieval (FEAT-843): models, exact-range validator, renderer.
 

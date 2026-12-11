@@ -1,6 +1,6 @@
 # parrot.handlers.scope
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/scope.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/scope.py)
 
 Neutral request scope seam shared by UI surfaces and Agent Studio (FEAT-605 M1).
 
@@ -21,6 +21,7 @@ Caller identity + host-computed gates for one request.
 | `may_author` | `bool` | `True` |  |
 | `may_administer` | `bool` | `False` |  |
 | `studio_enabled` | `bool` | `True` |  |
+| `tenants` | `frozenset[str]` | `frozenset()` |  |
 
 Fields:
 
@@ -33,6 +34,7 @@ Fields:
 | `may_author` | `bool` | `True` | Host gate for authoring operations. Defaults to ``True`` for backward compatibility, which grants authoring to every caller of the scope; a host that installs a ``ScopeResolver`` MUST set it explicitly (the metric, surface and studio write lanes trust it as-is). |
 | `may_administer` | `bool` | `False` | Host gate granting tenant-wide administration. |
 | `studio_enabled` | `bool` | `True` | Host gate for the Agent Studio surface. |
+| `tenants` | `frozenset[str]` | `frozenset()` | Non-empty tenant memberships for opt-in reads; always includes a non-empty tenant. Writes and partitions continue to use tenant. |
 
 ## Attribute `SCOPE_RESOLVER_APP_KEY`
 
@@ -58,8 +60,10 @@ Default resolver: reads the navigator-auth session.
 
 Resolves ``tenant`` from ``session[AUTH_SESSION_OBJECT]["programs"]``
 ONLY when that list has exactly one entry — never ``programs[0]`` for a
-multi-program session. Every value read from the session ``Mapping`` is
-type-checked, never truth-checked.
+multi-program session. All non-empty string programs populate ``tenants``;
+the single-tenant computation and early returns retain their existing
+behavior. Every value read from the session ``Mapping`` is type-checked,
+never truth-checked.
 
 ### Method `SessionScopeResolver.resolve`
 
@@ -143,6 +147,26 @@ Returns ``False`` when either tenant is ``None`` or they differ; otherwise
 visibility with intersecting groups.
 
 `scope_grants(*, tenant: str | None, visibility: str, allowed_groups: Iterable[str], scope: RequestScope) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `tenant` | `str \| None` |  |  |
+| `visibility` | `str` |  |  |
+| `allowed_groups` | `Iterable[str]` |  |  |
+| `scope` | `RequestScope` |  |  |
+
+Returns: `bool`
+
+## Function `scope_grants_read`
+
+Pure multi-tenant READ grant rule; ignore ownership, never authorize writes.
+
+Deny None and tenants outside scope.tenants before checking privileges.
+Within the set, superusers bypass visibility; administrators bypass it
+only for scope.tenant. Otherwise grant tenant visibility or groups
+visibility with an intersection. Private and unknown levels deny.
+
+`scope_grants_read(*, tenant: str | None, visibility: str, allowed_groups: Iterable[str], scope: RequestScope) -> bool`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |

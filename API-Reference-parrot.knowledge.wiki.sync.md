@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.sync
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/sync.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/sync.py)
 
 Sync engine — moves authored knowledge between two wiki planes (FEAT-461).
 

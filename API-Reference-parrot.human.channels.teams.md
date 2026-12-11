@@ -1,6 +1,6 @@
 # parrot.human.channels.teams
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/human/channels/teams.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/human/channels/teams.py)
 
 Teams HITL Human Channel for AI-Parrot.
 
@@ -42,6 +42,10 @@ Re-exported from [`parrot.human.channels.base.ESCALATE_OPTION_KEY`](API-Referenc
 
 Re-exported from [`parrot.integrations.msteams.graph.GraphClient`](API-Reference-parrot.integrations.msteams.graph).
 
+## Alias `HitlAuditUnavailable`
+
+Re-exported from [`parrot.human.journal.HitlAuditUnavailable`](API-Reference-parrot.human.journal).
+
 ## Alias `HumanChannel`
 
 Re-exported from [`parrot.human.channels.base.HumanChannel`](API-Reference-parrot.human.channels.base).
@@ -54,6 +58,10 @@ Re-exported from [`parrot.human.models.HumanInteraction`](API-Reference-parrot.h
 
 Re-exported from [`parrot.human.models.HumanResponse`](API-Reference-parrot.human.models).
 
+## Alias `InteractionResult`
+
+Re-exported from [`parrot.human.models.InteractionResult`](API-Reference-parrot.human.models).
+
 ## Alias `InteractionType`
 
 Re-exported from [`parrot.human.models.InteractionType`](API-Reference-parrot.human.models).
@@ -65,6 +73,10 @@ Re-exported from [`parrot.integrations.msteams.proactive.ProactiveDeliveryError`
 ## Alias `ProactiveMessenger`
 
 Re-exported from [`parrot.integrations.msteams.proactive.ProactiveMessenger`](API-Reference-parrot.integrations.msteams.proactive).
+
+## Alias `PromptState`
+
+Re-exported from [`parrot.human.models.PromptState`](API-Reference-parrot.human.models).
 
 ## Alias `ResponseCallback`
 
@@ -86,6 +98,9 @@ All credential fields must be supplied from navconfig / environment
 variables.  Use ``${VAR_NAME}`` style substitution in your config
 files — never hardcode secrets here.
 
+When no Graph client id and secret are configured at all, the bot's own app registration is used
+for Graph, so one registration holding ``User.Read.All`` is enough.
+
 Per-agent override (OQ-9 / OQ-9-impl):
     A per-agent HITL identity is exposed via keyed channels on the
     ``HumanInteractionManager``.  Register it as a named entry instead
@@ -106,14 +121,15 @@ Fields:
 | --- | --- | --- | --- |
 | `app_id` | `str` |  | Microsoft App ID for the HITL bot (``MSTEAMS_HITL_APP_ID``). |
 | `app_password` | `str` |  | Microsoft App Password (``MSTEAMS_HITL_APP_PASSWORD``). |
-| `tenant_id` | `str` |  | AAD tenant ID (``MSTEAMS_TENANT_ID``). |
-| `graph_client_id` | `str` |  | Graph app registration client ID. |
-| `graph_client_secret` | `str` |  | Graph app registration client secret. |
-| `graph_tenant_id` | `str` |  | Tenant ID for the Graph app (may differ from bot tenant). |
-| `redis_url` | `str` |  | Async Redis connection URL. |
+| `tenant_id` | `str` |  | AAD tenant ID (``MSTEAMS_HITL_TENANT_ID``, then the shared ``MSTEAMS_TENANT_ID``). |
+| `graph_client_id` | `str` |  | Graph app registration client ID (``MSTEAMS_HITL_GRAPH_CLIENT_ID``, then ``MSTEAMS_GRAPH_CLIENT_ID``). |
+| `graph_client_secret` | `str` |  | Graph app registration client secret (``MSTEAMS_HITL_GRAPH_CLIENT_SECRET``, then ``MSTEAMS_GRAPH_CLIENT_SECRET``). |
+| `graph_tenant_id` | `str` |  | Tenant ID for the Graph app (``MSTEAMS_HITL_GRAPH_TENANT_ID``, then ``MSTEAMS_GRAPH_TENANT_ID``, then ``tenant_id``). |
+| `redis_url` | `str` | `'redis://localhost:6379/0'` | Async Redis connection URL (``MSTEAMS_HITL_REDIS_URL``, then ``REDIS_URL``). |
 | `route` | `str` | `'/api/teams-hitl/messages'` | Webhook route for the HITL bot (default: ``/api/teams-hitl/messages``). |
+| `texts` | `Dict[str, str]` |  | Overrides for the HITL card and reply texts. |
 | `convref_ttl` | `int` | `2592000` | ConversationReference cache TTL in seconds (default: 30 days). |
-| `app_type` | `str` | `'MultiTenant'` | Bot app type (``"MultiTenant"`` or ``"SingleTenant"``). |
+| `app_type` | `str` | `'MultiTenant'` | Bot app type, ``"MultiTenant"`` (default) or ``"SingleTenant"`` (``MSTEAMS_HITL_APP_TYPE``, case-insensitive). A single-tenant bot requires ``tenant_id``. |
 
 ## Class `TeamsHumanChannel`
 
@@ -172,7 +188,7 @@ authenticating the JWT and dispatching to :meth:`on_turn`.
 | --- | --- | --- | --- |
 | `request` | `web.Request` |  | Incoming aiohttp request. |
 
-Returns: `web.Response` — An aiohttp ``web.Response``.
+Returns: `web.Response` — An aiohttp ``web.Response``: 400 for a body that is not JSON, 401 (one warning line, no traceback) when the adapter rejects the request before the turn starts, and 500 with the traceback when the turn itself fails.
 
 ### Method `TeamsHumanChannel.on_turn`
 
@@ -211,18 +227,33 @@ Steps:
 
 Returns: `bool` — ``True`` on successful delivery, ``False`` on any failure.
 
+### Method `TeamsHumanChannel.is_recipient_identity`
+
+Match a recipient email to the AAD object ID of a submission.
+
+`is_recipient_identity(recipient: str, respondent: str) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `recipient` | `str` |  | Email address the card was sent to. |
+| `respondent` | `str` |  | Bot Framework validated AAD object ID. |
+
+Returns: `bool` — ``True`` when Graph resolves the email to that object ID.
+
 ### Method `TeamsHumanChannel.send_notification`
 
 Send a one-way notification to a Teams user (no reply expected).
 
 Uses the same proactive 1:1 bootstrap as :meth:`send_interaction` (D2).
 
-`send_notification(recipient: str, message: str) -> None`
+`send_notification(recipient: str, message: str) -> bool`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `recipient` | `str` |  | Recipient email address. |
 | `message` | `str` |  | Plain-text notification message. |
+
+Returns: `bool` — ``True`` when Teams accepted the message, ``False`` otherwise.
 
 ### Method `TeamsHumanChannel.cancel_interaction`
 
@@ -239,6 +270,28 @@ never sent), returns ``False`` without raising.
 | `recipient` | `str` |  | The recipient's email address. |
 
 Returns: `bool` — ``True`` if the card was successfully updated, ``False`` otherwise.
+
+### Method `TeamsHumanChannel.update_interaction`
+
+Replace the card of one delivery with the resolved card for ``state``.
+
+Returns False without sending when there is no sent record for the delivery, the record's
+recipient differs from ``recipient``, its activity id is empty, or no conversation reference
+is cached for ``recipient`` (never bootstraps a conversation). Deletes the per-delivery
+record after a terminal state. Transport errors are logged and give False.
+
+`update_interaction(interaction_id: str, recipient: str, *, delivery_id: Optional[str], state: PromptState, respondent: Optional[str] = None, decided_at: Optional[datetime] = None) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `interaction_id` | `str` |  | Interaction the prompt belongs to. |
+| `recipient` | `str` |  | Address the prompt was dispatched to. |
+| `delivery_id` | `Optional[str]` |  | The delivery attempt that produced the prompt, when known. |
+| `state` | `PromptState` |  | What the prompt must now show. |
+| `respondent` | `Optional[str]` | `None` | Display name (or id) of who decided, for terminal states. |
+| `decided_at` | `Optional[datetime]` | `None` | When the state was reached (UTC). |
+
+Returns: `bool` — ``True`` when the sent card was found and replaced.
 
 ### Method `TeamsHumanChannel.register_response_handler`
 
@@ -266,8 +319,10 @@ Wire the shared HITL bot in one call.
 
 Creates the adapter, GraphClient, Redis connection, and
 :class:`TeamsHumanChannel`, registers the webhook route on the
-aiohttp app, and registers the channel as ``channel_name`` on
-the ``HumanInteractionManager``.
+aiohttp app, excludes that route from the navigator-auth middleware
+(the Bot Framework JWT is validated by the channel itself), and
+registers the channel as ``channel_name`` on the
+``HumanInteractionManager``.
 
 After this call, ``manager.startup()`` will wire the response and
 cancel handlers by calling :meth:`TeamsHumanChannel.register_response_handler`

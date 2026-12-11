@@ -1,6 +1,6 @@
 # parrot.handlers.jobs.worker
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/jobs/worker.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/jobs/worker.py)
 
 Worker / startup helpers for JobManager configuration.
 

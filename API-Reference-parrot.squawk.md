@@ -1,6 +1,6 @@
 # parrot.squawk
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-squawk/src/parrot/squawk/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-squawk/src/parrot/squawk/__init__.py)
 
 Squawk — typed binary inter-agent protocol for parrot-to-parrot cross-network calls (FEAT-746).
 

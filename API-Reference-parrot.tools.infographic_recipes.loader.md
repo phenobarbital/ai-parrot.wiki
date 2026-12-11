@@ -1,6 +1,6 @@
 # parrot.tools.infographic_recipes.loader
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/infographic_recipes/loader.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/infographic_recipes/loader.py)
 
 ``load_transformer_module`` — host-side loader for a recipe's transformers (FEAT-528).
 

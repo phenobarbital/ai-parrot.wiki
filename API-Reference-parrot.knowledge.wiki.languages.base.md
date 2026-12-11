@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.languages.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/languages/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/languages/base.py)
 
 Pluggable per-language scanner interface for the wiki repo scanner.
 

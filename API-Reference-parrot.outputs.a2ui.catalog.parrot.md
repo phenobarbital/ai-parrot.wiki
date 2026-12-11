@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog.parrot
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/__init__.py)
 
 A2UI v1.0 parrot catalog components (Module 5, FEAT-470 TASK-2539).
 
@@ -13,17 +13,10 @@ side-effect, populating the catalog allowlist under
 registered component (spec G6); ``build_form()`` (TASK-2540) replaces it with
 a composition helper over Basic Catalog primitives.
 
-## Submodules
+## Alias `DEFAULT_CATALOG_ID`
 
-- [`parrot.outputs.a2ui.catalog.parrot.chart`](API-Reference-parrot.outputs.a2ui.catalog.parrot.chart)
-- [`parrot.outputs.a2ui.catalog.parrot.datatable`](API-Reference-parrot.outputs.a2ui.catalog.parrot.datatable)
-- [`parrot.outputs.a2ui.catalog.parrot.filterbar`](API-Reference-parrot.outputs.a2ui.catalog.parrot.filterbar)
-- [`parrot.outputs.a2ui.catalog.parrot.form`](API-Reference-parrot.outputs.a2ui.catalog.parrot.form)
-- [`parrot.outputs.a2ui.catalog.parrot.htmldocument`](API-Reference-parrot.outputs.a2ui.catalog.parrot.htmldocument)
-- [`parrot.outputs.a2ui.catalog.parrot.infocard`](API-Reference-parrot.outputs.a2ui.catalog.parrot.infocard)
-- [`parrot.outputs.a2ui.catalog.parrot.infographic`](API-Reference-parrot.outputs.a2ui.catalog.parrot.infographic)
-- [`parrot.outputs.a2ui.catalog.parrot.kpicard`](API-Reference-parrot.outputs.a2ui.catalog.parrot.kpicard)
-- [`parrot.outputs.a2ui.catalog.parrot.map`](API-Reference-parrot.outputs.a2ui.catalog.parrot.map)
-- [`parrot.outputs.a2ui.catalog.parrot.mermaiddiagram`](API-Reference-parrot.outputs.a2ui.catalog.parrot.mermaiddiagram)
-- [`parrot.outputs.a2ui.catalog.parrot.report`](API-Reference-parrot.outputs.a2ui.catalog.parrot.report)
-- [`parrot.outputs.a2ui.catalog.parrot.timeline`](API-Reference-parrot.outputs.a2ui.catalog.parrot.timeline)
+Re-exported from [`parrot.outputs.a2ui.catalog.base.DEFAULT_CATALOG_ID`](API-Reference-parrot.outputs.a2ui.catalog.base).
+
+## Alias `log_catalog_summary`
+
+Re-exported from [`parrot.outputs.a2ui.catalog.log_catalog_summary`](API-Reference-parrot.outputs.a2ui.catalog).

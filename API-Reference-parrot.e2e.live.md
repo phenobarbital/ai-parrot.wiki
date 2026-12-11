@@ -1,6 +1,6 @@
 # parrot.e2e.live
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/e2e/live.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/e2e/live.py)
 
 Live Google budget opt-in gating and the ``mcp-agent`` fixture entry point (FEAT-581, M6).
 

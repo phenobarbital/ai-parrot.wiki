@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.gigsmart.models.common
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/gigsmart/models/common.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/gigsmart/models/common.py)
 
 Common / shared models — Relay pagination generics and OAuth token.
 

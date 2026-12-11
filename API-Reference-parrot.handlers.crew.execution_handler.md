@@ -1,6 +1,6 @@
 # parrot.handlers.crew.execution_handler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/crew/execution_handler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/crew/execution_handler.py)
 
 ## Alias `AgentCrew`
 
@@ -152,3 +152,7 @@ Re-exported from [`parrot.handlers.crew.models.JobStatus`](API-Reference-parrot.
 ## Alias `resolve_session_tenant`
 
 Re-exported from [`parrot.handlers.crew._tenancy.resolve_session_tenant`](API-Reference-parrot.handlers.crew._tenancy).
+
+## Alias `with_request_caller`
+
+Re-exported from [`parrot.handlers.caller_context.with_request_caller`](API-Reference-parrot.handlers.caller_context).

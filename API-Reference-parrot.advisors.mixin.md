@@ -1,6 +1,6 @@
 # parrot.advisors.mixin
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-advisors/src/parrot/advisors/mixin.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-advisors/src/parrot/advisors/mixin.py)
 
 ## Alias `AbstractStore`
 

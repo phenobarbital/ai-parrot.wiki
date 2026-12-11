@@ -1,6 +1,6 @@
 # parrot.models.datasets
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/models/datasets.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/models/datasets.py)
 
 Pydantic models for DatasetManager HTTP operations.
 
@@ -10,6 +10,25 @@ endpoints that manage session-scoped DatasetManager instances.
 ## Class `DatasetAction`
 
 Actions that can be performed on a dataset.
+
+## Class `DatasetContextRequest`
+
+Body of the dataset-context branch of PATCH /api/v1/agents/chat/{agent_id} (FEAT-949).
+
+Built only from the ``dataset_context`` and ``query_slugs`` keys of the request body.
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `dataset_context` | `Optional[str]` | `None` | Context to activate; null clears it |
+| `query_slugs` | `list[ExtraQuerySlug]` |  | Query slugs added to the active catalog |
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `clears_context` | `bool` | Return true when ``dataset_context`` was sent explicitly as null. |
 
 ## Class `DatasetDeleteResponse`
 
@@ -108,3 +127,21 @@ Fields:
 | `columns` | `int` |  | Number of columns |
 | `columns_list` | `list[str]` |  | List of column names |
 | `message` | `str` | `'Dataset uploaded successfully'` |  |
+
+## Class `ExtraQuerySlug`
+
+One client-supplied query slug to add to the active dataset catalog (FEAT-949).
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `slug` | `str` |  | QuerySource slug |
+| `name` | `Optional[str]` | `None` | Dataset name; defaults to the slug |
+| `description` | `Optional[str]` | `None` | Dataset description |
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `dataset_name` | `str` | Return ``name`` when given, otherwise the slug as a valid identifier. |

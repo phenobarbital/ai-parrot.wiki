@@ -1,6 +1,6 @@
 # parrot.interagent.errors
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/interagent/errors.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/interagent/errors.py)
 
 Typed protocol errors shared by Squawk (FEAT-746) and Roost (FEAT-747).
 

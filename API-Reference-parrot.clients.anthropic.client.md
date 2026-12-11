@@ -1,6 +1,6 @@
 # parrot.clients.anthropic.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-client-anthropic/src/parrot/clients/anthropic/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-anthropic/src/parrot/clients/anthropic/client.py)
 
 ## Alias `AIMessage`
 
@@ -21,6 +21,10 @@ Re-exported from [`parrot.conf.ANTHROPIC_AWS_WORKSPACE_ID`](API-Reference-parrot
 ## Alias `AWS_ACCESS_KEY`
 
 Re-exported from [`parrot.conf.AWS_ACCESS_KEY`](API-Reference-parrot.conf).
+
+## Alias `AWS_BEARER_TOKEN_BEDROCK`
+
+Re-exported from [`parrot.conf.AWS_BEARER_TOKEN_BEDROCK`](API-Reference-parrot.conf).
 
 ## Alias `AWS_REGION_NAME`
 
@@ -67,6 +71,7 @@ Attributes:
 
 | Attribute | Type | Description |
 | --- | --- | --- |
+| `supports_enforced_request_tools` | `bool` |  |
 | `version` | `str` |  |
 | `client_type` | `str` |  |
 | `client_name` | `str` |  |
@@ -137,13 +142,16 @@ Returns: `AIMessage`
 
 Resume a suspended model execution.
 
-`resume(session_id: str, user_input: str, state: Dict[str, Any]) -> AIMessage`
+``tools`` re-supplies the per-call tools of the suspended ``ask()``; they are not kept across the pause.
+
+`resume(session_id: str, user_input: str, state: Dict[str, Any], tools: list | None = None) -> AIMessage`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `session_id` | `str` |  | The session ID |
 | `user_input` | `str` |  | The user's input to inject as tool result |
 | `state` | `Dict[str, Any]` |  | The suspended state containing messages and tool_call_id |
+| `tools` | `list \| None` | `None` |  |
 
 Returns: `AIMessage` — The response from the LLM
 
@@ -451,3 +459,7 @@ Re-exported from [`parrot.observability.context.current_user_id`](API-Reference-
 ## Alias `quiet_http_loggers`
 
 Re-exported from [`parrot.utils.http_logging.quiet_http_loggers`](API-Reference-parrot.utils.http_logging).
+
+## Alias `request_scoped_tools`
+
+Re-exported from [`parrot.clients.base.request_scoped_tools`](API-Reference-parrot.clients.base).

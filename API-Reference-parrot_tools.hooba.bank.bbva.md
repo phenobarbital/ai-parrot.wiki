@@ -1,6 +1,6 @@
 # parrot_tools.hooba.bank.bbva
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/hooba/bank/bbva.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/hooba/bank/bbva.py)
 
 BBVA movements export → :class:`BbvaStatement` (FEAT-602 M8).
 

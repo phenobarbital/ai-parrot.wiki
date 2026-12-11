@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.concept_catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/ontology/concept_catalog/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/ontology/concept_catalog/__init__.py)
 
 Concept Catalog sub-package for FEAT-159 Topic-Authority Ontology Curation.
 

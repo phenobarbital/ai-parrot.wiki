@@ -1,6 +1,6 @@
 # parrot.clients.google.reel.download
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-client-google/src/parrot/clients/google/reel/download.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-google/src/parrot/clients/google/reel/download.py)
 
 Bounded, origin-restricted media downloader for provider result URIs (FEAT-564, spec module M4).
 

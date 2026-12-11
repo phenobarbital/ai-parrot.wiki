@@ -1,6 +1,6 @@
 # parrot.integrations.slack.devloop.blocks
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/slack/devloop/blocks.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/slack/devloop/blocks.py)
 
 Block Kit builders for the Slack dev-loop adapter (FEAT-555 M10). Pure functions, no I/O.
 

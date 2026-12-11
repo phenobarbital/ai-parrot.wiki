@@ -1,6 +1,6 @@
 # parrot.registry.capabilities.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/registry/capabilities/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/registry/capabilities/models.py)
 
 Pydantic v2 models for Intent Router and Capability Registry.
 
@@ -52,6 +52,23 @@ Fields:
 ## Class `ResourceType`
 
 Type of resource registered in the capability index.
+
+## Class `RoutedContext`
+
+Outcome of intent routing for one ask()/ask_stream() turn (FEAT-1003).
+
+``context`` replaces the turn's vector context; ``direct_reply`` is returned to the
+user without an LLM call (HITL clarification). At most one of the two is set; both
+``None`` means routing produced nothing and normal retrieval runs.
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `context` | `Optional[str]` | `None` |  |
+| `direct_reply` | `Optional[str]` | `None` |  |
+| `decision` | `Optional[RoutingDecision]` | `None` |  |
+| `trace` | `Optional[RoutingTrace]` | `None` |  |
 
 ## Class `RouterCandidate`
 

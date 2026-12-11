@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.tool
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/dataset_manager/tool.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/dataset_manager/tool.py)
 
 DatasetManager: A Toolkit and Data Catalog for PandasAgent.
 
@@ -18,6 +18,14 @@ Re-exported from [`parrot.auth.resolver.AbstractPermissionResolver`](API-Referen
 ## Alias `AbstractToolkit`
 
 Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.tools.toolkit).
+
+## Alias `CallerScope`
+
+Re-exported from [`parrot.datacatalog.caller.CallerScope`](API-Reference-parrot.datacatalog.caller).
+
+## Alias `DataCatalog`
+
+Re-exported from [`parrot.datacatalog.catalog.DataCatalog`](API-Reference-parrot.datacatalog.catalog).
 
 ## Alias `DataPlanePolicyGuard`
 
@@ -167,15 +175,17 @@ As a Metadata Engine:
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `df_prefix` | `str` | `'df'` |  |
-| `generate_guide` | `bool` | `True` |  |
-| `include_summary_stats` | `bool` | `False` |  |
-| `auto_detect_types` | `bool` | `True` |  |
-| `policy_guard` | `Optional['DatasetPolicyGuard']` | `None` |  |
-| `dataplane_guard` | `Optional['DataPlanePolicyGuard']` | `None` |  |
-| `usage_rules` | `Optional[str]` | `None` |  |
-| `expose_admin_tools` | `bool` | `False` |  |
-| `**kwargs` |  | `{}` |  |
+| `df_prefix` | `str` | `'df'` | Prefix used to name generated DataFrames. |
+| `generate_guide` | `bool` | `True` | Whether to generate the dataset guide. |
+| `include_summary_stats` | `bool` | `False` | Whether the guide includes summary statistics. |
+| `auto_detect_types` | `bool` | `True` | Whether to infer dataset column types. |
+| `policy_guard` | `Optional['DatasetPolicyGuard']` | `None` | Optional dataset-level policy guard. |
+| `dataplane_guard` | `Optional['DataPlanePolicyGuard']` | `None` | Optional data-plane policy guard. |
+| `usage_rules` | `Optional[str]` | `None` | Optional instructions supplied to an LLM using the toolkit. |
+| `expose_admin_tools` | `bool` | `False` | Whether datasource registration tools are LLM-accessible. Cannot be ``True`` when ``data_catalog`` is attached. |
+| `contexts` | `Optional[Dict[str, List[Any]]]` | `None` | Context names mapped to datasource descriptors, activated per session. |
+| `data_catalog` | `Any` | `None` | Optional ``DataCatalog``, ``CatalogGrant``, or grant dict normalized via ``DataCatalog.from_config``. When set, ``expose_admin_tools=True`` raises ``ValueError``. |
+| `**kwargs` |  | `{}` | Additional AbstractToolkit constructor arguments. |
 
 Attributes:
 
@@ -183,7 +193,9 @@ Attributes:
 | --- | --- | --- |
 | `tool_prefix` | `str` |  |
 | `DEFAULT_USAGE_RULES` | `str` |  |
+| `data_catalog` | `Optional['DataCatalog']` |  |
 | `expose_admin_tools` | `bool` |  |
+| `contexts` | `Dict[str, List[Any]]` |  |
 | `df_guide` | `str` |  |
 
 ### Method `DatasetManager.set_on_change`
@@ -296,7 +308,7 @@ fetch steps.
 Exactly one of ``query_slug``, ``query``, ``table``, or ``dataframe``
 must be provided.
 
-`add_dataset(name: str, *, description: Optional[str] = None, query_slug: Optional[str] = None, query: Optional[str] = None, table: Optional[str] = None, dataframe: Optional[pd.DataFrame] = None, driver: Optional[str] = None, dsn: Optional[str] = None, credentials: Optional[Dict[str, Any]] = None, conditions: Optional[Dict[str, Any]] = None, sql: Optional[str] = None, filter: Optional[Dict[str, Any]] = None, metadata: Optional[Dict[str, Any]] = None, is_active: bool = True, permanent_filter: Optional[Dict[str, Any]] = None, computed_columns: Optional[List[Any]] = None, usage_guidance: Optional[Dict[str, List[str]]] = None) -> str`
+`add_dataset(name: str, *, description: Optional[str] = None, query_slug: Optional[str] = None, query: Optional[str] = None, table: Optional[str] = None, dataframe: Optional[pd.DataFrame] = None, driver: Optional[str] = None, dsn: Optional[str] = None, credentials: Optional[Dict[str, Any]] = None, conditions: Optional[Dict[str, Any]] = None, sql: Optional[str] = None, filter: Optional[Dict[str, Any]] = None, metadata: Optional[Dict[str, Any]] = None, is_active: bool = True, permanent_filter: Optional[Dict[str, Any]] = None, computed_columns: Optional[List[Any]] = None, usage_guidance: Optional[Dict[str, List[str]]] = None, tenant: Optional[str] = None, require_filterable: bool = False) -> str`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -317,6 +329,8 @@ must be provided.
 | `permanent_filter` | `Optional[Dict[str, Any]]` | `None` | Optional dict of equality conditions that are always applied when fetching data. For ``query_slug`` mode, merged into QS conditions. For ``table`` mode, injected as a WHERE clause. Ignored for ``dataframe`` and ``query`` modes. |
 | `computed_columns` | `Optional[List[Any]]` | `None` |  |
 | `usage_guidance` | `Optional[Dict[str, List[str]]]` | `None` |  |
+| `tenant` | `Optional[str]` | `None` | QuerySource tenant that owns the slug (``query_slug`` mode only). |
+| `require_filterable` | `bool` | `False` | Refuse a slug that would ignore ``permanent_filter``. |
 
 Returns: `str` — Confirmation message with shape.
 
@@ -712,6 +726,37 @@ Raises:
 
 - `ValueError` — If ``catalog_params`` is not provided.
 - `RuntimeError` — If table creation or write fails.
+
+### Method `DatasetManager.load_catalog`
+
+Resolve the view for ``caller`` and replay its descriptors on this manager.
+
+Resolves the catalog view for ``caller`` (default: ``current_caller()``) and registers
+its ``datasources()`` through ``replay_datasources``. Returns the registered names.
+With no catalog returns ``[]``. An anonymous caller gets public entries only. Never
+registers on a shared instance for a specific user: callers use it on the per-session
+manager (FEAT-949).
+
+`load_catalog(caller: CallerScope | None = None) -> list[str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `caller` | `CallerScope \| None` | `None` | Optional caller scope. Defaults to ``current_caller()``. |
+
+Returns: `list[str]` — Names of datasource descriptors registered successfully on this manager.
+
+### Method `DatasetManager.bind_catalog_source`
+
+Apply a catalog entry's restrictions to the source registered under ``name``.
+
+A no-op for datasources that did not come from the data catalog.
+
+`bind_catalog_source(name: str, metadata: Optional[Dict[str, Any]]) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `name` | `str` |  |  |
+| `metadata` | `Optional[Dict[str, Any]]` |  |  |
 
 ### Method `DatasetManager.replay_datasources`
 
@@ -1609,6 +1654,10 @@ Re-exported from [`parrot.tools.dataset_manager.spatial.contracts.SpatialLayerRe
 ## Alias `SpatialResult`
 
 Re-exported from [`parrot.tools.dataset_manager.spatial.contracts.SpatialResult`](API-Reference-parrot.tools.dataset_manager.spatial.contracts).
+
+## Alias `current_caller`
+
+Re-exported from [`parrot.datacatalog.caller.current_caller`](API-Reference-parrot.datacatalog.caller).
 
 ## Alias `lazy_import`
 

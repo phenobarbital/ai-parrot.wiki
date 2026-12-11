@@ -1,6 +1,6 @@
 # parrot_tools.querysource.results
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/querysource/results.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/querysource/results.py)
 
 Shape QuerySource results into bounded, JSON-safe Pydantic models (spec §3 M5, S8/S9).
 

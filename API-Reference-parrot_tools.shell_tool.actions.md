@@ -1,6 +1,6 @@
 # parrot_tools.shell_tool.actions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/shell_tool/actions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/shell_tool/actions.py)
 
 ## Alias `ActionResult`
 
@@ -80,7 +80,13 @@ Read a file's content, with optional max bytes and encoding.
 
 ## Class `RunCommand`
 
-Run a shell command via /bin/sh -lc 'command'.
+Run a shell command via ``/bin/sh -lc 'command'``.
+
+Under a ``sandbox_dir`` the shell is ``/bin/sh -c``: a login shell sources
+``/etc/profile`` and ``$HOME/.profile``, code the sanitizer never sees.
+There, while ``run()`` holds the sandbox's lock, the command is checked again,
+and a command that runs git first gets the repository check
+(``_git_preflight_problem``).
 
 ## Class `WriteFile`
 

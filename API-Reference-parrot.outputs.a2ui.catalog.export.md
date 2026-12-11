@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog.export
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/export.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/export.py)
 
 ``export_catalog_definition`` — the parrot catalog's ``catalog_definition.json``
 (Module 5, FEAT-470 TASK-2540); ``export_functions``/``agent_capabilities``
@@ -66,11 +66,12 @@ function.
 Tools already excluded from ``executor.list_functions()`` (i.e.
 ``a2ui_hidden=True``, TASK-2570) never reach this function at all.
 
-`export_functions(executor: FunctionExecutor) -> dict[str, dict[str, Any]]`
+`export_functions(executor: FunctionExecutor, *, catalog_id: str = DEFAULT_CATALOG_ID) -> dict[str, dict[str, Any]]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `executor` | `FunctionExecutor` |  | The agent's ``FunctionExecutor`` (``ToolManagerExecutor`` in production). |
+| `catalog_id` | `str` | `DEFAULT_CATALOG_ID` |  |
 
 Returns: `dict[str, dict[str, Any]]` — ``{name: {..args schema.., "returnType", "allowedCallers", "requiresUserActivation"}}`` — the same flat shape func:`export_catalog_definition` already uses for catalog-registered functions (``catalog_definition.json#/$defs/FunctionDefinition`` has ``unevaluatedProperties: false``, so the args schema keys and the three metadata keys must sit at the same level).
 
@@ -78,6 +79,34 @@ Raises:
 
 - `ValueError` — On any name collision (Basic Catalog, parrot catalog, or
 another tool after sanitization).
+
+## Function `function_document`
+
+Build one catalog function entry (``FunctionCallValidationSchema`` wrapper).
+
+Shared by :func:`export_functions` and the catalog-function loop of
+:func:`export_catalog_definition`, so both produce identical entries.
+``catalogId`` is optional but, when present, must equal ``catalog_id``;
+``args`` is required whenever ``{}`` does not validate against
+``args_schema``.
+
+`function_document(name: str, args_schema: dict[str, Any], *, catalog_id: str, return_type: str, allowed_callers: str, requires_user_activation: bool) -> dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `name` | `str` |  |  |
+| `args_schema` | `dict[str, Any]` |  |  |
+| `catalog_id` | `str` |  |  |
+| `return_type` | `str` |  |  |
+| `allowed_callers` | `str` |  |  |
+| `requires_user_activation` | `bool` |  |  |
+
+Returns: `dict[str, Any]`
+
+Raises:
+
+- `ValueError` — If ``requires_user_activation`` is set with a caller other
+than ``rendererOnly``.
 
 ## Function `write_catalog_definition`
 

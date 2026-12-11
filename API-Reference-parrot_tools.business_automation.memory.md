@@ -1,6 +1,6 @@
 # parrot_tools.business_automation.memory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/business_automation/memory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/business_automation/memory.py)
 
 gestoria wiki plane + Obsidian mirror (FEAT-453, Module 10, Goal G8).
 

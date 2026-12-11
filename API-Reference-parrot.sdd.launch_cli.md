@@ -1,6 +1,6 @@
 # parrot.sdd.launch_cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/sdd/launch_cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/sdd/launch_cli.py)
 
 `parrot sdd launch worker|brief|fix` — the three interactive entry points of an SDD cycle (FEAT-633, C30 item 5).
 
@@ -56,3 +56,14 @@ Prepare FEATURE and launch its sdd-worker console.
 | `host` | `str` |  |  |
 | `env_assignments` | `tuple[str, ...]` |  |  |
 | `claude_args` | `tuple[str, ...]` |  |  |
+
+## Function `workers`
+
+Print this repository's live workers and the remaining /sdd-fix capacity (read-only).
+
+`workers(ctx: click.Context, as_json: bool) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `ctx` | `click.Context` |  |  |
+| `as_json` | `bool` |  |  |

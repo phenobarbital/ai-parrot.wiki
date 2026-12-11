@@ -1,6 +1,6 @@
 # parrot.handlers.prompt
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/prompt.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/prompt.py)
 
 HTTP handler for runtime system-prompt fine-tuning — ``/api/v1/agents/prompt``.
 
@@ -142,3 +142,7 @@ Re-exported from [`parrot.bots.prompts.layers.USER_SESSION_LAYER`](API-Reference
 ## Alias `dynamic_values`
 
 Re-exported from [`parrot.bots.dynamic_values.dynamic_values`](API-Reference-parrot.bots.dynamic_values).
+
+## Alias `with_request_caller`
+
+Re-exported from [`parrot.handlers.caller_context.with_request_caller`](API-Reference-parrot.handlers.caller_context).

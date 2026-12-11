@@ -1,6 +1,6 @@
 # parrot.services.connection_push
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/services/connection_push.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/services/connection_push.py)
 
 Per-principal Redis fan-out of connection events (FEAT-777 M1).
 

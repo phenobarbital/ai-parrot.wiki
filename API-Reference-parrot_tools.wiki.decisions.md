@@ -1,6 +1,6 @@
 # parrot_tools.wiki.decisions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/wiki/decisions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/wiki/decisions.py)
 
 Decision plane tools and toolkit (moved from parrot.knowledge.wiki.decisions — FEAT-540 M3).
 

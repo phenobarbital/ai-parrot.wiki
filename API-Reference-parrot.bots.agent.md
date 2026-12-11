@@ -1,6 +1,6 @@
 # parrot.bots.agent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/agent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/agent.py)
 
 ## Alias `AGENTS_DIR`
 
@@ -70,7 +70,7 @@ Features:
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `name` | `str` | `'Agent'` |  |
-| `agent_id` | `str` | `'agent'` |  |
+| `agent_id` | `Optional[str]` | `None` |  |
 | `use_llm` | `str` | `'google'` |  |
 | `llm` | `str` | `None` |  |
 | `tools` | `List[AbstractTool]` | `None` |  |
@@ -103,6 +103,7 @@ Attributes:
 | `speech_tts_options` | `Dict[str, Any]` |  |
 | `agent_id` | `Optional[str]` |  |
 | `agent_name` | `Optional[str]` |  |
+| `a2ui_authoring` | `bool` |  |
 
 ### Method `BasicAgent.configure`
 
@@ -113,6 +114,10 @@ registered ``WorkingMemoryToolkit`` needs an async round-trip to each
 tool's worker process (``snapshot()``) and therefore cannot run in
 the synchronous ``__init__`` anymore — it runs here instead, after
 the base configuration completes.
+
+FEAT-1002 (TASK-6305): the A2UI authoring toolkit and prompt bootstrap
+install BEFORE ``super().configure(app)`` so both the normal and the
+streaming prompt paths see the four ``a2ui_*`` tools and the bootstrap.
 
 `configure(app=None) -> None`
 

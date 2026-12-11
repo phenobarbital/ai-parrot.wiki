@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.excel_analyzer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/dataset_manager/excel_analyzer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/dataset_manager/excel_analyzer.py)
 
 Excel Structure Analysis Engine.
 

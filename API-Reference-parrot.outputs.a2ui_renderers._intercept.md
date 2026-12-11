@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui_renderers._intercept
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-visualizations/src/parrot/outputs/a2ui_renderers/_intercept.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-visualizations/src/parrot/outputs/a2ui_renderers/_intercept.py)
 
 Catalog-aware renderer interception helpers (FEAT-529 Module 0).
 

@@ -1,6 +1,6 @@
 # parrot_loaders.videounderstanding
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-loaders/src/parrot_loaders/videounderstanding.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-loaders/src/parrot_loaders/videounderstanding.py)
 
 ## Alias `BaseVideoLoader`
 
@@ -17,7 +17,7 @@ Extracts step-by-step instructions and spoken text from training videos.
 | `tokenizer` | `Union[str, Callable]` | `None` |  |
 | `text_splitter` | `Union[str, Callable]` | `None` |  |
 | `source_type` | `str` | `'video_understanding'` |  |
-| `model` | `str` | `'gemini-3.1-pro-preview'` |  |
+| `model` | `str` | `'gemini-4-neon'` |  |
 | `temperature` | `float` | `0.2` |  |
 | `prompt` | `Optional[str]` | `None` |  |
 | `custom_instructions` | `Optional[str]` | `None` |  |

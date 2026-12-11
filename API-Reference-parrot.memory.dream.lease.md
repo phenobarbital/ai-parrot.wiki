@@ -1,6 +1,6 @@
 # parrot.memory.dream.lease
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/dream/lease.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/memory/dream/lease.py)
 
 SchedulerLease — exactly one dream scheduler per agent across processes (FEAT-889 M4).
 

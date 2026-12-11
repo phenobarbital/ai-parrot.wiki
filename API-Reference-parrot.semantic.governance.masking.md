@@ -1,6 +1,6 @@
 # parrot.semantic.governance.masking
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-semantic/src/parrot/semantic/governance/masking.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-semantic/src/parrot/semantic/governance/masking.py)
 
 Rewrite projected masked columns per MaskRule.strategy (null / md5-hash / partial).
 
@@ -23,6 +23,10 @@ Re-exported from [`parrot.semantic.loader.PhysicalSchema`](API-Reference-parrot.
 ## Alias `SemanticAccessError`
 
 Re-exported from [`parrot.semantic.errors.SemanticAccessError`](API-Reference-parrot.semantic.errors).
+
+## Alias `SqlAnalysisError`
+
+Re-exported from [`parrot.security.sql_analysis.SqlAnalysisError`](API-Reference-parrot.security.sql_analysis).
 
 ## Function `apply_masks`
 
@@ -49,3 +53,7 @@ Returns: `tuple[exp.Expression, tuple[str, ...], set[int]]` — The rewritten tr
 Raises:
 
 - `SemanticAccessError` — When masked lineage cannot be placed safely.
+
+## Alias `resolve_positional_dependencies`
+
+Re-exported from [`parrot.security.sql_analysis.resolve_positional_dependencies`](API-Reference-parrot.security.sql_analysis).

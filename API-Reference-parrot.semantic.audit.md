@@ -1,6 +1,6 @@
 # parrot.semantic.audit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-semantic/src/parrot/semantic/audit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-semantic/src/parrot/semantic/audit.py)
 
 Signed semantic audit ledger (spec §3 Module 8, §8 Q3/Q5).
 

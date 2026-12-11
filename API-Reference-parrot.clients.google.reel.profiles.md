@@ -1,6 +1,6 @@
 # parrot.clients.google.reel.profiles
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-client-google/src/parrot/clients/google/reel/profiles.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-google/src/parrot/clients/google/reel/profiles.py)
 
 API-specific video model capability registry (FEAT-564, spec module M2).
 

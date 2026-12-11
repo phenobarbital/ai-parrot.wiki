@@ -1,6 +1,6 @@
 # parrot.clients.zai.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-client-zai/src/parrot/clients/zai/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-zai/src/parrot/clients/zai/client.py)
 
 ## Alias `AIMessage`
 
@@ -13,6 +13,10 @@ Re-exported from [`parrot.models.CompletionUsage`](API-Reference-parrot.models).
 ## Alias `HistoryMessage`
 
 Re-exported from [`parrot.memory.render.HistoryMessage`](API-Reference-parrot.memory.render).
+
+## Alias `HitlAuditUnavailable`
+
+Re-exported from [`parrot.human.journal.HitlAuditUnavailable`](API-Reference-parrot.human.journal).
 
 ## Alias `InvokeError`
 
@@ -153,18 +157,21 @@ Raises:
 
 Resume a suspended ZaiClient execution after a HandoffTool / HITL pause.
 
+``tools`` re-supplies the per-call tools of the suspended ``ask()``; they are not kept across the pause.
+
 Injects *user_input* into the suspended message history (as a ``tool``
 role message when ``state["tool_call_id"]`` is present, otherwise as a
 ``user`` message) and continues the tool-call loop until a final
 response is produced.
 
-`resume(session_id: str, user_input: str, state: Dict[str, Any]) -> AIMessage`
+`resume(session_id: str, user_input: str, state: Dict[str, Any], tools: list | None = None) -> AIMessage`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `session_id` | `str` |  | Session identifier propagated to any :class:`~parrot.core.exceptions.HumanInteractionInterrupt` raised inside the loop. |
 | `user_input` | `str` |  | User reply to inject as the resumption value. |
 | `state` | `Dict[str, Any]` |  | Suspended execution state.  Expected keys:  - ``messages`` (``list``): OpenAI-style message dicts. - ``tool_call_id`` (``str``, optional): ID of the paused tool   call.  When present *user_input* is injected as a ``tool``   result; otherwise it is injected as a ``user`` turn. - ``model`` / ``agent_name`` (``str``, optional): Model   override. - ``user_id`` (``str``, optional): Propagated to the returned   :class:`AIMessage`. |
+| `tools` | `list \| None` | `None` |  |
 
 Returns: `AIMessage` — class:`AIMessage` with the final assistant response and all tool calls executed during resumption.
 
@@ -226,3 +233,7 @@ Re-exported from [`parrot.observability.context.current_session_id`](API-Referen
 ## Alias `current_user_id`
 
 Re-exported from [`parrot.observability.context.current_user_id`](API-Reference-parrot.observability.context).
+
+## Alias `request_scoped_tools`
+
+Re-exported from [`parrot.clients.base.request_scoped_tools`](API-Reference-parrot.clients.base).

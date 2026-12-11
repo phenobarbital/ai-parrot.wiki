@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.standup.collectors.decisions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/standup/collectors/decisions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/standup/collectors/decisions.py)
 
 Collect decisions items without making missing sources fatal.
 

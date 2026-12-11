@@ -1,6 +1,6 @@
 # parrot.handlers.infographic
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/infographic.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/infographic.py)
 
 HTTP handler for get_infographic() generation, plus template and theme
 discovery/registration endpoints.
@@ -128,3 +128,7 @@ Re-exported from [`parrot.helpers.infographics.register_theme`](API-Reference-pa
 ## Alias `render_deterministic`
 
 Re-exported from [`parrot.handlers.infographic_render.render_deterministic`](API-Reference-parrot.handlers.infographic_render).
+
+## Alias `resolve_request_tenant`
+
+Re-exported from [`parrot.handlers.scope.resolve_request_tenant`](API-Reference-parrot.handlers.scope).

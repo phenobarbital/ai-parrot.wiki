@@ -1,6 +1,6 @@
 # parrot.observability.recorders.logging_recorder
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/observability/recorders/logging_recorder.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/observability/recorders/logging_recorder.py)
 
 LoggingUsageRecorder — zero-infra usage backend that logs one line per call.
 

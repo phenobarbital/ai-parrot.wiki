@@ -1,6 +1,6 @@
 # parrot.clients.budget
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/clients/budget.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/clients/budget.py)
 
 Question token budget ledger and public feature entry point (FEAT-550, spec §2.2/§2.3/§3 M1).
 

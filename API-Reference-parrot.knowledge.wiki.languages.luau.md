@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.languages.luau
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/languages/luau.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/languages/luau.py)
 
 Luau/Lua plugin for the wiki repo scanner (FEAT-532 TASK-2899).
 

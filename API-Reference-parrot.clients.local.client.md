@@ -1,6 +1,6 @@
 # parrot.clients.local.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-client-local/src/parrot/clients/local/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-local/src/parrot/clients/local/client.py)
 
 LocalLLM client for AI-Parrot.
 
@@ -160,3 +160,7 @@ Re-exported from [`parrot.clients.openai_base.OpenAIBaseClient`](API-Reference-p
 Re-exported from [`parrot.models.StructuredOutputConfig`](API-Reference-parrot.models).
 
 ## Attribute `logger`
+
+## Alias `request_scoped_tools`
+
+Re-exported from [`parrot.clients.base.request_scoped_tools`](API-Reference-parrot.clients.base).

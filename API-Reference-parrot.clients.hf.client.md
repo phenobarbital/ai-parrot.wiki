@@ -1,6 +1,6 @@
 # parrot.clients.hf.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-client-hf/src/parrot/clients/hf/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-hf/src/parrot/clients/hf/client.py)
 
 TransformersClient for ai-parrot framework.
 Supports micro-LLMs from HuggingFace transformers for small tasks.

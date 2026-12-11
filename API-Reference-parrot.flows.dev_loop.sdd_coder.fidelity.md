@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.fidelity
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/fidelity.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/fidelity.py)
 
 File-fidelity gate for coder branches (spec G7/AC-7, design research S5).
 
@@ -17,6 +17,7 @@ Fields:
 | `changed` | `List[str]` |  |  |
 | `unexpected` | `List[str]` |  |  |
 | `sdd_touched` | `List[str]` |  |  |
+| `host_protected` | `List[str]` |  |  |
 
 ## Attribute `PROTECTED_SDD_PREFIXES`
 
@@ -57,12 +58,13 @@ Returns: `List[str]`
 
 ## Function `check_fidelity`
 
-ok ⇔ changed ⊆ expected, and no changed `sdd/` path is undeclared or protected.
+ok ⇔ changed ⊆ expected, and no changed `sdd/` path is undeclared or protected, and no agent configuration.
 
 A path under `sdd/` that the task itself declares (e.g. `sdd/WORKFLOW.md`,
 `sdd/templates/*.md`) is a normal deliverable (FEAT-597 AC4). Paths under
 `PROTECTED_SDD_PREFIXES` are orchestrator-owned state and fail even when
-declared (AC5).
+declared (AC5). The same holds for host-applied agent configuration under
+`.claude/` (`is_protected_agent_config`): declaring it never lets a coder change it.
 
 `check_fidelity(expected: List[str], changed: List[str]) -> FidelityReport`
 
@@ -72,6 +74,10 @@ declared (AC5).
 | `changed` | `List[str]` |  |  |
 
 Returns: `FidelityReport`
+
+## Alias `is_protected_agent_config`
+
+Re-exported from [`parrot.flows.dev_loop.protected_paths.is_protected_agent_config`](API-Reference-parrot.flows.dev_loop.protected_paths).
 
 ## Function `is_protected_sdd_path`
 

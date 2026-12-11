@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog.parrot.infocard
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/infocard.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/infocard.py)
 
 A2UI ``InfoCard`` catalog component (Module 5, FEAT-470 TASK-2539).
 
@@ -44,6 +44,10 @@ Lower an InfoCard to a Basic Catalog ``Card{child: Column}`` tree.
 | `data_model` | `dict[str, Any]` |  |  |
 
 Returns: `BasicTree`
+
+## Alias `LENGTH_CAPS`
+
+Re-exported from [`parrot.outputs.a2ui.catalog.parrot._interactions.LENGTH_CAPS`](API-Reference-parrot.outputs.a2ui.catalog.parrot._interactions).
 
 ## Alias `register_component`
 

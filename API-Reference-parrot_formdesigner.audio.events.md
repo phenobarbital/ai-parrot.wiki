@@ -1,6 +1,6 @@
 # parrot_formdesigner.audio.events
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/parrot-formdesigner/src/parrot_formdesigner/audio/events.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/parrot-formdesigner/src/parrot_formdesigner/audio/events.py)
 
 Audio form protocol v2 events (FEAT-649).
 
@@ -50,6 +50,8 @@ Attributes:
 | `error` | `str` |  |
 | `code` | `str \| None` |  |
 | `value` | `Any` |  |
+| `audio_keys` | `list[str] \| None` |  |
+| `v1_error` | `str \| None` |  |
 
 ## Class `AnswerSelection`
 
@@ -183,6 +185,7 @@ Attributes:
 | `answers` | `dict[str, Any]` |  |
 | `stored_in` | `str \| None` |  |
 | `plausibility_summary` | `dict[str, Any] \| None` |  |
+| `audio_keys` | `list[str] \| None` |  |
 
 ## Class `GoBack`
 
@@ -377,6 +380,7 @@ Attributes:
 | --- | --- | --- |
 | `type` | `Literal['review_prompt']` |  |
 | `text` | `str \| None` |  |
+| `audio_keys` | `list[str] \| None` |  |
 
 ## Class `ReviewStart`
 

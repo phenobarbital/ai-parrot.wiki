@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/base.py)
 
 A2UI component catalog — contract types and registry internals (Module 2).
 

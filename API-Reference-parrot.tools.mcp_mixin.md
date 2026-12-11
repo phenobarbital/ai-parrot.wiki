@@ -1,6 +1,6 @@
 # parrot.tools.mcp_mixin
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/mcp_mixin.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/mcp_mixin.py)
 
 MCP Tool Manager Mixin - Adds MCP server capabilities to ToolManager.
 

@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog.parrot._derive
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/_derive.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/_derive.py)
 
 Derive parrot-catalog component schemas from the structured config models.
 

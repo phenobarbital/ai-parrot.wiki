@@ -1,6 +1,6 @@
 # parrot.e2e.screencast
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/e2e/screencast.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/e2e/screencast.py)
 
 In-connection operational screencast recorder for E2E exploration (FEAT-762 M1).
 

@@ -1,6 +1,6 @@
 # parrot_tools.querysource.catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/querysource/catalog.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/querysource/catalog.py)
 
 Slug catalog over public.queries with explicit tenant checks (spec §3 M4).
 
@@ -48,6 +48,8 @@ Reads/writes public.queries through QueryModel with a per-call connection (S1); 
 | --- | --- | --- | --- |
 | `dsn` | `str` |  |  |
 | `guard` | `TenantGuard` |  |  |
+| `data_catalog` | `Any` | `None` |  |
+| `allow_uncataloged` | `bool` | `False` |  |
 
 ### Method `SlugCatalog.open`
 
@@ -78,7 +80,7 @@ Returns: `SlugRecord`
 
 ### Method `SlugCatalog.get_allowed`
 
-get() then guard.assert_allowed() — unchanged rule, now tenant-aware.
+Load a slug, apply the tenant guard, and authorize it against one catalog view.
 
 `get_allowed(slug: str, *, tenant: str | None = None) -> SlugRecord`
 
@@ -91,7 +93,7 @@ Returns: `SlugRecord`
 
 ### Method `SlugCatalog.list`
 
-tenant=None: existing QueryModel path over public.queries; tenant set: repo.list(store, params).
+List definitions and return only records authorized by one catalog view.
 
 `list(*, search: str | None, program: str | None, limit: int, tenant: str | None = None) -> list[SlugRecord]`
 
@@ -103,6 +105,25 @@ tenant=None: existing QueryModel path over public.queries; tenant set: repo.list
 | `tenant` | `str \| None` | `None` |  |
 
 Returns: `list[SlugRecord]`
+
+### Method `SlugCatalog.forced_tenant_conditions`
+
+Return forced template tenant conditions from the current authorized call.
+
+Must follow a successful :meth:`get_allowed` for the same slug and tenant in the same task.
+
+`forced_tenant_conditions(slug: str, *, tenant: str | None) -> dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `slug` | `str` |  |  |
+| `tenant` | `str \| None` |  |  |
+
+Returns: `dict[str, Any]`
+
+Raises:
+
+- `CatalogAccessDenied` — No matching authorization is bound (never under ``TRUSTED_INTERNAL``).
 
 ### Method `SlugCatalog.list_programs`
 
@@ -154,6 +175,8 @@ Redacted view of one public.queries row (never source/params/attributes/dwh_*/ca
 | `grouping` | `list[str]` | `list()` |  |
 | `query_raw` | `str \| None` | `None` |  |
 | `pipeline` | `dict[str, Any] \| None` | `None` |  |
+| `is_raw` | `bool` | `False` |  |
+| `definition` | `Any` | `None` |  |
 
 Fields:
 
@@ -173,6 +196,8 @@ Fields:
 | `grouping` | `list[str]` | `field(default_factory=list)` |  |
 | `query_raw` | `str \| None` | `None` |  |
 | `pipeline` | `dict[str, Any] \| None` | `None` |  |
+| `is_raw` | `bool` | `False` |  |
+| `definition` | `Any` | `field(default=None, repr=False, compare=False)` |  |
 
 Attributes:
 

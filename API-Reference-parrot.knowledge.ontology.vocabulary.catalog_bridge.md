@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.vocabulary.catalog_bridge
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/ontology/vocabulary/catalog_bridge.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/ontology/vocabulary/catalog_bridge.py)
 
 Publish a tenant's reviewed concept catalog into the vocabulary store (FEAT-824).
 

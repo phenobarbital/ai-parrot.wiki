@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.types.endcap_no_shelves_promotional
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/types/endcap_no_shelves_promotional.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/types/endcap_no_shelves_promotional.py)
 
 EndcapNoShelvesPromotional on the shared planogram cycle (FEAT-612).
 

@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.perception.shapes
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/perception/shapes.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/perception/shapes.py)
 
 Profile-driven classical-CV shape proposer (FEAT-574). Pure and picklable.
 

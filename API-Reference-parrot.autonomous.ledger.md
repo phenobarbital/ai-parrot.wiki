@@ -1,6 +1,6 @@
 # parrot.autonomous.ledger
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/autonomous/ledger.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/autonomous/ledger.py)
 
 Typed Event Ledger for the autonomous harness.
 
@@ -105,6 +105,14 @@ one opening class and no closing class in the ledger.
 `find_incomplete() -> list[IncompleteExecution]`
 
 Returns: `list[IncompleteExecution]` — List of ``IncompleteExecution`` objects, one per open trace.
+
+## Alias `INVOKE_CONTENT_EVENTS`
+
+Re-exported from [`parrot.core.events.lifecycle.events.invoke.INVOKE_CONTENT_EVENTS`](API-Reference-parrot.core.events.lifecycle.events.invoke).
+
+## Alias `INVOKE_CONTENT_FIELDS`
+
+Re-exported from [`parrot.core.events.lifecycle.events.invoke.INVOKE_CONTENT_FIELDS`](API-Reference-parrot.core.events.lifecycle.events.invoke).
 
 ## Class `InMemoryLedgerBackend`
 

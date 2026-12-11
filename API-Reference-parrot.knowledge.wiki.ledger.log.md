@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.ledger.log
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/log.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/log.py)
 
 ## Alias `LedgerEvent`
 
@@ -121,4 +121,12 @@ Raises:
 - `asyncio.CancelledError` — If the caller is cancelled after the append is dispatched. The append is
 still drained before cancellation is re-raised; a failed drain is chained as its cause.
 
+## Alias `emit_timing`
+
+Re-exported from [`parrot.knowledge.wiki.timing.emit_timing`](API-Reference-parrot.knowledge.wiki.timing).
+
 ## Attribute `logger`
+
+## Alias `timing_outcome`
+
+Re-exported from [`parrot.knowledge.wiki.timing.timing_outcome`](API-Reference-parrot.knowledge.wiki.timing).

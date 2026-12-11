@@ -1,6 +1,6 @@
 # parrot.handlers.studio.byok
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/studio/byok.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/studio/byok.py)
 
 BYOK — per-user LLM API keys (FEAT-467 TASK-2516).
 

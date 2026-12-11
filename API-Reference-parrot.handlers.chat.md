@@ -1,6 +1,6 @@
 # parrot.handlers.chat
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/chat.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/chat.py)
 
 ## Alias `AbstractBot`
 
@@ -286,6 +286,18 @@ Re-exported from [`parrot._imports.lazy_import`](API-Reference-parrot._imports).
 
 Re-exported from [`parrot.handlers.scope.resolve_request_tenant`](API-Reference-parrot.handlers.scope).
 
+## Alias `restrict_llm_override`
+
+Re-exported from [`parrot.handlers.client_input.restrict_llm_override`](API-Reference-parrot.handlers.client_input).
+
+## Alias `sanitize_search_params`
+
+Re-exported from [`parrot.handlers.client_input.sanitize_search_params`](API-Reference-parrot.handlers.client_input).
+
 ## Alias `studio_scope_kwargs`
 
 Re-exported from [`parrot.handlers.studio.access.studio_scope_kwargs`](API-Reference-parrot.handlers.studio.access).
+
+## Alias `with_request_caller`
+
+Re-exported from [`parrot.handlers.caller_context.with_request_caller`](API-Reference-parrot.handlers.caller_context).

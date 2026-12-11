@@ -1,6 +1,6 @@
 # parrot.bots.data
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/data.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/data.py)
 
 PandasAgent.
 A specialized agent for data analysis using pandas DataFrames.
@@ -20,6 +20,10 @@ Re-exported from [`parrot.tools.AbstractTool`](API-Reference-parrot.tools).
 ## Alias `AgentResponse`
 
 Re-exported from [`parrot.models.responses.AgentResponse`](API-Reference-parrot.models.responses).
+
+## Alias `BaseBot`
+
+Re-exported from [`parrot.bots.base.BaseBot`](API-Reference-parrot.bots.base).
 
 ## Alias `BasicAgent`
 
@@ -154,7 +158,8 @@ Use ``dm`` as this request's DatasetManager without attaching it to the shared a
 
 Every read of ``self._dataset_manager``, ``self.dataframes`` and ``self.df_metadata`` in the current
 context (the per-request data tool bundle, the prompt catalog, Prophet, drained artifacts) reads ``dm``
-until the block exits; other requests keep their own. The caller wires ``dm``'s change callbacks.
+until the block exits; other requests keep their own. The ``dataset_*`` tools already registered from
+the agent's own DatasetManager are served by ``dm`` too. The caller wires ``dm``'s change callbacks.
 Nothing on the shared agent is written while ``dm`` is bound, so exit only unbinds it, unless
 :meth:`attach_dm` replaced the agent's own DatasetManager meanwhile: then the agent-level state is
 synced from the new one.
@@ -214,10 +219,10 @@ Ask the agent a question about the data.
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `question` | `str` |  | Question to ask |
-| `response_model` | `type[BaseModel] \| None` | `None` |  |
+| `response_model` | `type[BaseModel] \| None` | `None` | Pydantic model for structured output; forwarded to ``ask()`` as ``structured_output`` (an explicit ``structured_output=`` keyword wins). |
 | `**kwargs` |  | `{}` | Additional parameters |
 
-Returns: `AgentResponse` — AgentResponse with answer and metadata
+Returns: `AgentResponse` — AgentResponse with answer and metadata. An internal LLM call (:mod:`parrot.bots.internal_call`) returns the raw ``AIMessage``.
 
 ### Method `PandasAgent.ask`
 
@@ -483,6 +488,10 @@ Re-exported from [`parrot.outputs.a2ui.inline.prompt.build_component_prompt`](AP
 
 Re-exported from [`parrot.outputs.a2ui.catalog._model.component_model`](API-Reference-parrot.outputs.a2ui.catalog._model).
 
+## Alias `current_hitl_message`
+
+Re-exported from [`parrot.human.ingress.current_hitl_message`](API-Reference-parrot.human.ingress).
+
 ## Alias `current_memory_exposure`
 
 Re-exported from [`parrot.memory.agent_memory.runtime.current_memory_exposure`](API-Reference-parrot.memory.agent_memory.runtime).
@@ -518,6 +527,14 @@ Re-exported from [`parrot.outputs.a2ui.emission.finalize_a2ui_response`](API-Ref
 ## Alias `get_component_hint`
 
 Re-exported from [`parrot.registry.routing.route_labels.get_component_hint`](API-Reference-parrot.registry.routing.route_labels).
+
+## Alias `hitl_message_scope`
+
+Re-exported from [`parrot.human.ingress.hitl_message_scope`](API-Reference-parrot.human.ingress).
+
+## Alias `in_internal_llm_call`
+
+Re-exported from [`parrot.bots.internal_call.in_internal_llm_call`](API-Reference-parrot.bots.internal_call).
 
 ## Alias `is_inline_component`
 

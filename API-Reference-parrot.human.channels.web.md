@@ -1,6 +1,6 @@
 # parrot.human.channels.web
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/human/channels/web.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/human/channels/web.py)
 
 WebHumanChannel — delivers HITL interactions over WebSocket.
 
@@ -13,6 +13,10 @@ The HTTP POST endpoint (:class:`~parrot.handlers.web_hitl.HITLResponseHandler`)
 reaches the manager *directly* via ``manager.receive_response()``, so this
 channel stores the response callback (required by the ``HumanChannel``
 contract) but does not invoke it itself.
+
+## Alias `COMMENT_MAX_LENGTH`
+
+Re-exported from [`parrot.human.models.COMMENT_MAX_LENGTH`](API-Reference-parrot.human.models).
 
 ## Alias `ESCALATE_OPTION_KEY`
 

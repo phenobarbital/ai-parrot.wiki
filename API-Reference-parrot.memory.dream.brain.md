@@ -1,6 +1,6 @@
 # parrot.memory.dream.brain
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/dream/brain.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/memory/dream/brain.py)
 
 BrainStore — lean wiki writer/reader for the dream cycle (FEAT-390).
 
@@ -28,6 +28,20 @@ Attributes:
 | `storage_dir` |  | Directory holding the wiki's ``wiki.db`` file. |
 | `wiki_name` |  | Name recorded by the underlying store backend. |
 | `asserted_by` |  | Identity stamped onto pages written via ``remember()`` (e.g. ``"agent:<id>"``). |
+
+### Method `BrainStore.page_id_for`
+
+Return the deterministic page ID used by ``remember`` without writing.
+
+`page_id_for(text: str, title: str | None = None, category: str = 'note') -> str`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `text` | `str` |  | Knowledge body, used for the default title. |
+| `title` | `str \| None` | `None` | Optional title, normalized exactly as in ``remember``. |
+| `category` | `str` | `'note'` | Knowledge category included in the ID. |
+
+Returns: `str` — The page ID that publication will create or update.
 
 ### Method `BrainStore.remember`
 

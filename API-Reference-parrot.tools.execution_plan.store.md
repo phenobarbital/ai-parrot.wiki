@@ -1,6 +1,6 @@
 # parrot.tools.execution_plan.store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/execution_plan/store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/execution_plan/store.py)
 
 ``PlanFileStore`` — versioned ``plans_dir`` loader for ``plan_name`` mode.
 

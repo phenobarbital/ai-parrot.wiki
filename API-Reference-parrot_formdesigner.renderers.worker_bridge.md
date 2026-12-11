@@ -1,6 +1,6 @@
 # parrot_formdesigner.renderers.worker_bridge
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/parrot-formdesigner/src/parrot_formdesigner/renderers/worker_bridge.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/parrot-formdesigner/src/parrot_formdesigner/renderers/worker_bridge.py)
 
 Web Worker boot block + patch allowlist (FEAT-459 / M13, OQ-7).
 

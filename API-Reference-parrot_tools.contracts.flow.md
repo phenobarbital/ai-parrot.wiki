@@ -1,6 +1,6 @@
 # parrot_tools.contracts.flow
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/contracts/flow.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/contracts/flow.py)
 
 The fixed, executable contracts answer flow (FEAT-539 M10).
 

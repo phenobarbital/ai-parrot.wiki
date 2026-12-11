@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.decisions.consequences
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/consequences.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/consequences.py)
 
 Consequence evaluation for spec-declared decisions (FEAT-784 Module 6).
 

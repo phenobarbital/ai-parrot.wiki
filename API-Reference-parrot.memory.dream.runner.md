@@ -1,6 +1,6 @@
 # parrot.memory.dream.runner
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/dream/runner.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/memory/dream/runner.py)
 
 DreamCycleRunner — episodic -> wiki brain distillation pipeline (FEAT-390).
 
@@ -72,9 +72,17 @@ Re-exported from [`parrot.memory.episodic.models.EpisodicMemory`](API-Reference-
 
 Re-exported from [`parrot.memory.episodic.store.EpisodicMemoryStore`](API-Reference-parrot.memory.episodic.store).
 
+## Alias `GateReceipt`
+
+Re-exported from [`parrot.memory.gate.GateReceipt`](API-Reference-parrot.memory.gate).
+
 ## Alias `MemoryNamespace`
 
 Re-exported from [`parrot.memory.episodic.models.MemoryNamespace`](API-Reference-parrot.memory.episodic.models).
+
+## Alias `connected_components`
+
+Re-exported from [`parrot.memory.gate.connected_components`](API-Reference-parrot.memory.gate).
 
 ## Alias `is_eligible`
 

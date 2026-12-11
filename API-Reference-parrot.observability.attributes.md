@@ -1,6 +1,6 @@
 # parrot.observability.attributes
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/observability/attributes.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/observability/attributes.py)
 
 GenAI SemConv attribute builders and provider mapping.
 

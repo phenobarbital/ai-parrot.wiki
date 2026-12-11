@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.sources.composite
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/composite.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/composite.py)
 
 CompositeDataSource — virtual dataset that JOINs two or more existing datasets.
 
@@ -16,6 +16,10 @@ Key design decisions (from spec):
 - ``pd.errors.MergeError`` is captured and re-raised as ``ValueError`` with
   a descriptive message.
 - Circular import avoided via ``TYPE_CHECKING`` for DatasetManager reference.
+
+## Alias `AuthorizingDataSource`
+
+Re-exported from [`parrot.tools.dataset_manager.sources.authorizing.AuthorizingDataSource`](API-Reference-parrot.tools.dataset_manager.sources.authorizing).
 
 ## Class `CompositeDataSource`
 
@@ -42,6 +46,21 @@ Attributes:
 | `component_names` | `List[str]` | All unique dataset names referenced by the join specs (insertion order). |
 | `has_builtin_cache` | `bool` | Always True — DatasetManager skips Redis for the composite result.  Components are cached individually by their own sources.  The JOIN result is recomputed on every ``fetch()`` call. |
 | `cache_key` | `str` | Stable cache key derived from the composite name. |
+
+### Method `CompositeDataSource.rebind`
+
+Return a copy of this source that reads its components from ``dataset_manager``.
+
+A session catalog needs its own copy: components must come from the datasets that session may
+read, not from the manager the composite was defined on.
+
+`rebind(dataset_manager: 'DatasetManager') -> 'CompositeDataSource'`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `dataset_manager` | `'DatasetManager'` |  | The manager that will hold the copy. |
+
+Returns: `'CompositeDataSource'` — A new ``CompositeDataSource`` with the same joins.
 
 ### Method `CompositeDataSource.prefetch_schema`
 
@@ -104,5 +123,17 @@ Fields:
 | `on` | `Union[str, List[str]]` |  | Column name(s) used as join key(s). |
 | `how` | `Literal['inner', 'left', 'right', 'outer']` | `'inner'` | Join type — one of ``"inner"``, ``"left"``, ``"right"``, ``"outer"``. |
 | `suffixes` | `Tuple[str, str]` | `(''` | Tuple of suffixes appended to overlapping columns from left and right respectively. |
+
+## Function `find_composite`
+
+Return the composite behind ``source``, looking through authorization wrappers.
+
+`find_composite(source: Any) -> Optional[CompositeDataSource]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `source` | `Any` |  | The source of a dataset entry. |
+
+Returns: `Optional[CompositeDataSource]` — The ``CompositeDataSource``, or ``None`` when ``source`` is not a composite.
 
 ## Attribute `logger`

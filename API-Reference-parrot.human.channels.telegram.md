@@ -1,6 +1,6 @@
 # parrot.human.channels.telegram
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/human/channels/telegram.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/human/channels/telegram.py)
 
 Telegram Human Channel for AI-Parrot HITL.
 
@@ -32,6 +32,10 @@ Re-exported from [`parrot.human.channels.base.ESCALATE_OPTION_KEY`](API-Referenc
 
 ## Attribute `HAS_AIOGRAM`
 
+## Alias `HitlAuditUnavailable`
+
+Re-exported from [`parrot.human.journal.HitlAuditUnavailable`](API-Reference-parrot.human.journal).
+
 ## Alias `HumanChannel`
 
 Re-exported from [`parrot.human.channels.base.HumanChannel`](API-Reference-parrot.human.channels.base).
@@ -47,6 +51,10 @@ Re-exported from [`parrot.human.models.HumanResponse`](API-Reference-parrot.huma
 ## Alias `InteractionType`
 
 Re-exported from [`parrot.human.models.InteractionType`](API-Reference-parrot.human.models).
+
+## Alias `PromptState`
+
+Re-exported from [`parrot.human.models.PromptState`](API-Reference-parrot.human.models).
 
 ## Class `TelegramHumanChannel`
 
@@ -116,14 +124,16 @@ Returns: `bool`
 
 ### Method `TelegramHumanChannel.send_notification`
 
-Send a simple text notification.
+Send a simple text notification; ``False`` if Telegram did not accept it.
 
-`send_notification(recipient: str, message: str) -> None`
+`send_notification(recipient: str, message: str) -> bool`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `recipient` | `str` |  |  |
 | `message` | `str` |  |  |
+
+Returns: `bool`
 
 ### Method `TelegramHumanChannel.cancel_interaction`
 
@@ -141,6 +151,29 @@ Redis lookup itself raised.
 | `recipient` | `str` |  |  |
 
 Returns: `bool`
+
+### Method `TelegramHumanChannel.update_interaction`
+
+Prune matching terminal delivery memory without replacing Telegram cards.
+
+Telegram card replacement is unchanged, so this always returns False.
+Only terminal states prune the in-memory delivery mapping, and only
+when the stored mapping still points at the same delivery attempt — a
+superseded (newer) delivery mapping is never removed by a stale pass.
+Durable provenance in Redis is left untouched.
+
+`update_interaction(interaction_id: str, recipient: str, *, delivery_id: Optional[str], state: PromptState, respondent: Optional[str] = None, decided_at: Optional[datetime] = None) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `interaction_id` | `str` |  | Interaction the prompt belongs to. |
+| `recipient` | `str` |  | Address the prompt was dispatched to. |
+| `delivery_id` | `Optional[str]` |  | The delivery attempt that produced the prompt, when known. |
+| `state` | `PromptState` |  | What the prompt must now show. |
+| `respondent` | `Optional[str]` | `None` | Display name (or id) of who decided, for terminal states. |
+| `decided_at` | `Optional[datetime]` | `None` | When the state was reached (UTC). |
+
+Returns: `bool` — ``False`` always: no Telegram card is edited here.
 
 ### Method `TelegramHumanChannel.close`
 

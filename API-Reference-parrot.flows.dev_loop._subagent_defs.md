@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop._subagent_defs
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/_subagent_defs.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/_subagent_defs.py)
 
 Loader for SDD subagent definitions used by the dev-loop dispatcher.
 
@@ -55,11 +55,12 @@ Re-exported from [`parrot.flows.conventions.load_project_conventions`](API-Refer
 
 Return the system-prompt body of an SDD subagent.
 
-`load_subagent_definition(name: str) -> str`
+`load_subagent_definition(name: str, *, host: Literal['claude', 'google'] = 'claude') -> str`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `name` | `str` |  | One of ``"sdd-research"``, ``"sdd-worker"``, ``"sdd-qa"``, ``"sdd-codereview"``, ``"sdd-secondopinion"``, ``"sdd-planner"``, ``"sdd-feedback"``, ``"sdd-coder"``. |
+| `host` | `Literal['claude', 'google']` | `'claude'` | Prompt host. ``"google"`` reads the packaged Antigravity prompt at ``parrot/sdd/_assets/agents/agents/<name>/agent.md``. |
 
 Returns: `str` — The Markdown body of the subagent definition with the YAML frontmatter stripped.
 
@@ -67,4 +68,5 @@ Raises:
 
 - `ValueError` — If ``name`` is not one of the known subagents.
 - `FileNotFoundError` — If the package-bundled data file is missing
-(indicates a packaging error).
+(indicates a packaging error), or the requested host has no
+packaged prompt.

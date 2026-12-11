@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.merger
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/ontology/merger.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/ontology/merger.py)
 
 Multi-layer YAML ontology composition engine.
 
@@ -15,6 +15,10 @@ Re-exported from [`parrot.knowledge.ontology.schema.EntityDef`](API-Reference-pa
 ## Alias `FrameworkOverrideError`
 
 Re-exported from [`parrot.knowledge.ontology.exceptions.FrameworkOverrideError`](API-Reference-parrot.knowledge.ontology.exceptions).
+
+## Alias `GovernanceDef`
+
+Re-exported from [`parrot.knowledge.ontology.schema.GovernanceDef`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `MergedOntology`
 
@@ -118,6 +122,10 @@ entity, relation, or traversal pattern.
 
 Re-exported from [`parrot.knowledge.ontology.parser.OntologyParser`](API-Reference-parrot.knowledge.ontology.parser).
 
+## Alias `OperationDef`
+
+Re-exported from [`parrot.knowledge.ontology.schema.OperationDef`](API-Reference-parrot.knowledge.ontology.schema).
+
 ## Alias `RelationDef`
 
 Re-exported from [`parrot.knowledge.ontology.schema.RelationDef`](API-Reference-parrot.knowledge.ontology.schema).
@@ -125,6 +133,10 @@ Re-exported from [`parrot.knowledge.ontology.schema.RelationDef`](API-Reference-
 ## Alias `SearchViewDef`
 
 Re-exported from [`parrot.knowledge.ontology.schema.SearchViewDef`](API-Reference-parrot.knowledge.ontology.schema).
+
+## Alias `ToolGrant`
+
+Re-exported from [`parrot.knowledge.ontology.schema.ToolGrant`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `TraversalPattern`
 

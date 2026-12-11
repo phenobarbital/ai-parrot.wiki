@@ -1,6 +1,6 @@
 # parrot.sdd.audit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/sdd/audit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/sdd/audit.py)
 
 Scan SDD markdown/hook assets for assumptions that break outside the ai-parrot monorepo (FEAT-633 S5).
 
@@ -71,6 +71,10 @@ Type: `tuple[str, ...]`
 ## Attribute `POSIX_SHELL_RE`
 
 ## Attribute `REPO_SCRIPT_RE`
+
+## Attribute `SHIPPED_COMMANDS`
+
+Type: `tuple[str, ...]`
 
 ## Attribute `TICKET_KEY_ALLOW`
 

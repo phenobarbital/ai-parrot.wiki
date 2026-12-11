@@ -1,6 +1,6 @@
 # parrot.interfaces.obsidian.local
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/interfaces/obsidian/local.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/interfaces/obsidian/local.py)
 
 Direct-filesystem Obsidian vault backend.
 

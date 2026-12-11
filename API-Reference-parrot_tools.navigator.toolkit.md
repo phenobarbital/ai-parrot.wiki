@@ -1,6 +1,6 @@
 # parrot_tools.navigator.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/navigator/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/navigator/toolkit.py)
 
 NavigatorToolkit for AI-Parrot - Manage Navigator Programs, Modules, Dashboards & Widgets.
 
@@ -80,6 +80,7 @@ Example usage::
 | `confirm_execution` | `bool` | `False` | When ``True``, all write tools skip the dry-run confirmation step and execute immediately.  Useful for scripted or trusted contexts where human-in-the-loop approval is handled externally.  Defaults to ``False`` (safe, interactive mode). |
 | `page_index` | `Optional[Any]` | `None` |  |
 | `builder_groups` | `Optional[List[str]]` | `None` |  |
+| `allow_raw_sql` | `bool` | `False` |  |
 | `**kwargs` | `Any` | `{}` |  |
 
 Attributes:

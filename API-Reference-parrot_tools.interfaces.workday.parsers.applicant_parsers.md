@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.workday.parsers.applicant_parsers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/parsers/applicant_parsers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/parsers/applicant_parsers.py)
 
 ## Function `extract_id_by_type`
 

@@ -1,6 +1,6 @@
 # parrot.eval.rollout
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/eval/rollout.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/eval/rollout.py)
 
 Rollout strategies and user simulators for the Generic Agent Evaluation Harness.
 

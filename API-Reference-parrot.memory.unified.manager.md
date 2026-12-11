@@ -1,6 +1,6 @@
 # parrot.memory.unified.manager
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/unified/manager.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/memory/unified/manager.py)
 
 Unified Memory Manager — coordinates all long-term memory subsystems.
 
@@ -35,6 +35,10 @@ Re-exported from [`parrot.memory.episodic.store.EpisodicMemoryStore`](API-Refere
 ## Alias `ForgetPrincipal`
 
 Re-exported from [`parrot.memory.user.store.ForgetPrincipal`](API-Reference-parrot.memory.user.store).
+
+## Alias `IntentionStore`
+
+Re-exported from [`parrot.memory.user.intentions.IntentionStore`](API-Reference-parrot.memory.user.intentions).
 
 ## Alias `MAX_QUERY_CHARS`
 
@@ -147,6 +151,14 @@ Cross-domain failures never break the main retrieval flow.
 | `extraction_client` | `Any \| None` | `None` | Optional client used for bounded user-knowledge extraction. |
 | `brain_service` | `Any \| None` | `None` | Optional injected tenant-bound brain service. |
 | `extraction_client_factory` | `Callable[[], Any] \| None` | `None` |  |
+| `user_embedding_provider` | `Any \| None` | `None` |  |
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `intentions` | `IntentionStore \| None` |  |
+| `consolidator` | `UserConsolidator \| None` |  |
 
 ### Method `UnifiedMemoryManager.configure`
 
@@ -338,6 +350,10 @@ after returning a response to the user.
 | `tool_calls` | `list[Any]` |  | List of tool call objects from the interaction. |
 | `user_id` | `str` |  | User identifier. |
 | `session_id` | `str` |  | Session identifier. |
+
+## Alias `UserConsolidator`
+
+Re-exported from [`parrot.memory.user.consolidation.UserConsolidator`](API-Reference-parrot.memory.user.consolidation).
 
 ## Alias `UserKnowledge`
 

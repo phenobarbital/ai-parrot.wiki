@@ -100,6 +100,124 @@ of being blocked. Default is `fail_closed` when no covering policy sets
 > argument (`AbstractPolicy.__init__`'s `**kwargs` → `self.attributes`) —
 > exactly what `PBACToolCallGuardrail`'s own end-to-end test does.
 
+## Agent-session check and host-authorized identity (FEAT-975)
+
+`AbstractBot.session()` evaluates `agent:chat` on `agent:<bot.name>` against the shared PDP
+evaluator (`app["abac"]._evaluator`). By default the identity it evaluates is the **HTTP
+session's userinfo**.
+
+Whichever identity is evaluated, the check is **fresh** (FEAT-1005): `check_access_fresh` drops the
+user's cached decisions right before and right after `check_access`, because navigator-auth's cache
+key has no roles; a user component of `""` clears the whole cache. An allow is then subject to the
+[assurance conditions](#assurance-conditions) of the winning policy.
+
+A host that has already authorized the caller itself (for example ReportBuilder, which decides
+per request who may edit) passes that decision instead:
+
+```python
+async with bot.session(request=request, app=app, user_id=uid, session_id=sid,
+                       authorized_identity=PermissionContext(session=UserSession(
+                           user_id="42", tenant_id="rb", roles=frozenset({"editor"}),
+                           metadata={"groups": ["rb_editors"], "org_id": 7, "client_id": 7}))):
+    ...
+```
+
+`authorized_identity` is keyword-only and must be a `PermissionContext` (or `None`); anything
+else raises `TypeError` before any PDP lookup. When given and an evaluator is installed:
+
+- the HTTP session is **not read**; the identity *replaces* it, nothing is merged;
+- the evaluated userinfo is `permission_userinfo(identity)`: `username == user_id`, `user_id`,
+  `tenant_id`, `groups`/`programs` from `metadata`, `roles` from the `UserSession`;
+- the tenant pair comes from `metadata["org_id"]` / `["client_id"]` (both or neither, `int`) and is
+  passed to `check_access`; with no pair, the pair navigator-auth resolves for the request applies
+  (trusted tenant headers, else `(1, 1)`). `0` is a valid tenant id and is kept. **Caller risk:**
+  when `ABAC_TENANT_TRUST_HEADERS` is on, an identity without its own pair lets the client pick
+  the evaluated tenant through `X-Org-Id` / `X-Client-Id`; hosts that authorize on the server
+  side should always put `org_id` / `client_id` in the identity's `metadata`;
+- groups/programs/roles are validated first (`identity_eval_context`): a `str` where a collection is
+  expected, a non-`str` element or a half/non-`int` tenant pair raises `TypeError`, which the explicit
+  branch turns into a 401. `UserSession` itself refuses a `str`/`bytes` `roles`.
+
+### Assurance conditions
+
+navigator-auth's engine ignores `conditions.context`. `session()` therefore checks the **winning**
+allow policy itself (`unmet_assurance_conditions`): an unmet `mfa`, `amr` or `auth_method`
+condition turns the allow into `web.HTTPUnauthorized` (reason `Access denied to agent '<name>'`; the
+policy and keys are logged at INFO).
+
+| Key | Condition value | Satisfied when (context value: see below the table) |
+|---|---|---|
+| `mfa` | truthy | context value `is True` |
+| `mfa` | falsy (`false`, `0`, `null`, `""`) | always: no requirement |
+| `auth_method` | `str` | context value `==` condition |
+| `auth_method` | non-empty `list`/`tuple`/`set`/`frozenset` | context value `in` condition |
+| `auth_method` | `None` or empty collection | always |
+| `auth_method` | any other type | never (malformed fails closed) |
+| `amr` | `str` | context value is a `list`/`tuple`/`set`/`frozenset` containing it |
+| `amr` | non-empty `list`/`tuple`/`set`/`frozenset` | context value is such a collection and shares at least one element |
+| `amr` | `None` or empty collection | always |
+| `amr` | any other type | never |
+
+A missing context value (`None`) never satisfies a requirement.
+Context values are read as attributes (`eval_ctx.mfa`); `eval_ctx["mfa"]` is always `False` on
+navigator-auth's `EvalContext`. Two keys are corrected against the session userinfo:
+
+- `amr`: navigator-auth's `EvalContext` has no `amr` attribute, so the value is the session
+  userinfo's `amr` entry. It must be a collection of method names; a bare string does not count.
+- `mfa`: navigator-auth stores `bool(userinfo["mfa"])`, so `"false"` or `1` would read as `True`.
+  When the userinfo has an `mfa` entry, that raw value is compared: only the boolean `True`
+  satisfies `mfa: true`.
+
+Explicit identities carry no assurance (no `mfa`, `amr` or `auth_method`) and never satisfy one.
+
+### Fail modes
+
+| Situation | Result |
+|---|---|
+| No PDP installed (no `app`, no `"abac"`) | no check (fail-open), as before |
+| Policy denies | `web.HTTPUnauthorized` |
+| Evaluator error, **no** identity | warning, request continues (today's fail-open) |
+| Evaluator error, **with** identity | `web.HTTPUnauthorized` (fail closed) |
+| Malformed identity metadata/roles | `web.HTTPUnauthorized` (fail closed) |
+| Identity is not a `PermissionContext` | `TypeError` on entry |
+| Winning allow policy has an unmet assurance condition | `web.HTTPUnauthorized` |
+| Assurance inspection error | same as an evaluator error for that branch |
+
+### Known limitations
+
+- An unmet assurance condition on the winning policy denies; it does not fall through to a
+  lower-priority policy (only navigator-auth's engine could re-evaluate without it).
+- A session whose `mfa` is stored as anything but the boolean `True` (for example `1` or `"true"`)
+  does not satisfy `mfa: true`.
+- Context conditions other than `mfa`/`amr`/`auth_method` are still not enforced.
+- The other `check_access` callers (agent guard, resolver, data-plane/dataset guards, server
+  handlers) keep navigator-auth's roles-cache and assurance gaps; the root fix belongs in
+  navigator-auth.
+
+### AgentTalk hook
+
+AgentTalk has one overridable coroutine feeding the request-scoped `session()` call:
+
+```python
+class DesignTalk(AgentTalk):
+    async def _session_identity(self) -> Optional[PermissionContext]:
+        record = await self.rb_authorizer.resolve(self.request)  # the host's own decision
+        return PermissionContext(session=UserSession(
+            user_id=record.user_id, tenant_id=record.tenant, roles=frozenset(record.roles),
+            metadata={"groups": record.groups},
+        ))
+```
+
+The default returns `None`. **Never build the identity from the request body, query string or
+headers.** View-level filters (`_build_eval_context`) still use the HTTP session.
+
+### Dispatcher guard
+
+AgentTalk's `method_name` dispatcher and ChatHandler's `/{method_name}` dispatcher refuse `session`
+as a method, and drop an `authorized_identity` key from the **final** call kwargs (request body and
+multipart attachments alike), logging a warning. No client data therefore reaches `session()`'s
+keyword arguments.
+
 ## Sample policies
 
 `policies/tool-business-hours.yaml` and `policies/tool-business-hours-soft.yaml`
@@ -163,10 +281,20 @@ without any navigator-auth change — out of scope for this feature.
 A profile-fetch failure during enrichment is logged as a warning and never
 blocks the tool call — evaluation proceeds with session-only attributes.
 
-## `UserInfo`/`UserProfileKB` coexistence
+## Session profile single source
 
-The existing knowledge bases in `parrot/stores/kb/user.py` (`UserInfo`,
-`UserProfileKB`) flatten `auth.vw_users` into prose facts for the system
-prompt's `<userdata>` block. `UserInfoService` (FEAT-406) is a separate,
-structured source feeding PBAC evaluation and `UserinfoTool`'s JSON output.
-Both coexist untouched — this feature does not migrate or remove the KBs.
+`UserInfoService` now supplies the structured `EmployeeProfile` used by both
+PBAC enrichment and `SessionProfileResolver`. The resolver renders the optional
+`<userdata>` prompt layer and backs `UserToolkit`/`EmployeeToolkit`, so policy
+evaluation and the LLM no longer read separate profile representations. The
+legacy `UserInfo` and `UserProfileKB` prose knowledge bases were removed in the
+FEAT-999 hard cut.
+
+PBAC gates toolkit calls by final tool name, such as `employee_get_info` or the
+`tool:employee_*` resource pattern. It does not authorize individual employee
+arguments. After a named `EmployeeToolkit` call is allowed, the toolkit applies
+its own fail-closed per-target `ALL`, `DEPARTMENT`, `SUBORDINATES`, or `SELF`
+check. Unknown and unauthorized targets deliberately return the same response.
+See [session userdata](Security-Session-userdata) for trusted identity and snapshot
+rules and [user and employee toolkits](Tools-%26-Toolkits-User-and-employee-toolkits) for
+the target authorization contract.

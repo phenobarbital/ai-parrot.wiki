@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.sources.mongo
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/mongo.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/mongo.py)
 
 MongoSource — DataSource subclass for MongoDB/DocumentDB collections.
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.okf.concept_id
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/pageindex/okf/concept_id.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/pageindex/okf/concept_id.py)
 
 Deterministic slug generation for OKF concept identifiers.
 

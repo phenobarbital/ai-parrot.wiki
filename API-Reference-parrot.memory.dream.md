@@ -1,6 +1,6 @@
 # parrot.memory.dream
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/dream/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/memory/dream/__init__.py)
 
 Scoped agent-brain and dream-cycle package (FEAT-889, FEAT-390).
 

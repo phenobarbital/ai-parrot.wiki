@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.linked.dsl
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/outputs/a2ui/linked/dsl.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/outputs/a2ui/linked/dsl.py)
 
 Transform DSL v1 — Python reference executor (FEAT-598, spec §3 M2, §7).
 

@@ -1,6 +1,6 @@
 # parrot.clients.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/clients/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/clients/base.py)
 
 ## Alias `AIMessage`
 
@@ -30,6 +30,7 @@ Attributes:
 | `supports_tool_loop` | `bool` |  |
 | `supports_enforced_request_tools` | `bool` |  |
 | `tool_format` | `Optional[ToolFormat]` |  |
+| `retry_policy` | `Optional['LLMRetryPolicy']` |  |
 | `BASIC_SYSTEM_PROMPT` | `str` |  |
 | `model` | `str` |  |
 | `session` | `Optional[aiohttp.ClientSession]` |  |
@@ -40,7 +41,6 @@ Attributes:
 | `client_type` | `str` |  |
 | `tools` | `Dict[str, Union[ToolDefinition, AbstractTool]]` |  |
 | `enable_tools` | `bool` |  |
-| `tool_manager` | `ToolManager` | Get the tool manager. |
 | `client` | `Optional[Any]` | Return the SDK client bound to the *current* event loop, or ``None``.  The cache key is ``id(asyncio.get_running_loop())``.  Returns ``None`` when called outside a running loop (e.g. in ``__init__`` or sync code). |
 | `default_model` | `str` | Return the default model for the client. |
 | `TRUNCATED_FINISH_REASONS` | `FrozenSet[str]` |  |
@@ -410,6 +410,10 @@ Re-exported from [`parrot.core.events.lifecycle.events.ClientRoundEvent`](API-Re
 
 Re-exported from [`parrot.models.basic.CompletionUsage`](API-Reference-parrot.models.basic).
 
+## Alias `ContextBoundAttribute`
+
+Re-exported from [`parrot.tools.context_bound.ContextBoundAttribute`](API-Reference-parrot.tools.context_bound).
+
 ## Alias `EventEmitterMixin`
 
 Re-exported from [`parrot.core.events.lifecycle.EventEmitterMixin`](API-Reference-parrot.core.events.lifecycle).
@@ -425,6 +429,10 @@ Re-exported from [`parrot.exceptions.InvokeError`](API-Reference-parrot.exceptio
 ## Alias `InvokeResult`
 
 Re-exported from [`parrot.models.responses.InvokeResult`](API-Reference-parrot.models.responses).
+
+## Alias `LLMRetryPolicy`
+
+Re-exported from [`parrot.clients.models.LLMRetryPolicy`](API-Reference-parrot.clients.models).
 
 ## Attribute `LLM_PRESETS`
 
@@ -611,3 +619,20 @@ Register Python REPL tool with a ClaudeAPIClient.
 | `report_dir` | `Optional[Path]` | `None` | Directory for saving reports |
 
 Returns: `PythonREPLTool` — The PythonREPLTool instance
+
+## Function `request_scoped_tools`
+
+Bind a method's ``tools=`` argument as a request-only overlay for the duration of the call.
+
+For ``ask()`` / ``ask_stream()`` / ``invoke()`` of a client that declares
+``supports_enforced_request_tools``: the tools are listed and dispatched through the
+overlay (see :meth:`AbstractClient.bind_request_tools`) and are never registered in the
+``ToolManager``, which the client may share with an agent serving other callers.
+
+`request_scoped_tools(method: Callable) -> Callable`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `method` | `Callable` |  |  |
+
+Returns: `Callable`

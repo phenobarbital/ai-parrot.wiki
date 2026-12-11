@@ -1,6 +1,6 @@
 # parrot.tools.executors.runner
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/executors/runner.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/executors/runner.py)
 
 In-process envelope runner shared by LocalToolExecutor and the k8s/qworker worker entrypoints.
 

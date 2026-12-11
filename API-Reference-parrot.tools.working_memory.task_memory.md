@@ -1,6 +1,6 @@
 # parrot.tools.working_memory.task_memory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/working_memory/task_memory/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/working_memory/task_memory/__init__.py)
 
 Recoverable task memory for :class:`WorkingMemoryToolkit` (FEAT-538).
 

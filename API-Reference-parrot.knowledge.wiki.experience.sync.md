@@ -1,12 +1,14 @@
 # parrot.knowledge.wiki.experience.sync
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/experience/sync.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/experience/sync.py)
 
 Synchronize and export the experience-memory event plane.
 
 ## Attribute `ATTESTATION_KINDS`
 
 ## Attribute `DEFINITION_KINDS`
+
+## Attribute `EXPERIENCE_STORE`
 
 ## Alias `ExperienceEvent`
 
@@ -74,7 +76,12 @@ Re-exported from [`parrot.knowledge.wiki.experience.reducer.reduce_events`](API-
 
 ## Function `register_namespace`
 
-Register the absolute primary experience store without clobbering config.
+Register the primary experience store, repository-relative, without clobbering config.
+
+The entry is ``{"store": ".parrot/experience"}``: ``.parrot/wiki.json`` may be committed, so it must
+not carry a path of this machine. A linked worktree still reaches the primary store, because
+:func:`parrot.knowledge.wiki.project.resolve_entry_base` falls back to the primary checkout. An
+absolute entry written by an older installer is rewritten in place.
 
 `register_namespace(root: Path) -> bool`
 
@@ -82,7 +89,7 @@ Register the absolute primary experience store without clobbering config.
 | --- | --- | --- | --- |
 | `root` | `Path` |  | Primary checkout or any linked worktree path. |
 
-Returns: `bool` — ``True`` only when a new ``experience`` namespace was written.
+Returns: `bool` — ``True`` only when the ``experience`` namespace was written or rewritten.
 
 ## Function `rotate_repo_log`
 

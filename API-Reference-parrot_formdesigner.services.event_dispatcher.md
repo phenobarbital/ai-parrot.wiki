@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.event_dispatcher
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/event_dispatcher.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/event_dispatcher.py)
 
 Form lifecycle event dispatcher — FEAT-188.
 

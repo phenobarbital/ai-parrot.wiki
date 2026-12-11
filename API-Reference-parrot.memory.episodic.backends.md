@@ -1,6 +1,6 @@
 # parrot.memory.episodic.backends
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/episodic/backends/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/memory/episodic/backends/__init__.py)
 
 Episodic memory storage backends.
 

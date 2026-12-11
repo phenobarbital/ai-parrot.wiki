@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.post_auth_jira
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/post_auth_jira.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/post_auth_jira.py)
 
 Jira preset for the generic Telegram connection post-auth provider.
 

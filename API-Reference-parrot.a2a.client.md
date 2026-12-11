@@ -1,6 +1,6 @@
 # parrot.a2a.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/a2a/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/a2a/client.py)
 
 A2A Client - Connect to remote A2A agents from AI-Parrot.
 

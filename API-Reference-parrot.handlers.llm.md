@@ -1,6 +1,6 @@
 # parrot.handlers.llm
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/llm.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/llm.py)
 
 LLMClient Handler - HTTP Interface for LLM Clients
 ==================================================
@@ -40,10 +40,6 @@ POST handler for client interaction.
 
 Re-exported from [`parrot.clients.factory.LLMFactory`](API-Reference-parrot.clients.factory).
 
-## Alias `OutputMode`
-
-Re-exported from [`parrot.outputs.OutputMode`](API-Reference-parrot.outputs).
-
 ## Alias `SUPPORTED_CLIENTS`
 
 Re-exported from [`parrot.clients.factory.SUPPORTED_CLIENTS`](API-Reference-parrot.clients.factory).
@@ -53,3 +49,7 @@ Re-exported from [`parrot.clients.factory.SUPPORTED_CLIENTS`](API-Reference-parr
 Re-exported from [`parrot.tools.manager.ToolManager`](API-Reference-parrot.tools.manager).
 
 ## Attribute `logger`
+
+## Alias `with_request_caller`
+
+Re-exported from [`parrot.handlers.caller_context.with_request_caller`](API-Reference-parrot.handlers.caller_context).

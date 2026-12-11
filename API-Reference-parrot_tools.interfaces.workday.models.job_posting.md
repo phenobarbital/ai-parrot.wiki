@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.workday.models.job_posting
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/models/job_posting.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/models/job_posting.py)
 
 ## Class `JobPosting`
 

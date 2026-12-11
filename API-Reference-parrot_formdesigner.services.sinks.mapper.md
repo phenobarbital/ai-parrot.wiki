@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.sinks.mapper
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/sinks/mapper.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/sinks/mapper.py)
 
 Submission mapper — tabular flattening and document nesting.
 

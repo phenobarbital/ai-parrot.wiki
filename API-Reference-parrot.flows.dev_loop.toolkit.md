@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/toolkit.py)
 
 ``DevLoopToolkit`` — the dev loop as tools an agent can call.
 

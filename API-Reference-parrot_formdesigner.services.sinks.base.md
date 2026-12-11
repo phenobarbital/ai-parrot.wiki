@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.sinks.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/sinks/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/sinks/base.py)
 
 Submission sink ABC, capability enforcement and error taxonomy.
 

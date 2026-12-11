@@ -1,6 +1,6 @@
 # parrot.loaders.splitters.md
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/loaders/splitters/md.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/loaders/splitters/md.py)
 
 Rust-backed Markdown splitter (thin wrapper over semantic_text_splitter.MarkdownSplitter).
 

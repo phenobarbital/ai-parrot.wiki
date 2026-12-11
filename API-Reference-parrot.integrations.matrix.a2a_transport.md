@@ -1,6 +1,6 @@
 # parrot.integrations.matrix.a2a_transport
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/matrix/a2a_transport.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/matrix/a2a_transport.py)
 
 Matrix A2A Transport — agent-to-agent communication over Matrix.
 

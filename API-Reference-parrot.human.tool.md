@@ -1,6 +1,6 @@
 # parrot.human.tool
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/human/tool.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/human/tool.py)
 
 HumanTool — an AbstractTool that asks a human for input.
 
@@ -15,6 +15,10 @@ Re-exported from [`parrot.tools.abstract.AbstractToolArgsSchema`](API-Reference-
 ## Alias `ChoiceOption`
 
 Re-exported from [`parrot.human.models.ChoiceOption`](API-Reference-parrot.human.models).
+
+## Alias `CommentMode`
+
+Re-exported from [`parrot.human.models.CommentMode`](API-Reference-parrot.human.models).
 
 ## Alias `HumanInteraction`
 
@@ -74,6 +78,7 @@ Attributes:
 | `target_humans` | `Optional[List[str]]` |  |
 | `policy_id` | `Optional[str]` |  |
 | `severity` | `Literal['low', 'normal', 'high', 'critical']` |  |
+| `comment_mode` | `CommentMode` |  |
 
 ## Alias `InteractionResult`
 

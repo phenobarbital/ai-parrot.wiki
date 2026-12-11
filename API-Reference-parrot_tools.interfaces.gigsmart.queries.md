@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.gigsmart.queries
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/gigsmart/queries/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/gigsmart/queries/__init__.py)
 
 GigSmart GraphQL document strings — public exports.
 

@@ -1,6 +1,6 @@
 # parrot.integrations.knowledge_upload.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/knowledge_upload/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/knowledge_upload/models.py)
 
 Data models for chat-driven knowledge uploads (FEAT-647).
 
@@ -13,7 +13,7 @@ Fields:
 | Field | Type | Default | Description |
 | --- | --- | --- | --- |
 | `library_dir` | `str` |  |  |
-| `llm` | `str` | `'google:gemini-3.1-flash-lite'` |  |
+| `llm` | `str` | `'google:gemini-3.5-flash-lite'` |  |
 
 ## Class `KnowledgeUploadConfig`
 
@@ -96,4 +96,4 @@ Fields:
 | --- | --- | --- | --- |
 | `wiki_root` | `str` |  |  |
 | `charter_path` | `str \| None` | `None` |  |
-| `llm` | `str` | `'google:gemini-3.1-flash-lite'` |  |
+| `llm` | `str` | `'google:gemini-3.5-flash-lite'` |  |

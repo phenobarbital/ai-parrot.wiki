@@ -1,6 +1,6 @@
 # parrot.migrations.startup
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/migrations/startup.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/migrations/startup.py)
 
 Bounded informational schema diagnostics; never apply migrations.
 

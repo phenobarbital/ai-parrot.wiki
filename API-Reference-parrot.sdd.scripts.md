@@ -1,6 +1,6 @@
 # parrot.sdd.scripts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/sdd/scripts/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/sdd/scripts/__init__.py)
 
 SDD helper scripts, invocable as ``python -m parrot.sdd.scripts.<name>`` (FEAT-633).
 
@@ -22,6 +22,7 @@ Intentionally import-free.
 - [`parrot.sdd.scripts.close_task`](API-Reference-parrot.sdd.scripts.close_task)
 - [`parrot.sdd.scripts.closeout_builtins`](API-Reference-parrot.sdd.scripts.closeout_builtins)
 - [`parrot.sdd.scripts.closeout_hooks_config`](API-Reference-parrot.sdd.scripts.closeout_hooks_config)
+- [`parrot.sdd.scripts.codex_review`](API-Reference-parrot.sdd.scripts.codex_review)
 - [`parrot.sdd.scripts.dangerous_actions`](API-Reference-parrot.sdd.scripts.dangerous_actions)
 - [`parrot.sdd.scripts.doc_taxonomy`](API-Reference-parrot.sdd.scripts.doc_taxonomy)
 - [`parrot.sdd.scripts.ensure_worktree`](API-Reference-parrot.sdd.scripts.ensure_worktree)

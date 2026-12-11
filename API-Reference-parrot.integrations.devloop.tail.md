@@ -1,6 +1,6 @@
 # parrot.integrations.devloop.tail
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/devloop/tail.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/devloop/tail.py)
 
 ``flow:{run_id}:actions`` → :class:`RunEvent` (spec §3 Module 7).
 

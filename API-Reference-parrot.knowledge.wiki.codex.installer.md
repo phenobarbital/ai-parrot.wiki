@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.codex.installer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/codex/installer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/codex/installer.py)
 
 Idempotent installer for Codex WikiToolkit infrastructure.
 

@@ -1,6 +1,6 @@
 # parrot.tools.server_params
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/server_params.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/server_params.py)
 
 Server-managed parameter declarations (FEAT-622 M4).
 

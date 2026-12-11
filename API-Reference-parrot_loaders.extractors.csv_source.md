@@ -1,6 +1,6 @@
 # parrot_loaders.extractors.csv_source
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-loaders/src/parrot_loaders/extractors/csv_source.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-loaders/src/parrot_loaders/extractors/csv_source.py)
 
 CSV data source for structured record extraction.
 

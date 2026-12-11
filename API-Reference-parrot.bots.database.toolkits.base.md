@@ -1,6 +1,6 @@
 # parrot.bots.database.toolkits.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/database/toolkits/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/database/toolkits/base.py)
 
 DatabaseToolkit — abstract base for all database toolkits.
 
@@ -16,6 +16,14 @@ Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.t
 
 Re-exported from [`parrot.bots.database.cache.CachePartition`](API-Reference-parrot.bots.database.cache).
 
+## Alias `CatalogView`
+
+Re-exported from [`parrot.datacatalog.catalog.CatalogView`](API-Reference-parrot.datacatalog.catalog).
+
+## Alias `DataCatalog`
+
+Re-exported from [`parrot.datacatalog.catalog.DataCatalog`](API-Reference-parrot.datacatalog.catalog).
+
 ## Class `DatabaseToolkit`
 
 Abstract base class for all database toolkits.
@@ -30,18 +38,20 @@ Internal lifecycle methods (``start``, ``stop``, ``cleanup``,
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `dsn` | `str` |  |  |
-| `allowed_schemas` | `Optional[List[str]]` | `None` |  |
-| `primary_schema` | `Optional[str]` | `None` |  |
-| `tables` | `Optional[List[str]]` | `None` |  |
-| `read_only` | `bool` | `True` |  |
-| `cache_partition` | `Optional[CachePartition]` | `None` |  |
-| `retry_config` | `Optional[QueryRetryConfig]` | `None` |  |
-| `origin` | `Optional[str]` | `None` |  |
-| `database_type` | `str` | `'postgresql'` |  |
-| `use_pool` | `bool` | `False` |  |
-| `pool_params` | `Optional[Dict[str, Any]]` | `None` |  |
-| `**kwargs` | `Any` | `{}` |  |
+| `dsn` | `str` |  | Database connection string. |
+| `allowed_schemas` | `Optional[List[str]]` | `None` | Schemas visible for discovery. |
+| `primary_schema` | `Optional[str]` | `None` | Default schema used for unqualified table names. |
+| `tables` | `Optional[List[str]]` | `None` | Optional list of tables to pre-warm in the metadata cache. |
+| `read_only` | `bool` | `True` | When True, disallow non-read statements. |
+| `cache_partition` | `Optional[CachePartition]` | `None` | Optional shared metadata cache partition. |
+| `retry_config` | `Optional[QueryRetryConfig]` | `None` | Optional query retry configuration. |
+| `origin` | `Optional[str]` | `None` | Schema-plane origin alias; defaults to ``database_type``. |
+| `database_type` | `str` | `'postgresql'` | Logical database type (e.g. ``"postgresql"``). |
+| `use_pool` | `bool` | `False` | Whether to use ``asyncdb.AsyncPool``. |
+| `pool_params` | `Optional[Dict[str, Any]]` | `None` | Extra pool constructor kwargs. |
+| `data_catalog` | `Any` | `None` | A ``DataCatalog``, ``CatalogGrant`` (or dict), ``TRUSTED_INTERNAL``, or ``None`` (default deny). |
+| `catalog_connection` | `Optional[str]` | `None` | The ``connection_env`` name this toolkit's DSN corresponds to; ``table`` entries match only when their ``connection_env`` equals it (both ``None`` = the default DSN). |
+| `**kwargs` | `Any` | `{}` | Forwarded to ``AbstractToolkit.__init__``. |
 
 Attributes:
 
@@ -49,6 +59,8 @@ Attributes:
 | --- | --- | --- |
 | `tool_prefix` | `str` |  |
 | `exclude_tools` | `tuple[str, ...]` |  |
+| `data_catalog` | `Any` |  |
+| `catalog_connection` | `Optional[str]` |  |
 
 ### Method `DatabaseToolkit.start`
 
@@ -143,6 +155,18 @@ Re-exported from [`parrot.bots.database.models.QueryExecutionResponse`](API-Refe
 
 Re-exported from [`parrot.bots.database.retries.QueryRetryConfig`](API-Reference-parrot.bots.database.retries).
 
+## Alias `TRUSTED_INTERNAL`
+
+Re-exported from [`parrot.datacatalog.models.TRUSTED_INTERNAL`](API-Reference-parrot.datacatalog.models).
+
 ## Alias `TableMetadata`
 
 Re-exported from [`parrot.bots.database.models.TableMetadata`](API-Reference-parrot.bots.database.models).
+
+## Alias `bind_caller`
+
+Re-exported from [`parrot.datacatalog.caller.bind_caller`](API-Reference-parrot.datacatalog.caller).
+
+## Alias `view_for_gate`
+
+Re-exported from [`parrot.datacatalog.catalog.view_for_gate`](API-Reference-parrot.datacatalog.catalog).

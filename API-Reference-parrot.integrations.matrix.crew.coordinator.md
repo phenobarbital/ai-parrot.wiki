@@ -1,6 +1,6 @@
 # parrot.integrations.matrix.crew.coordinator
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/coordinator.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/coordinator.py)
 
 Matrix crew coordinator bot — manages pinned status board.
 

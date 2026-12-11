@@ -1,6 +1,6 @@
 # parrot.integrations.msteams.wrapper
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/wrapper.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/wrapper.py)
 
 MS Teams Agent Wrapper.
 

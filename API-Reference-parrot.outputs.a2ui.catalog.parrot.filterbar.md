@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog.parrot.filterbar
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/filterbar.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/filterbar.py)
 
 A2UI ``FilterBar`` catalog component (Module 5, FEAT-493 TASK-2715 — net-new).
 
@@ -35,9 +35,25 @@ Re-exported from [`parrot.outputs.a2ui.models.Component`](API-Reference-parrot.o
 
 ## Attribute `FILTERBAR_INSTRUCTIONS`
 
+## Attribute `FILTERBAR_LEGACY_ITEM_SCHEMA`
+
+Type: `dict[str, Any]`
+
 ## Attribute `FILTERBAR_SCHEMA`
 
 Type: `dict[str, Any]`
+
+## Attribute `FILTERBAR_V2_BAR_PROPS`
+
+Type: `Final[tuple[str, ...]]`
+
+## Attribute `FILTER_CONTROLS`
+
+Type: `Final[tuple[str, ...]]`
+
+## Alias `FORMAT_RECIPE_SCHEMA`
+
+Re-exported from [`parrot.outputs.a2ui.catalog.parrot._interactions.FORMAT_RECIPE_SCHEMA`](API-Reference-parrot.outputs.a2ui.catalog.parrot._interactions).
 
 ## Class `FilterBarComponent`
 

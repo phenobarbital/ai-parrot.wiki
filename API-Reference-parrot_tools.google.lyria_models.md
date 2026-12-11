@@ -1,6 +1,6 @@
 # parrot_tools.google.lyria_models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/google/lyria_models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/google/lyria_models.py)
 
 Data models and NLP parameter parsing for Google Lyria music generation.
 
@@ -22,6 +22,18 @@ Fields:
 | `brightness` | `float` | `0.5` | Tonal brightness (0.0 to 1.0). Warm/dark=0.2-0.4, Bright/sharp=0.7-0.9. |
 | `negative_prompt` | `Optional[str]` | `None` | Musical elements or instruments to exclude (e.g. 'drums, vocals'). |
 | `seed` | `Optional[int]` | `None` | Deterministic integer seed for reproducible generation. |
+| `model` | `Optional[str]` | `None` | Optional Lyria model override (e.g. 'lyria-3.5', 'lyria-3-pro-preview', 'lyria-3-clip-preview'). |
+| `lyrics` | `Optional[str]` | `None` | Optional custom lyrics or section markers for Lyria 3 / 3.5. |
+| `instrumental` | `bool` | `False` | When True, instructs Lyria 3 / 3.5 to produce instrumental-only audio. |
+| `language` | `Optional[str]` | `None` | Optional vocal/lyric language for Lyria 3 / 3.5. |
+| `guidance` | `Optional[float]` | `None` | Prompt adherence guidance (0.0-6.0, Lyria RealTime). |
+| `scale` | `Optional[str]` | `None` | Musical key/scale for Lyria RealTime (e.g. 'C_MAJOR_A_MINOR'). |
+| `mute_bass` | `Optional[bool]` | `None` | Mute bass stem (Lyria RealTime). |
+| `mute_drums` | `Optional[bool]` | `None` | Mute drums stem (Lyria RealTime). |
+| `only_bass_and_drums` | `Optional[bool]` | `None` | Isolate bass and drums stems only (Lyria RealTime). |
+| `music_generation_mode` | `Optional[str]` | `None` | Lyria RealTime generation mode ('QUALITY', 'DIVERSITY', 'VOCALIZATION'). |
+| `reference_images` | `Optional[List[str]]` | `None` | Up to 10 reference image paths or URIs for Lyria 3 / 3.5. |
+| `previous_interaction_id` | `Optional[str]` | `None` | Previous interaction ID for multi-turn Lyria 3 / 3.5 refinement. |
 
 ### Method `LyriaMusicParameters.validate_prompt`
 
@@ -48,12 +60,17 @@ Fields:
 | Field | Type | Default | Description |
 | --- | --- | --- | --- |
 | `status` | `Literal['success', 'error']` | `'success'` |  |
-| `file_path` | `str` |  | Absolute path to the output WAV file on disk. |
-| `duration_seconds` | `float` |  | Length of audio file in seconds. |
-| `sample_rate` | `int` | `48000` | Audio sample rate in Hz. |
-| `channels` | `int` | `2` | Number of audio channels (2 = stereo). |
-| `format` | `str` | `'wav'` | Audio container format. |
+| `file_path` | `str` |  | Absolute path to the output audio file on disk. |
+| `duration_seconds` | `Optional[float]` |  | Length of audio file in seconds, if known. |
+| `sample_rate` | `Optional[int]` | `48000` | Audio sample rate in Hz. |
+| `channels` | `Optional[int]` | `2` | Number of audio channels (2 = stereo). |
+| `format` | `str` | `'wav'` | Audio container format (e.g. 'wav', 'mp3'). |
+| `mime_type` | `Optional[str]` | `None` | Audio MIME type (e.g. 'audio/mp3', 'audio/wav'). |
 | `size_bytes` | `int` |  | File size in bytes. |
+| `model` | `Optional[str]` | `None` | Lyria model ID used for generation. |
+| `interaction_id` | `Optional[str]` | `None` | Interaction ID for follow-up refinement. |
+| `lyrics` | `Optional[str]` | `None` | Generated lyrics / song structure text, if available. |
+| `audio_uri` | `Optional[str]` | `None` | Remote audio URI, if returned. |
 | `parameters` | `LyriaMusicParameters` |  | Resolved parameters. |
 | `error_message` | `Optional[str]` | `None` | Error details if failed. |
 

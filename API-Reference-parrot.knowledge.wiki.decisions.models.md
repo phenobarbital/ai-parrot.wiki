@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.decisions.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/models.py)
 
 Typed contracts for the ADR decision plane (FEAT-578 Module 1).
 

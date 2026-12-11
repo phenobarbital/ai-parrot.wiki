@@ -1,6 +1,6 @@
 # parrot.metrics.loader
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/metrics/loader.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/metrics/loader.py)
 
 metrics.yaml seed lane: agent-level and FEAT-707 tenant trees (FEAT-756 M2).
 

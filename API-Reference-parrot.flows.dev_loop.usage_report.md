@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.usage_report
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/usage_report.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/usage_report.py)
 
 UsageReport — per-agent-seat usage view (FEAT-405 Module 7, rebuilt on
 the FEAT-479 per-run ledger).

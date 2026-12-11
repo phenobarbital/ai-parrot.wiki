@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.gigsmart.queries.fragments
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/gigsmart/queries/fragments.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/gigsmart/queries/fragments.py)
 
 Shared GraphQL fragments reused across GigSmart query modules.
 

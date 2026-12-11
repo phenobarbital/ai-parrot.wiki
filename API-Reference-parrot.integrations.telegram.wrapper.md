@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.wrapper
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/wrapper.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/wrapper.py)
 
 Telegram Agent Wrapper.
 
@@ -494,6 +494,10 @@ Re-exported from [`parrot.integrations.telegram.browser_login.get_browser_identi
 
 Re-exported from [`parrot.integrations.telegram.browser_login.get_or_create_browser_login_registry`](API-Reference-parrot.integrations.telegram.browser_login).
 
+## Alias `local_attributes`
+
+Re-exported from [`parrot.tools.context_bound.local_attributes`](API-Reference-parrot.tools.context_bound).
+
 ## Attribute `logger`
 
 ## Alias `new_browser_state`
@@ -528,3 +532,7 @@ Re-exported from [`parrot.integrations.telegram.context.telegram_chat_scope`](AP
 ## Alias `temp_download`
 
 Re-exported from [`parrot.integrations.media_download.temp_download`](API-Reference-parrot.integrations.media_download).
+
+## Alias `tool_manager_targets`
+
+Re-exported from [`parrot.tools.context_bound.tool_manager_targets`](API-Reference-parrot.tools.context_bound).

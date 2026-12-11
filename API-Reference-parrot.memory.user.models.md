@@ -1,6 +1,6 @@
 # parrot.memory.user.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/user/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/memory/user/models.py)
 
 Cross-session user knowledge, candidates, commands and durable receipts.
 
@@ -78,7 +78,7 @@ Fields:
 | `knowledge_id` | `str \| None` | `None` |  |
 | `expected_revision` | `int \| None` | `None` |  |
 | `candidate` | `UserKnowledgeCandidate \| None` | `None` |  |
-| `operation` | `Literal['upsert', 'correct', 'forget']` | `'upsert'` |  |
+| `operation` | `Literal['upsert', 'correct', 'forget', 'confirm', 'reject']` | `'upsert'` |  |
 | `evidence_refs` | `tuple[str, ...]` | `()` |  |
 
 ## Class `UserMemoryReceipt`

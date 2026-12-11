@@ -1,12 +1,13 @@
 # parrot.flows.dev_loop.sdd_coder.lint
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/lint.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/lint.py)
 
 Engine-owned per-task lint pass for coder branches.
 
 Formatting and auto-fixable lint are mechanical, so the engine runs them at the merge
 boundary instead of spending coder-LLM turns on them: ``ruff check --fix`` plus the repo's
 declared formatter over the task's changed ``.py`` files, committed on the attempt branch.
+Rules in ``LintConfig.autofix_unfixable`` (F401 by default) are never auto-fixed, only reported.
 What remains is reported, never blocking — correctness findings (``LintConfig.error_select``)
 go to the orchestrator to fix, style residue is left for the single full pass in ``/sdd-done``.
 

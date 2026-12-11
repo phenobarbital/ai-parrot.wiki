@@ -1,6 +1,6 @@
 # parrot_tools.hooba.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/hooba/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/hooba/toolkit.py)
 
 HoobaToolkit — drafts-only Hooba automation for AI-Parrot agents (FEAT-602 M6).
 

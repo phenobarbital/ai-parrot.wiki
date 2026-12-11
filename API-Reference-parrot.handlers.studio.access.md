@@ -1,6 +1,6 @@
 # parrot.handlers.studio.access
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/studio/access.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/studio/access.py)
 
 Agent Studio access service (FEAT-605 M2): one rule for every Studio record.
 

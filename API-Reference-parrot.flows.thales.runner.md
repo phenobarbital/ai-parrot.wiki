@@ -1,6 +1,6 @@
 # parrot.flows.thales.runner
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/thales/runner.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/thales/runner.py)
 
 ThalesRunner — public Python API for the "Thales" research flow (FEAT-425 Module 5).
 

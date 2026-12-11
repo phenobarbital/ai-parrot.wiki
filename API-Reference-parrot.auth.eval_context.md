@@ -1,6 +1,6 @@
 # parrot.auth.eval_context
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/auth/eval_context.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/auth/eval_context.py)
 
 Canonical PBAC ``EvalContext`` builder for AI-Parrot (FEAT-446).
 

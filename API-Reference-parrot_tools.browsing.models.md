@@ -1,6 +1,6 @@
 # parrot_tools.browsing.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/browsing/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/browsing/models.py)
 
 Catalog models for the Web Browsing subsystem.
 

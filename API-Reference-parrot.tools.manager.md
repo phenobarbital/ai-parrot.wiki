@@ -1,6 +1,10 @@
 # parrot.tools.manager
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/manager.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/manager.py)
+
+## Alias `AMBIENT_PERMISSION_CONTEXT`
+
+Re-exported from [`parrot.tools.ambient_context.AMBIENT_PERMISSION_CONTEXT`](API-Reference-parrot.tools.ambient_context).
 
 ## Alias `AbstractPermissionResolver`
 
@@ -454,11 +458,12 @@ Raises:
 
 Get tool schemas formatted for specific LLM provider.
 
-`get_tool_schemas(provider_format: ToolFormat = ToolFormat.GENERIC) -> List[Dict[str, Any]]`
+`get_tool_schemas(provider_format: ToolFormat = ToolFormat.GENERIC, request_tools: Optional[Mapping[str, Any]] = None) -> List[Dict[str, Any]]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `provider_format` | `ToolFormat` | `ToolFormat.GENERIC` | Target provider format |
+| `request_tools` | `Optional[Mapping[str, Any]]` | `None` | Optional request-local tools, listed alongside the registered ones and taking precedence by name. Never registered. |
 
 Returns: `List[Dict[str, Any]]` — List of tool schemas compatible with the provider
 
@@ -886,6 +891,10 @@ Clean and adapt tool schema for specific LLM provider requirements.
 | `provider` | `ToolFormat` |  | Target LLM provider format |
 
 Returns: `Dict[str, Any]` — Cleaned schema compatible with the provider
+
+## Alias `ambient_permission_context`
+
+Re-exported from [`parrot.tools.ambient_context.ambient_permission_context`](API-Reference-parrot.tools.ambient_context).
 
 ## Alias `capture_tool_attempt`
 

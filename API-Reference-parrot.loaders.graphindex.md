@@ -1,6 +1,6 @@
 # parrot.loaders.graphindex
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/loaders/graphindex.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/loaders/graphindex.py)
 
 GraphIndexLoader — framework loader over the GraphIndex builder.
 

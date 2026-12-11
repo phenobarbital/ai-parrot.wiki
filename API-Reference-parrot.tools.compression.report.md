@@ -1,6 +1,6 @@
 # parrot.tools.compression.report
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/compression/report.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/compression/report.py)
 
 Compression savings report — the ``rtk gain`` functional equivalent
 (spec Sec 3 Module 8).

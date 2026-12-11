@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.dispatchers.google_coding
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/google_coding.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/google_coding.py)
 
 GoogleCodingDispatcher — orchestration glue between AgentsFlow and the
 Google Antigravity CLI console (``agy``) in headless mode.
@@ -9,6 +9,10 @@ Mirrors the public ``dispatch`` contract of :class:`ClaudeCodeDispatcher`,
 :class:`CodexCodeDispatcher`, and :class:`GeminiCodeDispatcher` so
 Development can choose Antigravity as a coding-agent backend without
 changing the dev-loop graph.
+
+## Alias `AfterClientCallEvent`
+
+Re-exported from [`parrot.core.events.lifecycle.events.client.AfterClientCallEvent`](API-Reference-parrot.core.events.lifecycle.events.client).
 
 ## Class `AgyToolStep`
 
@@ -37,6 +41,14 @@ Attributes:
 | `command` | `Optional[str]` | The ``run_command`` command line, or ``None`` for any other tool. |
 | `done` | `bool` | Whether this is the step's terminal ``DONE`` update. |
 | `is_error` | `Optional[bool]` | ``True`` for a non-zero exit code, ``None`` when no exit code was reported. |
+
+## Alias `AgyUsageCodec`
+
+Re-exported from [`parrot.flows.dev_loop.dispatchers.agy_usage.AgyUsageCodec`](API-Reference-parrot.flows.dev_loop.dispatchers.agy_usage).
+
+## Alias `AttemptTelemetry`
+
+Re-exported from [`parrot.flows.dev_loop.models.telemetry.AttemptTelemetry`](API-Reference-parrot.flows.dev_loop.models.telemetry).
 
 ## Alias `CONVENTIONS_PREAMBLE`
 
@@ -122,6 +134,16 @@ Dispatch a single agy CLI session and return its parsed output.
 
 Returns: `T`
 
+### Method `GoogleCodingDispatcher.set_event_registry_resolver`
+
+Wire a ``run_id -> EventRegistry`` lookup for harvested usage.
+
+`set_event_registry_resolver(resolver: Callable[[str], Optional[Any]]) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `resolver` | `Callable[[str], Optional[Any]]` |  |  |
+
 ## Alias `SessionHost`
 
 Re-exported from [`parrot.flows.dev_loop.session_state.SessionHost`](API-Reference-parrot.flows.dev_loop.session_state).
@@ -129,6 +151,10 @@ Re-exported from [`parrot.flows.dev_loop.session_state.SessionHost`](API-Referen
 ## Alias `T`
 
 Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.T`](API-Reference-parrot.flows.dev_loop.dispatchers._shared).
+
+## Alias `TraceContext`
+
+Re-exported from [`parrot.core.events.lifecycle.TraceContext`](API-Reference-parrot.core.events.lifecycle).
 
 ## Alias `agy_exit_code`
 
@@ -176,3 +202,7 @@ Re-exported from [`parrot.knowledge.wiki.experience.fastpath.redact`](API-Refere
 ## Alias `summarize_tool_input`
 
 Re-exported from [`parrot.flows.dev_loop.dispatchers._shared.summarize_tool_input`](API-Reference-parrot.flows.dev_loop.dispatchers._shared).
+
+## Alias `usage_attribution`
+
+Re-exported from [`parrot.observability.context.usage_attribution`](API-Reference-parrot.observability.context).

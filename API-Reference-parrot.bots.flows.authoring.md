@@ -1,6 +1,6 @@
 # parrot.bots.flows.authoring
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/flows/authoring/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/flows/authoring/__init__.py)
 
 Author an ``AgentCrew`` or ``AgentsFlow`` from a natural-language request.
 

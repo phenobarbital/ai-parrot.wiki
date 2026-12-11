@@ -1,6 +1,6 @@
 # parrot.auth.context
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/auth/context.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/auth/context.py)
 
 Integration-agnostic per-user context.
 
@@ -38,6 +38,7 @@ leaking integration types into bot code.
 | `email` | `Optional[str]` | `None` |  |
 | `session_id` | `Optional[str]` | `None` |  |
 | `metadata` | `Dict[str, Any]` | `dict()` |  |
+| `tenant` | `Optional[str]` | `None` |  |
 
 Fields:
 
@@ -49,3 +50,4 @@ Fields:
 | `email` | `Optional[str]` | `None` | Primary email address. Optional. |
 | `session_id` | `Optional[str]` | `None` | Stable session id for conversation memory keying. Optional — the bot falls back to its own conventions when absent. |
 | `metadata` | `Dict[str, Any]` | `field(default_factory=dict)` | Free-form extras an integration wants to pass through (e.g. ``{"jira_account_id": ..., "telegram_username": ...}``). Frozen-dataclass mutability is intentionally restricted; pass a fresh ``UserContext`` when the state changes. |
+| `tenant` | `Optional[str]` | `None` | Server-resolved tenant of the user, or ``None`` for the global scope. Never taken from client input. |

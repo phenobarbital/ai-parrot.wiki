@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.baseline
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/baseline.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/baseline.py)
 
 Baseline-aware verdict: classify branch failures against origin/<base_branch> (FEAT-699, spec §3 M5).
 
@@ -14,6 +14,10 @@ The base ref cannot be checked out into a runnable tree.
 ## Alias `BaselineVerdict`
 
 Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.BaselineVerdict`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
+
+## Alias `PythonLayout`
+
+Re-exported from [`parrot.flows.dev_loop.test_scope.layout.PythonLayout`](API-Reference-parrot.flows.dev_loop.test_scope.layout).
 
 ## Function `classify_failures`
 

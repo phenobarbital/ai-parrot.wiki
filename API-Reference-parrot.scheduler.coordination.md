@@ -1,6 +1,6 @@
 # parrot.scheduler.coordination
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/scheduler/coordination.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/scheduler/coordination.py)
 
 Cross-worker fire coordination for the agent scheduler (FEAT-631).
 

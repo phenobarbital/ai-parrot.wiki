@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui_renderers._semantics
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-visualizations/src/parrot/outputs/a2ui_renderers/_semantics.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-visualizations/src/parrot/outputs/a2ui_renderers/_semantics.py)
 
 Shared ``parrot_variant``/``parrot_role`` -> CSS class mapping (FEAT-493, TASK-2710).
 

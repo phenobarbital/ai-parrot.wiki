@@ -1,12 +1,16 @@
 # parrot.tools.databasequery.tool
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/databasequery/tool.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/databasequery/tool.py)
 
 Database Query Tool migrated to use AbstractTool framework.
 
 ## Alias `AbstractTool`
 
 Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
+
+## Alias `CatalogAccessDenied`
+
+Re-exported from [`parrot.datacatalog.models.CatalogAccessDenied`](API-Reference-parrot.datacatalog.models).
 
 ## Class `DatabaseQueryArgs`
 
@@ -109,9 +113,18 @@ Use this tool for:
 - Filtering and searching database records
 - Joining data from multiple tables for analysis
 
+Data catalog: ``data_catalog=None`` (the default) denies every query. Pass a ``DataCatalog``
+or grant config to enforce the caller's catalog view, or ``TRUSTED_INTERNAL`` from trusted code.
+
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `**kwargs` |  | `{}` | Forwarded to ``AbstractTool.__init__``. |
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `data_catalog` | `Any` |  |
 
 ### Method `DatabaseQueryTool.get_supported_drivers`
 
@@ -195,6 +208,14 @@ Re-exported from [`parrot.security.QueryLanguage`](API-Reference-parrot.security
 ## Alias `QueryValidator`
 
 Re-exported from [`parrot.security.QueryValidator`](API-Reference-parrot.security).
+
+## Alias `TRUSTED_INTERNAL`
+
+Re-exported from [`parrot.datacatalog.models.TRUSTED_INTERNAL`](API-Reference-parrot.datacatalog.models).
+
+## Alias `bind_caller`
+
+Re-exported from [`parrot.datacatalog.caller.bind_caller`](API-Reference-parrot.datacatalog.caller).
 
 ## Alias `normalize_driver`
 

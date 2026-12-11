@@ -1,6 +1,6 @@
 # parrot.memory.agent_memory.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/memory/agent_memory/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/memory/agent_memory/models.py)
 
 Independent persistent-memory configuration and trusted invocation data.
 
@@ -34,6 +34,17 @@ Fields:
 | `max_episodic_warnings` | `int` | `3` |  |
 | `max_episodic_recall` | `int` | `3` |  |
 | `max_user_records` | `int` | `20` |  |
+| `enable_user_memory_tools` | `bool` | `False` | Register confirm/reject/list-pending user-memory tools |
+| `enable_intentions` | `bool` | `False` | Enable time-triggered user intentions and their context section |
+| `intention_context_tokens` | `int` | `200` | Fixed token cap of the pending_intentions section |
+| `intention_horizon_hours` | `int` | `24` | Upcoming intentions due within this many hours are delivered |
+| `intention_grace_hours` | `int` | `72` | Hours after due_at before an intention expires into a fact |
+| `enable_user_consolidation` | `bool` | `False` | Run the deterministic gate over user atoms after extraction |
+| `user_consolidation` | `GateConfig` |  | Gate thresholds (provisional v1 defaults) |
+| `user_embedding` | `EpisodicEmbeddingConfig \| None` | `None` | Opt-in vectors for the gate only, never recall |
+| `enable_user_schemas` | `bool` | `False` | Enable user schemas (Phase 3) |
+| `schema_context_tokens` | `int` | `200` | Fixed token cap of the user_schemas section |
+| `max_schema_llm_calls_per_day` | `int` | `20` | Per-tenant daily induction call budget (Phase 3) |
 | `suppress_trivial_tools` | `bool` | `True` | Unsupported compatibility setting; non-default values warn and have no effect |
 | `flush_on_startup` | `bool` | `False` | Unsupported compatibility setting; non-default values warn and have no effect |
 
@@ -88,6 +99,10 @@ Returns: `'ChatStorageEvidenceRef'`
 ## Alias `EpisodicEmbeddingConfig`
 
 Re-exported from [`parrot.memory.episodic.local_embedding.EpisodicEmbeddingConfig`](API-Reference-parrot.memory.episodic.local_embedding).
+
+## Alias `GateConfig`
+
+Re-exported from [`parrot.memory.gate.GateConfig`](API-Reference-parrot.memory.gate).
 
 ## Class `MemoryEvent`
 

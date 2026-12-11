@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.gigsmart.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/gigsmart/models/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/gigsmart/models/__init__.py)
 
 GigSmart Pydantic v2 models — public exports.
 

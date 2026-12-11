@@ -1,6 +1,6 @@
 # parrot.bots.flows.core.gates.stores.redis
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/flows/core/gates/stores/redis.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/flows/core/gates/stores/redis.py)
 
 Redis gate store (FEAT-890 M2).
 

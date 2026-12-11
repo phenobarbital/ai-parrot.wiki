@@ -1,6 +1,6 @@
 # parrot_tools.s3.comparator
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/s3/comparator.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/s3/comparator.py)
 
 GenericReportComparator — agnostic structural diff for S3-stored reports.
 

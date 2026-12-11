@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.okf.bundle
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/pageindex/okf/bundle.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/pageindex/okf/bundle.py)
 
 OKF v0.1 bundle import/export for PageIndex.
 

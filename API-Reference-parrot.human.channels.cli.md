@@ -1,6 +1,6 @@
 # parrot.human.channels.cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/human/channels/cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/human/channels/cli.py)
 
 CLI Human Channel for AI-Parrot HITL.
 
@@ -61,12 +61,14 @@ Returns: `bool`
 
 Send notification via Redis queue.
 
-`send_notification(recipient: str, message: str) -> None`
+`send_notification(recipient: str, message: str) -> bool`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `recipient` | `str` |  |  |
 | `message` | `str` |  |  |
+
+Returns: `bool`
 
 ### Method `CLIDaemonHumanChannel.cancel_interaction`
 
@@ -171,6 +173,10 @@ Returns: `bool`
 
 ## Attribute `HAS_RICH`
 
+## Alias `HitlCommentRequired`
+
+Re-exported from [`parrot.human.models.HitlCommentRequired`](API-Reference-parrot.human.models).
+
 ## Alias `HumanChannel`
 
 Re-exported from [`parrot.human.channels.base.HumanChannel`](API-Reference-parrot.human.channels.base).
@@ -186,3 +192,7 @@ Re-exported from [`parrot.human.models.HumanResponse`](API-Reference-parrot.huma
 ## Alias `InteractionType`
 
 Re-exported from [`parrot.human.models.InteractionType`](API-Reference-parrot.human.models).
+
+## Alias `comment_requirement`
+
+Re-exported from [`parrot.human.models.comment_requirement`](API-Reference-parrot.human.models).

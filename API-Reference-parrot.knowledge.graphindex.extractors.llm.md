@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.extractors.llm
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/graphindex/extractors/llm.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/graphindex/extractors/llm.py)
 
 LLM-typed knowledge extraction into the graph (schema-constrained).
 

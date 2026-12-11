@@ -1,6 +1,6 @@
 # parrot.core.events.lifecycle
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/core/events/lifecycle/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/core/events/lifecycle/__init__.py)
 
 Lifecycle Events System — typed, frozen, observability-first events.
 
@@ -144,7 +144,7 @@ Re-exported from `navigator_eventbus.lifecycle.trace.TraceContext`.
 
 ## Alias `WebhookSubscriber`
 
-Re-exported from `navigator_eventbus.lifecycle.subscribers.webhook.WebhookSubscriber`.
+Re-exported from [`parrot.core.events.lifecycle.subscribers.webhook.WebhookSubscriber`](API-Reference-parrot.core.events.lifecycle.subscribers.webhook).
 
 ## Alias `get_global_registry`
 

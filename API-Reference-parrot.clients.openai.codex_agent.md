@@ -1,6 +1,6 @@
 # parrot.clients.openai.codex_agent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-client-openai/src/parrot/clients/openai/codex_agent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-openai/src/parrot/clients/openai/codex_agent.py)
 
 ## Alias `AIMessage`
 

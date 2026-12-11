@@ -1,6 +1,6 @@
 # parrot_loaders.extractors
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-loaders/src/parrot_loaders/extractors/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-loaders/src/parrot_loaders/extractors/__init__.py)
 
 Structured data extraction for ontology ingestion and data pipelines.
 

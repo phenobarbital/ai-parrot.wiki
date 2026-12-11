@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/cli.py)
 
 ``wikitoolkit`` — machine-first CLI over the LLM Wiki retrieval plane.
 
@@ -582,9 +582,41 @@ Ingest SDD specs and task indexes into the ledger.
 
 `ledger_ingest_sdd() -> None`
 
+## Function `ledger_jira`
+
+Sync ledger issue groups to Jira: one Epic per feature, one Task per issue (FEAT-986).
+
+`ledger_jira() -> None`
+
+## Function `ledger_jira_push`
+
+Create missing Epics/Tasks and finish the Tasks of closed issues.
+
+`ledger_jira_push(features: tuple[str, ...], issue_ids: tuple[str, ...], close_only: bool, dry_run: bool, as_json: bool, actor: str) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `features` | `tuple[str, ...]` |  |  |
+| `issue_ids` | `tuple[str, ...]` |  |  |
+| `close_only` | `bool` |  |  |
+| `dry_run` | `bool` |  |  |
+| `as_json` | `bool` |  |  |
+| `actor` | `str` |  |  |
+
+## Function `ledger_jira_status`
+
+Per group: linked, unlinked and pending-finish issue counts. Makes no Jira call.
+
+`ledger_jira_status(features: tuple[str, ...], as_json: bool) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `features` | `tuple[str, ...]` |  |  |
+| `as_json` | `bool` |  |  |
+
 ## Function `ledger_list`
 
-List ledger issues by status, kind, severity or about prefix.
+List ledger issues with full issue, group, and feature identifiers.
 
 `ledger_list(statuses: tuple[str, ...], kind: str | None, severity: str | None, about_prefix: str | None, as_json: bool) -> None`
 
@@ -1056,6 +1088,10 @@ audited commit.
 ## Alias `remote_cli`
 
 Re-exported from [`parrot.knowledge.wiki.remote_cli`](API-Reference-parrot.knowledge.wiki).
+
+## Alias `render_issue_listing`
+
+Re-exported from [`parrot.knowledge.wiki.ledger.listing.render_issue_listing`](API-Reference-parrot.knowledge.wiki.ledger.listing).
 
 ## Alias `resolve_entry_base`
 

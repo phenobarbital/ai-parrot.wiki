@@ -1,6 +1,6 @@
 # parrot.integrations.liveavatar.broadcast
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/broadcast/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/broadcast/__init__.py)
 
 Moderated multi-browser broadcast for the Nova VoiceBot avatar (FEAT-537).
 

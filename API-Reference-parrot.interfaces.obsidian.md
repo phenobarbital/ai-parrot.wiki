@@ -1,6 +1,6 @@
 # parrot.interfaces.obsidian
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/interfaces/obsidian/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/interfaces/obsidian/__init__.py)
 
 Shared Obsidian vault interface (FEAT-392 + shared-interface work).
 

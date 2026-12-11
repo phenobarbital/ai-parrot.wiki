@@ -1,6 +1,6 @@
 # parrot.bots.flows.flow.loader
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/bots/flows/flow/loader.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/flows/flow/loader.py)
 
 FlowLoader — Load, save, and materialize FlowDefinition instances.
 

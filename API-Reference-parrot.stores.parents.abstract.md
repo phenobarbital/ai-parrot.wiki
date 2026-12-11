@@ -1,6 +1,6 @@
 # parrot.stores.parents.abstract
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/stores/parents/abstract.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/stores/parents/abstract.py)
 
 Abstract base class for parent document searchers.
 

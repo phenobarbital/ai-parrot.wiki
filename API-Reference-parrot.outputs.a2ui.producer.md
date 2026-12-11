@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.producer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/outputs/a2ui/producer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/outputs/a2ui/producer.py)
 
 LLM envelope producer with a catalog-validate-retry loop (Module 9, D1b).
 
@@ -45,6 +45,7 @@ Fields:
 | `degraded` | `bool` | `False` | Whether the producer fell back to text. |
 | `failure_reason` | `str \| None` | `None` | Machine-readable reason when degraded. |
 | `attempts` | `int` | `0` | Number of ``ask()`` attempts made. |
+| `warnings` | `list[dict[str, Any]]` |  | Cosmetic findings stripped from the accepted envelope (FEAT-950 D18), each ``{code, component, path, prop, action}``; empty when nothing was stripped. |
 
 ## Function `generate_envelope`
 

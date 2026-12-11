@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog.parrot.chart
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/chart.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/chart.py)
 
 A2UI ``Chart`` catalog component (Module 5, FEAT-470 TASK-2539 — v1.0 lowering).
 
@@ -55,6 +55,10 @@ Returns: `BasicTree`
 
 Re-exported from [`parrot.outputs.a2ui.models.Component`](API-Reference-parrot.outputs.a2ui.models).
 
+## Alias `DRILL_SCHEMA`
+
+Re-exported from [`parrot.outputs.a2ui.catalog.parrot._interactions.DRILL_SCHEMA`](API-Reference-parrot.outputs.a2ui.catalog.parrot._interactions).
+
 ## Alias `StructuredChartConfig`
 
 Re-exported from [`parrot.models.outputs.StructuredChartConfig`](API-Reference-parrot.models.outputs).
@@ -62,6 +66,10 @@ Re-exported from [`parrot.models.outputs.StructuredChartConfig`](API-Reference-p
 ## Alias `derive_schema`
 
 Re-exported from [`parrot.outputs.a2ui.catalog.parrot._derive.derive_schema`](API-Reference-parrot.outputs.a2ui.catalog.parrot._derive).
+
+## Alias `interactions_schema`
+
+Re-exported from [`parrot.outputs.a2ui.catalog.parrot._interactions.interactions_schema`](API-Reference-parrot.outputs.a2ui.catalog.parrot._interactions).
 
 ## Alias `register_component`
 

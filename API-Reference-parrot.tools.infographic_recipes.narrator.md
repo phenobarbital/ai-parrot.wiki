@@ -1,6 +1,6 @@
 # parrot.tools.infographic_recipes.narrator
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/tools/infographic_recipes/narrator.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/infographic_recipes/narrator.py)
 
 ``Narrator`` protocol — the LLM injection seam for narrative rendering (FEAT-420).
 

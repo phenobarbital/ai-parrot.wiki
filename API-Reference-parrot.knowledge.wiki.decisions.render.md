@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.decisions.render
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/render.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/render.py)
 
 Budgeted dossier packing and rendering (FEAT-578 Module 4).
 

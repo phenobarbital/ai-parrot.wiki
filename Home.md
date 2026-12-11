@@ -1,7 +1,7 @@
 # Technical Reference
 
-Release: `2.2.0`
-Commit: `f9f67099835a3fe342c6368b851836bf9bc2add6`
+Release: `3.0.0`
+Commit: `504ee4414c19ded90ee94a609819697e9eec3096`
 [Informative site](https://phenobarbital.github.io/ai-parrot/docs/)
 
 
@@ -28,11 +28,12 @@ Commit: `f9f67099835a3fe342c6368b851836bf9bc2add6`
 
 ## Clients
 
-8 page(s)
+9 page(s)
 
 - [AbstractClient: The Provider Client Family](Clients-AbstractClient-The-Provider-Client-Family)
 - [Anthropic client](Clients-Anthropic-client)
 - [Bedrock Mantle Client](Clients-Bedrock-Mantle-Client)
+- [Gemini 4 native client](Clients-Gemini-4-native-client)
 - [TypeSafe System One Client (`JevClient`)](Clients-TypeSafe-System-One-Client-%28%60JevClient%60%29)
 - [Meta Model API Client (Muse Spark)](Clients-Meta-Model-API-Client-%28Muse-Spark%29)
 - [OpenAI Compatible Client Base (`OpenAIBaseClient`)](Clients-OpenAI-Compatible-Client-Base-%28%60OpenAIBaseClient%60%29)
@@ -42,9 +43,10 @@ Commit: `f9f67099835a3fe342c6368b851836bf9bc2add6`
 
 ## Bots & Agents
 
-33 page(s)
+37 page(s)
 
 - [Agent Configure Lifecycle](Bots-%26-Agents-Agent-Configure-Lifecycle)
+- [AgentTalk HTTP and WebSocket Rate Limiting](Bots-%26-Agents-AgentTalk-HTTP-and-WebSocket-Rate-Limiting)
 - [AgentTalk Integration Guide](Bots-%26-Agents-AgentTalk-Integration-Guide)
 - [Agent Configuration via `agents.yaml`](Bots-%26-Agents-Agent-Configuration-via-%60agents.yaml%60)
 - [AgentFactory HTTP API](Bots-%26-Agents-AgentFactory-HTTP-API)
@@ -52,6 +54,7 @@ Commit: `f9f67099835a3fe342c6368b851836bf9bc2add6`
 - [Agent CLI Daemon (agentd)](Bots-%26-Agents-Agent-CLI-Daemon-%28agentd%29)
 - [FirefliesInsightsAgent](Bots-%26-Agents-FirefliesInsightsAgent)
 - [Follow up Suggestion Chips (FEAT 752)](Bots-%26-Agents-Follow-up-Suggestion-Chips-%28FEAT-752%29)
+- [Ontology company agent](Bots-%26-Agents-Ontology-company-agent)
 - [Agents and Chatbots: The Bot Class Hierarchy](Bots-%26-Agents-Agents-and-Chatbots-The-Bot-Class-Hierarchy)
 - [Agent Studio — database storage (host guide)](Bots-%26-Agents-Agent-Studio-%E2%80%94-database-storage-%28host-guide%29)
 - [Ephemeral User Agents — Frontend Integration Handoff](Bots-%26-Agents-Ephemeral-User-Agents-%E2%80%94-Frontend-Integration-Handoff)
@@ -61,8 +64,10 @@ Commit: `f9f67099835a3fe342c6368b851836bf9bc2add6`
 - [Running the CVE Experts](Bots-%26-Agents-Running-the-CVE-Experts)
 - [Domain Experts (FEAT 778)](Bots-%26-Agents-Domain-Experts-%28FEAT-778%29)
 - [FEAT 437](Bots-%26-Agents-FEAT-437)
+- [LLM resilience policy (timeout, retry, fallback)](Bots-%26-Agents-LLM-resilience-policy-%28timeout%2C-retry%2C-fallback%29)
 - [Technical Voice Guide (AgentTalk Voice) for Frontend](Bots-%26-Agents-Technical-Voice-Guide-%28AgentTalk-Voice%29-for-Frontend)
 - [AgentDashboard — A2UI v1.0 Technical Reference for `navigator frontend next`](Bots-%26-Agents-AgentDashboard-%E2%80%94-A2UI-v1.0-Technical-Reference-for-%60navigator-frontend-next%60)
+- [Graph Database Toolkit](Bots-%26-Agents-Graph-Database-Toolkit)
 - [Semantic UI Model → Adaptive Cards (FEAT 303)](Bots-%26-Agents-Semantic-UI-Model-%E2%86%92-Adaptive-Cards-%28FEAT-303%29)
 - [Exposing an AI Parrot Agent as an MCP Server](Bots-%26-Agents-Exposing-an-AI-Parrot-Agent-as-an-MCP-Server)
 - [AgentCrew User Guide](Bots-%26-Agents-AgentCrew-User-Guide)
@@ -81,17 +86,19 @@ Commit: `f9f67099835a3fe342c6368b851836bf9bc2add6`
 
 ## Memory
 
-12 page(s)
+14 page(s)
 
 - [ExecutionMemory Integration Guide](Memory-ExecutionMemory-Integration-Guide)
 - [Agent Brain](Memory-Agent-Brain)
 - [Agent Memory](Memory-Agent-Memory)
+- [Consolidation Gate](Memory-Consolidation-Gate)
 - [Conversation History Ownership](Memory-Conversation-History-Ownership)
 - [Conversation Memory Subsystem Overview](Memory-Conversation-Memory-Subsystem-Overview)
 - [Dream Cycle — episodic → wiki brain consolidation](Memory-Dream-Cycle-%E2%80%94-episodic-%E2%86%92-wiki-brain-consolidation)
 - [Durable Conversation Memory](Memory-Durable-Conversation-Memory)
 - [Memory Dynamics](Memory-Memory-Dynamics)
 - [Per Turn Conversation Compaction](Memory-Per-Turn-Conversation-Compaction)
+- [Prospective Intentions](Memory-Prospective-Intentions)
 - [Recoverable Task Memory (FEAT 538)](Memory-Recoverable-Task-Memory-%28FEAT-538%29)
 - [Task Memory — Phase 0 Integration Map (FEAT 538 / TASK 2970)](Memory-Task-Memory-%E2%80%94-Phase-0-Integration-Map-%28FEAT-538-TASK-2970%29)
 - [User Memory](Memory-User-Memory)
@@ -99,7 +106,7 @@ Commit: `f9f67099835a3fe342c6368b851836bf9bc2add6`
 
 ## Knowledge
 
-22 page(s)
+24 page(s)
 
 - [Bookstore Agentic Retrieval](Knowledge-Bookstore-Agentic-Retrieval)
 - [Bookstore in Codex](Knowledge-Bookstore-in-Codex)
@@ -115,6 +122,8 @@ Commit: `f9f67099835a3fe342c6368b851836bf9bc2add6`
 - [Local Knowledge Base](Knowledge-Local-Knowledge-Base)
 - [Procedure Graph — Assembly Manuals (FEAT 601)](Knowledge-Procedure-Graph-%E2%80%94-Assembly-Manuals-%28FEAT-601%29)
 - [Ontology backend programme](Knowledge-Ontology-backend-programme)
+- [Ontology governed operations](Knowledge-Ontology-governed-operations)
+- [SQLite ontology instance store](Knowledge-SQLite-ontology-instance-store)
 - [Ontology vocabulary store](Knowledge-Ontology-vocabulary-store)
 - [PageIndex Agentic Retrieval and Citations](Knowledge-PageIndex-Agentic-Retrieval-and-Citations)
 - [PageIndex Generation Publication](Knowledge-PageIndex-Generation-Publication)
@@ -127,14 +136,16 @@ Commit: `f9f67099835a3fe342c6368b851836bf9bc2add6`
 
 ## Tools & Toolkits
 
-32 page(s)
+35 page(s)
 
 - [ArxivTool for AI Parrot](Tools-%26-Toolkits-ArxivTool-for-AI-Parrot)
 - [Accounting metrics layer](Tools-%26-Toolkits-Accounting-metrics-layer)
 - [Tool Result Compression Pipeline (FEAT 380)](Tools-%26-Toolkits-Tool-Result-Compression-Pipeline-%28FEAT-380%29)
+- [Data Catalog](Tools-%26-Toolkits-Data-Catalog)
+- [Dataset Context Profiles](Tools-%26-Toolkits-Dataset-Context-Profiles)
 - [DatasetManager Implementation Walkthrough](Tools-%26-Toolkits-DatasetManager-Implementation-Walkthrough)
 - [FredAPITool Documentation](Tools-%26-Toolkits-FredAPITool-Documentation)
-- [EmployeesTool Employee Hierarchy Tool for AI Parrot](Tools-%26-Toolkits-EmployeesTool-Employee-Hierarchy-Tool-for-AI-Parrot)
+- [EmployeeToolkit and Postgres hierarchy](Tools-%26-Toolkits-EmployeeToolkit-and-Postgres-hierarchy)
 - [HoobaToolkit](Tools-%26-Toolkits-HoobaToolkit)
 - [Jira text templates (JiraToolkit)](Tools-%26-Toolkits-Jira-text-templates-%28JiraToolkit%29)
 - [Expose Toolkits as Local MCP (`parrot mcp local`)](Tools-%26-Toolkits-Expose-Toolkits-as-Local-MCP-%28%60parrot-mcp-local%60%29)
@@ -159,6 +170,7 @@ Commit: `f9f67099835a3fe342c6368b851836bf9bc2add6`
 - [InfographicToolkit — Reference](Tools-%26-Toolkits-InfographicToolkit-%E2%80%94-Reference)
 - [Tool System Internals: Tools, Toolkits and ToolManager](Tools-%26-Toolkits-Tool-System-Internals-Tools%2C-Toolkits-and-ToolManager)
 - [AI Parrot Tools Documentation](Tools-%26-Toolkits-AI-Parrot-Tools-Documentation)
+- [User and employee toolkits](Tools-%26-Toolkits-User-and-employee-toolkits)
 - [What If Scenario Analysis](Tools-%26-Toolkits-What-If-Scenario-Analysis)
 - [Workday worker history](Tools-%26-Toolkits-Workday-worker-history)
 
@@ -237,10 +249,12 @@ Commit: `f9f67099835a3fe342c6368b851836bf9bc2add6`
 
 ## Server & APIs
 
-21 page(s)
+24 page(s)
 
 - [API Endpoints Reference](Server-%26-APIs-API-Endpoints-Reference)
 - [Admin UI (FEAT 468)](Server-%26-APIs-Admin-UI-%28FEAT-468%29)
+- [AgentTalk scoped agent instances](Server-%26-APIs-AgentTalk-scoped-agent-instances)
+- [AgentTalk Streaming](Server-%26-APIs-AgentTalk-Streaming)
 - [Infographic Render Endpoint — Reference](Server-%26-APIs-Infographic-Render-Endpoint-%E2%80%94-Reference)
 - [EventBus v2 Configuration Reference (`[bus]` / `[bus.alerts]`)](Server-%26-APIs-EventBus-v2-Configuration-Reference-%28%60%5Bbus%5D%60-%60%5Bbus.alerts%5D%60%29)
 - [EventBus v2 Migration Notes (FEAT 310)](Server-%26-APIs-EventBus-v2-Migration-Notes-%28FEAT-310%29)
@@ -251,6 +265,7 @@ Commit: `f9f67099835a3fe342c6368b851836bf9bc2add6`
 - [Frontend Guide for SvelteKit: LiveAvatar FULL Mode and VoiceBot (FEAT 248)](Server-%26-APIs-Frontend-Guide-for-SvelteKit-LiveAvatar-FULL-Mode-and-VoiceBot-%28FEAT-248%29)
 - [DEPRECATED: Native Voice Avatar (LiveAvatar Phase C) Technical Guide for Frontend](Server-%26-APIs-DEPRECATED-Native-Voice-Avatar-%28LiveAvatar-Phase-C%29-Technical-Guide-for-Frontend)
 - [Technical Guide to Structured Artifacts for Frontend](Server-%26-APIs-Technical-Guide-to-Structured-Artifacts-for-Frontend)
+- [Voice STT and TTS Endpoints for Agents (FEAT 941)](Server-%26-APIs-Voice-STT-and-TTS-Endpoints-for-Agents-%28FEAT-941%29)
 - [VoiceBot · VoiceChatHandler · FEAT 245 — Frontend Guide for Realtime Conversation with Agents](Server-%26-APIs-VoiceBot-%C2%B7-VoiceChatHandler-%C2%B7-FEAT-245-%E2%80%94-Frontend-Guide-for-Realtime-Conversation-with-Agents)
 - [Server Layer: BotManager and HTTP Handlers](Server-%26-APIs-Server-Layer-BotManager-and-HTTP-Handlers)
 - [Infographic Handler — Frontend API Contract](Server-%26-APIs-Infographic-Handler-%E2%80%94-Frontend-API-Contract)
@@ -264,7 +279,7 @@ Commit: `f9f67099835a3fe342c6368b851836bf9bc2add6`
 
 ## Integrations
 
-37 page(s)
+39 page(s)
 
 - [WhatsApp + AutonomousOrchestrator Integration](Integrations-WhatsApp-%2B-AutonomousOrchestrator-Integration)
 - [Audio Form Voice Modes — Developer Guide](Integrations-Audio-Form-Voice-Modes-%E2%80%94-Developer-Guide)
@@ -274,8 +289,10 @@ Commit: `f9f67099835a3fe342c6368b851836bf9bc2add6`
 - [GitHub reviewer](Integrations-GitHub-reviewer)
 - [Google OAuth 2.0 — AI Parrot Integration](Integrations-Google-OAuth-2.0-%E2%80%94-AI-Parrot-Integration)
 - [Fireflies Agent Examples](Integrations-Fireflies-Agent-Examples)
+- [HITL Audit and Lifecycle Events](Integrations-HITL-Audit-and-Lifecycle-Events)
 - [HITL Tool Call Confirmation (FEAT 235)](Integrations-HITL-Tool-Call-Confirmation-%28FEAT-235%29)
 - [Teams HITL Channel Setup Guide (FEAT 205)](Integrations-Teams-HITL-Channel-Setup-Guide-%28FEAT-205%29)
+- [HITL Tier Callbacks and Requester Confirmation (FEAT 940)](Integrations-HITL-Tier-Callbacks-and-Requester-Confirmation-%28FEAT-940%29)
 - [JiraSpecialist Prompt Layer Stack](Integrations-JiraSpecialist-Prompt-Layer-Stack)
 - [JiraSpecialist — Daily Standup Lanes](Integrations-JiraSpecialist-%E2%80%94-Daily-Standup-Lanes)
 - [Jira Transition Actions — Activating `TRIGGER_AGENT` Dispatch](Integrations-Jira-Transition-Actions-%E2%80%94-Activating-%60TRIGGER_AGENT%60-Dispatch)
@@ -307,9 +324,11 @@ Commit: `f9f67099835a3fe342c6368b851836bf9bc2add6`
 
 ## Outputs & A2UI
 
-28 page(s)
+30 page(s)
 
+- [Catalog driven A2UI Authoring Skill](Outputs-%26-A2UI-Catalog-driven-A2UI-Authoring-Skill)
 - [A2UI Linked Surfaces (FEAT 598)](Outputs-%26-A2UI-A2UI-Linked-Surfaces-%28FEAT-598%29)
+- [A2UI catalog — System A variants and the interaction vocabulary (FEAT 950)](Outputs-%26-A2UI-A2UI-catalog-%E2%80%94-System-A-variants-and-the-interaction-vocabulary-%28FEAT-950%29)
 - [A2UI v1.0 Wire (FEAT 470)](Outputs-%26-A2UI-A2UI-v1.0-Wire-%28FEAT-470%29)
 - [=== D3.js ===](Outputs-%26-A2UI-%3D%3D%3D-D3.js-%3D%3D%3D)
 - [Backend HTML Design System (FEAT 493)](Outputs-%26-A2UI-Backend-HTML-Design-System-%28FEAT-493%29)
@@ -352,7 +371,7 @@ Commit: `f9f67099835a3fe342c6368b851836bf9bc2add6`
 
 ## Security
 
-7 page(s)
+8 page(s)
 
 - [Delegated OAuth2 connections](Security-Delegated-OAuth2-connections)
 - [Delegated OAuth2 connections on the web channel — deployment recipe and live harness](Security-Delegated-OAuth2-connections-on-the-web-channel-%E2%80%94-deployment-recipe-and-live-harness)
@@ -360,6 +379,7 @@ Commit: `f9f67099835a3fe342c6368b851836bf9bc2add6`
 - [ONNX Backend for the Prompt Injection Guardrail (FEAT 439)](Security-ONNX-Backend-for-the-Prompt-Injection-Guardrail-%28FEAT-439%29)
 - [PBAC Guardrails — Policy Driven Tool Call Denial (FEAT 406)](Security-PBAC-Guardrails-%E2%80%94-Policy-Driven-Tool-Call-Denial-%28FEAT-406%29)
 - [SecurityAdvisor — SOC2 Oriented Read Only Advisory Agent](Security-SecurityAdvisor-%E2%80%94-SOC2-Oriented-Read-Only-Advisory-Agent)
+- [Session userdata](Security-Session-userdata)
 - [User Profile Management](Security-User-Profile-Management)
 
 
@@ -382,7 +402,7 @@ Commit: `f9f67099835a3fe342c6368b851836bf9bc2add6`
 
 ## Migration
 
-12 page(s)
+13 page(s)
 
 - [`parrot.finance` — the finance satellite](Migration-%60parrot.finance%60-%E2%80%94-the-finance-satellite)
 - [Migration — FEAT 201: ai parrot embeddings](Migration-Migration-%E2%80%94-FEAT-201-ai-parrot-embeddings)
@@ -394,14 +414,16 @@ Commit: `f9f67099835a3fe342c6368b851836bf9bc2add6`
 - [Migration — FEAT 446: SaaS Auth Hardening (S0 of Parrot Research Cloud)](Migration-Migration-%E2%80%94-FEAT-446-SaaS-Auth-Hardening-%28S0-of-Parrot-Research-Cloud%29)
 - [Migration — FEAT 473: A2UI v1.0 for STRUCTURED_CHART / STRUCTURED_TABLE / STRUCTURED_MAP](Migration-Migration-%E2%80%94-FEAT-473-A2UI-v1.0-for-STRUCTURED_CHART-STRUCTURED_TABLE-STRUCTURED_MAP)
 - [Migration — FEAT 523: PEP 420 LLM Client Extraction](Migration-Migration-%E2%80%94-FEAT-523-PEP-420-LLM-Client-Extraction)
+- [FEAT 999 session userdata migration](Migration-FEAT-999-session-userdata-migration)
 - [Gemini 2.5 retirement (FEAT 798)](Migration-Gemini-2.5-retirement-%28FEAT-798%29)
 - [Migration — FEAT 564: Reliable video reels with Gemini Omni and Veo 3.1](Migration-Migration-%E2%80%94-FEAT-564-Reliable-video-reels-with-Gemini-Omni-and-Veo-3.1)
 
 
 ## SDD Tooling
 
-24 page(s)
+28 page(s)
 
+- [Antigravity coder seats](SDD-Tooling-Antigravity-coder-seats)
 - [Native Claude sandbox for SDD sessions (FEAT 768)](SDD-Tooling-Native-Claude-sandbox-for-SDD-sessions-%28FEAT-768%29)
 - [Complementary (collaborative) research partner (FEAT 482)](SDD-Tooling-Complementary-%28collaborative%29-research-partner-%28FEAT-482%29)
 - [Dev flow per seat LLM configuration (`DevFlowModelPlan`)](SDD-Tooling-Dev-flow-per-seat-LLM-configuration-%28%60DevFlowModelPlan%60%29)
@@ -418,8 +440,11 @@ Commit: `f9f67099835a3fe342c6368b851836bf9bc2add6`
 - [SDD on Google Antigravity (agy)](SDD-Tooling-SDD-on-Google-Antigravity-%28agy%29)
 - [`/sdd done` closeout hooks](SDD-Tooling-%60-sdd-done%60-closeout-hooks)
 - [Decision Audit (FEAT 784)](SDD-Tooling-Decision-Audit-%28FEAT-784%29)
+- [Delegated fix lane](SDD-Tooling-Delegated-fix-lane)
 - [SDD experience memory](SDD-Tooling-SDD-experience-memory)
 - [SDD Expert Consult](SDD-Tooling-SDD-Expert-Consult)
+- [Ledger issue and fix group identifiers](SDD-Tooling-Ledger-issue-and-fix-group-identifiers)
+- [Ledger Jira sync (FEAT 986)](SDD-Tooling-Ledger-Jira-sync-%28FEAT-986%29)
 - [Ledger outbox (FEAT 758)](SDD-Tooling-Ledger-outbox-%28FEAT-758%29)
 - [FEAT 580 LSP Pilot — Live Evaluation Results](SDD-Tooling-FEAT-580-LSP-Pilot-%E2%80%94-Live-Evaluation-Results)
 - [SDD LSP research pilot (FEAT 580)](SDD-Tooling-SDD-LSP-research-pilot-%28FEAT-580%29)
@@ -467,7 +492,7 @@ Commit: `f9f67099835a3fe342c6368b851836bf9bc2add6`
 
 ## API Reference
 
-3368 page(s)
+3454 page(s)
 
 - [API Reference](API-Reference)
 

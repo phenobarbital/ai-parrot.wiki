@@ -1,6 +1,6 @@
 # parrot.human.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/human/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/human/models.py)
 
 Core data models for the Human-in-the-Loop system.
 
@@ -49,10 +49,17 @@ Fields:
 | `label` | `str` |  |  |
 | `description` | `Optional[str]` | `None` |  |
 | `metadata` | `Dict[str, Any]` |  |  |
+| `comment` | `OptionCommentMode` | `'none'` | Whether choosing this option allows ('optional') or demands ('required') a comment (SINGLE_CHOICE). |
 
 ## Class `ConsensusMode`
 
 How to consolidate responses when multiple humans are involved.
+
+## Attribute `DEFAULT_INTERACT_TIMEOUT`
+
+Seconds an interactive tier built by ``EscalationTier.interact`` waits before escalating.
+
+Type: `float`
 
 ## Class `EscalationActionType`
 
@@ -69,6 +76,24 @@ Fields:
 | `policy_id` | `str` |  |  |
 | `name` | `str` |  |  |
 | `tiers` | `List[EscalationTier]` |  |  |
+| `on_event` | `SkipJsonSchema[Optional[Callable[[Any], Awaitable[None]]]]` | `None` | Default async callback for tiers that do not declare one. |
+
+### Method `EscalationPolicy.build`
+
+Build a stable policy with tiers renumbered in their supplied order.
+
+The policy id is the lower-cased name with runs of non-alphanumeric
+characters replaced by dashes. Empty tiers or an empty id are invalid.
+
+`build(name: str, tiers: List[EscalationTier], *, on_event: Optional[Callable[[Any], Awaitable[None]]] = None) -> 'EscalationPolicy'`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `name` | `str` |  |  |
+| `tiers` | `List[EscalationTier]` |  |  |
+| `on_event` | `Optional[Callable[[Any], Awaitable[None]]]` | `None` |  |
+
+Returns: `'EscalationPolicy'`
 
 ### Method `EscalationPolicy.select_starting_tier`
 
@@ -110,6 +135,47 @@ Fields:
 | `action_metadata` | `Dict[str, Any]` |  |  |
 | `min_severity` | `Optional[Severity]` | `None` | Minimum severity required to START at this tier. Tiers with min_severity > requested severity are skipped during starting-tier selection. |
 | `business_hours` | `Optional[BusinessHours]` | `None` | Optional business-hours window for this tier. When set, the tier is only entered if 'now' falls within the window. |
+| `on_event` | `SkipJsonSchema[Optional[Callable[[Any], Awaitable[None]]]]` | `None` | Async callback for this tier's transitions.  The callback is never serialized. A tier loaded from Redis has ``on_event=None`` and the manager resolves callbacks from its registry. |
+
+### Method `EscalationTier.interact`
+
+Build an interactive tier with a placeholder level for policy assembly.
+
+``EscalationPolicy.build`` renumbers the tier. Empty ``targets`` are
+rejected by the existing ``_check_interact_has_targets`` validator.
+
+`interact(name: str, targets: List[str], *, channel: str = 'teams', timeout: float = DEFAULT_INTERACT_TIMEOUT, on_event: Optional[Callable[[Any], Awaitable[None]]] = None) -> 'EscalationTier'`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `name` | `str` |  |  |
+| `targets` | `List[str]` |  |  |
+| `channel` | `str` | `'teams'` |  |
+| `timeout` | `float` | `DEFAULT_INTERACT_TIMEOUT` |  |
+| `on_event` | `Optional[Callable[[Any], Awaitable[None]]]` | `None` |  |
+
+Returns: `'EscalationTier'`
+
+### Method `EscalationTier.notify`
+
+Build a one-way notification tier with provider metadata.
+
+The placeholder level is renumbered by ``EscalationPolicy.build`` and
+the timeout retains the model field's default.
+
+`notify(name: str, to: List[str], *, provider: str = 'email', cc_originator: bool = False, subject_template: Optional[str] = None, user_message: Optional[str] = None, on_event: Optional[Callable[[Any], Awaitable[None]]] = None) -> 'EscalationTier'`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `name` | `str` |  | Tier name. |
+| `to` | `List[str]` |  | Recipients of the notification. |
+| `provider` | `str` | `'email'` | Async-notify provider that delivers it. |
+| `cc_originator` | `bool` | `False` | Whether the requester is copied. |
+| `subject_template` | `Optional[str]` | `None` | Optional subject, formatted with the interaction fields. |
+| `user_message` | `Optional[str]` | `None` | Optional text shown to the requester when the chain lands on this tier; it replaces the manager's built-in "responsibles were notified" notice. |
+| `on_event` | `Optional[Callable[[Any], Awaitable[None]]]` | `None` | Optional tier lifecycle callback. |
+
+Returns: `'EscalationTier'` — The notification tier.
 
 ## Class `HumanInteraction`
 
@@ -120,10 +186,19 @@ Fields:
 | Field | Type | Default | Description |
 | --- | --- | --- | --- |
 | `interaction_id` | `str` |  |  |
+| `correlation_id` | `str \| None` | `None` |  |
+| `source_message_id` | `str \| None` | `None` |  |
+| `source_message_received_at` | `datetime \| None` | `None` |  |
+| `session_id` | `str \| None` | `None` |  |
+| `delivery_id` | `str \| None` | `None` |  |
+| `revision` | `int` | `0` |  |
 | `question` | `str` |  |  |
 | `context` | `Optional[str]` | `None` |  |
 | `interaction_type` | `InteractionType` | `InteractionType.FREE_TEXT` |  |
 | `options` | `Optional[List[ChoiceOption]]` | `None` |  |
+| `comment_mode` | `CommentMode` | `'none'` | Ask for a comment with the decision. APPROVAL only; ignored for every other interaction type. |
+| `comment_enforcement` | `CommentEnforcement` | `'soft'` | soft: accept a missing required comment and mark it; strict: refuse it (HitlCommentRequired). |
+| `notify_comment` | `bool` | `True` | Include the deciding comment in the originator notice. |
 | `form_schema` | `Optional[Dict[str, Any]]` | `None` |  |
 | `default_response` | `Any` | `None` |  |
 | `target_humans` | `List[str]` |  |  |
@@ -154,9 +229,12 @@ Fields:
 | Field | Type | Default | Description |
 | --- | --- | --- | --- |
 | `interaction_id` | `str` |  |  |
+| `response_id` | `str \| None` | `None` |  |
+| `delivery_id` | `str \| None` | `None` |  |
 | `respondent` | `str` |  |  |
 | `response_type` | `InteractionType` |  |  |
 | `value` | `Any` |  |  |
+| `comment` | `Optional[str]` | `None` | Rationale captured with the decision. Channels pass the raw text; the manager normalizes it. |
 | `timestamp` | `datetime` |  | UTC timestamp when the response was captured |
 | `metadata` | `Dict[str, Any]` |  |  |
 
@@ -184,6 +262,19 @@ Lifecycle status of a human interaction.
 ## Class `InteractionType`
 
 Type of interaction requested from the human.
+
+## Class `PromptState`
+
+What a prompt already sent to a human should now show.
+
+APPROVED / REJECTED / COMPLETED / EXPIRED / CANCELLED are terminal;
+RECORDED and ESCALATED may later be replaced by a terminal state.
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `is_terminal` | `bool` | Return whether this state ends the prompt lifecycle. |
 
 ## Class `Severity`
 

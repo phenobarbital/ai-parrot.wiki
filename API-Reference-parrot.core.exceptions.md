@@ -1,6 +1,6 @@
 # parrot.core.exceptions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/core/exceptions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/core/exceptions.py)
 
 Exception Definitions for Parrot Core.
 

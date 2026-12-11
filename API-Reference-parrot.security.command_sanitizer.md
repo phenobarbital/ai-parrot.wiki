@@ -1,6 +1,6 @@
 # parrot.security.command_sanitizer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/security/command_sanitizer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/security/command_sanitizer.py)
 
 Command Sanitizer — Shared Security Engine (FEAT-252).
 
@@ -20,7 +20,7 @@ Layers (when used via CommandSanitizer.validate):
 
 Note: ``SecureShellMixin`` is kept in ``parrot_tools.shell_tool.security``
 because it is shell-specific.  The generic primitives here are intentionally
-stdlib-only (logging, os, re, shlex, dataclasses, enum, pathlib, typing).
+stdlib-only (logging, os, re, shlex, glob, dataclasses, enum, pathlib, typing).
 
 ## Class `CommandRule`
 
@@ -64,16 +64,24 @@ configured ``SecurityPolicy`` before it reaches the subprocess.
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `policy` | `SecurityPolicy` |  | The security policy governing validation behaviour. |
+| `env_assignment_allowed` | `Optional[Callable[[str, str], bool]]` | `None` | Under a ``sandbox_dir``, decides whether a ``NAME=value`` assignment written in the command string (a leading assignment, an ``env`` operand, an ``export`` argument) may stand. ``SecureShellMixin`` passes its environment allowlist. ``None`` refuses every assignment under a ``sandbox_dir``. |
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `sandbox_root` | `Optional[Path]` | The ``sandbox_dir`` resolved when the sanitizer was built, or ``None``.  A relative ``sandbox_dir`` is pinned to the working directory of that moment, so a later ``chdir`` does not move the sandbox. |
 
 ### Method `CommandSanitizer.validate`
 
 Validate a command string through all 6 security layers.
 
-`validate(command: str) -> ValidationResult`
+`validate(command: str, cwd: Optional[str] = None) -> ValidationResult`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `command` | `str` |  | The raw command string to validate. |
+| `cwd` | `Optional[str]` | `None` | The directory the command will run in. Used only with a ``sandbox_dir``: it must resolve inside the sandbox (a relative ``cwd`` is taken relative to ``sandbox_dir``), and relative path arguments are resolved against it instead of ``sandbox_dir``. ``None`` keeps the sandbox root as the base. |
 
 Returns: `ValidationResult` — A ``ValidationResult`` with the verdict, reasons, and risk score.
 
@@ -161,7 +169,7 @@ Fields:
 | `allowed_commands` | `Set[str]` | `field(default_factory=set)` | Commands explicitly permitted. In RESTRICTIVE mode only these commands may run. In MODERATE mode these are merged with the safe defaults. |
 | `denied_commands` | `Set[str]` | `field(default_factory=lambda: _DEFAULT_DENIED_COMMANDS.copy())` | Commands explicitly denied regardless of level. |
 | `command_rules` | `Dict[str, CommandRule]` | `field(default_factory=_default_command_rules)` | Per-command argument restrictions keyed by command name. |
-| `sandbox_dir` | `Optional[str]` | `None` | If set, all path arguments must resolve under this directory. |
+| `sandbox_dir` | `Optional[str]` | `None` | If set, all path arguments must resolve under this directory. This is a check of the command's words, not a containment boundary: a program that is allowed to run code (an interpreter, a PERMISSIVE policy) reaches every file the process can. Under a ``sandbox_dir`` a program inside the sandbox cannot run, and ``moderate()`` leaves the interpreters out of its defaults. |
 | `max_command_length` | `int` | `4096` | Maximum number of characters in a single command. |
 | `max_output_bytes` | `int` | `1048576` | Maximum stdout bytes collected before truncation. |
 | `max_stderr_bytes` | `int` | `262144` | Maximum stderr bytes collected before truncation. |
@@ -186,7 +194,7 @@ permitted operations is known in advance.
 | --- | --- | --- | --- |
 | `allowed_commands` | `Optional[Set[str]]` | `None` | Exact set of commands the agent may execute. |
 | `sandbox_dir` | `Optional[str]` | `None` | All path arguments must resolve under this directory. |
-| `command_rules` | `Optional[Dict[str, CommandRule]]` | `None` | Per-command argument rules (defaults to empty dict in restrictive mode to avoid unexpected complexity). |
+| `command_rules` | `Optional[Dict[str, CommandRule]]` | `None` | Per-command argument rules, used as given. ``None`` carries the default rule (``_default_command_rules``) of each allowed command, without its ``risk_base``: the allowlist already decides that the command may run, while the rule still refuses the arguments that make it run something else (``find -exec``, ``rm -rf``). |
 
 Returns: `'SecurityPolicy'` — A SecurityPolicy configured for maximum restriction.
 
@@ -202,7 +210,7 @@ expansion are blocked. Per-command argument rules apply.
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `allowed_commands` | `Optional[Set[str]]` | `None` | Additional commands to permit on top of the built-in safe defaults. Merged with ``_MODERATE_SAFE_DEFAULTS``. |
-| `sandbox_dir` | `Optional[str]` | `None` | All path arguments must resolve under this directory. |
+| `sandbox_dir` | `Optional[str]` | `None` | All path arguments must resolve under this directory. With one, the interpreters (``python``, ``python3``, ``pip``, ``node``, ``npm``) leave the defaults: their code reaches files the argument checks never see. List them in ``allowed_commands`` to allow them anyway. |
 
 Returns: `'SecurityPolicy'` — A SecurityPolicy configured for moderate restriction.
 
@@ -211,14 +219,15 @@ Returns: `'SecurityPolicy'` — A SecurityPolicy configured for moderate restric
 Create a permissive policy — everything allowed except denied commands.
 
 Chaining and environment variable expansion are permitted. Command
-substitution remains blocked. Use only in trusted environments.
+substitution remains blocked. Use only in trusted environments: a
+denylist is not a containment boundary.
 
 `permissive(denied_commands: Optional[Set[str]] = None, sandbox_dir: Optional[str] = None) -> 'SecurityPolicy'`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `denied_commands` | `Optional[Set[str]]` | `None` | Commands to deny. Defaults to ``_DEFAULT_DENIED_COMMANDS``. |
-| `sandbox_dir` | `Optional[str]` | `None` | All path arguments must resolve under this directory. |
+| `sandbox_dir` | `Optional[str]` | `None` | All path arguments must resolve under this directory. With one, ``_SANDBOX_PERMISSIVE_DENIED`` is denied too (the Python and JavaScript interpreters and package runners, the build runners, ``rg``, ``fd``, ``man``, ``ag``, ``ack``, the vi family and ``ed``), a custom ``denied_commands`` set included; that set is copied, never changed. A caller that needs one of them under a sandbox builds its ``SecurityPolicy`` itself. |
 
 Returns: `'SecurityPolicy'` — A SecurityPolicy configured for minimal restriction.
 
@@ -250,3 +259,78 @@ Attributes:
 | --- | --- | --- |
 | `is_allowed` | `bool` | Return True if the command is allowed to execute. |
 | `is_denied` | `bool` | Return True if the command was denied. |
+
+## Function `command_programs`
+
+Return the programs the simple commands of a command line run, launchers looked through.
+
+An executor reads it to tell whether a command it is about to run starts
+git (``git log | head``, ``timeout 5 git status``, ``env git diff``).
+
+`command_programs(command: str) -> FrozenSet[str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `command` | `str` |  | The raw command string. |
+
+Returns: `FrozenSet[str]` — The program basenames.
+
+Raises:
+
+- `ValueError` — When the line cannot be split into simple commands with
+certainty; a caller must then assume any program runs.
+
+## Function `git_config_problem`
+
+Tell whether a repository config names a program git would run, from ``git config --list``.
+
+``listing`` is the output of ``git config --list --show-scope --includes -z``
+(``scope NUL key LF value NUL`` per entry; ``key NUL`` for a key without a
+value). Entries of the ``command`` scope (an executor's own
+``GIT_CONFIG_KEY_<n>`` settings) are ignored. Refused, with a non-empty
+value: ``diff.external``, ``diff.<driver>.command``/``textconv``,
+``filter.<driver>.clean``/``smudge``/``process``, ``merge.<driver>.driver``,
+and a ``submodule.<name>.update`` starting with ``!``.
+
+`git_config_problem(listing: bytes) -> Optional[str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `listing` | `bytes` |  | The raw output. |
+
+Returns: `Optional[str]` — The reason string, or ``None``. A listing that cannot be read is refused.
+
+## Function `sandbox_git_environment`
+
+Return the environment variables git must run with under a ``sandbox_dir``.
+
+Commands under a ``sandbox_dir`` may write a repository's ``.git``
+directory without naming it, so its config is untrusted. These variables
+keep git from running the programs a config file names: hooks,
+``core.fsmonitor``, pagers, editors, credential helpers, signing programs,
+``core.alternateRefsCommand`` and the ``ext``, ``file`` and ``git``
+transports. An executor that runs commands under a ``sandbox_dir`` must
+add them to every command's environment, after the variables a caller
+supplied. They do not cover ``diff.external`` (an empty value makes every
+``git diff`` fail), ``filter``/``diff``/``merge`` drivers selected by
+``.gitattributes`` or ``core.worktree``: the executor reads the repository
+right before git runs instead (``git_config_problem``).
+
+`sandbox_git_environment() -> Dict[str, str]`
+
+Returns: `Dict[str, str]` — A new dict of variable names and values.
+
+## Function `secure_pager_environment`
+
+Return the environment variables every command must run with when a sanitizer checks it.
+
+``less`` reads commands from its terminal, ``!cmd`` and ``|cmd``
+included, and an executor that writes a command's input to a PTY lets
+that input reach it. In secure mode (``LESSSECURE=1``) ``less`` runs no
+command, pipe or editor and opens no log file. An executor must add these
+variables after the ones a caller supplied, at every security level; the
+sanitizer refuses ``env -u`` of them, and refuses assigning them.
+
+`secure_pager_environment() -> Dict[str, str]`
+
+Returns: `Dict[str, str]` — A new dict of variable names and values.

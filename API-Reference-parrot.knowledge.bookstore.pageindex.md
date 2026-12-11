@@ -1,6 +1,6 @@
 # parrot.knowledge.bookstore.pageindex
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/bookstore/pageindex.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/bookstore/pageindex.py)
 
 PageIndex tools over the Bookstore library (project + global) with Bookstore's write policy (FEAT-876).
 

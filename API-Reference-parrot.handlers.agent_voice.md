@@ -1,6 +1,6 @@
 # parrot.handlers.agent_voice
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-server/src/parrot/handlers/agent_voice.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/agent_voice.py)
 
 HTTP handler for voice agent interaction (FEAT-231).
 
@@ -120,3 +120,100 @@ spoken through that session by the inherited ``AgentTalk.post`` path
 `post() -> web.Response`
 
 Returns: `web.Response` — The inherited response, augmented with audio when applicable.
+
+## Attribute `DEFAULT_GEMINI_STT_MODEL`
+
+Type: `str`
+
+## Attribute `GEMINI_STT_MODELS`
+
+Type: `frozenset`
+
+## Class `STTOptions`
+
+Validated speech-to-text options shared by the HTTP and WebSocket transcribers.
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `backend` | `Optional[str]` | `None` |  |
+| `model` | `Optional[str]` | `None` |  |
+| `language` | `Optional[str]` | `None` |  |
+
+## Class `VoiceBackendUnavailable`
+
+The selected backend is not installed or not configured (HTTP 503 / WS ``STT_UNAVAILABLE``).
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `message` | `str` |  |  |
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `message` |  | Client-safe description, authored by this module. |
+
+## Class `VoiceOptionError`
+
+A client-supplied voice option is invalid (HTTP 400 / WS error ``BAD_REQUEST``).
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `field` | `str` |  |  |
+| `message` | `str` |  |  |
+| `valid` | `Sequence[str]` | `()` |  |
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `message` |  | Client-safe description, authored by this module. |
+| `field` |  | The offending option (``stt_backend``, ``stt_model``, ``language``, ``tts_backend``, ``voice``…). |
+| `valid` |  | Sorted accepted values when the option is an enumeration, else an empty tuple. |
+
+## Alias `VoiceTranscriberConfig`
+
+Re-exported from [`parrot.voice.transcriber.models.VoiceTranscriberConfig`](API-Reference-parrot.voice.transcriber.models).
+
+## Function `build_transcriber_config`
+
+Build the ``VoiceTranscriberConfig`` (backend, model, OpenAI key for ``openai_whisper``).
+
+`build_transcriber_config(options: STTOptions) -> 'VoiceTranscriberConfig'`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `options` | `STTOptions` |  |  |
+
+Returns: `'VoiceTranscriberConfig'`
+
+Raises:
+
+- `VoiceBackendUnavailable` — ``openai_whisper`` without ``OPENAI_API_KEY``.
+- `ImportError` — the voice stack is not installed.
+
+## Function `resolve_stt_options`
+
+Validate STT options at the trust boundary (see spec §3 Module 1 for the full contract).
+
+`resolve_stt_options(stt_backend: Optional[str], stt_model: Optional[str], language: Optional[str]) -> STTOptions`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `stt_backend` | `Optional[str]` |  |  |
+| `stt_model` | `Optional[str]` |  |  |
+| `language` | `Optional[str]` |  |  |
+
+Returns: `STTOptions`
+
+Raises:
+
+- `VoiceOptionError` — unknown backend (``valid`` = backend values + aliases), unknown model (``valid`` =
+models), ``stt_model`` with a non-gemini or absent backend, invalid language, non-string value.
+- `ImportError` — the voice stack is not installed.
+
+## Alias `with_request_caller`
+
+Re-exported from [`parrot.handlers.caller_context.with_request_caller`](API-Reference-parrot.handlers.caller_context).

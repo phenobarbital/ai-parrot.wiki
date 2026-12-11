@@ -1,6 +1,6 @@
 # parrot.knowledge.bookstore.agentic_eval
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/bookstore/agentic_eval.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/bookstore/agentic_eval.py)
 
 Host evaluation for Bookstore agentic retrieval; persist metrics, never source text.
 

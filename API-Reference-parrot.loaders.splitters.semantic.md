@@ -1,6 +1,6 @@
 # parrot.loaders.splitters.semantic
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/loaders/splitters/semantic.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/loaders/splitters/semantic.py)
 
 Rust-backed semantic text splitter (thin wrapper over TextSplitter from semantic_text_splitter).
 

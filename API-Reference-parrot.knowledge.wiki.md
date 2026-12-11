@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/__init__.py)
 
 parrot.knowledge.wiki — LLM Wiki: Persistent Knowledge Base (FEAT-260).
 
@@ -103,6 +103,7 @@ without pulling in the agent framework behind
 - [`parrot.knowledge.wiki.structural`](API-Reference-parrot.knowledge.wiki.structural)
 - [`parrot.knowledge.wiki.symbols`](API-Reference-parrot.knowledge.wiki.symbols)
 - [`parrot.knowledge.wiki.sync`](API-Reference-parrot.knowledge.wiki.sync)
+- [`parrot.knowledge.wiki.timing`](API-Reference-parrot.knowledge.wiki.timing)
 - [`parrot.knowledge.wiki.transport`](API-Reference-parrot.knowledge.wiki.transport)
 - [`parrot.knowledge.wiki.triage`](API-Reference-parrot.knowledge.wiki.triage)
 - [`parrot.knowledge.wiki.usage_operations`](API-Reference-parrot.knowledge.wiki.usage_operations)

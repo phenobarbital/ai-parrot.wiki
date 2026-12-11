@@ -1,6 +1,6 @@
 # parrot.sdd.config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/sdd/config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/sdd/config.py)
 
 Per-repository SDD configuration (`sdd/config.json`) — FEAT-633 rev 0.2, amendment C6.
 
@@ -9,6 +9,23 @@ Per-repository SDD configuration (`sdd/config.json`) — FEAT-633 rev 0.2, amend
 ## Attribute `DEFAULT_WORKTREE_ROOT`
 
 Type: `str`
+
+## Class `JiraSyncSettings`
+
+Ledger -> Jira sync settings (``sdd/config.json`` key ``jira`` — FEAT-986). No secrets here.
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `project` | `str` |  |  |
+| `epic_issue_type` | `str` | `'Epic'` |  |
+| `task_issue_type` | `str` | `'Task'` |  |
+| `parent_field` | `str` | `'parent'` |  |
+| `done_statuses` | `list[str]` |  |  |
+| `superseded_statuses` | `list[str] \| None` | `None` |  |
+| `unassigned_epic_title` | `str` | `'Ledger — unassigned'` |  |
+| `label_prefix` | `str` | `'ledger'` |  |
 
 ## Attribute `LEGACY_WORKTREE_ROOT`
 
@@ -51,6 +68,8 @@ Fields:
 | `projects` | `list[str] \| None` | `None` |  |
 | `techwiki` | `TechwikiConfig \| None` | `None` |  |
 | `procedure` | `ProcedureSettings \| None` | `None` |  |
+| `fix_max_workers` | `int` | `3` |  |
+| `jira` | `JiraSyncSettings \| None` | `None` |  |
 
 ## Class `SddConfigError`
 

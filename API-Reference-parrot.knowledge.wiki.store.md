@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/store.py)
 
 WikiStore — single-file SQLite retrieval plane for the LLM Wiki.
 
@@ -1041,6 +1041,10 @@ Raises:
 
 - `ValueError` — For an unknown ``backend`` value.
 
+## Alias `emit_timing`
+
+Re-exported from [`parrot.knowledge.wiki.timing.emit_timing`](API-Reference-parrot.knowledge.wiki.timing).
+
 ## Function `estimate_tokens`
 
 Cheap deterministic token estimate for budget accounting.
@@ -1117,6 +1121,10 @@ Returns: `Callable[..., BaseWikiStore]`
 Raises:
 
 - `ValueError` — For an unknown backend.
+
+## Alias `timing_outcome`
+
+Re-exported from [`parrot.knowledge.wiki.timing.timing_outcome`](API-Reference-parrot.knowledge.wiki.timing).
 
 ## Function `wiki_backend_names`
 

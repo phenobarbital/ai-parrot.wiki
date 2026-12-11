@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.glossary.operations
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot/src/parrot/knowledge/wiki/glossary/operations.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/glossary/operations.py)
 
 Transport-neutral glossary operations (FEAT-917).
 

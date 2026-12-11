@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.gigsmart.config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/2.2.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/gigsmart/config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/gigsmart/config.py)
 
 GigSmart configuration — credentials and API settings.
 
