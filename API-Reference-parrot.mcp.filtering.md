@@ -1,6 +1,6 @@
 # parrot.mcp.filtering
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/mcp/filtering.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/mcp/filtering.py)
 
 Tool filtering module for dynamic, context-aware MCP tool filtering.
 

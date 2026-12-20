@@ -1,6 +1,6 @@
 # parrot.sdd.installer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/sdd/installer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/sdd/installer.py)
 
 Deploy the packaged SDD flow (``parrot/sdd/_assets/``) into a repository (FEAT-633 M6, rev 0.2).
 
@@ -22,6 +22,10 @@ never touched again.
 ## Attribute `AGY_HOOK_NAME`
 
 ## Attribute `AGY_OWNERSHIP_NAME`
+
+## Attribute `CODER_GATE_HOOK_LINE`
+
+## Attribute `CODER_MARK_HOOK_LINE`
 
 ## Attribute `DANGEROUS_HOOK_LINE`
 
@@ -81,11 +85,12 @@ Re-exported from [`parrot.sdd.config.SddConfig`](API-Reference-parrot.sdd.config
 
 Return the agy hook command and its form; same bare/baked rule as :func:`guard_hook_command`.
 
-`agy_hook_command(*, portable: bool | None) -> tuple[str, Literal['bare', 'baked']]`
+`agy_hook_command(*, portable: bool | None, root: Path | None = None) -> tuple[str, Literal['bare', 'baked']]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `portable` | `bool \| None` |  |  |
+| `root` | `Path \| None` | `None` |  |
 
 Returns: `tuple[str, Literal['bare', 'baked']]`
 
@@ -122,15 +127,28 @@ is the one rendered with ``hook`` (C25).
 
 Returns: `FileState`
 
+## Function `coder_gate_hook_commands`
+
+Return the (gate, mark) hook commands for ``guard``: bare lines, or the baked guard's executable plus suffix.
+
+`coder_gate_hook_commands(guard: str) -> tuple[str, str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `guard` | `str` |  |  |
+
+Returns: `tuple[str, str]`
+
 ## Function `dangerous_hook_command`
 
 Return the dangerous-actions guard command and its form; same bare/baked rule as :func:`guard_hook_command`.
 
-`dangerous_hook_command(*, portable: bool | None) -> tuple[str, Literal['bare', 'baked']]`
+`dangerous_hook_command(*, portable: bool | None, root: Path | None = None) -> tuple[str, Literal['bare', 'baked']]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `portable` | `bool \| None` |  |  |
+| `root` | `Path \| None` | `None` |  |
 
 Returns: `tuple[str, Literal['bare', 'baked']]`
 
@@ -154,15 +172,17 @@ Raises:
 
 Return the guard-hook command to render and its form (rev 0.6 C25).
 
-``bare`` when ``portable`` is true or when it is unspecified and ``parrot`` on PATH resolves under the managed
-launcher home; otherwise ``baked``: the absolute path of this interpreter's venv ``parrot`` script.
+``bare`` when ``portable`` is true or when it is unspecified and either ``parrot`` on PATH resolves under the
+managed launcher home or the running interpreter's venv lives inside ``root`` (a repo-only install);
+otherwise ``baked``: the absolute path of this interpreter's venv ``parrot`` script.
 An explicit false value always selects the baked form.
 
-`guard_hook_command(*, portable: bool | None) -> tuple[str, Literal['bare', 'baked']]`
+`guard_hook_command(*, portable: bool | None, root: Path | None = None) -> tuple[str, Literal['bare', 'baked']]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `portable` | `bool \| None` |  |  |
+| `root` | `Path \| None` | `None` |  |
 
 Returns: `tuple[str, Literal['bare', 'baked']]`
 
@@ -282,6 +302,26 @@ still needs; seeds and state are never planned for removal.
 | `keep_edits` | `bool` | `False` |  |
 
 Returns: `list[PlannedAction]`
+
+## Function `project_conventions_gaps`
+
+Why this repository's SDD agents work without repository conventions, else None.
+
+Causes: ``.agent/rules/codebase-conventions.md`` is missing; ``sdd/CONVENTIONS.md`` is missing or its
+text equals the seed shipped at ``_assets_root() / "sdd" / "CONVENTIONS.md"`` (line endings normalized
+to ``\n``, trailing whitespace stripped). Read-only and never raises: an OSError returns None.
+
+`project_conventions_gaps(root: Path) -> str | None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `root` | `Path` |  |  |
+
+Returns: `str | None` — ``"<cause>[ and <cause>]; <fix>"`` (split on ``"; "`` like ``worktree_test_isolation``), or None.
+
+## Alias `project_venv_active`
+
+Re-exported from [`parrot.mcp.portability.project_venv_active`](API-Reference-parrot.mcp.portability).
 
 ## Function `remove_stale_sdd_files`
 

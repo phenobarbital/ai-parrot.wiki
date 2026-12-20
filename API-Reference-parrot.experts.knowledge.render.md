@@ -1,6 +1,6 @@
 # parrot.experts.knowledge.render
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/experts/knowledge/render.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/experts/knowledge/render.py)
 
 Render a KnowledgeContext into literal prompt layers (FEAT-778 M6).
 

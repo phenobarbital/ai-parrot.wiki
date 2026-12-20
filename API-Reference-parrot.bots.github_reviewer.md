@@ -1,6 +1,6 @@
 # parrot.bots.github_reviewer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/github_reviewer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/bots/github_reviewer.py)
 
 GitHub Code Reviewer agent.
 
@@ -55,6 +55,7 @@ deployments should subclass it (one subclass per repository) and apply
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `repository` | `str` |  | Target GitHub repository in ``"owner/name"`` format. |
+| `repositories` | `Optional[Sequence[str]]` | `None` |  |
 | `jira_project` | `str` | `'NAV'` | Jira project key whose tickets the PRs reference (default ``"NAV"``). Used to build the regex that extracts the ticket key from the PR head branch / title. |
 | `sdd_feature_prefix` | `str` | `'FEAT'` | Prefix used to extract SDD feature identifiers from PR head branches and titles. Defaults to ``"FEAT"``. |
 | `enable_sdd_spec_fallback` | `bool` | `True` | Whether later review integration may use an SDD specification when no Jira key is present. Defaults to ``True``. |
@@ -82,7 +83,9 @@ Attributes:
 | --- | --- | --- |
 | `WEBHOOK_APP_KEY` | `str` |  |
 | `WEBHOOK_LISTENERS_KEY` | `str` |  |
+| `WEBHOOK_REPOSITORIES_KEY` | `str` |  |
 | `WEBHOOK_TASKS_KEY` | `str` |  |
+| `repositories` | `Tuple[str, ...]` |  |
 | `alert_chat_ids` | `List[ChatId]` |  |
 | `configured_management_chat_id` | `Optional[ChatId]` |  |
 | `min_check_pass_ratio` | `float` |  |
@@ -186,6 +189,9 @@ before the aiohttp router freezes.
 Re-entrant (FEAT-721): toolkits already served by
 the ToolManager are adopted, so a second pass opens no second authenticated client and
 ``self.git_toolkit``/``self.jira_toolkit`` always name the registered instances.
+
+In PAT mode, also persists ``GITHUB_TOKEN`` for the service user's
+``gh`` CLI. Repeated setup skips login when the stored token matches.
 
 `post_configure() -> None`
 
@@ -312,14 +318,16 @@ Returns: `Dict[str, Any]`
 
 ### Method `GitHubReviewer.report_stale_pull_requests`
 
-Scan open PRs on the configured repo and announce stale ones.
+Scan open PRs on every watched repo and announce stale ones.
 
 A PR is "stale" when its ``created_at`` is older than
-:attr:`stale_after_hours` (defaults to 24h). All stale PRs are
-announced to :attr:`public_channel_id` in a SINGLE digest message
-(split into as few messages as fit only when the digest would
-exceed Telegram's 4096-char limit). Returns a small dict with
-counts (useful for tests and scheduler logs).
+:attr:`stale_after_hours` (defaults to 24h). For each watched
+repository (primary first) all stale PRs are announced to
+:attr:`public_channel_id` in a SINGLE digest message (split into as
+few messages as fit only when the digest would exceed Telegram's
+4096-char limit). Returns the primary repository's small dict with
+counts (useful for tests and scheduler logs); when several
+repositories are watched it also carries ``by_repository``.
 
 Scheduled by :func:`schedule_daily_report`; override the run time
 per deployment via ``{AGENT_ID}_DAILY_REPORT`` env var (``HH:MM`` UTC).
@@ -478,7 +486,7 @@ day/time per deployment via ``{AGENT_ID}_WEEKLY_REPORT=DDD HH:MM``
 
 `report_weekly_activity() -> Dict[str, Any]`
 
-Returns: `Dict[str, Any]` — A status dict with keys: ``status``, ``repository``, ``period_start``, ``period_end``, ``active``, ``silent``, ``rendered_via``, ``telegram_sent``, ``partial`` (True when ``code_frequency`` never became ready and the digest went out without its week-over-week line totals).
+Returns: `Dict[str, Any]` — The primary repository's status dict with keys: ``status``, ``repository``, ``period_start``, ``period_end``, ``active``, ``silent``, ``rendered_via``, ``telegram_sent``, ``partial`` (True when ``code_frequency`` never became ready and the digest went out without its week-over-week line totals). With several watched repositories it also carries ``by_repository``.
 
 ## Class `PRReviewResult`
 

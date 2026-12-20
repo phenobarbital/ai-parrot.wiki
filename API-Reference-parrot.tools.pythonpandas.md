@@ -1,6 +1,6 @@
 # parrot.tools.pythonpandas
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/pythonpandas.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/pythonpandas.py)
 
 ## Alias `AbstractTool`
 
@@ -231,6 +231,21 @@ Re-exported from [`parrot.tools.pythonrepl.PythonREPLArgs`](API-Reference-parrot
 ## Alias `PythonREPLTool`
 
 Re-exported from [`parrot.tools.pythonrepl.PythonREPLTool`](API-Reference-parrot.tools.pythonrepl).
+
+## Class `ReplTurn`
+
+Own only the clone created here and its exact hook references.
+
+One instance covers one agent turn. It deliberately acquires no worker:
+``create_session_clone`` builds isolated state only, and the clone's
+private pool is created lazily by the first REPL operation. If a turn
+never touches the REPL it therefore leaves no child, task or pool
+behind.
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `tool` | `PythonPandasTool` |  | The shared/root pandas tool to clone for this turn. |
+| `manager` | `Optional['DatasetManager']` |  | The turn's authorized DatasetManager, or ``None``. |
 
 ## Alias `WorkerBootstrapError`
 

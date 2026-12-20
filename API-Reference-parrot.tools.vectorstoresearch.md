@@ -1,6 +1,6 @@
 # parrot.tools.vectorstoresearch
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/vectorstoresearch.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/vectorstoresearch.py)
 
 VectorStoreSearchTool - A tool for performing similarity search on vector stores.
 
@@ -18,6 +18,10 @@ Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.too
 ## Alias `AbstractToolArgsSchema`
 
 Re-exported from [`parrot.tools.abstract.AbstractToolArgsSchema`](API-Reference-parrot.tools.abstract).
+
+## Alias `SOURCE_DOCUMENTS_KEY`
+
+Re-exported from [`parrot.tools.sources.SOURCE_DOCUMENTS_KEY`](API-Reference-parrot.tools.sources).
 
 ## Alias `SearchResult`
 
@@ -91,6 +95,10 @@ This is a wrapper around execute() with named parameters.
 | `lambda_mult` | `float` | `0.5` | Lambda multiplier for MMR |
 
 Returns: `ToolResult` — ToolResult containing the search results
+
+## Alias `source_documents_from_results`
+
+Re-exported from [`parrot.tools.sources.source_documents_from_results`](API-Reference-parrot.tools.sources).
 
 ## Alias `supported_stores`
 

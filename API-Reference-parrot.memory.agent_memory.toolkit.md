@@ -1,6 +1,6 @@
 # parrot.memory.agent_memory.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/memory/agent_memory/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/memory/agent_memory/toolkit.py)
 
 Explicitly configured core memory toolkit with lazy resource ownership.
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.extractors.odoo_code
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/graphindex/extractors/odoo_code.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/graphindex/extractors/odoo_code.py)
 
 Odoo-aware code extractor for GraphIndex (FEAT-240).
 

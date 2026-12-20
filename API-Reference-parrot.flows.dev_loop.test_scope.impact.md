@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.impact
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/impact.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/impact.py)
 
 Import-impact selector and core detector (FEAT-563, spec Module 2).
 

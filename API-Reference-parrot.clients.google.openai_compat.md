@@ -1,6 +1,6 @@
 # parrot.clients.google.openai_compat
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-google/src/parrot/clients/google/openai_compat.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-client-google/src/parrot/clients/google/openai_compat.py)
 
 Gemini via Google's OpenAI-compatible endpoint (FEAT-549, spec §3 M3).
 
@@ -33,3 +33,9 @@ Re-exported from [`parrot.clients.google.models.GoogleModel`](API-Reference-parr
 ## Alias `OpenAIBaseClient`
 
 Re-exported from [`parrot.clients.openai_base.OpenAIBaseClient`](API-Reference-parrot.clients.openai_base).
+
+## Attribute `logger`
+
+## Alias `resolve_model_alias`
+
+Re-exported from [`parrot.clients.google.models.resolve_model_alias`](API-Reference-parrot.clients.google.models).

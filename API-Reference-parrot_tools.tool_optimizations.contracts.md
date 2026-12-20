@@ -1,6 +1,6 @@
 # parrot_tools.tool_optimizations.contracts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/tool_optimizations/contracts.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/tool_optimizations/contracts.py)
 
 Delegation-contract parsing and validation (FEAT-543).
 

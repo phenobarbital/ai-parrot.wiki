@@ -1,6 +1,6 @@
 # parrot.core.events.lifecycle.events.invoke
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/core/events/lifecycle/events/invoke.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/core/events/lifecycle/events/invoke.py)
 
 Invocation lifecycle events.
 
@@ -107,3 +107,35 @@ Fields:
 | `session_id` | `Optional[str]` | `None` | Optional session identifier for correlation. |
 | `question` | `Optional[str]` | `None` | Full question of the failed turn (FEAT-971); in-process only. |
 | `turn_id` | `Optional[str]` | `None` | Turn identifier when assigned before the failure, else None (FEAT-971). |
+
+## Class `TurnPerformanceEvent`
+
+Emitted once per completed turn when ``collect_turn_performance`` is enabled (FEAT-1037).
+
+Carries no user, session, tenant or content fields.
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `agent_name` | `str` | `''` |  |
+| `performance` | `Optional[TurnPerformanceMetrics]` | `None` |  |
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `agent_name` | `str` | `''` | Name of the agent that owned the turn. |
+| `performance` | `Optional[TurnPerformanceMetrics]` | `None` | The frozen per-turn summary. Mapping input is validated into :class:`TurnPerformanceMetrics`; ``None`` means no summary was available. |
+
+### Method `TurnPerformanceEvent.to_dict`
+
+Serialize through :class:`LifecycleEvent`, projecting the typed summary as a mapping.
+
+The base serializer cannot encode a model, so it runs on a copy without the summary.
+
+`to_dict() -> dict`
+
+Returns: `dict`
+
+## Alias `TurnPerformanceMetrics`
+
+Re-exported from [`parrot.observability.turn.TurnPerformanceMetrics`](API-Reference-parrot.observability.turn).

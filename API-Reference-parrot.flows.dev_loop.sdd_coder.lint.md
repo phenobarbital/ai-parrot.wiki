@@ -1,19 +1,20 @@
 # parrot.flows.dev_loop.sdd_coder.lint
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/lint.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/lint.py)
 
 Engine-owned per-task lint pass for coder branches.
 
-Formatting and auto-fixable lint are mechanical, so the engine runs them at the merge
-boundary instead of spending coder-LLM turns on them: ``ruff check --fix`` plus the repo's
-declared formatter over the task's changed ``.py`` files, committed on the attempt branch.
+Formatting and auto-fixable lint are mechanical, so the engine plans them at the merge
+boundary instead of spending coder-LLM turns on them. Ruff JSON edits and the repository's
+declared formatter produce in-memory candidates; only candidates confined to the frozen task
+diff are written and committed on the attempt branch.
 Rules in ``LintConfig.autofix_unfixable`` (F401 by default) are never auto-fixed, only reported.
 What remains is reported, never blocking — correctness findings (``LintConfig.error_select``)
 go to the orchestrator to fix, style residue is left for the single full pass in ``/sdd-done``.
 
-The formatter is scoped to the lines the task actually changed (FEAT-702,
-``LintConfig.format_scope``): a pre-existing file that is not formatter-clean at its base is
-never reformatted wholesale under the task's name, so the autofix commit stays a minimal diff.
+Both fixes and formatting are scoped to lines the task actually changed. A pre-existing file
+that is not clean at its base is never rewritten wholesale under the task's name, and a Git
+journal makes an interrupted exact-path transaction conservatively recoverable.
 
 ## Attribute `LINT_TIMEOUT_S`
 
@@ -89,10 +90,7 @@ Re-exported from [`parrot.flows.dev_loop.procs.run_bounded`](API-Reference-parro
 
 ## Function `run_lint_pass`
 
-Auto-fix, format, commit and report lint for the changed ``.py`` files of one task branch.
-
-Never raises and never blocks: a missing tool or failed commit is recorded in
-``LintReport.tool_error`` and the working tree is restored to the committed state.
+Apply only verified owned edits; report skips without overwriting caller state.
 
 `run_lint_pass(cwd: str, changed: List[str], *, config: LintConfig, commit_message: str, diff_base: Optional[str] = None) -> LintReport`
 
@@ -102,6 +100,6 @@ Never raises and never blocks: a missing tool or failed commit is recorded in
 | `changed` | `List[str]` |  | Repo-relative paths the branch changed against the feature branch. |
 | `config` | `LintConfig` |  | Engine lint settings. |
 | `commit_message` | `str` |  | Message for the autofix commit. |
-| `diff_base` | `Optional[str]` | `None` | Merge-base commit the branch is compared against; enables ``LintConfig.format_scope == "changed-lines"``. ``None`` formats whole files. |
+| `diff_base` | `Optional[str]` | `None` | Commit used to derive original changed-line ownership. A non-ancestor is reduced to its merge base with HEAD; an absent/unresolvable base grants no writes. |
 
 Returns: `LintReport` — The lint report attached to the task result.

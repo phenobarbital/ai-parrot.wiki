@@ -1,6 +1,6 @@
 # parrot.bots.flows.core.gates.stores.sqlite
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/flows/core/gates/stores/sqlite.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/bots/flows/core/gates/stores/sqlite.py)
 
 SQLite gate store — default local backend (FEAT-890 M2).
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.generation
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/pageindex/generation.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/pageindex/generation.py)
 
 Generation publication primitives for PageIndex trees (FEAT-831).
 
@@ -56,6 +56,10 @@ Re-exported from [`parrot.knowledge.pageindex.store.JSONTreeStore`](API-Referenc
 ## Alias `NodeContentStore`
 
 Re-exported from [`parrot.knowledge.pageindex.content_store.NodeContentStore`](API-Reference-parrot.knowledge.pageindex.content_store).
+
+## Alias `OffsetManifest`
+
+Re-exported from [`parrot.knowledge.pageindex.partial.OffsetManifest`](API-Reference-parrot.knowledge.pageindex.partial).
 
 ## Class `PublishReport`
 
@@ -130,6 +134,24 @@ Stage ``rev`` under ``(doc_id, revision)``; idempotent.
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `rev` | `DocumentRevision` |  |  |
+
+### Method `WriteTransaction.set_partial`
+
+Stage a manifest and matching root references for atomic snapshot publication.
+
+The manifest (and any embedding matrix it names) must be prepared by the caller beforehand: staging
+and publication never call an embedding provider. Every root of the same document receives
+``partial_ref={revision, manifest_id}``; nothing is mutated unless the manifest validates.
+
+`set_partial(manifest: OffsetManifest) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `manifest` | `OffsetManifest` |  |  |
+
+Raises:
+
+- `ValueError` — When the manifest is invalid, its revision is unknown, or the tree has no matching root.
 
 ### Method `WriteTransaction.live_revisions`
 

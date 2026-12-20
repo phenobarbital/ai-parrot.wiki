@@ -1,6 +1,6 @@
 # parrot.memory.episodic.visibility
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/memory/episodic/visibility.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/memory/episodic/visibility.py)
 
 Episodic recall visibility of one request.
 

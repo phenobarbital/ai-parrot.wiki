@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.native_claude_sandbox
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/sdd/scripts/native_claude_sandbox.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/sdd/scripts/native_claude_sandbox.py)
 
 Compile the strict Claude Code native sandbox policy for SDD sessions (FEAT-768).
 
@@ -18,6 +18,8 @@ Standard library only: the SDD PreToolUse hook imports this module as a script s
 ## Attribute `DEGRADED_ENV`
 
 ## Attribute `EXPERIENCE_ISOLATED_ENV`
+
+## Attribute `MIN_NATIVE_PREFIX_CLAUDE_VERSION`
 
 ## Attribute `MIN_PREFIX_CLAUDE_VERSION`
 
@@ -254,7 +256,10 @@ Raises:
 
 ## Function `prepare_shell_prefix`
 
-Write an immutable legacy shell-prefix policy, runtime copy and executable launcher.
+Write an immutable shell-prefix policy, runtime copy and executable launcher.
+
+In ``legacy`` mode the prefix is the sandbox boundary, so the MCP servers it lets through are frozen in a session
+snapshot. In ``native`` mode it only adjusts the environment and applies RTK; MCP loading stays Claude's own.
 
 `prepare_shell_prefix(cwd: Path, settings: dict, mode: str, *, rtk: bool, environ: Mapping[str, str] | None = None) -> dict[str, str]`
 
@@ -262,7 +267,7 @@ Write an immutable legacy shell-prefix policy, runtime copy and executable launc
 | --- | --- | --- | --- |
 | `cwd` | `Path` |  | The linked worker worktree. |
 | `settings` | `dict` |  | Final launcher settings, including notification hooks. |
-| `mode` | `str` |  | Prefix sandbox mode. |
+| `mode` | `str` |  | Prefix policy mode, ``legacy`` or ``native``. |
 | `rtk` | `bool` |  | Whether the prefix applies RTK rewrites. |
 | `environ` | `Mapping[str, str] \| None` | `None` | The child environment used for MCP expansion; defaults to os.environ. |
 

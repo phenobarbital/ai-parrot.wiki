@@ -1,6 +1,6 @@
 # parrot.clients.openai_base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/clients/openai_base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/clients/openai_base.py)
 
 OpenAI-compatible wire protocol base client.
 
@@ -73,13 +73,14 @@ model ids, Responses-API routing, Sora, etc.).
 | --- | --- | --- | --- |
 | `api_key` | `str \| None` | `None` | Bearer token for the target endpoint. Providers supply their own environment-variable default in their own ``__init__`` — this base does not read any env var. |
 | `base_url` | `str \| None` | `None` | Base URL of the OpenAI-compatible endpoint. Providers supply their own default in their own ``__init__``. |
-| `**kwargs` |  | `{}` | Forwarded to :class:`~parrot.clients.base.AbstractClient`. May include ``model`` (normalized via :meth:`_normalize_model` before being forwarded) and ``timeout`` (SDK request timeout, defaulting to this class's :attr:`_default_timeout`, which subclasses raise for slower endpoints). |
+| `**kwargs` |  | `{}` | Forwarded to :class:`~parrot.clients.base.AbstractClient`. May include ``model`` (normalized via :meth:`_normalize_model` before being forwarded) and ``timeout`` (SDK request timeout, defaulting to this class's :attr:`_default_timeout`, which subclasses raise for slower endpoints). ``max_iterations`` overrides the subclass default when it is not ``None``. |
 
 Attributes:
 
 | Attribute | Type | Description |
 | --- | --- | --- |
 | `supports_enforced_request_tools` | `bool` |  |
+| `max_iterations` | `int \| None` |  |
 | `tool_format` | `ToolFormat` |  |
 | `budget_adapter_factory` | `Callable[[], Any] \| None` |  |
 
@@ -111,7 +112,7 @@ method (currently only :class:`~parrot.clients.openai.OpenAIClient`,
 which reuses :meth:`_chat_completion`/:meth:`_run_tool_call_loop`
 from this base while keeping its own richer ``ask()``).
 
-`ask(prompt: str, model: Any | None = None, max_tokens: int | None = None, temperature: float | None = None, files: list[str | Path] | None = None, system_prompt: str | None = None, history: Sequence[HistoryMessage] | None = None, structured_output: type | StructuredOutputConfig | None = None, tools: list[dict[str, Any]] | None = None, use_tools: bool | None = None, lazy_loading: bool = False) -> AIMessage`
+`ask(prompt: str, model: Any | None = None, max_tokens: int | None = None, temperature: float | None = None, files: list[str | Path] | None = None, system_prompt: str | None = None, history: Sequence[HistoryMessage] | None = None, structured_output: type | StructuredOutputConfig | None = None, tools: list[dict[str, Any]] | None = None, use_tools: bool | None = None, lazy_loading: bool = False, max_iterations: int | None = None) -> AIMessage`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -126,18 +127,20 @@ from this base while keeping its own richer ``ask()``).
 | `tools` | `list[dict[str, Any]] \| None` | `None` | Tools to register for this call. |
 | `use_tools` | `bool \| None` | `None` | Whether to use tools; defaults to ``self.enable_tools``. |
 | `lazy_loading` | `bool` | `False` | If ``True``, enable dynamic tool searching. |
+| `max_iterations` | `int \| None` | `None` | Per-call tool-round limit, or ``None`` to use the client default. |
 
 Returns: `AIMessage` — The response from the model.
 
 Raises:
 
+- `ValueError` — If the resolved tool-round limit is invalid.
 - `NotImplementedError` — If the resolved model requires Responses-API
 routing (:meth:`_is_responses_model`) and this class does not
 override ``ask()`` to handle it.
 
 ### Method `OpenAIBaseClient.resume`
 
-Resume a suspended model execution.
+Resume a suspended model execution using the client tool-round limit.
 
 ``tools`` re-supplies the per-call tools of the suspended ``ask()``; they are not kept across the pause.
 
@@ -151,6 +154,10 @@ Resume a suspended model execution.
 | `tools` | `list \| None` | `None` |  |
 
 Returns: `AIMessage` — The response from the model.
+
+Raises:
+
+- `ValueError` — If the client tool-round limit is invalid.
 
 ### Method `OpenAIBaseClient.batch_ask`
 
@@ -244,6 +251,10 @@ Raises:
 
 - `InvokeError` — On provider errors, or if the client is not
 initialized.
+
+## Attribute `ROUND_LIMIT_INSTRUCTION`
+
+Type: `str`
 
 ## Alias `StructuredOutputConfig`
 

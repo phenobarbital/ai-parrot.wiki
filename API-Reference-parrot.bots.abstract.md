@@ -1,6 +1,6 @@
 # parrot.bots.abstract
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/abstract.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/bots/abstract.py)
 
 Abstract Bot interface.
 
@@ -47,6 +47,7 @@ Attributes:
 | `scoped_instances` | `bool` | False keeps this agent a single shared instance on AgentTalk (requests are serialized). |
 | `expose_caller_identity` | `bool` | True puts the host-authenticated caller (id, login, tenant, roles) in ``<user_session>`` on every turn. |
 | `finish_turn_on_disconnect` | `bool` | True keeps reading the agent's stream after the AgentTalk client disconnects, writing nothing more (FEAT-973). |
+| `collect_turn_performance` | `bool` | True emits one sanitized performance summary per turn: log, ``on_turn_performance`` and TurnPerformanceEvent (FEAT-1037). |
 | `policy_rules` | `list` |  |
 | `llm_client` | `str` |  |
 | `default_model` | `str` |  |
@@ -58,6 +59,10 @@ Attributes:
 | `enable_redaction` | `bool` |  |
 | `tool_manager` | `ToolManager` |  |
 | `enable_tools` | `bool` |  |
+| `tool_efficiency` | `bool` |  |
+| `tool_efficiency_mode` | `str` |  |
+| `max_tool_rounds` | `Optional[int]` |  |
+| `prefer_specialized_tools` | `bool` |  |
 | `app` | `Optional[web.Application]` |  |
 | `return_sources` | `bool` |  |
 | `description` | `str` |  |
@@ -269,11 +274,36 @@ A ``PublicAgentError`` (direct or wrapped) never switches (FEAT-973).
 
 Returns: `bool`
 
+### Method `AbstractBot.on_turn_performance`
+
+Receive one sanitized terminal value. Log locally by default. Contain callback failures without replay.
+
+`on_turn_performance(performance: TurnPerformanceMetrics) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `performance` | `TurnPerformanceMetrics` |  |  |
+
 ### Method `AbstractBot.configure_conversation_memory`
 
 Configure the unified conversation memory system.
 
 `configure_conversation_memory() -> None`
+
+### Method `AbstractBot.tool_result_covers_request`
+
+Return ``False`` unless trusted, local validation confirms every requested deliverable.
+
+Synchronous and side-effect free; receives every ``(tool, result)`` of the round. Fail closed on ambiguity.
+
+`tool_result_covers_request(question: str, round_results: Sequence[Tuple[AbstractTool, ToolResult]]) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `question` | `str` |  |  |
+| `round_results` | `Sequence[Tuple[AbstractTool, ToolResult]]` |  |  |
+
+Returns: `bool`
 
 ### Method `AbstractBot.configure_kb`
 
@@ -1335,6 +1365,10 @@ Re-exported from [`parrot.bots.guardrails.pipeline.GuardrailTelemetryEntry`](API
 
 Re-exported from [`parrot.memory.HistoryMessage`](API-Reference-parrot.memory).
 
+## Alias `HumanInteractionInterrupt`
+
+Re-exported from [`parrot.core.exceptions.HumanInteractionInterrupt`](API-Reference-parrot.core.exceptions).
+
 ## Alias `HydrationError`
 
 Re-exported from [`parrot.memory.hydration.HydrationError`](API-Reference-parrot.memory.hydration).
@@ -1375,6 +1409,10 @@ Re-exported from [`parrot.clients.models.LLMConfig`](API-Reference-parrot.client
 
 Re-exported from [`parrot.clients.base.LLM_PRESETS`](API-Reference-parrot.clients.base).
 
+## Alias `LayerPriority`
+
+Re-exported from [`parrot.bots.prompts.layers.LayerPriority`](API-Reference-parrot.bots.prompts.layers).
+
 ## Alias `LegacyPipelineGuardrail`
 
 Re-exported from [`parrot.bots.guardrails.builtin.legacy_pipeline.LegacyPipelineGuardrail`](API-Reference-parrot.bots.guardrails.builtin.legacy_pipeline).
@@ -1407,6 +1445,10 @@ Re-exported from [`parrot.outputs.OutputFormatter`](API-Reference-parrot.outputs
 
 Re-exported from [`parrot.models.outputs.OutputMode`](API-Reference-parrot.models.outputs).
 
+## Alias `PROMPT_CACHING_ENABLED`
+
+Re-exported from [`parrot.conf.PROMPT_CACHING_ENABLED`](API-Reference-parrot.conf).
+
 ## Alias `PermissionContext`
 
 Re-exported from [`parrot.auth.permission.PermissionContext`](API-Reference-parrot.auth.permission).
@@ -1422,6 +1464,10 @@ Re-exported from [`parrot.bots.prompts.builder.PromptBuilder`](API-Reference-par
 ## Alias `PromptInjectionException`
 
 Re-exported from [`parrot.security.PromptInjectionException`](API-Reference-parrot.security).
+
+## Alias `PromptLayer`
+
+Re-exported from [`parrot.bots.prompts.layers.PromptLayer`](API-Reference-parrot.bots.prompts.layers).
 
 ## Alias `PromptPipeline`
 
@@ -1446,6 +1492,10 @@ Re-exported from [`parrot.conf.REDIS_HISTORY_EXPLICIT`](API-Reference-parrot.con
 ## Alias `RedisConversation`
 
 Re-exported from [`parrot.memory.RedisConversation`](API-Reference-parrot.memory).
+
+## Alias `RenderPhase`
+
+Re-exported from [`parrot.bots.prompts.layers.RenderPhase`](API-Reference-parrot.bots.prompts.layers).
 
 ## Alias `RequestContext`
 
@@ -1515,6 +1565,10 @@ Re-exported from [`parrot.bots.suggestions.SuggestionProvider`](API-Reference-pa
 
 Re-exported from [`parrot.tools.manager.ToolDefinition`](API-Reference-parrot.tools.manager).
 
+## Alias `ToolEfficiencyPolicy`
+
+Re-exported from [`parrot.clients.tool_loop_guard.ToolEfficiencyPolicy`](API-Reference-parrot.clients.tool_loop_guard).
+
 ## Alias `ToolInterface`
 
 Re-exported from [`parrot.interfaces.ToolInterface`](API-Reference-parrot.interfaces).
@@ -1522,6 +1576,10 @@ Re-exported from [`parrot.interfaces.ToolInterface`](API-Reference-parrot.interf
 ## Alias `ToolInvocation`
 
 Re-exported from [`parrot.memory.compaction.models.ToolInvocation`](API-Reference-parrot.memory.compaction.models).
+
+## Alias `ToolLoopGuard`
+
+Re-exported from [`parrot.clients.tool_loop_guard.ToolLoopGuard`](API-Reference-parrot.clients.tool_loop_guard).
 
 ## Alias `ToolManager`
 
@@ -1531,6 +1589,10 @@ Re-exported from [`parrot.tools.manager.ToolManager`](API-Reference-parrot.tools
 
 Re-exported from [`parrot.core.events.lifecycle.events.ToolManagerReadyEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
+## Alias `ToolResult`
+
+Re-exported from [`parrot.tools.abstract.ToolResult`](API-Reference-parrot.tools.abstract).
+
 ## Alias `TraceContext`
 
 Re-exported from [`parrot.core.events.lifecycle.TraceContext`](API-Reference-parrot.core.events.lifecycle).
@@ -1538,6 +1600,14 @@ Re-exported from [`parrot.core.events.lifecycle.TraceContext`](API-Reference-par
 ## Alias `TurnCompletedEvent`
 
 Re-exported from [`parrot.core.events.lifecycle.events.memory.TurnCompletedEvent`](API-Reference-parrot.core.events.lifecycle.events.memory).
+
+## Alias `TurnPerformanceMetrics`
+
+Re-exported from [`parrot.observability.turn.TurnPerformanceMetrics`](API-Reference-parrot.observability.turn).
+
+## Alias `TurnPerformanceRecorder`
+
+Re-exported from [`parrot.observability.turn.TurnPerformanceRecorder`](API-Reference-parrot.observability.turn).
 
 ## Alias `TurnPresentation`
 
@@ -1575,6 +1645,10 @@ Re-exported from [`parrot.tools.ambient_context.bind_ambient_permission_context`
 
 Re-exported from [`parrot.memory.compaction.recover.bind_read_omitted_content`](API-Reference-parrot.memory.compaction.recover).
 
+## Alias `bind_turn_recorder`
+
+Re-exported from [`parrot.observability.turn.bind_turn_recorder`](API-Reference-parrot.observability.turn).
+
 ## Alias `build_default_budget`
 
 Re-exported from [`parrot.memory.compaction.budget.build_default_budget`](API-Reference-parrot.memory.compaction.budget).
@@ -1582,6 +1656,10 @@ Re-exported from [`parrot.memory.compaction.budget.build_default_budget`](API-Re
 ## Alias `build_pipelines_from_config`
 
 Re-exported from [`parrot.bots.guardrails.config.build_pipelines_from_config`](API-Reference-parrot.bots.guardrails.config).
+
+## Alias `capture_turn_performance`
+
+Re-exported from [`parrot.observability.turn.capture_turn_performance`](API-Reference-parrot.observability.turn).
 
 ## Alias `check_access_fresh`
 
@@ -1607,6 +1685,10 @@ Re-exported from [`parrot.utils.helpers.current_context`](API-Reference-parrot.u
 
 Re-exported from [`parrot.observability.context.current_tenant`](API-Reference-parrot.observability.context).
 
+## Alias `current_turn_recorder`
+
+Re-exported from [`parrot.observability.turn.current_turn_recorder`](API-Reference-parrot.observability.turn).
+
 ## Alias `dynamic_values`
 
 Re-exported from [`parrot.bots.dynamic_values.dynamic_values`](API-Reference-parrot.bots.dynamic_values).
@@ -1631,6 +1713,22 @@ Re-exported from [`parrot.auth.permission.identity_eval_context`](API-Reference-
 
 Re-exported from [`parrot.bots.internal_call.internal_llm_call`](API-Reference-parrot.bots.internal_call).
 
+## Function `measured_turn`
+
+Bind one per-turn recorder around a bot entry point when ``collect_turn_performance`` is on (FEAT-1037).
+
+Disabled bots and nested calls (an active recorder already bound) pass straight through with no
+recorder, so exactly one summary is emitted per logical turn (AC1). The async-generator form
+creates the recorder lazily at the first ``__anext__`` and binds/resets the ContextVar around
+EACH step — never across a ``yield`` — so a stream closed from another task never leaks context.
+Only the OWNER of the recorder emits; a nested ``ask`` borrows and emits nothing.
+
+`measured_turn(*, streaming: bool)`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `streaming` | `bool` |  |  |
+
 ## Alias `render_history`
 
 Re-exported from [`parrot.memory.render_history`](API-Reference-parrot.memory).
@@ -1646,6 +1744,25 @@ Re-exported from [`parrot.memory.compaction.budget.resolve_window`](API-Referenc
 ## Alias `scoped_permission_context`
 
 Re-exported from [`parrot.tools.ambient_context.scoped_permission_context`](API-Reference-parrot.tools.ambient_context).
+
+## Alias `source_documents_from_results`
+
+Re-exported from [`parrot.tools.sources.source_documents_from_results`](API-Reference-parrot.tools.sources).
+
+## Function `tool_efficiency_layer`
+
+Build the request-phase ``tool_efficiency`` layer from validated settings only.
+
+The layer is rendered only for requests that use tools (its condition reads the request-only
+``tool_efficiency_active`` flag). It describes desired behaviour and never claims a limit is enforced.
+
+`tool_efficiency_layer(policy: ToolEfficiencyPolicy) -> PromptLayer`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `policy` | `ToolEfficiencyPolicy` |  | Validated tool-efficiency settings. |
+
+Returns: `PromptLayer` — A literal, request-phase ``PromptLayer`` named ``tool_efficiency``.
 
 ## Alias `unmet_assurance_conditions`
 

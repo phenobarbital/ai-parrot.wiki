@@ -1,6 +1,6 @@
 # parrot.semantic.accounting.cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-semantic/src/parrot/semantic/accounting/cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-semantic/src/parrot/semantic/accounting/cli.py)
 
 ``parrot finance`` — validate and explain accounting models (FEAT-713 M8).
 

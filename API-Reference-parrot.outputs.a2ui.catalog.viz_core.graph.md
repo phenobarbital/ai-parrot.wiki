@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog.viz_core.graph
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/viz_core/graph.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/viz_core/graph.py)
 
 The ``Graph`` viz-core catalog component (FEAT-529 Module 2).
 

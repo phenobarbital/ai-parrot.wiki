@@ -1,6 +1,6 @@
 # parrot.auth.oauth2.authorization
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/auth/oauth2/authorization.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/auth/oauth2/authorization.py)
 
 Request-independent authorization for connection operations (FEAT-777 M2).
 

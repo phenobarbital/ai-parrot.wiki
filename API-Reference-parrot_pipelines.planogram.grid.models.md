@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.grid.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/grid/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/grid/models.py)
 
 Detection grid data models.
 

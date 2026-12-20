@@ -1,6 +1,6 @@
 # parrot_tools.wiki
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/wiki/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/wiki/__init__.py)
 
 Agent-facing wiki tools and toolkits (moved from parrot.knowledge.wiki — FEAT-540 M3).
 

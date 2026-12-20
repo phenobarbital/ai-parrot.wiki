@@ -1,15 +1,15 @@
 # parrot_tools.montecarlo
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/montecarlo.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/montecarlo.py)
 
 MonteCarloSimulationTool — Stochastic simulation with distributions.
 
 Runs N simulations to provide probability distributions of outcomes
 instead of single-point estimates.
 
-## Alias `AbstractTool`
+## Alias `AnalysisDataTool`
 
-Re-exported from `parrot_tools.abstract.AbstractTool`.
+Re-exported from [`parrot_tools._analysis_data.AnalysisDataTool`](API-Reference-parrot_tools._analysis_data).
 
 ## Alias `DerivedMetric`
 
@@ -37,6 +37,8 @@ Fields:
 | `n_simulations` | `int` | `10000` | Number of simulations (1000-100000) |
 | `derived_metrics` | `List[DerivedMetric]` |  |  |
 | `confidence_levels` | `List[float]` | `[0.05` | Percentiles to report |
+| `seed` | `Optional[int]` | `None` | Reproducible random seed |
+| `constraint_limits` | `Dict[str, float]` |  | Optional maximum value per target metric for empirical violation probabilities |
 
 ## Class `MonteCarloSimulationTool`
 
@@ -47,7 +49,7 @@ kiosks vary between 800-1200?' with confidence intervals.
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `**kwargs` |  | `{}` |  |
+| `**kwargs` | `Any` | `{}` |  |
 
 Attributes:
 
@@ -67,6 +69,10 @@ Fields:
 
 | Field | Type | Default | Description |
 | --- | --- | --- | --- |
-| `column` | `str` |  | Column name to vary |
+| `column` | `Optional[str]` | `None` | Column name to vary |
+| `variable_id` | `Optional[str]` | `None` | Scenario binding variable; mutually exclusive with a dataframe column |
 | `distribution` | `str` | `'normal'` | Distribution: 'normal', 'uniform', 'triangular', 'lognormal' |
 | `params` | `Dict[str, float]` |  | Distribution params: normal={mean_pct, std_pct}, uniform={min_pct, max_pct}, triangular={min_pct, mode_pct, max_pct}, lognormal={mean_pct, std_pct} |
+| `sampling_mode` | `Literal['multiplier', 'value']` | `'multiplier'` | Sample a percentage multiplier (legacy) or an absolute value |
+| `lower_bound` | `Optional[float]` | `None` | Optional inclusive domain lower bound |
+| `upper_bound` | `Optional[float]` | `None` | Optional inclusive domain upper bound |

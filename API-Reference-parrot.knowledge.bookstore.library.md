@@ -1,6 +1,6 @@
 # parrot.knowledge.bookstore.library
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/bookstore/library.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/bookstore/library.py)
 
 The Bookstore manager — catalogs + PageIndex trees per scope.
 
@@ -47,6 +47,7 @@ Personal indexed library over one or more library locations.
 | `adapter` | `Optional[Any]` | `None` | Optional heavy :class:`~parrot.knowledge.pageindex.llm_adapter.PageIndexLLMAdapter`. When ``None`` the library runs in degraded (no-LLM) mode: BM25-only search and deterministic carding. |
 | `lightweight_model` | `Optional[str]` | `None` | Optional cheap model id for PageIndex helper calls. Ignored (with a warning) when ``adapter`` is ``None``. |
 | `reindex_lock_timeout_s` | `float` | `5.0` |  |
+| `use_llm_walk` | `bool` | `False` | Whether searches opt in to the LLM tree walk. The walk remains disabled when no real LLM adapter is configured. |
 
 Attributes:
 
@@ -137,20 +138,56 @@ Returns: `dict[str, Any]`
 
 ### Method `Bookstore.search_book`
 
-Hybrid search inside one book's tree.
+Hybrid search inside one book's tree, optionally returning bounded verbatim excerpts.
 
-The LLM tree-walk runs only when an adapter is configured;
-otherwise this is BM25-only (requires the optional ``bm25s``).
+The LLM tree walk runs only when explicitly enabled on this store and
+a real adapter is configured; otherwise this is BM25-only (requires
+the optional ``bm25s``). With ``partial=True`` the PageIndex partial mode is used; its
+``PartialSearchError`` (stable ``code``/``details``) propagates unchanged.
 
-`search_book(book_id: str, query: str, top_k: int = 8) -> list[dict[str, Any]]`
+`search_book(book_id: str, query: str, top_k: int = 8, *, partial: bool = False, max_chars: StrictInt = 12000, max_passage_chars: StrictInt = 4000, max_fragments: StrictInt = 3, cursor: Optional[str] = None) -> list[dict[str, Any]]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `book_id` | `str` |  |  |
-| `query` | `str` |  |  |
-| `top_k` | `int` | `8` |  |
+| `book_id` | `str` |  | The book to search. |
+| `query` | `str` |  | Natural-language question or keywords. |
+| `top_k` | `int` | `8` | Maximum results. |
+| `partial` | `bool` | `False` | Return relevant excerpts instead of whole-section candidates. |
+| `max_chars` | `StrictInt` | `12000` | Global rendered-character budget of a partial response. |
+| `max_passage_chars` | `StrictInt` | `4000` | Rendered-character budget per document of a partial response. |
+| `max_fragments` | `StrictInt` | `3` | Maximum excerpts per document of a partial response. |
+| `cursor` | `Optional[str]` | `None` | Continuation from a previous partial response. |
 
 Returns: `list[dict[str, Any]]`
+
+Raises:
+
+- `PartialSearchError` — Invalid partial options, cursor or budget.
+
+### Method `Bookstore.extract`
+
+Resolve one book/scope and delegate strict extraction, decorated with book identity.
+
+`extract(book_id: str, *, page: Optional[StrictInt] = None, paragraph: Optional[StrictInt] = None, seq: Optional[StrictInt] = None, start: Optional[StrictInt] = None, end: Optional[StrictInt] = None, max_chars: StrictInt = 12000, cursor: Optional[str] = None, expected_revision: Optional[str] = None, expected_manifest: Optional[str] = None) -> dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `book_id` | `str` |  | The book to extract from. |
+| `page` | `Optional[StrictInt]` | `None` | Physical page, from 1. |
+| `paragraph` | `Optional[StrictInt]` | `None` | Prose paragraph of ``page``, from 1. |
+| `seq` | `Optional[StrictInt]` | `None` | Segment position (alternative to ``page``). |
+| `start` | `Optional[StrictInt]` | `None` | First code point of the slice (with ``end``). |
+| `end` | `Optional[StrictInt]` | `None` | Exclusive last code point of the slice (with ``start``). |
+| `max_chars` | `StrictInt` | `12000` | Character budget of this call. |
+| `cursor` | `Optional[str]` | `None` | ``next_cursor`` of a previous call. |
+| `expected_revision` | `Optional[str]` | `None` | Revision the document must still have. |
+| `expected_manifest` | `Optional[str]` | `None` | Manifest the document must still have. |
+
+Returns: `dict[str, Any]`
+
+Raises:
+
+- `PartialSearchError` — With a stable ``code`` and ``details``; never wrapped.
 
 ### Method `Bookstore.read_section`
 
@@ -236,10 +273,11 @@ Returns: `list[Annotation]` — The anchored notebook nodes, in tree order.
 Which books treat ``query`` and where: sectors of every ``_library_notes`` first, catalog FTS fallback.
 
 Each scope's library notebook is searched with the PageIndex hybrid search (BM25; the LLM
-walk only when an adapter is configured), project scope first. A hit counts only when it
-is a sector node (``metadata.sector_code``) sharing at least one query term with its code,
-title, summary or note body; its anchors are resolved through ``(scope, book_id)`` against
-the catalog (S11) — whole-book anchors name the book, node anchors point at ToC entries.
+walk only when explicitly enabled and a real adapter is configured), project scope first.
+A hit counts only when it is a sector node (``metadata.sector_code``) sharing at least one
+query term with its code, title, summary or note body; its anchors are resolved through
+``(scope, book_id)`` against the catalog (S11) — whole-book anchors name the book, node
+anchors point at ToC entries.
 Book bodies are never read. Without ``bm25s`` the sectors are matched by title only and
 the ``hint`` says so.
 

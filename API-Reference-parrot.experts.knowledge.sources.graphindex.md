@@ -1,6 +1,6 @@
 # parrot.experts.knowledge.sources.graphindex
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/experts/knowledge/sources/graphindex.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/experts/knowledge/sources/graphindex.py)
 
 GraphIndex (L2) retrieval handle for an expert (FEAT-778 M5).
 

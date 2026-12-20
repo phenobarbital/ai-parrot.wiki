@@ -1,6 +1,6 @@
 # parrot.tools.resolver
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/resolver.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/resolver.py)
 
 Single slug → class authority for toolkits and tools (FEAT-622 M1).
 

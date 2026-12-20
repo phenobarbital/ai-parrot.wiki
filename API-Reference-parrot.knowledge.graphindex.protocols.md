@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.protocols
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/graphindex/protocols.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/graphindex/protocols.py)
 
 Structural contracts the GraphIndex / wiki graph tree consumes (FEAT-540 M2 + M7).
 
@@ -57,15 +57,48 @@ Backends that durably store vectors (durable vectors live here, not in the embed
 
 ### Method `EmbeddingPersistence.upsert_embeddings`
 
-`upsert_embeddings(ctx: Any, vectors: dict[str, Any], *, model: str = '') -> int`
+Attach vectors to the current version of each node id; return the rows written.
+
+With ``nodes``, a vector is stored only when the current version has the same title, summary and body as the
+node that was embedded. Ids without a current version are skipped.
+
+`upsert_embeddings(ctx: Any, vectors: Mapping[str, Sequence[float]], *, model: str = '', nodes: Sequence[Any] | None = None) -> int`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `ctx` | `Any` |  |  |
-| `vectors` | `dict[str, Any]` |  |  |
+| `vectors` | `Mapping[str, Sequence[float]]` |  |  |
 | `model` | `str` | `''` |  |
+| `nodes` | `Sequence[Any] \| None` | `None` |  |
 
 Returns: `int`
+
+## Class `EntityCrossingPersistence`
+
+Backends that answer an exhaustive entity crossing.
+
+### Method `EntityCrossingPersistence.find_by_entities`
+
+Return one page of every current node that satisfies ``query``, newest first, with the exact total.
+
+Raises ``ValueError`` on an invalid cursor. A tenant without data reads as an empty page.
+
+`find_by_entities(ctx: Any, query: EntityQuery) -> EntityPage`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `ctx` | `Any` |  |  |
+| `query` | `EntityQuery` |  |  |
+
+Returns: `EntityPage`
+
+## Alias `EntityPage`
+
+Re-exported from [`parrot.knowledge.graphindex.crossing.EntityPage`](API-Reference-parrot.knowledge.graphindex.crossing).
+
+## Alias `EntityQuery`
+
+Re-exported from [`parrot.knowledge.graphindex.crossing.EntityQuery`](API-Reference-parrot.knowledge.graphindex.crossing).
 
 ## Class `GraphPersistence`
 
@@ -182,14 +215,22 @@ Backends that implement hybrid (vector + lexical) retrieval.
 
 ### Method `HybridRetrievalPersistence.hybrid_retrieve`
 
-`hybrid_retrieve(ctx: Any, query: str, *, top_k: int = 10, **options: Any) -> list[Any]`
+Fuse graph, vector and text legs over one snapshot. ``model`` restricts the vector leg to that model.
+
+`hybrid_retrieve(ctx: Any, *, query_embedding: Sequence[float] | None = None, model: str | None = None, fts_terms: str | None = None, seeds: list[str] | None = None, as_of: datetime | None = None, weights: dict[str, float] | None = None, limit: int = 20, reranker: Any = None, rerank_top_k: int = 10) -> list[Any]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `ctx` | `Any` |  |  |
-| `query` | `str` |  |  |
-| `top_k` | `int` | `10` |  |
-| `**options` | `Any` | `{}` |  |
+| `query_embedding` | `Sequence[float] \| None` | `None` |  |
+| `model` | `str \| None` | `None` |  |
+| `fts_terms` | `str \| None` | `None` |  |
+| `seeds` | `list[str] \| None` | `None` |  |
+| `as_of` | `datetime \| None` | `None` |  |
+| `weights` | `dict[str, float] \| None` | `None` |  |
+| `limit` | `int` | `20` |  |
+| `reranker` | `Any` | `None` |  |
+| `rerank_top_k` | `int` | `10` |  |
 
 Returns: `list[Any]`
 

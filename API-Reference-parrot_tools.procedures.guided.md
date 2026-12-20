@@ -1,6 +1,6 @@
 # parrot_tools.procedures.guided
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/procedures/guided.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/procedures/guided.py)
 
 Guided-mode helpers for procedure task plans (FEAT-601 M11).
 

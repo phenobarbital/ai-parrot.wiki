@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.intent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/ontology/intent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/intent.py)
 
 Dual-path intent resolution for ontology graph RAG.
 

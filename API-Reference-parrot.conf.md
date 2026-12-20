@@ -1,6 +1,6 @@
 # parrot.conf
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/conf.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/conf.py)
 
 ## Attribute `ACCEPTANCE_CRITERION_ALLOWLIST`
 
@@ -496,6 +496,10 @@ Type: `float`
 
 Type: `str | None`
 
+## Attribute `GITHUB_REVIEW_REPOSITORIES`
+
+Type: `list[str]`
+
 ## Attribute `GITHUB_REVIEW_REPOSITORY`
 
 Type: `str | None`
@@ -567,6 +571,8 @@ Type: `int`
 ## Attribute `GOOGLE_SEARCH_ENGINE_ID`
 
 ## Attribute `GOOGLE_TTS_SERVICE`
+
+## Attribute `GRAPHINDEX_PG_DSN`
 
 ## Attribute `GROQ_API_KEY`
 
@@ -770,6 +776,12 @@ Type: `str`
 
 ## Attribute `PARROT_BOTS_TABLE`
 
+## Attribute `PARROT_INJECTION_DETECTION_ENABLED`
+
+## Attribute `PARROT_INJECTION_ONNX_DIR`
+
+## Attribute `PARROT_INJECTION_ONNX_MODEL`
+
 ## Attribute `PARROT_MONGODB_DSN`
 
 ## Attribute `PARROT_OVERFLOW_BUCKET`
@@ -815,6 +827,16 @@ Type: `str`
 ## Attribute `PLUGINS_DIR`
 
 ## Attribute `PROJECT_ROOT`
+
+## Attribute `PROMPT_CACHING_ENABLED`
+
+## Attribute `PYTHON_REPL_IDLE_TTL_SECONDS`
+
+## Attribute `PYTHON_REPL_MAX_WORKERS`
+
+## Attribute `PYTHON_REPL_POOL_SCOPE`
+
+## Attribute `PYTHON_REPL_PREWARM_WORKERS`
 
 ## Attribute `QDRANT_CONN_TYPE`
 
@@ -895,6 +917,8 @@ Type: `str`
 ## Attribute `SHAREPOINT_TENANT_ID`
 
 ## Attribute `SHAREPOINT_TENANT_NAME`
+
+## Attribute `SKILL_EMBEDDING_MODEL`
 
 ## Attribute `SKILL_MAX_TOKENS`
 

@@ -1,6 +1,6 @@
 # parrot.memory.skills.store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/memory/skills/store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/memory/skills/store.py)
 
 Deprecated: use parrot.skills.store instead.
 
@@ -10,9 +10,17 @@ This module is a compatibility shim. It will be removed in a future release.
 
 Re-exported from [`parrot.skills.store.Any`](API-Reference-parrot.skills.store).
 
+## Alias `Collection`
+
+Re-exported from [`parrot.skills.store.Collection`](API-Reference-parrot.skills.store).
+
 ## Alias `ContentType`
 
 Re-exported from [`parrot.skills.store.ContentType`](API-Reference-parrot.skills.store).
+
+## Alias `EmbeddingRegistry`
+
+Re-exported from [`parrot.skills.store.EmbeddingRegistry`](API-Reference-parrot.skills.store).
 
 ## Alias `ExtractedSkill`
 
@@ -34,6 +42,10 @@ Re-exported from [`parrot.skills.store.REDIS_AVAILABLE`](API-Reference-parrot.sk
 
 Re-exported from [`parrot.skills.store.Redis`](API-Reference-parrot.skills.store).
 
+## Alias `SKILL_EMBEDDING_MODEL`
+
+Re-exported from [`parrot.skills.store.SKILL_EMBEDDING_MODEL`](API-Reference-parrot.skills.store).
+
 ## Alias `Skill`
 
 Re-exported from [`parrot.skills.store.Skill`](API-Reference-parrot.skills.store).
@@ -41,6 +53,10 @@ Re-exported from [`parrot.skills.store.Skill`](API-Reference-parrot.skills.store
 ## Alias `SkillCategory`
 
 Re-exported from [`parrot.skills.store.SkillCategory`](API-Reference-parrot.skills.store).
+
+## Alias `SkillEncoderPin`
+
+Re-exported from [`parrot.skills.store.SkillEncoderPin`](API-Reference-parrot.skills.store).
 
 ## Alias `SkillMetadata`
 
@@ -62,6 +78,10 @@ Re-exported from [`parrot.skills.store.SkillStatus`](API-Reference-parrot.skills
 
 Re-exported from [`parrot.skills.store.SkillVersion`](API-Reference-parrot.skills.store).
 
+## Alias `ThreadPoolExecutor`
+
+Re-exported from [`parrot.skills.store.ThreadPoolExecutor`](API-Reference-parrot.skills.store).
+
 ## Alias `annotations`
 
 Re-exported from [`parrot.skills.store.annotations`](API-Reference-parrot.skills.store).
@@ -78,6 +98,10 @@ Re-exported from [`parrot.skills.store.asyncio`](API-Reference-parrot.skills.sto
 
 Re-exported from [`parrot.skills.store.compute_unified_diff`](API-Reference-parrot.skills.store).
 
+## Alias `contextvars`
+
+Re-exported from [`parrot.skills.store.contextvars`](API-Reference-parrot.skills.store).
+
 ## Alias `create_skill_registry`
 
 Re-exported from [`parrot.skills.store.create_skill_registry`](API-Reference-parrot.skills.store).
@@ -93,6 +117,10 @@ Re-exported from [`parrot.skills.store.difflib`](API-Reference-parrot.skills.sto
 ## Alias `faiss`
 
 Re-exported from [`parrot.skills.store.faiss`](API-Reference-parrot.skills.store).
+
+## Alias `functools`
+
+Re-exported from [`parrot.skills.store.functools`](API-Reference-parrot.skills.store).
 
 ## Alias `inspect`
 
@@ -121,3 +149,7 @@ Re-exported from [`parrot.skills.store.quiet_faiss_loader`](API-Reference-parrot
 ## Alias `threading`
 
 Re-exported from [`parrot.skills.store.threading`](API-Reference-parrot.skills.store).
+
+## Alias `time`
+
+Re-exported from [`parrot.skills.store.time`](API-Reference-parrot.skills.store).

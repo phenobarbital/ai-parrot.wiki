@@ -1,6 +1,6 @@
 # parrot.interfaces.vector
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/interfaces/vector.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/interfaces/vector.py)
 
 VectorInterface - Interface for vector store and search functionality.
 

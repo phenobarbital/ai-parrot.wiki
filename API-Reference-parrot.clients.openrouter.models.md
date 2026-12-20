@@ -1,6 +1,6 @@
 # parrot.clients.openrouter.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-openrouter/src/parrot/clients/openrouter/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-client-openrouter/src/parrot/clients/openrouter/models.py)
 
 OpenRouter data models for AI-Parrot.
 

@@ -1,6 +1,6 @@
 # parrot.datacatalog.confine
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/datacatalog/confine.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/datacatalog/confine.py)
 
 Confine model-written requests to what one catalog entry grants.
 

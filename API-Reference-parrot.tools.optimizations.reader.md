@@ -1,6 +1,6 @@
 # parrot.tools.optimizations.reader
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/optimizations/reader.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/optimizations/reader.py)
 
 Bounded, streaming source reading for Claude Code / Codex (FEAT-543).
 

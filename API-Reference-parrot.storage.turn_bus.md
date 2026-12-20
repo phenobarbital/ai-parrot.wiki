@@ -1,6 +1,6 @@
 # parrot.storage.turn_bus
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/storage/turn_bus.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/storage/turn_bus.py)
 
 Application-level turn bus: Redis Streams + durable outbox + dead letters (FEAT-886 M10).
 

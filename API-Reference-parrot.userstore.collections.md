@@ -1,6 +1,6 @@
 # parrot.userstore.collections
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/userstore/collections.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/userstore/collections.py)
 
 FEAT-878 collection registry: key/index fields per user-store collection.
 

@@ -1,8 +1,12 @@
 # parrot.datacatalog.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/datacatalog/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/datacatalog/models.py)
 
 Catalog shapes, validation, and the code-only trusted sentinel.
+
+## Alias `CATALOG_NAME_PATTERN`
+
+Re-exported from [`parrot.tools.dataset_manager.config.CATALOG_NAME_PATTERN`](API-Reference-parrot.tools.dataset_manager.config).
 
 ## Class `CatalogAccessDenied`
 
@@ -24,7 +28,7 @@ Fields:
 | `product` | `str \| None` | `None` |  |
 | `confidentiality` | `Confidentiality` | `Confidentiality.INTERNAL` |  |
 | `description` | `str \| None` | `None` |  |
-| `payload` | `DatasourceSpec` |  |  |
+| `payload` | `Annotated[Union[DatasourceSpec, SemanticPublication], Field(discriminator='kind')]` |  |  |
 | `connection_env` | `str \| None` | `None` |  |
 | `tenant_key` | `str \| None` | `None` |  |
 | `source_tenant` | `str \| None` | `None` |  |
@@ -82,6 +86,30 @@ Fields:
 | `tenant` | `str \| None` |  |  |
 | `exposed_name` | `str` |  |  |
 
+## Class `SemanticPublication`
+
+Trusted payload. Validate a nonempty exact table-to-entry mapping or raise ValueError.
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `kind` | `Literal['semantic_model']` |  |  |
+| `model` | `str` |  |  |
+| `tables` | `dict[str, str]` |  |  |
+
 ## Attribute `TRUSTED_INTERNAL`
 
 Type: `Final`
+
+## Function `physical_table_identity`
+
+Return the comparison identity of a physical table name (case-folded, without ``public.``).
+
+`physical_table_identity(table: str) -> str`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `table` | `str` |  |  |
+
+Returns: `str`

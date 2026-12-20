@@ -1,6 +1,6 @@
 # parrot.bots.guardrails.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/guardrails/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/bots/guardrails/registry.py)
 
 Named registry for guardrail factories.
 
@@ -29,6 +29,9 @@ Re-exported from [`parrot.bots.guardrails.base.Guardrail`](API-Reference-parrot.
 
 Coerce a mixed guardrail spec list into concrete ``Guardrail`` instances.
 
+``prompt_injection`` entries are dropped when the deployment turned the
+detection off (``PARROT_INJECTION_DETECTION_ENABLED=false``).
+
 `build_guardrails(spec: list[str | dict[str, Any] | Guardrail]) -> list[Guardrail]`
 
 | Parameter | Type | Default | Description |
@@ -43,6 +46,10 @@ Raises:
 - `ValueError` — An unknown name was requested, or a dict entry is
 missing ``"name"``.
 - `TypeError` — An entry is not a ``str``, ``dict``, or ``Guardrail``.
+
+## Alias `conf`
+
+Re-exported from [`parrot.conf`](API-Reference-parrot).
 
 ## Function `expand_presets`
 

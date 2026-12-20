@@ -1,6 +1,6 @@
 # parrot.handlers.mcp_persistence
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/mcp_persistence.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/handlers/mcp_persistence.py)
 
 MCP Persistence Service — DocumentDB CRUD for user MCP server configs.
 

@@ -1,6 +1,6 @@
 # parrot.skills.store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/skills/store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/skills/store.py)
 
 SkillRegistry - Git-like versioned skill/knowledge store.
 
@@ -14,6 +14,10 @@ Provides:
 
 Re-exported from [`parrot.skills.models.ContentType`](API-Reference-parrot.skills.models).
 
+## Alias `EmbeddingRegistry`
+
+Re-exported from [`parrot.embeddings.registry.EmbeddingRegistry`](API-Reference-parrot.embeddings.registry).
+
 ## Alias `ExtractedSkill`
 
 Re-exported from [`parrot.skills.models.ExtractedSkill`](API-Reference-parrot.skills.models).
@@ -22,6 +26,10 @@ Re-exported from [`parrot.skills.models.ExtractedSkill`](API-Reference-parrot.sk
 
 ## Attribute `REDIS_AVAILABLE`
 
+## Alias `SKILL_EMBEDDING_MODEL`
+
+Re-exported from [`parrot.conf.SKILL_EMBEDDING_MODEL`](API-Reference-parrot.conf).
+
 ## Alias `Skill`
 
 Re-exported from [`parrot.skills.models.Skill`](API-Reference-parrot.skills.models).
@@ -29,6 +37,10 @@ Re-exported from [`parrot.skills.models.Skill`](API-Reference-parrot.skills.mode
 ## Alias `SkillCategory`
 
 Re-exported from [`parrot.skills.models.SkillCategory`](API-Reference-parrot.skills.models).
+
+## Alias `SkillEncoderPin`
+
+Re-exported from [`parrot.embeddings.registry.SkillEncoderPin`](API-Reference-parrot.embeddings.registry).
 
 ## Alias `SkillMetadata`
 
@@ -58,7 +70,7 @@ SQL query plane for that catalog).
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `namespace` | `str` | `'default'` | Namespace for skill isolation (org_id/agent_id) |
-| `embedding_model` | `str \| Any` | `'sentence-transformers/all-mpnet-base-v2'` | Model for vector search |
+| `embedding_model` | `str \| Any` | `SKILL_EMBEDDING_MODEL` | Model for vector search (default: ``SKILL_EMBEDDING_MODEL`` setting) |
 | `dimension` | `int` | `768` | Embedding dimension |
 | `redis_url` | `str \| None` | `None` | Redis URL for storage |
 | `persistence_path` | `Path \| None` | `None` | Path for file-based persistence |
@@ -67,14 +79,31 @@ SQL query plane for that catalog).
 
 ### Method `SkillRegistry.configure`
 
-Configure the registry.
+Configure a private store and optionally borrow compatible weights.
 
-`configure(extraction_llm: Any | None = None, embedding_model: Any | None = None) -> None`
+An explicitly injected ``embedding_model`` object always stays
+caller-owned and never enters the shared cache.  A trusted model name
+(or the store default) is eligible for the shared registry only when
+``share_embedding_model`` is true; when the shared registry is busy
+the store logs a warning and loads a private encoder instead.
+
+`configure(extraction_llm: Any | None = None, embedding_model: Any | None = None, *, share_embedding_model: bool = False) -> None`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `extraction_llm` | `Any \| None` | `None` |  |
 | `embedding_model` | `Any \| None` | `None` |  |
+| `share_embedding_model` | `bool` | `False` |  |
+
+### Method `SkillRegistry.borrow_encoder_from`
+
+Pin the parent's owned lease during this store's inference without owning it; record parent.namespace.
+
+`borrow_encoder_from(parent: 'SkillRegistry') -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `parent` | `'SkillRegistry'` |  |  |
 
 ### Method `SkillRegistry.embed_text`
 
@@ -112,22 +141,22 @@ Returns: `tuple[Skill, SkillVersion]` — Tuple of (Skill, SkillVersion)
 
 ### Method `SkillRegistry.read_skill`
 
-Read skill content, reconstructing from diffs if needed.
+Read skill content, reconstructing from diffs if needed, and count one access.
 
 `read_skill(skill_id: str, version: int | None = None) -> str`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `skill_id` | `str` |  | Skill to read |
-| `version` | `int \| None` | `None` | Specific version (None for latest) |
+| `skill_id` | `str` |  |  |
+| `version` | `int \| None` | `None` |  |
 
-Returns: `str` — Reconstructed content
+Returns: `str`
 
 ### Method `SkillRegistry.search_skills`
 
 Search for relevant skills.
 
-`search_skills(query: str, category: SkillCategory | None = None, tags: list[str] | None = None, include_deprecated: bool = False, max_results: int = 5, *, query_embedding: np.ndarray | None = None) -> list[SkillSearchResult]`
+`search_skills(query: str, category: SkillCategory | None = None, tags: list[str] | None = None, include_deprecated: bool = False, max_results: int = 5, *, query_embedding: np.ndarray | None = None, min_similarity: float | None = None, exclude_names: Collection[str] = (), count_access: bool = True) -> list[SkillSearchResult]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -137,6 +166,9 @@ Search for relevant skills.
 | `include_deprecated` | `bool` | `False` | Include deprecated skills |
 | `max_results` | `int` | `5` | Maximum results |
 | `query_embedding` | `np.ndarray \| None` | `None` | Optional precomputed embedding for the query. |
+| `min_similarity` | `float \| None` | `None` |  |
+| `exclude_names` | `Collection[str]` | `()` |  |
+| `count_access` | `bool` | `True` |  |
 
 Returns: `list[SkillSearchResult]` — List of SkillSearchResult
 
@@ -223,6 +255,12 @@ Returns: `list[dict[str, Any]]`
 ### Method `SkillRegistry.cleanup`
 
 Cleanup resources.
+
+Persistence errors stay visible, but the owned shared-encoder lease
+is released exactly once in a ``finally`` path — including on double
+cleanup — and an injected (caller-owned) model is never closed.  A
+store whose setup failed is not configured, so no save runs and the
+persisted files stay byte-identical.
 
 `cleanup() -> None`
 

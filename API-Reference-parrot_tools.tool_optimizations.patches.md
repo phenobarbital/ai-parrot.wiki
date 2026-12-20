@@ -1,6 +1,6 @@
 # parrot_tools.tool_optimizations.patches
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/tool_optimizations/patches.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/tool_optimizations/patches.py)
 
 Unified-diff parsing, in-memory application and artifact storage (FEAT-543).
 

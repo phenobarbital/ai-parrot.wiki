@@ -1,6 +1,6 @@
 # parrot.flows.dev_flow.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_flow/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_flow/models.py)
 
 Pydantic v2 contracts for the ``dev-flow`` topology (FEAT-412).
 

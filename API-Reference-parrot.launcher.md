@@ -1,6 +1,6 @@
 # parrot.launcher
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/launcher.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/launcher.py)
 
 Stdlib-only launch-time venv resolution for parrot console scripts (FEAT-633 M1).
 
@@ -31,6 +31,10 @@ Fields:
 | `linked` | `bool` |  |  |
 | `explicit` | `bool` |  |  |
 
+## Class `InstallTargetError`
+
+An implicit installation target must not be written to.
+
 ## Attribute `LOOP_GUARD_ENV`
 
 ## Class `LinkedWorktreeError`
@@ -46,6 +50,10 @@ An implicit installation target is a linked worktree.
 ## Attribute `PARROT_VENV_ENV`
 
 ## Attribute `SDD_HOOK_ARGV`
+
+## Class `UnsafeInstallTargetError`
+
+An implicit installation target is the home directory or is not a git repository.
 
 ## Function `explicit_project_pin`
 
@@ -183,15 +191,22 @@ Returns: `tuple[Path, Path | None]`
 
 ## Function `require_primary_checkout`
 
-Refuse implicit linked-worktree writes; retain deliberate explicit overrides.
+Refuse implicit writes to a linked worktree, the home directory or a non-repository.
+
+An explicit target (``--path`` or a project pin) is a deliberate override and is never refused.
 
 `require_primary_checkout(resolved: InstallRoot) -> InstallRoot`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `resolved` | `InstallRoot` |  |  |
+| `resolved` | `InstallRoot` |  | The target ``install_root`` resolved. |
 
-Returns: `InstallRoot`
+Returns: `InstallRoot` — ``resolved``, unchanged, when it may be written to.
+
+Raises:
+
+- `LinkedWorktreeError` — The implicit target is a linked worktree.
+- `UnsafeInstallTargetError` — The implicit target is the home directory, or has no ``.git``.
 
 ## Function `resolve_venv`
 

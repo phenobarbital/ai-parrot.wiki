@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui_renderers._shell
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-visualizations/src/parrot/outputs/a2ui_renderers/_shell.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-visualizations/src/parrot/outputs/a2ui_renderers/_shell.py)
 
 Shared document shell for A2UI HTML renderers (FEAT-493, TASK-2709).
 

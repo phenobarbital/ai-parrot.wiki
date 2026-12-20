@@ -1,6 +1,6 @@
 # parrot.rerankers.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/rerankers/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/rerankers/models.py)
 
 Pydantic data models for the reranker subsystem.
 

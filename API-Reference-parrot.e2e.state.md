@@ -1,6 +1,6 @@
 # parrot.e2e.state
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/e2e/state.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/e2e/state.py)
 
 Worktree-local run-state persistence and process-identity validation (FEAT-581, M3).
 

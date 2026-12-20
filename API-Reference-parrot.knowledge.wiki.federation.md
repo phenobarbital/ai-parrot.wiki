@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.federation
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/federation.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/federation.py)
 
 Multi-wiki federation for the LLM Wiki (FEAT-450).
 
@@ -558,6 +558,15 @@ Read-only mode deliberately never migrates a foreign plane, so a
 plane missing post-schema columns would otherwise fail every query
 with a raw ``no such column`` error. Detecting it at open time turns
 that into an actionable skip.
+
+## Class `UnpublishedGenerationError`
+
+A generation-published store has no valid published generation.
+
+The experience plane publishes ``generations/<generation>/wiki.db``
+selected by its ``index.json`` marker. When the marker is absent,
+malformed, or names a missing generation, the namespace cannot be
+opened until ``parrot sdd experience rebuild`` publishes one.
 
 ## Alias `WikiNamespaceConfig`
 

@@ -1,6 +1,6 @@
 # parrot_tools.networkninja
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/networkninja.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/networkninja.py)
 
 NetworkNinja API Tool - Real World Implementation
 Complete implementation for NetworkNinja batch processing API

@@ -1,6 +1,6 @@
 # parrot.bots.studio.tools.assets
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/studio/tools/assets.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/bots/studio/tools/assets.py)
 
 Per-agent asset file tools (TASK-2514) and their database-mode path.
 

@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.phase_boundary
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/phase_boundary.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/phase_boundary.py)
 
 Portable compaction policy; actual host adapters require M0 evidence.
 

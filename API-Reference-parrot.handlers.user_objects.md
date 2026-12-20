@@ -1,6 +1,6 @@
 # parrot.handlers.user_objects
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/user_objects.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/handlers/user_objects.py)
 
 UserObjectsHandler - Session-Scoped User Object Management
 ===========================================================
@@ -17,9 +17,17 @@ Re-exported from [`parrot.datacatalog.caller.CallerScope`](API-Reference-parrot.
 
 Re-exported from [`parrot.datacatalog.models.CatalogGrant`](API-Reference-parrot.datacatalog.models).
 
+## Alias `CatalogView`
+
+Re-exported from [`parrot.datacatalog.catalog.CatalogView`](API-Reference-parrot.datacatalog.catalog).
+
 ## Alias `DataCatalog`
 
 Re-exported from [`parrot.datacatalog.catalog.DataCatalog`](API-Reference-parrot.datacatalog.catalog).
+
+## Alias `DatasetCachePolicy`
+
+Re-exported from [`parrot.tools.dataset_manager.catalog_snapshots.DatasetCachePolicy`](API-Reference-parrot.tools.dataset_manager.catalog_snapshots).
 
 ## Alias `DatasetEntry`
 

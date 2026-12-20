@@ -1,6 +1,6 @@
 # parrot.mcp.result_policy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/mcp/result_policy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/mcp/result_policy.py)
 
 Result size policy + per-call deadline (FEAT-477, Module 3, G7/G8).
 

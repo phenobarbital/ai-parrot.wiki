@@ -1,6 +1,6 @@
 # parrot.sdd.stale
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/sdd/stale.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/sdd/stale.py)
 
 Stale SDD files: hand-copied, retired or no-longer-shipped files left in a repository (FEAT-795 M1).
 

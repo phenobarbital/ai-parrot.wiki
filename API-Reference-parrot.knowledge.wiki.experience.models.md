@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.experience.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/experience/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/experience/models.py)
 
 Experience domain schemas.
 
@@ -59,7 +59,7 @@ Fields:
 | `brief_token_budget` | `int` | `400` |  |
 | `inject_min_score` | `float` | `0.35` |  |
 | `advice_cooldown_seconds` | `int` | `600` |  |
-| `max_triggers_bytes` | `int` | `262144` |  |
+| `max_triggers_bytes` | `int` | `524288` |  |
 | `max_transcript_tail_bytes` | `int` | `262144` |  |
 | `max_session_pending` | `int` | `32` |  |
 | `pairing_excluded_executables` | `list[str]` |  |  |

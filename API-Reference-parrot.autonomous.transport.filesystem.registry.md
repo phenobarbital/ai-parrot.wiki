@@ -1,6 +1,6 @@
 # parrot.autonomous.transport.filesystem.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/autonomous/transport/filesystem/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/autonomous/transport/filesystem/registry.py)
 
 AgentRegistry — presence management via filesystem JSON files.
 

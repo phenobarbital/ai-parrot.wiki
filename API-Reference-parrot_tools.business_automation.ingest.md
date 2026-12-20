@@ -1,6 +1,6 @@
 # parrot_tools.business_automation.ingest
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/business_automation/ingest.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/business_automation/ingest.py)
 
 Bank-statement Excel ingestion via ExecutionPlan (FEAT-453, Module 9, G7).
 

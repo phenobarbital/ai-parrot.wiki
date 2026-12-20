@@ -1,6 +1,6 @@
 # parrot_tools.graphindex
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/graphindex/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/graphindex/__init__.py)
 
 GraphIndex toolkit for AI agents.
 

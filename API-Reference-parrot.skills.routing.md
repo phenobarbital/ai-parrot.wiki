@@ -1,6 +1,6 @@
 # parrot.skills.routing
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/skills/routing.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/skills/routing.py)
 
 Cosine-ranked skill routing under one per-turn body budget.
 
@@ -19,6 +19,7 @@ Fields:
 | `similarity` | `float` |  |  |
 | `token_count` | `int` |  |  |
 | `content` | `str` |  |  |
+| `untrusted` | `bool` | `False` | Agent-authored content (registry skills, learned file skills); rendered inside an untrusted fence. |
 
 ## Alias `SkillDefinition`
 
@@ -36,7 +37,7 @@ Merge both skill populations within count and token budgets.
 | --- | --- | --- | --- |
 | `embed` | `EmbedFn` |  |  |
 | `index_provider` | `Callable[[], Optional[SkillRoutingIndex]]` |  |  |
-| `registry_provider` | `Callable[[], Optional[SkillRegistry]]` |  |  |
+| `registry_provider` | `Callable[[], Union[SkillRegistry, Sequence[SkillRegistry], None]]` |  |  |
 | `max_skills` | `int` |  |  |
 | `max_tokens` | `int` |  |  |
 | `threshold` | `float` |  |  |
@@ -87,9 +88,25 @@ Return qualifying cosine matches in descending order.
 
 Returns: `List[Tuple[SkillDefinition, float]]`
 
+## Alias `SkillSource`
+
+Re-exported from [`parrot.skills.models.SkillSource`](API-Reference-parrot.skills.models).
+
+## Function `render_active_skill`
+
+Body of a ``/trigger`` skill; learned (agent-authored) ones are fenced like routed ones.
+
+`render_active_skill(skill: SkillDefinition) -> str`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `skill` | `SkillDefinition` |  |  |
+
+Returns: `str`
+
 ## Function `render_routed_skills`
 
-Render full bodies in a relevant_skills block, or an empty string.
+Trusted bodies verbatim; untrusted ones fenced with an escaped closing tag, plus one security note.
 
 `render_routed_skills(routed: Sequence[RoutedSkill]) -> str`
 

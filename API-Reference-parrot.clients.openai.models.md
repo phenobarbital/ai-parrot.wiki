@@ -1,6 +1,6 @@
 # parrot.clients.openai.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-openai/src/parrot/clients/openai/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-client-openai/src/parrot/clients/openai/models.py)
 
 OpenAI model catalog and deprecation registry.
 
@@ -57,8 +57,8 @@ Examples::
     is_deprecated("gpt-4-turbo-2024-04-09")  # True — direct key
     is_deprecated("gpt-4-turbo")              # True — alias of dead family
     is_deprecated("gpt-4.1-nano")             # True — deprecated alias
-    is_deprecated("gpt-5-mini")               # False
-    is_deprecated(OpenAIModel.GPT5_MINI)      # False
+    is_deprecated("gpt-5-mini")               # True
+    is_deprecated(OpenAIModel.GPT5_4_MINI)     # False
 
 `is_deprecated(model: Union[str, OpenAIModel]) -> bool`
 
@@ -72,11 +72,8 @@ Returns: `bool`
 
 Map a deprecated model ID to the recommended migration target.
 
-Per spec §8 Q3 — currently using interpretation (b): deprecated IDs
-are mapped to the new client-wide default ``gpt-5-mini``.
+Deprecated IDs are mapped to the client-wide default ``gpt-5.4-mini``.
 Pass-through for non-deprecated IDs.
-
-TODO(spec §8 Q3): revisit if interpretation (a) (canonical-alias) is preferred.
 
 `resolve_alias(model: Union[str, OpenAIModel]) -> str`
 

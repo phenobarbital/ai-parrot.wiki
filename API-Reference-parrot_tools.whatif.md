@@ -1,6 +1,6 @@
 # parrot_tools.whatif
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/whatif.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/whatif.py)
 
 What-If Scenario Analysis Tool for AI-Parrot
 Supports derived metrics, constraints, and optimization
@@ -45,6 +45,7 @@ Defines a constraint
 | `type` | `ConstraintType` |  |  |
 | `value` | `float` |  |  |
 | `reference_metric` | `Optional[str]` | `None` |  |
+| `scope` | `Literal['overall', 'per_period']` | `'overall'` |  |
 
 Fields:
 
@@ -54,26 +55,111 @@ Fields:
 | `type` | `ConstraintType` |  |  |
 | `value` | `float` |  |  |
 | `reference_metric` | `Optional[str]` | `None` |  |
+| `scope` | `Literal['overall', 'per_period']` | `'overall'` |  |
+
+## Alias `ConstraintEvaluation`
+
+Re-exported from [`parrot_tools.whatif_models.ConstraintEvaluation`](API-Reference-parrot_tools.whatif_models).
 
 ## Class `ConstraintType`
 
 Type of constraint
 
-## Class `DerivedMetric`
+## Class `CuratedTransformRegistration`
 
-Calculated/derived metric
+Host-only policy wrapping an A2UI :class:`RegisteredTransformer`.
+
+Validates the host declaration (version, digest, params model, declared
+effects and optimizable domains) and derives a normalized contract digest
+from the params schema, declared columns/dtypes, aliases and domains.
+
+shortcut: one DataFrame input and one selected DataFrame output per
+transform; upgrade when an authorized multi-input contract with explicit
+per-source snapshots is approved (spec §7 Known Shortcuts).
 
 Fields:
 
 | Field | Type | Default | Description |
 | --- | --- | --- | --- |
-| `name` | `str` |  | Name of derived metric (e.g., 'revenue_per_visit') |
-| `formula` | `str` |  | Formula as string (e.g., 'revenue / visits') |
-| `description` | `Optional[str]` |  | Description of what it represents |
+| `registered` | `RegisteredTransformer` |  |  |
+| `version` | `str` |  |  |
+| `code_digest` | `str` |  |  |
+| `params_model` | `type[BaseModel]` |  |  |
+| `writes_columns` | `frozenset[str]` | `frozenset()` |  |
+| `output_dtypes` | `dict[str, str]` |  |  |
+| `changes_rows` | `bool` | `False` |  |
+| `optimizable_params` | `dict[str, TransformParameterDomain]` |  |  |
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `name` | `str` | Registered transformer name from the A2UI manifest. |
+
+### Method `CuratedTransformRegistration.validate_params`
+
+Validate raw JSON params through the host model in strict mode.
+
+Returns the normalized JSON params (``model_dump(mode="json")``);
+never invokes the curated function (§2.5).
+
+`validate_params(params: Mapping[str, Any]) -> dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `params` | `Mapping[str, Any]` |  |  |
+
+Returns: `dict[str, Any]`
+
+### Method `CuratedTransformRegistration.describe`
+
+Discovery payload: name/version/digest/schema/effects; never code or callables.
+
+`describe() -> dict[str, Any]`
+
+Returns: `dict[str, Any]`
+
+## Alias `DecisionVariable`
+
+Re-exported from [`parrot_tools.whatif_models.DecisionVariable`](API-Reference-parrot_tools.whatif_models).
+
+## Class `DerivedMetric`
+
+Calculated metric with explicit aggregation; additive sum remains the legacy default.
+
+Rates should use ratio_of_sums with numerator and denominator columns.
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `name` | `str` |  |
+| `formula` | `str` |  |
+| `description` | `Optional[str]` |  |
+
+### Method `DerivedMetric.to_definition`
+
+Preserve aggregation metadata across execution and analysis boundaries.
+
+`to_definition() -> MetricDefinition`
+
+Returns: `MetricDefinition`
+
+## Alias `ExecutionLimits`
+
+Re-exported from [`parrot_tools.whatif_models.ExecutionLimits`](API-Reference-parrot_tools.whatif_models).
+
+## Alias `MetricDefinition`
+
+Re-exported from [`parrot_tools.whatif_models.MetricDefinition`](API-Reference-parrot_tools.whatif_models).
+
+## Alias `MetricDelta`
+
+Re-exported from [`parrot_tools.whatif_models.MetricDelta`](API-Reference-parrot_tools.whatif_models).
 
 ## Class `MetricsCalculator`
 
-Calculates derived metrics on DataFrames
+Validate formulas and compute dependency-ordered metrics with declared aggregation.
 
 Attributes:
 
@@ -81,10 +167,11 @@ Attributes:
 | --- | --- | --- |
 | `formulas` | `Dict[str, str]` |  |
 | `descriptions` | `Dict[str, str]` |  |
+| `definitions` | `Dict[str, MetricDefinition]` |  |
 
 ### Method `MetricsCalculator.register_metric`
 
-Register a derived metric
+Register a derived metric (legacy entry point, additive ``sum``).
 
 `register_metric(name: str, formula: str, description: str = '')`
 
@@ -94,9 +181,19 @@ Register a derived metric
 | `formula` | `str` |  |  |
 | `description` | `str` | `''` |  |
 
+### Method `MetricsCalculator.register_definition`
+
+Register a validated metric; reject cycles/unknown dependencies when preparing the schema.
+
+`register_definition(definition: MetricDefinition) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `definition` | `MetricDefinition` |  |  |
+
 ### Method `MetricsCalculator.calculate`
 
-Calculate a derived metric
+Calculate a derived metric through the restricted evaluator.
 
 `calculate(df: pd.DataFrame, metric_name: str) -> pd.Series`
 
@@ -109,7 +206,10 @@ Returns: `pd.Series`
 
 ### Method `MetricsCalculator.add_to_dataframe`
 
-Add all derived metrics to DataFrame
+Materialize all derived columns in a copy, in topological order.
+
+Pre-existing derived columns are replaced so published data and
+reported metrics always agree; index alignment is preserved.
 
 `add_to_dataframe(df: pd.DataFrame) -> pd.DataFrame`
 
@@ -119,9 +219,26 @@ Add all derived metrics to DataFrame
 
 Returns: `pd.DataFrame`
 
+### Method `MetricsCalculator.aggregate`
+
+Aggregate a materialized metric according to its definition.
+
+A metric with division (ratio) is never summed by inference: it
+requires an explicit aggregation declaration. Returns ``None`` when
+the value is undefined (all values skipped, zero denominator).
+
+`aggregate(df: pd.DataFrame, metric_name: str) -> Optional[float]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `df` | `pd.DataFrame` |  |  |
+| `metric_name` | `str` |  |  |
+
+Returns: `Optional[float]`
+
 ### Method `MetricsCalculator.get_base_value`
 
-Get total value of a metric (derived or not)
+Legacy entry point over the same evaluator; undefined values raise a coded ValueError.
 
 `get_base_value(df: pd.DataFrame, metric_name: str) -> float`
 
@@ -142,6 +259,7 @@ Defines an optimization objective
 | `type` | `ObjectiveType` |  |  |
 | `target_value` | `Optional[float]` | `None` |  |
 | `weight` | `float` | `1.0` |  |
+| `scale` | `Optional[float]` | `None` |  |
 
 Fields:
 
@@ -151,10 +269,27 @@ Fields:
 | `type` | `ObjectiveType` |  |  |
 | `target_value` | `Optional[float]` | `None` |  |
 | `weight` | `float` | `1.0` |  |
+| `scale` | `Optional[float]` | `None` |  |
 
 ## Class `ObjectiveType`
 
 Type of optimization objective
+
+## Alias `PythonTransformRef`
+
+Re-exported from [`parrot_tools.whatif_models.PythonTransformRef`](API-Reference-parrot_tools.whatif_models).
+
+## Alias `RowFilter`
+
+Re-exported from [`parrot_tools.whatif_models.RowFilter`](API-Reference-parrot_tools.whatif_models).
+
+## Alias `ScenarioAction`
+
+Re-exported from [`parrot_tools.whatif_models.ScenarioAction`](API-Reference-parrot_tools.whatif_models).
+
+## Alias `ScenarioDefinition`
+
+Re-exported from [`parrot_tools.whatif_models.ScenarioDefinition`](API-Reference-parrot_tools.whatif_models).
 
 ## Class `ScenarioOptimizer`
 
@@ -165,9 +300,21 @@ Optimizer with support for derived metrics
 | `base_df` | `pd.DataFrame` |  |  |
 | `calculator` | `MetricsCalculator` |  |  |
 
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `default_scales` | `Dict[str, float]` |  |
+| `base_values` | `Dict[str, Optional[float]]` |  |
+
 ### Method `ScenarioOptimizer.evaluate_scenario`
 
-Evaluate metrics of a scenario (including derived)
+Evaluate metrics of a scenario (including derived).
+
+Values come from the declared aggregation of each metric; pct_change
+follows the spec policy: ``(scenario - baseline) / abs(baseline) * 100``,
+zero baseline with zero change -> 0, zero baseline with non-zero change
+-> ``None`` (``ZERO_BASELINE``). NaN/Inf are never emitted.
 
 `evaluate_scenario(df: pd.DataFrame) -> Dict[str, Dict]`
 
@@ -179,33 +326,88 @@ Returns: `Dict[str, Dict]`
 
 ### Method `ScenarioOptimizer.check_constraints`
 
-Check if scenario meets constraints
+Check if scenario meets constraints.
 
-`check_constraints(df: pd.DataFrame, constraints: List[Constraint]) -> Tuple[bool, List[str]]`
+An undefined metric/ratio never passes silently: it is reported as a
+violation with its reason. Pass ``metrics`` to reuse an evaluation
+already materialized for the same frame.
+
+`check_constraints(df: pd.DataFrame, constraints: List[Constraint], metrics: Optional[Dict[str, Dict]] = None) -> Tuple[bool, List[str]]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `df` | `pd.DataFrame` |  |  |
 | `constraints` | `List[Constraint]` |  |  |
+| `metrics` | `Optional[Dict[str, Dict]]` | `None` |  |
 
 Returns: `Tuple[bool, List[str]]`
 
+### Method `ScenarioOptimizer.assess_constraints`
+
+Evaluate every constraint against an already materialized metric map.
+
+Returns one ``(ConstraintEvaluation, message)`` pair per constraint;
+``message`` is empty for satisfied constraints.
+
+`assess_constraints(metrics: Dict[str, Dict], constraints: List[Constraint]) -> List[Tuple[ConstraintEvaluation, str]]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `metrics` | `Dict[str, Dict]` |  |  |
+| `constraints` | `List[Constraint]` |  |  |
+
+Returns: `List[Tuple[ConstraintEvaluation, str]]`
+
+### Method `ScenarioOptimizer.objective_scale`
+
+Positive normalization scale of an objective.
+
+Without an explicit scale, ``max(abs(baseline), 1)`` is used and the
+value is recorded in :attr:`default_scales` as a visible assumption.
+
+`objective_scale(objective: Objective) -> float`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `objective` | `Objective` |  |  |
+
+Returns: `float`
+
 ### Method `ScenarioOptimizer.objective_function`
 
-Calculate objective function value
+Calculate the normalized weighted objective value (higher is better).
 
-`objective_function(df: pd.DataFrame, objectives: List[Objective]) -> float`
+Each contribution is ``weight * direction * (value - baseline) / scale``
+(target objectives use ``-abs(value - target) / scale``); there is no
+implicit action-cost penalty. Pass ``metrics`` to reuse an evaluation.
+
+`objective_function(df: pd.DataFrame, objectives: List[Objective], metrics: Optional[Dict[str, Dict]] = None) -> float`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `df` | `pd.DataFrame` |  |  |
 | `objectives` | `List[Objective]` |  |  |
+| `metrics` | `Optional[Dict[str, Dict]]` | `None` |  |
 
 Returns: `float`
 
+### Method `ScenarioOptimizer.evaluate_candidate`
+
+Materialize a candidate once; objectives and constraints share it.
+
+`evaluate_candidate(df: pd.DataFrame, constraints: List[Constraint], objectives: List[Objective]) -> Tuple[Dict[str, Dict], List[Tuple[ConstraintEvaluation, str]], float]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `df` | `pd.DataFrame` |  |  |
+| `constraints` | `List[Constraint]` |  |  |
+| `objectives` | `List[Objective]` |  |  |
+
+Returns: `Tuple[Dict[str, Dict], List[Tuple[ConstraintEvaluation, str]], float]`
+
 ## Class `ScenarioResult`
 
-Result of an optimized scenario
+Internal result with current/projection frames, actions and a cached summary.
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -215,6 +417,10 @@ Result of an optimized scenario
 | `actions` | `List[Action]` |  |  |
 | `optimizer` | `ScenarioOptimizer` |  |  |
 | `calculator` | `MetricsCalculator` |  |  |
+| `projection_df` | `Optional[pd.DataFrame]` | `None` |  |
+| `summary_cache` | `Optional[ScenarioSummary]` | `None` |  |
+| `_metrics_cache` | `Optional[Dict[str, Dict]]` | `None` |  |
+| `decision_values` | `Dict[str, Any]` | `dict()` |  |
 
 Fields:
 
@@ -226,10 +432,19 @@ Fields:
 | `actions` | `List[Action]` |  |  |
 | `optimizer` | `ScenarioOptimizer` |  |  |
 | `calculator` | `MetricsCalculator` |  |  |
+| `projection_df` | `Optional[pd.DataFrame]` | `None` |  |
+| `summary_cache` | `Optional[ScenarioSummary]` | `None` |  |
+| `decision_values` | `Dict[str, Any]` | `field(default_factory=dict)` |  |
 
 ### Method `ScenarioResult.compare`
 
-Compare scenario with baseline
+Return the legacy comparison shape plus status from the cached evaluation.
+
+The metrics mapping is computed once (by the solver, from the same
+evaluation used for objectives and constraints) and cached on the
+result; repeated calls (table, verdict, visualization) never trigger
+another calculation. A result without a feasible candidate has no
+frame and therefore no metrics.
 
 `compare() -> Dict`
 
@@ -243,15 +458,31 @@ Generate visual summary of the scenario
 
 Returns: `str`
 
+## Alias `ScenarioSummary`
+
+Re-exported from [`parrot_tools.whatif_models.ScenarioSummary`](API-Reference-parrot_tools.whatif_models).
+
 ## Alias `ToolResult`
 
 Re-exported from `parrot_tools.abstract.ToolResult`.
+
+## Alias `TransformParameterDomain`
+
+Re-exported from [`parrot_tools.whatif_models.TransformParameterDomain`](API-Reference-parrot_tools.whatif_models).
+
+## Alias `TransformProvenance`
+
+Re-exported from [`parrot_tools.whatif_models.TransformProvenance`](API-Reference-parrot_tools.whatif_models).
 
 ## Attribute `WHATIF_SYSTEM_PROMPT`
 
 ## Class `WhatIfAction`
 
-Possible action to take
+Possible action to take.
+
+Preserve type/target/parameters; validate and normalize only supported
+operation contracts. Legacy ``type`` names map onto the canonical
+operations of :class:`parrot_tools.whatif_models.ScenarioAction`.
 
 Fields:
 
@@ -260,6 +491,27 @@ Fields:
 | `type` | `str` |  | Type: close_region, exclude_values, adjust_metric, set_value, scale_proportional |
 | `target` | `str` |  |  |
 | `parameters` | `Annotated[Dict, BeforeValidator(validate_dict_or_json)]` |  |  |
+
+### Method `WhatIfAction.percentage_parameters`
+
+Normalize an explicit multiplier into a fixed percentage without losing selectors.
+
+`percentage_parameters() -> Dict[str, Any]`
+
+Returns: `Dict[str, Any]`
+
+### Method `WhatIfAction.to_scenario_action`
+
+Return the canonical action or raise a coded validation error
+without applying any mutation.
+
+Unknown types, unknown parameter keys, malformed JSON and non-finite
+values are rejected here; a partially valid batch never becomes an
+empty or silently defaulted action.
+
+`to_scenario_action() -> ScenarioAction`
+
+Returns: `ScenarioAction`
 
 ## Class `WhatIfConstraint`
 
@@ -273,15 +525,18 @@ Fields:
 | `metric` | `str` |  |  |
 | `value` | `float` |  |  |
 | `reference_metric` | `Optional[str]` | `None` |  |
+| `scope` | `Literal['overall', 'per_period']` | `'overall'` |  |
 
 ## Class `WhatIfDSL`
 
-Domain Specific Language for What-If analysis with optimization
+Compose validated tabular changes while preserving the original dataframe.
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `df` | `pd.DataFrame` |  |  |
 | `name` | `str` | `'scenario'` |  |
+| `definition` | `Optional[ScenarioDefinition]` | `None` |  |
+| `transforms` | `Optional[Mapping[str, CuratedTransformRegistration]]` | `None` |  |
 
 Attributes:
 
@@ -291,6 +546,9 @@ Attributes:
 | `constraints` | `List[Constraint]` |  |
 | `possible_actions` | `List[Action]` |  |
 | `applied_actions` | `List[Action]` |  |
+| `entity_key` | `List[str]` |  |
+| `fixed_actions` | `List[ScenarioAction]` |  |
+| `decisions` | `List[DecisionVariable]` |  |
 
 ### Method `WhatIfDSL.register_derived_metric`
 
@@ -354,12 +612,13 @@ Returns: `WhatIfDSL`
 
 Constraint: metric cannot change more than X%
 
-`constrain_change(metric: str, max_pct: float) -> WhatIfDSL`
+`constrain_change(metric: str, max_pct: float, *, scope: Literal['overall', 'per_period'] = 'overall') -> WhatIfDSL`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `metric` | `str` |  |  |
 | `max_pct` | `float` |  |  |
+| `scope` | `Literal['overall', 'per_period']` | `'overall'` |  |
 
 Returns: `WhatIfDSL`
 
@@ -367,12 +626,13 @@ Returns: `WhatIfDSL`
 
 Constraint: metric must stay above X
 
-`constrain_min(metric: str, min_value: float) -> WhatIfDSL`
+`constrain_min(metric: str, min_value: float, *, scope: Literal['overall', 'per_period'] = 'overall') -> WhatIfDSL`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `metric` | `str` |  |  |
 | `min_value` | `float` |  |  |
+| `scope` | `Literal['overall', 'per_period']` | `'overall'` |  |
 
 Returns: `WhatIfDSL`
 
@@ -380,12 +640,13 @@ Returns: `WhatIfDSL`
 
 Constraint: metric must stay below X
 
-`constrain_max(metric: str, max_value: float) -> WhatIfDSL`
+`constrain_max(metric: str, max_value: float, *, scope: Literal['overall', 'per_period'] = 'overall') -> WhatIfDSL`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `metric` | `str` |  |  |
 | `max_value` | `float` |  |  |
+| `scope` | `Literal['overall', 'per_period']` | `'overall'` |  |
 
 Returns: `WhatIfDSL`
 
@@ -393,13 +654,14 @@ Returns: `WhatIfDSL`
 
 Constraint: ratio between two metrics
 
-`constrain_ratio(metric: str, reference: str, max_ratio: float) -> WhatIfDSL`
+`constrain_ratio(metric: str, reference: str, max_ratio: float, *, scope: Literal['overall', 'per_period'] = 'overall') -> WhatIfDSL`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `metric` | `str` |  |  |
 | `reference` | `str` |  |  |
 | `max_ratio` | `float` |  |  |
+| `scope` | `Literal['overall', 'per_period']` | `'overall'` |  |
 
 Returns: `WhatIfDSL`
 
@@ -481,18 +743,52 @@ This creates actions that filter by entity_column and scale target_columns.
 
 Returns: `WhatIfDSL`
 
-### Method `WhatIfDSL.solve`
+### Method `WhatIfDSL.add_action`
 
-Find best combination of actions that meets constraints.
+Append a fixed logical action; reject unknown keys, missing matches and conflicting effects.
 
-`solve(max_actions: int = 5, algorithm: str = 'greedy') -> ScenarioResult`
+The whole batch is prevalidated before any mutation: an invalid
+action raises a coded error and the DSL keeps its previous state.
+
+`add_action(action: ScenarioAction) -> WhatIfDSL`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `max_actions` | `int` | `5` | Maximum number of actions to take |
-| `algorithm` | `str` | `'greedy'` | 'greedy' or 'genetic' |
+| `action` | `ScenarioAction` |  |  |
 
-Returns: `ScenarioResult`
+Returns: `WhatIfDSL`
+
+### Method `WhatIfDSL.add_decision`
+
+Register one bounded choice and its dependent effects; require valid domain and finite coefficients.
+
+`add_decision(decision: DecisionVariable) -> WhatIfDSL`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `decision` | `DecisionVariable` |  |  |
+
+Returns: `WhatIfDSL`
+
+### Method `WhatIfDSL.solve`
+
+Apply fixed actions or optimize bounded choices; report truthful status.
+
+`solve(max_actions: int = 5, algorithm: str = 'greedy', *, mode: str = 'auto', limits: Optional[ExecutionLimits] = None) -> ScenarioResult`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `max_actions` | `int` | `5` | Maximum number of legacy actions / greedy rounds. |
+| `algorithm` | `str` | `'greedy'` | ``greedy`` (heuristic), ``exhaustive`` (complete search) or ``genetic`` (deprecated alias of ``exhaustive``). |
+| `mode` | `str` | `'auto'` | ``simulate`` applies every fixed action and checks the final state; ``optimize`` searches bounded decisions; ``auto`` picks ``optimize`` only when objectives or decisions exist (constraints alone never activate optimization). |
+| `limits` | `Optional[ExecutionLimits]` | `None` | Host execution limits; defaults to :class:`ExecutionLimits`. |
+
+Returns: `ScenarioResult` — class:`ScenarioResult` whose summary separates ``execution_status``, ``feasible``, ``search_complete`` and ``optimal``. A temporal definition also produces a separate ``projection_df`` while preserving the current ``result_df``. Without a feasible candidate ``result_df`` is ``None``.
+
+Raises:
+
+- `ValueError` — coded errors (``AMBIGUOUS_ACTION``, ``SEARCH_SPACE_LIMIT``,
+``RESOURCE_LIMIT``, ``INVALID_DOMAIN`` ...).
 
 ## Class `WhatIfInput`
 
@@ -536,7 +832,7 @@ Attributes:
 | Attribute | Type | Description |
 | --- | --- | --- |
 | `args_schema` | `Type[BaseModel]` |  |
-| `scenarios_cache` | `Dict[str, ScenarioResult]` |  |
+| `scenarios_cache` | `Dict[str, ScenarioResult]` | Solved scenarios the toolkit still retains for the current scope.  The tool object is shared across sessions, so it keeps no results itself: this is a fresh view over the toolkit state and therefore follows its scope isolation, quotas, TTL and cleanup. |
 
 ### Method `WhatIfTool.set_parent_agent`
 
@@ -565,6 +861,12 @@ Integrate WhatIfTool into an existing PandasAgent.
 | `agent` |  |  | Instance of PandasAgent |
 
 Returns: `WhatIfTool` — The WhatIfTool instance (for reference)
+
+## Attribute `logger`
+
+## Alias `project_scenario`
+
+Re-exported from [`parrot_tools.whatif_temporal.project_scenario`](API-Reference-parrot_tools.whatif_temporal).
 
 ## Function `validate_dict_or_json`
 

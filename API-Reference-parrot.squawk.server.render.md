@@ -1,6 +1,6 @@
 # parrot.squawk.server.render
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-squawk/src/parrot/squawk/server/render.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-squawk/src/parrot/squawk/server/render.py)
 
 The only human-readable view of Squawk traffic (D2): ledger entries and stored bus envelopes.
 

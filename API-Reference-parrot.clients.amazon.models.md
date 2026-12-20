@@ -1,6 +1,6 @@
 # parrot.clients.amazon.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/models.py)
 
 Bedrock model-ID translator for AI-Parrot.
 

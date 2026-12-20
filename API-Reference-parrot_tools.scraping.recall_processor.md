@@ -1,6 +1,6 @@
 # parrot_tools.scraping.recall_processor
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/scraping/recall_processor.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/scraping/recall_processor.py)
 
 RecallProcessor — Post-extraction LLM recall for rag_text generation and gap-filling.
 

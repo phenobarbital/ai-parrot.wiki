@@ -1,13 +1,14 @@
 # parrot.knowledge.graphindex.extractors
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/graphindex/extractors/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/graphindex/extractors/__init__.py)
 
 GraphIndex extractors sub-package.
 
-Five extractors feed UniversalNode/UniversalEdge instances into the
+Six extractors feed UniversalNode/UniversalEdge instances into the
 pipeline:
 
 - ``code.CodeExtractor``         — tree-sitter Python parsing
+- ``email_message.EmailExtractor`` — stdlib MIME email mapping (imported lazily below)
 - ``odoo_code.OdooCodeExtractor`` — Odoo-aware extension of CodeExtractor (FEAT-240)
 - ``loader.LoaderExtractor``     — ai-parrot-loaders + PageIndex integration
 - ``skill.SkillExtractor``       — SKILL.md frontmatter parsing

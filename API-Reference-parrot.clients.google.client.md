@@ -1,6 +1,6 @@
 # parrot.clients.google.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-google/src/parrot/clients/google/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-client-google/src/parrot/clients/google/client.py)
 
 ## Alias `AIMessage`
 
@@ -31,6 +31,10 @@ Re-exported from [`parrot.models.CompletionUsage`](API-Reference-parrot.models).
 ## Alias `CredentialRequired`
 
 Re-exported from [`parrot.auth.credentials.CredentialRequired`](API-Reference-parrot.auth.credentials).
+
+## Alias `DEPRECATED_MODEL_WARNINGS`
+
+Re-exported from [`parrot.clients.google.models.DEPRECATED_MODEL_WARNINGS`](API-Reference-parrot.clients.google.models).
 
 ## Alias `GenerationBudget`
 
@@ -66,6 +70,7 @@ Override the whitelist per-instance via ``GoogleGenAIClient(combined_call_prefix
 | `prompt_schema_prefixes` | `Optional[tuple[str, ...]]` | `None` |  |
 | `generation_budget` | `Optional[GenerationBudget]` | `None` |  |
 | `thinking_level` | `Optional[Union[str, Any]]` | `None` |  |
+| `thinking_budget` | `Optional[int]` | `None` |  |
 | `**kwargs` |  | `{}` |  |
 
 Attributes:
@@ -79,6 +84,7 @@ Attributes:
 | `supports_enforced_request_tools` | `bool` |  |
 | `vertexai` | `bool` |  |
 | `thinking_level` | `Optional[Union[str, Any]]` |  |
+| `thinking_budget` | `Optional[int]` |  |
 | `enable_redaction` | `bool` |  |
 | `computer_use` | `bool` |  |
 | `MAX_TOOL_RESULT_CHARS` | `int` |  |
@@ -131,7 +137,7 @@ Returns: `dict`
 
 Ask Google while keeping request-only tools scoped to this call.
 
-`ask(prompt: str, model: Union[str, GoogleModel] = None, max_tokens: Optional[int] = None, temperature: Optional[float] = None, files: Optional[List[Union[str, Path]]] = None, system_prompt: Optional[str] = None, structured_output: Union[type, StructuredOutputConfig] = None, history: Optional[Sequence[HistoryMessage]] = None, tools: Optional[List[Dict[str, Any]]] = None, use_tools: Optional[bool] = None, use_thinking: Optional[bool] = None, thinking_level: Optional[Union[str, Any]] = None, deep_research: bool = False, file_search_store_names: Optional[List[str]] = None, lazy_loading: bool = False, max_iterations: int = 15, stop_tools: Optional[set] = None, **kwargs) -> AIMessage`
+`ask(prompt: str, model: Union[str, GoogleModel] = None, max_tokens: Optional[int] = None, temperature: Optional[float] = None, files: Optional[List[Union[str, Path]]] = None, system_prompt: Optional[str] = None, structured_output: Union[type, StructuredOutputConfig] = None, history: Optional[Sequence[HistoryMessage]] = None, tools: Optional[List[Dict[str, Any]]] = None, use_tools: Optional[bool] = None, use_thinking: Optional[bool] = None, thinking_level: Optional[Union[str, Any]] = None, thinking_budget: Optional[int] = None, deep_research: bool = False, file_search_store_names: Optional[List[str]] = None, lazy_loading: bool = False, max_iterations: int = 15, stop_tools: Optional[set] = None, **kwargs) -> AIMessage`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -147,6 +153,7 @@ Ask Google while keeping request-only tools scoped to this call.
 | `use_tools` | `Optional[bool]` | `None` |  |
 | `use_thinking` | `Optional[bool]` | `None` |  |
 | `thinking_level` | `Optional[Union[str, Any]]` | `None` |  |
+| `thinking_budget` | `Optional[int]` | `None` |  |
 | `deep_research` | `bool` | `False` |  |
 | `file_search_store_names` | `Optional[List[str]]` | `None` |  |
 | `lazy_loading` | `bool` | `False` |  |
@@ -160,7 +167,7 @@ Returns: `AIMessage`
 
 Stream Google output with request-only tools isolated to its producer task.
 
-`ask_stream(prompt: str, model: Union[str, GoogleModel] = None, max_tokens: Optional[int] = None, temperature: Optional[float] = None, files: Optional[List[Union[str, Path]]] = None, system_prompt: Optional[str] = None, structured_output: Union[type, StructuredOutputConfig] = None, history: Optional[Sequence[HistoryMessage]] = None, retry_config: Optional[StreamingRetryConfig] = None, on_max_tokens: Optional[str] = 'retry', tools: Optional[List[Dict[str, Any]]] = None, use_tools: Optional[bool] = None, use_thinking: Optional[bool] = None, thinking_level: Optional[Union[str, Any]] = None, deep_research: bool = False, agent_config: Optional[Dict[str, Any]] = None, lazy_loading: bool = False, max_iterations: int = 15, **kwargs) -> AsyncIterator[Union[str, AIMessage]]`
+`ask_stream(prompt: str, model: Union[str, GoogleModel] = None, max_tokens: Optional[int] = None, temperature: Optional[float] = None, files: Optional[List[Union[str, Path]]] = None, system_prompt: Optional[str] = None, structured_output: Union[type, StructuredOutputConfig] = None, history: Optional[Sequence[HistoryMessage]] = None, retry_config: Optional[StreamingRetryConfig] = None, on_max_tokens: Optional[str] = 'retry', tools: Optional[List[Dict[str, Any]]] = None, use_tools: Optional[bool] = None, use_thinking: Optional[bool] = None, thinking_level: Optional[Union[str, Any]] = None, thinking_budget: Optional[int] = None, deep_research: bool = False, agent_config: Optional[Dict[str, Any]] = None, lazy_loading: bool = False, max_iterations: int = 15, **kwargs) -> AsyncIterator[Union[str, AIMessage]]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -178,6 +185,7 @@ Stream Google output with request-only tools isolated to its producer task.
 | `use_tools` | `Optional[bool]` | `None` |  |
 | `use_thinking` | `Optional[bool]` | `None` |  |
 | `thinking_level` | `Optional[Union[str, Any]]` | `None` |  |
+| `thinking_budget` | `Optional[int]` | `None` |  |
 | `deep_research` | `bool` | `False` |  |
 | `agent_config` | `Optional[Dict[str, Any]]` | `None` |  |
 | `lazy_loading` | `bool` | `False` |  |
@@ -317,7 +325,7 @@ Returns: `AIMessage` — AIMessage containing the research results
 Ask a question to Google's Generative AI in a stateless manner,
 without conversation history and with optional internal tools.
 
-`question(prompt: str, model: Union[str, GoogleModel] = GoogleModel.GEMINI_3_8_FLASH, max_tokens: Optional[int] = None, temperature: Optional[float] = None, files: Optional[List[Union[str, Path]]] = None, user_id: Optional[str] = None, session_id: Optional[str] = None, system_prompt: Optional[str] = None, structured_output: Union[type, StructuredOutputConfig] = None, use_internal_tools: bool = False) -> AIMessage`
+`question(prompt: str, model: Union[str, GoogleModel] = GoogleModel.GEMINI_3_8_FLASH, max_tokens: Optional[int] = None, temperature: Optional[float] = None, files: Optional[List[Union[str, Path]]] = None, user_id: Optional[str] = None, session_id: Optional[str] = None, system_prompt: Optional[str] = None, structured_output: Union[type, StructuredOutputConfig] = None, use_internal_tools: bool = False, use_thinking: Optional[bool] = None, thinking_level: Optional[Union[str, Any]] = None, thinking_budget: Optional[int] = None) -> AIMessage`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -331,8 +339,16 @@ without conversation history and with optional internal tools.
 | `system_prompt` | `Optional[str]` | `None` | Optional system prompt to guide the model. |
 | `structured_output` | `Union[type, StructuredOutputConfig]` | `None` | Optional structured output configuration. |
 | `use_internal_tools` | `bool` | `False` | If True, Gemini's built-in tools (e.g., Google Search) will be made available to the model. Defaults to False. |
+| `use_thinking` | `Optional[bool]` | `None` | If True, request thoughts with a bounded budget. |
+| `thinking_level` | `Optional[Union[str, Any]]` | `None` | Per-call reasoning level. Excludes ``thinking_budget``. |
+| `thinking_budget` | `Optional[int]` | `None` | Per-call reasoning token budget (Gemini 2.5/3.x only). |
 
 Returns: `AIMessage`
+
+Raises:
+
+- `ValueError` — If ``thinking_level`` and ``thinking_budget`` are both given, or if the
+model does not support the requested value.
 
 ### Method `GoogleGenAIClient.resume`
 
@@ -352,7 +368,7 @@ Returns: `AIMessage` — The response from the LLM
 
 Invoke Google with a request-tool overlay scoped to this call.
 
-`invoke(prompt: str, *, output_type: Optional[type] = None, structured_output: Optional[StructuredOutputConfig] = None, model: Optional[str] = None, system_prompt: Optional[str] = None, max_tokens: Optional[int] = None, temperature: Optional[float] = None, use_tools: bool = False, tools: Optional[list] = None, thinking_level: Optional[Union[str, Any]] = None) -> InvokeResult`
+`invoke(prompt: str, *, output_type: Optional[type] = None, structured_output: Optional[StructuredOutputConfig] = None, model: Optional[str] = None, system_prompt: Optional[str] = None, max_tokens: Optional[int] = None, temperature: Optional[float] = None, use_tools: bool = False, tools: Optional[list] = None, thinking_level: Optional[Union[str, Any]] = None, thinking_budget: Optional[int] = None) -> InvokeResult`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -366,6 +382,7 @@ Invoke Google with a request-tool overlay scoped to this call.
 | `use_tools` | `bool` | `False` |  |
 | `tools` | `Optional[list]` | `None` |  |
 | `thinking_level` | `Optional[Union[str, Any]]` | `None` |  |
+| `thinking_budget` | `Optional[int]` | `None` |  |
 
 Returns: `InvokeResult`
 
@@ -427,6 +444,14 @@ Re-exported from [`parrot.models.ToolCall`](API-Reference-parrot.models).
 
 Re-exported from [`parrot.clients.base.ToolDefinition`](API-Reference-parrot.clients.base).
 
+## Alias `ToolGuardDecision`
+
+Re-exported from [`parrot.clients.tool_loop_guard.ToolGuardDecision`](API-Reference-parrot.clients.tool_loop_guard).
+
+## Alias `ToolLoopGuard`
+
+Re-exported from [`parrot.clients.tool_loop_guard.ToolLoopGuard`](API-Reference-parrot.clients.tool_loop_guard).
+
 ## Alias `ToolResult`
 
 Re-exported from [`parrot.tools.abstract.ToolResult`](API-Reference-parrot.tools.abstract).
@@ -439,6 +464,18 @@ Re-exported from [`parrot.models.google.VoiceRegistry`](API-Reference-parrot.mod
 
 Re-exported from [`parrot.observability.context.current_session_id`](API-Reference-parrot.observability.context).
 
+## Alias `current_turn_recorder`
+
+Re-exported from [`parrot.observability.turn.current_turn_recorder`](API-Reference-parrot.observability.turn).
+
 ## Alias `current_user_id`
 
 Re-exported from [`parrot.observability.context.current_user_id`](API-Reference-parrot.observability.context).
+
+## Alias `resolve_model_alias`
+
+Re-exported from [`parrot.clients.google.models.resolve_model_alias`](API-Reference-parrot.clients.google.models).
+
+## Alias `take_round_decision`
+
+Re-exported from [`parrot.clients.tool_loop_guard.take_round_decision`](API-Reference-parrot.clients.tool_loop_guard).

@@ -1,6 +1,6 @@
 # parrot.e2e.control
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/e2e/control.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/e2e/control.py)
 
 Private supervisor control and stdio RPC channel (FEAT-581, M3).
 

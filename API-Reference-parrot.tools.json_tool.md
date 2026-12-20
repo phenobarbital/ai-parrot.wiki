@@ -1,6 +1,8 @@
 # parrot.tools.json_tool
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/json_tool.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/json_tool.py)
+
+Serialize JSON data using a tool schema compatible with strict function calling.
 
 ## Alias `AbstractTool`
 
@@ -8,11 +10,13 @@ Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.too
 
 ## Class `ToJsonArgs`
 
+Advertise JSON text while accepting legacy Python containers at runtime.
+
 Fields:
 
 | Field | Type | Default | Description |
 | --- | --- | --- | --- |
-| `data` | `Union[str, Dict[str, Any], List[Any]]` |  | The data content to convert to JSON (string, dict, or list) |
+| `data` | `Annotated[Union[str, Dict[str, Any], List[Any]], WithJsonSchema({type: string})]` |  | Data to convert to JSON. Send objects and arrays as a JSON-encoded string; plain text is also accepted. |
 
 ## Class `ToJsonTool`
 

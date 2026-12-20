@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.merger
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/ontology/merger.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/merger.py)
 
 Multi-layer YAML ontology composition engine.
 
@@ -125,6 +125,10 @@ Re-exported from [`parrot.knowledge.ontology.parser.OntologyParser`](API-Referen
 ## Alias `OperationDef`
 
 Re-exported from [`parrot.knowledge.ontology.schema.OperationDef`](API-Reference-parrot.knowledge.ontology.schema).
+
+## Alias `PlaneDef`
+
+Re-exported from [`parrot.knowledge.ontology.schema.PlaneDef`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Alias `RelationDef`
 

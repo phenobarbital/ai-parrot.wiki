@@ -1,6 +1,6 @@
 # parrot.mcp.local_server
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/mcp/local_server.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/mcp/local_server.py)
 
 Core local MCP transports — stdio JSON-RPC server.
 

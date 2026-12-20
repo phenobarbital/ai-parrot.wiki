@@ -1,6 +1,6 @@
 # parrot.core.tools.handoff
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/core/tools/handoff.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/core/tools/handoff.py)
 
 Handoff Tool implementation for Parrot Core.
 

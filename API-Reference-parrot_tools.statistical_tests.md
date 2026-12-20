@@ -1,15 +1,15 @@
 # parrot_tools.statistical_tests
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/statistical_tests.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/statistical_tests.py)
 
 StatisticalTestsTool — t-test, ANOVA, chi-square, normality.
 
 Validates whether differences between groups or scenarios are
 statistically significant.
 
-## Alias `AbstractTool`
+## Alias `AnalysisDataTool`
 
-Re-exported from `parrot_tools.abstract.AbstractTool`.
+Re-exported from [`parrot_tools._analysis_data.AnalysisDataTool`](API-Reference-parrot_tools._analysis_data).
 
 ## Class `StatisticalTestInput`
 
@@ -23,9 +23,10 @@ Fields:
 | `test_type` | `str` |  | Test type: 'ttest', 'anova', 'chi_square', 'mann_whitney', 'kruskal_wallis', 'normality' |
 | `target_column` | `str` |  | Column to test |
 | `group_column` | `Optional[str]` | `None` | Categorical column defining groups (required for ttest, anova, etc.) |
-| `groups` | `Optional[List[str]]` | `None` | Specific group values to compare (default: all groups) |
-| `alpha` | `float` | `0.05` | Significance level |
-| `alternative` | `str` | `'two-sided'` | Alternative hypothesis: 'two-sided', 'less', 'greater' |
+| `groups` | `Optional[List[str \| float \| bool]]` | `None` | Specific group values to compare (default: all groups) |
+| `alpha` | `float` | `0.05` | Family-wise significance level |
+| `number_of_tests` | `int` | `1` | Total hypotheses in the analysis family (e.g. 18 questions), including other calls; Bonferroni correction is applied when greater than 1. Independent calls are not tracked. |
+| `alternative` | `Literal['two-sided', 'less', 'greater']` | `'two-sided'` | Alternative hypothesis: 'two-sided', 'less', 'greater' |
 
 ## Class `StatisticalTestsTool`
 
@@ -37,7 +38,7 @@ and plain-language interpretation.
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `**kwargs` |  | `{}` |  |
+| `**kwargs` | `Any` | `{}` |  |
 
 Attributes:
 

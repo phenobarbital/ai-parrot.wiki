@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.decisions.taxonomy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/taxonomy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/taxonomy.py)
 
 Curated subsystem taxonomy for the decision ``about`` axis (FEAT-784 Module 3).
 

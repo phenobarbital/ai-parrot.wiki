@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.pool
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/pool.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/pool.py)
 
 Execution pool runtime with private state, reservations and suspensions (FEAT-559 M2).
 
@@ -226,15 +226,43 @@ Mark the pool exhausted (no eligible seat can ever be selected); wakes waiters t
 
 `mark_exhausted() -> None`
 
+### Method `ExecutionPool.is_busy`
+
+Whether *seat*'s model is currently reserved by an admitted attempt.
+
+`is_busy(seat: RosterSeat) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `seat` | `RosterSeat` |  |  |
+
+Returns: `bool`
+
+### Method `ExecutionPool.is_dispatchable`
+
+Whether *seat* could be admitted now or once it is free (FEAT-1055).
+
+True when the seat has a model identity, its seat view exists and is available, not suspended and not
+probe-failed, and its key is in neither the initial nor the local exclusions. A busy seat is dispatchable:
+busy is transient, the other conditions last for the rest of the execution. Sync and lock-free (read-only).
+
+`is_dispatchable(seat: RosterSeat) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `seat` | `RosterSeat` |  |  |
+
+Returns: `bool`
+
 ### Method `ExecutionPool.select_free_seat`
 
 Pick a healthy, free, not-yet-tried seat of *kind* for a retry (FEAT-559 / FEAT-561).
 
 A candidate must be of *kind*, not in *tried_seats*, inside
 *eligible_labels* when given (complexity routing: "a failed strong-model
-attempt cannot retry through a weak seat"), have a model identity, and a
-seat view that is available, not suspended and not probe-failed, with its
-key not excluded (initial or local).
+attempt cannot retry through a weak seat"), and pass the health checks
+of `is_dispatchable` (model identity, available, not suspended, not
+probe-failed, key not excluded -- initial or local).
 
 A candidate that is merely *busy* is worth waiting for: with ``wait=True``
 this parks on the pool condition until a `release()` or `suspend()` and
@@ -331,6 +359,10 @@ Returns: `Optional[ModelKey]`
 ## Alias `eligible_seats`
 
 Re-exported from [`parrot.flows.dev_loop.sdd_coder.roster.eligible_seats`](API-Reference-parrot.flows.dev_loop.sdd_coder.roster).
+
+## Alias `is_cheap_seat`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.roster.is_cheap_seat`](API-Reference-parrot.flows.dev_loop.sdd_coder.roster).
 
 ## Alias `is_strong_seat`
 

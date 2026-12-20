@@ -1,6 +1,6 @@
 # parrot_tools.wiki.tools
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/wiki/tools.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/wiki/tools.py)
 
 Wiki AbstractTool wrappers (FEAT-403 Module 5).
 

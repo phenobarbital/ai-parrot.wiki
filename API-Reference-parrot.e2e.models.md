@@ -1,6 +1,6 @@
 # parrot.e2e.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/e2e/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/e2e/models.py)
 
 Strict persisted schemas for the deterministic E2E gate (FEAT-581, M2).
 
@@ -11,7 +11,8 @@ timestamps and finite/positive numeric constraints. IDs are validated as
 nonempty safe slugs; pytest node IDs are validated to reject wildcard or
 bare-directory selection (spec §2 "A node ID belongs to one scenario only;
 parameterized nodes must be enumerated, not selected by wildcard or
-directory.").
+directory."). A parameterized case is enumerated by its concrete pytest ID,
+which ends in one ``[param-id]`` suffix (``tests/test_x.py::test_y[azure]``).
 
 This module is intentionally dependency-light: only Pydantic and the
 standard library. No target/provider imports, no filesystem or network

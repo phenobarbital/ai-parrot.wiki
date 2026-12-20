@@ -1,6 +1,6 @@
 # parrot_tools.metadata
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/metadata.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/metadata.py)
 
 Metadata tool for describing DataFrame schemas to the LLM.
 

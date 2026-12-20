@@ -1,12 +1,16 @@
 # parrot.tools.pythonrepl
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/pythonrepl.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/pythonrepl.py)
 
 PythonREPLTool migrated to use AbstractTool framework.
 
 ## Alias `AbstractTool`
 
 Re-exported from [`parrot.tools.abstract.AbstractTool`](API-Reference-parrot.tools.abstract).
+
+## Alias `InProcessHandle`
+
+Re-exported from [`parrot.tools.repl_worker.inprocess.InProcessHandle`](API-Reference-parrot.tools.repl_worker.inprocess).
 
 ## Class `PythonREPLArgs`
 
@@ -43,8 +47,8 @@ in ``BLOCKED_IMPORTS``.
 | `sanitize_input_enabled` | `bool` | `True` | Whether to sanitize input |
 | `debug` | `bool` | `False` |  |
 | `policy` |  | `None` | ``PythonExecutionPolicy`` for the allowlist-first AST gate. Defaults to ``general_profile()``. |
-| `executor_max_workers` | `Optional[int]` | `None` | Size of the dedicated thread pool used to run (``None`` auto-sizes it to the ``WorkerPool`` capacity: ``_effective_ceiling(cfg) + cfg.prewarm_pool_size`` with ``cfg = worker_config or WorkerConfig()``; an explicit int is used as-is) generated code (FEAT-380 Module 1 / AC1). A runaway loop then only exhausts this REPL-scoped pool instead of the framework's shared default executor. Kept for the palliative that shipped in Module 1; no longer on the code-execution path itself (Module 5 moves that to the worker process) but preserved so any caller still relying on the attribute keeps working. |
-| `worker_config` |  | `None` | ``repl_worker.protocol.WorkerConfig`` — resource limits / lifecycle tuning for this instance's persistent worker process (FEAT-380 Module 5). Defaults to ``WorkerConfig()`` (lazily, on first use). |
+| `executor_max_workers` | `Optional[int]` | `None` | Size of the dedicated thread pool used to run (``None`` auto-sizes it to the ``WorkerPool`` capacity: ``_effective_ceiling(cfg) + cfg.prewarm_pool_size`` with ``cfg = worker_config or default_worker_config()``; an explicit int is used as-is) generated code (FEAT-380 Module 1 / AC1). A runaway loop then only exhausts this REPL-scoped pool instead of the framework's shared default executor. Kept for the palliative that shipped in Module 1; no longer on the code-execution path itself (Module 5 moves that to the worker process) but preserved so any caller still relying on the attribute keeps working. |
+| `worker_config` |  | `None` | ``repl_worker.protocol.WorkerConfig`` — resource limits / lifecycle tuning for this instance's persistent worker process (FEAT-380 Module 5). Defaults to :func:`default_worker_config` (the ``PYTHON_REPL_*`` settings). |
 | `execution_mode` | `Optional[str]` | `None` | ``"worker"`` (default — persistent sandboxed worker process) or ``"inprocess"`` (escape hatch: generated code runs inside the host process on ``_repl_executor``, the pre-FEAT-380 behaviour, with NO process isolation, rlimits or SIGKILL deadline). ``None`` reads the ``PYTHON_REPL_EXECUTION_MODE`` environment variable (fallback ``"worker"``). See ``repl_worker/inprocess.py``. |
 | `**kwargs` |  | `{}` | Additional arguments for AbstractTool |
 
@@ -55,7 +59,32 @@ Attributes:
 | `BLOCKED_IMPORTS` | `set` |  |
 | `BLOCKED_NAMES` | `set` |  |
 | `BLOCKED_ATTRIBUTES` | `set` |  |
+| `effective_output_dir` | `Path` | Where this instance's files are: the private worker directory once it exists, else ``output_dir``. |
 | `execution_mode` | `str` | ``"worker"`` or ``"inprocess"`` — resolved once at construction. |
+
+### Method `PythonREPLTool.aclose`
+
+Close an existing owned pool once or return a lease. Preserve borrowed executors and in-process behavior.
+
+Closing never acquires anything: a tool that never used REPL has no
+pool to shut down and no lease to return. Only the instance built by
+``__init__`` owns (and therefore closes) ``_repl_executor``; session
+clones borrow it and leave it running for their source and sibling
+clones.
+
+`aclose() -> None`
+
+### Method `PythonREPLTool.end_session`
+
+Retire the bound worker without allocation. In-process and unused tools return no_worker.
+
+A turn-owned clone keeps its worker so the host can still read results;
+it refuses new model execution and ``aclose()`` retires the worker at
+turn exit. Any other tool delegates to ``WorkerPool.retire_session()``.
+
+`end_session() -> Literal['retired', 'scheduled', 'no_worker']`
+
+Returns: `Literal['retired', 'scheduled', 'no_worker']` — ``"retired"``, ``"scheduled"`` or ``"no_worker"``.
 
 ### Method `PythonREPLTool.get_var`
 
@@ -188,6 +217,18 @@ Execute code with maximum safety against crashes.
 
 Returns: `str`
 
+## Alias `WorkerConfig`
+
+Re-exported from [`parrot.tools.repl_worker.protocol.WorkerConfig`](API-Reference-parrot.tools.repl_worker.protocol).
+
+## Alias `WorkerHandle`
+
+Re-exported from [`parrot.tools.repl_worker.handle.WorkerHandle`](API-Reference-parrot.tools.repl_worker.handle).
+
+## Alias `WorkerPool`
+
+Re-exported from [`parrot.tools.repl_worker.pool.WorkerPool`](API-Reference-parrot.tools.repl_worker.pool).
+
 ## Function `brace_escape`
 
 Escape curly braces in text for format strings.
@@ -199,6 +240,22 @@ Escape curly braces in text for format strings.
 | `text` | `str` |  |  |
 
 Returns: `str`
+
+## Function `default_worker_config`
+
+Build the ``WorkerConfig`` of a tool that was not given one, from the deployment settings.
+
+Reads ``PYTHON_REPL_MAX_WORKERS``, ``PYTHON_REPL_PREWARM_WORKERS`` and
+``PYTHON_REPL_IDLE_TTL_SECONDS`` (see ``parrot.conf``), so a deployment can
+size the pools of the tools agents such as ``PandasAgent`` build internally.
+
+`default_worker_config() -> WorkerConfig`
+
+Returns: `WorkerConfig` — The worker configuration; every other limit keeps its default.
+
+Raises:
+
+- `ValueError` — A worker count is negative or the idle TTL is not positive.
 
 ## Alias `lazy_import`
 

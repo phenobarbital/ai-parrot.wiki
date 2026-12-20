@@ -1,6 +1,6 @@
 # parrot.bots.suggestions.engine
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/suggestions/engine.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/bots/suggestions/engine.py)
 
 Suggestion engine: lane gating, guards, dedupe and caps (FEAT-752).
 

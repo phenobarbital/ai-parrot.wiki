@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.procs
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/procs.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/procs.py)
 
 Bounded subprocess execution for the dev-loop kernels.
 
@@ -13,9 +13,10 @@ processed requests one at a time, every later call — read-only ones
 included — died at the MCP host's 30-minute idle timeout.
 
 `run_bounded` is the one place that spawns those children now: own process
-group, ``stdin=DEVNULL``, a wall-clock deadline that kills the whole owned
-tree, and a conventional ``124`` return code on expiry so callers keep their
-existing ``rc != 0`` error paths.
+group, ``stdin=DEVNULL`` (or an explicit private pipe when a payload is
+given), a wall-clock deadline that kills the whole owned tree, and a
+conventional ``124`` return code on expiry so callers keep their existing
+``rc != 0`` error paths.
 
 ## Attribute `DEFAULT_SUBPROCESS_TIMEOUT_S`
 
@@ -46,14 +47,19 @@ Returns: `Dict[str, str]` — A copy of *base* with every interactive git surfac
 Run *argv* with a wall-clock deadline and return ``(rc, stdout, stderr)``.
 
 On POSIX the child gets its own session (so it can neither reach a
-controlling terminal nor survive the deadline through a grandchild); on
-every platform its stdin is ``DEVNULL``. When *timeout_s*
+controlling terminal nor survive the deadline through a grandchild). When
+*input_text* is ``None`` the child's stdin is ``DEVNULL``; otherwise it is
+a private pipe fed the payload encoded once as UTF-8 (an explicit empty
+string still selects the pipe, so the child sees an immediate EOF on a
+pipe rather than ``/dev/null``). The payload is written inside the same
+``wait_for`` boundary as the rest of the communication, so a blocked
+stdin writer cannot outlive the deadline. When *timeout_s*
 elapses the whole process group is terminated and ``(124, "", <reason>)``
 is returned; when the executable cannot be spawned ``(127, "", <reason>)``
 is returned. Cancellation of the awaiting task also kills the child before
 propagating.
 
-`run_bounded(argv: Sequence[str], *, cwd: Optional[str] = None, timeout_s: float = DEFAULT_SUBPROCESS_TIMEOUT_S, env: Optional[Mapping[str, str]] = None) -> Tuple[int, str, str]`
+`run_bounded(argv: Sequence[str], *, cwd: Optional[str] = None, timeout_s: float = DEFAULT_SUBPROCESS_TIMEOUT_S, env: Optional[Mapping[str, str]] = None, input_text: Optional[str] = None) -> Tuple[int, str, str]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -61,5 +67,6 @@ propagating.
 | `cwd` | `Optional[str]` | `None` | Working directory for the child. |
 | `timeout_s` | `float` | `DEFAULT_SUBPROCESS_TIMEOUT_S` | Wall-clock cap in seconds. |
 | `env` | `Optional[Mapping[str, str]]` | `None` | Environment for the child; inherits the server's when ``None``. |
+| `input_text` | `Optional[str]` | `None` | Optional stdin payload, encoded as UTF-8 and sent through a private pipe; ``None`` keeps ``DEVNULL``. |
 
 Returns: `Tuple[int, str, str]` — ``(returncode, stdout, stderr)`` with both streams decoded as UTF-8 (undecodable bytes replaced).

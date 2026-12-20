@@ -1,8 +1,12 @@
 # parrot.human.manager
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/human/manager.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/human/manager.py)
 
 Central engine for human-in-the-loop interactions.
+
+## Alias `COMMENT_MAX_LENGTH`
+
+Re-exported from [`parrot.human.models.COMMENT_MAX_LENGTH`](API-Reference-parrot.human.models).
 
 ## Alias `ConsensusMode`
 
@@ -23,6 +27,10 @@ Re-exported from [`parrot.human.models.EscalationPolicy`](API-Reference-parrot.h
 ## Alias `HitlChainExhaustedEvent`
 
 Re-exported from [`parrot.human.events.HitlChainExhaustedEvent`](API-Reference-parrot.human.events).
+
+## Alias `HitlCommentRequired`
+
+Re-exported from [`parrot.human.models.HitlCommentRequired`](API-Reference-parrot.human.models).
 
 ## Alias `HitlEventJournal`
 
@@ -285,6 +293,26 @@ Record an authenticated submission and return its prompt verdict.
 
 Returns: `Optional[PromptState]` — None for ignored submissions; ESCALATED for accepted escalation signals; RECORDED for committed partial consensus; the terminal state for a winner.
 
+### Method `HumanInteractionManager.attach_comment`
+
+Attach a late comment to ``respondent``'s recorded decision (FEAT-996 G7).
+
+Evidence-only: never changes the decision, the persisted result or consensus.
+Returns False and writes nothing when the interaction or the decision receipt is missing,
+the normalized comment is empty, or the decision already carries a comment (in the receipt
+or a prior amendment).
+
+`attach_comment(interaction_id: str, respondent: str, response_id: str, comment: str) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `interaction_id` | `str` |  |  |
+| `respondent` | `str` |  |  |
+| `response_id` | `str` |  |  |
+| `comment` | `str` |  |  |
+
+Returns: `bool`
+
 ### Method `HumanInteractionManager.cancel_pending`
 
 Resolve a pending interaction with CANCELLED status.
@@ -357,6 +385,10 @@ Re-exported from [`parrot.human.models.PromptState`](API-Reference-parrot.human.
 
 Re-exported from [`parrot.human.escalation_intent.RejectIntentDetector`](API-Reference-parrot.human.escalation_intent).
 
+## Alias `ResponseComment`
+
+Re-exported from [`parrot.human.events.ResponseComment`](API-Reference-parrot.human.events).
+
 ## Alias `Severity`
 
 Re-exported from [`parrot.human.models.Severity`](API-Reference-parrot.human.models).
@@ -372,6 +404,10 @@ Re-exported from [`parrot.human.events.TierCallback`](API-Reference-parrot.human
 ## Alias `TimeoutAction`
 
 Re-exported from [`parrot.human.models.TimeoutAction`](API-Reference-parrot.human.models).
+
+## Alias `comment_requirement`
+
+Re-exported from [`parrot.human.models.comment_requirement`](API-Reference-parrot.human.models).
 
 ## Alias `current_hitl_message`
 

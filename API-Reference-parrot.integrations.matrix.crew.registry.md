@@ -1,6 +1,6 @@
 # parrot.integrations.matrix.crew.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/registry.py)
 
 Thread-safe in-memory agent registry for Matrix multi-agent crew.
 

@@ -1,6 +1,6 @@
 # parrot.handlers.studio.storage.vault_targets
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/studio/storage/vault_targets.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/storage/vault_targets.py)
 
 ``navigator_session.vault_targets`` for the phase-2 Postgres secret tables (spec §2.10, M12).
 

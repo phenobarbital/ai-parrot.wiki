@@ -1,6 +1,6 @@
 # parrot.clients.anthropic.claude_agent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-anthropic/src/parrot/clients/anthropic/claude_agent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-client-anthropic/src/parrot/clients/anthropic/claude_agent.py)
 
 ClaudeAgentClient — dispatch tasks to Claude Code agents via the agent SDK.
 

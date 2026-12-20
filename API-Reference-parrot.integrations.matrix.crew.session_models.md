@@ -1,6 +1,6 @@
 # parrot.integrations.matrix.crew.session_models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/session_models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/session_models.py)
 
 Session state data models for collaborative multi-agent investigation sessions.
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.languages.astgrep
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/languages/astgrep.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/languages/astgrep.py)
 
 Optional ast-grep structural extraction seam for the wiki scanners.
 

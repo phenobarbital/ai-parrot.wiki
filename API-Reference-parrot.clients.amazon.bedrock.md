@@ -1,6 +1,6 @@
 # parrot.clients.amazon.bedrock
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/bedrock.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/bedrock.py)
 
 Native AWS Bedrock Converse API client for AI-Parrot (FEAT-302, FEAT-315).
 
@@ -103,6 +103,7 @@ delegation object, no reimplementation (spec ``novaclient-amazon-aws``
 | `aws_secret_key` | `Optional[str]` | `None` | AWS secret access key. Same resolution order. |
 | `aws_session_token` | `Optional[str]` | `None` | Optional STS session token. Same resolution order. |
 | `aws_bearer_token` | `Optional[str]` | `None` | Bedrock API key (bearer token, ``"ABSK..."`` prefix) — an alternative to the access/secret keypair. Resolution: kwarg → the ``aws_id`` profile's ``aws_bearer_token`` → ``AWS_NOVA_API_KEY`` (conf). Only consulted when no static access key resolves above (a caller providing both is assumed to want the access/secret keypair). When resolved, :meth:`get_client` exports it as ``AWS_BEARER_TOKEN_BEDROCK`` for botocore's own bearer-auth support (``botocore>=1.36``) to pick up — leave every resolution step ``None`` to instead rely on ``AWS_BEARER_TOKEN_BEDROCK`` already set in the process environment (the SDK's own default). |
+| `max_iterations` | `Optional[int]` | `None` | Per-instance override of the class-level tool-round limit (FEAT-1015 §2). ``None`` keeps the class default (15); any other value must be an ``int >= 1`` — anything else raises ``ValueError`` at construction, before any request. |
 | `**kwargs` |  | `{}` | Forwarded to :class:`~parrot.clients.base.AbstractClient`. |
 
 Attributes:
@@ -110,6 +111,7 @@ Attributes:
 | Attribute | Type | Description |
 | --- | --- | --- |
 | `supports_enforced_request_tools` | `bool` |  |
+| `max_iterations` | `int` |  |
 
 ### Method `BedrockConverseBase.get_client`
 
@@ -155,7 +157,7 @@ Returns: `str` — The guardrail-processed text, or the original *text* unchange
 
 Ask Bedrock a question via the Converse API, with tool-use loop.
 
-`ask(prompt: str, model: Optional[str] = None, max_tokens: Optional[int] = None, temperature: Optional[float] = None, files: Optional[List[Union[str, Path]]] = None, system_prompt: Optional[str] = None, history: Optional[Sequence[HistoryMessage]] = None, structured_output: Union[type, StructuredOutputConfig, None] = None, tools: Optional[List[Dict[str, Any]]] = None, use_tools: Optional[bool] = None, deep_research: bool = False, background: bool = False, lazy_loading: bool = False, thinking_budget: Optional[int] = None, output_schema: Optional[Dict[str, Any]] = None, prompt_cache: bool = False, guardrail_id: Optional[str] = None, guardrail_version: Optional[str] = None) -> AIMessage`
+`ask(prompt: str, model: Optional[str] = None, max_tokens: Optional[int] = None, temperature: Optional[float] = None, files: Optional[List[Union[str, Path]]] = None, system_prompt: Optional[str] = None, history: Optional[Sequence[HistoryMessage]] = None, structured_output: Union[type, StructuredOutputConfig, None] = None, tools: Optional[List[Dict[str, Any]]] = None, use_tools: Optional[bool] = None, deep_research: bool = False, background: bool = False, lazy_loading: bool = False, thinking_budget: Optional[int] = None, output_schema: Optional[Dict[str, Any]] = None, prompt_cache: bool = False, guardrail_id: Optional[str] = None, guardrail_version: Optional[str] = None, max_iterations: Optional[int] = None) -> AIMessage`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -174,9 +176,10 @@ Ask Bedrock a question via the Converse API, with tool-use loop.
 | `lazy_loading` | `bool` | `False` | Not yet supported for Bedrock — falls back to eager tool preparation. |
 | `thinking_budget` | `Optional[int]` | `None` | When set, enables extended thinking via ``additionalModelRequestFields.thinking`` (Module 5). Only supported by specific models (Claude Sonnet 4 family, etc.); the resulting ``reasoningContent`` blocks (text + opaque ``signature``) are preserved verbatim across tool-use rounds and are available on the returned ``AIMessage`` via ``raw_response`` (no dedicated field — see spec §6). FEAT-482 Module 3: on 2026-generation Anthropic models that reject ``budget_tokens`` (Opus 5, Fable 5, Opus 4.8/4.7, Sonnet 5, Mythos 5 — see :func:`_requires_adaptive_thinking`), the value is used only as an on/off switch and the request instead carries ``{"type": "adaptive"}``. Amazon Nova and older Anthropic models keep the ``budget_tokens`` shape byte-identically. |
 | `output_schema` | `Optional[Dict[str, Any]]` | `None` | Optional raw JSON Schema dict. When provided, a schema-in-system-prompt instruction is injected (Module 5) and the final response text is parsed as JSON into ``AIMessage.structured_output`` (``is_structured=True``). Distinct from ``structured_output`` (which targets a Pydantic/dataclass type via :class:`~parrot.models.outputs.StructuredOutputConfig`) — use this when you only have a raw JSON Schema, not a type. |
-| `prompt_cache` | `bool` | `False` | When ``True``, marks the system prompt as a cache point (Module 5) via ``system=[{"text": ...}, {"cachePoint": {"type": "default"}}]`` and ``additionalModelRequestFields.promptCaching``. Cache hit/miss metrics arrive via ``cacheReadInputTokens`` / ``cacheWriteInputTokens`` in ``CompletionUsage.extra_usage`` (already surfaced by ``CompletionUsage.from_bedrock()``, TASK-1742). For multi-round tool-use calls, these two counters are the **sum across all rounds** (FEAT-404, U1) — not the last round's values — because ``CompletionUsage.__add__`` shallow-merges ``extra_usage`` right-hand-wins and would otherwise silently drop earlier rounds' cache accounting. |
+| `prompt_cache` | `bool` | `False` | When ``True``, marks a plain-string system prompt as a cache point (Module 5) via ``system=[{"text": ...}, {"cachePoint": {"type": "default"}}]``. A segmented system prompt (``List[CacheableSegment]``, sent by a bot with ``prompt_caching`` on) is cached by its own flags, whatever this argument says — see :meth:`_apply_cache_hints`, which also lists when the checkpoint is left out. Cache hit/miss metrics arrive via ``cacheReadInputTokens`` / ``cacheWriteInputTokens`` in ``CompletionUsage.extra_usage`` (already surfaced by ``CompletionUsage.from_bedrock()``, TASK-1742). For multi-round tool-use calls, these two counters are the **sum across all rounds** (FEAT-404, U1) — not the last round's values — because ``CompletionUsage.__add__`` shallow-merges ``extra_usage`` right-hand-wins and would otherwise silently drop earlier rounds' cache accounting. |
 | `guardrail_id` | `Optional[str]` | `None` | Per-call guardrail identifier override. Falls back to the identifier passed to ``__init__``. |
 | `guardrail_version` | `Optional[str]` | `None` | Per-call guardrail version override. Falls back to the version passed to ``__init__``. |
+| `max_iterations` | `Optional[int]` | `None` | Per-call tool-round limit (FEAT-1015 §2). ``None`` uses the client default (15). After that many executed tool rounds, a response still requesting tools is discarded and one tools-disabled synthesis turn produces the answer, marked via ``metadata["max_iterations_reached"]``. |
 
 Returns: `AIMessage`
 
@@ -197,7 +200,7 @@ tool result injected into the conversation. This mirrors the
 ``while True`` tool loop in :meth:`ask` and the existing streaming
 tool support in the Google client.
 
-`ask_stream(prompt: str, model: Optional[str] = None, max_tokens: Optional[int] = None, temperature: Optional[float] = None, files: Optional[List[Union[str, Path]]] = None, system_prompt: Optional[str] = None, history: Optional[Sequence[HistoryMessage]] = None, tools: Optional[List[Dict[str, Any]]] = None, use_tools: bool = True, deep_research: bool = False, agent_config: Optional[Dict[str, Any]] = None, lazy_loading: bool = False, thinking_budget: Optional[int] = None, guardrail_id: Optional[str] = None, guardrail_version: Optional[str] = None, **kwargs) -> AsyncIterator[Union[str, AIMessage]]`
+`ask_stream(prompt: str, model: Optional[str] = None, max_tokens: Optional[int] = None, temperature: Optional[float] = None, files: Optional[List[Union[str, Path]]] = None, system_prompt: Optional[str] = None, history: Optional[Sequence[HistoryMessage]] = None, tools: Optional[List[Dict[str, Any]]] = None, use_tools: bool = True, deep_research: bool = False, agent_config: Optional[Dict[str, Any]] = None, lazy_loading: bool = False, thinking_budget: Optional[int] = None, guardrail_id: Optional[str] = None, guardrail_version: Optional[str] = None, prompt_cache: bool = False, **kwargs) -> AsyncIterator[Union[str, AIMessage]]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -216,6 +219,7 @@ tool support in the Google client.
 | `thinking_budget` | `Optional[int]` | `None` | See :meth:`ask` — enables extended thinking via ``additionalModelRequestFields.thinking`` (Module 5), including the FEAT-482 Module 3 adaptive-shape selection for 2026-generation Anthropic models. |
 | `guardrail_id` | `Optional[str]` | `None` | Per-call guardrail identifier override. Falls back to the identifier passed to ``__init__``. |
 | `guardrail_version` | `Optional[str]` | `None` | Per-call guardrail version override. Falls back to the version passed to ``__init__``. |
+| `prompt_cache` | `bool` | `False` | See :meth:`ask` — caches a plain-string system prompt; a segmented one is cached by its own flags. |
 | `**kwargs` |  | `{}` |  |
 
 Returns: `AsyncIterator[Union[str, AIMessage]]`
@@ -315,9 +319,23 @@ Re-exported from [`parrot.exceptions.InvokeError`](API-Reference-parrot.exceptio
 
 Re-exported from [`parrot.models.responses.InvokeResult`](API-Reference-parrot.models.responses).
 
+## Attribute `MAX_CACHE_POINTS`
+
 ## Attribute `NO_SAMPLING_MODEL_FAMILIES`
 
 Type: `tuple[str, ...]`
+
+## Attribute `PROMPT_CACHE_MODEL_FAMILIES`
+
+Type: `tuple[str, ...]`
+
+## Alias `PromptCacheAppliedEvent`
+
+Re-exported from [`parrot.core.events.lifecycle.events.PromptCacheAppliedEvent`](API-Reference-parrot.core.events.lifecycle.events).
+
+## Alias `PromptCacheSkippedEvent`
+
+Re-exported from [`parrot.core.events.lifecycle.events.PromptCacheSkippedEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Alias `RETIRED_MODELS`
 
@@ -338,6 +356,10 @@ Re-exported from [`parrot.models.basic.ToolCall`](API-Reference-parrot.models.ba
 ## Alias `ToolFormat`
 
 Re-exported from [`parrot.tools.manager.ToolFormat`](API-Reference-parrot.tools.manager).
+
+## Alias `TraceContext`
+
+Re-exported from [`parrot.core.events.lifecycle.TraceContext`](API-Reference-parrot.core.events.lifecycle).
 
 ## Alias `current_budget_scope`
 
@@ -366,6 +388,18 @@ Returns: `bool` — ``True`` when ``temperature``/``topP``/``topK`` must be omit
 ## Alias `request_scoped_tools`
 
 Re-exported from [`parrot.clients.base.request_scoped_tools`](API-Reference-parrot.clients.base).
+
+## Function `supports_prompt_cache`
+
+Return True when *model_id* accepts ``cachePoint`` blocks.
+
+`supports_prompt_cache(model_id: str) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `model_id` | `str` |  | A Bedrock model ID, already translated (it may carry a region prefix, a version suffix, or be a full ARN). |
+
+Returns: `bool` — ``True`` when a ``cachePoint`` block may be sent to this model.
 
 ## Alias `translate_bedrock_model`
 

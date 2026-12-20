@@ -1,6 +1,6 @@
 # parrot.clients.hf.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-hf/src/parrot/clients/hf/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-client-hf/src/parrot/clients/hf/models.py)
 
 HuggingFace transformers model catalogue (FEAT-523 folder convention,
 TASK-2845).

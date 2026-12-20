@@ -1,6 +1,6 @@
 # parrot.e2e.cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/e2e/cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/e2e/cli.py)
 
 Deterministic E2E gate CLI: run/verify/up/status/logs/down (FEAT-581, M3).
 

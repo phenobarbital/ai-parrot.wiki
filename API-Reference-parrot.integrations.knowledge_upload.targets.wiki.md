@@ -1,6 +1,6 @@
 # parrot.integrations.knowledge_upload.targets.wiki
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/knowledge_upload/targets/wiki.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/knowledge_upload/targets/wiki.py)
 
 LLM-wiki ingest target (``/ingest_wiki``) — FEAT-402 triage, admit-only.
 

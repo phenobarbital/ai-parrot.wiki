@@ -1,6 +1,6 @@
 # parrot_tools.legal.librarian.as_of
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/legal/librarian/as_of.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/legal/librarian/as_of.py)
 
 Regex-first ``as_of`` extraction (FEAT-449 §3 M5, R9).
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.schema_overlay.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/ontology/schema_overlay/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/schema_overlay/models.py)
 
 Pydantic v2 row models for the Schema Overlay tables.
 

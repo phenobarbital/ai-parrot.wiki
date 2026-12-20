@@ -1,6 +1,6 @@
 # parrot.integrations.msteams.hitl_cards
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/hitl_cards.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/hitl_cards.py)
 
 Adaptive Card renderer for the Teams HITL channel.
 
@@ -41,9 +41,21 @@ OQ-5 resolution -- ``form_schema`` -> ``Input.*`` mapping:
   - unknown / unrecognised -> ``Input.Text`` (fallback)
   Field ``required`` and ``placeholder`` keys are forwarded if present.
 
+## Alias `ACAction`
+
+Re-exported from [`parrot.outputs.cards.actions.ACAction`](API-Reference-parrot.outputs.cards.actions).
+
+## Alias `ActionShowCard`
+
+Re-exported from [`parrot.outputs.cards.ActionShowCard`](API-Reference-parrot.outputs.cards).
+
 ## Alias `ActionSubmit`
 
 Re-exported from [`parrot.outputs.cards.ActionSubmit`](API-Reference-parrot.outputs.cards).
+
+## Alias `COMMENT_MAX_LENGTH`
+
+Re-exported from [`parrot.human.models.COMMENT_MAX_LENGTH`](API-Reference-parrot.human.models).
 
 ## Alias `CardFormSection`
 
@@ -71,6 +83,8 @@ English defaults for resolved states, metadata, replies, and live-card labels.
 
 ``decided_by``, ``decided_at``, and ``disabled`` retain their named format
 placeholders for the renderer to interpolate at the point of use.
+``comment_required_for`` keeps ``{options}`` and ``resolved_comment`` keeps
+``{comment}``; both are interpolated with ``str.replace`` at the point of use.
 
 Type: `Dict[str, str]`
 
@@ -161,7 +175,7 @@ for actual decision states (APPROVED, REJECTED, COMPLETED); Expired,
 Cancelled, Escalated and Recorded cards omit both lines even when a
 caller supplies them.
 
-`render_resolved(interaction_id: str, state: PromptState, *, question: Optional[str] = None, respondent: Optional[str] = None, decided_at: Optional[datetime] = None) -> Dict[str, Any]`
+`render_resolved(interaction_id: str, state: PromptState, *, question: Optional[str] = None, respondent: Optional[str] = None, decided_at: Optional[datetime] = None, comment: Optional[str] = None) -> Dict[str, Any]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -170,6 +184,7 @@ caller supplies them.
 | `question` | `Optional[str]` | `None` | Original interaction question, when available. |
 | `respondent` | `Optional[str]` | `None` | Display name or ID of the person who decided. |
 | `decided_at` | `Optional[datetime]` | `None` | Time at which the state was reached. |
+| `comment` | `Optional[str]` | `None` | Deciding rationale; shown for decision states, cut at 500 characters. |
 
 Returns: `Dict[str, Any]` — An Adaptive Card containing the resolution details.
 

@@ -1,6 +1,6 @@
 # parrot.cli.generate_keys
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/cli/generate_keys.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/cli/generate_keys.py)
 
 Generate cryptographic API keys and HMAC secrets for AI-Parrot services.
 

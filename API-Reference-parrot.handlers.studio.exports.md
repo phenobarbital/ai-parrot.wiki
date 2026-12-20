@@ -1,6 +1,6 @@
 # parrot.handlers.studio.exports
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/studio/exports.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/exports.py)
 
 ``GET {prefix}/exports/{export_tenant}/{agent}/{export_id}/{filename}`` — download of a Studio export (PA-12).
 

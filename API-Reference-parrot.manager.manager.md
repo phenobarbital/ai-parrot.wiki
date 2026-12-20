@@ -1,6 +1,6 @@
 # parrot.manager.manager
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/manager/manager.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/manager/manager.py)
 
 Chatbot Manager.
 
@@ -529,6 +529,18 @@ Get the app.
 
 Returns: `web.Application`
 
+### Method `BotManager.invalidate_repl_session`
+
+Invalidate a trusted session on logout, expiry or revocation. Never accept raw client identity.
+
+`invalidate_repl_session(*, tenant: str, principal: str, login: str) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `tenant` | `str` |  |  |
+| `principal` | `str` |  |  |
+| `login` | `str` |  |  |
+
 ### Method `BotManager.setup`
 
 Register BotManager routes on `app`.
@@ -1023,6 +1035,10 @@ Re-exported from [`parrot.storage.build_conversation_backend`](API-Reference-par
 
 Re-exported from [`parrot.storage.build_overflow_store`](API-Reference-parrot.storage).
 
+## Alias `build_report_csp_headers`
+
+Re-exported from [`parrot.handlers.csp.build_report_csp_headers`](API-Reference-parrot.handlers.csp).
+
 ## Function `cleanup_bot_instance`
 
 Run ``bot.cleanup()`` with ``BOT_CLEANUP_TIMEOUT`` and exception isolation. Never raises.
@@ -1069,6 +1085,14 @@ Re-exported from [`parrot.handlers.scope.has_installed_resolver`](API-Reference-
 ## Alias `register_catalog_clearance`
 
 Re-exported from [`parrot.handlers.datacatalog.register_catalog_clearance`](API-Reference-parrot.handlers.datacatalog).
+
+## Alias `resolve_request_tenant`
+
+Re-exported from [`parrot.handlers.scope.resolve_request_tenant`](API-Reference-parrot.handlers.scope).
+
+## Alias `resolve_user_id`
+
+Re-exported from [`parrot.auth.session_identity.resolve_user_id`](API-Reference-parrot.auth.session_identity).
 
 ## Alias `setup_admin_ui`
 

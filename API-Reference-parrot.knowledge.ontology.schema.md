@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.schema
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/ontology/schema.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/schema.py)
 
 Pydantic v2 models for ontology YAML validation and runtime representation.
 
@@ -213,6 +213,7 @@ Fields:
 | `relations` | `dict[str, RelationDef]` |  |  |
 | `traversal_patterns` | `dict[str, TraversalPattern]` |  |  |
 | `search_views` | `dict[str, SearchViewDef]` |  |  |
+| `planes` | `dict[str, PlaneDef]` |  |  |
 | `operations` | `dict[str, OperationDef]` |  |  |
 | `governance` | `GovernanceDef \| None` | `None` |  |
 | `layers` | `list[str]` |  |  |
@@ -276,6 +277,7 @@ Fields:
 | `relations` | `dict[str, RelationDef]` |  |  |
 | `traversal_patterns` | `dict[str, TraversalPattern]` |  |  |
 | `search_views` | `dict[str, SearchViewDef]` |  |  |
+| `planes` | `dict[str, PlaneDef]` |  |  |
 | `operations` | `dict[str, OperationDef]` |  |  |
 | `governance` | `GovernanceDef \| None` | `None` |  |
 
@@ -291,6 +293,31 @@ Fields:
 | `description` | `str` |  |  |
 | `skill` | `str \| None` | `None` |  |
 | `tools` | `list[ToolGrant]` |  |  |
+
+## Class `PlaneDef`
+
+One knowledge plane declared by an ontology layer (FEAT-1008).
+
+kind 'graph': an ontology graph store (a registered backend name); several graph planes
+form owner layers ordered by `precedence`. kind 'wiki': a built wikitoolkit page plane,
+read-only, addressed like a WikiNamespaceConfig. kind 'schema': a schema plane directory.
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `kind` | `Literal['graph', 'wiki', 'schema']` |  |  |
+| `owner` | `str` |  |  |
+| `required` | `bool` | `True` |  |
+| `backend` | `str` | `'sqlite'` |  |
+| `options` | `dict[str, Any]` |  |  |
+| `options_env` | `dict[str, str]` |  |  |
+| `tenant` | `str` | `'{tenant}'` |  |
+| `precedence` | `int` | `0` |  |
+| `collections` | `list[str] \| None` | `None` |  |
+| `writable` | `bool` | `False` |  |
+| `wiki` | `dict[str, Any] \| None` | `None` |  |
+| `path` | `str \| None` | `None` |  |
 
 ## Class `PrincipalDef`
 
@@ -312,7 +339,7 @@ Fields:
 
 | Field | Type | Default | Description |
 | --- | --- | --- | --- |
-| `type` | `Literal['string', 'int', 'float', 'boolean', 'date', 'list', 'dict']` |  |  |
+| `type` | `Literal['string', 'int', 'float', 'boolean', 'date', 'list', 'dict', 'plane_ref']` |  |  |
 | `required` | `bool` | `False` |  |
 | `unique` | `bool` | `False` |  |
 | `default` | `Any` | `None` |  |
@@ -470,6 +497,7 @@ Fields:
 | `entity_extraction` | `dict[str, EntityExtractionRule]` |  |  |
 | `authorization` | `AuthorizationSpec \| None` | `None` |  |
 | `tool_call` | `ToolCallSpec \| None` | `None` |  |
+| `plane` | `str \| None` | `None` |  |
 
 ## Function `merge_link_field`
 

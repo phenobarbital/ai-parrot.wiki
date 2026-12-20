@@ -1,6 +1,6 @@
 # parrot.handlers.database.helpers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/database/helpers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/handlers/database/helpers.py)
 
 HTTP handler exposing DatabaseAgent metadata for frontend interaction.
 

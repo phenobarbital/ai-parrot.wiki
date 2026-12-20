@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.perception.executor
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/perception/executor.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/perception/executor.py)
 
 Bounded, lifecycle-managed process executor for CPU-bound perception work (FEAT-574).
 

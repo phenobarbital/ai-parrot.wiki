@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.persist_postgres
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/graphindex/persist_postgres.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/graphindex/persist_postgres.py)
 
 Postgres persistence backend for GraphIndex (FEAT-520 Module 2).
 
@@ -10,15 +10,14 @@ Postgres persistence backend for GraphIndex (FEAT-520 Module 2).
 exactly (duck-typed, same as the SQLite sibling) so ``GraphPublisher`` and
 the builder pipeline work unchanged.
 
-Writes are bitemporal and append-only from day one (spec D1/D2): a
-correction to an existing node closes the current ``node_versions`` row's
-``validity`` range and inserts a new row in the same transaction — content
-columns are NEVER ``UPDATE``d. Reads in this module are current-time only
-(``upper_inf(validity)``); the temporal contract (``as_of``/``history``/
-``diff``) is added by TASK-2767 in the same file.
+Writes are bitemporal and append-only (spec D1/D2): a correction truncates
+the version covering its source date and inserts a new row in that temporal
+slot in the same transaction — content columns are NEVER ``UPDATE``d. The
+default read path is current-time (``upper_inf(validity)``); ``as_of``,
+``history`` and ``diff`` expose the temporal contract.
 
-Two schema fields on ``UniversalNode`` (``parent_id``, ``embedding_ref``)
-have no dedicated column in the shared ``graphindex.*`` schema (spec §2 DDL
+Three schema fields on ``UniversalNode`` (``parent_id``, ``embedding_ref``,
+``source_date``) have no dedicated column in the shared ``graphindex.*`` schema (spec §2 DDL
 — Module 1 intentionally keeps the identity/state tables lean). They round
 -trip through a private ``"_pg_extra"`` key nested inside the existing
 ``node_versions.domain_tags`` jsonb column instead of widening the schema
@@ -42,10 +41,10 @@ per-tenant ``asyncio.Lock`` is needed (matches sibling ``seq`` ordering
 via the ``commits.seq`` IDENTITY column). "Removal" (``removed_nodes``/
 ``removed_edges``) never physically deletes — it closes the ``validity``
 range (tombstone-by-range), so history/temporal reads (TASK-2767) still
-see it; ``revert_commit`` restores a pre-image by inserting a FRESH
-version row (never re-opening a past range, which would violate the
-append-only/EXCLUDE invariant), the same close-and-insert discipline as
-every other write path in this module.
+see it. New commits record every range they move, and ``revert_commit``
+restores those exact ranges and their attached vectors after checking that
+no later write moved them. Legacy commit items without range undo retain
+the original fresh-row pre-image path.
 
 FEAT-520 Module 4 adds the temporal READ contract (``as_of``/``history``/
 ``diff``, spec D5) — Postgres-only in v1. ``SQLitePersistence`` and
@@ -85,6 +84,22 @@ Re-exported from [`parrot.knowledge.graphindex.schema.AssertionMeta`](API-Refere
 
 Re-exported from [`parrot.knowledge.graphindex.schema.CommitReceipt`](API-Reference-parrot.knowledge.graphindex.schema).
 
+## Alias `EntityHit`
+
+Re-exported from [`parrot.knowledge.graphindex.crossing.EntityHit`](API-Reference-parrot.knowledge.graphindex.crossing).
+
+## Alias `EntityPage`
+
+Re-exported from [`parrot.knowledge.graphindex.crossing.EntityPage`](API-Reference-parrot.knowledge.graphindex.crossing).
+
+## Alias `EntityQuery`
+
+Re-exported from [`parrot.knowledge.graphindex.crossing.EntityQuery`](API-Reference-parrot.knowledge.graphindex.crossing).
+
+## Alias `GRAPHINDEX_FTS_REGCONFIG`
+
+Re-exported from [`parrot.knowledge.graphindex.pg_schema.GRAPHINDEX_FTS_REGCONFIG`](API-Reference-parrot.knowledge.graphindex.pg_schema).
+
 ## Alias `GraphUpdate`
 
 Re-exported from [`parrot.knowledge.graphindex.schema.GraphUpdate`](API-Reference-parrot.knowledge.graphindex.schema).
@@ -104,6 +119,7 @@ Fields:
 | `signals` | `dict[str, float]` |  |  |
 | `body_ref` | `Optional[str]` | `None` |  |
 | `evidence` | `list[dict]` |  |  |
+| `snippet` | `str` | `''` |  |
 
 ## Class `NodeVersionRow`
 
@@ -127,7 +143,7 @@ Fields:
 
 ## Class `PostgresPersistence`
 
-Postgres-backed GraphIndex persistence over the shared ``graphindex.*`` schema.
+Postgres-backed GraphIndex persistence over one configured schema.
 
 Public API mirrors ``ArangoPersistence`` (``persist_arango.py``) — duck
 -typed, same as ``SQLitePersistence`` — plus the temporal (TASK-2767)
@@ -136,8 +152,9 @@ and hybrid-retrieval (TASK-2771) extensions added later in this file.
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `dsn` | `Optional[str]` | `None` | asyncpg-compatible DSN. Ignored when ``pool`` is supplied. |
-| `pool` | `Optional[asyncpg.Pool]` | `None` | An existing asyncpg pool to reuse instead of creating one. KNOWN LIMITATION (code-review finding): unlike a pool built by ``create_pg_pool``, an externally-supplied pool does NOT get the pgvector codec registered automatically — callers passing ``pool=`` must register it themselves (``pgvector.asyncpg. register_vector``) on that pool's own ``init`` callback, or embedding reads/writes through this instance will fail. |
+| `pool` | `Optional[asyncpg.Pool]` | `None` | An existing asyncpg pool to reuse instead of creating one. It must have the pgvector codec registered; ``create_pg_pool`` returns a correctly configured pool. |
 | `schema` | `str` | `'graphindex'` | The Postgres schema name housing the GraphIndex tables. |
+| `tenant_id` | `Optional[str]` | `None` | Optional tenant binding. Bound instances reject calls whose context is absent or names a different tenant. |
 
 ### Method `PostgresPersistence.close`
 
@@ -196,14 +213,13 @@ Returns: `dict[str, Any]` — ``{"nodes_replaced": N, "edges_replaced": M}``
 
 Return every ``(source_uri, sha1)`` from ``{schema}.files``, sorted by ``source_uri``.
 
-The v1 schema is not tenant-partitioned: ``files`` is keyed by ``source_uri`` alone, so ``ctx`` is
-accepted for contract parity and not used to filter.
+``files`` is keyed by ``source_uri`` within this instance's schema.
 
 `file_hashes(ctx: TenantContext) -> list[tuple[str, str]]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `ctx` | `TenantContext` |  | Tenant context (unused). |
+| `ctx` | `TenantContext` |  | Tenant context, validated when this instance is bound. |
 
 Returns: `list[tuple[str, str]]` — The sorted pairs.
 
@@ -215,7 +231,7 @@ Check whether a source file needs re-extraction.
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `ctx` | `TenantContext` |  | Tenant context (unused — files are keyed by source_uri within the shared schema, parity with the SQLite sibling's per-tenant-file semantics). |
+| `ctx` | `TenantContext` |  | Tenant context, validated when this instance is bound. |
 | `source_uri` | `str` |  | The file's source URI as stored in ``files``. |
 | `mtime` | `float` |  | Current filesystem modification time. |
 | `sha1` | `str` |  | SHA-1 hex digest of the current file content. |
@@ -235,7 +251,7 @@ warning (forward-compat, sibling parity).
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `ctx` | `TenantContext` |  | Tenant context (unused — the schema is shared, not per-tenant partitioned in v1). |
+| `ctx` | `TenantContext` |  | Tenant context, validated when this instance is bound. |
 
 Returns: `tuple[list[UniversalNode], list[UniversalEdge]]` — ``(nodes, edges)`` lists of validated models.
 
@@ -245,12 +261,11 @@ Apply a :class:`GraphUpdate` in one audited transaction.
 
 Captures the pre-image of every touched node/edge (including
 implicit incident edges of ``removed_nodes``) into
-``commit_items``, records the commit row, then applies the
-writes: node/edge upserts reuse the TASK-2765 close-and-insert
-helpers; removals close the ``validity`` range rather than
-deleting (tombstone-by-range — history stays intact for
-TASK-2767's temporal reads). See the module docstring for the
-"one transaction" deviation from the ArangoDB sibling.
+``commit_items``, records the commit row, then applies the writes.
+Each item also records every validity range moved by its writes,
+including repeated writes and removals in the same commit, so an
+exact revert can restore those ranges and their attached vectors.
+Removals close the ``validity`` range rather than deleting it.
 
 `apply_update(ctx: TenantContext, update: GraphUpdate) -> CommitReceipt`
 
@@ -269,7 +284,7 @@ Return a recorded commit with its decoded payload and items.
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `ctx` | `TenantContext` |  | Tenant context (unused — the schema is shared, not per-tenant partitioned in v1). |
+| `ctx` | `TenantContext` |  | Tenant context, validated when this instance is bound. |
 | `commit_id` | `str` |  | The commit to fetch. |
 
 Returns: `Optional[dict[str, Any]]` — A dict with the commit row, decoded ``payload``, and its ``items``, or ``None`` when unknown.
@@ -282,7 +297,7 @@ List recorded commits, newest (highest ``seq``) first.
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `ctx` | `TenantContext` |  | Tenant context (unused — see ``get_commit``). |
+| `ctx` | `TenantContext` |  | Tenant context, validated when this instance is bound. |
 | `run_id` | `Optional[str]` | `None` | Optional filter on the producing run. |
 | `agent_id` | `Optional[str]` | `None` | Optional filter on the producing agent. |
 | `limit` | `int` | `50` | Maximum rows returned. |
@@ -291,11 +306,14 @@ Returns: `list[dict[str, Any]]` — Commit summary rows (payload omitted) as dic
 
 ### Method `PostgresPersistence.revert_commit`
 
-Restore the pre-images captured by a commit.
+Restore the ranges or pre-images captured by a commit.
 
 Refused when a LATER, non-reverted commit (higher ``seq``)
 touched any of the same item keys — reverting would silently
-clobber the newer write.
+clobber the newer write. Commits with range undo also refuse when
+a non-commit write moved one of those ranges; all items are checked
+before any range is restored. Legacy items with ``NULL`` undo keep
+the pre-image restoration path.
 
 `revert_commit(ctx: TenantContext, commit_id: str) -> dict[str, Any]`
 
@@ -318,7 +336,7 @@ differently (``upper_inf(validity)`` vs. ``validity @> $t``).
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `ctx` | `TenantContext` |  | Tenant context (unused — see ``load_graph``). |
+| `ctx` | `TenantContext` |  | Tenant context, validated when this instance is bound. |
 | `t` | `datetime` |  | The point in time to snapshot (must be timezone-aware). |
 
 Returns: `tuple[list[UniversalNode], list[UniversalEdge]]` — ``(nodes, edges)`` valid at ``t``.
@@ -331,7 +349,7 @@ Return every version row of a concept, ordered oldest first.
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `ctx` | `TenantContext` |  | Tenant context (unused — see ``load_graph``). |
+| `ctx` | `TenantContext` |  | Tenant context, validated when this instance is bound. |
 | `concept_id` | `str` |  | The concept to list version history for. |
 
 Returns: `list[NodeVersionRow]` — Ordered ``NodeVersionRow`` list (including closed ranges); ``[]`` for an unknown ``concept_id``.
@@ -347,7 +365,7 @@ comparison.
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `ctx` | `TenantContext` |  | Tenant context (unused — see ``load_graph``). |
+| `ctx` | `TenantContext` |  | Tenant context, validated when this instance is bound. |
 | `concept_id` | `str` |  | The concept to diff. |
 | `t1` | `datetime` |  | Start of the comparison window (timezone-aware). |
 | `t2` | `datetime` |  | End of the comparison window (timezone-aware). |
@@ -356,29 +374,22 @@ Returns: `TemporalDiff` — class:`TemporalDiff` with version changes and incide
 
 ### Method `PostgresPersistence.upsert_embeddings`
 
-Batch-upsert embeddings for the CURRENT version of each concept.
+Attach vectors to the current version of each concept.
 
-The seam the graphindex embed stage (``embed.py``) writes
-through: ``(concept_id, vector)`` pairs, keyed in storage by
-``(version_id, model)`` with ``concept_id`` denormalized (spec
-§3 Module 6). Concept ids with no current version are skipped
-(not an error — the embed stage may race a not-yet-persisted
-node; callers persist the graph first).
-
-`upsert_embeddings(ctx: TenantContext, items: list[tuple[str, list[float]]], *, model: str = '') -> int`
+`upsert_embeddings(ctx: TenantContext, vectors: Mapping[str, Sequence[float]] | Sequence[tuple[str, Sequence[float]]], *, model: str = '', nodes: Optional[Sequence[UniversalNode]] = None) -> int`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `ctx` | `TenantContext` |  | Tenant context (unused — see ``load_graph``). |
-| `items` | `list[tuple[str, list[float]]]` |  | ``(concept_id, vector)`` pairs. |
+| `ctx` | `TenantContext` |  | Tenant context, validated when this instance is bound. |
+| `vectors` | `Mapping[str, Sequence[float]] \| Sequence[tuple[str, Sequence[float]]]` |  | Concept-id mapping or sequence of ``(concept_id, vector)`` pairs. |
 | `model` | `str` | `''` | Embedding model identifier. |
+| `nodes` | `Optional[Sequence[UniversalNode]]` | `None` | Nodes whose text produced the vectors. When provided, a vector is written only if the current title, summary, and body still match. |
 
 Returns: `int` — Number of embedding rows actually written.
 
 Raises:
 
-- `ValueError` — When any vector's length does not match
-``GRAPHINDEX_EMBEDDING_DIM``.
+- `ValueError` — When a vector does not have ``GRAPHINDEX_EMBEDDING_DIM`` numbers.
 
 ### Method `PostgresPersistence.hybrid_retrieve`
 
@@ -399,15 +410,17 @@ separate ``query_text`` param — the normative signature is spec
 is skipped and the fused order is returned, documented here since
 the spec left the choice open).
 
-`hybrid_retrieve(ctx: TenantContext, *, query_embedding: Optional[list[float]] = None, fts_terms: Optional[str] = None, seeds: Optional[list[str]] = None, as_of: Optional[datetime] = None, weights: Optional[dict[str, float]] = None, limit: int = 20, reranker: Optional[AbstractReranker] = None, rerank_top_k: int = 10) -> list[HybridCandidate]`
+`hybrid_retrieve(ctx: TenantContext, *, query_embedding: Optional[Sequence[float]] = None, model: Optional[str] = None, fts_terms: Optional[str] = None, fts_fallback_terms: Optional[str] = None, seeds: Optional[list[str]] = None, as_of: Optional[datetime] = None, weights: Optional[dict[str, float]] = None, limit: int = 20, reranker: Optional[AbstractReranker] = None, rerank_top_k: int = 10) -> list[HybridCandidate]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `ctx` | `TenantContext` |  | Tenant context — its ``tenant_id`` doubles as the FTS regconfig namespace when ``fts_terms`` is given (this call has no per-row namespace to key off of, unlike the write paths). |
-| `query_embedding` | `Optional[list[float]]` | `None` | KNN leg query vector. |
+| `query_embedding` | `Optional[Sequence[float]]` | `None` | KNN leg query vector. |
+| `model` | `Optional[str]` | `None` | Optional embedding model restriction for the KNN leg. |
 | `fts_terms` | `Optional[str]` | `None` | FTS leg query text (``websearch_to_tsquery`` syntax) — also the re-ranking query text. |
+| `fts_fallback_terms` | `Optional[str]` | `None` | Optional relaxed FTS query, used only if the primary FTS query has no matches in this snapshot. Evaluated before ranking/cutting, independently of vector/graph hits. |
 | `seeds` | `Optional[list[str]]` | `None` | Graph leg seed ``concept_id``s. |
-| `as_of` | `Optional[datetime]` | `None` | Point in time for all three legs; ``None`` → ``now()``. Must be timezone-aware. |
+| `as_of` | `Optional[datetime]` | `None` | Point in time for all three legs; ``None`` selects current open-ended versions. Must be timezone-aware. |
 | `weights` | `Optional[dict[str, float]]` | `None` | Per-leg RRF weight overrides (``{"graph": ..., "knn": ..., "fts": ...}``). |
 | `limit` | `int` | `20` | Maximum fused candidates returned. |
 | `reranker` | `Optional[AbstractReranker]` | `None` | Optional cross-encoder reranker. |
@@ -419,6 +432,23 @@ Raises:
 
 - `ValueError` — When none of ``query_embedding``/``fts_terms``/
 ``seeds`` is given, or ``as_of`` is a naive datetime.
+
+### Method `PostgresPersistence.find_by_entities`
+
+Return the current nodes that satisfy every part of ``query``, newest first, with the exact total.
+
+`find_by_entities(ctx: TenantContext, query: EntityQuery) -> EntityPage`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `ctx` | `TenantContext` |  | Tenant context. |
+| `query` | `EntityQuery` |  | The validated request. Every value travels as a parameter. |
+
+Returns: `EntityPage`
+
+Raises:
+
+- `ValueError` — When ``query.cursor`` is not valid.
 
 ## Alias `SearchResult`
 
@@ -446,6 +476,8 @@ Fields:
 
 Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](API-Reference-parrot.knowledge.ontology.schema).
 
+## Attribute `Undo`
+
 ## Alias `UniversalEdge`
 
 Re-exported from [`parrot.knowledge.graphindex.schema.UniversalEdge`](API-Reference-parrot.knowledge.graphindex.schema).
@@ -458,9 +490,21 @@ Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](API-Refere
 
 Re-exported from [`parrot.knowledge.graphindex.pg_schema.create_pg_pool`](API-Reference-parrot.knowledge.graphindex.pg_schema).
 
+## Alias `decode_cursor`
+
+Re-exported from [`parrot.knowledge.graphindex.crossing.decode_cursor`](API-Reference-parrot.knowledge.graphindex.crossing).
+
+## Alias `encode_cursor`
+
+Re-exported from [`parrot.knowledge.graphindex.crossing.encode_cursor`](API-Reference-parrot.knowledge.graphindex.crossing).
+
 ## Alias `ensure_schema`
 
 Re-exported from [`parrot.knowledge.graphindex.pg_schema.ensure_schema`](API-Reference-parrot.knowledge.graphindex.pg_schema).
+
+## Alias `fts_document`
+
+Re-exported from [`parrot.knowledge.graphindex.crossing.fts_document`](API-Reference-parrot.knowledge.graphindex.crossing).
 
 ## Attribute `logger`
 

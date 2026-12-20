@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.check_task_graph
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/sdd/scripts/check_task_graph.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/sdd/scripts/check_task_graph.py)
 
 ``check_task_graph.py`` — deterministic lint for a per-spec task graph.
 
@@ -56,6 +56,10 @@ Warnings (exit 0):
     ``## Files to Create / Modify`` (FEAT-563).
   * ``test-contract-task-tests-uncovered`` — a task validation test file is
     absent from the ``test_contract`` operands (FEAT-699).
+  * ``host-protected-target`` — a task declares host-applied agent configuration
+    (``.claude/agents|commands|hooks|skills|workflows/``, ``.claude/settings*.json``) that no
+    coder seat may write and finalize refuses, and its ``parallelism_notes`` do not say
+    ``host-applied`` (issue:2dbafd651d08).
 
 ## Class `Finding`
 
@@ -122,6 +126,10 @@ Human-readable rendering of a report.
 | `report` | `GraphReport` |  |  |
 
 Returns: `str`
+
+## Alias `is_protected_agent_config`
+
+Re-exported from [`parrot.flows.dev_loop.protected_paths.is_protected_agent_config`](API-Reference-parrot.flows.dev_loop.protected_paths).
 
 ## Alias `load_sdd_config`
 

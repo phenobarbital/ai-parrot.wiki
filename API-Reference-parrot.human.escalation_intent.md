@@ -1,6 +1,6 @@
 # parrot.human.escalation_intent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/human/escalation_intent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/human/escalation_intent.py)
 
 Escalation intent detector for HITL multi-tier escalation.
 

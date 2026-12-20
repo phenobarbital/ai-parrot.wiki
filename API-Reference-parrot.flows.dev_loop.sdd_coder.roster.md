@@ -1,8 +1,12 @@
 # parrot.flows.dev_loop.sdd_coder.roster
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/roster.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/roster.py)
 
 Roster probe + distinct-seat chunk assigner (spec §3 M2; G2, G6, G8).
+
+## Alias `CheapModelIdentity`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.CheapModelIdentity`](API-Reference-parrot.flows.dev_loop.sdd_coder.complexity_models).
 
 ## Class `ChunkAssigner`
 
@@ -11,10 +15,19 @@ Distinct-seat chunking with a rotating start index (spec G2).
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `seats` | `List[RosterSeat]` |  |  |
+| `start` | `int` | `0` |  |
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `start` | `int` | Rotation position of the next chunk, so a rebuilt assigner can carry it on. |
+| `seat_labels` | `Set[str]` | Labels of the seats this assigner can place a task on. |
 
 ### Method `ChunkAssigner.assign`
 
-Sort by id; each exclusive task alone first, then shared chunk k = shared[k*n:(k+1)*n];
+Batches come from `partition_wave` (id order, each exclusive task alone first);
+the parallel batch is re-chunked as shared[k*n:(k+1)*n];
 task j ↦ seats[(start+j) % n]; start
 advances by one for each chunk produced, so consecutive chunks begin on a
 different seat even when every chunk is a full `n`-sized batch (a `+= len(chunk)`
@@ -29,13 +42,24 @@ next task's only eligible seats are already used in the current chunk,
 that chunk is closed early and a new one (on the next rotation) continues
 with that task, rather than ever dispatching it to an ineligible seat.
 
-`assign(wave: List[TaskRef], task_files: Dict[str, str], *, eligible_labels: Optional[Dict[str, Set[str]]] = None) -> List[PlanChunk]`
+`preferred_labels` (FEAT-1047, spec §2: trivial standard tasks prefer a
+cheap seat), when given, maps a task's ID to the seat labels it prefers.
+Preference is a subset of permission and never bypasses it: at each seat
+search the unused ``preferred ∩ allowed`` seats are scanned first, in the
+same cyclic rotation order, and only when that intersection is empty does
+the ordinary unused-allowed pass run -- so an occupied cheap seat never
+closes a chunk while free plain capacity remains, and a preferred label
+outside the allowed set is never assigned. An empty preferred set means
+"no preference", never "unrestricted".
+
+`assign(wave: List[TaskRef], task_files: Dict[str, str], *, eligible_labels: Optional[Dict[str, Set[str]]] = None, preferred_labels: Optional[Dict[str, Set[str]]] = None) -> List[PlanChunk]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `wave` | `List[TaskRef]` |  |  |
 | `task_files` | `Dict[str, str]` |  |  |
 | `eligible_labels` | `Optional[Dict[str, Set[str]]]` | `None` |  |
+| `preferred_labels` | `Optional[Dict[str, Set[str]]]` | `None` |  |
 
 Returns: `List[PlanChunk]`
 
@@ -144,6 +168,19 @@ Returns: `List[RosterSeat]`
 
 Re-exported from [`parrot.conf`](API-Reference-parrot).
 
+## Function `default_smoke`
+
+Engine default ``SmokeFn`` (FEAT-1050 M8): does the seat's endpoint serve *model*?
+
+`default_smoke(seat: RosterSeat, model: str) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `seat` | `RosterSeat` |  | The roster seat to smoke-check. |
+| `model` | `str` |  | The model ID to verify. |
+
+Returns: `bool` — True when the endpoint is reachable and serves the model (2xx, transient errors). False when the model is unknown/unsupported (404, 401, 403, 400 with model name in body). False when the API key or base URL cannot be resolved.
+
 ## Function `eligible_seats`
 
 Filter `seats` to those permitted for `assessment`'s classification (spec §2).
@@ -160,18 +197,27 @@ model"). `unknown` means an applicable signal could not be measured, and an
 unmeasured task may well be a complex one, so it is routed conservatively
 rather than defaulting to the full roster.
 
-This restriction MUST stay in step with `SddCoderEngine._run_attempt`'s
-dispatch-time admission check, which rejects BOTH classifications on a
-non-strong seat. While this function was the looser of the two, `plan()`
-handed every `unknown` task to a standard MCP seat that dispatch then
-refused with `complex_model_unavailable`, and `_eligible_retry_labels` --
-which derives its restricted retry set from right here -- resolved to the
-full roster, so the retry ladder rotated through the same ineligible seats
-and never reached a strong one. Such tasks were permanently undispatchable.
+This restriction MUST stay in step with `SddCoderEngine._run_attempt`'s admission check: complex/unknown on a
+non-strong seat is refused (`complex_model_unavailable`), and so is a standard task on a strong seat
+(`standard_seat_unavailable`, FEAT-987) unless the attempt is a FEAT-1040 escalation (`escalated_from`). While this
+function was the looser of the two, every `unknown` task was planned onto a seat that dispatch refused.
+
+Retries use this filter only when `policy.strong_models` is empty. Otherwise `_eligible_retry_labels` returns the
+strong seats for every classification (FEAT-1040), so a failed standard task escalates to a strong seat.
 
 Never matches a seat nickname or an inferred alias, and never overrides
 seat availability or suspension: `seats` is expected to already be the
 caller's available/unsuspended subset.
+
+FEAT-1047 (spec §2, AC3): for a `standard` task a cheap seat is admitted
+only under its individual ceiling -- the per-identity `max_points` when
+set (an explicit zero narrows the identity to fully measured zero-point
+tasks), otherwise the policy-wide `cheap_max_points` -- compared against
+the assessment's `total_points` with an explicit ``is not None`` check,
+so a configured ceiling of 0 still admits measured zeroes while an
+unconfigured (None) ceiling admits nothing. The ceiling is enforced with
+the same fail-closed rule dispatch-time admission uses: preference is a
+subset of permission and never bypasses it.
 
 `eligible_seats(assessment: ComplexityAssessment, seats: List[RosterSeat], policy: ComplexityPolicy) -> List[RosterSeat]`
 
@@ -183,31 +229,27 @@ caller's available/unsuspended subset.
 
 Returns: `List[RosterSeat]`
 
-## Function `eligible_seats_for_tier`
+## Function `is_cheap_seat`
 
-Seat hint for an expert tier (FEAT-890 AC11); unknown tier -> standard.
+Return True when `seat` is one of `policy.cheap_models` (FEAT-1047).
 
-The tier is mapped through ``config.expert_tier_seats``:
+A seat is cheap when its exact `(backend, model)` pair -- `backend="native"`
+for `kind="native"` seats -- matches a configured cheap-model identity. A
+cheap seat is preferred for fully measured zero-point standard tasks and
+admitted, under its ceiling, for low-scoring standard tasks.
 
-* ``complex``: reuse :func:`eligible_seats` with a synthetic complex assessment
-  (only strong-model seats).
-* ``standard``: plain seats only, in roster order.
-* ``cheap``: plain seats only, in roster order. Seats carry no cost data, so
-  there is no further ordering among the plain seats.
-
-This restriction MUST stay in step with `SddCoderEngine._run_attempt`'s
-dispatch-time admission check.
-
-`eligible_seats_for_tier(tier: str, seats: List[RosterSeat], policy: ComplexityPolicy, config: RosterConfig) -> List[RosterSeat]`
+`is_cheap_seat(seat: RosterSeat, policy: ComplexityPolicy) -> bool`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `tier` | `str` |  |  |
-| `seats` | `List[RosterSeat]` |  |  |
-| `policy` | `ComplexityPolicy` |  |  |
-| `config` | `RosterConfig` |  |  |
+| `seat` | `RosterSeat` |  | The roster seat to test. |
+| `policy` | `ComplexityPolicy` |  | The complexity policy holding `cheap_models`. |
 
-Returns: `List[RosterSeat]`
+Returns: `bool` — True when the seat is a cheap seat.
+
+## Alias `is_exclusive_batch`
+
+Re-exported from [`parrot.flows.dev_loop.task_scheduler.is_exclusive_batch`](API-Reference-parrot.flows.dev_loop.task_scheduler).
 
 ## Function `is_strong_seat`
 
@@ -226,3 +268,29 @@ standard tasks. Never matches a seat label or an inferred alias.
 | `policy` | `ComplexityPolicy` |  | The complexity policy holding `strong_models`. |
 
 Returns: `bool` — True when the seat is a strong seat.
+
+## Alias `partition_wave`
+
+Re-exported from [`parrot.flows.dev_loop.task_scheduler.partition_wave`](API-Reference-parrot.flows.dev_loop.task_scheduler).
+
+## Function `routing_band`
+
+Apply §2 to validated evidence. Fail closed on inconsistent scored metrics.
+
+Derive a routing band from a validated complexity assessment and active policy.
+Band calculation is independent of seat health, preference and live pricing.
+
+`routing_band(assessment: ComplexityAssessment, policy: ComplexityPolicy) -> Literal['trivial', 'cheap_eligible', 'plain_only'] | None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `assessment` | `ComplexityAssessment` |  | The validated complexity assessment with scored metrics. |
+| `policy` | `ComplexityPolicy` |  | The complexity policy with `cheap_models` and band definitions. |
+
+Returns: `Literal['trivial', 'cheap_eligible', 'plain_only'] | None` — - None when no cheap policy is configured, or for complex/unknown tasks. - "trivial" for fully measured standard-zero tasks. - "cheap_eligible" for standard tasks with positive scores under all ceilings. - "plain_only" for other measured standard tasks.
+
+Raises:
+
+- `ValueError` — When standard evidence is inconsistent (missing scored metrics
+with state "ok" or "not_applicable", or component points not matching
+the assessment's total_points).

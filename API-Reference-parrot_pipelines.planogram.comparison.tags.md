@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.comparison.tags
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/comparison/tags.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/comparison/tags.py)
 
 Fact/price tag helpers shared by type hooks and rule evaluation (FEAT-624).
 

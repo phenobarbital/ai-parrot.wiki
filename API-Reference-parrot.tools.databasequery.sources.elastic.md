@@ -1,6 +1,6 @@
 # parrot.tools.databasequery.sources.elastic
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/databasequery/sources/elastic.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/databasequery/sources/elastic.py)
 
 Elasticsearch/OpenSearch database source for DatabaseToolkit.
 

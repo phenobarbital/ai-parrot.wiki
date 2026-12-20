@@ -1,6 +1,6 @@
 # parrot.memory.skills.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/memory/skills/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/memory/skills/models.py)
 
 Deprecated: use parrot.skills.models instead.
 
@@ -97,6 +97,10 @@ Re-exported from [`parrot.skills.models.SkillSuggestion`](API-Reference-parrot.s
 ## Alias `SkillTokenLimitError`
 
 Re-exported from [`parrot.skills.models.SkillTokenLimitError`](API-Reference-parrot.skills.models).
+
+## Alias `SkillTriggerConflict`
+
+Re-exported from [`parrot.skills.models.SkillTriggerConflict`](API-Reference-parrot.skills.models).
 
 ## Alias `SkillVersion`
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/models.py)
 
 Pydantic data models for the LLM Wiki feature (FEAT-260).
 

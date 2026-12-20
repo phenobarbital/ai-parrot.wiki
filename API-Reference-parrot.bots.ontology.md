@@ -1,6 +1,6 @@
 # parrot.bots.ontology
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/ontology.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/bots/ontology.py)
 
 Ontology-governed agent: business tools granted per turn by the ontology (FEAT-1007 M7).
 
@@ -23,6 +23,10 @@ Re-exported from [`parrot.registry.capabilities.registry.CapabilityRegistry`](AP
 ## Alias `ContextEnvelope`
 
 Re-exported from [`parrot.knowledge.ontology.schema.ContextEnvelope`](API-Reference-parrot.knowledge.ontology.schema).
+
+## Alias `FederatedGraphStore`
+
+Re-exported from [`parrot.knowledge.ontology.federated_store.FederatedGraphStore`](API-Reference-parrot.knowledge.ontology.federated_store).
 
 ## Alias `GraphDocumentStore`
 
@@ -47,6 +51,10 @@ Re-exported from [`parrot.registry.capabilities.models.IntentRouterConfig`](API-
 ## Alias `IntentRouterMixin`
 
 Re-exported from [`parrot.bots.mixins.intent_router.IntentRouterMixin`](API-Reference-parrot.bots.mixins.intent_router).
+
+## Alias `MergedOntology`
+
+Re-exported from [`parrot.knowledge.ontology.schema.MergedOntology`](API-Reference-parrot.knowledge.ontology.schema).
 
 ## Class `OntologyAgent`
 
@@ -81,8 +89,9 @@ Idempotently load identity, ontology, graph seed, skills, tool builder and route
 
 Raises:
 
-- `ValueError` — No governance or no operations; an unknown/rejected operation skill; a grant
-naming an unregistered toolkit or guard (from OntologyToolBuilder).
+- `ValueError` — No governance or no operations; graph options combined with declared graph planes;
+an unknown/rejected operation skill; or a grant naming an unregistered toolkit or guard
+(from OntologyToolBuilder).
 
 ### Method `OntologyAgent.seed_graph`
 
@@ -133,7 +142,7 @@ Returns: `ContextEnvelope`
 
 ### Method `OntologyAgent.shutdown`
 
-Clean the skill toolkit, deactivate routing, and delegate to ``super()``.
+Close page and skill resources, deactivate routing, and delegate to ``super()``.
 
 `shutdown(**kwargs: Any) -> None`
 
@@ -156,6 +165,10 @@ Re-exported from [`parrot.knowledge.ontology.guarded_tools.OntologyToolBuilder`]
 ## Alias `OntologyTurnToolsMixin`
 
 Re-exported from [`parrot.bots.mixins.ontology_tools.OntologyTurnToolsMixin`](API-Reference-parrot.bots.mixins.ontology_tools).
+
+## Alias `PlanePageResolver`
+
+Re-exported from [`parrot.knowledge.ontology.pages.PlanePageResolver`](API-Reference-parrot.knowledge.ontology.pages).
 
 ## Alias `PolicyCatalog`
 

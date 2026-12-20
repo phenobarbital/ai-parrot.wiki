@@ -1,6 +1,6 @@
 # parrot.security.groundedness.guardrail
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/security/groundedness/guardrail.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/security/groundedness/guardrail.py)
 
 ``GroundednessGuardrail`` — FLAG-only OUTPUT-stage plugin (FEAT-398 Module 3).
 

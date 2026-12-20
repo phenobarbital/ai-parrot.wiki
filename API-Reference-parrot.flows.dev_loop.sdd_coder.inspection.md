@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.inspection
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/inspection.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/inspection.py)
 
 Read-only SDD context and delivery projections using existing fidelity rules.
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.persist_sqlite
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/graphindex/persist_sqlite.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/graphindex/persist_sqlite.py)
 
 SQLite persistence backend for GraphIndex (FEAT-240).
 
@@ -18,9 +18,25 @@ Public API mirrors ``ArangoPersistence``:
 
 Re-exported from [`parrot.knowledge.graphindex.schema.AssertionMeta`](API-Reference-parrot.knowledge.graphindex.schema).
 
+## Alias `AttributeValue`
+
+Re-exported from [`parrot.knowledge.graphindex.crossing.AttributeValue`](API-Reference-parrot.knowledge.graphindex.crossing).
+
 ## Alias `CommitReceipt`
 
 Re-exported from [`parrot.knowledge.graphindex.schema.CommitReceipt`](API-Reference-parrot.knowledge.graphindex.schema).
+
+## Alias `EntityHit`
+
+Re-exported from [`parrot.knowledge.graphindex.crossing.EntityHit`](API-Reference-parrot.knowledge.graphindex.crossing).
+
+## Alias `EntityPage`
+
+Re-exported from [`parrot.knowledge.graphindex.crossing.EntityPage`](API-Reference-parrot.knowledge.graphindex.crossing).
+
+## Alias `EntityQuery`
+
+Re-exported from [`parrot.knowledge.graphindex.crossing.EntityQuery`](API-Reference-parrot.knowledge.graphindex.crossing).
 
 ## Alias `GraphUpdate`
 
@@ -45,8 +61,8 @@ use either backend via dependency injection.  Additionally exposes
 
 Persist all nodes and edges for a tenant graph.
 
-Applies an ``INSERT OR REPLACE`` strategy so repeated calls are
-idempotent.  The FTS5 index and ``files`` table are also updated.
+Applies dated upserts so an older source cannot replace a newer row.
+The FTS5 index and ``files`` table are also updated.
 
 `persist_graph(ctx: TenantContext, nodes: list[UniversalNode], edges: list[UniversalEdge]) -> dict[str, Any]`
 
@@ -62,8 +78,8 @@ Returns: `dict[str, Any]` — ``{"nodes_persisted": N, "edges_persisted": M}``
 
 Atomically replace all nodes/edges for a single document.
 
-Deletes existing nodes and edges whose ``source_uri`` matches
-``document_uri``, then inserts the new ones.  Canonical nodes
+Deletes nodes and owned edges absent from the replacement slice, then
+dated-upserts the supplied items. Canonical nodes
 (``source_uri`` starting with ``odoo-model://``) are NEVER deleted
 even if their ``source_uri`` is passed as ``document_uri``.
 
@@ -118,6 +134,23 @@ and the stored ``sha1`` matches the supplied values.  Returns
 | `sha1` | `str` |  | SHA-1 hex digest of the current file content. |
 
 Returns: `bool` — ``True`` if the file should be re-extracted; ``False`` if the stored snapshot is still valid.
+
+### Method `SQLitePersistence.find_by_entities`
+
+Return the nodes that satisfy every part of ``query``, newest first, with the exact total.
+
+`find_by_entities(ctx: TenantContext, query: EntityQuery) -> EntityPage`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `ctx` | `TenantContext` |  | Tenant context. An unknown tenant reads as an empty page. |
+| `query` | `EntityQuery` |  | The validated request. Every value travels as a parameter, attribute names included. |
+
+Returns: `EntityPage`
+
+Raises:
+
+- `ValueError` — When ``query.cursor`` is not valid.
 
 ### Method `SQLitePersistence.load_graph`
 
@@ -212,8 +245,16 @@ Re-exported from [`parrot.knowledge.graphindex.schema.UniversalEdge`](API-Refere
 
 Re-exported from [`parrot.knowledge.graphindex.schema.UniversalNode`](API-Reference-parrot.knowledge.graphindex.schema).
 
+## Alias `decode_cursor`
+
+Re-exported from [`parrot.knowledge.graphindex.crossing.decode_cursor`](API-Reference-parrot.knowledge.graphindex.crossing).
+
 ## Alias `edge_key`
 
 Re-exported from [`parrot.knowledge.graphindex.protocols.edge_key`](API-Reference-parrot.knowledge.graphindex.protocols).
+
+## Alias `encode_cursor`
+
+Re-exported from [`parrot.knowledge.graphindex.crossing.encode_cursor`](API-Reference-parrot.knowledge.graphindex.crossing).
 
 ## Attribute `logger`

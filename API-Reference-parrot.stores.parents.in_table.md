@@ -1,6 +1,6 @@
 # parrot.stores.parents.in_table
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/stores/parents/in_table.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/stores/parents/in_table.py)
 
 In-table parent searcher for pgvector stores.
 

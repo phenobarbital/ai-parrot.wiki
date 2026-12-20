@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.worktree_push_protection
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/sdd/scripts/worktree_push_protection.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/sdd/scripts/worktree_push_protection.py)
 
 Provision or remove sandbox push protection on one SDD linked worktree (host only).
 
@@ -57,7 +57,8 @@ Returns: `str` — Operator-facing summary.
 Raises:
 
 - `SyncError` — In a sandbox (exit 5), when a common push URL would still block the push
-(exit 2, nothing written), or when Git refuses the removal (exit 2).
+(exit 2, nothing written), or when Git refuses the removal (exit 2), or when
+deferred commits cannot be re-signed (exit 2; push protection stays enabled).
 
 ## Function `enable`
 
@@ -95,6 +96,10 @@ Returns: `int`
 ## Alias `push_protection_ok`
 
 Re-exported from [`parrot.sdd.scripts.worktree_sync.push_protection_ok`](API-Reference-parrot.sdd.scripts.worktree_sync).
+
+## Alias `resign_deferred_commits`
+
+Re-exported from [`parrot.sdd.scripts.worktree_signing.resign_deferred_commits`](API-Reference-parrot.sdd.scripts.worktree_signing).
 
 ## Alias `resolve_target`
 

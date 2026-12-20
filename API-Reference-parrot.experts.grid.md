@@ -1,6 +1,6 @@
 # parrot.experts.grid
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/experts/grid/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/experts/grid/__init__.py)
 
 Scope grid models for expert stages (FEAT-890).
 

@@ -1,6 +1,6 @@
 # parrot.tools.infographic_toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/infographic_toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/infographic_toolkit.py)
 
 InfographicToolkit — Frozen multi-dataset HTML infographic artifacts (FEAT-197).
 

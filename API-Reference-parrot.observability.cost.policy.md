@@ -1,6 +1,6 @@
 # parrot.observability.cost.policy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/observability/cost/policy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/observability/cost/policy.py)
 
 PricingPolicy — derived per-seat cost policy (FEAT-783 M9, U4).
 

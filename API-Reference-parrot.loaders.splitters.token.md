@@ -1,6 +1,6 @@
 # parrot.loaders.splitters.token
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/loaders/splitters/token.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/loaders/splitters/token.py)
 
 ## Alias `BaseTextSplitter`
 

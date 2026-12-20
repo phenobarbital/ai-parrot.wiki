@@ -1,6 +1,6 @@
 # parrot.outputs.formats.generators.panel
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-visualizations/src/parrot/outputs/formats/generators/panel.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-visualizations/src/parrot/outputs/formats/generators/panel.py)
 
 ## Alias `AbstractAppGenerator`
 

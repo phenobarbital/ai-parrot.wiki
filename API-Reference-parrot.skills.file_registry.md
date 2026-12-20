@@ -1,6 +1,6 @@
 # parrot.skills.file_registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/skills/file_registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/skills/file_registry.py)
 
 Filesystem-based skill registry with eager loading.
 
@@ -31,6 +31,7 @@ Attributes:
 | --- | --- | --- |
 | `max_tokens` | `int` | Return the effective parser limit. |
 | `rejects` | `List[SkillLoadReject]` | Return a defensive list copy of current rejects. |
+| `trigger_conflicts` | `List[SkillTriggerConflict]` | Defensive copy of the partial trigger collisions of the last load and hot-adds. |
 
 ### Method `SkillFileRegistry.record_rejects`
 
@@ -120,9 +121,17 @@ Returns: `bool`
 
 Re-exported from [`parrot.skills.models.SkillLoadReject`](API-Reference-parrot.skills.models).
 
+## Alias `SkillSource`
+
+Re-exported from [`parrot.skills.models.SkillSource`](API-Reference-parrot.skills.models).
+
 ## Alias `SkillTokenLimitError`
 
 Re-exported from [`parrot.skills.models.SkillTokenLimitError`](API-Reference-parrot.skills.models).
+
+## Alias `SkillTriggerConflict`
+
+Re-exported from [`parrot.skills.models.SkillTriggerConflict`](API-Reference-parrot.skills.models).
 
 ## Alias `discover_skills_in_dir`
 

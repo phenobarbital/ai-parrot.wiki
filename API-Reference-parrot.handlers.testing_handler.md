@@ -1,6 +1,6 @@
 # parrot.handlers.testing_handler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/testing_handler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/handlers/testing_handler.py)
 
 REST API Handler for Agent Configuration Testing.
 
@@ -56,6 +56,10 @@ Returns: `web.Response`
 ## Alias `BotManager`
 
 Re-exported from [`parrot.manager.BotManager`](API-Reference-parrot.manager).
+
+## Alias `PermissionContext`
+
+Re-exported from [`parrot.auth.permission.PermissionContext`](API-Reference-parrot.auth.permission).
 
 ## Attribute `SESSION_PREFIX`
 

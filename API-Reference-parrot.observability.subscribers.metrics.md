@@ -1,6 +1,6 @@
 # parrot.observability.subscribers.metrics
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/observability/subscribers/metrics.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/observability/subscribers/metrics.py)
 
 MetricsSubscriber — OTel counters and histograms for LLM calls.
 
@@ -92,6 +92,10 @@ Re-exported from [`parrot.observability.attributes.TENANT_ATTR`](API-Reference-p
 ## Alias `ToolCallFailedEvent`
 
 Re-exported from [`parrot.core.events.lifecycle.events.ToolCallFailedEvent`](API-Reference-parrot.core.events.lifecycle.events).
+
+## Alias `TurnPerformanceEvent`
+
+Re-exported from [`parrot.core.events.lifecycle.events.TurnPerformanceEvent`](API-Reference-parrot.core.events.lifecycle.events).
 
 ## Attribute `logger`
 

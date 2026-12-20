@@ -1,6 +1,6 @@
 # parrot.handlers.agent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/agent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/handlers/agent.py)
 
 AgentTalk - HTTP Handler for Agent Conversations
 =================================================
@@ -310,6 +310,10 @@ Re-exported from [`parrot.memory.dream.models.brain_admin_grant`](API-Reference-
 ## Alias `collect_auth_requirements`
 
 Re-exported from [`parrot.auth.pending.collect_auth_requirements`](API-Reference-parrot.auth.pending).
+
+## Alias `current_turn_recorder`
+
+Re-exported from [`parrot.observability.turn.current_turn_recorder`](API-Reference-parrot.observability.turn).
 
 ## Alias `current_turn_tracker`
 

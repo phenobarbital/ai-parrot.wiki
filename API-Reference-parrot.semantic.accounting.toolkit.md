@@ -1,6 +1,6 @@
 # parrot.semantic.accounting.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-semantic/src/parrot/semantic/accounting/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-semantic/src/parrot/semantic/accounting/toolkit.py)
 
 Finance tools over the accounting metrics layer (FEAT-713 M8).
 

@@ -1,6 +1,6 @@
 # parrot.metrics.suggestions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/metrics/suggestions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/metrics/suggestions.py)
 
 Deterministic follow-up chips from the stashed MetricMatch (FEAT-756 G7, FEAT-752 provider).
 

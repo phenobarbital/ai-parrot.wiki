@@ -1,6 +1,6 @@
 # parrot.bots.factory.tools.finalize
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/factory/tools/finalize.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/bots/factory/tools/finalize.py)
 
 Finalize step — write the YAML and reload the registry.
 

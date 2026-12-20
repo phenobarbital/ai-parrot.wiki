@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.fidelity
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/fidelity.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/fidelity.py)
 
 File-fidelity gate for coder branches (spec G7/AC-7, design research S5).
 
@@ -38,8 +38,10 @@ Re-exported from [`parrot.flows.dev_loop.procs.SPAWN_FAILED_RC`](API-Reference-p
 Banned-import findings (ruff TID251, `ruff.toml` banned-api) for the changed `.py` files in `cwd`.
 
 Returns one ``"<path>:<row>: <message>"`` line per finding; ``[]`` when clean or when
-``changed`` holds no ``.py`` file (ruff is not spawned then). Fails closed: a missing ruff
-or an exit code >= 2 yields a single ``"ruff: <reason>"`` line. Never raises.
+``changed`` holds no ``.py`` file (ruff is neither resolved nor spawned then). ``ruff_bin`` is resolved with
+``lint.resolve_bin`` (PATH, then the interpreter's bin directory), the lookup the lint gate uses. Fails closed: an
+unresolvable ruff yields one ``"ruff: not installed ..."`` line naming the install, a spawn failure or an exit
+code >= 2 one ``"ruff: <reason>"`` line (issue:e6118efc7c50). Never raises.
 
 ``--ignore-noqa`` is deliberate (spec G5: "a deterministic backstop that does not depend
 on any model reading anything"): without it, a bare ``# noqa: TID251`` comment silently
@@ -74,6 +76,20 @@ declared (AC5). The same holds for host-applied agent configuration under
 | `changed` | `List[str]` |  |  |
 
 Returns: `FidelityReport`
+
+## Function `import_gate_diagnostic`
+
+Label `check_banned_imports` findings: ``DeliverySyntaxError:`` when every one is an unparsable file.
+
+Any real ban (or a ruff failure) keeps ``BannedImport:``, so the gate stays fail-closed either way.
+
+`import_gate_diagnostic(violations: List[str]) -> str`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `violations` | `List[str]` |  |  |
+
+Returns: `str`
 
 ## Alias `is_protected_agent_config`
 

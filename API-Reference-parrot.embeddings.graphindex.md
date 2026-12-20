@@ -1,6 +1,6 @@
 # parrot.embeddings.graphindex
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/embeddings/graphindex.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/embeddings/graphindex.py)
 
 GraphIndexEmbedder — framework-side Embedder adapter (FEAT-540 M2).
 
@@ -24,12 +24,14 @@ Provides an in-memory FAISS index for fast similarity search
 | --- | --- | --- | --- |
 | `model_name` | `str` | `'default'` | Name of the embedding model to use via ``EmbeddingRegistry``. |
 | `dimension` | `int` | `384` | Embedding vector dimension.  Must match the model output. Defaults to 384 (all-MiniLM-L6-v2 style). |
+| `model_type` | `str` | `'huggingface'` | Embedding provider passed to ``EmbeddingRegistry`` (``"huggingface"``, ``"openai"``, ``"google"``...). |
 
 Attributes:
 
 | Attribute | Type | Description |
 | --- | --- | --- |
 | `index` | `faiss.IndexFlatL2` |  |
+| `model_key` | `str` | ``"<model_type>:<model_name>"`` — the ``model`` stored with each vector. |
 
 ### Method `GraphIndexEmbedder.embed_nodes`
 

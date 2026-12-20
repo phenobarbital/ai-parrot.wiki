@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.ledger.service
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/service.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/service.py)
 
 LedgerService — application facade for the SDD work ledger (spec §3 Module 6).
 

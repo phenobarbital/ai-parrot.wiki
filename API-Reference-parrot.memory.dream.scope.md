@@ -1,6 +1,6 @@
 # parrot.memory.dream.scope
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/memory/dream/scope.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/memory/dream/scope.py)
 
 Brain scope — map a (tenant, agent) pair to a contained brain directory (FEAT-889 M1).
 
@@ -41,6 +41,22 @@ Returns: `BrainStore`
 Raises:
 
 - `ValueError` — For an unsafe, reserved or escaping tenant id (no directory is created).
+
+### Method `BrainRegistry.find`
+
+Return the scope's store, or ``None`` when the scope does not exist. Creates nothing.
+
+`find(tenant_id: str) -> BrainStore | None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `tenant_id` | `str` |  |  |
+
+Returns: `BrainStore | None`
+
+Raises:
+
+- `ValueError` — For an unsafe, reserved or escaping tenant id.
 
 ### Method `BrainRegistry.known_tenants`
 

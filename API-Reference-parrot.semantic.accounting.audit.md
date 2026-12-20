@@ -1,6 +1,6 @@
 # parrot.semantic.accounting.audit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-semantic/src/parrot/semantic/accounting/audit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-semantic/src/parrot/semantic/accounting/audit.py)
 
 Accounting audit entries on the shared SemanticAuditLedger (FEAT-713 M7).
 

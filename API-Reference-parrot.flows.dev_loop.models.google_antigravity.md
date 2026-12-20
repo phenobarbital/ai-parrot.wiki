@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.models.google_antigravity
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/models/google_antigravity.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/models/google_antigravity.py)
 
 Dispatch profile for the antigravity-preview-09-2026 managed-agent seat (FEAT-966 M6).
 

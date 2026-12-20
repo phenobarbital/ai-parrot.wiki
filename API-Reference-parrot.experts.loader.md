@@ -1,6 +1,6 @@
 # parrot.experts.loader
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/experts/loader.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/experts/loader.py)
 
 Discover and parse expert bundles (FEAT-778 M2).
 

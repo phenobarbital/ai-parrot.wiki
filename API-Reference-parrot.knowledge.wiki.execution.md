@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.execution
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/execution.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/execution.py)
 
 ExecutionWikiRecorder — crew/flow execution content in the LLM Wiki plane.
 

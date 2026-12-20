@@ -1,6 +1,6 @@
 # parrot.registry.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/registry/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/registry/registry.py)
 
 Agent Auto-Registration System for AI-Parrot.
 
@@ -89,6 +89,42 @@ at the beginning of the startup sequence.
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `app` | `Any` |  | The aiohttp ``web.Application`` instance. |
+
+### Method `AgentRegistry.has_agent_policy`
+
+Whether policy rules were loaded into the PDP for agent ``name`` by this registry.
+
+Recorded by ``_collect_and_register_policies`` and ``register_db_bot_policies`` after
+``load_policies`` succeeds. Policies loaded from policy files are not recorded (spec §7).
+
+This is a declaration record only: ``False`` is not evidence that the shared evaluator
+holds no file-loaded policy covering ``agent:<name>``. Callers gating access on this
+result (``find_capability``, ``make_serve_guard``) rely on
+``parrot.auth.agent_guard.agent_access_allowed`` to perform that additional
+resource-policy lookup before treating the agent as public.
+
+`has_agent_policy(name: str) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `name` | `str` |  | The agent/bot name. |
+
+Returns: `bool` — ``True`` when this registry loaded policy rules for ``name`` into the PDP.
+
+### Method `AgentRegistry.agent_policy_ready`
+
+Whether every declared policy source for this agent loaded successfully.
+
+An agent with no declarations is ready. A successful load clears only its own
+source, so a failed class/config declaration cannot be masked by a DB load.
+
+`agent_policy_ready(name: str) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `name` | `str` |  | The agent/bot name. |
+
+Returns: `bool` — ``True`` when no declared policy source for ``name`` is outstanding.
 
 ### Method `AgentRegistry.register_db_bot_policies`
 
@@ -500,7 +536,7 @@ Perform deterministic capability lookup with optional caller grant filtering.
 Never calls an LLM or an embedding function. When ``caller`` is given,
 a missing or empty grant fails closed.
 
-`find_capability(query: str, *, caller: Optional[str] = None, limit: int = 5, include_remote: bool = True) -> List[CapabilityMatch]`
+`find_capability(query: str, *, caller: Optional[str] = None, limit: int = 5, include_remote: bool = True, viewer: 'PermissionContext | None' = None, enforce_agent_policy: bool = False) -> List[CapabilityMatch]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -508,6 +544,8 @@ a missing or empty grant fails closed.
 | `caller` | `Optional[str]` | `None` | Optional registered caller whose grant scopes constrain matches. |
 | `limit` | `int` | `5` | Maximum number of ranked matches to return. |
 | `include_remote` | `bool` | `True` | Whether entries with remote locality are eligible. |
+| `viewer` | `'PermissionContext \| None'` | `None` | Identity of the user the lookup acts for, evaluated against each matched agent's PBAC policy when ``enforce_agent_policy`` is true. |
+| `enforce_agent_policy` | `bool` | `False` | When true, drop matches whose agent fails ``agent_access_allowed`` before ranking and the limit, so a denied agent never consumes a result slot. Defaults to false, preserving the previous behaviour exactly. |
 
 Returns: `List[CapabilityMatch]` — Ranked capability matches permitted for the caller.
 
@@ -670,6 +708,10 @@ Re-exported from [`parrot.mcp.MCPServerConfig`](API-Reference-parrot.mcp).
 ## Alias `ModelConfig`
 
 Re-exported from [`parrot.models.basic.ModelConfig`](API-Reference-parrot.models.basic).
+
+## Alias `PermissionContext`
+
+Re-exported from [`parrot.auth.permission.PermissionContext`](API-Reference-parrot.auth.permission).
 
 ## Alias `PolicyRuleConfig`
 

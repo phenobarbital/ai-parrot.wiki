@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.sources.query_slug
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/query_slug.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/query_slug.py)
 
 QuerySlugSource and MultiQuerySlugSource implementations.
 

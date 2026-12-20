@@ -1,6 +1,6 @@
 # parrot.memory.skills.mixin
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/memory/skills/mixin.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/memory/skills/mixin.py)
 
 Deprecated: use parrot.skills.mixin instead.
 
@@ -73,6 +73,10 @@ Re-exported from [`parrot.skills.mixin.SkillRouter`](API-Reference-parrot.skills
 ## Alias `SkillRoutingIndex`
 
 Re-exported from [`parrot.skills.mixin.SkillRoutingIndex`](API-Reference-parrot.skills.mixin).
+
+## Alias `SkillTriggerConflict`
+
+Re-exported from [`parrot.skills.mixin.SkillTriggerConflict`](API-Reference-parrot.skills.mixin).
 
 ## Alias `SkillTurn`
 

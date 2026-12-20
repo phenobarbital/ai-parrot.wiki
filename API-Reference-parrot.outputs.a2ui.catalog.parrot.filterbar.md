@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog.parrot.filterbar
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/filterbar.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/filterbar.py)
 
 A2UI ``FilterBar`` catalog component (Module 5, FEAT-493 TASK-2715 — net-new).
 

@@ -1,6 +1,6 @@
 # parrot.datacatalog.catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/datacatalog/catalog.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/datacatalog/catalog.py)
 
 Resolve catalog rows into immutable per-caller capabilities.
 
@@ -127,7 +127,11 @@ Returns: `str`
 
 ### Method `CatalogView.datasources`
 
-Copy visible descriptors, resolve env DSNs and add tenant/provenance metadata.
+Return catalog entries suitable for replay by the dataset manager.
+
+Publications (semantic_model entries) are excluded. For each remaining entry,
+the payload is copied with the exposed name, optional DSN from the connection
+environment, and tenant-based permanent filters applied.
 
 `datasources() -> list[BaseModel]`
 
@@ -153,6 +157,42 @@ Cache source rows, never caller visibility or a resolved view.
 | `ttl` | `float \| None` | `None` |  |
 | `authenticated_clearance` | `Confidentiality \| None` | `None` |  |
 
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `generation` | `int` | Invalidation generation of the neutral caches this catalog reads (the owner's when borrowed).  :meth:`invalidate` increments it, so a holder of state derived from a resolved view can tell that the view must be resolved again. |
+
+### Method `DataCatalog.is_compatible_with`
+
+Return True when ``owner`` has the same store, TTL and exact grant.
+
+The same store means the same object, or the same type and value identity (for
+``PgCatalogStore``, the same DSN). This is the single compatibility gate for both
+neutral-metadata sharing and public snapshot handoff. The comparison is exact: a
+strict subset grant, a broader grant, a disjoint grant or a changed tenant pin is
+incompatible.
+
+`is_compatible_with(owner: DataCatalog) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `owner` | `DataCatalog` |  |  |
+
+Returns: `bool`
+
+### Method `DataCatalog.share_metadata_from`
+
+Borrow compatible neutral caches only. On mismatch keep isolated caches and resolve normally.
+
+`share_metadata_from(owner: DataCatalog) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `owner` | `DataCatalog` |  |  |
+
+Returns: `bool`
+
 ### Method `DataCatalog.from_config`
 
 Normalize a declarative grant; reject the sentinel here.
@@ -177,9 +217,30 @@ Intersect grant, tenant, shadowing, active status and per-call clearance.
 
 Returns: `CatalogView`
 
+### Method `DataCatalog.resolve_semantic_binding`
+
+Return one publication and only its mapped tables. Raise CatalogAccessDenied on incomplete or ambiguous scope.
+
+The full graph is authorized against a fresh, uncached view: the publication and
+every mapped physical table must be visible to this same caller, active, of kind
+table, on one canonical driver and one connection identity. The returned view is
+narrowed to the mapped table entries while the hidden shared-table and slug guard
+key sets are preserved, so tenant predicates from outside the visible subset still
+apply. Every denial raises :class:`CatalogAccessDenied` without exposing hidden
+names, and the narrowed view is never serialized to the agent.
+
+`resolve_semantic_binding(caller: CallerScope, catalog_ref: str) -> tuple[ResolvedEntry, CatalogView]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `caller` | `CallerScope` |  |  |
+| `catalog_ref` | `str` |  |  |
+
+Returns: `tuple[ResolvedEntry, CatalogView]`
+
 ### Method `DataCatalog.invalidate`
 
-Drop row caches after a local mutation.
+Drop row caches after a local mutation, fencing shared and dependent generations.
 
 `invalidate() -> None`
 
@@ -218,6 +279,10 @@ Re-exported from [`parrot.tools.dataset_manager.sources.rls.inject_rls_sql`](API
 ## Alias `is_cte_reference`
 
 Re-exported from [`parrot.utils.sql_cte.is_cte_reference`](API-Reference-parrot.utils.sql_cte).
+
+## Alias `physical_table_identity`
+
+Re-exported from [`parrot.datacatalog.models.physical_table_identity`](API-Reference-parrot.datacatalog.models).
 
 ## Alias `physical_tables`
 

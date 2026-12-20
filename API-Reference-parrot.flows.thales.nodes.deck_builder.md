@@ -1,6 +1,6 @@
 # parrot.flows.thales.nodes.deck_builder
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/thales/nodes/deck_builder.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/thales/nodes/deck_builder.py)
 
 DeckBuilderNode — per-angle OR-join fan-in -> ResearchDeck (FEAT-425 Module 3).
 

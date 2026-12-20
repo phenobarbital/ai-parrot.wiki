@@ -1,6 +1,6 @@
 # parrot.integrations.msteams.graph
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/graph.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/graph.py)
 
 Minimal async Microsoft Graph client for the Teams HITL channel.
 

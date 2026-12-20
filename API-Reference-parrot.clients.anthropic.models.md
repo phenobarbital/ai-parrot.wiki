@@ -1,10 +1,10 @@
 # parrot.clients.anthropic.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-anthropic/src/parrot/clients/anthropic/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-client-anthropic/src/parrot/clients/anthropic/models.py)
 
 ## Class `ClaudeModel`
 
-Enum for Claude models.
+Claude API model catalog, excluding retired models.
 
 Aliases (no date suffix) always resolve to the latest version of that
 model family and may change as Anthropic releases updates.  Dated

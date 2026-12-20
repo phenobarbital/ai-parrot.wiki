@@ -1,6 +1,6 @@
 # parrot.memory.dream.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/memory/dream/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/memory/dream/toolkit.py)
 
 BrainAdminToolkit — administrator-only inspection of an agent's brain (FEAT-889 M6).
 
@@ -68,7 +68,10 @@ Returns: `dict[str, Any] | None`
 
 ### Method `BrainAdminToolkit.cycle_status`
 
-Lease holder flag, known tenants and each tenant's cycle state.
+Lease holder flag, each tenant's cycle state and its count of forgotten pages still to delete.
+
+A forgotten page is never readable, but a count that stays above zero means its deletion keeps
+failing or no process runs the scheduler. ``None`` means the count could not be read.
 
 `cycle_status() -> dict[str, Any]`
 

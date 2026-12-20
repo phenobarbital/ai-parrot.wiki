@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.glossary.render
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/glossary/render.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/glossary/render.py)
 
 Render glossary matches into a prompt block within a budget (FEAT-917). Standard library only.
 

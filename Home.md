@@ -1,7 +1,7 @@
 # Technical Reference
 
-Release: `3.0.0`
-Commit: `504ee4414c19ded90ee94a609819697e9eec3096`
+Release: `3.1.0`
+Commit: `94465b06fbe4d3a0aa898068662c98af7236767f`
 [Informative site](https://phenobarbital.github.io/ai-parrot/docs/)
 
 
@@ -28,17 +28,20 @@ Commit: `504ee4414c19ded90ee94a609819697e9eec3096`
 
 ## Clients
 
-9 page(s)
+12 page(s)
 
 - [AbstractClient: The Provider Client Family](Clients-AbstractClient-The-Provider-Client-Family)
 - [Anthropic client](Clients-Anthropic-client)
+- [Bedrock Converse and Nova text clients](Clients-Bedrock-Converse-and-Nova-text-clients)
 - [Bedrock Mantle Client](Clients-Bedrock-Mantle-Client)
 - [Gemini 4 native client](Clients-Gemini-4-native-client)
+- [Google thinking policy](Clients-Google-thinking-policy)
 - [TypeSafe System One Client (`JevClient`)](Clients-TypeSafe-System-One-Client-%28%60JevClient%60%29)
 - [Meta Model API Client (Muse Spark)](Clients-Meta-Model-API-Client-%28Muse-Spark%29)
 - [OpenAI Compatible Client Base (`OpenAIBaseClient`)](Clients-OpenAI-Compatible-Client-Base-%28%60OpenAIBaseClient%60%29)
 - [Per Loop LLM Client Cache](Clients-Per-Loop-LLM-Client-Cache)
 - [Question Token Budgets (Bedrock Converse, Nova text, Bedrock Mantle)](Clients-Question-Token-Budgets-%28Bedrock-Converse%2C-Nova-text%2C-Bedrock-Mantle%29)
+- [Tool Loop Guards: Duplicate Failure Blocking and Spiral Halts](Clients-Tool-Loop-Guards-Duplicate-Failure-Blocking-and-Spiral-Halts)
 
 
 ## Bots & Agents
@@ -106,7 +109,7 @@ Commit: `504ee4414c19ded90ee94a609819697e9eec3096`
 
 ## Knowledge
 
-24 page(s)
+27 page(s)
 
 - [Bookstore Agentic Retrieval](Knowledge-Bookstore-Agentic-Retrieval)
 - [Bookstore in Codex](Knowledge-Bookstore-in-Codex)
@@ -118,17 +121,20 @@ Commit: `504ee4414c19ded90ee94a609819697e9eec3096`
 - [Luau parser resource policy (FEAT 532 TASK 2896)](Knowledge-Luau-parser-resource-policy-%28FEAT-532-TASK-2896%29)
 - [Glossary of Terms (FEAT 917)](Knowledge-Glossary-of-Terms-%28FEAT-917%29)
 - [GraphIndex core seams (FEAT 540)](Knowledge-GraphIndex-core-seams-%28FEAT-540%29)
+- [Email graph](Knowledge-Email-graph)
 - [GraphIndex — Structured Knowledge Graph Indexing](Knowledge-GraphIndex-%E2%80%94-Structured-Knowledge-Graph-Indexing)
 - [Local Knowledge Base](Knowledge-Local-Knowledge-Base)
 - [Procedure Graph — Assembly Manuals (FEAT 601)](Knowledge-Procedure-Graph-%E2%80%94-Assembly-Manuals-%28FEAT-601%29)
 - [Ontology backend programme](Knowledge-Ontology-backend-programme)
 - [Ontology governed operations](Knowledge-Ontology-governed-operations)
+- [Ontology knowledge planes](Knowledge-Ontology-knowledge-planes)
 - [SQLite ontology instance store](Knowledge-SQLite-ontology-instance-store)
 - [Ontology vocabulary store](Knowledge-Ontology-vocabulary-store)
 - [PageIndex Agentic Retrieval and Citations](Knowledge-PageIndex-Agentic-Retrieval-and-Citations)
 - [PageIndex Generation Publication](Knowledge-PageIndex-Generation-Publication)
 - [PageIndex Layout Structure Builder](Knowledge-PageIndex-Layout-Structure-Builder)
 - [PageIndex Local MCP Toolkit](Knowledge-PageIndex-Local-MCP-Toolkit)
+- [PageIndex Partial Search](Knowledge-PageIndex-Partial-Search)
 - [PageIndex Segment Store](Knowledge-PageIndex-Segment-Store)
 - [PageIndex Tree Optimizer](Knowledge-PageIndex-Tree-Optimizer)
 - [PageIndex — Tree Based RAG for Document Retrieval](Knowledge-PageIndex-%E2%80%94-Tree-Based-RAG-for-Document-Retrieval)
@@ -136,12 +142,14 @@ Commit: `504ee4414c19ded90ee94a609819697e9eec3096`
 
 ## Tools & Toolkits
 
-35 page(s)
+38 page(s)
 
 - [ArxivTool for AI Parrot](Tools-%26-Toolkits-ArxivTool-for-AI-Parrot)
 - [Accounting metrics layer](Tools-%26-Toolkits-Accounting-metrics-layer)
+- [Agent datasets.yaml](Tools-%26-Toolkits-Agent-datasets.yaml)
 - [Tool Result Compression Pipeline (FEAT 380)](Tools-%26-Toolkits-Tool-Result-Compression-Pipeline-%28FEAT-380%29)
 - [Data Catalog](Tools-%26-Toolkits-Data-Catalog)
+- [Dataset background refresh](Tools-%26-Toolkits-Dataset-background-refresh)
 - [Dataset Context Profiles](Tools-%26-Toolkits-Dataset-Context-Profiles)
 - [DatasetManager Implementation Walkthrough](Tools-%26-Toolkits-DatasetManager-Implementation-Walkthrough)
 - [FredAPITool Documentation](Tools-%26-Toolkits-FredAPITool-Documentation)
@@ -151,6 +159,7 @@ Commit: `504ee4414c19ded90ee94a609819697e9eec3096`
 - [Expose Toolkits as Local MCP (`parrot mcp local`)](Tools-%26-Toolkits-Expose-Toolkits-as-Local-MCP-%28%60parrot-mcp-local%60%29)
 - [MultiStoreSearch Toolkit — Multi Origin Retrieval for Agents](Tools-%26-Toolkits-MultiStoreSearch-Toolkit-%E2%80%94-Multi-Origin-Retrieval-for-Agents)
 - [Supervised Obscura Browser Integration](Tools-%26-Toolkits-Supervised-Obscura-Browser-Integration)
+- [OdooFieldServiceToolkit](Tools-%26-Toolkits-OdooFieldServiceToolkit)
 - [OdooHelpdeskToolkit — Softhealer helpdesk on Odoo 19](Tools-%26-Toolkits-OdooHelpdeskToolkit-%E2%80%94-Softhealer-helpdesk-on-Odoo-19)
 - [OdooToolkit Capabilities](Tools-%26-Toolkits-OdooToolkit-Capabilities)
 - [QuerysourceToolkit](Tools-%26-Toolkits-QuerysourceToolkit)
@@ -232,7 +241,7 @@ Commit: `504ee4414c19ded90ee94a609819697e9eec3096`
 
 ## MCP & A2A
 
-11 page(s)
+12 page(s)
 
 - [A2A Secure Communication Demo](MCP-%26-A2A-A2A-Secure-Communication-Demo)
 - [Agent as a Local MCP Server (parrot toolkits install agent)](MCP-%26-A2A-Agent-as-a-Local-MCP-Server-%28parrot-toolkits-install-agent%29)
@@ -242,6 +251,7 @@ Commit: `504ee4414c19ded90ee94a609819697e9eec3096`
 - [Create and configure agent](MCP-%26-A2A-Create-and-configure-agent)
 - [Roost — local inter agent sub protocol](MCP-%26-A2A-Roost-%E2%80%94-local-inter-agent-sub-protocol)
 - [Roost carriers](MCP-%26-A2A-Roost-carriers)
+- [Governed peer consultation over Roost](MCP-%26-A2A-Governed-peer-consultation-over-Roost)
 - [Roost performatives, protocols and obligations](MCP-%26-A2A-Roost-performatives%2C-protocols-and-obligations)
 - [Simple Mcp Server](MCP-%26-A2A-Simple-Mcp-Server)
 - [SimpleMCPServer Configuration](MCP-%26-A2A-SimpleMCPServer-Configuration)
@@ -279,7 +289,7 @@ Commit: `504ee4414c19ded90ee94a609819697e9eec3096`
 
 ## Integrations
 
-39 page(s)
+41 page(s)
 
 - [WhatsApp + AutonomousOrchestrator Integration](Integrations-WhatsApp-%2B-AutonomousOrchestrator-Integration)
 - [Audio Form Voice Modes — Developer Guide](Integrations-Audio-Form-Voice-Modes-%E2%80%94-Developer-Guide)
@@ -291,6 +301,7 @@ Commit: `504ee4414c19ded90ee94a609819697e9eec3096`
 - [Fireflies Agent Examples](Integrations-Fireflies-Agent-Examples)
 - [HITL Audit and Lifecycle Events](Integrations-HITL-Audit-and-Lifecycle-Events)
 - [HITL Tool Call Confirmation (FEAT 235)](Integrations-HITL-Tool-Call-Confirmation-%28FEAT-235%29)
+- [HITL decision comments (FEAT 996)](Integrations-HITL-decision-comments-%28FEAT-996%29)
 - [Teams HITL Channel Setup Guide (FEAT 205)](Integrations-Teams-HITL-Channel-Setup-Guide-%28FEAT-205%29)
 - [HITL Tier Callbacks and Requester Confirmation (FEAT 940)](Integrations-HITL-Tier-Callbacks-and-Requester-Confirmation-%28FEAT-940%29)
 - [JiraSpecialist Prompt Layer Stack](Integrations-JiraSpecialist-Prompt-Layer-Stack)
@@ -304,6 +315,7 @@ Commit: `504ee4414c19ded90ee94a609819697e9eec3096`
 - [Migration Guide: FEAT 202 — ai parrot integrations](Integrations-Migration-Guide-FEAT-202-%E2%80%94-ai-parrot-integrations)
 - [Connections on Microsoft Teams](Integrations-Connections-on-Microsoft-Teams)
 - [MS Teams Toolkit for AI Parrot](Integrations-MS-Teams-Toolkit-for-AI-Parrot)
+- [Configure a Git agent for several repositories](Integrations-Configure-a-Git-agent-for-several-repositories)
 - [Nova Sonic Voice Protocol Reference](Integrations-Nova-Sonic-Voice-Protocol-Reference)
 - [Office 365 OAuth 2.0 (Delegated) — AI Parrot Integration](Integrations-Office-365-OAuth-2.0-%28Delegated%29-%E2%80%94-AI-Parrot-Integration)
 - [PR Review Command — Setup Guide](Integrations-PR-Review-Command-%E2%80%94-Setup-Guide)
@@ -324,7 +336,7 @@ Commit: `504ee4414c19ded90ee94a609819697e9eec3096`
 
 ## Outputs & A2UI
 
-30 page(s)
+31 page(s)
 
 - [Catalog driven A2UI Authoring Skill](Outputs-%26-A2UI-Catalog-driven-A2UI-Authoring-Skill)
 - [A2UI Linked Surfaces (FEAT 598)](Outputs-%26-A2UI-A2UI-Linked-Surfaces-%28FEAT-598%29)
@@ -336,6 +348,7 @@ Commit: `504ee4414c19ded90ee94a609819697e9eec3096`
 - [FormDesigner Audio Renderer](Outputs-%26-A2UI-FormDesigner-Audio-Renderer)
 - [Form Designer — Autonomous FormSchema Persistence (Standalone Forms)](Outputs-%26-A2UI-Form-Designer-%E2%80%94-Autonomous-FormSchema-Persistence-%28Standalone-Forms%29)
 - [Form Designer — Conditional Sections: Pre/Post Dependencies](Outputs-%26-A2UI-Form-Designer-%E2%80%94-Conditional-Sections-Pre-Post-Dependencies)
+- [FileEnvelope photo_uuid](Outputs-%26-A2UI-FileEnvelope-photo_uuid)
 - [FormBuilder — LLM answer plausibility enforcement](Outputs-%26-A2UI-FormBuilder-%E2%80%94-LLM-answer-plausibility-enforcement)
 - [FormDesigner — orphan upload cleanup (FEAT 731)](Outputs-%26-A2UI-FormDesigner-%E2%80%94-orphan-upload-cleanup-%28FEAT-731%29)
 - [FormDesigner — public response controls](Outputs-%26-A2UI-FormDesigner-%E2%80%94-public-response-controls)
@@ -492,7 +505,7 @@ Commit: `504ee4414c19ded90ee94a609819697e9eec3096`
 
 ## API Reference
 
-3454 page(s)
+3496 page(s)
 
 - [API Reference](API-Reference)
 

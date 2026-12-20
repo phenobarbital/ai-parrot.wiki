@@ -1,6 +1,6 @@
 # parrot_tools.google.audio_utils
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/google/audio_utils.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/google/audio_utils.py)
 
 Audio utilities for Google Lyria PCM streaming and WAV framing.
 

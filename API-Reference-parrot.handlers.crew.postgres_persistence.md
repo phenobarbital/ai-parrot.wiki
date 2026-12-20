@@ -1,6 +1,6 @@
 # parrot.handlers.crew.postgres_persistence
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/crew/postgres_persistence.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/handlers/crew/postgres_persistence.py)
 
 Durable crew definition rows and deletion tombstones.
 

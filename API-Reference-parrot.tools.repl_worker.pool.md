@@ -1,6 +1,6 @@
 # parrot.tools.repl_worker.pool
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/repl_worker/pool.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/repl_worker/pool.py)
 
 Worker pool lifecycle: prewarm, TTL eviction, ceiling, crash restart (FEAT-380 Module 4).
 
@@ -15,9 +15,14 @@ everything about *which* worker serves *which* session, and for how long:
 - **Concurrency ceiling** (AC12): ``max_workers`` if set, else
   ``max(4, cpu_count())`` capped at 16. At the ceiling, :meth:`acquire`
   raises :class:`WorkerPoolExhaustedError` immediately — no queueing.
+- **Admission** (FEAT-1046): every worker holds one pool slot and one
+  process-wide slot from before its spawn until its exit is confirmed.
 - **Idle TTL** (AC12): a session's worker idle longer than
   ``idle_ttl_seconds`` is killed and unmapped; a later ``acquire`` for that
-  session spawns fresh (the namespace is intentionally gone).
+  session spawns fresh (the namespace is intentionally gone). Once the pool
+  holds no session and has been unused for that long, its prewarmed spares
+  are killed too; the next `acquire` tops them up again. A borrowed worker
+  (acquired, not yet released) is never evicted.
 - **Crash restart**: a session whose worker died gets a fresh one on its
   next ``acquire`` — the *interrupted* call's namespace-loss error was
   already reported by ``WorkerHandle.execute()`` at the time of the crash;
@@ -27,6 +32,10 @@ everything about *which* worker serves *which* session, and for how long:
   prewarmed) — zero live workers survive a clean host shutdown on any
   platform. `PR_SET_PDEATHSIG` (Linux-only, applied worker-side in
   ``worker.py``) is the portable backstop for an UNCLEAN host death.
+
+## Alias `ReplWorkerBudget`
+
+Re-exported from [`parrot.tools.repl_worker.registry.ReplWorkerBudget`](API-Reference-parrot.tools.repl_worker.registry).
 
 ## Alias `WorkerBootstrapError`
 
@@ -50,6 +59,7 @@ Prewarmed pool + lifecycle (TTL eviction, ceiling, orphan reaping).
 | `output_dir` | `Optional[str]` | `None` | Shared output directory for plots/reports, passed to every spawned :class:`WorkerHandle`. |
 | `repl_kwargs` | `Optional[dict[str, Any]]` | `None` | Extra ``PythonREPLTool`` constructor kwargs mirrored on every worker's internal instance (e.g. ``return_plot_as_base64``, TASK-1943). |
 | `executor` | `Optional[concurrent.futures.Executor]` | `None` | Dedicated executor passed through to every :class:`WorkerHandle` this pool spawns (code-review fix, AC1). When ``None`` (default), each spawned handle creates its own small self-owned executor instead — either way, no worker's blocking I/O ever touches the event loop's shared default executor. Pass ``PythonREPLTool._repl_executor`` here to route an entire session's worker I/O through one specific dedicated pool. |
+| `clock` | `Callable[[], float]` | `time.monotonic` | Monotonic clock driving idle TTL and the restart window. Retirement deadlines always use ``time.monotonic()``, which is what :class:`WorkerHandle` compares them against. |
 
 ### Method `WorkerPool.memory_summary`
 
@@ -87,12 +97,29 @@ Returns: `WorkerHandle` — A live :class:`WorkerHandle` bound to ``session_id``
 
 Raises:
 
+- `RuntimeError` — The pool has been shut down and admits no sessions.
 - `WorkerPoolExhaustedError` — The concurrency ceiling is reached and
 ``session_id`` doesn't already have a live worker.
 
+### Method `WorkerPool.retire_session`
+
+Retire only the matching generation or defer until release. Propagate teardown errors.
+
+`retire_session(session_id: str) -> Literal['retired', 'scheduled', 'no_worker']`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `session_id` | `str` |  | The session whose worker is retired. |
+
+Returns: `Literal['retired', 'scheduled', 'no_worker']` — ``"retired"`` for an idle worker (exit confirmed), ``"scheduled"`` when it is borrowed (retired at the last release) and ``"no_worker"`` for an unknown session.
+
 ### Method `WorkerPool.release`
 
-Mark ``session_id``'s worker as freshly active (resets its TTL clock).
+Return one borrow and reset the TTL clock of ``session_id``'s worker.
+
+When this was the last borrow, a generation scheduled by
+:meth:`retire_session` is detached and retired. Retirement failures are
+logged, never raised: a release must not mask the operation's result.
 
 `release(session_id: str) -> None`
 
@@ -102,23 +129,21 @@ Mark ``session_id``'s worker as freshly active (resets its TTL clock).
 
 ### Method `WorkerPool.shutdown`
 
-Kill every worker (bound and prewarmed) and stop the maintenance loop.
+Fence admission, retire healthy workers via EOF, escalate on deadline and join cleanup once.
 
-Leaves zero live workers behind, on any platform (AC12).
+Leaves zero live workers behind, on any platform (AC12). The first
+call creates one retained cleanup task and every caller awaits it
+through :func:`asyncio.shield`, so a cancelled caller — or a second
+concurrent/repeated close — can never interrupt or duplicate the
+sweep. The `_started = False` guard against in-flight top-ups stays:
+a top-up cancelled mid-spawn observes it and kills its own worker
+rather than resurrecting it into an already-closed pool.
 
-Code-review fix: previously, a `_top_up_prewarmed()` background task
-that was mid-spawn when `shutdown()` ran could finish afterward and
-append its freshly-spawned worker into `self._prewarmed` — a
-process this method had already "finished" cleaning up and would
-never kill. `self._started = False` is now set FIRST (before
-anything else), so any in-flight top-up observes it (under the
-lock, both before AND after its own spawn) and kills its own worker
-instead of resurrecting it into a pool that already reported zero
-live workers. Tracked background tasks are also cancelled/awaited
-as a best-effort head start (cancellation can't interrupt a spawn
-already in flight, hence the belt-and-suspenders `_started` check).
+`shutdown(*, deadline: Optional[float] = None) -> None`
 
-`shutdown() -> None`
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `deadline` | `Optional[float]` | `None` | Absolute ``time.monotonic()`` drain deadline already running for the caller; defaults to a full budget from now. Only the first call's deadline applies. |
 
 ## Class `WorkerPoolExhaustedError`
 

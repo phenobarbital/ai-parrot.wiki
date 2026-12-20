@@ -1,6 +1,6 @@
 # parrot.embeddings.catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/embeddings/catalog.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/embeddings/catalog.py)
 
 Curated catalog of supported embedding models.
 

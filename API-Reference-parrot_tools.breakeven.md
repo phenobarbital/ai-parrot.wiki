@@ -1,15 +1,15 @@
 # parrot_tools.breakeven
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/breakeven.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/breakeven.py)
 
 BreakEvenAnalysisTool — threshold and root-finding analysis.
 
 Finds the variable value where a target metric reaches a specified threshold.
 Uses scipy.optimize.brentq for root finding.
 
-## Alias `AbstractTool`
+## Alias `AnalysisDataTool`
 
-Re-exported from `parrot_tools.abstract.AbstractTool`.
+Re-exported from [`parrot_tools._analysis_data.AnalysisDataTool`](API-Reference-parrot_tools._analysis_data).
 
 ## Class `BreakEvenAnalysisTool`
 
@@ -20,7 +20,7 @@ using root-finding algorithms.
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `**kwargs` |  | `{}` |  |
+| `**kwargs` | `Any` | `{}` |  |
 
 Attributes:
 
@@ -43,6 +43,8 @@ Fields:
 | `variable_range` | `Optional[List[float]]` | `None` | Search range [min, max]. If None, uses 0 to 10x current value |
 | `fixed_changes` | `Dict[str, float]` |  | Fixed changes to apply before solving (e.g., {'warehouses': 4}) |
 | `derived_metrics` | `List[DerivedMetric]` |  |  |
+| `domain` | `Literal['real', 'integer']` | `'real'` | Continuous root finding or exact bounded integer enumeration |
+| `step` | `float` | `1.0` | Positive step for integer enumeration |
 
 ## Alias `DerivedMetric`
 

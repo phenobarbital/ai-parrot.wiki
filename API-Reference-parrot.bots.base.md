@@ -1,6 +1,6 @@
 # parrot.bots.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/bots/base.py)
 
 BaseBot - Concrete implementation of AbstractBot.
 
@@ -40,6 +40,12 @@ with support for:
 
 Subclasses can override these methods to customize behavior or use them
 as-is for standard bot functionality.
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `hitl_journal` | `Optional[HitlEventJournal]` | Return the bound HITL journal without exposing writable storage.  Unbound bots return ``None`` so journal-aware ingress stays a no-op. |
 
 ### Method `BaseBot.bind_hitl_journal`
 
@@ -310,6 +316,10 @@ Re-exported from [`parrot.memory.agent_memory.runtime.bind_memory_scope`](API-Re
 
 Re-exported from [`parrot.memory.agent_memory.attribution.bind_tool_event_capture`](API-Reference-parrot.memory.agent_memory.attribution).
 
+## Alias `bind_tool_sources`
+
+Re-exported from [`parrot.tools.sources.bind_tool_sources`](API-Reference-parrot.tools.sources).
+
 ## Alias `current_agent_name`
 
 Re-exported from [`parrot.observability.context.current_agent_name`](API-Reference-parrot.observability.context).
@@ -354,6 +364,14 @@ Re-exported from [`parrot.human.ingress.hitl_message_scope`](API-Reference-parro
 
 Re-exported from [`parrot.bots.internal_call.in_internal_llm_call`](API-Reference-parrot.bots.internal_call).
 
+## Alias `measured_turn`
+
+Re-exported from [`parrot.bots.abstract.measured_turn`](API-Reference-parrot.bots.abstract).
+
+## Alias `merge_source_documents`
+
+Re-exported from [`parrot.tools.sources.merge_source_documents`](API-Reference-parrot.tools.sources).
+
 ## Alias `note_memory_exposure`
 
 Re-exported from [`parrot.memory.agent_memory.attribution.note_memory_exposure`](API-Reference-parrot.memory.agent_memory.attribution).
@@ -369,6 +387,10 @@ Re-exported from [`parrot.memory.agent_memory.runtime.reset_memory_scope`](API-R
 ## Alias `reset_tool_event_capture`
 
 Re-exported from [`parrot.memory.agent_memory.attribution.reset_tool_event_capture`](API-Reference-parrot.memory.agent_memory.attribution).
+
+## Alias `reset_tool_sources`
+
+Re-exported from [`parrot.tools.sources.reset_tool_sources`](API-Reference-parrot.tools.sources).
 
 ## Alias `scoped_permission_context`
 

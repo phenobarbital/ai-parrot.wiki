@@ -1,6 +1,6 @@
 # parrot.cli.toolkits
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/cli/toolkits.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/cli/toolkits.py)
 
 `parrot toolkits` — install and manage local MCP toolkit servers (FEAT-570).
 
@@ -9,9 +9,9 @@ so core attaches a sibling top-level command instead (precedent: `mcp-local`).
 
 wikitoolkit is deliberately invisible here — it stays owned by `parrot claude install`.
 
-## Alias `LinkedWorktreeError`
+## Alias `InstallTargetError`
 
-Re-exported from [`parrot.launcher.LinkedWorktreeError`](API-Reference-parrot.launcher).
+Re-exported from [`parrot.launcher.InstallTargetError`](API-Reference-parrot.launcher).
 
 ## Function `disable`
 

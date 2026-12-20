@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.schema.graph_adapters
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/schema/graph_adapters.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/schema/graph_adapters.py)
 
 Bounded PostgreSQL and BigQuery transport adapters for graph snapshots.
 

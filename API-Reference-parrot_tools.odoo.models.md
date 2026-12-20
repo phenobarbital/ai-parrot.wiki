@@ -1,6 +1,6 @@
 # parrot_tools.odoo.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/odoo/models/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/odoo/models/__init__.py)
 
 Pydantic models exposed by the Odoo toolkit.
 
@@ -56,6 +56,14 @@ Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.CancelTicketInput`](
 
 Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.CloseTicketInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
 
+## Alias `CompleteFsoActivitiesInput`
+
+Re-exported from [`parrot_tools.odoo.models.fieldservice_inputs.CompleteFsoActivitiesInput`](API-Reference-parrot_tools.odoo.models.fieldservice_inputs).
+
+## Alias `CompleteFsoInput`
+
+Re-exported from [`parrot_tools.odoo.models.fieldservice_inputs.CompleteFsoInput`](API-Reference-parrot_tools.odoo.models.fieldservice_inputs).
+
 ## Alias `ConfirmSaleOrderInput`
 
 Re-exported from [`parrot_tools.odoo.models.inputs.ConfirmSaleOrderInput`](API-Reference-parrot_tools.odoo.models.inputs).
@@ -83,6 +91,10 @@ Re-exported from [`parrot_tools.odoo.models.inputs.CreateRecordsInput`](API-Refe
 ## Alias `CreateResult`
 
 Re-exported from [`parrot_tools.odoo.models.envelopes.CreateResult`](API-Reference-parrot_tools.odoo.models.envelopes).
+
+## Alias `CreateReturnDraftInput`
+
+Re-exported from [`parrot_tools.odoo.models.fieldservice_inputs.CreateReturnDraftInput`](API-Reference-parrot_tools.odoo.models.fieldservice_inputs).
 
 ## Alias `CreateSlaPolicyInput`
 
@@ -120,9 +132,73 @@ Re-exported from [`parrot_tools.odoo.models.inputs.FieldsGetInput`](API-Referenc
 
 Re-exported from [`parrot_tools.odoo.models.inputs.FindPartnerInput`](API-Reference-parrot_tools.odoo.models.inputs).
 
+## Alias `FsmActivitiesResult`
+
+Re-exported from [`parrot_tools.odoo.models.fieldservice_envelopes.FsmActivitiesResult`](API-Reference-parrot_tools.odoo.models.fieldservice_envelopes).
+
+## Alias `FsmActivity`
+
+Re-exported from [`parrot_tools.odoo.models.fieldservice_entities.FsmActivity`](API-Reference-parrot_tools.odoo.models.fieldservice_entities).
+
+## Alias `FsmActivityOutcome`
+
+Re-exported from [`parrot_tools.odoo.models.fieldservice_envelopes.FsmActivityOutcome`](API-Reference-parrot_tools.odoo.models.fieldservice_envelopes).
+
+## Alias `FsmLocation`
+
+Re-exported from [`parrot_tools.odoo.models.fieldservice_entities.FsmLocation`](API-Reference-parrot_tools.odoo.models.fieldservice_entities).
+
+## Alias `FsmMoveLine`
+
+Re-exported from [`parrot_tools.odoo.models.fieldservice_envelopes.FsmMoveLine`](API-Reference-parrot_tools.odoo.models.fieldservice_envelopes).
+
+## Alias `FsmOrder`
+
+Re-exported from [`parrot_tools.odoo.models.fieldservice_entities.FsmOrder`](API-Reference-parrot_tools.odoo.models.fieldservice_entities).
+
+## Alias `FsmOrderDetail`
+
+Re-exported from [`parrot_tools.odoo.models.fieldservice_envelopes.FsmOrderDetail`](API-Reference-parrot_tools.odoo.models.fieldservice_envelopes).
+
+## Alias `FsmPickingDetail`
+
+Re-exported from [`parrot_tools.odoo.models.fieldservice_envelopes.FsmPickingDetail`](API-Reference-parrot_tools.odoo.models.fieldservice_envelopes).
+
+## Alias `FsmPickingOutcome`
+
+Re-exported from [`parrot_tools.odoo.models.fieldservice_envelopes.FsmPickingOutcome`](API-Reference-parrot_tools.odoo.models.fieldservice_envelopes).
+
+## Alias `FsmReturnDraftResult`
+
+Re-exported from [`parrot_tools.odoo.models.fieldservice_envelopes.FsmReturnDraftResult`](API-Reference-parrot_tools.odoo.models.fieldservice_envelopes).
+
+## Alias `FsmStageResult`
+
+Re-exported from [`parrot_tools.odoo.models.fieldservice_envelopes.FsmStageResult`](API-Reference-parrot_tools.odoo.models.fieldservice_envelopes).
+
+## Alias `FsmValidationResult`
+
+Re-exported from [`parrot_tools.odoo.models.fieldservice_envelopes.FsmValidationResult`](API-Reference-parrot_tools.odoo.models.fieldservice_envelopes).
+
+## Alias `GetFsoDetailInput`
+
+Re-exported from [`parrot_tools.odoo.models.fieldservice_inputs.GetFsoDetailInput`](API-Reference-parrot_tools.odoo.models.fieldservice_inputs).
+
+## Alias `GetKioskInput`
+
+Re-exported from [`parrot_tools.odoo.models.fieldservice_inputs.GetKioskInput`](API-Reference-parrot_tools.odoo.models.fieldservice_inputs).
+
+## Alias `GetLoadingSummaryInput`
+
+Re-exported from [`parrot_tools.odoo.models.fieldservice_inputs.GetLoadingSummaryInput`](API-Reference-parrot_tools.odoo.models.fieldservice_inputs).
+
 ## Alias `GetRecordInput`
 
 Re-exported from [`parrot_tools.odoo.models.inputs.GetRecordInput`](API-Reference-parrot_tools.odoo.models.inputs).
+
+## Alias `GetReturnSummaryInput`
+
+Re-exported from [`parrot_tools.odoo.models.fieldservice_inputs.GetReturnSummaryInput`](API-Reference-parrot_tools.odoo.models.fieldservice_inputs).
 
 ## Alias `GetTicketExtraFieldsInput`
 
@@ -143,6 +219,10 @@ Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.GetTicketMessagesInp
 ## Alias `GetTicketSlaStatusInput`
 
 Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.GetTicketSlaStatusInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
+
+## Alias `GetTodayFsosInput`
+
+Re-exported from [`parrot_tools.odoo.models.fieldservice_inputs.GetTodayFsosInput`](API-Reference-parrot_tools.odoo.models.fieldservice_inputs).
 
 ## Alias `HelpdeskCategory`
 
@@ -236,6 +316,10 @@ Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.ListSlaPoliciesInput
 
 Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.ListTicketAlarmsInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
 
+## Alias `LoadingSummaryLine`
+
+Re-exported from [`parrot_tools.odoo.models.fieldservice_envelopes.LoadingSummaryLine`](API-Reference-parrot_tools.odoo.models.fieldservice_envelopes).
+
 ## Alias `Many2one`
 
 Re-exported from [`parrot_tools.odoo.models.entities.Many2one`](API-Reference-parrot_tools.odoo.models.entities).
@@ -311,6 +395,14 @@ Re-exported from [`parrot_tools.odoo.models.entities.ResUsers`](API-Reference-pa
 ## Alias `ResolveTicketInput`
 
 Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.ResolveTicketInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
+
+## Alias `ReturnLine`
+
+Re-exported from [`parrot_tools.odoo.models.fieldservice_inputs.ReturnLine`](API-Reference-parrot_tools.odoo.models.fieldservice_inputs).
+
+## Alias `ReturnSummaryLine`
+
+Re-exported from [`parrot_tools.odoo.models.fieldservice_envelopes.ReturnSummaryLine`](API-Reference-parrot_tools.odoo.models.fieldservice_envelopes).
 
 ## Alias `SaleOrder`
 
@@ -447,6 +539,14 @@ Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.UpdateSlaPolicyInput
 ## Alias `UpdateTicketInput`
 
 Re-exported from [`parrot_tools.odoo.models.helpdesk_inputs.UpdateTicketInput`](API-Reference-parrot_tools.odoo.models.helpdesk_inputs).
+
+## Alias `ValidateLoadingPickInput`
+
+Re-exported from [`parrot_tools.odoo.models.fieldservice_inputs.ValidateLoadingPickInput`](API-Reference-parrot_tools.odoo.models.fieldservice_inputs).
+
+## Alias `ValidateReturnsInput`
+
+Re-exported from [`parrot_tools.odoo.models.fieldservice_inputs.ValidateReturnsInput`](API-Reference-parrot_tools.odoo.models.fieldservice_inputs).
 
 ## Alias `WizardResult`
 

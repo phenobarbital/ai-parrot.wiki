@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.comparison.presence
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/comparison/presence.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/comparison/presence.py)
 
 Pure reporting of expected model presence; scoring is intentionally unchanged.
 

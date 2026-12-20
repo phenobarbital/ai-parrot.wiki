@@ -1,6 +1,6 @@
 # parrot.interfaces.rss
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/interfaces/rss.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/interfaces/rss.py)
 
 ## Alias `HTTPService`
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.inbox.watcher
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/inbox/watcher.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/inbox/watcher.py)
 
 Source-agnostic folder watcher for the wiki inbox (FEAT-715).
 

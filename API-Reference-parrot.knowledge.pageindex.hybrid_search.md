@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.hybrid_search
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/pageindex/hybrid_search.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/pageindex/hybrid_search.py)
 
 Hybrid search over a PageIndex tree.
 
@@ -21,6 +21,10 @@ The BM25 index is rebuilt lazily — every mutation calls ``mark_dirty``,
 and the next ``search`` rebuilds before scoring.  The embedding matrix
 uses the same dirty / invalidate pattern via :class:`NodeEmbeddingStore`.
 
+## Alias `FragmentHit`
+
+Re-exported from [`parrot.knowledge.pageindex.partial.FragmentHit`](API-Reference-parrot.knowledge.pageindex.partial).
+
 ## Class `HybridPageIndexSearch`
 
 BM25 + LLM-walk + dense-cosine hybrid retrieval wrapping a single tree.
@@ -39,6 +43,8 @@ BM25 + LLM-walk + dense-cosine hybrid retrieval wrapping a single tree.
 | `use_embedding_walk` | `bool` | `False` | Reserved for Phase B (beam walk).  Stored but unused in this implementation. |
 | `tree_name` | `Optional[str]` | `None` |  |
 | `generation_id` | `int` | `0` |  |
+| `walk_adapter` | `Optional[PageIndexLLMAdapter]` | `None` | Optional dedicated LLM adapter for the tree walk.  When supplied it takes precedence over ``adapter`` for the LLM walk and its own ``model`` is never mutated by the retriever. |
+| `walk_settings` | `Optional[LLMWalkSettings]` | `None` | Optional :class:`LLMWalkSettings` budgets for the walk; defaults to the spec's fixed budgets when ``None``. |
 
 Attributes:
 
@@ -76,6 +82,27 @@ The per-tree embedding matrix is deleted via
 | --- | --- | --- | --- |
 | `tree` | `dict[str, Any]` |  |  |
 
+### Method `HybridPageIndexSearch.search_fragments`
+
+Rank eligible source windows without rebuilding persisted indexes.
+
+`search_fragments(query: str, manifests: Sequence[OffsetManifest], *, eligible_seqs: dict[str, set[int]], top_k: int, use_bm25: bool = True, use_vec: bool = True) -> tuple[list[FragmentHit], str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `query` | `str` |  | User query used for lexical and optional semantic ranking. |
+| `manifests` | `Sequence[OffsetManifest]` |  | Snapshot-pinned canonical manifests to search. |
+| `eligible_seqs` | `dict[str, set[int]]` |  | Allowed source segment sequences keyed by manifest id. |
+| `top_k` | `int` |  | Maximum number of fragment hits to return. |
+| `use_bm25` | `bool` | `True` | Enable distinct-term lexical coverage with BM25 tie-breaking. |
+| `use_vec` | `bool` | `True` | Enable exact fragment-matrix cosine ranking. |
+
+Returns: `tuple[list[FragmentHit], str]` — Ranked fragment hits and the explicit semantic status.
+
+Raises:
+
+- `PartialSearchError` — If no enabled signal can localize evidence.
+
 ### Method `HybridPageIndexSearch.search`
 
 Run hybrid search and return a list of candidate node summaries.
@@ -87,14 +114,14 @@ Each result is a dict with ``node_id``, ``title``, ``summary``,
 When ``use_vec=False`` and ``use_embedding_walk`` is not set, the
 output is byte-identical to the pre-embedding baseline.
 
-`search(query: str, top_k: int = 10, use_bm25: bool = True, use_llm_walk: bool = True, use_vec: Optional[bool] = None, use_embedding_walk: Optional[bool] = None, rerank: bool = False) -> list[dict[str, Any]]`
+`search(query: str, top_k: int = 10, use_bm25: bool = True, use_llm_walk: bool = False, use_vec: Optional[bool] = None, use_embedding_walk: Optional[bool] = None, rerank: bool = False) -> list[dict[str, Any]]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `query` | `str` |  | Query string. |
 | `top_k` | `int` | `10` | Maximum number of results to return. |
 | `use_bm25` | `bool` | `True` | Include BM25 lexical ranking signal. |
-| `use_llm_walk` | `bool` | `True` | Include LLM tree-walk ranking signal. |
+| `use_llm_walk` | `bool` | `False` | Include the opt-in LLM tree-walk ranking signal (off by default).  When enabled, the walk is seeded with the deduplicated BM25-then-vector candidate ids, capped by ``walk_settings.max_seed_nodes``. |
 | `use_vec` | `Optional[bool]` | `None` | Include dense cosine-similarity ranking signal (Phase A). Requires ``embedding_store`` and ``embed_fn`` to be set. |
 | `use_embedding_walk` | `Optional[bool]` | `None` | Override Phase B beam walk flag.  When ``None`` (default), falls back to the ``use_embedding_walk`` constructor flag. |
 | `rerank` | `bool` | `False` | Apply cross-encoder reranking to the fused candidates. |
@@ -105,9 +132,17 @@ Raises:
 
 - `ValueError` — When all signals are disabled.
 
+## Alias `LLMWalkSettings`
+
+Re-exported from [`parrot.knowledge.pageindex.llm_walk.LLMWalkSettings`](API-Reference-parrot.knowledge.pageindex.llm_walk).
+
 ## Alias `NodeEmbeddingStore`
 
 Re-exported from [`parrot.knowledge.pageindex.embedding_store.NodeEmbeddingStore`](API-Reference-parrot.knowledge.pageindex.embedding_store).
+
+## Alias `OffsetManifest`
+
+Re-exported from [`parrot.knowledge.pageindex.partial.OffsetManifest`](API-Reference-parrot.knowledge.pageindex.partial).
 
 ## Alias `PageIndexLLMAdapter`
 
@@ -116,6 +151,10 @@ Re-exported from [`parrot.knowledge.pageindex.llm_adapter.PageIndexLLMAdapter`](
 ## Alias `PageIndexRetriever`
 
 Re-exported from [`parrot.knowledge.pageindex.retriever.PageIndexRetriever`](API-Reference-parrot.knowledge.pageindex.retriever).
+
+## Alias `PartialSearchError`
+
+Re-exported from [`parrot.knowledge.pageindex.partial.PartialSearchError`](API-Reference-parrot.knowledge.pageindex.partial).
 
 ## Alias `find_node_by_id`
 

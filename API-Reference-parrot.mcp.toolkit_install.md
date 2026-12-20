@@ -1,6 +1,6 @@
 # parrot.mcp.toolkit_install
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/mcp/toolkit_install.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/mcp/toolkit_install.py)
 
 Host-agnostic orchestration for `parrot toolkits` (FEAT-570, spec §3 M6).
 

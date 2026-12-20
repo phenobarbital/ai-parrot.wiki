@@ -1,6 +1,6 @@
 # parrot.e2e.targets.browser
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/e2e/targets/browser.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/e2e/targets/browser.py)
 
 `browser` owned/adopted Obscura target adapter (FEAT-581, M4).
 

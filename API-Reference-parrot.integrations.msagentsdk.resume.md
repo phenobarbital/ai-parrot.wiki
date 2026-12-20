@@ -1,6 +1,6 @@
 # parrot.integrations.msagentsdk.resume
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/msagentsdk/resume.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msagentsdk/resume.py)
 
 MSAgentSDK conversation-reference store and proactive-resume helper.
 

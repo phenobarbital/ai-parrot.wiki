@@ -1,6 +1,6 @@
 # parrot.memory.dream.brain
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/memory/dream/brain.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/memory/dream/brain.py)
 
 BrainStore — lean wiki writer/reader for the dream cycle (FEAT-390).
 
@@ -70,13 +70,14 @@ Search the brain wiki and pack results under a token budget.
 Degrades gracefully: any exception or empty result set returns
 ``""`` — never raises.
 
-`search(query: str, top_k: int = 5, max_tokens: int = 600) -> str`
+`search(query: str, top_k: int = 5, max_tokens: int = 600, exclude: Collection[str] = ()) -> str`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `query` | `str` |  | Free-form natural-language query. |
 | `top_k` | `int` | `5` | Maximum number of results to consider. |
 | `max_tokens` | `int` | `600` | Token budget for the packed text. |
+| `exclude` | `Collection[str]` | `()` | Page ids never returned; they do not use up ``top_k``. |
 
 Returns: `str` — Packed, budgeted text block, or ``""`` on no results / error.
 
@@ -84,12 +85,13 @@ Returns: `str` — Packed, budgeted text block, or ``""`` on no results / error.
 
 Return page stubs without bodies, or ``[]`` when the read fails.
 
-`list_pages(category: str | None = None, limit: int = 100) -> list[dict[str, Any]]`
+`list_pages(category: str | None = None, limit: int = 100, exclude: Collection[str] = ()) -> list[dict[str, Any]]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `category` | `str \| None` | `None` |  |
-| `limit` | `int` | `100` |  |
+| `category` | `str \| None` | `None` | Optional category filter. |
+| `limit` | `int` | `100` | Maximum number of stubs returned. |
+| `exclude` | `Collection[str]` | `()` | Page ids never returned; they do not use up ``limit``. |
 
 Returns: `list[dict[str, Any]]`
 
@@ -105,24 +107,12 @@ Return one page with its body, or ``None`` when absent or unreadable.
 
 Returns: `dict[str, Any] | None`
 
-### Method `BrainStore.delete_pages`
-
-Delete the given pages and return the ids actually deleted, in input order.
-
-`delete_pages(page_ids: Sequence[str]) -> list[str]`
-
-| Parameter | Type | Default | Description |
-| --- | --- | --- | --- |
-| `page_ids` | `Sequence[str]` |  |  |
-
-Returns: `list[str]`
-
 ### Method `BrainStore.remove_pages`
 
 Delete pages, telling a page that is gone apart from one that could not be deleted.
 
-Unlike :meth:`delete_pages`, an absent page counts as handled — the goal is that it no longer
-exists — and a failed deletion is reported instead of being only logged, so a caller can retry.
+An absent page counts as handled — the goal is that it no longer exists — and a failed deletion
+is reported, not only logged, so a caller can retry.
 
 `remove_pages(page_ids: Sequence[str]) -> tuple[list[str], list[str]]`
 

@@ -1,6 +1,6 @@
 # parrot.interfaces.obsidian.okf
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/interfaces/obsidian/okf.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/interfaces/obsidian/okf.py)
 
 OKF (Open Knowledge Format) metadata inside Obsidian note frontmatter.
 

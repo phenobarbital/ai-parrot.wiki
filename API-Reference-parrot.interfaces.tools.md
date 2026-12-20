@@ -1,6 +1,6 @@
 # parrot.interfaces.tools
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/interfaces/tools.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/interfaces/tools.py)
 
 ToolInterface - Interface for tool management functionality.
 
@@ -15,13 +15,25 @@ Re-exported from [`parrot.clients.base.AbstractClient`](API-Reference-parrot.cli
 
 Re-exported from [`parrot.tools.AbstractTool`](API-Reference-parrot.tools).
 
+## Alias `AgentDatasetsFileError`
+
+Re-exported from [`parrot.tools.dataset_manager.agent_file.AgentDatasetsFileError`](API-Reference-parrot.tools.dataset_manager.agent_file).
+
 ## Alias `AgentMCPServerSpec`
 
 Re-exported from [`parrot.tools.spec.AgentMCPServerSpec`](API-Reference-parrot.tools.spec).
 
+## Alias `DataCatalog`
+
+Re-exported from [`parrot.datacatalog.catalog.DataCatalog`](API-Reference-parrot.datacatalog.catalog).
+
 ## Alias `DatasetManager`
 
 Re-exported from [`parrot.tools.dataset_manager.tool.DatasetManager`](API-Reference-parrot.tools.dataset_manager.tool).
+
+## Alias `DatasourceSpec`
+
+Re-exported from [`parrot.tools.dataset_manager.config.DatasourceSpec`](API-Reference-parrot.tools.dataset_manager.config).
 
 ## Alias `MCPServerConfig`
 
@@ -30,6 +42,10 @@ Re-exported from [`parrot.mcp.MCPServerConfig`](API-Reference-parrot.mcp).
 ## Alias `SUPPORTED_CLIENTS`
 
 Re-exported from [`parrot.clients.factory.SUPPORTED_CLIENTS`](API-Reference-parrot.clients.factory).
+
+## Alias `SemanticRequirement`
+
+Re-exported from [`parrot.tools.dataset_manager.config.SemanticRequirement`](API-Reference-parrot.tools.dataset_manager.config).
 
 ## Alias `TenantToolingPolicy`
 
@@ -87,6 +103,10 @@ Raises:
 ### Method `ToolInterface.apply_tooling_specs`
 
 Hydrate and register pending toolkit / MCP specs once (FEAT-593). Never raises.
+
+The first caller installs the initialization task before yielding. Concurrent
+callers shield and join that task, so cancelling a waiter never cancels or
+restarts discovery and registration. Calls made after settlement are no-ops.
 
 `apply_tooling_specs(*, tooling_policy: TenantToolingPolicy | None = None, tooling_subject: ToolingSubject | None = None, tooling_owner: str | None = None) -> list[str]`
 
@@ -200,6 +220,10 @@ Re-exported from [`parrot.tools.spec.ToolkitSpec`](API-Reference-parrot.tools.sp
 
 Re-exported from [`parrot.tools.server_params.constructor_server_params`](API-Reference-parrot.tools.server_params).
 
+## Alias `get_toolkit_owner`
+
+Re-exported from [`parrot.tools.manager.get_toolkit_owner`](API-Reference-parrot.tools.manager).
+
 ## Alias `get_toolkit_resolver`
 
 Re-exported from [`parrot.tools.resolver.get_toolkit_resolver`](API-Reference-parrot.tools.resolver).
@@ -211,6 +235,14 @@ Re-exported from [`parrot.tools.spec.hydrate_mcp`](API-Reference-parrot.tools.sp
 ## Alias `hydrate_params`
 
 Re-exported from [`parrot.tools.spec.hydrate_params`](API-Reference-parrot.tools.spec).
+
+## Alias `load_agent_datasets_file`
+
+Re-exported from [`parrot.tools.dataset_manager.agent_file.load_agent_datasets_file`](API-Reference-parrot.tools.dataset_manager.agent_file).
+
+## Alias `merge_agent_datasets`
+
+Re-exported from [`parrot.tools.dataset_manager.agent_file.merge_agent_datasets`](API-Reference-parrot.tools.dataset_manager.agent_file).
 
 ## Alias `tooling_revision`
 

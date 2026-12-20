@@ -1,6 +1,6 @@
 # parrot.eval.regression
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/eval/regression.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/eval/regression.py)
 
 pass^k regression gate over eval_baselines (FEAT-652, Module 6).
 

@@ -1,6 +1,6 @@
 # parrot.integrations.liveavatar.optin
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/optin.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/optin.py)
 
 Per-tenant opt-in gating for LiveAvatar LITE mode (FEAT-242 Phase A — Module 7).
 

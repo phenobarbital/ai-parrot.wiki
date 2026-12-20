@@ -1,6 +1,6 @@
 # parrot.human.channels.telegram
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/human/channels/telegram.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/human/channels/telegram.py)
 
 Telegram Human Channel for AI-Parrot HITL.
 
@@ -25,6 +25,10 @@ Re-exported from [`parrot.human.channels.ChannelRegistry`](API-Reference-parrot.
 ## Alias `ChoiceOption`
 
 Re-exported from [`parrot.human.models.ChoiceOption`](API-Reference-parrot.human.models).
+
+## Alias `CommentCallback`
+
+Re-exported from [`parrot.human.channels.base.CommentCallback`](API-Reference-parrot.human.channels.base).
 
 ## Alias `ESCALATE_OPTION_KEY`
 
@@ -83,6 +87,11 @@ Attributes:
 
 | Attribute | Type | Description |
 | --- | --- | --- |
+| `comment_prompt_required` | `str` |  |
+| `comment_prompt_optional` | `str` |  |
+| `comment_skip_label` | `str` |  |
+| `comment_recorded_ack` | `str` |  |
+| `comment_reply_ttl` | `float` |  |
 | `bot` | `Bot` |  |
 
 ### Method `TelegramHumanChannel.register_response_handler`
@@ -109,6 +118,16 @@ where ``reason`` is ``"slash_cancel"`` for ``/cancel`` and
 | --- | --- | --- | --- |
 | `callback` | `Callable[[str, str], Awaitable[bool]]` |  |  |
 
+### Method `TelegramHumanChannel.register_comment_handler`
+
+Store the manager's ``attach_comment`` (soft-mode late reasons).
+
+`register_comment_handler(callback: CommentCallback) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `callback` | `CommentCallback` |  |  |
+
 ### Method `TelegramHumanChannel.send_interaction`
 
 Send an interaction to a human via Telegram private chat.
@@ -125,6 +144,9 @@ Returns: `bool`
 ### Method `TelegramHumanChannel.send_notification`
 
 Send a simple text notification; ``False`` if Telegram did not accept it.
+
+Comments are free text and can break Markdown entity parsing: on failure with a parse mode set,
+retry once as plain text (FEAT-996 AC22).
 
 `send_notification(recipient: str, message: str) -> bool`
 
@@ -160,9 +182,10 @@ Telegram card replacement is unchanged, so this always returns False.
 Only terminal states prune the in-memory delivery mapping, and only
 when the stored mapping still points at the same delivery attempt — a
 superseded (newer) delivery mapping is never removed by a stale pass.
+A terminal state also releases a strict reason hold for the recipient.
 Durable provenance in Redis is left untouched.
 
-`update_interaction(interaction_id: str, recipient: str, *, delivery_id: Optional[str], state: PromptState, respondent: Optional[str] = None, decided_at: Optional[datetime] = None) -> bool`
+`update_interaction(interaction_id: str, recipient: str, *, delivery_id: Optional[str], state: PromptState, respondent: Optional[str] = None, decided_at: Optional[datetime] = None, comment: Optional[str] = None) -> bool`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -172,6 +195,7 @@ Durable provenance in Redis is left untouched.
 | `state` | `PromptState` |  | What the prompt must now show. |
 | `respondent` | `Optional[str]` | `None` | Display name (or id) of who decided, for terminal states. |
 | `decided_at` | `Optional[datetime]` | `None` | When the state was reached (UTC). |
+| `comment` | `Optional[str]` | `None` | Deciding comment (unused: Telegram cards are not replaced). |
 
 Returns: `bool` — ``False`` always: no Telegram card is edited here.
 
@@ -180,3 +204,7 @@ Returns: `bool` — ``False`` always: no Telegram card is edited here.
 Release transcriber resources (call on bot shutdown).
 
 `close() -> None`
+
+## Alias `comment_requirement`
+
+Re-exported from [`parrot.human.models.comment_requirement`](API-Reference-parrot.human.models).

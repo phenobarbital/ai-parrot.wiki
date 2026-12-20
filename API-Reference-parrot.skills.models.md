@@ -1,6 +1,6 @@
 # parrot.skills.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/skills/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/skills/models.py)
 
 SkillRegistry Models for AI-Parrot Framework.
 
@@ -186,6 +186,7 @@ Fields:
 | `max_tokens` | `int` |  |  |
 | `loaded` | `list[str]` |  |  |
 | `rejected` | `list[SkillLoadReject]` |  |  |
+| `trigger_conflicts` | `list[SkillTriggerConflict]` | `[]` |  |
 
 ## Class `SkillMetadata`
 
@@ -282,6 +283,19 @@ A parsed skill body exceeds the effective limit.
 | `name` | `str` |  |  |
 | `token_count` | `int` |  |  |
 | `max_tokens` | `int` |  |  |
+
+## Class `SkillTriggerConflict`
+
+A registered skill whose triggers were partly taken by earlier skills.
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `path` | `Path` |  |  |
+| `name` | `str` |  |  |
+| `skipped_triggers` | `list[str]` |  |  |
+| `owners` | `dict[str, str]` |  |  |
 
 ## Class `SkillVersion`
 

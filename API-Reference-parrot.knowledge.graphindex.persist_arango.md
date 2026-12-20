@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.persist_arango
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/graphindex/persist_arango.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/graphindex/persist_arango.py)
 
 Persistence stage for GraphIndex.
 

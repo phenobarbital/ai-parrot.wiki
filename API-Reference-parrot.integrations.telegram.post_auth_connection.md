@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.post_auth_connection
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/post_auth_connection.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/post_auth_connection.py)
 
 Generic secondary-authorization provider for the staged Telegram /login (FEAT-776 M9).
 

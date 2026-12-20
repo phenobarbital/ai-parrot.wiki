@@ -1,6 +1,6 @@
 # parrot_tools.multistoresearch.origins.pageindex
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/multistoresearch/origins/pageindex.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/multistoresearch/origins/pageindex.py)
 
 ``PageIndexOrigin`` — PageIndex (vectorless, tree-based) adapter (FEAT-379).
 

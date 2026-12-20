@@ -1,6 +1,6 @@
 # parrot.self_.uv
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/self_/uv.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/self_/uv.py)
 
 Bounded uv resolution for the managed runtime (brief installer-uv-shadowing).
 

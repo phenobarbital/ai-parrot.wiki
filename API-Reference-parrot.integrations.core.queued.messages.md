@@ -1,6 +1,6 @@
 # parrot.integrations.core.queued.messages
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/core/queued/messages.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/core/queued/messages.py)
 
 Shared texts for queued commands and job controls.
 

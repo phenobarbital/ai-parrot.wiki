@@ -1,6 +1,6 @@
 # parrot.knowledge.bookstore.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/bookstore/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/bookstore/models.py)
 
 Pydantic models for the Bookstore catalog (the "ficha hemeroteca").
 

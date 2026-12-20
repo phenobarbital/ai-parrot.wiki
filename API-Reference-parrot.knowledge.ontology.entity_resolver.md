@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.entity_resolver
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/ontology/entity_resolver.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/entity_resolver.py)
 
 Entity extraction and resolution for the ontology pipeline (FEAT-158).
 

@@ -1,6 +1,6 @@
 # parrot.memory.compaction.budget
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/memory/compaction/budget.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/memory/compaction/budget.py)
 
 Budget resolution and calibration math for per-turn conversation compaction (FEAT-525).
 

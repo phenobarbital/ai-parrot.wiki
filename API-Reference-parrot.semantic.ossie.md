@@ -1,6 +1,6 @@
 # parrot.semantic.ossie
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-semantic/src/parrot/semantic/ossie.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-semantic/src/parrot/semantic/ossie.py)
 
 Apache Ossie 0.1.1 detection and validation against the vendored JSON Schema.
 

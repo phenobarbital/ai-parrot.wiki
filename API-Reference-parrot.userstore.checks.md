@@ -1,6 +1,6 @@
 # parrot.userstore.checks
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/userstore/checks.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/userstore/checks.py)
 
 FEAT-878 startup checks for user-store configuration and Redis durability.
 

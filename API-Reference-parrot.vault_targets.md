@@ -1,6 +1,6 @@
 # parrot.vault_targets
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/vault_targets.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/vault_targets.py)
 
 Vault protected targets for ai-parrot DocumentDB collections (FEAT-099).
 

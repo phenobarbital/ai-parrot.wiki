@@ -1,6 +1,6 @@
 # parrot.handlers.studio.hooks
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/studio/hooks.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/hooks.py)
 
 Host hooks of the Studio runtime: ONE place that names every ``app[...]`` key a host may register.
 

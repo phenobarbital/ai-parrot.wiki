@@ -1,6 +1,6 @@
 # parrot_tools.hooba.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/hooba/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/hooba/toolkit.py)
 
 HoobaToolkit — drafts-only Hooba automation for AI-Parrot agents (FEAT-602 M6).
 
@@ -170,7 +170,7 @@ Create a sales invoice in DRAFT state (never issued).
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `draft` | `InvoiceDraft` |  | Contact, serie, lines (name, price, quantity, tax code). Exactly one of contact_id / contact_query. |
+| `draft` | `InvoiceDraft` |  | Contact, serie, lines (name, price, quantity, tax code, optional product_id). Exactly one of contact_id / contact_query. Optional invoice ``date``, service period ``period_start`` / ``period_end`` (both inclusive), ``currency_id`` (default EUR), ``language_id`` (default: the toolkit language) and payment method / term ids. |
 
 Returns: `dict` — ToolResult dict whose result is a DraftReceipt (``reused`` True when a partial draft was completed).
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/pageindex/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/pageindex/__init__.py)
 
 PageIndex: Vectorless, reasoning-based RAG with hierarchical tree indexing.
 
@@ -34,6 +34,10 @@ Re-exported from [`parrot.knowledge.pageindex.ingest.IngestedMarkdown`](API-Refe
 ## Alias `JSONTreeStore`
 
 Re-exported from [`parrot.knowledge.pageindex.store.JSONTreeStore`](API-Reference-parrot.knowledge.pageindex.store).
+
+## Alias `LLMWalkSettings`
+
+Re-exported from [`parrot.knowledge.pageindex.llm_walk.LLMWalkSettings`](API-Reference-parrot.knowledge.pageindex.llm_walk).
 
 ## Alias `LayoutProfile`
 
@@ -146,6 +150,10 @@ Re-exported from [`parrot.knowledge.pageindex.tree_ops.delete_node`](API-Referen
 ## Alias `extract_markdown_per_page`
 
 Re-exported from [`parrot.knowledge.pageindex.pdf_to_markdown.extract_markdown_per_page`](API-Reference-parrot.knowledge.pageindex.pdf_to_markdown).
+
+## Alias `llm_tree_walk`
+
+Re-exported from [`parrot.knowledge.pageindex.llm_walk.llm_tree_walk`](API-Reference-parrot.knowledge.pageindex.llm_walk).
 
 ## Alias `md_to_tree`
 

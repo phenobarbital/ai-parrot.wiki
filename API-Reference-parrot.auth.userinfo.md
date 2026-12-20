@@ -1,6 +1,6 @@
 # parrot.auth.userinfo
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/auth/userinfo.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/auth/userinfo.py)
 
 UserInfoService — curated, structured employee profile (FEAT-406, FEAT-999).
 

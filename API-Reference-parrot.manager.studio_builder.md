@@ -1,8 +1,12 @@
 # parrot.manager.studio_builder
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/manager/studio_builder.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/manager/studio_builder.py)
 
 Build a Studio agent instance from one storage snapshot (spec §2.7). Never registers anything.
+
+## Alias `AGENTS_DIR`
+
+Re-exported from [`parrot.conf.AGENTS_DIR`](API-Reference-parrot.conf).
 
 ## Alias `AbstractBot`
 

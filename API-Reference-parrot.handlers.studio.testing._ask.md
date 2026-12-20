@@ -1,6 +1,6 @@
 # parrot.handlers.studio.testing._ask
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/studio/testing/_ask.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/testing/_ask.py)
 
 Ask-request parsing/answering shared by the legacy and database test/ask paths.
 

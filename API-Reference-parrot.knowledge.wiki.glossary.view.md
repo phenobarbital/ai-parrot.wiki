@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.glossary.view
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/glossary/view.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/glossary/view.py)
 
 Merged, refreshing glossary view over one or more planes (FEAT-917).
 

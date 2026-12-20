@@ -1,6 +1,6 @@
 # parrot.clients.amazon.nova.generation
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/nova/generation.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/nova/generation.py)
 
 NovaGeneration — Nova Canvas image + Nova Reel video generation (FEAT-315).
 

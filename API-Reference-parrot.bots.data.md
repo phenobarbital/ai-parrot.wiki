@@ -1,6 +1,6 @@
 # parrot.bots.data
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/data.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/bots/data.py)
 
 PandasAgent.
 A specialized agent for data analysis using pandas DataFrames.
@@ -29,6 +29,10 @@ Re-exported from [`parrot.bots.base.BaseBot`](API-Reference-parrot.bots.base).
 
 Re-exported from [`parrot.bots.agent.BasicAgent`](API-Reference-parrot.bots.agent).
 
+## Alias `CatalogSnapshotCache`
+
+Re-exported from [`parrot.tools.dataset_manager.catalog_snapshots.CatalogSnapshotCache`](API-Reference-parrot.tools.dataset_manager.catalog_snapshots).
+
 ## Alias `DATAFRAME_CONTEXT_LAYER`
 
 Re-exported from [`parrot.bots.prompts.domain_layers.DATAFRAME_CONTEXT_LAYER`](API-Reference-parrot.bots.prompts.domain_layers).
@@ -40,6 +44,10 @@ Re-exported from [`parrot.bots.prompts.domain_layers.DATA_INSTRUCTIONS_LAYER`](A
 ## Attribute `DEFAULT_OUTPUT_MODE_ROUTES`
 
 Type: `Dict[str, List[str]]`
+
+## Alias `DataCatalog`
+
+Re-exported from [`parrot.datacatalog.catalog.DataCatalog`](API-Reference-parrot.datacatalog.catalog).
 
 ## Class `DataRouteDecision`
 
@@ -55,6 +63,10 @@ Fields:
 ## Class `DataToolRoute`
 
 Per-turn tool-injection route decided by the PandasAgent dataset router.
+
+## Alias `DatasetCachePolicy`
+
+Re-exported from [`parrot.tools.dataset_manager.catalog_snapshots.DatasetCachePolicy`](API-Reference-parrot.tools.dataset_manager.catalog_snapshots).
 
 ## Alias `DatasetManager`
 
@@ -76,6 +88,22 @@ Fields:
 | `data` | `List[Dict[str, Any]]` |  | Records (list of row dicts) |
 | `shape` | `Tuple[int, int]` |  | (rows, columns) |
 | `columns` | `List[str]` |  | Column names |
+
+## Class `EndReplSessionTool`
+
+End this REPL session after pending results are read. Temporary variables will be lost.
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `clone_var` | `ContextVar[Optional[PythonPandasTool]]` |  |  |
+| `**kwargs` | `Any` | `{}` |  |
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `name` | `str` |  |
+| `description` | `str` |  |
 
 ## Alias `GuardrailContext`
 
@@ -148,9 +176,38 @@ Attributes:
 | `dataset_router` | `bool` |  |
 | `dataset_router_model` | `Optional[str]` |  |
 | `dataset_router_timeout` | `float` |  |
+| `repl_pool_scope` | `Optional[Literal['turn', 'agent']]` |  |
+| `repl_max_workers` | `Optional[int]` |  |
+| `repl_idle_ttl_seconds` | `Optional[int]` |  |
+| `repl_prewarm_workers` | `Optional[int]` |  |
+| `enable_repl_retirement_tool` | `bool` |  |
 | `queries` | `Union[List[str], dict]` |  |
+| `dataset_cache_policy` | `DatasetCachePolicy \| None` |  |
+| `catalog_snapshot_cache` | `Optional[CatalogSnapshotCache]` | The worker-local snapshot cache this agent owns or borrows, or None (hand it to the polling adapter). |
 | `dataframes` | `Dict[str, pd.DataFrame]` | The active DataFrames the current call sees.  Inside :meth:`session_dataset_manager_scope` these are the bound session DatasetManager's active frames; elsewhere the agent's own mirror, rebuilt by :meth:`_sync_dataframes_from_dm`. Concurrent requests on one shared agent never read each other's frames. |
 | `df_metadata` | `Dict[str, Dict[str, Any]]` | Metadata for :attr:`dataframes`: built per read inside a session scope, else the agent's own mirror. |
+
+### Method `PandasAgent.borrow_catalog_snapshots`
+
+Borrow only a compatible owner. Reject a mismatched grant without broadening the caller view.
+
+Compatibility is the single exact check of :meth:`DataCatalog.is_compatible_with` (same store, TTL and
+grant) plus an equal enabled policy. The borrower keeps its own tools, grants and REPLs: it only reads
+the owner's cache at turn entry and never schedules or drains it.
+
+`borrow_catalog_snapshots(owner: PandasAgent) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `owner` | `PandasAgent` |  | The startup agent that owns the worker's cache. |
+
+Returns: `bool` — True when the cache was borrowed; False leaves this agent untouched.
+
+### Method `PandasAgent.cleanup`
+
+Drain an owned snapshot cache, then run the inherited cleanup. A borrower never terminates refresh.
+
+`cleanup() -> None`
 
 ### Method `PandasAgent.session_dataset_manager_scope`
 
@@ -223,6 +280,26 @@ Ask the agent a question about the data.
 | `**kwargs` |  | `{}` | Additional parameters |
 
 Returns: `AgentResponse` — AgentResponse with answer and metadata. An internal LLM call (:mod:`parrot.bots.internal_call`) returns the raw ``AIMessage``.
+
+### Method `PandasAgent.ask_stream`
+
+Pin the session's adopted public versions for the whole stream, releasing them in ``finally``.
+
+The pin is taken when the stream starts and released on completion, cancellation or error, even when the
+stream is closed from another task, so the next turn observes a refresh or a revocation.
+
+Sessionless streaming fallback: a direct (sessionless) stream has no bound session manager, so
+``pinned`` is None here and nothing is pinned or adopted on this path; the stream reads the agent's
+own manager and the next bound turn observes a refresh or a revocation.
+
+`ask_stream(*args: Any, **kwargs: Any) -> AsyncIterator[Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `*args` | `Any` | `()` |  |
+| `**kwargs` | `Any` | `{}` |  |
+
+Returns: `AsyncIterator[Any]`
 
 ### Method `PandasAgent.ask`
 
@@ -425,6 +502,10 @@ Re-exported from [`parrot.bots.prompts.builder.PromptBuilder`](API-Reference-par
 
 Re-exported from [`parrot.tools.pythonpandas.PythonPandasTool`](API-Reference-parrot.tools.pythonpandas).
 
+## Alias `ReplTurn`
+
+Re-exported from [`parrot.tools.pythonpandas.ReplTurn`](API-Reference-parrot.tools.pythonpandas).
+
 ## Alias `RequestToolPreparation`
 
 Re-exported from [`parrot.bots.base.RequestToolPreparation`](API-Reference-parrot.bots.base).
@@ -468,6 +549,10 @@ Re-exported from [`parrot.bots.prompts.domain_layers.TOOLLESS_DATA_GROUNDING_LAY
 
 Re-exported from [`parrot.tools.json_tool.ToJsonTool`](API-Reference-parrot.tools.json_tool).
 
+## Alias `WorkerConfig`
+
+Re-exported from [`parrot.tools.repl_worker.protocol.WorkerConfig`](API-Reference-parrot.tools.repl_worker.protocol).
+
 ## Alias `attach_structured_artifact`
 
 Re-exported from [`parrot.outputs.a2ui.artifacts.attach_structured_artifact`](API-Reference-parrot.outputs.a2ui.artifacts).
@@ -508,6 +593,10 @@ Re-exported from [`parrot.observability.context.current_session_id`](API-Referen
 
 Re-exported from [`parrot.observability.context.current_user_id`](API-Reference-parrot.observability.context).
 
+## Alias `default_worker_config`
+
+Re-exported from [`parrot.tools.pythonrepl.default_worker_config`](API-Reference-parrot.tools.pythonrepl).
+
 ## Alias `emit_inline_component`
 
 Re-exported from [`parrot.outputs.a2ui.inline.emitter.emit_inline_component`](API-Reference-parrot.outputs.a2ui.inline.emitter).
@@ -542,6 +631,10 @@ Re-exported from [`parrot.registry.routing.route_labels.is_inline_component`](AP
 
 ## Attribute `logger`
 
+## Alias `measured_turn`
+
+Re-exported from [`parrot.bots.abstract.measured_turn`](API-Reference-parrot.bots.abstract).
+
 ## Alias `reset_memory_exposure`
 
 Re-exported from [`parrot.memory.agent_memory.runtime.reset_memory_exposure`](API-Reference-parrot.memory.agent_memory.runtime).
@@ -549,6 +642,10 @@ Re-exported from [`parrot.memory.agent_memory.runtime.reset_memory_exposure`](AP
 ## Alias `reset_memory_scope`
 
 Re-exported from [`parrot.memory.agent_memory.runtime.reset_memory_scope`](API-Reference-parrot.memory.agent_memory.runtime).
+
+## Alias `resolve_execution_mode`
+
+Re-exported from [`parrot.tools.pythonrepl.resolve_execution_mode`](API-Reference-parrot.tools.pythonrepl).
 
 ## Alias `resolve_route_banks`
 

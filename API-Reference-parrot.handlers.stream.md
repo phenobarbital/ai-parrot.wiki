@@ -1,6 +1,6 @@
 # parrot.handlers.stream
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/stream.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/handlers/stream.py)
 
 ## Alias `AIMessage`
 
@@ -21,6 +21,10 @@ Re-exported from [`parrot.core.events.lifecycle.BeforeToolCallEvent`](API-Refere
 ## Alias `OutputMode`
 
 Re-exported from [`parrot.outputs.OutputMode`](API-Reference-parrot.outputs).
+
+## Alias `PermissionContext`
+
+Re-exported from [`parrot.auth.permission.PermissionContext`](API-Reference-parrot.auth.permission).
 
 ## Class `StreamHandler`
 

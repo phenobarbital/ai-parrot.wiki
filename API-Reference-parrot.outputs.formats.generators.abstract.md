@@ -1,6 +1,6 @@
 # parrot.outputs.formats.generators.abstract
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-visualizations/src/parrot/outputs/formats/generators/abstract.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-visualizations/src/parrot/outputs/formats/generators/abstract.py)
 
 ## Class `AbstractAppGenerator`
 

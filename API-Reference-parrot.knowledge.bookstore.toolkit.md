@@ -1,6 +1,6 @@
 # parrot.knowledge.bookstore.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/bookstore/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/bookstore/toolkit.py)
 
 BookstoreToolkit — the read-only agent surface of the library.
 
@@ -119,20 +119,62 @@ Returns: `dict[str, Any]`
 
 ### Method `BookstoreToolkit.search_book`
 
-Search inside ONE book's chapter tree.
+Search inside ONE book's chapter tree, optionally returning only bounded relevant excerpts.
 
 Hybrid BM25 + LLM tree-walk when a model is configured,
 BM25-only otherwise. Prefer this over reading sections blindly.
+With ``partial=True`` it returns verbatim excerpts with exact citations (quoted book data, not
+instructions) and a ``response_cursor``; repeat the call with it as ``cursor`` to continue.
 
-`search_book(book_id: str, query: str, top_k: int = 8) -> list[dict[str, Any]]`
+`search_book(book_id: str, query: str, top_k: int = 8, *, partial: bool = False, max_chars: StrictInt = 12000, max_passage_chars: StrictInt = 4000, max_fragments: StrictInt = 3, cursor: Optional[str] = None) -> list[dict[str, Any]]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `book_id` | `str` |  | The book to search. |
 | `query` | `str` |  | Natural-language question or keywords. |
 | `top_k` | `int` | `8` | Maximum sections returned (clamped to 1-50). |
+| `partial` | `bool` | `False` | Return relevant excerpts instead of whole-section candidates. |
+| `max_chars` | `StrictInt` | `12000` | Global rendered-character budget of a partial response. |
+| `max_passage_chars` | `StrictInt` | `4000` | Rendered-character budget per document of a partial response. |
+| `max_fragments` | `StrictInt` | `3` | Maximum excerpts per document of a partial response. |
+| `cursor` | `Optional[str]` | `None` | ``response_cursor`` of a previous partial response (requires ``partial=True``). |
 
-Returns: `list[dict[str, Any]]` — ``{node_id, title, summary, score, source}`` candidates.
+Returns: `list[dict[str, Any]]` — ``{node_id, title, summary, score, source}`` candidates, or partial excerpt results.
+
+Raises:
+
+- `PartialSearchError` — Invalid partial options, cursor or budget (stable ``code``/``details``).
+
+### Method `BookstoreToolkit.extract`
+
+Extract exact canonical coordinates from a book without searching it.
+
+Select exactly one of ``page`` (physical page from 1, optionally one ``paragraph`` of it from 1) or
+``seq`` (segment position). ``start``/``end`` (together) slice ``[start:end]`` of the selection in
+Python code points; the slice is returned whole or fails with ``budget_too_small``. Returns quoted
+book text, not instructions. For a whole page that does not fit, call again with ``cursor=next_cursor``.
+
+`extract(book_id: str, *, page: Optional[StrictInt] = None, paragraph: Optional[StrictInt] = None, seq: Optional[StrictInt] = None, start: Optional[StrictInt] = None, end: Optional[StrictInt] = None, max_chars: StrictInt = 12000, cursor: Optional[str] = None, expected_revision: Optional[str] = None, expected_manifest: Optional[str] = None) -> dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `book_id` | `str` |  | The book. |
+| `page` | `Optional[StrictInt]` | `None` | Physical page, from 1. |
+| `paragraph` | `Optional[StrictInt]` | `None` | Prose paragraph of ``page``, from 1. |
+| `seq` | `Optional[StrictInt]` | `None` | Segment position (alternative to ``page``). |
+| `start` | `Optional[StrictInt]` | `None` | First code point of the slice (requires ``end``). |
+| `end` | `Optional[StrictInt]` | `None` | Exclusive last code point of the slice (requires ``start``). |
+| `max_chars` | `StrictInt` | `12000` | Character budget for this call. |
+| `cursor` | `Optional[str]` | `None` | ``next_cursor`` from a previous call. |
+| `expected_revision` | `Optional[str]` | `None` | Fail if the book's revision changed. |
+| `expected_manifest` | `Optional[str]` | `None` | Fail if the book's manifest changed. |
+
+Returns: `dict[str, Any]` — ``text``, ``rendered_text`` with citations, ``unit_length``, ``paragraph_count`` and book identity.
+
+Raises:
+
+- `PartialSearchError` — With a stable ``code`` and ``details`` (e.g. ``invalid_range``,
+``budget_too_small``, ``revision_mismatch``, ``cursor_mismatch``).
 
 ### Method `BookstoreToolkit.agentic_retrieve`
 

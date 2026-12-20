@@ -1,12 +1,16 @@
 # parrot.semantic.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-semantic/src/parrot/semantic/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-semantic/src/parrot/semantic/toolkit.py)
 
 Governed semantic tools with trusted host-bound request identity.
 
 ## Alias `AbstractToolkit`
 
 Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.tools.toolkit).
+
+## Alias `CatalogAccessDenied`
+
+Re-exported from [`parrot.datacatalog.models.CatalogAccessDenied`](API-Reference-parrot.datacatalog.models).
 
 ## Alias `CompileCache`
 
@@ -87,6 +91,10 @@ Re-exported from [`parrot.semantic.audit.SemanticAuditEntry`](API-Reference-parr
 ## Alias `SemanticAuditLedger`
 
 Re-exported from [`parrot.semantic.audit.SemanticAuditLedger`](API-Reference-parrot.semantic.audit).
+
+## Alias `SemanticBinding`
+
+Re-exported from [`parrot.semantic.dataset_source.SemanticBinding`](API-Reference-parrot.semantic.dataset_source).
 
 ## Alias `SemanticError`
 
@@ -293,6 +301,10 @@ Re-exported from [`parrot.semantic.context.current_identity`](API-Reference-parr
 ## Alias `current_pctx`
 
 Re-exported from [`parrot.semantic.context.current_pctx`](API-Reference-parrot.semantic.context).
+
+## Alias `expect_authorized_sql`
+
+Re-exported from [`parrot.semantic.execution.expect_authorized_sql`](API-Reference-parrot.semantic.execution).
 
 ## Function `handle_owner_of`
 

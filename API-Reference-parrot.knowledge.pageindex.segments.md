@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.segments
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/pageindex/segments.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/pageindex/segments.py)
 
 Segments: the addressable substrate of imported PageIndex documents (FEAT-840).
 
@@ -286,6 +286,9 @@ Returns: `list[Segment]`
 
 Split markdown into ``(kind, text, heading_level)`` blocks following spec §7 v1 rules.
 
+This is a projection of :func:`split_blocks_with_spans` onto the unchanged
+v1 block contract; both share the same offset-tracking traversal.
+
 `split_blocks(markdown: str) -> list[tuple[SegmentKind, str, Optional[int]]]`
 
 | Parameter | Type | Default | Description |
@@ -293,6 +296,28 @@ Split markdown into ``(kind, text, heading_level)`` blocks following spec §7 v1
 | `markdown` | `str` |  |  |
 
 Returns: `list[tuple[SegmentKind, str, Optional[int]]]`
+
+## Function `split_blocks_with_spans`
+
+Split markdown into blocks and exact original/block coordinate pieces.
+
+Returns one ``(kind, text, heading_level, pieces)`` tuple per block, where
+``text`` and ``heading_level`` are exactly the legacy v1 values and each
+piece is ``(original_start, original_end, block_start, block_end)`` with
+``markdown[original_start:original_end] == text[block_start:block_end]``.
+Pieces come from one offset-tracking traversal of the original text —
+never from ``str.find`` — so repeated text and Unicode keep verifiable
+provenance. A CRLF normalization (each ``\r`` dropped by the legacy
+output) is represented by ending the line's piece before the ``\r``; the
+pieces of a block always cover its whole text contiguously.
+
+`split_blocks_with_spans(markdown: str) -> list[tuple[SegmentKind, str, Optional[int], list[tuple[int, int, int, int]]]]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `markdown` | `str` |  |  |
+
+Returns: `list[tuple[SegmentKind, str, Optional[int], list[tuple[int, int, int, int]]]]`
 
 ## Function `validate_ownership`
 

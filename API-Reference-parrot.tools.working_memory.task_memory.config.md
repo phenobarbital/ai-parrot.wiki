@@ -1,6 +1,6 @@
 # parrot.tools.working_memory.task_memory.config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/working_memory/task_memory/config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/working_memory/task_memory/config.py)
 
 Configuration for recoverable task memory (FEAT-538).
 

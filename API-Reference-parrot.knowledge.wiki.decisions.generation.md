@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.decisions.generation
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/generation.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/generation.py)
 
 Bounded candidate generation (FEAT-578 Module 5).
 

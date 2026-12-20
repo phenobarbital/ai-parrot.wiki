@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.models.codex
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/models/codex.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/models/codex.py)
 
 Codex dispatch/review profiles for the dev-loop flow (FEAT-129/270/375).
 

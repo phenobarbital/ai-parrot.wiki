@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.worktree_baseline
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/sdd/scripts/worktree_baseline.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/sdd/scripts/worktree_baseline.py)
 
 Runnable baseline checkout of a base ref, with the compiled extensions in place.
 
@@ -9,8 +9,9 @@ improvise a baseline (``git archive``, ``git worktree add --detach``, ``git show
 Such a tree carries no gitignored ``.so`` files, so ``import parrot`` fails on
 ``parrot.utils.types`` and the agent ends up hand-copying artifacts — possibly
 built for another interpreter. This command is the one sanctioned way to get a
-baseline tree: it wraps the FEAT-699 ``prepare_baseline_checkout`` (detached
-worktree + ``sync_native_artifacts``) and its cleanup.
+baseline tree: it wraps the FEAT-699 ``prepare_baseline_checkout`` (a private
+copy of the commit, written without touching Git metadata so it works inside a
+worker sandbox, + ``sync_native_artifacts``) and its cleanup.
 
 Usage::
 

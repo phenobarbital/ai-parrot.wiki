@@ -1,6 +1,6 @@
 # parrot.integrations.a2ui_resume
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/a2ui_resume.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/a2ui_resume.py)
 
 Per-channel A2UI deep-link resume helper (Module 8, channel half).
 

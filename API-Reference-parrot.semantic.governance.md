@@ -1,6 +1,6 @@
 # parrot.semantic.governance
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-semantic/src/parrot/semantic/governance/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-semantic/src/parrot/semantic/governance/__init__.py)
 
 Governance pipeline: PBAC, lineage, RLS push-down, masking, positive guard (spec §3 Module 6).
 

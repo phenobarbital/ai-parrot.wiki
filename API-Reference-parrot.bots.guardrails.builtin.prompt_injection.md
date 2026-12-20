@@ -1,6 +1,6 @@
 # parrot.bots.guardrails.builtin.prompt_injection
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/guardrails/builtin/prompt_injection.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/bots/guardrails/builtin/prompt_injection.py)
 
 PromptInjectionGuardrail — the legacy `_sanitize_question` flow as a plugin.
 
@@ -69,6 +69,14 @@ Re-exported from [`parrot.bots.guardrails.base.GuardrailStage`](API-Reference-pa
 
 Re-exported from [`parrot.security.prompt_injection.InjectionScoringEngine`](API-Reference-parrot.security.prompt_injection).
 
+## Alias `PARROT_INJECTION_ONNX_DIR`
+
+Re-exported from [`parrot.conf.PARROT_INJECTION_ONNX_DIR`](API-Reference-parrot.conf).
+
+## Alias `PARROT_INJECTION_ONNX_MODEL`
+
+Re-exported from [`parrot.conf.PARROT_INJECTION_ONNX_MODEL`](API-Reference-parrot.conf).
+
 ## Alias `PromptInjectionDetector`
 
 Re-exported from [`parrot.security.prompt_injection.PromptInjectionDetector`](API-Reference-parrot.security.prompt_injection).
@@ -126,6 +134,10 @@ Re-exported from [`parrot.security.prompt_injection.SecurityEventLogger`](API-Re
 
 Re-exported from [`parrot.security.prompt_injection.ThreatLevel`](API-Reference-parrot.security.prompt_injection).
 
+## Alias `conf`
+
+Re-exported from [`parrot.conf`](API-Reference-parrot).
+
 ## Alias `env_int`
 
 Re-exported from [`parrot.bots.guardrails.builtin._engine_chassis.env_int`](API-Reference-parrot.bots.guardrails.builtin._engine_chassis).
@@ -172,4 +184,4 @@ step logs loudly and returns whatever engine still resolves
 | --- | --- | --- | --- |
 | `force_download` | `bool` | `False` | Re-fetch the graph and re-resolve even if warm-up already ran. |
 
-Returns: `str` — The name of the engine that ended up selected: ``"onnx"``, ``"pytector"``, or ``"regex"``.
+Returns: `str` — The name of the engine that ended up selected: ``"onnx"``, ``"pytector"``, or ``"regex"``; ``"disabled"`` (nothing downloaded or loaded) when ``PARROT_INJECTION_DETECTION_ENABLED`` is false.

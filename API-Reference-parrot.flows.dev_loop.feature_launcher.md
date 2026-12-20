@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.feature_launcher
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/feature_launcher.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/feature_launcher.py)
 
 Host-side launcher for one prepared SDD feature worktree.
 
@@ -210,9 +210,9 @@ Returns: `str`
 
 Names (sorted) of this repository's live worker tmux sessions (FEAT-965).
 
-A session counts when its name starts with ``sdd-``, its start directory is inside ``primary``
-(``_session_path``) and its pane is not dead (``_dead_worker_status``). No tmux, or no server ⇒ ``[]``.
-Read-only.
+A session counts when its name starts with ``sdd-``, its start directory is inside ``primary`` or one
+of the repository's registered worktrees (``git worktree list``), and its pane is not dead
+(``_dead_worker_status``). No tmux, or no server ⇒ ``[]``. Read-only.
 
 `live_worker_sessions(primary: Path) -> list[str]`
 
@@ -281,7 +281,9 @@ Returns: `dict[str, str]`
 Raises:
 
 - `LaunchError` — Exit code 2 for a missing, symlinked, non-regular, foreign-owned, group/other
-accessible or malformed handoff. The message never contains payload content.
+accessible or malformed handoff, or an unsafe parent directory (symlink, not a directory,
+foreign-owned, group/other accessible or not parrot-sdd-env-); nothing inside such a parent
+is deleted. The message never contains payload content.
 
 ## Function `require_official_agy`
 
@@ -367,10 +369,13 @@ Returns: `str` — ``sdd-<feature id>-<slug>`` lower-cased, with characters tmux
 
 Write a flat JSON mapping to an exclusive 0600 file in a new 0700 directory.
 
-`write_env_handoff(extra_env: Mapping[str, str]) -> Path`
+base_env: operator snapshot for _handoff_parent; None means os.environ.
+
+`write_env_handoff(extra_env: Mapping[str, str], base_env: Mapping[str, str] | None = None) -> Path`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `extra_env` | `Mapping[str, str]` |  |  |
+| `base_env` | `Mapping[str, str] \| None` | `None` |  |
 
 Returns: `Path` — The path of the written file; the child consumes and deletes it with :func:`read_env_handoff`.

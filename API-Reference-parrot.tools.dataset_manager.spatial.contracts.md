@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.spatial.contracts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/dataset_manager/spatial/contracts.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/dataset_manager/spatial/contracts.py)
 
 Pure Pydantic contracts for spatial filtering (FEAT-219 Module 1).
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.policy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/ontology/policy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/policy.py)
 
 Authorized policy catalog for governed ontology agents (FEAT-1007 M3).
 
@@ -29,14 +29,23 @@ Fields:
 | `scope` | `dict[str, list[str]]` |  |  |
 | `max_rows` | `int` |  |  |
 
+## Alias `PlanePageResolver`
+
+Re-exported from [`parrot.knowledge.ontology.pages.PlanePageResolver`](API-Reference-parrot.knowledge.ontology.pages).
+
+## Alias `PlaneUnavailableError`
+
+Re-exported from [`parrot.knowledge.ontology.federated_store.PlaneUnavailableError`](API-Reference-parrot.knowledge.ontology.federated_store).
+
 ## Class `PolicyCatalog`
 
 Reads policies, knowledge and group titles of one tenant graph.
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `documents` | `GraphDocumentStore` |  |  |
-| `tenant_ctx` | `TenantContext` |  |  |
+| `documents` | `GraphDocumentStore` |  | The graph document store. |
+| `tenant_ctx` | `TenantContext` |  | The tenant context. |
+| `pages` | `PlanePageResolver \| None` | `None` | Optional resolver for plane_ref knowledge (FEAT-1008); None keeps FEAT-1007 behaviour. |
 
 ### Method `PolicyCatalog.authorized`
 

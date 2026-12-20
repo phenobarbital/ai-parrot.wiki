@@ -1,6 +1,6 @@
 # parrot.integrations.msagentsdk._patches
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/msagentsdk/_patches.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msagentsdk/_patches.py)
 
 Runtime patches for the Microsoft 365 Agents SDK.
 

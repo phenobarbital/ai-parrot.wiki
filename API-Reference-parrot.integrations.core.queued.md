@@ -1,6 +1,6 @@
 # parrot.integrations.core.queued
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/core/queued/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/core/queued/__init__.py)
 
 Public queued command declarations.
 

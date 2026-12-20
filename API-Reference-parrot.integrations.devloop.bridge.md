@@ -1,6 +1,6 @@
 # parrot.integrations.devloop.bridge
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/devloop/bridge.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/devloop/bridge.py)
 
 Command channel to a headless child (spec §3 Module 6; S4 token in both modes).
 

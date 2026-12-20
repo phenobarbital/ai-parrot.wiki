@@ -1,6 +1,6 @@
 # parrot_tools.querysource.errors
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/querysource/errors.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/querysource/errors.py)
 
 Error hierarchy for QuerysourceToolkit (spec §3 M1). Messages are written for the LLM.
 

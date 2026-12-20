@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.validators
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/validators.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/validators.py)
 
 Platform-agnostic form validation for FormSchema.
 
@@ -144,6 +144,10 @@ Re-exported from [`parrot_formdesigner.core.types.LocalizedString`](API-Referenc
 
 ## Attribute `PHONE_PATTERN`
 
+## Alias `PHOTO_UUID_PATTERN`
+
+Re-exported from [`parrot_formdesigner.core.file_envelope.PHOTO_UUID_PATTERN`](API-Reference-parrot_formdesigner.core.file_envelope).
+
 ## Alias `RemoteResponseResolver`
 
 Re-exported from [`parrot_formdesigner.services.remote_response_resolver.RemoteResponseResolver`](API-Reference-parrot_formdesigner.services.remote_response_resolver).
@@ -155,6 +159,10 @@ Re-exported from [`parrot_formdesigner.services.remote_response_resolver.RemoteR
 ## Alias `SkipReason`
 
 Re-exported from [`parrot_formdesigner.core.audit_trail.SkipReason`](API-Reference-parrot_formdesigner.core.audit_trail).
+
+## Alias `UPLOAD_FIELD_TYPES`
+
+Re-exported from [`parrot_formdesigner.core.file_envelope.UPLOAD_FIELD_TYPES`](API-Reference-parrot_formdesigner.core.file_envelope).
 
 ## Attribute `URL_PATTERN`
 

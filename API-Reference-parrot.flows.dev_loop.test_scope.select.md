@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.select
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/select.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/select.py)
 
 Tier entry point for the test-scope kernel (FEAT-563).
 

@@ -1,6 +1,6 @@
 # parrot.setup.wizard
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/setup/wizard.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/setup/wizard.py)
 
 Wizard data models and base abstractions for parrot setup.
 

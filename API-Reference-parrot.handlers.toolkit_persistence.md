@@ -1,6 +1,6 @@
 # parrot.handlers.toolkit_persistence
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/toolkit_persistence.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/handlers/toolkit_persistence.py)
 
 Per-user toolkit overrides (FEAT-593) — DocumentDB ``user_toolkit_configs``.
 

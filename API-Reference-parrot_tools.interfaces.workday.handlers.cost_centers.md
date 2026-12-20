@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.workday.handlers.cost_centers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/cost_centers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/cost_centers.py)
 
 ## Alias `CostCenter`
 

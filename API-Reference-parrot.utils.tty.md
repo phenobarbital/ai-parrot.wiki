@@ -1,6 +1,6 @@
 # parrot.utils.tty
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/utils/tty.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/utils/tty.py)
 
 Terminal helpers for interactive CLI prompts.
 

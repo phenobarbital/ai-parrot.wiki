@@ -1,6 +1,6 @@
 # parrot.flows.thales.models.slides
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/thales/models/slides.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/thales/models/slides.py)
 
 Slide and bibliography contracts for the "Thales" research flow (FEAT-425).
 

@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.guard
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/guard.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/guard.py)
 
 Over-broad pytest guard for sdd-coder attempts (FEAT-563, spec Module 3).
 
@@ -61,7 +61,7 @@ Returns: `GuardOutcome`
 
 ## Function `guard_bash`
 
-Return a verdict command for one broad runner command; compounds remain allowed.
+Return a verdict command for one broad runner command, bare or wrapped; real compounds remain allowed.
 
 `guard_bash(command: str, *, worktree: Path) -> tuple[GuardOutcome, str | None]`
 

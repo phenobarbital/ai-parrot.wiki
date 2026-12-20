@@ -1,6 +1,6 @@
 # parrot.mcp.oauth_server
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/mcp/oauth_server.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/mcp/oauth_server.py)
 
 OAuth server-side classes for MCP — extracted from parrot.mcp.oauth in FEAT-203.
 

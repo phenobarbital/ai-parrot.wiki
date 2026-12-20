@@ -1,6 +1,6 @@
 # parrot.bots.prompts.presets
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/prompts/presets.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/bots/prompts/presets.py)
 
 Preset registry for common PromptBuilder configurations.
 

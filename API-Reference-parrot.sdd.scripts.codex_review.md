@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.codex_review
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/sdd/scripts/codex_review.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/sdd/scripts/codex_review.py)
 
 Launcher-owned Codex review exception. Standard library only; also runs as a private script.
 

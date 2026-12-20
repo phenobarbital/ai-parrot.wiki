@@ -1,6 +1,6 @@
 # parrot_tools.correlationanalysis
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/correlationanalysis.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/correlationanalysis.py)
 
 Correlation Analysis Tool - Analyze correlations between a key column and other columns.
 
@@ -8,9 +8,9 @@ FEAT-423: matplotlib/seaborn replaced with altair. Heatmap and bar chart
 outputs are Vega-Lite JSON specs the frontend renders natively, instead of
 base64-encoded PNG images.
 
-## Alias `AbstractTool`
+## Alias `AnalysisDataTool`
 
-Re-exported from `parrot_tools.abstract.AbstractTool`.
+Re-exported from [`parrot_tools._analysis_data.AnalysisDataTool`](API-Reference-parrot_tools._analysis_data).
 
 ## Class `CorrelationAnalysisArgs`
 
@@ -20,7 +20,7 @@ Fields:
 
 | Field | Type | Default | Description |
 | --- | --- | --- | --- |
-| `dataframe` | `Any` |  | Pandas DataFrame to analyze |
+| `dataframe` | `Any` |  | Name or alias (df1, df2, ...) of a loaded dataset; Python callers may also pass a DataFrame |
 | `key_column` | `str` |  | Column name to use as the key for correlation comparison |
 | `comparison_columns` | `Optional[List[str]]` | `None` | List of column names to compare with key column. If None, uses all numeric columns except key column |
 | `correlation_method` | `CorrelationMethod` | `CorrelationMethod.PEARSON` | Correlation method to use: pearson, spearman, or kendall |
@@ -34,7 +34,10 @@ Fields:
 
 ## Class `CorrelationAnalysisTool`
 
-Tool for analyzing correlations between a key column and other columns in a DataFrame.
+Analyze correlations between a key column and other columns in a named dataset or DataFrame.
+
+Returns pairwise sample counts and reasons for undefined coefficients. Names and aliases
+resolve against the current request's catalog.
 
 This tool helps identify relationships between a target variable and potential
 predictor variables, useful for business analytics, feature selection, and

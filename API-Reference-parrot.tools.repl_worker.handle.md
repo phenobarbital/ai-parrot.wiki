@@ -1,6 +1,6 @@
 # parrot.tools.repl_worker.handle
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/repl_worker/handle.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/repl_worker/handle.py)
 
 Host-side handle to one per-session REPL worker process (FEAT-380 Module 3).
 
@@ -18,6 +18,10 @@ after a kill it can tell the LLM exactly which variables were just lost
 
 Prewarming, the worker pool, TTL eviction and the concurrency ceiling are
 TASK-1942 (``WorkerPool``) — this module only owns ONE worker's lifecycle.
+
+## Alias `ErrorResponse`
+
+Re-exported from [`parrot.tools.repl_worker.protocol.ErrorResponse`](API-Reference-parrot.tools.repl_worker.protocol).
 
 ## Alias `ExecRequest`
 
@@ -145,6 +149,14 @@ Attributes:
 
 Spawn the worker process (spawn-only — never fork, see spec).
 
+Owns every raw pipe descriptor until it is either closed or adopted
+by a file object: a partial ``os.pipe()`` failure, a ``Popen`` error
+or a cancellation closes every still-owned descriptor exactly once
+and re-raises the original error (FEAT-1046 M2/AC6). A caller
+cancelled while the executor spawn job is still running keeps the
+job's result reachable: the late child is killed and reaped by
+:meth:`_reap_late_spawn`, joined by :meth:`kill`.
+
 `start() -> None`
 
 ### Method `WorkerHandle.wait_ready`
@@ -194,6 +206,22 @@ isn't mid-request has nothing productive to interrupt.
 `interrupt() -> bool`
 
 Returns: `bool` — ``True`` if a reply frame arrived within ``interrupt_grace_ms`` (the worker's namespace survives); ``False`` if SIGINT was skipped, the grace period elapsed, or the worker died instead of answering — the caller should fall back to meth:`_kill_process`.
+
+### Method `WorkerHandle.kill_now`
+
+Kill and reap without an event loop, for a worker whose owning loop is already closed.
+
+`kill_now() -> bool`
+
+Returns: `bool` — ``True`` once no child process is left.
+
+### Method `WorkerHandle.close_now`
+
+Kill, reap and close the host side without an event loop (the owning loop is closed).
+
+`close_now() -> bool`
+
+Returns: `bool` — True once no child process is left; the control pipes are closed either way.
 
 ### Method `WorkerHandle.death_summary`
 
@@ -312,6 +340,22 @@ Health check. Returns True on a live, responsive worker.
 
 Returns: `bool`
 
+### Method `WorkerHandle.retire`
+
+Request EOF when idle, escalate within the owner's monotonic deadline and confirm exit.
+
+New operations are rejected from this call on. Concurrent and repeated
+calls join one retained task, so the first caller's deadline applies.
+A concurrent :meth:`kill` preempts the graceful path.
+A retirement left unfinished by a closed event loop restarts on the
+caller's loop (FEAT-1060 M1).
+
+`retire(*, deadline: float) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `deadline` | `float` |  | Absolute ``time.monotonic()`` deadline for the forced kill. |
+
 ### Method `WorkerHandle.kill`
 
 Terminate the worker process, its drain task, and the control pipes.
@@ -343,6 +387,10 @@ Re-exported from [`parrot.tools.repl_worker.protocol.decode_value`](API-Referenc
 ## Alias `encode_value`
 
 Re-exported from [`parrot.tools.repl_worker.protocol.encode_value`](API-Reference-parrot.tools.repl_worker.protocol).
+
+## Alias `fs_isolation`
+
+Re-exported from [`parrot.tools.repl_worker.fs_isolation`](API-Reference-parrot.tools.repl_worker).
 
 ## Attribute `logger`
 

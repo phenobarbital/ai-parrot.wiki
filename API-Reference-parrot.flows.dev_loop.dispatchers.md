@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.dispatchers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/__init__.py)
 
 Code-agent dispatchers — orchestration glue between AgentsFlow and each
 supported LLM coding backend (FEAT-129/270/375).

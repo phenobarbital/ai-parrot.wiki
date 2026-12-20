@@ -62,7 +62,7 @@ Coders never touch `sdd/`.
      from `env/.env` — they are NOT read from `os.environ` directly.** If
      you export them as plain shell env vars but never put them in
      `env/.env`, the seat is dropped as unavailable.
-   - `codex` (GPT-5.3-codex-spark): the `codex` CLI's own login; the probe
+   - `codex` (GPT-5.6 models): the `codex` CLI's own login; the probe
      only checks the binary is on `PATH`.
    - `haiku` (native seat): no credentials — a Claude Code sub-agent
      (`.claude/agents/sdd-coder.md`), never an MCP dispatch.
@@ -141,13 +141,11 @@ id, backend, or provider key appears in Python or in either the
 | `ergo` | mcp | `nova` | `us.amazon.ergo-1.0` | — | plain |
 | `minimax` | mcp | `nova` | `minimax.minimax-m2.5` | — | plain |
 | `gemini` | mcp | `google-compat` | `gemini-3.6-flash` | — | plain |
-| `codex-spark` | mcp | `codex` | `gpt-5.3-codex-spark` | — | plain |
 | `gpt-5.6-terra` | mcp | `codex` | `gpt-5.6-terra` | — | plain |
 | `haiku` | native | — | `haiku` | — | plain |
 | `sonnet` | native | — | `sonnet` | — | plain |
 | `gpt-5.6-sol` | mcp | `codex` | `gpt-5.6-sol` | — | strong |
 | `kimi-k3` | mcp | `nova` | `us.moonshotai.kimi-k3` | — | strong |
-| `agy` | mcp | `google_coding` | `gemini-4-neon-high` | — | strong |
 | `opus` | native | — | `opus` | — | strong |
 
 `ergo` (Amazon Ergo 1.0) is a plain seat, never in `complexity.strong_models`. It qualified in the
@@ -163,6 +161,93 @@ is rejected by an optional smoke check, its `fallback_model` is tried next
 and the switch is reported (`fallback_used=True`). Dropped seats are never
 silently skipped — `coder_plan`'s response lists every seat with its
 availability and reason, and `sdd-worker` prints it.
+
+### Measured bands and ceiling overrides
+
+FEAT-1047 adds cheap-tier seats to the roster. A cheap seat is one whose
+exact `(backend, model)` pair matches a configured `cheap_models` entry in
+the `complexity` block of the YAML. The default ceiling is `cheap_max_points: 0`,
+meaning cheap seats are only admitted for fully measured standard-zero tasks.
+An explicit `max_points` on a cheap identity overrides the global ceiling,
+including an explicit zero — the per-entry value wins even when the global
+ceiling rises.
+
+**Band calculation** (see `packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/roster.py`, `eligible_seats`):
+
+| Assessment | Band | Allowed initial seats | Preference |
+|---|---|---|---|
+| No cheap policy | `null` | Existing behavior | None |
+| Complex or unknown | `null` | Strong only | None |
+| Standard, all scored metrics ok or not_applicable, zero | `trivial` | Plain and cheap | Cheap |
+| Standard, positive, every component below two and at least one configured ceiling admits | `cheap_eligible` | Plain plus individually qualifying cheap | None |
+| Other measured standard | `plain_only` | Plain only | None |
+
+A known hard limit can still yield `complex`. Missing or unknown scored
+evidence cannot yield `trivial`. Reject inconsistent cached standard evidence
+and reassess. Keep expert-tier selection separate from task scoring.
+
+**Example cheap configuration** (from `packages/ai-parrot/src/parrot/mcp/_toolkit_templates/sdd-coder.yaml:50`):
+
+```yaml
+complexity:
+  cheap_max_points: 0
+  cheap_models:
+    - {canonical_model: qwen, backend: nova, model: qwen.qwen3-coder-next}
+    - {canonical_model: minimax, backend: nova, model: minimax.minimax-m2.5}
+    - {canonical_model: haiku, backend: native, model: haiku}
+  strong_models:
+    - {canonical_model: gpt-5.6-sol, backend: codex, model: gpt-5.6-sol}
+    - {canonical_model: kimi-k3, backend: nova, model: us.moonshotai.kimi-k3}
+    - {canonical_model: opus-4, backend: native, model: opus}
+```
+
+Without a cheap policy (`cheap_models` empty) no band is derived and routing behaves as before. A policy
+with a cheap identity that has no available seat, or a roster with only cheap non-strong seats, is reported in
+`roster_warnings`.
+
+**Analyzer invocation**:
+
+```bash
+python scripts/analyze_sdd_coder_usage.py --root artifacts/logs/sdd-coder-usage
+```
+
+### Retry examples and exhaustion
+
+A cheap-enabled standard task climbs `cheap → plain → strong`, at most three launches. It advances on a dispatch
+error, empty delivery or timeout, and skips a missing plain rung. Seats are tried MCP first, then native.
+
+| Situation | What happens |
+|---|---|
+| Cheap attempt leaves nothing behind (error, timeout, empty) | Next rung: plain, then strong |
+| Validation red on the first attempt | One repair on the same seat, counted within the three launches |
+| Rejected attempt left work behind (validation red, undeclared files) | Held for review; no other seat replaces it |
+| Planned seat busy | A free eligible seat of the same kind; else one of the other kind (`seat_reassigned`) |
+| Plain capacity busy or missing after a cheap failure | Skip to strong |
+| Seat missing or suspended | Never selected |
+| Three launches spent | `failed`, `retry budget exhausted` |
+
+Complex and unknown tasks only ever use strong seats.
+
+**Who decides.** The engine picks the rung and enforces the cap. The worker launches native coders, records
+`coder_record_native_observation` on dispatch and finish, and after a verified native failure calls
+`coder_retry_native` once:
+
+- `retry_native`: dispatch the returned preparation.
+- `retry_dispatched`: `coder_wait` on `job_id`.
+- `failed`: terminal.
+- Error `same_seat_repair_pending`: call `coder_prepare_native` again.
+- Error `seat_reassigned`: dispatch the listed tasks with the other call.
+
+### Reading first-attempt success and sample gaps
+
+`success_by_score` (`scripts/analyze_sdd_coder_usage.py`) counts first dispatches only, failures included.
+
+- **Trivial KPI**: cheap first attempts with outcome `merged`, over all settled trivial first attempts.
+- **Reported separately**: incomplete (no outcome), unscored and legacy rows.
+- **Proposed ceiling**: for each cheap identity, the highest contiguous score from zero with at least 12 settled
+  first attempts per score, no two-point component, and success no lower than at zero points.
+
+The report never writes configuration. An operator raises `cheap_max_points` (or a per-model `max_points`) by hand.
 
 ## The loop
 
@@ -245,14 +330,142 @@ The [SDD execution optimization](SDD-Tooling-SDD-execution-optimization-%E2%80%9
 | `merge_conflict` | Content conflict against the feature branch | Resolve manually in this worktree, commit, call `coder_merge` again |
 | `engine_busy` (error) | Another state-changing `coder_*` call held the toolkit's exclusive slot for more than 300 s (read-only calls never take it) | Retry the call once the other one returns |
 | `merge_busy` (error) | Another consolidation held the feature-worktree merge lock for more than `MERGE_LOCK_TIMEOUT_S` (120 s) | Let the running job settle (`coder_wait`), then call `coder_merge` again |
-| `fidelity_violation` | The coder touched orchestrator-owned SDD state (`sdd/tasks/`, `sdd/ledger/` — even if the task declares it) or a file not on its task's list, **or** its diff adds a banned import (`diagnostics` starts with `BannedImport:`) | Treated as `failed` — never merged by hand |
-| `failed` | Both attempts (assigned seat, then a different seat) errored | Attempt 3 is `sdd-worker`'s own: implement the task itself (Fallback loop steps c–f), then (g) |
+| `fidelity_violation` | The coder touched orchestrator-owned SDD state (`sdd/tasks/`, `sdd/ledger/` — even if the task declares it) or a file not on its task's list, **or** its diff adds a banned import (`diagnostics` starts with `BannedImport:`) | The delivery is captured and held (see Recovery and review); review it with `coder_recovery_report` / `coder_resolve_recovery` — never merged by hand |
+| `failed` | Both attempts (assigned seat, then a different seat) errored | Inspect any held delivery first (`coder_recovery_report`); attempt 3 is `sdd-worker`'s only after the recovery decision is recorded |
 | `failed` + `diagnostics` starting `empty_delivery:` | The seat produced **no file change** (no commit, nothing in the tree, no declared file under an ignored path). On the MCP path the engine already ran the retry ladder (an empty attempt is a failed attempt, retried on another seat); from `coder_merge` (native path) the branch was not merged | Treat as `failed`: attempt 3 is `sdd-worker`'s, or re-dispatch once via `coder_run_chunk` when the classification is `standard` |
 | `not_dispatched` | The task lost its seat (suspended/exhausted) before admission | Task stays pending — no synthetic attempt is recorded; replan or fall back |
 | `plan_stale` | The cached plan's pool generation moved on since it was computed | Replan; the rejection does not consume an attempt |
+| `invalid_task_contract` | The task's declared file list is invalid (prose-only, protected paths, absolute paths, globs, traversal, or missing backticked targets) | Rejected before any seat allocation; no attempt is charged; fix the task file and replan |
+| `recovery_review_required` (error) | A held delivery has no recorded decision, or the report was not read to the last page | Read every page of `coder_recovery_report`, then `coder_resolve_recovery` |
 
 Every task gets at most two coder attempts before `sdd-worker` takes over —
 a task is never permanently orphaned.
+
+## Recovery and review (FEAT-1039)
+
+A rejected delivery is never discarded silently. When an attempt is rejected (`fidelity_violation`, a failed
+task-tier validation, or an unaccepted failure) the engine first **captures a private, durable snapshot** of
+everything the seat left behind and **holds** the attempt. A held attempt keeps its branch and sub-worktree
+through `coder_cleanup` (whatever `keep_conflicted` says) and blocks `coder_end_execution` until an operator
+reviews it. Only a *verified-empty* failure (nothing in any layer) is released and retried as before.
+
+### Valid task declarations (contract admission)
+
+Before any seat is allocated, `coder_plan`, `coder_run_chunk`, `coder_prepare_native`, the MCP retry path and
+`coder_merge` read the task's `Files to Create / Modify` table. A declaration is rejected with
+`invalid_task_contract` (no attempt is charged) when it is prose-only or lists no backticked targets, names an
+absolute path, a glob, a traversal (`..`), a `.git` path or another protected path (`sdd/tasks/`, `sdd/ledger/`).
+Fix the task file, then replan.
+
+### What is captured
+
+Credential-like paths are excluded from tracked patches as well as untracked files. A detected rename
+involving a credential path excludes both names. An incomplete snapshot keeps the original on hold.
+
+Each layer is stored separately so nothing is lost to a commit-only view:
+
+| Layer | Meaning |
+|---|---|
+| `committed` | Commits made after the fork point |
+| `staged` | Index versus HEAD |
+| `unstaged` | Working tree versus index |
+| `untracked` | Files unknown to Git |
+| `ignored` | Declared deliverables that Git ignores |
+
+Blobs are content-addressed under `<durable store>/recovery/<attempt_uid>/` (the evidence root, not the
+sub-worktree). Unsafe items (symlinks, credential-like names, `.git`, special files) are listed as *excluded*
+rather than copied, and a partial capture keeps the hold with `recovery_state="capture_failed"` and the original
+work untouched; the call returns `recovery_capture_failed`. A `TaskResult` carries `recovery_state`
+(`empty` | `captured` | `capture_failed`), `attempt_uid` and `snapshot_digest`.
+
+### Review tools
+
+Both tools take `feature`, `worktree`, `task_id`, `execution_id` and `attempt_uid`.
+
+**`coder_recovery_report`** (read-only) returns one bounded, redacted page of the snapshot:
+`attempt_uid`, `snapshot_digest`, `revision`, `complete_snapshot`, `total_items`, `page_start`, `items`,
+`cursor`, `report_ref` and the stored `decision`. Pass the returned `cursor` back until it is `null`. The
+`report_ref` is empty until **every page has been read** — page coverage is the proof of review.
+
+**`coder_resolve_recovery`** (exclusive) records one decision. `resolution` fields:
+
+```json
+{
+  "report_ref": "<from the last report page>",
+  "snapshot_digest": "<same digest>",
+  "revision": 1,
+  "request_id": "rec-6538-001",
+  "decision": "salvage",
+  "reason": "untracked tests are in scope",
+  "review_evidence": "read all pages; test_x.py matches the declared target",
+  "paths": [
+    {"path": "tests/test_x.py", "layer": "untracked", "action": "reuse", "reason": "declared test"},
+    {"path": "src/other.py", "layer": "unstaged", "action": "exclude", "reason": "not in the task table"}
+  ]
+}
+```
+
+Choose one decision and record the reason, diagnostics and remaining corrections in `review_evidence`.
+
+- `adopt` requires all changes to pass the current task contract.
+- `salvage` selects individual safe versions. The legacy `reuse` value is also accepted.
+- `repair` sends the reviewed subset to the original eligible seat.
+- `redispatch` requires a different eligible seat. Explain why repair was unsuitable.
+- `discard` requires evidence that nothing can be reused. Exclude every path.
+
+Give each path and layer a `reuse` or `exclude` action and a specific reason. A discard returns a
+`resolved` receipt. For other decisions check the verified transfer alongside the `pending_transfer`
+decision receipt. Retry a lost response with the identical request ID and payload, even after release.
+Resume normal dispatch in the same execution. The engine checks the contract and candidate hashes
+again before seeding the fresh attempt. Review evidence accompanies the attempt in its validation brief.
+
+**Error codes:** `recovery_conflict` (another decision already won), `recovery_stale` (snapshot, revision or
+ownership moved on, or the engine restarted without metadata), `recovery_scope_mismatch` (a selected path is
+outside the task's contract or the report belongs to another feature/execution), `recovery_review_required`
+(the report was not fully read, or a decision is still pending). Nothing is merged, released or erased on error.
+
+### Verified transfer
+
+Any decision except `discard` builds a **fresh private candidate** under the recovery root
+(`candidate-<digest16>`) holding exactly the reused versions, never the source. Before any write the engine
+re-reads the current task contract and refuses unsafe, glob, credential-like or case-aliased paths, several
+versions of one path, symlinks, renames, deletes, mode changes, an incomplete snapshot, and a base that is no
+longer an ancestor of the feature tip or whose selected paths changed since. It then re-reads the candidate,
+checks file set and hashes, writes `transfer.json` and only then releases the hold. On failure the hold stays,
+the cause is recorded, temporary candidates are removed and `decision.json`/`review.json` are deleted so review
+restarts. The transfer is not acceptance: the candidate still goes through the ordinary fidelity, import, lint,
+test, review and merge gates when it is seeded into a new attempt.
+
+### Cleanup, restart and metrics
+
+- `coder_cleanup` returns `recovery_pending` before any removal for unresolved owned work or unknown state. No timeout is ever consulted. `coder_end_execution` refuses to close while this execution
+  still has held work or unknown state.
+- After a restart `coder_begin_execution` re-adopts a hold only if its owner is this exact execution, its task
+  is inactive and the recorded worktree matches. Foreign, unknown or still-active holds stay on disk and keep
+  blocking removal; reconcile them by hand.
+- After an eligible removal the private source snapshot bytes of released holds are purged and a minimal
+  `audit.json` remains. Verified `candidate-*` directories are kept.
+- Metrics are derived from unique decision receipts, grouped by cause, decision, backend and model, with
+  selected, excluded and failed-transfer path counts; `pending` and `unknown` holds are reported separately.
+
+### Zero-commit walk-through
+
+1. A seat leaves an untracked, in-scope test and a forbidden edit; no commit exists. The attempt is rejected and
+   held (`recovery_state="captured"`); the branch looks empty, but the snapshot has both files.
+2. `coder_plan` surfaces it as pending recovery; replacement is blocked (`recovery_review_required`).
+3. Read every page with `coder_recovery_report` until `report_ref` is set.
+4. Call `coder_resolve_recovery` with `decision: "salvage"`, the test as `reuse` and the forbidden edit as
+   `exclude`. A first attempt that selects the forbidden file is refused (`recovery_scope_mismatch`), leaves
+   the source byte-identical and restarts review.
+5. Check the transfer: `transfer.json` is `verified`, its file set equals the selected paths and no forbidden
+   bytes are present. Only then may `coder_cleanup` remove the original branch.
+
+### Contract defects versus model faults
+
+An `invalid_task_contract` or an infrastructure failure is not a model fault: do not call
+`coder_record_feedback` or `coder_suspend_model` for it. Only a verified implementation defect (confirmed by
+review or a failing check against the delivered code) counts toward model feedback — the metrics expose this as
+`feedback_eligible`, which counts only `implementation_defect` causes.
 
 ## Branches & worktrees
 
@@ -261,8 +474,10 @@ Each attempt gets its own branch and sub-worktree:
 `<WORKTREE_BASE_PATH>/<feature_branch>--pool/<TASK-NNN>-a<attempt>/`.
 Orphan branches (left by an earlier crash, or a `fidelity_violation` that
 was never adopted) are **listed** by every `coder_plan` call and **never
-auto-merged** — `sdd-worker` decides per orphan whether to `coder_merge` it
-or drop it with `coder_cleanup`.
+auto-merged**. A branch with a held recovery snapshot is never removable by
+`coder_cleanup`; review it with `coder_recovery_report` and decide with
+`coder_resolve_recovery`. Only a branch with no hold may be adopted with
+`coder_merge` or dropped with `coder_cleanup`.
 
 ## Complexity Routing (FEAT-561)
 
@@ -287,6 +502,9 @@ enforced at three points:
 - **Retry labels**: `_eligible_retry_labels()` returns the labels of plain seats for a `standard` task when
   `strong_models` is non-empty, and `None` (unrestricted) when it is empty.
 
+A strong seat never receives a standard task during planning or the first attempt. After one plain-seat failure,
+the next attempt runs on a strong seat (see **One-failure escalation** below).
+
 If `strong_models` is empty, every seat is available to `standard` tasks and the rule has no effect. If the
 roster contains only strong seats (no plain seats), `ExecutionPool._roster_warnings()` appends the advisory:
 
@@ -301,18 +519,27 @@ Five signal families, each rated 0–2 points (inclusive at thresholds):
 
 | Signal | 0 points | 1 point | 2 points | Notes |
 |---|---|---|---|---|
-| Max existing cyclomatic complexity (C901) | 0–10 | 11–20 | ≥21 | Ruff C901 from MODIFY files only |
-| Distinct impacted symbols, depth ≤2 | 0–9 | 10–29 | ≥30 | Static graph estimate; excludes inferred edges |
+| Max existing cyclomatic complexity (C901) | 0–10 | 11–20 | ≥21 | Ruff C901 over the functions declared in `contract_symbols`; whole MODIFY file when none is declared |
+| Distinct impacted symbols, depth ≤2 | 0–9 | 10–29 | ≥30 | Static graph estimate; excludes inferred edges; only symbols declared in files the task modifies are queried |
 | Weighted file scope: CREATE + 2×MODIFY | 0–3 | 4–7 | ≥8 | Module (parent directory) count normalized |
 | Distinct parent directories | 0–1 | 2 | ≥3 | CREATE or MODIFY actions |
 | Task acceptance criteria | 0–4 | 5–7 | ≥8 | Checkbox items only; nested/fenced excluded |
-| Transitive downstream tasks | 0–1 | 2–4 | ≥5 | From per-spec index; deduplicated |
 
 **Hard triggers for complex classification** (any of):
 - Total points ≥5
 - Maximum existing cyclomatic complexity ≥21
 - Blast radius (impacted symbols) ≥30
-- Transitive downstream task count ≥5
+
+**What the blast signal measures (FEAT-1040).** Only symbols declared in files the task modifies are queried. Declared
+symbols with none edited give `not_applicable`. The details record `referenced_symbols` and
+`undeclared_modify_paths`. `downstream_tasks` is still collected, but the default policy (`v2`) does not score it.
+
+**What the cyclomatic signal measures.** For each Python `MODIFY` file, only the functions the
+task's Complexity Contract declares in `contract_symbols` are counted: a declared class covers its
+methods and a declared function covers its nested functions. A file with no declared function —
+or one that cannot be read or parsed — is measured as a whole, as before. The evidence details
+record `cyclomatic_values` (the values counted), `cyclomatic_file_max` (the whole-file maximum)
+and `cyclomatic_scope` (`symbols` or `file` per path), so a routing decision can be audited.
 
 **Classification outcomes**:
 - **Complex**: meets any hard trigger OR all measurements are known and total ≥5
@@ -336,6 +563,22 @@ Unknown tasks also require strong-model candidates until evidence is available.
   cannot be retried through a weak seat.
 - Exclusive tasks and ordering are preserved; one seat per chunk, never fill a gap
   with an ineligible coder.
+
+### One-failure escalation (FEAT-1040)
+
+A `standard` task always starts on a plain seat. After one plain seat fails, the next attempt runs on a strong seat.
+
+| Plain-seat result | Next step |
+|---|---|
+| dispatch error, timeout, empty delivery | strong seat |
+| red validation | same-seat repair once (unchanged), then strong seat if still red |
+| `fidelity_violation` | strong seat (today it ends the task) |
+| `merge_conflict`, or any other consolidation result | unchanged: it belongs to the orchestrator |
+
+Admission keeps refusing a `standard` task on a strong seat unless the ladder marks the attempt as escalated, so planning
+cannot use this path. The attempt records `escalated_from` (the failed plain seat), the engine logs a warning, and
+`sdd-worker` prints `⚠️ ESCALATED <task>: <plain seat> failed (<reason>) → <strong seat>` and lists all escalations with
+their count in its final summary. With no strong MCP seat left, the task ends with its original failure, as today.
 
 ### Model identity mapping
 
@@ -441,6 +684,12 @@ the `sdd-coder` body. The native seat reads the same file from `.claude/rules/`.
 `ruff check`, and the engine runs the same check after every attempt (attempt error →
 retry on another seat) and again at the merge boundary (`fidelity_violation`, also for
 native tasks and re-merges).
+
+When `.agent/rules/codebase-conventions.md` is missing, agents receive a neutral block
+pointing to `sdd/CONVENTIONS.md` and the repository's own `CLAUDE.md`/`AGENTS.md`, never
+ai-parrot's rules; a WARNING is logged. `parrot sdd install` prints a `note: project
+conventions` and `parrot self doctor --sdd` shows the informational `sdd: project
+conventions` check, including for an unfilled `sdd/CONVENTIONS.md`.
 
 ## Telemetry
 
@@ -622,12 +871,22 @@ engine's `_run_attempt` write an `AttemptContext` (tier, task id/file, base ref)
 presence is what activates `guard_argv`/`guard_bash` (`test_scope/guard.py`) for that attempt;
 outside an attempt (no context file) every guard call is a no-op. When the attempt issues a
 pytest invocation broader than its task plan (no path, `tests/`, `packages/<dist>/tests`, or
-similar), the guard either **rewrites** it to the task-tier plan (MCP seats via
-`dispatchers/llm.py`'s `_run_guarded_invocations`, and the native Claude hook in
-`worktree_environment.py`) or, when the plan is empty, **blocks** it outright. A codex seat
-cannot have its argv rewritten transparently, so `parrot_tools.tool_optimizations.hooks.py`
-(wired through `.codex/hooks.json` + `scripts/sdd/codex_hook.sh`) **denies** the call instead,
-returning the scoped command the seat should run in its place.
+similar), the guard replaces it with the task-tier **verdict** command (action `verdict`:
+`python scripts/sdd/select_tests.py --tier task --run --verdict --worktree <worktree>`), which the MCP seats
+(`dispatchers/llm.py`'s `_tool_run_command`) and the native Claude hook in `worktree_environment.py` run in its
+place; when the plan is empty it **blocks** the command outright (action `block`). A codex seat cannot have its
+command rewritten transparently, so `parrot_tools.tool_optimizations.hooks.py` (wired through `.codex/hooks.json` +
+`scripts/sdd/codex_hook.sh`) **denies** both: a `verdict` denial quotes the verdict command the seat should run
+instead, a `block` denial carries the block message (FEAT-1030).
+
+`guard_bash` decides on one runner command, bare or wrapped the way native coders write it. It peels, in this order:
+
+- a leading `cd <worktree root> &&`;
+- `source <path>/bin/activate &&`, which the rewritten command keeps;
+- a trailing `2>&1` and a final `| tail …` or `| head …`, which the rewritten command drops.
+
+Anything else that is compound is allowed untouched and left to the engine gate: a second command, `;`, `||`, another
+pipe, a redirection to a file, or a `cd` to any other directory (FEAT-1029).
 
 ### Core detection and escalation
 
@@ -699,9 +958,156 @@ above fire at all. Codex **review** profiles (`CodexCodeReviewProfile`,
 `CodexAdversarialReviewProfile`) still pass `--ignore-user-config` and stay pinned: a review's
 model/sandbox/approval must never vary with the operator's local config.
 
+## Diff-scoped lint (FEAT-1025)
+
+Automated fixes and formatting are confined to the delivery's original diff.
+A touched path does not authorize rewriting its untouched lines: permission to
+fix a diagnostic is decided by every edit in its fix, not by the diagnostic's
+first line, and a fix with one out-of-scope edit is rejected atomically.
+Diagnostics still read the whole file, so a finding on an untouched line is
+reported as residual debt — never an instruction to clean it up. Read-only
+whole-file diagnostics and permission to edit stay distinct.
+
+### Public API
+
+- [run_lint_pass](API-Reference-parrot.flows.dev_loop.sdd_coder.lint) — the one writer:
+  engine merge boundary and shared CLI both delegate to it.
+- [Lint command](API-Reference-parrot.sdd.scripts.lint_scope) — `parrot sdd lint
+  check|apply`, the packaged CLI every non-engine surface invokes.
+- [run_bounded explicit stdin](API-Reference-parrot.flows.dev_loop.procs) — bounded
+  subprocess runner whose `input_text` feeds formatter stdin.
+
+### Configuration and migration
+
+- **Ruff configuration is required for writes.** For each selected file the
+  pass searches from its parent up to the checkout root: `.ruff.toml`, then
+  `ruff.toml`, then a `pyproject.toml` with a `[tool.ruff]` table (a pyproject
+  without that table does not stop the search). Every Ruff child is pinned
+  with `--config`, so user-home and above-checkout configuration can never
+  activate a write policy. Local `extend` chains are honoured; malformed,
+  cyclic, outside-checkout or symlink-escaping extensions are rejected with
+  `invalid_config` — never a fallback to default fixes.
+- **Nested configs run from their own directory.** With `--config`, Ruff
+  resolves path-based settings (`per-file-ignores`, `exclude`, `src`) against
+  the process working directory, so files are grouped by resolved
+  configuration and every child runs with its cwd set to that configuration's
+  directory; report paths are mapped back to checkout-relative.
+- **No Ruff configuration**: Ruff autofix and configured-style diagnostics are
+  skipped (`ruff_not_configured`); the explicit correctness selection
+  (`error_select`, default E9/F63/F7/F82) still runs read-only under
+  `--isolated`. Configured Black is independent and may still format in scope.
+- **Roster policy, one source.** The CLI builds its `LintConfig` from the same
+  roster the engine reads (`kwargs.lint` next to `kwargs.roster` in
+  `.parrot/mcp-toolkits.yaml`), loaded through the engine's roster-loading
+  path. `autofix`, `autofix_unfixable`, `formatter` and `error_select` come
+  from the roster; no roster means `LintConfig()` defaults; an unloadable
+  roster is `invalid_config` and zero writes. `format_scope: file` is
+  engine-only: the CLI always runs `changed-lines` and notes a roster `file`
+  value once as `.: out_of_scope format_scope=file is engine-only`.
+- **Protected F401.** `autofix_unfixable` (default `F401`) is passed as
+  `--unfixable` and added to the repository's own unfixable rules: those
+  findings are reported, never fixed — Ruff's safe F401 fix deletes
+  intentional re-exports.
+- **Migration.** The historical no-base whole-file fallback is gone:
+  `diff_base=None` in default mode skips writes (`scope_unavailable`), and
+  there is no fallback to `HEAD~1`, another branch or whole-file mode.
+  Explicit `format_scope="file"` remains as an engine-only opt-in for already
+  configured repositories; it does not bypass configuration, dirty-tree, path
+  or safe-fix checks. The CLI has no flag that widens scope.
+
+### Usage examples
+
+```bash
+# Standalone worker, per task: commit the task first, then lint the task diff.
+git rev-parse HEAD   # <task-base-sha>, noted before implementation
+# ... implement, git add <task files>, git commit ...
+parrot sdd lint apply --worktree <wt> --base <task-base-sha> \
+    --path src/pkg/a.py --path src/pkg/b.py
+
+# Hook / closeout, cumulative feature diff: base is the flow's own base_branch
+# from its index, never HEAD~1 or a repo-wide default. No --path: changed
+# Python files are derived from the resolved merge base.
+parrot sdd lint apply --worktree <wt> --base origin/<base_branch> --deadline-s 120
+
+# Read-only check (sdd-done --dry-run, hand implementation): no source, index
+# or commit writes; --commit-message exists only on apply.
+parrot sdd lint check --worktree <wt> --base origin/<base_branch>
+```
+
+`--path` is repeatable and literal; an explicit unchanged path grants no write
+scope. `apply` commits accepted edits itself (default message `style: apply
+diff-scoped SDD lint`) and stages only the paths it wrote. Both verbs emit the
+`LintReport` JSON on stdout — read `skipped`, `errors`, `residual` and
+`tool_error` on **every** exit code. After any commit the command made,
+validate the final HEAD (the worker's step (f) does this).
+
+### Reports and recovery
+
+`LintReport.skipped` entries are `<repo-relative-path>: <reason-code>
+<detail>` (`.` for pass-level skips). Reason classes and exit precedence:
+
+| Reason code | Class | Exit when alone |
+|---|---|---|
+| `ruff_not_configured`, `out_of_scope`, `conflicting_fixes`, `unsupported_file` | policy | 0 |
+| `scope_unavailable`, `invalid_config`, `dirty_worktree`, `stale_snapshot`, `tool_unavailable`, `tool_failed`, `interrupted_pass`, `deadline_exceeded` | failure | 2 |
+
+Exit precedence is **1, then 2, then 0**: exit 1 means `errors` (correctness
+findings) is non-empty whatever else happened, so a tool failure never hides a
+correctness error. Exit 1 does not mean the pass completed — on exit 2, or on
+exit 1 with a failure-class reason or a `tool_error`, a caller must not record
+the lint pass as performed. An argument error exits 2 without a report.
+`tool_unavailable` applies only to a tool the repository configures; an
+unconfigured tool is not a skip.
+
+- **Ownership bases.** A standalone task owns its task-base diff; the hook and
+  closeout own the cumulative feature diff against `origin/<base_branch>`. The
+  engine passes its consolidation diff base; a base that is not an ancestor of
+  HEAD (the re-merge case) is reduced to `merge-base(<base>, HEAD)` so sibling
+  tasks' hunks are never presented as this task's lines, and an unresolvable
+  merge base authorizes no writes (`scope_unavailable`).
+- **Clean-state requirements.** An apply pass requires a clean tracked
+  worktree and empty index (`dirty_worktree` otherwise) and refuses selected
+  untracked paths. HEAD, file and configuration bytes are snapshotted before
+  planning and rechecked before any write; a change in between is
+  `stale_snapshot` and nothing is overwritten.
+- **Interrupted-pass journal.** Before the first write the pass records a
+  journal in the worktree's own Git directory (pre-image and candidate blobs
+  per path). The next apply recovers it: if HEAD still matches and every
+  journaled path holds exactly its pre-image or candidate bytes, the
+  pre-images are restored and a fresh pass proceeds; otherwise nothing is
+  touched and the report carries `interrupted_pass`. A killed pass never
+  leaves a permanently dirty tree that later passes silently skip.
+- **Deadline.** `--deadline-s` bounds the whole invocation; each child's
+  timeout is the smaller of `LINT_TIMEOUT_S` and the time left, and the write
+  phase starts only before the deadline — on expiry nothing is written and the
+  report carries `deadline_exceeded`. The hook's 120 s lint deadline plus the
+  retained 150 s pylint cap stay under its 300 s timeout.
+- **Conservative limits.** Detected renames/copies, non-UTF-8 sources,
+  ambiguous edit coordinates and unsafe paths are visible skips
+  (`unsupported_file`), never guesses. A genuinely added file authorizes its
+  whole content; empty ranges and deletion-only changes authorize no writes.
+
+### Gotchas
+
+- Correctness diagnostics are unchanged: `errors` reports the original
+  findings even when their source lines are untouched (a deletion elsewhere
+  can cause an undefined-name regression), and they remain merge blockers.
+  Scope skips are visible but do not imply a clean lint result.
+- Formatter candidates are validated as a unit against the frozen original
+  snapshot: one replacement of an untouched line rejects the whole candidate
+  (`out_of_scope`), and no partial formatter patch is committed. Range flags
+  (`black --line-ranges`, `ruff format --range`) are only an optimization.
+- A repeated pass with no remaining eligible edits is a no-op and creates no
+  commit; residual findings never justify widening the original delivery
+  scope. Unsupported files and missing bases have no fallback.
+- Formatter stdin runs through `run_bounded`'s explicit `input_text` pipe;
+  without it the child's stdin stays `DEVNULL`, and the timeout/cancellation
+  guarantees (process-group kill, rc 124) are unchanged.
+
 ## Related
 
 - Spec: `sdd/specs/sdd-worker-subagents.spec.md`
+- Spec: `sdd/specs/sdd-lint-diff-scope.spec.md` — the diff-scoped lint policy above.
 - Brainstorm: `sdd/proposals/sdd-worker-subagents.brainstorm.md`
 - The FEAT-323 dev-loop pool (`DevAgentPool`/`TaskScheduler`/
   `SubWorktreeManager`) this kernel composes but does not replace.

@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.experience.index
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/experience/index.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/experience/index.py)
 
 Generation-backed retrieval index for experience-memory lessons.
 
@@ -79,6 +79,21 @@ Re-exported from [`parrot.knowledge.wiki.project.find_shared_root`](API-Referenc
 ## Alias `parrot_home`
 
 Re-exported from [`parrot.launcher.parrot_home`](API-Reference-parrot.launcher).
+
+## Function `published_generation_dir`
+
+Resolve the generation directory selected by the published marker.
+
+The marker is trusted only when it names a well-formed generation whose
+directory and ``wiki.db`` are real, non-symlink filesystem entries.
+
+`published_generation_dir(plane_dir: Path) -> Path | None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `plane_dir` | `Path` |  | Shared repository ``.parrot/experience`` directory. |
+
+Returns: `Path | None` — The selected generation directory, or ``None`` when the marker is absent, malformed, oversized, untrusted, or its database is missing.
 
 ## Alias `reduce_events`
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.authorization
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/ontology/authorization.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/authorization.py)
 
 Intent-level authorization checker for the ontology pipeline (FEAT-158).
 

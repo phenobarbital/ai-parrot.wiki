@@ -1,6 +1,6 @@
 # parrot_tools.contracts.verifier
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/contracts/verifier.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/contracts/verifier.py)
 
 Versioned citation and claim verification gate (FEAT-539 M10).
 

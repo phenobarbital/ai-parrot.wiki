@@ -1,6 +1,6 @@
 # parrot.advisors.tools.search
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-advisors/src/parrot/advisors/tools/search.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-advisors/src/parrot/advisors/tools/search.py)
 
 Product Search Tool - Direct product lookup and search.
 

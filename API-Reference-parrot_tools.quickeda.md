@@ -1,6 +1,6 @@
 # parrot_tools.quickeda
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/quickeda.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/quickeda.py)
 
 Quick EDA Tool - Comprehensive Exploratory Data Analysis for pandas DataFrames.
 

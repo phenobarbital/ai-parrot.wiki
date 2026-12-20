@@ -1,6 +1,6 @@
 # parrot.userstore.settings
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/userstore/settings.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/userstore/settings.py)
 
 User store backend selection and Redis client primitives.
 

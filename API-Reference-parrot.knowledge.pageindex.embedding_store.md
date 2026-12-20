@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.embedding_store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/pageindex/embedding_store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/pageindex/embedding_store.py)
 
 Two-tier content-addressed embedding store for PageIndex trees.
 
@@ -139,6 +139,48 @@ Load the materialized per-tree matrix (memory-mapped read-only).
 
 Returns: `Optional[tuple[np.ndarray, list[str]]]` — Tuple of ``(matrix, node_id_order)`` if the matrix exists, or ``None`` if it has not yet been built or was invalidated.
 
+### Method `NodeEmbeddingStore.build_fragment_matrix`
+
+Persist validated immutable fragment vectors and return their matrix identity.
+
+Window vectors reuse the global content-addressed tier (keyed by model
+and exact window text) so unchanged windows incur no embedding cost.
+The matrix is published as ``embeddings/fragments/<matrix_id>.npy`` plus
+a ``.json`` sidecar holding the ordered window ids and a checksum. An
+identical rebuild reuses the artifacts; incompatible existing bytes abort.
+
+`build_fragment_matrix(tree_name: str, manifest: OffsetManifest, embed_fn: Callable[[list[str]], np.ndarray]) -> str`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `tree_name` | `str` |  | Tree the manifest belongs to. |
+| `manifest` | `OffsetManifest` |  | Validated offset manifest whose windows are embedded. |
+| `embed_fn` | `Callable[[list[str]], np.ndarray]` |  | Callable mapping texts to an ``(n, d)`` float array. |
+
+Returns: `str` — The deterministic matrix id.
+
+Raises:
+
+- `ValueError` — On invalid windows/vectors or incompatible existing artifacts.
+
+### Method `NodeEmbeddingStore.load_fragment_matrix`
+
+Read exact validated vectors and window order without pickle.
+
+`load_fragment_matrix(tree_name: str, matrix_id: str) -> Optional[tuple[np.ndarray, list[str]]]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `tree_name` | `str` |  | Tree owning the matrix. |
+| `matrix_id` | `str` |  | Identity returned by ``build_fragment_matrix``. |
+
+Returns: `Optional[tuple[np.ndarray, list[str]]]` — ``(matrix, window_ids)`` or ``None`` when the matrix was never published.
+
+Raises:
+
+- `ValueError` — When artifacts exist but are corrupt or incompatible; they are
+never interpreted as another matrix.
+
 ### Method `NodeEmbeddingStore.invalidate_tree`
 
 Delete the per-tree matrix without touching global-tier entries.
@@ -152,6 +194,10 @@ unchanged nodes will hit the global tier cache).
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `tree_name` | `str` |  | Name of the tree to invalidate. |
+
+## Alias `OffsetManifest`
+
+Re-exported from [`parrot.knowledge.pageindex.partial.OffsetManifest`](API-Reference-parrot.knowledge.pageindex.partial).
 
 ## Alias `key_item_text`
 

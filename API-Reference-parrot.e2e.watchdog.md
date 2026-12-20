@@ -1,6 +1,6 @@
 # parrot.e2e.watchdog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/e2e/watchdog.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/e2e/watchdog.py)
 
 Separate watchdog process: heartbeat/lease enforcement and crash recovery (FEAT-581, M3).
 

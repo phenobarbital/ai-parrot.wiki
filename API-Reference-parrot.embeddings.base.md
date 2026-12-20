@@ -1,6 +1,6 @@
 # parrot.embeddings.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/embeddings/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/embeddings/base.py)
 
 ## Alias `CUDA_DEFAULT_DEVICE`
 

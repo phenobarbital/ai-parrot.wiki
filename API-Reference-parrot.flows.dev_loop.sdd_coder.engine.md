@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.engine
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/engine.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/engine.py)
 
 SddCoderEngine — stateless-by-design orchestration kernel (FEAT-549, spec §3 M4).
 
@@ -304,6 +304,26 @@ Re-exported from [`parrot.flows.dev_loop.sdd_coder.telemetry.OutcomeRow`](API-Re
 
 Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.PlannedTask`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
+## Alias `RecoveryCaptureError`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.recovery.RecoveryCaptureError`](API-Reference-parrot.flows.dev_loop.sdd_coder.recovery).
+
+## Alias `RecoveryResolution`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.RecoveryResolution`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
+
+## Alias `RecoveryReviewError`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.recovery.RecoveryReviewError`](API-Reference-parrot.flows.dev_loop.sdd_coder.recovery).
+
+## Alias `RecoverySnapshot`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.RecoverySnapshot`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
+
+## Alias `RecoveryStore`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.recovery.RecoveryStore`](API-Reference-parrot.flows.dev_loop.sdd_coder.recovery).
+
 ## Alias `ResearchOutput`
 
 Re-exported from [`parrot.flows.dev_loop.models.ResearchOutput`](API-Reference-parrot.flows.dev_loop.models).
@@ -366,30 +386,17 @@ use begin_execution() instead, which reads history before probing.
 
 ### Method `SddCoderEngine.begin_execution`
 
-Begin a new execution with history-gated startup (FEAT-559 M3).
-
-Reads durable suspension history BEFORE probing. Binds execution_id
-immutably to the canonical worktree path. Only one active execution
-may own a canonical worktree at a time.
+Begin or resume an execution (see `_begin_execution_core`); surfaces attempts awaiting recovery review.
 
 `begin_execution(feature: str, worktree: str, execution_id: str) -> 'ExecutionPoolView'`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `feature` | `str` |  | Feature identifier (matches per-spec index header). |
-| `worktree` | `str` |  | Absolute path to the feature worktree. |
-| `execution_id` | `str` |  | Caller-generated UUID for this execution. |
+| `feature` | `str` |  |  |
+| `worktree` | `str` |  |  |
+| `execution_id` | `str` |  |  |
 
-Returns: `'ExecutionPoolView'` — ExecutionPoolView with the execution's initial state.
-
-Raises:
-
-- `CoderFailure with codes` — 
-- execution_in_progress: another execution already owns this worktree
-- execution_scope_mismatch: resuming with different feature/worktree
-- execution_config_mismatch: roster changed since execution was created
-- execution_closed: trying to resume a closed execution for new work
-- suspension_history_unavailable: cannot read durable history (fallback_required)
+Returns: `'ExecutionPoolView'`
 
 ### Method `SddCoderEngine.end_execution`
 
@@ -603,7 +610,7 @@ never approves a delivery -- absent evidence is reported as
 | `task_id` | `str` |  | The TASK id to inspect. |
 | `execution_id` | `str` |  | The execution that must own this worktree AND the attempt branch being reported on (a foreign execution's attempt is never adopted -- see `inspection._discover_attempt_branch`). |
 
-Returns: `Dict[str, Any]` — A bounded snapshot dict (spec AC4/AC5: "16KiB"); see `inspection.delivery_report` for its exact shape.
+Returns: `Dict[str, Any]` — A bounded snapshot dict (spec AC4/AC5: "16KiB"); see `inspection.delivery_report` for its exact shape. Also carries ``recovery_metrics`` (``RecoveryStore.metrics()``), or ``{"status": "unknown"}`` when they cannot be read.
 
 Raises:
 
@@ -691,6 +698,9 @@ Persist a reviewed correction after checking its attempt/model attribution.
 FEAT-559: when `execution_id` is given, it is attached to `feedback` (rejecting
 a caller-supplied `feedback.execution_id` that conflicts with it) before recording.
 
+FEAT-1050: refused with ``feedback_ineligible`` when the attempt's recovery hold carries a cause other than
+``implementation_defect``; an attempt without a hold or a cause is recorded as before.
+
 `record_feedback(feature: str, worktree: str, feedback: CoderFeedback, execution_id: Optional[str] = None) -> CoderFeedbackReceipt`
 
 | Parameter | Type | Default | Description |
@@ -733,6 +743,23 @@ Return repository-wide review-fix rates by model and exposure cohort.
 
 Returns: `CoderReviewReport`
 
+### Method `SddCoderEngine.capture_attempt`
+
+Resolve owned idle work, persist immutable files and hashes, retain originals on any capture error.
+
+`capture_attempt(attempt_uid: str) -> RecoverySnapshot`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `attempt_uid` | `str` |  | An attempt this engine held (``_hold_attempt``). |
+
+Returns: `RecoverySnapshot` — The verified private snapshot (``empty`` when the attempt left nothing).
+
+Raises:
+
+- `CoderFailure` — ``recovery_capture_failed`` for an unknown attempt or any capture error; the
+attempt's worktree and branch are left exactly as they were.
+
 ### Method `SddCoderEngine.merge`
 
 Consolidate the task's LATEST attempt branch (native tasks; re-merge after Sonnet fixed a conflict).
@@ -750,6 +777,46 @@ are considered -- never another execution's, nor the legacy/no-execution scope.
 | `execution_id` | `Optional[str]` | `None` |  |
 
 Returns: `TaskResult`
+
+### Method `SddCoderEngine.recovery_report`
+
+Inspect one authorized recovery snapshot page; never executes, applies or merges its content.
+
+`recovery_report(feature: str, worktree: str, task_id: str, execution_id: str, attempt_uid: str, cursor: Optional[str] = None) -> Dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `feature` | `str` |  |  |
+| `worktree` | `str` |  |  |
+| `task_id` | `str` |  |  |
+| `execution_id` | `str` |  |  |
+| `attempt_uid` | `str` |  |  |
+| `cursor` | `Optional[str]` | `None` |  |
+
+Returns: `Dict[str, Any]`
+
+Raises:
+
+- `CoderFailure` — execution/feature errors, or ``recovery_scope_mismatch`` / ``recovery_stale``.
+
+### Method `SddCoderEngine.resolve_recovery`
+
+Record a complete, owner-bound review decision. Never merges and never erases on error.
+
+A ``discard`` releases the hold; every other decision leaves the attempt held, pending transfer.
+
+`resolve_recovery(feature: str, worktree: str, task_id: str, execution_id: str, attempt_uid: str, resolution: RecoveryResolution) -> Dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `feature` | `str` |  |  |
+| `worktree` | `str` |  |  |
+| `task_id` | `str` |  |  |
+| `execution_id` | `str` |  |  |
+| `attempt_uid` | `str` |  |  |
+| `resolution` | `RecoveryResolution` |  |  |
+
+Returns: `Dict[str, Any]`
 
 ### Method `SddCoderEngine.cleanup`
 
@@ -933,6 +1000,10 @@ Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_collectors.collect
 
 Re-exported from [`parrot.conf`](API-Reference-parrot).
 
+## Alias `default_smoke`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.roster.default_smoke`](API-Reference-parrot.flows.dev_loop.sdd_coder.roster).
+
 ## Alias `effective_key`
 
 Re-exported from [`parrot.flows.dev_loop.sdd_coder.pool.effective_key`](API-Reference-parrot.flows.dev_loop.sdd_coder.pool).
@@ -956,6 +1027,14 @@ Re-exported from [`parrot.core.events.lifecycle.get_global_registry`](API-Refere
 ## Alias `git_env`
 
 Re-exported from [`parrot.flows.dev_loop.procs.git_env`](API-Reference-parrot.flows.dev_loop.procs).
+
+## Alias `import_gate_diagnostic`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.import_gate_diagnostic`](API-Reference-parrot.flows.dev_loop.sdd_coder.fidelity).
+
+## Alias `is_cheap_seat`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.roster.is_cheap_seat`](API-Reference-parrot.flows.dev_loop.sdd_coder.roster).
 
 ## Alias `is_protected_agent_config`
 
@@ -1004,6 +1083,10 @@ Re-exported from [`parrot.flows.dev_loop.sdd_coder.effort.resolve_seat_effort_wi
 ## Alias `roster_fingerprint`
 
 Re-exported from [`parrot.flows.dev_loop.sdd_coder.pool.roster_fingerprint`](API-Reference-parrot.flows.dev_loop.sdd_coder.pool).
+
+## Alias `routing_band`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.roster.routing_band`](API-Reference-parrot.flows.dev_loop.sdd_coder.roster).
 
 ## Alias `run_bounded`
 

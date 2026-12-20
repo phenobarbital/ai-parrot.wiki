@@ -1,6 +1,6 @@
 # parrot.human.actions.notify
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/human/actions/notify.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/human/actions/notify.py)
 
 Escalation action that sends a one-way notification.
 

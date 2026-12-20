@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.shell_prefix
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/sdd/scripts/shell_prefix.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/sdd/scripts/shell_prefix.py)
 
 Apply the SDD sandbox after auto mode has reviewed a shell command.
 
@@ -108,3 +108,19 @@ Rewrite the one Claude Bash ``eval`` payload when RTK has an equivalent command.
 | `arg` | `str` |  | Claude Code's complete Bash preamble passed to the shell prefix. |
 
 Returns: `str` — The preamble with only its eval word replaced, or the original bytes when it does not have exactly one supported payload or RTK cannot improve it.
+
+## Function `task_environment`
+
+Return the variables a native Bash command needs for the worktree it runs in.
+
+A seat selects its sub-worktree with a leading ``cd <path> &&``. Setting that worktree's ``PYTHONPATH`` here,
+after auto mode has reviewed the command, spares the hook from rewriting it.
+
+`task_environment(arg: str, cwd: Path) -> dict[str, str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `arg` | `str` |  | Claude Code's complete command string. |
+| `cwd` | `Path` |  | The session's current directory. |
+
+Returns: `dict[str, str]` — The variables to set. Empty, with a warning on stderr, when the Bash preamble is not recognised or its worktree cannot be resolved: the native sandbox is the boundary here, so the command still runs.

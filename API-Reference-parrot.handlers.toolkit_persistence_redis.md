@@ -1,6 +1,6 @@
 # parrot.handlers.toolkit_persistence_redis
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/toolkit_persistence_redis.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/handlers/toolkit_persistence_redis.py)
 
 Per-user toolkit overrides in Redis (FEAT-878): ``TOOLKIT_OVERRIDES_STORE=redis`` (the default).
 

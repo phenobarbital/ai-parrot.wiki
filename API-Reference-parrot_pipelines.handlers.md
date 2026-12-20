@@ -1,6 +1,6 @@
 # parrot_pipelines.handlers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-pipelines/src/parrot_pipelines/handlers/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/handlers/__init__.py)
 
 HTTP handlers for ai-parrot-pipelines.
 

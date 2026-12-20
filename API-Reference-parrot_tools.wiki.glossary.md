@@ -1,6 +1,6 @@
 # parrot_tools.wiki.glossary
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/wiki/glossary.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/wiki/glossary.py)
 
 Framework wrappers for the glossary operations (FEAT-917).
 

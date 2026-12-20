@@ -1,6 +1,6 @@
 # parrot.a2a.router
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/a2a/router.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/a2a/router.py)
 
 A2A Proxy Router - Routes requests to remote A2A agents without LLM processing.
 

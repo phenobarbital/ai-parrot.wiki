@@ -1,6 +1,6 @@
 # parrot.skills.mixin
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/skills/mixin.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/skills/mixin.py)
 
 SkillRegistryMixin for AbstractBot integration.
 
@@ -126,6 +126,7 @@ Attributes:
 | `skill_registry_inject_context` | `bool` |  |
 | `skill_routing_threshold` | `float` |  |
 | `skill_embedding_model` | `Optional[Any]` |  |
+| `share_embedding_model` | `bool` | Share compatible encoder weights across live agents through the process-wide embedding registry (FEAT-1035).  Default ``True``; set to ``False`` to give every store its own privately loaded encoder.  An explicitly injected ``skill_embedding_model`` object always stays caller-owned and never enters the shared cache. |
 | `skill_registry_auto_extract` | `bool` |  |
 | `skill_registry_max_context_skills` | `int` |  |
 | `skill_registry_max_context_tokens` | `int` |  |
@@ -272,6 +273,10 @@ Re-exported from [`parrot.skills.routing.SkillRouter`](API-Reference-parrot.skil
 ## Alias `SkillRoutingIndex`
 
 Re-exported from [`parrot.skills.routing.SkillRoutingIndex`](API-Reference-parrot.skills.routing).
+
+## Alias `SkillTriggerConflict`
+
+Re-exported from [`parrot.skills.models.SkillTriggerConflict`](API-Reference-parrot.skills.models).
 
 ## Alias `SkillTurn`
 

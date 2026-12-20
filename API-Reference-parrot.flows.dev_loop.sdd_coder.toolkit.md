@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/toolkit.py)
 
 `parrot mcp-local sdd-coder` — MCP surface of the sdd_coder kernel (FEAT-549, spec §3 M5).
 
@@ -80,6 +80,14 @@ Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderRecordNativeObser
 
 Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderRecordReviewArgs`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
+## Alias `CoderRecoveryReportArgs`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderRecoveryReportArgs`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
+
+## Alias `CoderResolveRecoveryArgs`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderResolveRecoveryArgs`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
+
 ## Alias `CoderResult`
 
 Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderResult`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
@@ -107,6 +115,10 @@ Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderWaitArgs`](API-Re
 ## Attribute `EXCLUSIVE_WAIT_S`
 
 Type: `float`
+
+## Alias `RecoveryResolution`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.RecoveryResolution`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `RosterConfig`
 
@@ -193,9 +205,32 @@ Create the sub-worktree for a native (haiku) task; the orchestrator launches the
 
 Returns: `CoderResult`
 
+### Method `SddCoderToolkit.coder_retry_native`
+
+Resume once after verified native failure. Reject foreign, live or stale UIDs before mutation.
+
+Returns a `retry_native` preparation to dispatch, `retry_dispatched` with the `job_id` to
+`coder_wait` on, or a terminal `failed` result.
+
+`coder_retry_native(feature: str, worktree: str, task_id: str, execution_id: str, attempt_uid: str) -> CoderResult`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `feature` | `str` |  |  |
+| `worktree` | `str` |  |  |
+| `task_id` | `str` |  |  |
+| `execution_id` | `str` |  |  |
+| `attempt_uid` | `str` |  |  |
+
+Returns: `CoderResult`
+
 ### Method `SddCoderToolkit.coder_merge`
 
-Clean-status check, fidelity check and merge of the task's latest attempt branch.
+Commit, fidelity-check and merge the task's latest attempt branch.
+
+An uncommitted sub-worktree is a valid delivery: the engine commits the task's
+declared files itself before merging. Call this even when the branch has no
+commits; only undeclared leftovers are refused, as `fidelity_violation`.
 
 `coder_merge(feature: str, worktree: str, task_id: str, execution_id: str) -> CoderResult`
 
@@ -220,6 +255,8 @@ identity comes from coder_prepare_native. Call after each verified fix,
 before dispatching the next chunk. Never file infrastructure failures or
 speculative findings or engine lint fixes. Repo-wide lessons belong in
 conventions or the Codebase Contract. Records survive issue closure and cleanup.
+Refused with `feedback_ineligible` when the attempt was held for recovery with a
+cause other than implementation_defect (an invalid contract or an infrastructure failure).
 
 `coder_record_feedback(feature: str, worktree: str, feedback: Union[Dict[str, Any], BaseModel], execution_id: str) -> CoderResult`
 
@@ -319,6 +356,9 @@ changed/out-of-scope files (per the existing file-fidelity contract)
 and the sub-worktree's own status. Never runs tests or a merge:
 lint/test/review evidence not already durably recorded is reported
 as `"unknown"`, never fabricated as a pass.
+The result also carries `recovery_metrics`: recovery receipt counts by cause,
+decision, backend and model, plus `pending`, `unknown` and `feedback_eligible`
+(`{"status": "unknown"}` when they cannot be read).
 
 `coder_delivery_report(feature: str, worktree: str, task_id: str, execution_id: str) -> CoderResult`
 
@@ -328,6 +368,49 @@ as `"unknown"`, never fabricated as a pass.
 | `worktree` | `str` |  |  |
 | `task_id` | `str` |  |  |
 | `execution_id` | `str` |  |  |
+
+Returns: `CoderResult`
+
+### Method `SddCoderToolkit.coder_recovery_report`
+
+Inspect one authorized recovery snapshot page without executing or applying its content.
+
+Returns changed paths with tracked layer, scope classification, the original diagnostic, available
+checks and bounded, redacted excerpts (an explicit reason when an item cannot be previewed), plus a
+cursor. Only the last page carries the `report_ref` that `coder_resolve_recovery` requires. Foreign or
+stale cursors are rejected. Read-only.
+
+`coder_recovery_report(feature: str, worktree: str, task_id: str, execution_id: str, attempt_uid: str, cursor: str | None = None) -> CoderResult`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `feature` | `str` |  |  |
+| `worktree` | `str` |  |  |
+| `task_id` | `str` |  |  |
+| `execution_id` | `str` |  |  |
+| `attempt_uid` | `str` |  |  |
+| `cursor` | `str \| None` | `None` |  |
+
+Returns: `CoderResult`
+
+### Method `SddCoderToolkit.coder_resolve_recovery`
+
+Record a complete review decision for a rejected attempt's snapshot.
+
+Needs the final-page `report_ref`, the snapshot digest and revision, and a disposition (reuse or
+exclude, with a reason) for every path and layer. Identical retries return the same receipt. Never
+merges and never erases on error; only a discard releases the hold, other choices stay pending transfer.
+
+`coder_resolve_recovery(feature: str, worktree: str, task_id: str, execution_id: str, attempt_uid: str, resolution: Union[Dict[str, Any], BaseModel]) -> CoderResult`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `feature` | `str` |  |  |
+| `worktree` | `str` |  |  |
+| `task_id` | `str` |  |  |
+| `execution_id` | `str` |  |  |
+| `attempt_uid` | `str` |  |  |
+| `resolution` | `Union[Dict[str, Any], BaseModel]` |  |  |
 
 Returns: `CoderResult`
 
@@ -451,7 +534,8 @@ Returns: `CoderResult`
 Read a bounded page from evidence emitted for this execution only.
 
 Recovers a full `coder_plan`/`coder_wait`/`coder_status` snapshot (or
-one of their paginated `pending`/`blocked` overflow pages) that a
+one of their overflow pages: a paginated `pending`/`blocked` list, or a
+`native_retry` text too large to stay inline) that a
 `compact` `response_mode` referenced by `evidence_ref`/
 `required_pages_remaining`. Confinement to one execution's own
 `artifacts/` directory happens inside `ExecutionEvidenceStore`

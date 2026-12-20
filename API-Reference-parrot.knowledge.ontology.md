@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/ontology/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/__init__.py)
 
 Ontological Graph RAG — composable ontology-driven retrieval augmented generation.
 
@@ -29,13 +29,16 @@ pages listed below rather than here.
 - [`parrot.knowledge.ontology.discovery`](API-Reference-parrot.knowledge.ontology.discovery)
 - [`parrot.knowledge.ontology.entity_resolver`](API-Reference-parrot.knowledge.ontology.entity_resolver)
 - [`parrot.knowledge.ontology.exceptions`](API-Reference-parrot.knowledge.ontology.exceptions)
+- [`parrot.knowledge.ontology.federated_store`](API-Reference-parrot.knowledge.ontology.federated_store)
 - [`parrot.knowledge.ontology.governed`](API-Reference-parrot.knowledge.ontology.governed)
 - [`parrot.knowledge.ontology.graph_store`](API-Reference-parrot.knowledge.ontology.graph_store)
 - [`parrot.knowledge.ontology.guarded_tools`](API-Reference-parrot.knowledge.ontology.guarded_tools)
 - [`parrot.knowledge.ontology.intent`](API-Reference-parrot.knowledge.ontology.intent)
 - [`parrot.knowledge.ontology.merger`](API-Reference-parrot.knowledge.ontology.merger)
 - [`parrot.knowledge.ontology.mixin`](API-Reference-parrot.knowledge.ontology.mixin)
+- [`parrot.knowledge.ontology.pages`](API-Reference-parrot.knowledge.ontology.pages)
 - [`parrot.knowledge.ontology.parser`](API-Reference-parrot.knowledge.ontology.parser)
+- [`parrot.knowledge.ontology.peer_tools`](API-Reference-parrot.knowledge.ontology.peer_tools)
 - [`parrot.knowledge.ontology.policy`](API-Reference-parrot.knowledge.ontology.policy)
 - [`parrot.knowledge.ontology.principal`](API-Reference-parrot.knowledge.ontology.principal)
 - [`parrot.knowledge.ontology.refresh`](API-Reference-parrot.knowledge.ontology.refresh)

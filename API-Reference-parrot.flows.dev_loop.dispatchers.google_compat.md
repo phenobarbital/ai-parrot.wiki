@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.dispatchers.google_compat
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/google_compat.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/google_compat.py)
 
 GoogleCompatCodeDispatcher — LLMCodeDispatcher over Gemini's OpenAI-compatible endpoint (FEAT-549).
 

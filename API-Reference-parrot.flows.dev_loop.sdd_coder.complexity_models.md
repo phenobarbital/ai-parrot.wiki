@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.complexity_models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/complexity_models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/complexity_models.py)
 
 Pydantic complexity models for deterministic SDD task routing (spec §2-§4).
 
@@ -8,12 +8,25 @@ No logic, no I/O. All structured values use Pydantic models, extra fields forbid
 
 ## Attribute `COMPLEXITY_ERROR_CODES`
 
-The five complexity-specific error codes (spec §2). Mirrored into
+The codes a routing block may carry (complexity codes, spec §2, plus FEAT-1055 planning codes). Mirrored into
 `sdd_coder.models.ERROR_CODES` (the closed set for `CoderError.code`); kept
 local here, rather than imported back from `models.py`, because `models.py`
 imports from this module and a reverse import would create a cycle.
 
 Type: `frozenset[str]`
+
+## Class `CheapModelIdentity`
+
+A canonical cheap-tier model candidate and its backend mapping (FEAT-1047).
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `canonical_model` | `str` |  | The policy-level identifier (e.g., 'qwen', 'haiku'). |
+| `backend` | `str` |  | The backend name that provides this model (e.g., 'nova', 'native'). |
+| `model` | `str` |  | The exact deployed model identifier as reported by the provider. |
+| `max_points` | `Optional[int]` | `None` | Optional per-identity ceiling overriding the policy-level ``cheap_max_points`` -- including an explicit zero, which narrows the identity to fully measured zero-point tasks only. ``None`` inherits the policy-level ceiling. Strictly a nonnegative integer: booleans and fractions are rejected at the field level. |
 
 ## Class `ComplexityAssessment`
 
@@ -87,11 +100,13 @@ Fields:
 
 | Field | Type | Default | Description |
 | --- | --- | --- | --- |
-| `version` | `str` | `'v1'` | Policy version string (e.g., 'v1'). |
+| `version` | `str` | `'v2'` | Policy version string (default 'v2'). |
 | `strong_models` | `Tuple[StrongModelIdentity, ...]` | `()` | Tuple of allowed model identities for complex/unknown tasks. |
-| `bands` | `Dict[str, Tuple[int, int]]` |  | Mapping from metric name to (min_points, max_points) tuples for scoring. Each band contributes at most 2 points. |
-| `hard_limits` | `Dict[str, int]` |  | Mapping from metric name to threshold that triggers complex classification directly, regardless of total_points (spec §2's three named hard triggers only: cyclomatic_max, blast_symbols, downstream_tasks). |
-| `two_point_thresholds` | `Dict[str, int]` |  | Mapping from EVERY metric name to the value at/above which it scores 2 points (spec's "inclusive bands" second boundary, all six metrics: 11/21, 10/30, 4/8, 2/3, 5/8, 2/5). Distinct from hard_limits: scoring 2 points on weighted_files/modules/acceptance_criteria contributes to total_points but never auto-triggers complex by itself, unlike the three hard_limits metrics. |
+| `cheap_models` | `Tuple[CheapModelIdentity, ...]` | `()` | Tuple of cheap-tier model identities preferred for fully measured zero-point standard tasks and admitted, under their ceiling, for low-scoring standard tasks (FEAT-1047). Empty by default, which preserves legacy routing behavior. |
+| `cheap_max_points` | `int` | `0` | Policy-wide ceiling on ``total_points`` for a cheap seat to serve a standard task. Defaults to 0 (trivial tasks only); a per-identity ``max_points`` overrides it, including explicit zero. |
+| `bands` | `Dict[str, Tuple[int, int]]` |  | Mapping from metric name to (min_points, max_points) tuples for scoring. Each band contributes at most 2 points. `bands` is the single list of scored metrics: a collected metric without a band (e.g. downstream_tasks under the default policy) is evidence only -- it never adds points, triggers a hard limit, or yields `unknown`. |
+| `hard_limits` | `Dict[str, int]` |  | Mapping from metric name to threshold that triggers complex classification directly, regardless of total_points (spec §2's named hard triggers: cyclomatic_max, blast_symbols). |
+| `two_point_thresholds` | `Dict[str, int]` |  | Mapping from EVERY scored metric name to the value at/above which it scores 2 points (spec's "inclusive bands" second boundary: 11/21, 10/30, 4/8, 2/3, 5/8). Distinct from hard_limits: scoring 2 points on weighted_files/modules/acceptance_criteria contributes to total_points but never auto-triggers complex by itself, unlike the hard_limits metrics. |
 | `score_threshold` | `int` | `5` | Total points at or above which a task is classified complex. |
 | `timeout_seconds` | `int` | `30` | Maximum seconds to wait for any measurement tool. |
 | `max_output_bytes` | `int` | `8388608` | Maximum bytes to capture from measurement tool output. |

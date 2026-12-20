@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.telemetry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/telemetry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/telemetry.py)
 
 Durable per-attempt token telemetry for sdd-coder (FEAT-554).
 
@@ -57,6 +57,13 @@ Fields:
 | `total_cost_usd` | `Optional[float]` | `None` |  |
 | `cost_source` | `str` |  |  |
 | `cost_coverage` | `str` |  |  |
+| `routing_band` | `Literal['trivial', 'cheap_eligible', 'plain_only'] \| None` | `None` |  |
+| `classification` | `Literal['standard', 'complex', 'unknown'] \| None` | `None` |  |
+| `total_points` | `int \| None` | `None` |  |
+| `component_points` | `dict[str, Annotated[int, Field(ge=0, le=2)]] \| None` | `None` |  |
+| `seat_tier` | `Literal['cheap', 'plain', 'strong'] \| None` | `None` |  |
+| `dispatch_ordinal` | `int \| None` | `None` |  |
+| `escalated_from` | `str` |  |  |
 
 ## Class `CoderTelemetrySink`
 

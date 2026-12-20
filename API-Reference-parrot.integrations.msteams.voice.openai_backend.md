@@ -1,6 +1,6 @@
 # parrot.integrations.msteams.voice.openai_backend
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/voice/openai_backend.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/voice/openai_backend.py)
 
 OpenAI Whisper Backend — backward compatibility re-export.
 

@@ -1,6 +1,6 @@
 # parrot.sdd.techwiki.config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/sdd/techwiki/config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/sdd/techwiki/config.py)
 
 TechwikiConfig — Pydantic v2 model for the ``techwiki`` section of ``sdd/config.json``.
 

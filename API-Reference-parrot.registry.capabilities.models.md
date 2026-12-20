@@ -1,6 +1,6 @@
 # parrot.registry.capabilities.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/registry/capabilities/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/registry/capabilities/models.py)
 
 Pydantic v2 models for Intent Router and Capability Registry.
 

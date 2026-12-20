@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.extractors.loader
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/graphindex/extractors/loader.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/graphindex/extractors/loader.py)
 
 Loader-based extractor for GraphIndex.
 
@@ -60,12 +60,13 @@ becomes a single ``Document`` node.
 
 Run loader, detect content type, and extract nodes/edges.
 
-`extract(loader: object, source: str) -> tuple[list[UniversalNode], list[UniversalEdge]]`
+`extract(loader: object, source: str, *, source_uri: Optional[str] = None) -> tuple[list[UniversalNode], list[UniversalEdge]]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `loader` | `object` |  | Any ai-parrot-loaders loader instance.  Must implement ``_load(source) -> List[GraphDocument]`` (each with ``page_content`` and ``metadata`` attributes). |
-| `source` | `str` |  | Source URI (file path, URL, etc.). |
+| `source` | `str` |  | What the loader reads (file path, URL, etc.). |
+| `source_uri` | `Optional[str]` | `None` | Names the nodes and the tree. Defaults to ``source``. |
 
 Returns: `tuple[list[UniversalNode], list[UniversalEdge]]` — Tuple of ``(nodes, edges)``.  Returns ``([], [])`` on loader failure — the pipeline continues.
 

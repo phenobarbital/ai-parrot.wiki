@@ -1,6 +1,6 @@
 # parrot_tools.procedures.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/procedures/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/procedures/toolkit.py)
 
 Procedures toolkit — every action is authorized before it runs (FEAT-601 M11).
 

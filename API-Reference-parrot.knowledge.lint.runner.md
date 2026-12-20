@@ -1,6 +1,6 @@
 # parrot.knowledge.lint.runner
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/lint/runner.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/lint/runner.py)
 
 LintRunner — orchestrates one lint run (FEAT-625).
 

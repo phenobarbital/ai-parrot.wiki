@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.worktree_environment
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/sdd/scripts/worktree_environment.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/sdd/scripts/worktree_environment.py)
 
 Protect shared Python environments when executing SDD worktree commands.
 
@@ -216,9 +216,10 @@ Apply guards and file checks for one of three backends; deny invalid modes.
   legacy shell prefix is active, in which case the prefix already applies Bubblewrap and a plain command
   is left unchanged.
 * ``claude-native`` (launcher): never nest ``bwrap``. The launcher's backend variable is trusted (the
-  hook cannot see the sandbox), so there is no runtime check; the command is rewritten only when its
-  environment differs from the inherited one, the guard/RTK changed it, or it carries an explicit
-  ``timeout``/``run_in_background``. A hand-written ``bwrap`` command is denied.
+  hook cannot see the sandbox), so there is no runtime check; the command is rewritten only when the
+  guard changed it or it carries an explicit ``timeout``/``run_in_background`` and, without a
+  token-authenticated native shell prefix, also when its environment differs from the inherited one or RTK
+  changed it. A hand-written ``bwrap`` command is denied.
 * ``auto`` (what ``main()`` selects when the backend is unset): one wrapper that runs natively
   inside the native sandbox and through ``bwrap`` outside it.
 

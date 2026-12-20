@@ -1,12 +1,12 @@
 # parrot.knowledge.wiki.codex.cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/codex/cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/codex/cli.py)
 
 ``parrot codex`` — install WikiToolkit as Codex infrastructure.
 
-## Alias `LinkedWorktreeError`
+## Alias `InstallTargetError`
 
-Re-exported from [`parrot.launcher.LinkedWorktreeError`](API-Reference-parrot.launcher).
+Re-exported from [`parrot.launcher.InstallTargetError`](API-Reference-parrot.launcher).
 
 ## Alias `WikiConfigError`
 

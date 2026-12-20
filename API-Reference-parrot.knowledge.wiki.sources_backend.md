@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.sources_backend
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/sources_backend.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/sources_backend.py)
 
 Source manifest backend contract and registry (FEAT-540 M7).
 

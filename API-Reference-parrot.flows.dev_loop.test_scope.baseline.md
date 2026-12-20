@@ -1,11 +1,13 @@
 # parrot.flows.dev_loop.test_scope.baseline
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/baseline.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/baseline.py)
 
 Baseline-aware verdict: classify branch failures against origin/<base_branch> (FEAT-699, spec §3 M5).
 
-Only failed node ids are re-run, inside a temporary detached checkout of the base ref with the compiled
+Only failed node ids are re-run, inside a temporary private checkout of the base ref (no Git metadata written) with the compiled
 extensions copied from the main checkout. Anything that cannot be proven is ``unknown`` — a failure.
+
+## Attribute `BASELINE_MARKER`
 
 ## Class `BaselineUnavailable`
 
@@ -60,7 +62,12 @@ Re-exported from [`parrot.flows.dev_loop.test_scope.report.parse_junit`](API-Ref
 
 ## Function `prepare_baseline_checkout`
 
-Detached ``git worktree add`` of ``base_ref`` + compiled ``.so`` copies. Raises BaselineUnavailable.
+Runnable copy of ``base_ref`` + compiled ``.so`` copies. Raises BaselineUnavailable.
+
+The directory is unique per call (``baseline-<sha12>-<random>``), so concurrent runs never share or
+delete each other's checkout, and it records the resolved commit in ``BASELINE_MARKER``. No Git
+administration data is written (see ``_materialize_commit``), so it works under both the native and
+the legacy sandbox, and an interrupted run leaves no registration behind to prune.
 
 `prepare_baseline_checkout(*, worktree: Path, base_ref: str, scratch: Path) -> Path`
 
@@ -75,6 +82,9 @@ Returns: `Path`
 ## Function `remove_baseline_checkout`
 
 Best-effort removal of a checkout created by ``prepare_baseline_checkout``; never raises.
+
+Only a directory carrying ``BASELINE_MARKER`` (or a legacy registered ``baseline-*`` worktree) is
+removed, so a wrong path can never delete unrelated data.
 
 `remove_baseline_checkout(worktree: Path, path: Path) -> None`
 

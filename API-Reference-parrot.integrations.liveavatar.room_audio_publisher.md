@@ -1,6 +1,6 @@
 # parrot.integrations.liveavatar.room_audio_publisher
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/room_audio_publisher.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/room_audio_publisher.py)
 
 Headless LiveKit room audio publisher (FEAT-256 Module 1).
 

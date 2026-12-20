@@ -1,6 +1,6 @@
 # parrot.tools.repl_worker.protocol
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/repl_worker/protocol.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/repl_worker/protocol.py)
 
 Control protocol for the persistent REPL worker (FEAT-380 Module 2).
 
@@ -315,6 +315,9 @@ Fields:
 | `prewarm_pool_size` | `int` | `2` |  |
 | `bootstrap_timeout_ms` | `int` | `30000` |  |
 | `namespace_timeout_ms` | `int` | `30000` |  |
+| `drain_timeout_seconds` | `float` | `10.0` | Total budget through final kill escalation. |
+| `chdir_to_output` | `bool` | `False` |  |
+| `fs_isolation` | `bool` | `False` |  |
 | `observer_poll_ms` | `int` | `500` |  |
 | `stall_window_ms` | `int` | `5000` |  |
 | `bootstrap_stall_ms` | `int` | `0` |  |

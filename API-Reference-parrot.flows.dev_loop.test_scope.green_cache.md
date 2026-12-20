@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.green_cache
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/green_cache.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/green_cache.py)
 
 Content-addressed green cache across merges within one feature (FEAT-699, spec §3 Module 4).
 
@@ -123,7 +123,7 @@ Returns: `str` — ``cache_namespace`` with ``contract.digest``, or ``""`` when 
 
 Record green targets / remove re-red ones, under an exclusive file lock. Never raises.
 
-`record_green(worktree: Path, *, namespace: str, plan: ScopePlan, nodes: Sequence[tuple[str, str]], unmapped: int = 0, baseline_reds: Collection[str] = (), index: ImportIndex | None = None) -> None`
+`record_green(worktree: Path, *, namespace: str, plan: ScopePlan, nodes: Sequence[tuple[str, str]], unmapped: int = 0, baseline_reds: Collection[str] = (), index: ImportIndex | None = None, launched: Mapping[str, str] | None = None) -> None`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -134,6 +134,7 @@ Record green targets / remove re-red ones, under an exclusive file lock. Never r
 | `unmapped` | `int` | `0` |  |
 | `baseline_reds` | `Collection[str]` | `()` |  |
 | `index` | `ImportIndex \| None` | `None` |  |
+| `launched` | `Mapping[str, str] \| None` | `None` |  |
 
 ## Function `target_key`
 
@@ -146,6 +147,20 @@ sha256 of the sorted manifest.
 | `manifest` | `Mapping[str, str]` |  |  |
 
 Returns: `str`
+
+## Function `target_keys`
+
+Current key of every cacheable planned target. Take it before launching, for ``record_green``.
+
+`target_keys(worktree: Path, plan: ScopePlan, *, index: ImportIndex | None = None) -> dict[str, str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `worktree` | `Path` |  |  |
+| `plan` | `ScopePlan` |  |  |
+| `index` | `ImportIndex \| None` | `None` |  |
+
+Returns: `dict[str, str]`
 
 ## Alias `worktree_git_dir`
 

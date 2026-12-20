@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.connection_commands
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/connection_commands.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/connection_commands.py)
 
 Generic Telegram connection commands: /connect, /disconnect, /connections (FEAT-776 M6).
 

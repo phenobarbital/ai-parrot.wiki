@@ -1,6 +1,6 @@
 # parrot.knowledge.bookstore.pageindex
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/bookstore/pageindex.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/bookstore/pageindex.py)
 
 PageIndex tools over the Bookstore library (project + global) with Bookstore's write policy (FEAT-876).
 
@@ -51,6 +51,7 @@ pageindex_* tools over the project + global libraries, with Bookstore's write po
 | `llm_client` | `Optional[Any]` | `None` | Optional :class:`~parrot.clients.base.AbstractClient` (what ``parrot mcp-local`` passes when the section has ``llm:``); wrapped into a PageIndex LLM adapter. ``None`` = no LLM: search and retrieve run BM25-only. |
 | `lightweight_model` | `Optional[str]` | `None` | Optional cheap model id (same provider as ``llm_client``). |
 | `max_result_chars` | `Optional[int]` | `None` | Upper bound on the text :meth:`retrieve` returns; ``None`` = unbounded. |
+| `use_llm_walk` | `bool` | `False` | Whether searches inherit an opt-in to the LLM tree walk. Defaults to ``False`` even when an LLM client is configured. |
 | `**kwargs` | `Any` | `{}` | Forwarded to :class:`AbstractToolkit`. |
 
 Attributes:
@@ -110,7 +111,11 @@ Hybrid search over a tree.
 Returns ordered candidates, each ``{node_id, title, summary, score, source}``.
 ``source`` is one of ``"bm25"``, ``"llm"``, ``"fused"``, ``"reranked"``.
 
-`search(tree_name: str, query: str, top_k: int = 10, use_bm25: bool = True, use_llm_walk: Optional[bool] = None, rerank: bool = False, categories: Optional[list[str]] = None, metadata_filter: Optional[dict[str, Any]] = None) -> list[dict[str, Any]]`
+With ``partial=True`` it returns localized verbatim excerpts (one result per document,
+``source="partial"``) with exact citations, delegated unchanged to the scope's PageIndex toolkit.
+Partial mode never calls an LLM and needs no LLM configuration.
+
+`search(tree_name: str, query: str, top_k: int = 10, use_bm25: bool = True, use_llm_walk: Optional[bool] = None, rerank: bool = False, categories: Optional[list[str]] = None, metadata_filter: Optional[dict[str, Any]] = None, *, partial: bool = False, max_chars: StrictInt = 12000, max_passage_chars: StrictInt = 4000, max_fragments: StrictInt = 3, cursor: Optional[str] = None) -> list[dict[str, Any]]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -118,12 +123,21 @@ Returns ordered candidates, each ``{node_id, title, summary, score, source}``.
 | `query` | `str` |  |  |
 | `top_k` | `int` | `10` |  |
 | `use_bm25` | `bool` | `True` |  |
-| `use_llm_walk` | `Optional[bool]` | `None` | Run the LLM tree walk; defaults to whether this server has an LLM configured. |
+| `use_llm_walk` | `Optional[bool]` | `None` | Per-call walk override. ``None`` inherits the constructor setting; explicit booleans take precedence. |
 | `rerank` | `bool` | `False` |  |
 | `categories` | `Optional[list[str]]` | `None` | When set, candidates whose node does NOT carry **all** of the listed categories are filtered out (AND-semantics). |
 | `metadata_filter` | `Optional[dict[str, Any]]` | `None` | When set, candidates whose node metadata does not have ``metadata[k] == v`` for every ``(k, v)`` in the dict are filtered out (equality-only). |
+| `partial` | `bool` | `False` | Opt in to scope-safe partial evidence (documents re-imported with a coordinate map). |
+| `max_chars` | `StrictInt` | `12000` | Global rendered-character budget of a partial response (server ceiling applies). |
+| `max_passage_chars` | `StrictInt` | `4000` | Rendered-character budget per document of a partial response. |
+| `max_fragments` | `StrictInt` | `3` | Maximum excerpts per document of a partial response. |
+| `cursor` | `Optional[str]` | `None` | ``ps1:`` continuation of a previous partial response; rejected unless ``partial=True``. |
 
 Returns: `list[dict[str, Any]]`
+
+Raises:
+
+- `PartialSearchError` — For invalid partial options, cursors, missing coordinate maps or budgets.
 
 ### Method `LibraryPageIndexToolkit.retrieve`
 
@@ -133,15 +147,28 @@ Loads each result's markdown from :class:`NodeContentStore`. Falls
 back to summary text only when the content sidecar is missing
 (e.g. a tree imported before this feature).
 
-`retrieve(tree_name: str, query: str, top_k: int = 5) -> str`
+With ``partial=True`` it returns the localized verbatim excerpts with their citations, delegated
+unchanged to the scope's PageIndex toolkit: no node body is loaded or aggregated here and nothing is
+truncated afterwards. No LLM is used.
+
+`retrieve(tree_name: str, query: str, top_k: int = 5, *, partial: bool = False, max_chars: StrictInt = 12000, max_passage_chars: StrictInt = 4000, max_fragments: StrictInt = 3, cursor: Optional[str] = None) -> str`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `tree_name` | `str` |  |  |
 | `query` | `str` |  |  |
 | `top_k` | `int` | `5` |  |
+| `partial` | `bool` | `False` |  |
+| `max_chars` | `StrictInt` | `12000` |  |
+| `max_passage_chars` | `StrictInt` | `4000` |  |
+| `max_fragments` | `StrictInt` | `3` |  |
+| `cursor` | `Optional[str]` | `None` |  |
 
 Returns: `str`
+
+Raises:
+
+- `PartialSearchError` — For invalid partial options, cursors, missing coordinate maps or budgets.
 
 ### Method `LibraryPageIndexToolkit.search_documents_scoped`
 
@@ -174,6 +201,10 @@ Re-exported from [`parrot.knowledge.pageindex.toolkit.PageIndexToolkit`](API-Ref
 ## Alias `PageIndexWriteDenied`
 
 Re-exported from [`parrot.knowledge.pageindex.toolkit.PageIndexWriteDenied`](API-Reference-parrot.knowledge.pageindex.toolkit).
+
+## Alias `PartialSearchError`
+
+Re-exported from [`parrot.knowledge.pageindex.partial.PartialSearchError`](API-Reference-parrot.knowledge.pageindex.partial).
 
 ## Attribute `logger`
 

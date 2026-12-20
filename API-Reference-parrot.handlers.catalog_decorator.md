@@ -1,6 +1,6 @@
 # parrot.handlers.catalog_decorator
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/catalog_decorator.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/handlers/catalog_decorator.py)
 
 Host hook that decorates the catalogue rows a caller is shown (PA-6).
 

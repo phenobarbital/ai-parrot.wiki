@@ -1,6 +1,6 @@
 # parrot.integrations.slack.commands.jira_commands
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/slack/commands/jira_commands.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/slack/commands/jira_commands.py)
 
 Slack command handlers for the Jira OAuth 2.0 (3LO) flow (FEAT-225).
 

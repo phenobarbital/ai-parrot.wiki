@@ -1,6 +1,6 @@
 # parrot.interfaces.artifact_store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/interfaces/artifact_store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/interfaces/artifact_store.py)
 
 Versioned artifact-store contract (FEAT-538).
 

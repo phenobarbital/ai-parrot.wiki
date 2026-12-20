@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.factory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/graphindex/factory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/graphindex/factory.py)
 
 Factory for persistent, write-enabled graph memory toolkits.
 
@@ -110,27 +110,30 @@ Loads the durable graph plane, assembles the in-memory rustworkx
 graph, embeds the loaded nodes, and wires a :class:`GraphPublisher`
 so every toolkit write persists as an audited, revertible commit.
 
-`build_graph_memory_toolkit(db_dir: Optional[Path | str] = None, tenant_id: str = 'default', agent_id: str = 'agent', run_id: Optional[str] = None, embedder: Optional[Any] = None, client: Optional[Any] = None, dimension: int = DEFAULT_DIMENSION, backend: Optional[str] = None, dsn: Optional[str] = None, schema: str = 'graphindex') -> 'GraphIndexToolkit'`
+`build_graph_memory_toolkit(db_dir: Optional[Path | str] = None, tenant_id: str = 'default', agent_id: str = 'agent', run_id: Optional[str] = None, embedder: Optional[Any] = None, client: Optional[Any] = None, dimension: int = DEFAULT_DIMENSION, backend: Optional[str] = None, dsn: Optional[str] = None, schema: str = 'graphindex', isolate_tenant: bool = False, pool: Optional[Any] = None) -> 'GraphIndexToolkit'`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `db_dir` | `Optional[Path \| str]` | `None` | Directory holding the per-tenant SQLite graph plane. Required (and only used) when ``backend="sqlite"``. |
-| `tenant_id` | `str` | `'default'` | Tenant identifier (one ``<tenant_id>.db`` per tenant on the SQLite backend; ignored by the Postgres backend, whose shared schema is not per-tenant partitioned in v1). |
+| `tenant_id` | `str` | `'default'` | Tenant identifier (one ``<tenant_id>.db`` per tenant on the SQLite backend). With ``isolate_tenant=True``, Postgres selects a tenant-specific schema and binds calls to this id. |
 | `agent_id` | `str` | `'agent'` | Stable agent identity stamped onto writes. |
 | `run_id` | `Optional[str]` | `None` | Optional run/session id stamped onto writes (mutable on the returned toolkit — set per ask). |
 | `embedder` | `Optional[Any]` | `None` | Optional embedder implementing the ``GraphIndexEmbedder`` surface. Defaults to the deterministic offline :class:`HashingGraphEmbedder`. |
 | `client` | `Optional[Any]` | `None` | Optional ``AbstractClient`` for ``explain()``. |
 | `dimension` | `int` | `DEFAULT_DIMENSION` | Vector dimension for the default embedder. |
-| `backend` | `Optional[str]` | `None` | Registered backend name (``"sqlite"`` when omitted and ``db_dir`` is given). Explicit ``"sqlite"`` (per-tenant SQLite file) or ``"postgres"`` (FEAT-520 — shared ``graphindex.*`` schema; unlocks the toolkit's temporal/hybrid tools, see ``parrot_tools.graphindex.toolkit``). |
+| `backend` | `Optional[str]` | `None` | Registered backend name (``"sqlite"`` when omitted and ``db_dir`` is given). Explicit ``"sqlite"`` (per-tenant SQLite file) or ``"postgres"`` (shared or tenant-specific schema; unlocks the toolkit's temporal/hybrid tools, see ``parrot_tools.graphindex.toolkit``). |
 | `dsn` | `Optional[str]` | `None` | Postgres DSN. Only used when ``backend="postgres"``; defaults to ``pg_schema.GRAPHINDEX_PG_DSN`` when not given. |
-| `schema` | `str` | `'graphindex'` | Postgres schema name. Only used when ``backend="postgres"``. |
+| `schema` | `str` | `'graphindex'` | Postgres schema name. Only used when ``backend="postgres"``. Mutually exclusive with ``isolate_tenant=True``. |
+| `isolate_tenant` | `bool` | `False` | Select a schema derived from ``tenant_id`` and bind the Postgres persistence to that tenant. |
+| `pool` | `Optional[Any]` | `None` | Caller-owned Postgres pool. It must have the pgvector codec registered; ``create_pg_pool`` returns a configured pool. The toolkit never closes a caller-owned pool. |
 
 Returns: `'GraphIndexToolkit'` — A write-enabled, persistence-backed ``GraphIndexToolkit``.
 
 Raises:
 
-- `ValueError` — For an unknown ``backend``, a missing ``db_dir`` on the
-sqlite backend, or ``db_dir`` combined with an explicit non-sqlite backend.
+- `ValueError` — For an unknown ``backend``, invalid backend-specific
+options, a missing ``db_dir`` on SQLite, or conflicting schema
+and tenant isolation.
 
 ## Alias `create_graph_persistence`
 

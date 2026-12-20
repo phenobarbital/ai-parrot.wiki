@@ -1,6 +1,6 @@
 # parrot.tools.manager
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/manager.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/manager.py)
 
 ## Alias `AMBIENT_PERMISSION_CONTEXT`
 
@@ -350,6 +350,19 @@ Sync tools from another ToolManager instance.
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `other_manager` | `'ToolManager'` |  | Another ToolManager instance to sync from |
+
+### Method `ToolManager.add_registration_hook`
+
+Bind existing and future tools; clones inherit the hook, not a catalog snapshot.
+
+Hooks must be idempotent and safe for shared tool instances. Repeated registration
+of the same callable applies it to existing tools without duplicating future calls.
+
+`add_registration_hook(hook: Callable[[Any], None]) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `hook` | `Callable[[Any], None]` |  |  |
 
 ### Method `ToolManager.add_tool`
 
@@ -770,6 +783,10 @@ a clone must never be a way around it):
       dispatch, not owned by the clone, so its ``close_executors()``
       leaves the bot's executors open)
 
+Registration callbacks are copied into an independent ``_registration_hooks``
+list, so later tools retain the owning agent's lazy bindings without sharing
+mutable hook collections or capturing session catalogs.
+
 `clone(*, include_search_tool: bool = False) -> 'ToolManager'`
 
 | Parameter | Type | Default | Description |
@@ -924,6 +941,10 @@ Returns: `Optional['AbstractToolkit']` — The owning ``AbstractToolkit`` instan
 ## Alias `record_auth_requirement`
 
 Re-exported from [`parrot.auth.pending.record_auth_requirement`](API-Reference-parrot.auth.pending).
+
+## Alias `record_tool_sources`
+
+Re-exported from [`parrot.tools.sources.record_tool_sources`](API-Reference-parrot.tools.sources).
 
 ## Alias `tool_execution_route_scope`
 

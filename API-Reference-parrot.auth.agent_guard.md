@@ -1,6 +1,6 @@
 # parrot.auth.agent_guard
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/auth/agent_guard.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/auth/agent_guard.py)
 
 Agent-level PBAC guard for bot resolution.
 
@@ -36,9 +36,33 @@ Attributes:
 | `matched_policy` |  | Name of the policy rule that triggered the denial (may be ``None`` if the evaluator did not report one). |
 | `reason` |  | Human-readable denial reason from the evaluator (may be ``None``). |
 
+## Attribute `PEER_ACTION`
+
+PBAC action evaluated for peer consultation — the action the HTTP chat routes evaluate.
+
+## Alias `PermissionContext`
+
+Re-exported from [`parrot.auth.permission.PermissionContext`](API-Reference-parrot.auth.permission).
+
 ## Alias `PolicyRuleConfig`
 
 Re-exported from [`parrot.auth.models.PolicyRuleConfig`](API-Reference-parrot.auth.models).
+
+## Function `agent_access_allowed`
+
+Whether ``context`` may consult agent ``bot_name``, without an HTTP request. Never raises.
+
+`agent_access_allowed(evaluator: object | None, bot_name: str, context: 'PermissionContext | None', *, has_policy: bool, action: str = PEER_ACTION) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `evaluator` | `object \| None` |  | Shared ``PolicyEvaluator`` (``AgentRegistry.evaluator``) or ``None``. |
+| `bot_name` | `str` |  | Agent name, evaluated as resource ``agent:<bot_name>``. |
+| `context` | `'PermissionContext \| None'` |  | Identity of the user the consultation acts for, or ``None``. |
+| `has_policy` | `bool` |  | Whether policy rules are registered for this agent. |
+| `action` | `str` | `PEER_ACTION` | PBAC action to evaluate. |
+
+Returns: `bool` — ``True`` for an agent without a registered policy. With a policy: ``False`` when the evaluator or the context is missing, navigator-auth is absent or evaluation raises; otherwise the evaluator's ``allowed``.
 
 ## Function `enforce_agent_access`
 

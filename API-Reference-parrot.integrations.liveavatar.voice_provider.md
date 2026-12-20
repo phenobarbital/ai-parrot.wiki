@@ -1,6 +1,6 @@
 # parrot.integrations.liveavatar.voice_provider
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/voice_provider.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/voice_provider.py)
 
 Shared avatar voice provider (FEAT-242 Phase A — chat→avatar wiring).
 

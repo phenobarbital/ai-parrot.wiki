@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.crew
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/crew/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/crew/__init__.py)
 
 Telegram Crew Transport — multi-agent crew in a Telegram supergroup.
 

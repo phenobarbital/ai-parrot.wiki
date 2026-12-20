@@ -1,6 +1,6 @@
 # parrot.integrations.whatsapp.utils
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/whatsapp/utils.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/whatsapp/utils.py)
 
 Utilities for WhatsApp integration.
 

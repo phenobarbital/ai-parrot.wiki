@@ -1,6 +1,6 @@
 # parrot.clients.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/clients/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/clients/base.py)
 
 ## Alias `AIMessage`
 
@@ -17,6 +17,7 @@ Abstract base Class for LLM models.
 | `use_tools` | `bool` | `False` |  |
 | `debug` | `bool` | `True` |  |
 | `tool_manager` | `Optional[ToolManager]` | `None` |  |
+| `tool_loop_guard` | `Optional[ToolLoopGuardConfig]` | `None` |  |
 | `**kwargs` |  | `{}` |  |
 
 Attributes:
@@ -214,6 +215,28 @@ Returns: `bool` — True if tool was removed, False if not found
 Clear all registered tools.
 
 `clear_tools() -> None`
+
+### Method `AbstractClient.bind_tool_loop_guard`
+
+Bind ``guard`` for the current context and return the token that restores the previous one.
+
+`bind_tool_loop_guard(guard: Optional[ToolLoopGuard]) -> 'Token'`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `guard` | `Optional[ToolLoopGuard]` |  |  |
+
+Returns: `'Token'`
+
+### Method `AbstractClient.reset_tool_loop_guard`
+
+Restore the guard that was bound before ``bind_tool_loop_guard``.
+
+`reset_tool_loop_guard(token: 'Token') -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `token` | `'Token'` |  |  |
 
 ### Method `AbstractClient.bind_request_tools`
 
@@ -422,6 +445,10 @@ Re-exported from [`parrot.core.events.lifecycle.EventEmitterMixin`](API-Referenc
 
 Re-exported from [`parrot.memory.render.HistoryMessage`](API-Reference-parrot.memory.render).
 
+## Alias `HumanInteractionInterrupt`
+
+Re-exported from [`parrot.core.exceptions.HumanInteractionInterrupt`](API-Reference-parrot.core.exceptions).
+
 ## Alias `InvokeError`
 
 Re-exported from [`parrot.exceptions.InvokeError`](API-Reference-parrot.exceptions).
@@ -555,6 +582,14 @@ Re-exported from [`parrot.tools.manager.ToolDefinition`](API-Reference-parrot.to
 
 Re-exported from [`parrot.tools.manager.ToolFormat`](API-Reference-parrot.tools.manager).
 
+## Alias `ToolLoopGuard`
+
+Re-exported from [`parrot.clients.tool_loop_guard.ToolLoopGuard`](API-Reference-parrot.clients.tool_loop_guard).
+
+## Alias `ToolLoopGuardConfig`
+
+Re-exported from [`parrot.clients.tool_loop_guard.ToolLoopGuardConfig`](API-Reference-parrot.clients.tool_loop_guard).
+
 ## Alias `ToolManager`
 
 Re-exported from [`parrot.tools.manager.ToolManager`](API-Reference-parrot.tools.manager).
@@ -636,3 +671,7 @@ overlay (see :meth:`AbstractClient.bind_request_tools`) and are never registered
 | `method` | `Callable` |  |  |
 
 Returns: `Callable`
+
+## Alias `tool_loop_guard_entry`
+
+Re-exported from [`parrot.clients.tool_loop_guard.tool_loop_guard_entry`](API-Reference-parrot.clients.tool_loop_guard).

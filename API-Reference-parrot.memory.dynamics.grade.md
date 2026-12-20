@@ -1,6 +1,6 @@
 # parrot.memory.dynamics.grade
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/memory/dynamics/grade.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/memory/dynamics/grade.py)
 
 Grade selection after trusted evidence and attribution admission.
 

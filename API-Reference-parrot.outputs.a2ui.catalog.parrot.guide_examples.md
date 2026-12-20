@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog.parrot.guide_examples
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/guide_examples.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/guide_examples.py)
 
 Canonical A2UI examples: the agent sees them and the tests validate them (FEAT-950 D13).
 

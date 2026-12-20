@@ -1,6 +1,6 @@
 # parrot.clients.openrouter.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-openrouter/src/parrot/clients/openrouter/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-client-openrouter/src/parrot/clients/openrouter/client.py)
 
 OpenRouter client for AI-Parrot.
 

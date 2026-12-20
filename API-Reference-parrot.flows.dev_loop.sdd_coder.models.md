@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/models.py)
 
 Pydantic payloads of the sdd_coder kernel (spec §2 "Data Models"). No logic, no I/O.
 
@@ -36,6 +36,13 @@ Fields:
 | `assessment_id` | `str` | `''` | ComplexityAssessment ID for this attempt, enabling audit trail. |
 | `execution_id` | `str` | `''` | FEAT-559: the execution this attempt ran under. Empty for attempts recorded before this feature landed; new attempts always carry one. |
 | `validation_status` | `str` | `''` | FEAT-709: task-tier validation verdict status for this attempt; empty when no gate ran. |
+| `escalated_from` | `str` | `''` | FEAT-1040: label of the plain seat whose failure sent this standard task to a strong seat; empty otherwise. |
+| `routing_band` | `Literal['trivial', 'cheap_eligible', 'plain_only'] \| None` | `None` | FEAT-1047: routing band at reservation; None when unset or on historical records. |
+| `classification` | `Literal['standard', 'complex', 'unknown'] \| None` | `None` | FEAT-1047: assessment classification; None means not recorded. |
+| `total_points` | `int \| None` | `None` | FEAT-1047: assessment score; None means unmeasured, which differs from a measured zero. |
+| `component_points` | `dict[str, Annotated[int, Field(ge=0, le=2)]] \| None` | `None` | FEAT-1047: per-metric points (0-2); None means unmeasured. |
+| `seat_tier` | `Literal['cheap', 'plain', 'strong'] \| None` | `None` | FEAT-1047: tier of the seat that ran the attempt; None on historical records. |
+| `dispatch_ordinal` | `int \| None` | `None` | FEAT-1047: one-based actual dispatch count per execution and task; never a branch number. |
 
 ## Alias `COMPLEXITY_ERROR_CODES`
 
@@ -205,6 +212,7 @@ Fields:
 | `routing_blocks` | `List[ComplexityBlock]` |  | Routing blocks preventing dispatch of affected tasks. |
 | `execution_id` | `str` | `''` | FEAT-559: the execution this plan was cached under. Empty only for plans predating this feature; a new plan always carries its execution. |
 | `pool_generation` | `int` | `0` | Execution pool generation this plan was computed against; `run_chunk` rejects a stale plan (`plan_stale`) once the generation has moved on. |
+| `recovery_pending` | `List[str]` |  | FEAT-1039: attempt uids holding a captured snapshot that still awaits a recorded review decision. |
 | `suspension_summary` | `str` | `''` | FEAT-599 (FEAT-559 AC-12): same text as `ExecutionPoolView.suspension_summary` for this plan's execution pool; empty on the legacy (no execution) path. |
 
 ## Class `CoderPlanArgs`
@@ -290,6 +298,28 @@ Attributes:
 | Attribute | Type | Description |
 | --- | --- | --- |
 | `review` | `CoderReview` |  |
+
+## Class `CoderRecoveryReportArgs`
+
+`coder_recovery_report`: one page of the authorized snapshot of ``attempt_uid`` (read-only).
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `attempt_uid` | `str` |  |
+| `cursor` | `Optional[str]` |  |
+
+## Class `CoderResolveRecoveryArgs`
+
+`coder_resolve_recovery`: record a reviewed decision for ``attempt_uid``.
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `attempt_uid` | `str` |  |
+| `resolution` | `RecoveryResolution` |  |
 
 ## Class `CoderResult`
 
@@ -422,6 +452,7 @@ Fields:
 | `persisted` | `bool` | `True` |  |
 | `persistence_degraded` | `bool` | `False` |  |
 | `roster_warnings` | `List[str]` |  | FEAT-588 advisory notes about unavailable complex-task retry capacity. |
+| `recovery_pending` | `List[str]` |  | FEAT-1039: attempt uids holding a captured snapshot that still awaits a recorded review decision. |
 | `suspension_summary` | `str` | `''` | FEAT-599 (FEAT-559 AC-12): bounded `render_suspension_history()` text over every suspension this pool knows about (inherited from durable history + its own). Display only -- the pool's exclusion sets remain the selection authority. |
 
 ## Class `ExecutionSnapshot`
@@ -497,10 +528,10 @@ Fields:
 
 | Field | Type | Default | Description |
 | --- | --- | --- | --- |
-| `autofix` | `bool` | `True` | Run ``ruff check --fix`` + the formatter on the task's changed ``.py`` files and commit the result on the attempt branch before merging. |
+| `autofix` | `bool` | `True` | Apply Ruff fixes + the formatter to the task's changed ``.py`` files and commit the result on the attempt branch before merging. Ruff fixes require an explicit in-repository Ruff configuration and a verified scope (the lines the delivery owns); without them nothing is written and the reason is listed in ``LintReport.skipped``. |
 | `formatter` | `LintFormatter` | `'auto'` | ``auto`` picks black when the repo's ``pyproject.toml`` has ``[tool.black]``, ``ruff format`` when it has ruff format settings, and no formatter otherwise (so a repo with no declared style is never reformatted to a default line length). |
 | `error_select` | `List[str]` |  | Correctness rules (syntax errors, undefined names) reported separately as ``LintReport.errors`` so the orchestrator fixes them; everything else is residual style debt left for the full pass in ``/sdd-done``. Never blocks the merge. |
-| `format_scope` | `Literal['changed-lines', 'file']` | `'changed-lines'` | ``changed-lines`` formats only the task's changed hunks (black ``--line-ranges`` / ``ruff format --range``) so an unclean base file is not reformatted wholesale under the task's name; ``file`` restores whole-file formatting. Files the task added are always formatted whole (FEAT-702). |
+| `format_scope` | `Literal['changed-lines', 'file']` | `'changed-lines'` | Scope of Ruff fixes AND formatting. ``changed-lines`` writes only inside the task's changed hunks (every edit of a fix must lie within them; black ``--line-ranges`` / ``ruff format --range`` are only hints) so an unclean base file is not rewritten wholesale under the task's name; ``file`` restores whole-file processing and is an engine-only opt-in. Files the task added are always processed whole (FEAT-702). |
 | `autofix_unfixable` | `List[str]` |  | Ruff rule codes the autofix passes as ``--unfixable``; ruff adds them to the repository's own ``lint.unfixable`` and never fixes them, but they are still reported as findings. ``F401`` by default: in an ordinary module ruff's safe fix deletes intentional re-exports (issue:681bedd01be1). ``[]`` restores the old behaviour. |
 
 ## Attribute `LintFormatter`
@@ -520,6 +551,7 @@ Fields:
 | `residual_count` | `int` | `0` |  |
 | `residual` | `List[str]` |  |  |
 | `tool_error` | `str` | `''` |  |
+| `skipped` | `List[str]` |  |  |
 
 ## Alias `ModelKey`
 
@@ -618,6 +650,7 @@ Fields:
 | `backend` | `Optional[str]` | `None` |  |
 | `model` | `str` | `''` |  |
 | `assessment_id` | `str` | `''` |  |
+| `routing_band` | `Literal['trivial', 'cheap_eligible', 'plain_only'] \| None` | `None` |  |
 
 ## Class `PoolSeatView`
 
@@ -648,6 +681,117 @@ Fields:
 | `source_task_id` | `str` | `''` | FEAT-599: task id (or probe uid) whose attempt caused the suspension; empty when unattributed. |
 | `source_execution_id` | `str` | `''` | FEAT-599: execution that recorded the suspension. |
 
+## Class `RecoveryBlob`
+
+One privately stored piece of an attempt's delivery (metadata only; the bytes live outside Git).
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `layer` | `RecoveryLayer` |  |  |
+| `kind` | `Literal['patch', 'file', 'symlink']` |  |  |
+| `path` | `str` | `''` | Repo-relative path for a file/symlink blob; empty for a whole-layer patch. |
+| `blob` | `str` | `''` | Relative name of the stored blob inside the snapshot directory; empty for a symlink. |
+| `sha256` | `str` | `''` |  |
+| `size` | `int` | `0` |  |
+| `mode` | `int` | `0` |  |
+| `link_target` | `str` | `''` |  |
+
+## Attribute `RecoveryDecision`
+
+## Class `RecoveryExcluded`
+
+An item the capture deliberately did not store; it keeps the original attempt held.
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `layer` | `RecoveryLayer` |  |  |
+| `path` | `str` |  |  |
+| `reason` | `str` |  |  |
+
+## Attribute `RecoveryLayer`
+
+## Class `RecoveryPathDisposition`
+
+One reviewer decision for one captured (or excluded) path of a recovery snapshot.
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `path` | `str` |  |  |
+| `layer` | `RecoveryLayer` |  |  |
+| `action` | `Literal['reuse', 'exclude']` |  |  |
+| `reason` | `str` |  |  |
+
+## Class `RecoveryReceipt`
+
+Durable proof that a complete report was retrieved and a decision recorded (not proof of attention).
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `attempt_uid` | `str` |  |  |
+| `request_id` | `str` |  |  |
+| `decision` | `RecoveryDecision` |  |  |
+| `state` | `Literal['resolved', 'pending_transfer']` |  | ``resolved`` only for a discard; every other choice stays held and pending transfer. |
+| `snapshot_digest` | `str` |  |  |
+| `revision` | `int` |  |  |
+| `report_ref` | `str` |  |  |
+| `reviewer_execution_id` | `str` |  |  |
+| `payload_digest` | `str` |  |  |
+| `path_count` | `int` |  |  |
+| `decided_at` | `str` |  |  |
+
+## Class `RecoveryResolution`
+
+Complete review evidence for one recovery snapshot (FEAT-1039); bound to the retrieved report.
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `report_ref` | `str` |  |  |
+| `snapshot_digest` | `str` |  |  |
+| `revision` | `int` |  |  |
+| `request_id` | `str` |  |  |
+| `decision` | `RecoveryDecision` |  |  |
+| `reason` | `str` |  |  |
+| `review_evidence` | `str` |  |  |
+| `paths` | `List[RecoveryPathDisposition]` |  |  |
+| `repair_unsuitable` | `str` |  | FEAT-1050: why a repair on the original seat cannot fix this; required for `redispatch`. |
+| `remaining_work` | `str` |  | FEAT-1050: what the salvaged subset leaves undone; required for `salvage` and the legacy `reuse`. |
+
+## Class `RecoverySnapshot`
+
+Immutable, content-addressed record of what a rejected attempt left behind (FEAT-1039).
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `schema_version` | `int` | `1` |  |
+| `attempt_uid` | `str` |  |  |
+| `task_id` | `str` | `''` |  |
+| `branch` | `str` | `''` |  |
+| `base_ref` | `str` | `''` |  |
+| `head` | `str` | `''` |  |
+| `complete` | `bool` | `True` |  |
+| `empty` | `bool` | `False` |  |
+| `blobs` | `List[RecoveryBlob]` |  |  |
+| `excluded` | `List[RecoveryExcluded]` |  |  |
+| `digest` | `str` | `''` | sha256 over the canonical blobs/excluded/head/base_ref, set by the capture. |
+
+## Attribute `RecoveryState`
+
+FEAT-1039: ``empty`` = verified nothing to lose (hold released); ``captured`` = a complete private snapshot
+exists and the attempt stays held for review; ``capture_failed`` = the snapshot is partial or unavailable and
+the original work is retained untouched.
+
 ## Class `RosterConfig`
 
 Ordered roster + engine bounds (spec: wait ≤ 300 s).
@@ -664,7 +808,6 @@ Fields:
 | `complexity` | `ComplexityPolicy` |  |  |
 | `suspension_policy` | `SuspensionPolicy` |  |  |
 | `runners` | `RunnerConfig` |  | FEAT-559: cooldown/summary-budget policy shared by every execution pool for this roster. |
-| `expert_tier_seats` | `Dict[str, Literal['complex', 'standard', 'cheap']]` |  | FEAT-890: expert tier name -> seat hint class consumed by `eligible_seats_for_tier`. |
 
 ## Class `RosterSeat`
 
@@ -798,7 +941,11 @@ Fields:
 | `development_output` | `Optional[DevelopmentOutput]` | `None` |  |
 | `lint` | `Optional[LintReport]` | `None` |  |
 | `native_retry` | `Optional['NativePrep']` | `None` | FEAT-588: native attempt-2 reservation for `retry_native` outcomes only. |
+| `job_id` | `str` | `''` | FEAT-1047: job running the MCP continuation, for `retry_dispatched` outcomes only. |
 | `validation` | `Optional[ValidationVerdictModel]` | `None` | FEAT-709: engine task-tier validation verdict, when the gate ran. |
+| `recovery_state` | `Optional[RecoveryState]` | `None` | FEAT-1039: set when an unaccepted attempt was inspected for recovery; the original outcome is unchanged. |
+| `attempt_uid` | `str` | `''` | FEAT-1039: the attempt whose delivery the recovery fields describe. |
+| `snapshot_digest` | `str` | `''` | FEAT-1039: digest of the private ``RecoverySnapshot`` (never its bytes). |
 
 ## Class `ValidationVerdictModel`
 

@@ -1,6 +1,6 @@
 # parrot.memory.dream.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/memory/dream/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/memory/dream/models.py)
 
 Dream-cycle data models and JSON sidecar state persistence.
 
@@ -17,6 +17,8 @@ This module is intentionally import-light: it only depends on
 ``parrot.memory.gate`` (pure data models), Pydantic and the standard library.
 No wiki or episodic-store imports belong here.
 
+## Attribute `DistilledCategory`
+
 ## Class `DistilledKnowledge`
 
 Output contract of one distill LLM call.
@@ -27,9 +29,9 @@ Fields:
 | --- | --- | --- | --- |
 | `title` | `str` |  | Short title for the distilled knowledge page. |
 | `body` | `str` |  | Full distilled text body. |
-| `category` | `str` | `'lesson'` | One of ``lesson \| decision \| concept \| note``. |
+| `category` | `DistilledCategory` | `'lesson'` | One of ``lesson \| decision \| concept \| note``. |
 | `confidence` | `float` | `0.5` | Model confidence in [0, 1]. |
-| `personal_data` | `bool` | `False` | Whether the model could not avoid personal data. |
+| `personal_data` | `StrictBool` |  | Whether the model could not avoid personal data. Required and strictly boolean: a reply without it is invalid, never "safe". |
 
 ## Class `DreamConfig`
 

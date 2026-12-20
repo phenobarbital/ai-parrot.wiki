@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.contracts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/ontology/contracts.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/contracts.py)
 
 Backend-neutral ontology graph-store contracts (FEAT-540 M8).
 
@@ -16,6 +16,33 @@ Fields:
 | `text` | `str` |  |  |
 | `bind_vars` | `dict[str, Any]` |  |  |
 | `collection_binds` | `dict[str, str]` |  |  |
+
+## Class `ExternalEndpointEdgeStore`
+
+Opt-in writer capability for edges whose external endpoints a federation verified (FEAT-1008).
+
+Not part of GraphDocumentStore or OntologyTraversalStore: existing backends need not implement it
+for local-edge writes.
+
+### Method `ExternalEndpointEdgeStore.create_edges_with_external_endpoints`
+
+Atomically create edges, accepting the explicitly verified external endpoints.
+
+The caller has resolved these ids through the federation. Every endpoint not in this set must
+pass the backend's ordinary local-existence check. No placeholder vertices are inserted.
+Collection, shape, duplicate and rollback rules remain those of create_edges. This is a
+trusted writer capability, not a YAML bypass.
+
+`create_edges_with_external_endpoints(ctx: TenantContext, edge_collection: str, edges: list[dict[str, Any]], *, external_endpoint_ids: frozenset[str]) -> int`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `ctx` | `TenantContext` |  |  |
+| `edge_collection` | `str` |  |  |
+| `edges` | `list[dict[str, Any]]` |  |  |
+| `external_endpoint_ids` | `frozenset[str]` |  |  |
+
+Returns: `int`
 
 ## Class `GraphDocumentStore`
 
@@ -334,15 +361,16 @@ Fields:
 
 Create an ontology graph store from the registered backend name.
 
-The built-in SQLite and ArangoDB stores are imported only when requested
-so importing the contracts does not load optional database dependencies.
+The built-in federated, SQLite and ArangoDB stores are imported only when
+requested so importing the contracts does not load optional database
+dependencies.
 
 `create_ontology_graph_store(backend: str, **options: Any) -> GraphDocumentStore`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `backend` | `str` |  | Registered backend name, ``"sqlite"``, or ``"arangodb"``. |
-| `**options` | `Any` | `{}` | Backend constructor keyword arguments. |
+| `backend` | `str` |  | Registered backend name, ``"federated"``, ``"sqlite"``, or ``"arangodb"``. |
+| `**options` | `Any` | `{}` | Backend constructor keyword arguments (``"federated"`` takes ``planes``, ``strict_collections``, ``database_template`` and ``stores``). |
 
 Returns: `GraphDocumentStore` — The requested graph document store.
 

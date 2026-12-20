@@ -1,12 +1,12 @@
 # parrot.knowledge.wiki.google.cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/google/cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/google/cli.py)
 
 ``parrot google`` — install WikiToolkit as Google Antigravity / Gemini CLI infrastructure.
 
-## Alias `LinkedWorktreeError`
+## Alias `InstallTargetError`
 
-Re-exported from [`parrot.launcher.LinkedWorktreeError`](API-Reference-parrot.launcher).
+Re-exported from [`parrot.launcher.InstallTargetError`](API-Reference-parrot.launcher).
 
 ## Alias `WikiConfigError`
 

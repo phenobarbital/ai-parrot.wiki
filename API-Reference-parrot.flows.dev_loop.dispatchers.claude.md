@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.dispatchers.claude
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/claude.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/claude.py)
 
 ClaudeCodeDispatcher — orchestration glue between AgentsFlow and Claude Code.
 

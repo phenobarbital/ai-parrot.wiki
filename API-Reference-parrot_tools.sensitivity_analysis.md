@@ -1,15 +1,15 @@
 # parrot_tools.sensitivity_analysis
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/sensitivity_analysis.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/sensitivity_analysis.py)
 
 SensitivityAnalysisTool — One-at-a-time sensitivity analysis.
 
 Determines which input variables have the greatest impact on a target metric.
 Generates tornado-style rankings and elasticity coefficients.
 
-## Alias `AbstractTool`
+## Alias `AnalysisDataTool`
 
-Re-exported from `parrot_tools.abstract.AbstractTool`.
+Re-exported from [`parrot_tools._analysis_data.AnalysisDataTool`](API-Reference-parrot_tools._analysis_data).
 
 ## Alias `DerivedMetric`
 
@@ -33,6 +33,8 @@ Fields:
 | `variation_range` | `float` | `20.0` | Percentage variation to test (e.g., 20 means +/-20%) |
 | `derived_metrics` | `List[DerivedMetric]` |  | Formulas for computed metrics |
 | `method` | `str` | `'one_at_a_time'` | Method: 'one_at_a_time' (tornado) or 'all_at_once' (spider) |
+| `variations` | `Optional[Dict[str, List[float]]]` | `None` | Explicit per-variable variations; percentages by default |
+| `variation_mode` | `Literal['percent', 'absolute']` | `'percent'` | Interpret explicit variations as percentages or absolute total deltas |
 
 ## Class `SensitivityAnalysisTool`
 
@@ -44,7 +46,7 @@ metric, and ranks variables by absolute impact.
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `**kwargs` |  | `{}` |  |
+| `**kwargs` | `Any` | `{}` |  |
 
 Attributes:
 

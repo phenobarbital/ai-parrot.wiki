@@ -1,6 +1,6 @@
 # parrot_tools.contracts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/contracts/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/contracts/__init__.py)
 
 Contracts answering layer — toolkit, agents, flow and jobs (FEAT-539).
 

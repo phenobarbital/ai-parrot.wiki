@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.tenant
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/ontology/tenant.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/tenant.py)
 
 Multi-tenant ontology resolution and caching.
 
@@ -58,6 +58,12 @@ Resolve and cache merged ontology per tenant.
 | `pgvector_schema_template` | `str \| None` | `None` | PgVector schema name template. |
 | `concept_catalog_service` | `'ConceptCatalogService \| None'` | `None` |  |
 | `schema_overlay_service` | `'SchemaOverlayService \| None'` | `None` |  |
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `db_template` | `str` | Database name template with a ``{tenant}`` placeholder. |
 
 ### Method `TenantOntologyManager.resolve`
 

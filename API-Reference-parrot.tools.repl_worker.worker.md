@@ -1,6 +1,6 @@
 # parrot.tools.repl_worker.worker
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/repl_worker/worker.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/repl_worker/worker.py)
 
 REPL worker process entrypoint (FEAT-380 Sandbox Hardening — Module 2).
 
@@ -34,6 +34,10 @@ Re-exported from [`parrot.tools.repl_worker.protocol.ExecRequest`](API-Reference
 ## Alias `ExecResult`
 
 Re-exported from [`parrot.tools.repl_worker.protocol.ExecResult`](API-Reference-parrot.tools.repl_worker.protocol).
+
+## Alias `FilesystemIsolationError`
+
+Re-exported from [`parrot.tools.repl_worker.fs_isolation.FilesystemIsolationError`](API-Reference-parrot.tools.repl_worker.fs_isolation).
 
 ## Alias `GetVarRequest`
 
@@ -232,6 +236,10 @@ import happens (``WorkerNamespace`` is only constructed inside
 
 Re-exported from [`parrot.tools.repl_worker.protocol.read_frame`](API-Reference-parrot.tools.repl_worker.protocol).
 
+## Alias `restrict_filesystem`
+
+Re-exported from [`parrot.tools.repl_worker.fs_isolation.restrict_filesystem`](API-Reference-parrot.tools.repl_worker.fs_isolation).
+
 ## Function `serve`
 
 Run the worker service loop: read one framed request, write one framed reply.
@@ -263,6 +271,10 @@ Linux-only (`prctl` doesn't exist elsewhere); a no-op everywhere else,
 where the pool's own shutdown sweep is the (documented) only backstop.
 
 `set_parent_death_signal() -> None`
+
+## Alias `worker_read_paths`
+
+Re-exported from [`parrot.tools.repl_worker.fs_isolation.worker_read_paths`](API-Reference-parrot.tools.repl_worker.fs_isolation).
 
 ## Alias `write_frame`
 

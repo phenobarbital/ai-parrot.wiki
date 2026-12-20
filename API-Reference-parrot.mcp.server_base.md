@@ -1,6 +1,6 @@
 # parrot.mcp.server_base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/mcp/server_base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/mcp/server_base.py)
 
 Core MCP server base — tool registration + JSON-RPC handlers only.
 

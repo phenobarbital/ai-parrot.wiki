@@ -1,6 +1,6 @@
 # parrot.advisors.tools
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-advisors/src/parrot/advisors/tools/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-advisors/src/parrot/advisors/tools/__init__.py)
 
 Product Advisor Tools - Tools for guided product selection.
 

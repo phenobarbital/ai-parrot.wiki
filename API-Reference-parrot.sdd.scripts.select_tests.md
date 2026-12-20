@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.select_tests
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/sdd/scripts/select_tests.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/sdd/scripts/select_tests.py)
 
 ``select_tests.py`` — tier-scoped pytest plans for SDD agents (FEAT-563).
 

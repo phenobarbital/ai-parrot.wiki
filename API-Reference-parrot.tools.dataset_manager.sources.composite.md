@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.sources.composite
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/composite.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/composite.py)
 
 CompositeDataSource — virtual dataset that JOINs two or more existing datasets.
 

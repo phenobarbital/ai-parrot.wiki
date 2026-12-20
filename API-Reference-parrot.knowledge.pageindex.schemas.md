@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.schemas
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/pageindex/schemas.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/pageindex/schemas.py)
 
 Pydantic models for PageIndex structured LLM outputs.
 
@@ -166,3 +166,15 @@ Fields:
 | --- | --- | --- | --- |
 | `thinking` | `str` |  | Reasoning about which nodes are relevant |
 | `node_list` | `list[str]` |  | List of node_id values that likely contain the answer |
+
+## Class `WalkStep`
+
+Structured answer of one LLM walk step.
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `thinking` | `str` |  | Reasoning about the nodes shown |
+| `select` | `list[str]` |  | node_id values that answer the query |
+| `expand` | `list[str]` |  | node_id values whose children to inspect next |

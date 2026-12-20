@@ -1,6 +1,6 @@
 # parrot.roost.endpoint
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/roost/endpoint.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/roost/endpoint.py)
 
 RoostEndpoint — one per agent instance (FEAT-747 M11).
 
@@ -108,6 +108,7 @@ Compose Roost transport, deterministic dispatch, and local agent integrations.
 | `ledger` | `Optional[RoostAuditLedger]` | `None` |  |
 | `working_memory` | `Optional['WorkingMemoryToolkit']` | `None` |  |
 | `wake` | `Optional[WakeCallback]` | `None` |  |
+| `serve_guard` | `Optional[ServeGuard]` | `None` |  |
 | `registry` | `Optional['AgentRegistry']` | `None` |  |
 | `grant` | `Optional[GrantPolicy]` | `None` |  |
 | `permission_context` | `Any` | `None` |  |
@@ -226,23 +227,24 @@ Raises:
 
 Execute a Query conversation without an agreement phase.
 
-`query(question: Any, *, receiver: AgentAddress, timeout: Optional[float] = None, expected_schema: Optional[dict] = None, hops: int = 0, trace_id: str | None = None, conversation_id: Optional[str] = None) -> Any`
+`query(question: Any, *, receiver: AgentAddress, timeout: Optional[float] = None, expected_schema: Optional[dict] = None, hops: int = 0, trace_id: str | None = None, conversation_id: Optional[str] = None, capability: Optional[str] = None) -> Any`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `question` | `Any` |  | Free-form query content. |
-| `receiver` | `AgentAddress` |  | Target agent; its name is checked against the caller's grant (fail-closed). |
+| `receiver` | `AgentAddress` |  | Target agent; checked against the caller's grant (fail-closed) unless authorized via *capability*. |
 | `timeout` | `Optional[float]` | `None` | Seconds to wait; also becomes the envelope budget. |
 | `expected_schema` | `Optional[dict]` | `None` | Optional JSON Schema the answer must satisfy (``FailureCode.SCHEMA`` otherwise). |
 | `hops` | `int` | `0` | Chain depth of the caller seeding the hop budget. |
 | `trace_id` | `str \| None` | `None` | Exact application trace identifier to retain in LocalEnvelope audit entries. |
 | `conversation_id` | `Optional[str]` | `None` | Identifier to open the conversation under, so the caller can correlate the outcome (success or failure) with audit entries. A fresh one is minted when omitted. |
+| `capability` | `Optional[str]` | `None` | Capability id the grant may authorize instead of the receiver name; the receiver must advertise it in the registry. Not sent on the wire. |
 
 Returns: `Any`
 
 Raises:
 
-- `GrantDenied` — *receiver* is outside the caller's grant.
+- `GrantDenied` — Neither *receiver* nor an advertised *capability* is covered by the caller's grant.
 - `ValueError` — *trace_id* or *conversation_id* is empty, non-string, whitespace, or contains
 control/format characters.
 - `ConversationExistsError` — *conversation_id* already names a conversation on this endpoint's
@@ -324,6 +326,8 @@ A request completed with a typed Roost failure.
 ## Alias `RoostMessage`
 
 Re-exported from [`parrot.roost.messages.RoostMessage`](API-Reference-parrot.roost.messages).
+
+## Attribute `ServeGuard`
 
 ## Alias `TerminalState`
 

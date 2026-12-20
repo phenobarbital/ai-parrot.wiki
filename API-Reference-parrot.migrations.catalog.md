@@ -1,6 +1,6 @@
 # parrot.migrations.catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/migrations/catalog.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/migrations/catalog.py)
 
 Deterministic migration discovery, loading, rendering and local authoring.
 

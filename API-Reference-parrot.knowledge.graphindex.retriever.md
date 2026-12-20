@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.retriever
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/graphindex/retriever.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/graphindex/retriever.py)
 
 Graph-Expanded Retrieval Pipeline.
 

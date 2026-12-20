@@ -1,6 +1,6 @@
 # parrot.memory.agent_memory.attribution
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/memory/agent_memory/attribution.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/memory/agent_memory/attribution.py)
 
 Admit only runtime-observed evidence for actually delivered memory versions.
 

@@ -1,6 +1,6 @@
 # parrot.handlers.csp
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/csp.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/handlers/csp.py)
 
 Content-Security-Policy header builder for infographic HTML serving (FEAT-197).
 
@@ -44,6 +44,30 @@ Build the full CSP + security header set.
 | `frame_ancestors` | `str` | `"'self'"` | Space-separated ``frame-ancestors`` value. Defaults to ``'self'`` which prevents all embedding. Pass the value of ``INFOGRAPHIC_FRAME_ANCESTORS`` from env. |
 
 Returns: `Mapping[str, str]` — Dict mapping header name → header value.  All keys are ready to be passed to ``web.Response(headers=...)``.
+
+## Function `build_report_csp_headers`
+
+Build the sandbox headers for report HTML served from ``/static/reports/``.
+
+Report HTML is rendered from caller-controlled objects, so it must not run
+with the application origin. ``sandbox allow-scripts`` without
+``allow-same-origin`` gives the document an opaque origin: chart scripts
+run, but cannot reach the application's DOM, storage or cookies.
+``connect-src 'none'`` blocks network calls from scripts, which also blocks
+charts that fetch their data or tiles at view time (for example plotly geo and
+mapbox traces). ``allow-downloads`` keeps the chart toolbar export buttons working.
+
+The hosts below are the ones referenced by the HTML of the supported
+renderers (altair, plotly, folium). ``'unsafe-eval'`` is required by Vega's
+expression compiler.
+
+aiohttp applies these headers through the hook that ``BotManager``
+registers. A reverse proxy that serves these files directly must send the
+same headers, or serve them from a separate origin.
+
+`build_report_csp_headers() -> Mapping[str, str]`
+
+Returns: `Mapping[str, str]` — Dict mapping header name to header value. ``Content-Security-Policy`` must be *added* to a response, so that an existing policy stays enforced.
 
 ## Function `frame_ancestors_from_env`
 

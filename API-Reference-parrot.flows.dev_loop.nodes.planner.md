@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.nodes.planner
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/nodes/planner.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/nodes/planner.py)
 
 PlannerNode — document-driven planning for the dev-loop feature-mode flow.
 

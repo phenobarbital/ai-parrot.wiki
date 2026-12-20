@@ -1,6 +1,6 @@
 # parrot.memory.skills.file_registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/memory/skills/file_registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/memory/skills/file_registry.py)
 
 Deprecated: use parrot.skills.file_registry instead.
 
@@ -38,9 +38,17 @@ Re-exported from [`parrot.skills.file_registry.SkillFileRegistry`](API-Reference
 
 Re-exported from [`parrot.skills.file_registry.SkillLoadReject`](API-Reference-parrot.skills.file_registry).
 
+## Alias `SkillSource`
+
+Re-exported from [`parrot.skills.file_registry.SkillSource`](API-Reference-parrot.skills.file_registry).
+
 ## Alias `SkillTokenLimitError`
 
 Re-exported from [`parrot.skills.file_registry.SkillTokenLimitError`](API-Reference-parrot.skills.file_registry).
+
+## Alias `SkillTriggerConflict`
+
+Re-exported from [`parrot.skills.file_registry.SkillTriggerConflict`](API-Reference-parrot.skills.file_registry).
 
 ## Alias `asyncio`
 

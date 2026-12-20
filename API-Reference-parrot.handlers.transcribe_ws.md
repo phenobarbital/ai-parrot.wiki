@@ -1,6 +1,6 @@
 # parrot.handlers.transcribe_ws
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/transcribe_ws.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/handlers/transcribe_ws.py)
 
 ``/ws/transcribe/{agent_id}`` — speech-to-text over a WebSocket (FEAT-941).
 

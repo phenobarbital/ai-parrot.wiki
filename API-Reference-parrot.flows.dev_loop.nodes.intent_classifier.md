@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.nodes.intent_classifier
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/nodes/intent_classifier.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/nodes/intent_classifier.py)
 
 IntentClassifierNode — first node of the dev-loop flow (FEAT-132).
 

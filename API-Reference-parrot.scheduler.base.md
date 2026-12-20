@@ -1,6 +1,6 @@
 # parrot.scheduler.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/scheduler/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/scheduler/base.py)
 
 Target-agnostic scheduler base (FEAT-644): resolver contract and registry.
 
@@ -220,14 +220,30 @@ Load enabled database schedules into the default APScheduler jobstore.
 
 Register ``@schedule`` methods from an object as in-memory code jobs.
 
-`register_object_schedules(obj: Any, name: str) -> int`
+`register_object_schedules(obj: Any, name: str, *, coordinated: bool = True) -> int`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `obj` | `Any` |  |  |
-| `name` | `str` |  |  |
+| `obj` | `Any` |  | The object containing @schedule-decorated methods. |
+| `name` | `str` |  | The target name for the registered jobs. |
+| `coordinated` | `bool` | `True` | If True (default), jobs use the coordinated executor and require claim.         If False, jobs use the local executor and bypass coordination. |
 
-Returns: `int`
+Returns: `int` — The number of jobs registered.
+
+### Method `SchedulerManager.unregister_object_schedules`
+
+Remove this target's code jobs and records, returning the removed count.
+
+Only jobs and records owned by the given target_name are removed.
+Missing jobs or a stopped scheduler are tolerated.
+
+`unregister_object_schedules(name: str) -> int`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `name` | `str` |  | The target name whose jobs should be removed. |
+
+Returns: `int` — The number of jobs and records removed.
 
 ### Method `SchedulerManager.define_listeners`
 

@@ -1,6 +1,6 @@
 # parrot.clients.anthropic.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-anthropic/src/parrot/clients/anthropic/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-client-anthropic/src/parrot/clients/anthropic/client.py)
 
 ## Alias `AIMessage`
 
@@ -217,7 +217,7 @@ Ask Claude a question about an image, optionally with conversation history.
 | `prompt` | `str` |  | The question or prompt about the image. |
 | `image` | `Union[Path, bytes, Image.Image]` |  | The primary image to analyze. |
 | `reference_images` | `Optional[List[Union[Path, bytes, Image.Image]]]` | `None` | Optional reference images. |
-| `model` | `Union[ClaudeModel, str, None]` | `None` | The Claude model to use. Resolution order: explicit ``model`` → the client's configured model → ``ClaudeModel.SONNET_5``. |
+| `model` | `Union[ClaudeModel, str, None]` | `None` | The Claude model to use. Resolution order: explicit ``model`` → the client's configured model → ``self.default_model``. |
 | `max_tokens` | `Optional[int]` | `None` | Maximum tokens for the response. |
 | `temperature` | `Optional[float]` | `None` | Sampling temperature. |
 | `structured_output` | `Union[type, StructuredOutputConfig]` | `None` | Optional structured output format. |
@@ -249,14 +249,14 @@ Returns: `List[Dict[str, Any]]` — Dicts ``{"label", "box_2d": [x1, y1, x2, y2]
 
 Generates a summary for a given text in a stateless manner.
 
-`summarize_text(text: str, max_length: int = 500, min_length: int = 100, model: Union[ClaudeModel, str] = ClaudeModel.SONNET_4, temperature: Optional[float] = None, user_id: Optional[str] = None, session_id: Optional[str] = None, context_1m: bool = False) -> AIMessage`
+`summarize_text(text: str, max_length: int = 500, min_length: int = 100, model: Union[ClaudeModel, str] = ClaudeModel.SONNET_5_5, temperature: Optional[float] = None, user_id: Optional[str] = None, session_id: Optional[str] = None, context_1m: bool = False) -> AIMessage`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `text` | `str` |  | The text content to summarize. |
 | `max_length` | `int` | `500` | The maximum desired character length for the summary. |
 | `min_length` | `int` | `100` | The minimum desired character length for the summary. |
-| `model` | `Union[ClaudeModel, str]` | `ClaudeModel.SONNET_4` | The model to use. |
+| `model` | `Union[ClaudeModel, str]` | `ClaudeModel.SONNET_5_5` | The model to use. |
 | `temperature` | `Optional[float]` | `None` | Sampling temperature for response generation. |
 | `user_id` | `Optional[str]` | `None` | Optional user identifier for tracking. |
 | `session_id` | `Optional[str]` | `None` | Optional session identifier for tracking. |
@@ -268,14 +268,14 @@ Returns: `AIMessage`
 
 Translates a given text from a source language to a target language.
 
-`translate_text(text: str, target_lang: str, source_lang: Optional[str] = None, model: Union[ClaudeModel, str] = ClaudeModel.SONNET_4, temperature: Optional[float] = 0.2, user_id: Optional[str] = None, session_id: Optional[str] = None, context_1m: bool = False) -> AIMessage`
+`translate_text(text: str, target_lang: str, source_lang: Optional[str] = None, model: Union[ClaudeModel, str] = ClaudeModel.SONNET_5_5, temperature: Optional[float] = 0.2, user_id: Optional[str] = None, session_id: Optional[str] = None, context_1m: bool = False) -> AIMessage`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `text` | `str` |  | The text content to translate. |
 | `target_lang` | `str` |  | The target language name or ISO code (e.g., 'Spanish', 'es', 'French', 'fr'). |
 | `source_lang` | `Optional[str]` | `None` | The source language name or ISO code. If None, Claude will attempt to detect it. |
-| `model` | `Union[ClaudeModel, str]` | `ClaudeModel.SONNET_4` | The model to use. Defaults to SONNET_4. |
+| `model` | `Union[ClaudeModel, str]` | `ClaudeModel.SONNET_5_5` | The model to use. Defaults to SONNET_5_5. |
 | `temperature` | `Optional[float]` | `0.2` | Sampling temperature for response generation. |
 | `user_id` | `Optional[str]` | `None` | Optional user identifier for tracking. |
 | `session_id` | `Optional[str]` | `None` | Optional session identifier for tracking. |
@@ -287,13 +287,13 @@ Returns: `AIMessage`
 
 Extract key points from a given text.
 
-`extract_key_points(text: str, num_points: int = 5, model: Union[ClaudeModel, str] = ClaudeModel.SONNET_4, temperature: Optional[float] = 0.3, user_id: Optional[str] = None, session_id: Optional[str] = None, context_1m: bool = False) -> AIMessage`
+`extract_key_points(text: str, num_points: int = 5, model: Union[ClaudeModel, str] = ClaudeModel.SONNET_5_5, temperature: Optional[float] = 0.3, user_id: Optional[str] = None, session_id: Optional[str] = None, context_1m: bool = False) -> AIMessage`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `text` | `str` |  | The text content to analyze. |
 | `num_points` | `int` | `5` | The number of key points to extract. |
-| `model` | `Union[ClaudeModel, str]` | `ClaudeModel.SONNET_4` | The model to use. |
+| `model` | `Union[ClaudeModel, str]` | `ClaudeModel.SONNET_5_5` | The model to use. |
 | `temperature` | `Optional[float]` | `0.3` | Sampling temperature for response generation. |
 | `user_id` | `Optional[str]` | `None` | Optional user identifier for tracking. |
 | `session_id` | `Optional[str]` | `None` | Optional session identifier for tracking. |
@@ -305,12 +305,12 @@ Returns: `AIMessage`
 
 Analyze the sentiment of a given text.
 
-`analyze_sentiment(text: str, model: Union[ClaudeModel, str] = ClaudeModel.SONNET_4, temperature: Optional[float] = 0.1, user_id: Optional[str] = None, session_id: Optional[str] = None, use_structured: bool = False, context_1m: bool = False) -> AIMessage`
+`analyze_sentiment(text: str, model: Union[ClaudeModel, str] = ClaudeModel.SONNET_5_5, temperature: Optional[float] = 0.1, user_id: Optional[str] = None, session_id: Optional[str] = None, use_structured: bool = False, context_1m: bool = False) -> AIMessage`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `text` | `str` |  | The text content to analyze. |
-| `model` | `Union[ClaudeModel, str]` | `ClaudeModel.SONNET_4` | The model to use. |
+| `model` | `Union[ClaudeModel, str]` | `ClaudeModel.SONNET_5_5` | The model to use. |
 | `temperature` | `Optional[float]` | `0.1` | Sampling temperature for response generation. |
 | `user_id` | `Optional[str]` | `None` | Optional user identifier for tracking. |
 | `session_id` | `Optional[str]` | `None` | Optional session identifier for tracking. |
@@ -323,14 +323,14 @@ Returns: `AIMessage`
 
 Analyze a product review and extract structured information.
 
-`analyze_product_review(review_text: str, product_id: str, product_name: str, model: Union[ClaudeModel, str] = ClaudeModel.SONNET_4, temperature: Optional[float] = 0.1, user_id: Optional[str] = None, session_id: Optional[str] = None) -> AIMessage`
+`analyze_product_review(review_text: str, product_id: str, product_name: str, model: Union[ClaudeModel, str] = ClaudeModel.SONNET_5_5, temperature: Optional[float] = 0.1, user_id: Optional[str] = None, session_id: Optional[str] = None) -> AIMessage`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `review_text` | `str` |  | The product review text to analyze. |
 | `product_id` | `str` |  | Unique identifier for the product. |
 | `product_name` | `str` |  | Name of the product being reviewed. |
-| `model` | `Union[ClaudeModel, str]` | `ClaudeModel.SONNET_4` | The model to use. |
+| `model` | `Union[ClaudeModel, str]` | `ClaudeModel.SONNET_5_5` | The model to use. |
 | `temperature` | `Optional[float]` | `0.1` | Sampling temperature for response generation. |
 | `user_id` | `Optional[str]` | `None` | Optional user identifier for tracking. |
 | `session_id` | `Optional[str]` | `None` | Optional session identifier for tracking. |

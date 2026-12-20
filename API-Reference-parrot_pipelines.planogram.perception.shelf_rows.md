@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.perception.shelf_rows
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/perception/shelf_rows.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/perception/shelf_rows.py)
 
 Shelf rows for ``SHAPE_IS_SLOT`` fixtures: one row per shelf, one slot per product column.
 

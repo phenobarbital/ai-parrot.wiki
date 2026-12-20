@@ -1,6 +1,6 @@
 # parrot_tools.tool_optimizations.installation
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/tool_optimizations/installation.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/tool_optimizations/installation.py)
 
 Managed installation of the host read guards (FEAT-543).
 

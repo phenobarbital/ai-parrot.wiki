@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/dataset_manager/config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/dataset_manager/config.py)
 
 DatasetManager configuration (FEAT-593): persisted datasource descriptors.
 
@@ -15,6 +15,8 @@ Attributes:
 | `table` | `str` |  |
 | `view` | `str \| None` |  |
 | `api_key` | `str \| None` |  |
+
+## Attribute `CATALOG_NAME_PATTERN`
 
 ## Attribute `CONTEXT_NAME_PATTERN`
 
@@ -35,7 +37,7 @@ Fields:
 | `include_summary_stats` | `bool` | `False` |  |
 | `auto_detect_types` | `bool` | `True` |  |
 | `usage_rules` | `str \| None` | `None` |  |
-| `datasources` | `list[DatasourceSpec]` |  |  |
+| `datasources` | `list[Annotated[Union[DatasourceSpec, SemanticRequirement], Field(discriminator='kind')]]` |  |  |
 | `contexts` | `dict[str, list[DatasourceSpec]]` |  |  |
 | `data_catalog` | `CatalogGrant \| None` | `None` |  |
 
@@ -102,6 +104,19 @@ Attributes:
 | `kind` | `Literal['query_slug']` |  |
 | `slug` | `str` |  |
 | `permanent_filter` | `dict[str, Any] \| None` |  |
+
+## Class `SemanticRequirement`
+
+Agent request. Forbid extras and unsupported query keys. Raise ValueError on malformed input.
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `kind` | `Literal['semantic']` |  |  |
+| `name` | `str` |  |  |
+| `catalog_ref` | `str` |  |  |
+| `default_query` | `dict[str, Any] \| None` | `None` |  |
 
 ## Class `SmartsheetDatasource`
 

@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.wiki_search
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/wiki_search.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/wiki_search.py)
 
 DevLoopWikiSearch — opt-in wiki search facade for dev_loop research.
 

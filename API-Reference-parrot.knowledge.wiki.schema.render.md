@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.schema.render
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/schema/render.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/schema/render.py)
 
 Deterministic projection of schema records into wiki pages (FEAT-600 M1).
 

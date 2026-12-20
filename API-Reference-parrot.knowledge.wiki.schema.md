@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.schema
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/schema/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/schema/__init__.py)
 
 Schema plane — SQL data-model knowledge as a wikitoolkit overlay plane (FEAT-600).
 

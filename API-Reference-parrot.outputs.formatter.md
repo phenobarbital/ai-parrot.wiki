@@ -1,6 +1,6 @@
 # parrot.outputs.formatter
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/outputs/formatter.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/outputs/formatter.py)
 
 ## Alias `AbstractClient`
 

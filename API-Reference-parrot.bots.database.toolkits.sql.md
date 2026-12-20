@@ -1,6 +1,6 @@
 # parrot.bots.database.toolkits.sql
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/database/toolkits/sql.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/bots/database/toolkits/sql.py)
 
 SQLToolkit — common SQL operations with overridable dialect hooks.
 

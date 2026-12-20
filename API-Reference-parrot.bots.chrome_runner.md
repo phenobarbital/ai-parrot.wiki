@@ -1,6 +1,6 @@
 # parrot.bots.chrome_runner
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/chrome_runner.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/bots/chrome_runner.py)
 
 CLI runner for WebAgent QA tests.
 

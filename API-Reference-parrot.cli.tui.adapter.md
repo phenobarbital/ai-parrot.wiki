@@ -1,6 +1,6 @@
 # parrot.cli.tui.adapter
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/cli/tui/adapter.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/cli/tui/adapter.py)
 
 TUI adapters: renderer, command context and log handler (spec §3 Module 12).
 

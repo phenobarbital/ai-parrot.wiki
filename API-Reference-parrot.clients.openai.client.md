@@ -1,6 +1,6 @@
 # parrot.clients.openai.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-openai/src/parrot/clients/openai/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-client-openai/src/parrot/clients/openai/client.py)
 
 ## Alias `AIMessage`
 
@@ -78,7 +78,7 @@ Ask OpenAI a question with optional conversation memory.
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `prompt` | `str` |  | The prompt to send to the model. |
-| `model` | `Union[str, OpenAIModel, None]` | `None` | The model to use. Defaults to GPT5_MINI. |
+| `model` | `Union[str, OpenAIModel, None]` | `None` | The model to use. Defaults to GPT5_4_MINI. |
 | `max_tokens` | `Optional[int]` | `None` | Maximum tokens for the response. Defaults to None. |
 | `temperature` | `Optional[float]` | `None` | Sampling temperature. Defaults to None. |
 | `files` | `Optional[List[Union[str, Path]]]` | `None` | Files to upload. Defaults to None. |
@@ -131,14 +131,14 @@ Returns: `AsyncIterator[Union[str, AIMessage]]`
 
 Ask OpenAI a question about an image, optionally with conversation history.
 
-`ask_to_image(prompt: str, image: Union[Path, bytes, Image.Image], reference_images: Optional[List[Union[Path, bytes, Image.Image]]] = None, model: str = OpenAIModel.GPT5_MINI.value, max_tokens: int = None, temperature: float = None, structured_output: Optional[type] = None, history: Optional[Sequence[HistoryMessage]] = None, no_memory: bool = False, low_quality: bool = False) -> AIMessage`
+`ask_to_image(prompt: str, image: Union[Path, bytes, Image.Image], reference_images: Optional[List[Union[Path, bytes, Image.Image]]] = None, model: str = OpenAIModel.GPT5_4_MINI.value, max_tokens: int = None, temperature: float = None, structured_output: Optional[type] = None, history: Optional[Sequence[HistoryMessage]] = None, no_memory: bool = False, low_quality: bool = False) -> AIMessage`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `prompt` | `str` |  |  |
 | `image` | `Union[Path, bytes, Image.Image]` |  |  |
 | `reference_images` | `Optional[List[Union[Path, bytes, Image.Image]]]` | `None` |  |
-| `model` | `str` | `OpenAIModel.GPT5_MINI.value` |  |
+| `model` | `str` | `OpenAIModel.GPT5_4_MINI.value` |  |
 | `max_tokens` | `int` | `None` |  |
 | `temperature` | `float` | `None` |  |
 | `structured_output` | `Optional[type]` | `None` |  |
@@ -152,14 +152,14 @@ Returns: `AIMessage`
 
 Generate a concise summary of *text* (single paragraph, stateless).
 
-`summarize_text(text: str, max_length: int = 500, min_length: int = 100, model: Union[OpenAIModel, str] = OpenAIModel.GPT5_MINI, temperature: Optional[float] = None, user_id: Optional[str] = None, session_id: Optional[str] = None) -> AIMessage`
+`summarize_text(text: str, max_length: int = 500, min_length: int = 100, model: Union[OpenAIModel, str] = OpenAIModel.GPT5_4_MINI, temperature: Optional[float] = None, user_id: Optional[str] = None, session_id: Optional[str] = None) -> AIMessage`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `text` | `str` |  |  |
 | `max_length` | `int` | `500` |  |
 | `min_length` | `int` | `100` |  |
-| `model` | `Union[OpenAIModel, str]` | `OpenAIModel.GPT5_MINI` |  |
+| `model` | `Union[OpenAIModel, str]` | `OpenAIModel.GPT5_4_MINI` |  |
 | `temperature` | `Optional[float]` | `None` |  |
 | `user_id` | `Optional[str]` | `None` |  |
 | `session_id` | `Optional[str]` | `None` |  |
@@ -170,14 +170,14 @@ Returns: `AIMessage`
 
 Translate *text* from *source_lang* (auto‑detected if None) into *target_lang*.
 
-`translate_text(text: str, target_lang: str, source_lang: Optional[str] = None, model: Union[OpenAIModel, str] = OpenAIModel.GPT5_MINI, temperature: float = 0.2, user_id: Optional[str] = None, session_id: Optional[str] = None) -> AIMessage`
+`translate_text(text: str, target_lang: str, source_lang: Optional[str] = None, model: Union[OpenAIModel, str] = OpenAIModel.GPT5_4_MINI, temperature: float = 0.2, user_id: Optional[str] = None, session_id: Optional[str] = None) -> AIMessage`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `text` | `str` |  |  |
 | `target_lang` | `str` |  |  |
 | `source_lang` | `Optional[str]` | `None` |  |
-| `model` | `Union[OpenAIModel, str]` | `OpenAIModel.GPT5_MINI` |  |
+| `model` | `Union[OpenAIModel, str]` | `OpenAIModel.GPT5_4_MINI` |  |
 | `temperature` | `float` | `0.2` |  |
 | `user_id` | `Optional[str]` | `None` |  |
 | `session_id` | `Optional[str]` | `None` |  |
@@ -188,13 +188,13 @@ Returns: `AIMessage`
 
 Extract *num_points* bullet‑point key ideas from *text* (stateless).
 
-`extract_key_points(text: str, num_points: int = 5, model: Union[OpenAIModel, str] = OpenAIModel.GPT5_MINI, temperature: float = 0.3, user_id: Optional[str] = None, session_id: Optional[str] = None) -> AIMessage`
+`extract_key_points(text: str, num_points: int = 5, model: Union[OpenAIModel, str] = OpenAIModel.GPT5_4_MINI, temperature: float = 0.3, user_id: Optional[str] = None, session_id: Optional[str] = None) -> AIMessage`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `text` | `str` |  |  |
 | `num_points` | `int` | `5` |  |
-| `model` | `Union[OpenAIModel, str]` | `OpenAIModel.GPT5_MINI` |  |
+| `model` | `Union[OpenAIModel, str]` | `OpenAIModel.GPT5_4_MINI` |  |
 | `temperature` | `float` | `0.3` |  |
 | `user_id` | `Optional[str]` | `None` |  |
 | `session_id` | `Optional[str]` | `None` |  |
@@ -205,12 +205,12 @@ Returns: `AIMessage`
 
 Perform sentiment analysis on *text* and return a structured explanation.
 
-`analyze_sentiment(text: str, model: Union[OpenAIModel, str] = OpenAIModel.GPT5_MINI, temperature: float = 0.1, user_id: Optional[str] = None, session_id: Optional[str] = None) -> AIMessage`
+`analyze_sentiment(text: str, model: Union[OpenAIModel, str] = OpenAIModel.GPT5_4_MINI, temperature: float = 0.1, user_id: Optional[str] = None, session_id: Optional[str] = None) -> AIMessage`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `text` | `str` |  |  |
-| `model` | `Union[OpenAIModel, str]` | `OpenAIModel.GPT5_MINI` |  |
+| `model` | `Union[OpenAIModel, str]` | `OpenAIModel.GPT5_4_MINI` |  |
 | `temperature` | `float` | `0.1` |  |
 | `user_id` | `Optional[str]` | `None` |  |
 | `session_id` | `Optional[str]` | `None` |  |
@@ -221,14 +221,14 @@ Returns: `AIMessage`
 
 Analyze a product review and extract structured information.
 
-`analyze_product_review(review_text: str, product_id: str, product_name: str, model: Union[OpenAIModel, str] = OpenAIModel.GPT5_MINI, temperature: float = 0.1, user_id: Optional[str] = None, session_id: Optional[str] = None) -> AIMessage`
+`analyze_product_review(review_text: str, product_id: str, product_name: str, model: Union[OpenAIModel, str] = OpenAIModel.GPT5_4_MINI, temperature: float = 0.1, user_id: Optional[str] = None, session_id: Optional[str] = None) -> AIMessage`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `review_text` | `str` |  | The product review text to analyze. |
 | `product_id` | `str` |  | Unique identifier for the product. |
 | `product_name` | `str` |  | Name of the product being reviewed. |
-| `model` | `Union[OpenAIModel, str]` | `OpenAIModel.GPT5_MINI` | The model to use. |
+| `model` | `Union[OpenAIModel, str]` | `OpenAIModel.GPT5_4_MINI` | The model to use. |
 | `temperature` | `float` | `0.1` | Sampling temperature for response generation. |
 | `user_id` | `Optional[str]` | `None` | Optional user identifier for tracking. |
 | `session_id` | `Optional[str]` | `None` | Optional session identifier for tracking. |

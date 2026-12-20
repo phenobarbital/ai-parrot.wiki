@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.linked.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/outputs/a2ui/linked/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/outputs/a2ui/linked/models.py)
 
 Wire models of ``parrot_data_sources`` and the transform DSL v1 (FEAT-598).
 

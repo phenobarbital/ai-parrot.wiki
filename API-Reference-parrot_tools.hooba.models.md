@@ -1,6 +1,6 @@
 # parrot_tools.hooba.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/hooba/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/hooba/models.py)
 
 Pydantic models shared by the Hooba toolkit modules (FEAT-602 spec §2).
 
@@ -163,6 +163,13 @@ A created entity came back in a state other than ``draft``.
 
 A sales invoice to create in ``draft`` state.
 
+Hooba rejects a sales-invoice header without ``currencyId`` and ``languageId`` (HTTP 422), so both are
+always sent: ``currency_id`` defaults to EUR and ``language_id`` to the toolkit's ``HoobaSettings.language``.
+
+``period_start``/``period_end`` are the service period, both INCLUSIVE. Hooba's PDF treats the stored
+``periodEnd`` as exclusive (it prints ``periodEnd - 1 day``), so the toolkit stores ``period_end + 1 day``
+for the invoice to show the period exactly as given here.
+
 Fields:
 
 | Field | Type | Default | Description |
@@ -170,7 +177,14 @@ Fields:
 | `contact_id` | `Optional[int]` | `None` |  |
 | `contact_query` | `Optional[str]` | `None` |  |
 | `invoice_serie_code` | `Optional[str]` | `None` |  |
+| `date` | `Optional[dt.date]` | `None` |  |
 | `operation_date` | `Optional[dt.date]` | `None` |  |
+| `period_start` | `Optional[dt.date]` | `None` |  |
+| `period_end` | `Optional[dt.date]` | `None` |  |
+| `currency_id` | `str` | `'EUR'` |  |
+| `language_id` | `Optional[str]` | `None` |  |
+| `payment_method_id` | `Optional[int]` | `None` |  |
+| `payment_term_id` | `Optional[int]` | `None` |  |
 | `reference` | `Optional[str]` | `None` |  |
 | `notes` | `Optional[str]` | `None` |  |
 | `simplified` | `bool` | `False` |  |
@@ -179,7 +193,7 @@ Fields:
 
 ### Method `InvoiceDraft.validate_contact_selector`
 
-Require exactly one contact selector.
+Require exactly one contact selector and a complete, ordered service period.
 
 `validate_contact_selector() -> 'InvoiceDraft'`
 
@@ -188,6 +202,10 @@ Returns: `'InvoiceDraft'`
 ## Class `InvoiceLineDraft`
 
 One product line of a sales-invoice draft.
+
+``product_id`` links the line to a Hooba catalogue product. Hooba then takes the line name from the
+product and rejects a non-null ``name`` (HTTP 422), so the toolkit sends ``name: null``; ``name`` is still
+required here because it is how an existing line is recognised when a draft is re-synced.
 
 Fields:
 
@@ -199,6 +217,7 @@ Fields:
 | `discount` | `Decimal` | `Decimal('0')` |  |
 | `tax_code` | `str` | `'IVA21'` |  |
 | `income_tax_code` | `Optional[str]` | `None` |  |
+| `product_id` | `Optional[int]` | `None` |  |
 | `notes` | `Optional[str]` | `None` |  |
 
 ## Class `PurchaseInvoiceDraft`

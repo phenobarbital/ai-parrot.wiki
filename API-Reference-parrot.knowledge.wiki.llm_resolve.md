@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.llm_resolve
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/llm_resolve.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/llm_resolve.py)
 
 Lazy optional wiki model resolution without CLI/store import dependencies.
 

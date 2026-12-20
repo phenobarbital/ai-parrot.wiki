@@ -1,6 +1,6 @@
 # parrot.handlers.scope
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/handlers/scope.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/handlers/scope.py)
 
 Neutral request scope seam shared by UI surfaces and Agent Studio (FEAT-605 M1).
 

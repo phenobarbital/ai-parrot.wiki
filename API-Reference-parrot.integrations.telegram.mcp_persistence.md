@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.mcp_persistence
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/mcp_persistence.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/mcp_persistence.py)
 
 Telegram MCP Persistence Service — DocumentDB CRUD for /add_mcp configs.
 

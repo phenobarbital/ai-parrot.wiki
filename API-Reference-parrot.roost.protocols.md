@@ -1,6 +1,6 @@
 # parrot.roost.protocols
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/roost/protocols.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/roost/protocols.py)
 
 Roost interaction protocols — pure per-conversation state machines (FEAT-747 M2).
 

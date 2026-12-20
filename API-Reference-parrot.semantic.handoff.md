@@ -1,6 +1,6 @@
 # parrot.semantic.handoff
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-semantic/src/parrot/semantic/handoff.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-semantic/src/parrot/semantic/handoff.py)
 
 Guarded host dataset-sink contract and per-read semantic authorization.
 

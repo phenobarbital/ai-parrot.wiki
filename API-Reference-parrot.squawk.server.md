@@ -1,6 +1,6 @@
 # parrot.squawk.server
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-squawk/src/parrot/squawk/server/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-squawk/src/parrot/squawk/server/__init__.py)
 
 Serving-side Squawk components.
 

@@ -1,6 +1,6 @@
 # parrot.human.channels.teams
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/human/channels/teams.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/human/channels/teams.py)
 
 Teams HITL Human Channel for AI-Parrot.
 
@@ -45,6 +45,10 @@ Re-exported from [`parrot.integrations.msteams.graph.GraphClient`](API-Reference
 ## Alias `HitlAuditUnavailable`
 
 Re-exported from [`parrot.human.journal.HitlAuditUnavailable`](API-Reference-parrot.human.journal).
+
+## Alias `HitlCommentRequired`
+
+Re-exported from [`parrot.human.models.HitlCommentRequired`](API-Reference-parrot.human.models).
 
 ## Alias `HumanChannel`
 
@@ -280,7 +284,7 @@ recipient differs from ``recipient``, its activity id is empty, or no conversati
 is cached for ``recipient`` (never bootstraps a conversation). Deletes the per-delivery
 record after a terminal state. Transport errors are logged and give False.
 
-`update_interaction(interaction_id: str, recipient: str, *, delivery_id: Optional[str], state: PromptState, respondent: Optional[str] = None, decided_at: Optional[datetime] = None) -> bool`
+`update_interaction(interaction_id: str, recipient: str, *, delivery_id: Optional[str], state: PromptState, respondent: Optional[str] = None, decided_at: Optional[datetime] = None, comment: Optional[str] = None) -> bool`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -290,6 +294,7 @@ record after a terminal state. Transport errors are logged and give False.
 | `state` | `PromptState` |  | What the prompt must now show. |
 | `respondent` | `Optional[str]` | `None` | Display name (or id) of who decided, for terminal states. |
 | `decided_at` | `Optional[datetime]` | `None` | When the state was reached (UTC). |
+| `comment` | `Optional[str]` | `None` | The decider's reason, shown on decision-state cards (FEAT-996 AC19). |
 
 Returns: `bool` — ``True`` when the sent card was found and replaced.
 

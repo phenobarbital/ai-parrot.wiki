@@ -1,6 +1,6 @@
 # parrot.knowledge.retrieval.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/retrieval/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/retrieval/models.py)
 
 Node identity primitives for the GraphIndex Retrieval Layer.
 

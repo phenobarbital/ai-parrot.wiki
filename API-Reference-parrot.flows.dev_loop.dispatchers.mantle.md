@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.dispatchers.mantle
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/mantle.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/mantle.py)
 
 MantleAdversarialReviewDispatcher — read-only counter-reviewer on Bedrock Mantle.
 

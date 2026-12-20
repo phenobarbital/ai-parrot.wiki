@@ -1,6 +1,6 @@
 # parrot.tools.repo.schemas
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/repo/schemas.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/repo/schemas.py)
 
 Pydantic argument schemas for ``ReadOnlyRepoToolkit`` tools (FEAT-484).
 

@@ -1,6 +1,6 @@
 # parrot.self_.cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/self_/cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/self_/cli.py)
 
 `parrot self` — manage the parrot-managed runtime (~/.parrot) (FEAT-633, spec §3 M3).
 
@@ -22,7 +22,8 @@ Install COMPONENT's packages (+ post-install step) into the managed venv.
 
 Diagnose the managed runtime, host configs, toolkit requirements and SDD readiness.
 
-Exit 1 only when a non-informational check in the selected scope fails.
+Exit 1 only when a non-informational check in the selected scope fails. In a repo-only install (no
+managed runtime under ~/.parrot, ai-parrot in the project venv) the runtime checks target that venv.
 
 `doctor(sdd_scope: bool, runtime_only: bool) -> None`
 

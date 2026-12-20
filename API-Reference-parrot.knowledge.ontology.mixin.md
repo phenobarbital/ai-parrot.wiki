@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.mixin
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/ontology/mixin.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/mixin.py)
 
 OntologyRAGMixin — agent mixin for ontological graph RAG.
 
@@ -93,6 +93,14 @@ Re-exported from [`parrot.knowledge.ontology.entity_resolver.EntityNotFoundError
 
 Re-exported from [`parrot.knowledge.ontology.entity_resolver.EntityResolver`](API-Reference-parrot.knowledge.ontology.entity_resolver).
 
+## Alias `FederatedGraphStore`
+
+Re-exported from [`parrot.knowledge.ontology.federated_store.FederatedGraphStore`](API-Reference-parrot.knowledge.ontology.federated_store).
+
+## Alias `HydrationResult`
+
+Re-exported from [`parrot.knowledge.ontology.pages.HydrationResult`](API-Reference-parrot.knowledge.ontology.pages).
+
 ## Alias `OntologyCache`
 
 Re-exported from [`parrot.knowledge.ontology.cache.OntologyCache`](API-Reference-parrot.knowledge.ontology.cache).
@@ -164,6 +172,14 @@ Returns: `ContextEnvelope` — ContextEnvelope describing the pipeline outcome. 
 ## Alias `OntologyTraversalStore`
 
 Re-exported from [`parrot.knowledge.ontology.contracts.OntologyTraversalStore`](API-Reference-parrot.knowledge.ontology.contracts).
+
+## Alias `PlanePageResolver`
+
+Re-exported from [`parrot.knowledge.ontology.pages.PlanePageResolver`](API-Reference-parrot.knowledge.ontology.pages).
+
+## Alias `PlaneUnavailableError`
+
+Re-exported from [`parrot.knowledge.ontology.federated_store.PlaneUnavailableError`](API-Reference-parrot.knowledge.ontology.federated_store).
 
 ## Alias `RenderError`
 

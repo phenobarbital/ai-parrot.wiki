@@ -1,6 +1,6 @@
 # parrot_tools.odoo
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/odoo/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/odoo/__init__.py)
 
 Odoo Toolkit for AI-Parrot.
 
@@ -20,6 +20,10 @@ Re-exported from [`parrot_tools.odoo.toolkit.OdooConnectionError`](API-Reference
 ## Alias `OdooError`
 
 Re-exported from [`parrot_tools.odoo.toolkit.OdooError`](API-Reference-parrot_tools.odoo.toolkit).
+
+## Alias `OdooFieldServiceToolkit`
+
+Re-exported from [`parrot_tools.odoo.fieldservice.OdooFieldServiceToolkit`](API-Reference-parrot_tools.odoo.fieldservice).
 
 ## Alias `OdooHelpdeskToolkit`
 

@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.sources.memory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/memory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/memory.py)
 
 InMemorySource — wraps an already-loaded pd.DataFrame as a DataSource.
 

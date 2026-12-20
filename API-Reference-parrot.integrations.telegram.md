@@ -1,6 +1,6 @@
 # parrot.integrations.telegram
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/__init__.py)
 
 Telegram Integration for AI-Parrot Agents.
 

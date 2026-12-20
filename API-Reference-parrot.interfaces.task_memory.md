@@ -1,6 +1,6 @@
 # parrot.interfaces.task_memory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/interfaces/task_memory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/interfaces/task_memory.py)
 
 Task-memory store contract (FEAT-538).
 

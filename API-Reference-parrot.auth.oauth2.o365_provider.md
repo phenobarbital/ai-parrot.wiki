@@ -1,6 +1,6 @@
 # parrot.auth.oauth2.o365_provider
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/auth/oauth2/o365_provider.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/auth/oauth2/o365_provider.py)
 
 Office365 OAuth2 provider for the AI-Parrot integrations registry.
 

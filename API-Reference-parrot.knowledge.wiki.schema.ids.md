@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.schema.ids
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/schema/ids.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/schema/ids.py)
 
 Kind-first id grammar for the schema plane (FEAT-600 M1).
 

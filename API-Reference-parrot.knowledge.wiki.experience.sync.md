@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.experience.sync
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/wiki/experience/sync.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/experience/sync.py)
 
 Synchronize and export the experience-memory event plane.
 

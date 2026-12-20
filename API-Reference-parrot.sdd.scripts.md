@@ -1,6 +1,6 @@
 # parrot.sdd.scripts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/sdd/scripts/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/sdd/scripts/__init__.py)
 
 SDD helper scripts, invocable as ``python -m parrot.sdd.scripts.<name>`` (FEAT-633).
 
@@ -16,12 +16,15 @@ Intentionally import-free.
 - [`parrot.sdd.scripts.check_e2e_closeout`](API-Reference-parrot.sdd.scripts.check_e2e_closeout)
 - [`parrot.sdd.scripts.check_id_collisions`](API-Reference-parrot.sdd.scripts.check_id_collisions)
 - [`parrot.sdd.scripts.check_spec_consequences`](API-Reference-parrot.sdd.scripts.check_spec_consequences)
+- [`parrot.sdd.scripts.check_spec_ladder`](API-Reference-parrot.sdd.scripts.check_spec_ladder)
 - [`parrot.sdd.scripts.check_task_graph`](API-Reference-parrot.sdd.scripts.check_task_graph)
 - [`parrot.sdd.scripts.check_task_state`](API-Reference-parrot.sdd.scripts.check_task_state)
 - [`parrot.sdd.scripts.close_resolved_issues`](API-Reference-parrot.sdd.scripts.close_resolved_issues)
 - [`parrot.sdd.scripts.close_task`](API-Reference-parrot.sdd.scripts.close_task)
 - [`parrot.sdd.scripts.closeout_builtins`](API-Reference-parrot.sdd.scripts.closeout_builtins)
 - [`parrot.sdd.scripts.closeout_hooks_config`](API-Reference-parrot.sdd.scripts.closeout_hooks_config)
+- [`parrot.sdd.scripts.coder_fallback_gate`](API-Reference-parrot.sdd.scripts.coder_fallback_gate)
+- [`parrot.sdd.scripts.coder_preflight`](API-Reference-parrot.sdd.scripts.coder_preflight)
 - [`parrot.sdd.scripts.codex_review`](API-Reference-parrot.sdd.scripts.codex_review)
 - [`parrot.sdd.scripts.dangerous_actions`](API-Reference-parrot.sdd.scripts.dangerous_actions)
 - [`parrot.sdd.scripts.doc_taxonomy`](API-Reference-parrot.sdd.scripts.doc_taxonomy)
@@ -30,8 +33,10 @@ Intentionally import-free.
 - [`parrot.sdd.scripts.experience_hook`](API-Reference-parrot.sdd.scripts.experience_hook)
 - [`parrot.sdd.scripts.finalize_task`](API-Reference-parrot.sdd.scripts.finalize_task)
 - [`parrot.sdd.scripts.heal_orphans`](API-Reference-parrot.sdd.scripts.heal_orphans)
+- [`parrot.sdd.scripts.hook_context`](API-Reference-parrot.sdd.scripts.hook_context)
 - [`parrot.sdd.scripts.id_ledger`](API-Reference-parrot.sdd.scripts.id_ledger)
 - [`parrot.sdd.scripts.install_hooks`](API-Reference-parrot.sdd.scripts.install_hooks)
+- [`parrot.sdd.scripts.lint_scope`](API-Reference-parrot.sdd.scripts.lint_scope)
 - [`parrot.sdd.scripts.migrate_index`](API-Reference-parrot.sdd.scripts.migrate_index)
 - [`parrot.sdd.scripts.native_claude_sandbox`](API-Reference-parrot.sdd.scripts.native_claude_sandbox)
 - [`parrot.sdd.scripts.procedure`](API-Reference-parrot.sdd.scripts.procedure)
@@ -47,6 +52,8 @@ Intentionally import-free.
 - [`parrot.sdd.scripts.select_tests`](API-Reference-parrot.sdd.scripts.select_tests)
 - [`parrot.sdd.scripts.shell_prefix`](API-Reference-parrot.sdd.scripts.shell_prefix)
 - [`parrot.sdd.scripts.spec_tools`](API-Reference-parrot.sdd.scripts.spec_tools)
+- [`parrot.sdd.scripts.task_complexity`](API-Reference-parrot.sdd.scripts.task_complexity)
+- [`parrot.sdd.scripts.task_started`](API-Reference-parrot.sdd.scripts.task_started)
 - [`parrot.sdd.scripts.techwiki_api`](API-Reference-parrot.sdd.scripts.techwiki_api)
 - [`parrot.sdd.scripts.techwiki_bundle`](API-Reference-parrot.sdd.scripts.techwiki_bundle)
 - [`parrot.sdd.scripts.techwiki_check`](API-Reference-parrot.sdd.scripts.techwiki_check)
@@ -56,5 +63,6 @@ Intentionally import-free.
 - [`parrot.sdd.scripts.worktree_environment`](API-Reference-parrot.sdd.scripts.worktree_environment)
 - [`parrot.sdd.scripts.worktree_push_protection`](API-Reference-parrot.sdd.scripts.worktree_push_protection)
 - [`parrot.sdd.scripts.worktree_root`](API-Reference-parrot.sdd.scripts.worktree_root)
+- [`parrot.sdd.scripts.worktree_signing`](API-Reference-parrot.sdd.scripts.worktree_signing)
 - [`parrot.sdd.scripts.worktree_status`](API-Reference-parrot.sdd.scripts.worktree_status)
 - [`parrot.sdd.scripts.worktree_sync`](API-Reference-parrot.sdd.scripts.worktree_sync)

@@ -1,6 +1,6 @@
 # parrot_pipelines.abstract
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-pipelines/src/parrot_pipelines/abstract.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/abstract.py)
 
 ## Class `AbstractPipeline`
 

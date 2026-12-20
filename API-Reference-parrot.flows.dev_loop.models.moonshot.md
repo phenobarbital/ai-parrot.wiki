@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.models.moonshot
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/models/moonshot.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/models/moonshot.py)
 
 Moonshot (Kimi) dispatch profile for the dev-loop flow.
 

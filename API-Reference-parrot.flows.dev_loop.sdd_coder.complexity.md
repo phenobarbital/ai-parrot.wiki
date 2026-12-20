@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.complexity
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/complexity.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/complexity.py)
 
 Deterministic complexity evaluation for SDD tasks (spec §2-§4).
 
@@ -52,8 +52,12 @@ Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.MetricEvide
 
 Evaluate task complexity based on collected evidence and policy.
 
-Uses only the six metric keys fixed by TASK-3286. Inclusive bands are 11/21, 10/30, 4/8, 2/3, 5/8, 2/5;
-hard triggers 21 cyclomatic, 30 blast, 5 descendants. Sum ≥5 is complex.
+Scores the metrics named in `policy.bands` -- the policy is the single list
+of scored metrics. A collected metric without a band (e.g. downstream_tasks
+under the default v2 policy) is evidence only: it never adds points, never
+triggers a hard limit, and never yields `unknown`. Inclusive bands are
+11/21, 10/30, 4/8, 2/3, 5/8; hard triggers 21 cyclomatic, 30 blast.
+Sum ≥5 is complex.
 
 `evaluate_complexity(evidence: ComplexityEvidence, policy: ComplexityPolicy) -> ComplexityAssessment`
 

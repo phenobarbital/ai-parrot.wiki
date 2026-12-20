@@ -1,6 +1,6 @@
 # parrot.bots.flows.agents.orchestrator
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/flows/agents/orchestrator.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/bots/flows/agents/orchestrator.py)
 
 Orchestrator agent for coordinating multiple specialized agents.
 
@@ -192,3 +192,7 @@ Re-exported from [`parrot.models.conference.PeerVote`](API-Reference-parrot.mode
 ## Alias `agent_registry`
 
 Re-exported from [`parrot.registry.agent_registry`](API-Reference-parrot.registry).
+
+## Alias `merge_source_documents`
+
+Re-exported from [`parrot.tools.sources.merge_source_documents`](API-Reference-parrot.tools.sources).

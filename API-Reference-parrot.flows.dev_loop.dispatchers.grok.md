@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.dispatchers.grok
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/grok.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/grok.py)
 
 GrokCodeDispatcher — local coding-agent loop for xAI Grok Build models.
 

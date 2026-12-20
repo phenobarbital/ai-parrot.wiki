@@ -1,6 +1,6 @@
 # parrot.semantic.accounting.errors
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-semantic/src/parrot/semantic/accounting/errors.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-semantic/src/parrot/semantic/accounting/errors.py)
 
 Accounting-layer error taxonomy (FEAT-713 M2). Standard library and pydantic only.
 

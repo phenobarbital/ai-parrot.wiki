@@ -1,6 +1,6 @@
 # parrot.memory.parts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/memory/parts.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/memory/parts.py)
 
 Structured message parts and the one canonical text formatter (FEAT-886 M16).
 

@@ -1,6 +1,6 @@
 # parrot.voice.handler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-integrations/src/parrot/voice/handler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/voice/handler.py)
 
 VoiceChatHandler - WebSocket Handler with Authentication
 

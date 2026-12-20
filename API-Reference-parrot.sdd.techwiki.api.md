@@ -1,6 +1,6 @@
 # parrot.sdd.techwiki.api
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/sdd/techwiki/api.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/sdd/techwiki/api.py)
 
 API reference generator — static analysis via griffe, one Markdown page per module.
 

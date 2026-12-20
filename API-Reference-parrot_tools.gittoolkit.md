@@ -1,6 +1,6 @@
 # parrot_tools.gittoolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/gittoolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/gittoolkit.py)
 
 Git/GitHub toolkit inspired by :mod:`parrot.tools.jiratoolkit`.
 
@@ -302,6 +302,8 @@ Clone ``repository`` to ``dest_dir``.
 Uses the configured PAT / GitHub-App token (or the ``gh`` CLI when
 present) for private repos. Idempotent: if ``dest_dir`` already holds a
 git clone, delegates to :meth:`pull_repo` instead of re-cloning.
+``gh`` receives the token through its subprocess environment with
+interactive prompts disabled; no prior ``gh auth login`` is needed.
 
 `clone_repo(repository: str, dest_dir: str, branch: Optional[str] = None, *, private: bool = False, depth: Optional[int] = None, timeout: Optional[float] = None, prefer_gh: bool = True) -> Dict[str, Any]`
 

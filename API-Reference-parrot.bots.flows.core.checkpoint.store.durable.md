@@ -1,6 +1,6 @@
 # parrot.bots.flows.core.checkpoint.store.durable
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/bots/flows/core/checkpoint/store/durable.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/bots/flows/core/checkpoint/store/durable.py)
 
 DurableCheckpointStore — sqlite | postgres | mongodb (FEAT-399, TASK-2050).
 

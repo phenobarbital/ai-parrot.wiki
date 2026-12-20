@@ -1,6 +1,6 @@
 # parrot.a2a.server
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/a2a/server.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/a2a/server.py)
 
 A2A Server - Wraps an AI-Parrot Agent as an A2A-compliant HTTP service.
 

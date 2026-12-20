@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.sources.resolver
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/resolver.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/resolver.py)
 
 Physical-Resource Resolver for FEAT-228 Data-Plane Authorization.
 

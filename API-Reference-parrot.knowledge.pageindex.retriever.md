@@ -1,8 +1,12 @@
 # parrot.knowledge.pageindex.retriever
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/pageindex/retriever.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/pageindex/retriever.py)
 
 PageIndex tree-search retriever for RAG.
+
+## Alias `LLMWalkSettings`
+
+Re-exported from [`parrot.knowledge.pageindex.llm_walk.LLMWalkSettings`](API-Reference-parrot.knowledge.pageindex.llm_walk).
 
 ## Alias `PageIndexLLMAdapter`
 
@@ -22,16 +26,18 @@ relevant information.
 | `adapter` | `PageIndexLLMAdapter` |  |  |
 | `expert_knowledge` | `Optional[str]` | `None` |  |
 | `model` | `Optional[str]` | `None` |  |
+| `walk_settings` | `Optional[LLMWalkSettings]` | `None` |  |
 
 ### Method `PageIndexRetriever.search`
 
-Execute LLM tree search to find relevant nodes.
+Run the bounded walk with this retriever's adapter, knowledge and settings.
 
-`search(query: str) -> TreeSearchResult`
+`search(query: str, seeds: Optional[Sequence[str]] = None) -> TreeSearchResult`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `query` | `str` |  |  |
+| `seeds` | `Optional[Sequence[str]]` | `None` |  |
 
 Returns: `TreeSearchResult`
 
@@ -98,3 +104,7 @@ Re-exported from [`parrot.knowledge.pageindex.utils.find_node_by_id`](API-Refere
 ## Alias `get_nodes`
 
 Re-exported from [`parrot.knowledge.pageindex.utils.get_nodes`](API-Reference-parrot.knowledge.pageindex.utils).
+
+## Alias `llm_tree_walk`
+
+Re-exported from [`parrot.knowledge.pageindex.llm_walk.llm_tree_walk`](API-Reference-parrot.knowledge.pageindex.llm_walk).

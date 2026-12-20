@@ -1,6 +1,6 @@
 # parrot_tools.zammad
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-tools/src/parrot_tools/zammad.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/zammad.py)
 
 ZammadToolkit — exposes Zammad helpdesk operations as agent tools.
 

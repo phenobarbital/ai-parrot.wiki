@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.runners.parrot_e2e
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/runners/parrot_e2e.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/runners/parrot_e2e.py)
 
 parrot-e2e runner adapter: reads e2e-verdict.json, never imports parrot.e2e (FEAT-709 M4). Stdlib only.
 

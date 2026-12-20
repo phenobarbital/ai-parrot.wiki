@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.tool
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/dataset_manager/tool.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/dataset_manager/tool.py)
 
 DatasetManager: A Toolkit and Data Catalog for PandasAgent.
 
@@ -23,6 +23,10 @@ Re-exported from [`parrot.tools.toolkit.AbstractToolkit`](API-Reference-parrot.t
 
 Re-exported from [`parrot.datacatalog.caller.CallerScope`](API-Reference-parrot.datacatalog.caller).
 
+## Alias `CatalogSnapshotCache`
+
+Re-exported from [`parrot.tools.dataset_manager.catalog_snapshots.CatalogSnapshotCache`](API-Reference-parrot.tools.dataset_manager.catalog_snapshots).
+
 ## Alias `DataCatalog`
 
 Re-exported from [`parrot.datacatalog.catalog.DataCatalog`](API-Reference-parrot.datacatalog.catalog).
@@ -34,6 +38,10 @@ Re-exported from [`parrot.auth.dataplane_guard.DataPlanePolicyGuard`](API-Refere
 ## Alias `DataSource`
 
 Re-exported from [`parrot.tools.dataset_manager.sources.base.DataSource`](API-Reference-parrot.tools.dataset_manager.sources.base).
+
+## Alias `DatasetCachePolicy`
+
+Re-exported from [`parrot.tools.dataset_manager.catalog_snapshots.DatasetCachePolicy`](API-Reference-parrot.tools.dataset_manager.catalog_snapshots).
 
 ## Class `DatasetEntry`
 
@@ -98,12 +106,17 @@ so they appear as regular columns in all metadata surfaces.
 
 Returns: `pd.DataFrame` — The loaded DataFrame.
 
+Raises:
+
+- `DatasetRefreshError` — If the entry is bound to a refresh service, which owns every fetch.
+
 ### Method `DatasetEntry.evict`
 
 Release DataFrame from memory.
 
 Source reference and schema (_schema on source, _column_types) are cleared.
 The source itself is retained so the dataset can be re-materialized later.
+A refresh-bound entry is managed by its service, so this is a harmless no-op for it.
 
 `evict() -> None`
 
@@ -153,6 +166,7 @@ Fields:
 | `cache_key` | `str` | `''` | Stable Redis cache key (from source.cache_key) |
 | `usage_do` | `List[str]` |  | What this dataset should be used for (e.g. 'Revenue analysis by project') |
 | `usage_dont` | `List[str]` |  | What this dataset should NOT be used for (e.g. 'Do not use for headcount') |
+| `refresh` | `DatasetRefreshStatus \| None` | `None` | Safe background-refresh status of a managed dataset (None when refresh is not configured) |
 
 ## Class `DatasetManager`
 
@@ -192,11 +206,32 @@ Attributes:
 | Attribute | Type | Description |
 | --- | --- | --- |
 | `tool_prefix` | `str` |  |
+| `dataset_cache_policy` | `DatasetCachePolicy \| None` |  |
 | `DEFAULT_USAGE_RULES` | `str` |  |
 | `data_catalog` | `Optional['DataCatalog']` |  |
 | `expose_admin_tools` | `bool` |  |
 | `contexts` | `Dict[str, List[Any]]` |  |
 | `df_guide` | `str` |  |
+
+### Method `DatasetManager.iter_bound_entries`
+
+Iterate the manager's currently refresh-bound entries and bindings, read-only.
+
+This is the public consumer view (for example PandasAgent's refresh planning); it is a
+synchronous iterator, so the toolkit never registers it as an LLM tool. Each item is a
+fresh ``(name, entry, binding)`` tuple snapshot; mutating it never changes the catalog.
+
+`iter_bound_entries() -> Iterator[Tuple[str, DatasetEntry, Any]]`
+
+Returns: `Iterator[Tuple[str, DatasetEntry, Any]]`
+
+### Method `DatasetManager.refresh_snapshot_scope`
+
+Adopt and pin one operation; nested calls reuse it and every exit releases it.
+
+`refresh_snapshot_scope() -> AsyncIterator[None]`
+
+Returns: `AsyncIterator[None]`
 
 ### Method `DatasetManager.set_on_change`
 
@@ -477,6 +512,42 @@ Raises:
 - `ImportError` — when ai-parrot-semantic is not installed.
 - `ValueError` — when both or neither source of the toolkit is given.
 
+### Method `DatasetManager.set_semantic_toolkit`
+
+Bind host dependencies only; invalidate prior bindings on replacement.
+
+This is a Python-only host entry point. It never appears in generated tools
+(even with ``expose_admin_tools=True``) and never serializes the toolkit,
+caller, or catalog view. The optional ``ai-parrot-semantic`` package is
+imported lazily when activation needs it, not here.
+
+`set_semantic_toolkit(toolkit: Any, *, connections: dict[str, str]) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `toolkit` | `Any` |  | Host-owned ``SemanticLayerToolkit``. |
+| `connections` | `dict[str, str]` |  | Mapping of semantic model connection name to the catalog entry's ``connection_env``. Values are environment variable names, never credentials. |
+
+Raises:
+
+- `ValueError` — If ``connections`` is not a valid non-empty mapping.
+
+### Method `DatasetManager.describe_semantic_dataset`
+
+Describe a freshly authorized alias with only visible member names.
+
+Unknown names and aliases hidden by the catalog produce the same
+``dataset_unavailable`` response. Hidden order/filter references and
+inaccessible saved queries are omitted from the result.
+
+`describe_semantic_dataset(name: str) -> dict[str, Any]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `name` | `str` |  |  |
+
+Returns: `dict[str, Any]`
+
 ### Method `DatasetManager.add_query`
 
 Register a query slug for lazy loading.
@@ -727,6 +798,37 @@ Raises:
 - `ValueError` — If ``catalog_params`` is not provided.
 - `RuntimeError` — If table creation or write fails.
 
+### Method `DatasetManager.release_public_snapshots`
+
+Drop every still-unchanged seeded frame so the next turn adopts the current version or none.
+
+A frame the session replaced is preserved. Nothing is written to any cache or other session.
+
+`release_public_snapshots() -> Tuple[str, ...]`
+
+Returns: `Tuple[str, ...]` — The sorted names whose seeded frame was evicted.
+
+### Method `DatasetManager.seed_public_snapshot`
+
+Adopt only exact authorized bindings, drop obsolete seeds and preserve local replacements. Fail closed.
+
+For every lazy catalog-bound entry on this private manager, recompute the canonical
+owner fingerprint from the server-created binding (never from supplied metadata) and
+adopt the published frame only on an exact match. The stored catalog rows that verify
+the bindings are read first through the async store API; the adoption pass after that
+read awaits nothing. A previously seeded frame whose
+binding no longer matches a published version is evicted (withdrawal or expiry), a
+frame the session replaced is preserved, and a miss stays lazy. Nothing here writes
+to the owner cache or to another session.
+
+`seed_public_snapshot(cache: CatalogSnapshotCache) -> Tuple[str, ...]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `cache` | `CatalogSnapshotCache` |  | The worker-local :class:`CatalogSnapshotCache` borrowed from the owner. |
+
+Returns: `Tuple[str, ...]` — The sorted names whose current published version this manager now holds.
+
 ### Method `DatasetManager.load_catalog`
 
 Resolve the view for ``caller`` and replay its descriptors on this manager.
@@ -763,7 +865,8 @@ A no-op for datasources that did not come from the data catalog.
 Register agent-level datasource descriptors (FEAT-593). Returns registered names.
 
 Each item is a ``DatasourceSpec`` model or dict. A failing entry is logged at WARNING
-(never with secret values) and skipped.
+(never with secret values) and skipped. After a batch with successful registrations,
+notify listeners so the agent and REPL reflect the loaded datasets before returning.
 
 `replay_datasources(datasources: Sequence[Any]) -> list[str]`
 
@@ -801,6 +904,10 @@ Raises:
 
 Remove a dataset from the catalog.
 
+Removing a dataset still bound to a refresh service from its owner manager is a two-step operation:
+``await service.unbind(manager, name)`` first fences shared publication, then this method removes
+the local entry. A session manager that merely holds the shared entry removes it locally.
+
 `remove(name: str) -> str`
 
 | Parameter | Type | Default | Description |
@@ -808,6 +915,11 @@ Remove a dataset from the catalog.
 | `name` | `str` |  |  |
 
 Returns: `str`
+
+Raises:
+
+- `ValueError` — If the dataset is not registered.
+- `DatasetRefreshError` — ``refresh_config_conflict`` for the owner of a still-bound dataset.
 
 ### Method `DatasetManager.set_query_loader`
 
@@ -857,6 +969,9 @@ Returns: `Dict[str, pd.DataFrame]`
 ### Method `DatasetManager.get_active_dataframes_lazy`
 
 Get non-governed active frames, loading from queries if needed.
+
+A managed (refresh-bound) dataset contributes its process-snapshot frame when one exists and is never
+loaded through the legacy query loader.
 
 `get_active_dataframes_lazy() -> Dict[str, pd.DataFrame]`
 
@@ -1018,7 +1133,7 @@ Get comprehensive metadata about a dataset.
 | `include_metrics_guide` | `bool` | `False` | Include formatted per-column metrics guide |
 | `column` | `Optional[str]` | `None` | Get metadata for a specific column only |
 
-Returns: `Dict[str, Any]` — Comprehensive dataset metadata including schema, EDA, and samples
+Returns: `Dict[str, Any]` — Comprehensive dataset metadata including schema, EDA, and samples. A managed (refresh-configured) dataset adds ``refresh``: policy, version, latest published version, attempt times, age, freshness, activity and sanitized error of the same version as the returned frame.
 
 ### Method `DatasetManager.activate_datasets`
 
@@ -1153,6 +1268,10 @@ IMPORTANT: The response includes 'python_variable' and 'python_alias' fields.
 These are the ONLY valid variable names in python_repl_pandas.
 Always use one of these exact names — never modify or invent new names.
 
+For a managed (refresh-configured) dataset pass only ``name`` (and ``force_refresh`` to request a
+new source attempt): the query is fixed, an unforced call never re-fetches an existing version, and
+the result carries a ``refresh`` entry with version, freshness and error status.
+
 `fetch_dataset(name: str, sql: Optional[str] = None, conditions: Optional[Dict[str, Any]] = None, force_refresh: bool = False) -> Dict[str, Any]`
 
 | Parameter | Type | Default | Description |
@@ -1162,14 +1281,15 @@ Always use one of these exact names — never modify or invent new names.
 | `conditions` | `Optional[Dict[str, Any]]` | `None` | Dict of {param: value} pairs for SQLQuerySource templates. For a semantic dataset, ``conditions`` IS the semantic query: ``metrics``, ``dimensions``, ``time_dimensions``, ``filters``, ``order_by``, ``limit``, ``offset`` and ``saved_query`` (``sql`` is ignored). A semantic dataset holds the result of ONE query — call fetch_dataset again with new ``conditions`` whenever any of those fields change, instead of re-aggregating the previous result in pandas. When the response has ``semantic.truncated`` set, the policy row limit was reached: aggregate further in the semantic query. |
 | `force_refresh` | `bool` | `False` | If True, bypass caches and re-fetch from source. |
 
-Returns: `Dict[str, Any]` — Dict with status, shape, column schema, data or sample rows, and python_variable/python_alias for use in python_repl_pandas.
+Returns: `Dict[str, Any]` — Dict with status, shape, column schema, data or sample rows, and python_variable/python_alias for use in python_repl_pandas. Managed datasets add ``refresh`` and, on failure, ``error_code``.
 
 ### Method `DatasetManager.evict_dataset`
 
 Release a materialized dataset from memory.
 
 Source reference and schema are retained. The dataset can be re-fetched
-with fetch_dataset later.
+with fetch_dataset later. A managed (refresh-configured) dataset is not
+evictable: the refresh service owns its data.
 
 `evict_dataset(name: str) -> str`
 
@@ -1247,6 +1367,10 @@ Flow for sources WITH built-in caching (QuerySlugSource, MultiQuerySlugSource):
      handles its own cache invalidation. DatasetManager does NOT wrap
      these sources in a redundant Redis layer.
 
+Managed (refresh-bound) datasets are routed first, before any source branch or legacy cache: only
+omitted or recipe-equal ``sql``/conditions are accepted, an unforced call never re-fetches an
+existing version, and a missing first version runs one attempt through the refresh service.
+
 `materialize(name: str, force_refresh: bool = False, **params) -> pd.DataFrame`
 
 | Parameter | Type | Default | Description |
@@ -1260,6 +1384,7 @@ Returns: `pd.DataFrame` — The materialized DataFrame.
 Raises:
 
 - `ValueError` — If dataset not found.
+- `DatasetRefreshError` — For a managed dataset, on a recipe mismatch or refresh failure.
 
 ### Method `DatasetManager.evict`
 
@@ -1279,6 +1404,8 @@ Returns: `str` — Confirmation message.
 
 Release all materialized DataFrames from memory.
 
+Managed (refresh-bound) datasets are skipped: the refresh service owns their data.
+
 `evict_all() -> str`
 
 Returns: `str` — Confirmation message with count.
@@ -1294,6 +1421,8 @@ new question.
 
 Eagerly-loaded DataFrames (InMemorySource) and QuerySlugSources are
 NOT evicted — they are complete datasets, not query fragments.
+Managed (refresh-bound) table datasets are skipped too: their frame is a shared
+version owned by the refresh service, not a per-question query fragment.
 
 `evict_table_sources() -> int`
 
@@ -1586,6 +1715,14 @@ Re-exported from [`parrot.tools.dataset_manager.config.DatasetManagerConfig`](AP
 
 Re-exported from [`parrot.auth.dataset_guard.DatasetPolicyGuard`](API-Reference-parrot.auth.dataset_guard).
 
+## Alias `DatasetRefreshError`
+
+Re-exported from [`parrot.tools.dataset_manager.refresh.DatasetRefreshError`](API-Reference-parrot.tools.dataset_manager.refresh).
+
+## Alias `DatasetRefreshStatus`
+
+Re-exported from [`parrot.tools.dataset_manager.refresh.DatasetRefreshStatus`](API-Reference-parrot.tools.dataset_manager.refresh).
+
 ## Alias `DatasourceSpec`
 
 Re-exported from [`parrot.tools.dataset_manager.config.DatasourceSpec`](API-Reference-parrot.tools.dataset_manager.config).
@@ -1642,6 +1779,10 @@ Re-exported from [`parrot.auth.permission.PermissionContext`](API-Reference-parr
 ## Alias `REDIS_DATASET_URL`
 
 Re-exported from [`parrot.conf.REDIS_DATASET_URL`](API-Reference-parrot.conf).
+
+## Alias `SemanticRequirement`
+
+Re-exported from [`parrot.tools.dataset_manager.config.SemanticRequirement`](API-Reference-parrot.tools.dataset_manager.config).
 
 ## Alias `SpatialFilterSpec`
 

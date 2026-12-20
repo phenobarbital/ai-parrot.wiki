@@ -1,6 +1,6 @@
 # parrot.setup.providers.anthropic
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/setup/providers/anthropic.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/setup/providers/anthropic.py)
 
 Anthropic (Claude) provider wizard for parrot setup.
 

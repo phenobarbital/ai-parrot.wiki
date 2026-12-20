@@ -1,6 +1,6 @@
 # parrot.semantic.accounting.grammar
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-semantic/src/parrot/semantic/accounting/grammar.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-semantic/src/parrot/semantic/accounting/grammar.py)
 
 Closed metric-expression grammar (FEAT-713 M3). Standard library only.
 

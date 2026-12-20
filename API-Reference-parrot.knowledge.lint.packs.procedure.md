@@ -1,6 +1,6 @@
 # parrot.knowledge.lint.packs.procedure
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/lint/packs/procedure.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/lint/packs/procedure.py)
 
 Lint pack `procedure`: graph checks over sdd/procedures manifests (FEAT-891).
 

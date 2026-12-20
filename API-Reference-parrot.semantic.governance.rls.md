@@ -1,6 +1,6 @@
 # parrot.semantic.governance.rls
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-semantic/src/parrot/semantic/governance/rls.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-semantic/src/parrot/semantic/governance/rls.py)
 
 RLS push-down: filtered base scans below aggregation, typed literals, fail closed.
 

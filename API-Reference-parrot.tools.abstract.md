@@ -1,6 +1,6 @@
 # parrot.tools.abstract
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/tools/abstract.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/abstract.py)
 
 Abstract Tool base class for all function-calling tools.in ai-parrot framework.
 
@@ -36,6 +36,9 @@ Attributes:
 | --- | --- | --- |
 | `args_schema` | `Type[BaseModel]` |  |
 | `return_direct` | `bool` |  |
+| `read_only` | `bool` |  |
+| `deterministic` | `bool` |  |
+| `result_sufficient_for_answer` | `bool` |  |
 | `credential_provider` | `Optional[str]` |  |
 | `enable_redaction` | `bool` |  |
 | `auto_open` | `bool` |  |
@@ -53,6 +56,16 @@ Attributes:
 | `remote_timeout_seconds` | `int` |  |
 | `name` | `str` |  |
 | `description` | `str` |  |
+
+### Method `AbstractTool.evidence_scope`
+
+Return a trusted, stable dataset/version identity for result reuse, or ``None`` to bypass reuse.
+
+Must exclude credentials and user data. The default ``None`` disables reuse for this tool.
+
+`evidence_scope() -> Optional[str]`
+
+Returns: `Optional[str]`
 
 ### Method `AbstractTool.clone`
 

@@ -1,6 +1,6 @@
 # parrot.handlers.spatial_filter_handler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/handlers/spatial_filter_handler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/handlers/spatial_filter_handler.py)
 
 Spatial filter HTTP handler and AgenTalk pass-through envelope (FEAT-219 Module 6).
 

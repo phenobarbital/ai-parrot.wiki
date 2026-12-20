@@ -1,6 +1,6 @@
 # parrot.embeddings.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/embeddings/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/embeddings/registry.py)
 
 EmbeddingRegistry — Process-wide singleton for embedding model caching.
 
@@ -13,8 +13,7 @@ GPU memory tracking, and explicit preload/unload APIs.
 
 Process-wide singleton for embedding model caching with LRU eviction.
 
-Caches instances by ``(model_name, model_type)`` key.  Multiple
-bots/stores/KBs sharing the same model name reuse a single instance.
+Bots, stores and KBs reuse a wrapper when all five cache key fields match.
 
 Eviction is LRU (Least Recently Used) and triggers when the cache
 exceeds ``max_models``.  Eviction calls ``model.free()`` and logs a
@@ -54,6 +53,34 @@ exactly once.  Requests for *different* keys proceed in parallel.
 
 Returns: `Any` — A cached (or freshly created) ``EmbeddingModel`` instance.
 
+### Method `EmbeddingRegistry.acquire_skill_encoder`
+
+Join or own one off-loop load. Raise ValueError for invalid names and signal busy capacity.
+
+The first compatible acquisition reserves a slot and constructs the
+encoder off the event loop; concurrent acquisitions for the same
+name join the same load through a thread-safe ``Future`` and a
+shielded loop-local wait, so cancelling one waiter never aborts the
+others.  Raw entries are counted separately from the wrapper LRU
+and capped by the same ``_max_models`` limit.
+
+`acquire_skill_encoder(model_name: str, *, loader: Callable[[str], Any]) -> SkillEncoderLease`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `model_name` | `str` |  | Canonical model identifier from trusted settings. |
+| `loader` | `Callable[[str], Any]` |  | Trusted factory called once, off-loop, with the name. |
+
+Returns: `SkillEncoderLease` — A ``SkillEncoderLease`` owning one reference to the shared encoder.  ``lease.reused`` is ``False`` for the cold initiator and ``True`` for joiners.
+
+Raises:
+
+- `ValueError` — If ``model_name`` is empty or not a string.
+- `RuntimeError` — ``"skill_encoder_busy"`` when every raw slot is
+occupied or the key is being retired.
+- `Exception` — Whatever the loader raised, fanned out to every
+waiter; the failed entry is forgotten so a retry reloads.
+
 ### Method `EmbeddingRegistry.preload`
 
 Eagerly load a list of models into the registry cache.
@@ -71,10 +98,8 @@ defaults to ``"huggingface"``.
 
 Remove a model from the cache and free its resources.
 
-FEAT-150: removes ALL Matryoshka variants of the model (i.e. all
-3-tuple keys whose first two elements match ``model_name`` and
-``model_type``).  This matches operator intent — "forget this model"
-means all cached truncation-dim variants should be evicted.
+Remove all entries matching the model name and type, regardless of
+truncation dimension, backend or file name.
 
 `unload(model_name: str, model_type: str = 'huggingface') -> bool`
 
@@ -104,7 +129,7 @@ Returns: `Any` — A cached (or freshly created) ``EmbeddingModel`` instance.
 
 ### Method `EmbeddingRegistry.loaded_models`
 
-Return the list of currently cached ``(model_name, model_type)`` keys.
+Return cached wrapper keys as ``(model_name, model_type, matryoshka_dim, backend, file_name, output_dim)``.
 
 `loaded_models() -> List[CacheKey]`
 
@@ -123,6 +148,10 @@ Returns: `RegistryStats` — ``RegistryStats`` dataclass with hit/miss/eviction 
 Remove all cached models and free their GPU resources.
 
 Intended for test isolation.  Calls ``free()`` on every cached model.
+Additionally retires every raw skill-encoder entry: existing owners
+and in-flight uses keep the model alive until the final use exits,
+while new acquisitions of a retiring key are rejected with
+``RuntimeError("skill_encoder_busy")``.
 
 `clear() -> None`
 
@@ -147,6 +176,82 @@ Fields:
 | `cache_misses` | `int` | `0` |  |
 | `evictions` | `int` | `0` |  |
 | `gpu_memory_mb` | `Optional[float]` | `None` |  |
+
+## Class `SkillEncoderLease`
+
+Hold a borrowed encoder. # shortcut: local encoders only, revisit for a second compatible provider.
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `registry` | `'EmbeddingRegistry'` |  |  |
+| `key` | `str` |  |  |
+| `entry` | `_SkillEncoderEntry` |  |  |
+| `model` | `Any` |  |  |
+| `reused` | `bool` |  |  |
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `model` | `Any` |  |
+| `reused` | `bool` |  |
+
+### Method `SkillEncoderLease.use`
+
+Reserve one pin; RuntimeError("SkillEncoderLease.use() called after release()") after release().
+
+`use() -> SkillEncoderPin`
+
+Returns: `SkillEncoderPin` — A ``SkillEncoderPin`` holding the shared encoder.  The pin is claimed atomically on entry and released exactly once, so an active inference keeps the model alive even across an administrative ``clear()``.
+
+Raises:
+
+- `RuntimeError` — If the lease was already released.
+
+### Method `SkillEncoderLease.release`
+
+Relinquish one owner once, allowing queued and running work to drain.
+
+`release() -> None`
+
+## Class `SkillEncoderPin`
+
+One reserved in-flight use of a shared skill encoder, released exactly once (FEAT-1053).
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `registry` | `'EmbeddingRegistry'` |  |  |
+| `key` | `str` |  |  |
+| `entry` | `'_SkillEncoderEntry'` |  |  |
+| `model` | `Any` |  |  |
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `model` | `Any` |  |
+
+### Method `SkillEncoderPin.claim`
+
+Worker side: reserved -> claimed. False when the pin was already released (the worker must not run).
+
+`claim() -> bool`
+
+Returns: `bool`
+
+### Method `SkillEncoderPin.release_if_unclaimed`
+
+Awaiter side: reserved -> released and unpin; True. False when claimed or already released.
+
+`release_if_unclaimed() -> bool`
+
+Returns: `bool`
+
+### Method `SkillEncoderPin.release`
+
+Idempotent: the first call unpins (outside the pin lock), later calls do nothing.
+
+`release() -> None`
 
 ## Alias `lazy_import`
 

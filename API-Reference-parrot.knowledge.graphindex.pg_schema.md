@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.pg_schema
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/graphindex/pg_schema.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/graphindex/pg_schema.py)
 
 Postgres schema, migration, and connection-pool base for GraphIndex (FEAT-520).
 
@@ -91,7 +91,11 @@ Raises:
 Idempotently create/migrate the ``graphindex.*`` schema.
 
 Safe to call on every store initialization: a second call against an
-already-migrated schema is a no-op beyond the version-stamp upsert.
+already-migrated schema is a no-op beyond the version-stamp upsert. A
+session-level advisory lock, taken before the transaction opens,
+serialises concurrent first uses of the same schema, and the
+post-migration block creates the GIN index on
+``node_versions.domain_tags``.
 
 `ensure_schema(pool: asyncpg.Pool, schema: str = DEFAULT_PG_SCHEMA) -> None`
 
@@ -138,6 +142,26 @@ Resolve the FTS regconfig for a namespace via longest-prefix match.
 | `namespace` | `str` |  | A node/edge namespace such as ``"legal:core"`` or ``"sym:python"``. |
 
 Returns: `str` — The configured regconfig name, or ``"simple"`` when no prefix in ``GRAPHINDEX_FTS_REGCONFIG`` matches.
+
+## Function `tenant_schema_name`
+
+Return the schema that isolates one tenant: ``graphindex_<name>_<hash>``.
+
+The name is the tenant id in lower case with every other character as ``_`` (at most 40). The hash is the first 8 hex
+digits of the SHA-256 of the id, and keeps apart tenants whose names look alike. The result has at most 60 characters,
+under the limit of Postgres (63).
+
+`tenant_schema_name(tenant_id: str) -> str`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `tenant_id` | `str` |  | The tenant identifier. |
+
+Returns: `str` — A schema name accepted by :func:`validate_schema_name`.
+
+Raises:
+
+- `ValueError` — When ``tenant_id`` is empty.
 
 ## Function `validate_embedding_dim`
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.schema
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/graphindex/schema.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/graphindex/schema.py)
 
 Core schema models for GraphIndex.
 
@@ -201,6 +201,7 @@ Fields:
 | `confidence` | `Optional[float]` | `None` |  |
 | `assertion` | `Optional[AssertionMeta]` | `None` |  |
 | `domain_tags` | `dict` |  |  |
+| `source_date` | `Optional[AwareDatetime]` | `None` |  |
 
 ## Class `UniversalNode`
 
@@ -221,6 +222,8 @@ Fields:
 | `parent_id` | `Optional[str]` | `None` |  |
 | `provenance` | `Provenance` | `Provenance.EXTRACTED` |  |
 | `assertion` | `Optional[AssertionMeta]` | `None` |  |
+| `body` | `Optional[str]` | `None` |  |
+| `source_date` | `Optional[AwareDatetime]` | `None` |  |
 
 ## Function `stable_edge_id`
 

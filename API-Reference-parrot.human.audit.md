@@ -1,6 +1,6 @@
 # parrot.human.audit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/human/audit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/human/audit.py)
 
 Idempotent PostgreSQL subscriber for the durable HITL stream.
 

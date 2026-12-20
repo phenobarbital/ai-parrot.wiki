@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.planner
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/planner.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/planner.py)
 
 Group selected targets into one pytest invocation per distribution (FEAT-563 M1).
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.sqlite_store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/knowledge/ontology/sqlite_store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/sqlite_store.py)
 
 Tenant-isolated SQLite ontology instance graph.
 
@@ -24,6 +24,10 @@ Design rules (FEAT-998 M1):
 ## Alias `DynamicQuery`
 
 Re-exported from [`parrot.knowledge.ontology.contracts.DynamicQuery`](API-Reference-parrot.knowledge.ontology.contracts).
+
+## Alias `ExternalEndpointEdgeStore`
+
+Re-exported from [`parrot.knowledge.ontology.contracts.ExternalEndpointEdgeStore`](API-Reference-parrot.knowledge.ontology.contracts).
 
 ## Alias `GraphDocumentStore`
 
@@ -253,6 +257,21 @@ Raises:
 - `ValueError` — On invalid collections, missing endpoints, or edges
 without ``_from``/``_to`` — after a full rollback.
 
+### Method `SQLiteOntologyGraphStore.create_edges_with_external_endpoints`
+
+Create edges as one atomic batch, forgiving a missing local row only for the listed ids.
+
+`create_edges_with_external_endpoints(ctx: TenantContext, edge_collection: str, edges: list[dict[str, Any]], *, external_endpoint_ids: frozenset[str]) -> int`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `ctx` | `TenantContext` |  |  |
+| `edge_collection` | `str` |  |  |
+| `edges` | `list[dict[str, Any]]` |  |  |
+| `external_endpoint_ids` | `frozenset[str]` |  |  |
+
+Returns: `int`
+
 ### Method `SQLiteOntologyGraphStore.get_all_edges`
 
 Return every physical edge of a collection, including inactive ones.
@@ -421,6 +440,10 @@ exceeds the execution limits.
 ## Alias `TenantContext`
 
 Re-exported from [`parrot.knowledge.ontology.schema.TenantContext`](API-Reference-parrot.knowledge.ontology.schema).
+
+## Class `TenantNotInitializedError`
+
+The tenant's SQLite file does not exist; a ValueError for older callers, a FileNotFoundError for planes.
 
 ## Alias `TraversalPattern`
 

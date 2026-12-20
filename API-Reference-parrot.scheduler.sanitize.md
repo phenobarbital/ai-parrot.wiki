@@ -1,6 +1,6 @@
 # parrot.scheduler.sanitize
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-server/src/parrot/scheduler/sanitize.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/scheduler/sanitize.py)
 
 Input sanitization for values handed to APScheduler.
 

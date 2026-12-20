@@ -1,6 +1,6 @@
 # parrot.clients.google.gemini4_runtime
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-client-google/src/parrot/clients/google/gemini4_runtime.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-client-google/src/parrot/clients/google/gemini4_runtime.py)
 
 Shared request, tool-loop, streaming and lifecycle engine for the Gemini 4 client.
 

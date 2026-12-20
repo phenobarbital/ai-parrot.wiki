@@ -1,6 +1,6 @@
 # parrot.embeddings.google
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot-embeddings/src/parrot/embeddings/google.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-embeddings/src/parrot/embeddings/google.py)
 
 ## Alias `EmbeddingModel`
 
@@ -21,6 +21,7 @@ Attributes:
 | Attribute | Type | Description |
 | --- | --- | --- |
 | `model_name` | `str` |  |
+| `client` | `Any` | Return the Google GenAI client, creating it lazily on first use.  The client is owned by this instance (never routed through the registry-backed ``model`` property) so an explicit ``api_key`` always reaches the client that serves ``encode()``. |
 
 ### Method `GoogleEmbeddingModel.encode`
 

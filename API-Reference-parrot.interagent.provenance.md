@@ -1,6 +1,6 @@
 # parrot.interagent.provenance
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.0.0/packages/ai-parrot/src/parrot/interagent/provenance.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/interagent/provenance.py)
 
 Provenance carried by every artifact handle.
 
