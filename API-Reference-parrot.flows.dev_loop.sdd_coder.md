@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/__init__.py)
 
 `sdd_coder` — orchestration kernel behind the `parrot-sdd-coder` MCP server (FEAT-549).
 

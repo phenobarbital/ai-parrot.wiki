@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.glossary.gaps
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/glossary/gaps.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/glossary/gaps.py)
 
 Jargon-candidate extraction for the glossary gap queue (FEAT-917).
 

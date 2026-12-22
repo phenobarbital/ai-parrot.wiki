@@ -1,6 +1,6 @@
 # parrot.bots.prompts.identity
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/bots/prompts/identity.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/bots/prompts/identity.py)
 
 File-based identity loader (FEAT-321 — PromptBuilder Identity Capability).
 

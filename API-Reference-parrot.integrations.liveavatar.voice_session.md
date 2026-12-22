@@ -1,6 +1,6 @@
 # parrot.integrations.liveavatar.voice_session
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/voice_session.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/voice_session.py)
 
 VoiceAvatarSession — drive a LiveAvatar mouth from a realtime PCM stream (FEAT-245).
 

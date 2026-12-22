@@ -1,6 +1,6 @@
 # parrot.clients.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/clients/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/clients/base.py)
 
 ## Alias `AIMessage`
 
@@ -606,6 +606,10 @@ Re-exported from [`parrot.core.events.lifecycle.TraceContext`](API-Reference-par
 
 Re-exported from [`parrot.exceptions.TruncatedResponseError`](API-Reference-parrot.exceptions).
 
+## Alias `bind_active_guard`
+
+Re-exported from [`parrot.clients.tool_loop_guard.bind_active_guard`](API-Reference-parrot.clients.tool_loop_guard).
+
 ## Alias `budget_entry`
 
 Re-exported from [`parrot.clients.budget_scope.budget_entry`](API-Reference-parrot.clients.budget_scope).
@@ -671,6 +675,10 @@ overlay (see :meth:`AbstractClient.bind_request_tools`) and are never registered
 | `method` | `Callable` |  |  |
 
 Returns: `Callable`
+
+## Alias `reset_active_guard`
+
+Re-exported from [`parrot.clients.tool_loop_guard.reset_active_guard`](API-Reference-parrot.clients.tool_loop_guard).
 
 ## Alias `tool_loop_guard_entry`
 

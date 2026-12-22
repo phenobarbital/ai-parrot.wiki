@@ -1,6 +1,6 @@
 # navrules._native
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/navrules/src/navrules/_native/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/navrules/src/navrules/_native/__init__.py)
 
 Native (Rust) backend shim.
 

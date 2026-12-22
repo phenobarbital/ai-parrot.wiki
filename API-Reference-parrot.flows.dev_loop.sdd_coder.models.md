@@ -1,8 +1,12 @@
 # parrot.flows.dev_loop.sdd_coder.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/models.py)
 
 Pydantic payloads of the sdd_coder kernel (spec §2 "Data Models"). No logic, no I/O.
+
+## Alias `ATTEMPT_UID_PATTERN`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.evidence.ATTEMPT_UID_PATTERN`](API-Reference-parrot.flows.dev_loop.sdd_coder.evidence).
 
 ## Class `AttemptRecord`
 
@@ -473,6 +477,7 @@ Fields:
 | `feature_id` | `str` |  |  |
 | `worktree_path` | `str` |  |  |
 | `roster_fingerprint` | `str` |  |  |
+| `rotation_anchors` | `List[str]` |  | Seat preceding the next turn in each nonempty reservation ring. |
 | `admitted_attempts` | `Dict[str, str]` |  | attempt_uid -> task_id. |
 | `native_reservations` | `Dict[str, str]` |  | task_id -> reservation id. |
 | `outstanding_job_ids` | `List[str]` |  |  |

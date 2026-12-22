@@ -1,6 +1,6 @@
 # parrot_formdesigner.tools.voice_optimizer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/tools/voice_optimizer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/tools/voice_optimizer.py)
 
 Design-time voice optimiser (FEAT-649): proposes hints/prompts, never writes.
 

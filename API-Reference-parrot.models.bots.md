@@ -1,6 +1,6 @@
 # parrot.models.bots
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/models/bots.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/models/bots.py)
 
 Database model for Managing Chatbots and Agents.
 

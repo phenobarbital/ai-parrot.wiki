@@ -1,6 +1,6 @@
 # parrot.clients.grok.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-client-grok/src/parrot/clients/grok/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-client-grok/src/parrot/clients/grok/client.py)
 
 ## Alias `AIMessage`
 

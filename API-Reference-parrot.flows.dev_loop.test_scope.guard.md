@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.guard
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/guard.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/guard.py)
 
 Over-broad pytest guard for sdd-coder attempts (FEAT-563, spec Module 3).
 

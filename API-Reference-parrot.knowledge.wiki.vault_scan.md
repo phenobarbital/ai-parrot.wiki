@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.vault_scan
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/vault_scan.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/vault_scan.py)
 
 Obsidian vault scanning for the wikitoolkit build pipeline (Phase E).
 

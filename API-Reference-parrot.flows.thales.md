@@ -1,6 +1,6 @@
 # parrot.flows.thales
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/thales/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/thales/__init__.py)
 
 "Thales" — research flow with structured citations, decks & final report.
 

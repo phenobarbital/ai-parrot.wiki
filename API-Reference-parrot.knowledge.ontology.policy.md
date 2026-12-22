@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.policy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/policy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/ontology/policy.py)
 
 Authorized policy catalog for governed ontology agents (FEAT-1007 M3).
 

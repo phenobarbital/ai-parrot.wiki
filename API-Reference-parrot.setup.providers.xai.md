@@ -1,6 +1,6 @@
 # parrot.setup.providers.xai
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/setup/providers/xai.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/setup/providers/xai.py)
 
 xAI (Grok) provider wizard for parrot setup.
 

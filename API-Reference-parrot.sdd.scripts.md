@@ -1,6 +1,6 @@
 # parrot.sdd.scripts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/sdd/scripts/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/sdd/scripts/__init__.py)
 
 SDD helper scripts, invocable as ``python -m parrot.sdd.scripts.<name>`` (FEAT-633).
 
@@ -15,6 +15,7 @@ Intentionally import-free.
 - [`parrot.sdd.scripts.cache_test_contract`](API-Reference-parrot.sdd.scripts.cache_test_contract)
 - [`parrot.sdd.scripts.check_e2e_closeout`](API-Reference-parrot.sdd.scripts.check_e2e_closeout)
 - [`parrot.sdd.scripts.check_id_collisions`](API-Reference-parrot.sdd.scripts.check_id_collisions)
+- [`parrot.sdd.scripts.check_secret_leaks`](API-Reference-parrot.sdd.scripts.check_secret_leaks)
 - [`parrot.sdd.scripts.check_spec_consequences`](API-Reference-parrot.sdd.scripts.check_spec_consequences)
 - [`parrot.sdd.scripts.check_spec_ladder`](API-Reference-parrot.sdd.scripts.check_spec_ladder)
 - [`parrot.sdd.scripts.check_task_graph`](API-Reference-parrot.sdd.scripts.check_task_graph)

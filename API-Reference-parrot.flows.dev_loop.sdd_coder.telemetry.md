@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.telemetry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/telemetry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/telemetry.py)
 
 Durable per-attempt token telemetry for sdd-coder (FEAT-554).
 
@@ -33,7 +33,7 @@ Fields:
 | `backend` | `str` |  |  |
 | `configured_model` | `str` |  |  |
 | `resolved_model` | `str` |  |  |
-| `duration_s` | `float` | `0.0` |  |
+| `duration_s` | `Optional[float]` | `None` |  |
 | `turns` | `int` | `0` |  |
 | `terminal` | `str` |  |  |
 | `error_class` | `str` |  |  |
@@ -195,6 +195,29 @@ configured_model, resolved_model, turns, outcome. Absent values stay ``None``; n
 | `row` | `AttemptUsageRow` |  | The persisted attempt row. |
 
 Returns: `Dict[str, Any]` — A JSON-serialisable dict for the MCP and live reports.
+
+## Function `read_attempt_usage`
+
+Read one unambiguous typed attempt row from a feature telemetry file.
+
+The caller runs this blocking, streaming lookup through ``asyncio.to_thread``.
+Duplicate identical rows are tolerated. A bad row (torn, oversized, invalid,
+conflicting or of another feature) fails closed only when it concerns
+*attempt_uid*; unrelated damage does not disable the lookup.
+
+`read_attempt_usage(root: str | Path, feature_id: str, attempt_uid: str) -> AttemptUsageRow | None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `root` | `str \| Path` |  | Durable telemetry root. |
+| `feature_id` | `str` |  | Feature whose telemetry file is read. |
+| `attempt_uid` | `str` |  | Attempt to look up. |
+
+Returns: `AttemptUsageRow | None` — The matching row, or ``None`` when the file or the attempt is absent.
+
+Raises:
+
+- `ValueError` — *attempt_uid* is invalid, or a row concerning it cannot be trusted.
 
 ## Function `resolve_durable_root`
 

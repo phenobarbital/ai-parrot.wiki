@@ -1,6 +1,6 @@
 # parrot.memory.cache
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/memory/cache.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/memory/cache.py)
 
 ## Class `CacheMixin`
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.tree_ops
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/pageindex/tree_ops.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/tree_ops.py)
 
 Mutation helpers for PageIndex trees.
 

@@ -1,6 +1,6 @@
 # parrot.skills.routing
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/skills/routing.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/skills/routing.py)
 
 Cosine-ranked skill routing under one per-turn body budget.
 

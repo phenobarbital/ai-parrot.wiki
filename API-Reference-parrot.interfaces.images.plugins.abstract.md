@@ -1,6 +1,6 @@
 # parrot.interfaces.images.plugins.abstract
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/interfaces/images/plugins/abstract.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/interfaces/images/plugins/abstract.py)
 
 ## Class `ImagePlugin`
 

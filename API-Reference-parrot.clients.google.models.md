@@ -1,6 +1,6 @@
 # parrot.clients.google.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-client-google/src/parrot/clients/google/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-client-google/src/parrot/clients/google/models.py)
 
 Google provider model catalogue (FEAT-523 folder convention).
 

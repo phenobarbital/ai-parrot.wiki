@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.coding_agents
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/coding_agents.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/coding_agents.py)
 
 Native Codex, Claude Code and Gemini CLI wiring for the LLM Wiki.
 

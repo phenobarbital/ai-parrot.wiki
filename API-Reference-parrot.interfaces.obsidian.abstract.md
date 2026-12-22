@@ -1,6 +1,6 @@
 # parrot.interfaces.obsidian.abstract
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/interfaces/obsidian/abstract.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/interfaces/obsidian/abstract.py)
 
 Backend-agnostic async access to an Obsidian vault.
 

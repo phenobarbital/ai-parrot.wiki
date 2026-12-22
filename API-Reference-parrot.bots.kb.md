@@ -1,6 +1,6 @@
 # parrot.bots.kb
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/bots/kb.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/bots/kb.py)
 
 ## Alias `AbstractClient`
 

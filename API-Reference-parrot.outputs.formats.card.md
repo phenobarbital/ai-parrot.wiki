@@ -1,6 +1,6 @@
 # parrot.outputs.formats.card
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-visualizations/src/parrot/outputs/formats/card.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-visualizations/src/parrot/outputs/formats/card.py)
 
 Card Renderer for AI-Parrot
 Displays metrics in HTML card format with comparisons (vs last month, vs last year, etc.)

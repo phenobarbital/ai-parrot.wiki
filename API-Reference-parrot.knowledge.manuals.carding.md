@@ -1,6 +1,6 @@
 # parrot.knowledge.manuals.carding
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/manuals/carding.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/manuals/carding.py)
 
 Manual carding: bounded 1 + N structured extraction with verbatim evidence (FEAT-601 M5).
 

@@ -1,6 +1,6 @@
 # parrot_formdesigner.core.auth
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/core/auth.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/core/auth.py)
 
 Authentication configuration models for form submission forwarding.
 

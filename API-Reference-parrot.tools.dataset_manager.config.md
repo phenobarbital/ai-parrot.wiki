@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/dataset_manager/config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/tools/dataset_manager/config.py)
 
 DatasetManager configuration (FEAT-593): persisted datasource descriptors.
 

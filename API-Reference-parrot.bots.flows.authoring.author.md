@@ -1,6 +1,6 @@
 # parrot.bots.flows.authoring.author
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/bots/flows/authoring/author.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/bots/flows/authoring/author.py)
 
 The node-by-node authoring loop.
 

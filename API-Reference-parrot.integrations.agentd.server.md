@@ -1,6 +1,6 @@
 # parrot.integrations.agentd.server
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/agentd/server.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/agentd/server.py)
 
 Unix-domain-socket JSON-RPC server for the Agent CLI Daemon (agentd).
 

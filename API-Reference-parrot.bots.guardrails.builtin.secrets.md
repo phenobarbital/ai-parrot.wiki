@@ -1,6 +1,6 @@
 # parrot.bots.guardrails.builtin.secrets
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/bots/guardrails/builtin/secrets.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/bots/guardrails/builtin/secrets.py)
 
 SecretsGuardrail — wraps `OutputScrubber` (FEAT-252) as a guardrail.
 

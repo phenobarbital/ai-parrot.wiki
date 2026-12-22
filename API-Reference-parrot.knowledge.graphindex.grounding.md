@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.grounding
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/graphindex/grounding.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/graphindex/grounding.py)
 
 Grounding evaluator — check claims against graph evidence.
 

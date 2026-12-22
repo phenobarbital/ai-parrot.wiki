@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.workday.parsers.time_off_balance_parsers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/parsers/time_off_balance_parsers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/parsers/time_off_balance_parsers.py)
 
 ## Function `parse_time_off_balance_data`
 

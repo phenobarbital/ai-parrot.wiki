@@ -1,6 +1,6 @@
 # parrot.integrations.knowledge_upload.staging
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/knowledge_upload/staging.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/knowledge_upload/staging.py)
 
 Private staging of uploaded bytes with guaranteed deletion (AC5).
 

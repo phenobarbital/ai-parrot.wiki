@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.roster
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/roster.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/roster.py)
 
 Roster probe + distinct-seat chunk assigner (spec §3 M2; G2, G6, G8).
 
@@ -16,6 +16,7 @@ Distinct-seat chunking with a rotating start index (spec G2).
 | --- | --- | --- | --- |
 | `seats` | `List[RosterSeat]` |  |  |
 | `start` | `int` | `0` |  |
+| `reservation_rings` | `Optional[List[List[RosterSeat]]]` | `None` |  |
 
 Attributes:
 
@@ -32,6 +33,9 @@ task j ↦ seats[(start+j) % n]; start
 advances by one for each chunk produced, so consecutive chunks begin on a
 different seat even when every chunk is a full `n`-sized batch (a `+= len(chunk)`
 step would be a no-op mod `n` whenever the batch is full-sized).
+
+Execution pools supply reservation rings instead: each placement advances its
+own group in a plan-local projection. Only admission advances the pool.
 
 `eligible_labels`, when given, maps each wave task's ID to the set of seat
 labels it may be dispatched to (spec "Models and dispatch rules"): every
@@ -150,6 +154,17 @@ Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.SeatProbeResult`](API-
 ## Alias `TaskRef`
 
 Re-exported from [`parrot.flows.dev_loop.task_scheduler.TaskRef`](API-Reference-parrot.flows.dev_loop.task_scheduler).
+
+## Function `advance_reservation_ring`
+
+Start the selected seat's group at its successor in roster order.
+
+`advance_reservation_ring(rings: List[List[RosterSeat]], label: str) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `rings` | `List[List[RosterSeat]]` |  |  |
+| `label` | `str` |  |  |
 
 ## Function `available_seats`
 

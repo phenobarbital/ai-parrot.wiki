@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.experience.fastpath
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/experience/fastpath.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/experience/fastpath.py)
 
 Bounded, standard-library-only helpers for the experience hook fast path.
 

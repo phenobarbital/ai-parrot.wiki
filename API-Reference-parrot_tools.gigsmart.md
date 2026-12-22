@@ -1,6 +1,6 @@
 # parrot_tools.gigsmart
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/gigsmart/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/gigsmart/__init__.py)
 
 GigSmartToolkit — LLM-facing toolkit for the GigSmart staffing platform API.
 

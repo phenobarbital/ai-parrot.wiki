@@ -1,6 +1,6 @@
 # parrot.integrations.liveavatar.avatar_ws
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/avatar_ws.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/avatar_ws.py)
 
 Avatar audio bridge — WebSocket PCM push (FEAT-242 Phase A — Module 2).
 

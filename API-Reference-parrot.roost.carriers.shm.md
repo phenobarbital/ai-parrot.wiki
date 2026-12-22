@@ -1,6 +1,6 @@
 # parrot.roost.carriers.shm
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/roost/carriers/shm.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/roost/carriers/shm.py)
 
 Same-host carrier: frames as Arrow IPC in shared memory (FEAT-747 M8).
 

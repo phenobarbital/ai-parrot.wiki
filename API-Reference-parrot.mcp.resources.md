@@ -1,6 +1,6 @@
 # parrot.mcp.resources
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/mcp/resources.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/mcp/resources.py)
 
 ## Class `MCPResource`
 

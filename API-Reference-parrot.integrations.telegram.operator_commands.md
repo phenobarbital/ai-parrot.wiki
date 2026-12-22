@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.operator_commands
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/operator_commands.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/telegram/operator_commands.py)
 
 Operator-only Telegram commands for the autonomous harness (FEAT-210).
 

@@ -1,6 +1,6 @@
 # parrot.tools.working_memory.task_memory.snapshots
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/working_memory/task_memory/snapshots.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/tools/working_memory/task_memory/snapshots.py)
 
 Bounded evidence snapshots and deterministic fingerprints (FEAT-538).
 

@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.experience_hook
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/sdd/scripts/experience_hook.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/sdd/scripts/experience_hook.py)
 
 Bounded stdlib hook adapter; executable as an isolated module.
 

@@ -1,6 +1,6 @@
 # parrot.tools.user_toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/user_toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/tools/user_toolkit.py)
 
 Self-scoped employee profile and hierarchy tools (FEAT-999).
 

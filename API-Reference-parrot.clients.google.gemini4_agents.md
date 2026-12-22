@@ -1,6 +1,6 @@
 # parrot.clients.google.gemini4_agents
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-client-google/src/parrot/clients/google/gemini4_agents.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-client-google/src/parrot/clients/google/gemini4_agents.py)
 
 Managed agents and remote sandbox environments for the Gemini 4 client.
 

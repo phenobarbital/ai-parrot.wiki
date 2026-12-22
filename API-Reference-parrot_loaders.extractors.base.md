@@ -1,6 +1,6 @@
 # parrot_loaders.extractors.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-loaders/src/parrot_loaders/extractors/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-loaders/src/parrot_loaders/extractors/base.py)
 
 Abstract base class and data models for structured data extraction.
 

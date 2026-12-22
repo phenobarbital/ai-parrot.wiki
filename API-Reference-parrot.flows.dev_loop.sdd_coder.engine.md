@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.engine
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/engine.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/engine.py)
 
 SddCoderEngine — stateless-by-design orchestration kernel (FEAT-549, spec §3 M4).
 
@@ -207,6 +207,10 @@ Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.ComplexityB
 ## Alias `ComplexityContractError`
 
 Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity.ComplexityContractError`](API-Reference-parrot.flows.dev_loop.sdd_coder.complexity).
+
+## Alias `ComplexityPolicy`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.ComplexityPolicy`](API-Reference-parrot.flows.dev_loop.sdd_coder.complexity_models).
 
 ## Alias `DEFAULT_LLM_TURNS_PER_FILE`
 
@@ -1059,6 +1063,10 @@ Re-exported from [`parrot.flows.dev_loop.test_scope.runners.registry.load_regist
 ## Alias `parse_task_files`
 
 Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.parse_task_files`](API-Reference-parrot.flows.dev_loop.sdd_coder.fidelity).
+
+## Alias `read_attempt_usage`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.telemetry.read_attempt_usage`](API-Reference-parrot.flows.dev_loop.sdd_coder.telemetry).
 
 ## Alias `read_spec_usage`
 

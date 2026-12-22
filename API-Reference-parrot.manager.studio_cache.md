@@ -1,6 +1,6 @@
 # parrot.manager.studio_cache
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/manager/studio_cache.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/manager/studio_cache.py)
 
 Studio runtime cache (spec §2.7/§2.7a). Private to StudioAgentRuntime; never BotManager._bots.
 

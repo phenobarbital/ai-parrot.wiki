@@ -1,6 +1,6 @@
 # parrot.bots.factory.builders.tool_agent_builder
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/bots/factory/builders/tool_agent_builder.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/bots/factory/builders/tool_agent_builder.py)
 
 Specialist that designs tool-using agents backed by toolkits / MCP servers.
 

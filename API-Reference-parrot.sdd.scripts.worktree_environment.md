@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.worktree_environment
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/sdd/scripts/worktree_environment.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/sdd/scripts/worktree_environment.py)
 
 Protect shared Python environments when executing SDD worktree commands.
 

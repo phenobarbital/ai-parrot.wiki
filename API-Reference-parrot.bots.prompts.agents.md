@@ -1,6 +1,6 @@
 # parrot.bots.prompts.agents
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/bots/prompts/agents.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/bots/prompts/agents.py)
 
 ## Attribute `AGENT_PROMPT`
 

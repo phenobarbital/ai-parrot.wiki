@@ -1,6 +1,6 @@
 # parrot.knowledge.retrieval.classifier
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/retrieval/classifier.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/retrieval/classifier.py)
 
 `QueryClassifier` — the decision list that routes a query to a policy.
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.retrieval.eval.harness
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/retrieval/eval/harness.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/retrieval/eval/harness.py)
 
 The evaluation harness itself (spec §7): golden set + routing eval + head-to-head.
 

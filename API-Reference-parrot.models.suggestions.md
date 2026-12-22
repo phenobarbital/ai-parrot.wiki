@@ -1,6 +1,6 @@
 # parrot.models.suggestions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/models/suggestions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/models/suggestions.py)
 
 Follow-up suggestion chip models (FEAT-752).
 

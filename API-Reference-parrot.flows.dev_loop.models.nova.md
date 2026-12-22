@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.models.nova
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/models/nova.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/models/nova.py)
 
 Nova (AWS Bedrock) dispatch profiles for the dev-loop flow (FEAT-405).
 

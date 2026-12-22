@@ -1,6 +1,6 @@
 # parrot.memory.dynamics.cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/memory/dynamics/cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/memory/dynamics/cli.py)
 
 Lazy memory CLI registration; resource acquisition belongs to command execution.
 

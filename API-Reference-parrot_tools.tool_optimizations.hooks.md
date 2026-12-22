@@ -1,6 +1,6 @@
 # parrot_tools.tool_optimizations.hooks
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/tool_optimizations/hooks.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/tool_optimizations/hooks.py)
 
 Opt-in host read guards for Claude Code and Codex (FEAT-543).
 

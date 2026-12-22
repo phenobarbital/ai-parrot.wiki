@@ -1,6 +1,6 @@
 # parrot.memory.dream.service
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/memory/dream/service.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/memory/dream/service.py)
 
 BrainService — the single object the memory integration layer builds (FEAT-889 M5).
 

@@ -1,6 +1,6 @@
 # parrot.handlers.studio.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/models.py)
 
 Shared Pydantic request/response models for ``/api/v1/astudio/*``.
 

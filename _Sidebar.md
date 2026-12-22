@@ -210,6 +210,7 @@
 - [API Endpoints Reference](Server-%26-APIs-API-Endpoints-Reference)
 - [Admin UI (FEAT 468)](Server-%26-APIs-Admin-UI-%28FEAT-468%29)
 - [AgentTalk scoped agent instances](Server-%26-APIs-AgentTalk-scoped-agent-instances)
+- [Standalone AgentTalk JavaScript SDK](Server-%26-APIs-Standalone-AgentTalk-JavaScript-SDK)
 - [AgentTalk Streaming](Server-%26-APIs-AgentTalk-Streaming)
 - [Infographic Render Endpoint — Reference](Server-%26-APIs-Infographic-Render-Endpoint-%E2%80%94-Reference)
 - [EventBus v2 Configuration Reference (`[bus]` / `[bus.alerts]`)](Server-%26-APIs-EventBus-v2-Configuration-Reference-%28%60%5Bbus%5D%60-%60%5Bbus.alerts%5D%60%29)
@@ -231,6 +232,7 @@
 - [WhatsApp Integration Implementation Summary](Server-%26-APIs-WhatsApp-Integration-Implementation-Summary)
 - [WhatsApp Integration for AI Parrot](Server-%26-APIs-WhatsApp-Integration-for-AI-Parrot)
 - [P3 — parrot admin ui inventory (canvases / A2UI / infographic / builders)](Server-%26-APIs-P3-%E2%80%94-parrot-admin-ui-inventory-%28canvases-A2UI-infographic-builders%29)
+- [Standalone HTML authentication SDK](Server-%26-APIs-Standalone-HTML-authentication-SDK)
 
 ## Integrations
 - [WhatsApp + AutonomousOrchestrator Integration](Integrations-WhatsApp-%2B-AutonomousOrchestrator-Integration)

@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.glossary.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/glossary/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/glossary/toolkit.py)
 
 GlossaryToolkit — the define_term agent tool (FEAT-917).
 

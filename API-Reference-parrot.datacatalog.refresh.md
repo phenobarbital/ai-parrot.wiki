@@ -1,6 +1,6 @@
 # parrot.datacatalog.refresh
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/datacatalog/refresh.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/datacatalog/refresh.py)
 
 Metadata-only catalog refresh through existing datasource adapters.
 

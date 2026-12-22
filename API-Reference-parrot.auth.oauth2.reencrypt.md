@@ -1,6 +1,6 @@
 # parrot.auth.oauth2.reencrypt
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/auth/oauth2/reencrypt.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/auth/oauth2/reencrypt.py)
 
 Identity Vault re-encryption job (FEAT-773 M10, AC-18).
 

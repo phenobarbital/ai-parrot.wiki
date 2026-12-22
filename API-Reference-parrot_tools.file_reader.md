@@ -1,6 +1,6 @@
 # parrot_tools.file_reader
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/file_reader.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/file_reader.py)
 
 FileReaderTool implementation for reading various file formats.
 

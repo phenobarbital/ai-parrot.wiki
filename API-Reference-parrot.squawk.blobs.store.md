@@ -1,6 +1,6 @@
 # parrot.squawk.blobs.store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-squawk/src/parrot/squawk/blobs/store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-squawk/src/parrot/squawk/blobs/store.py)
 
 Content-addressed byte-object store with owner/grant ACL, TTL and dedup (FEAT-746 M5).
 

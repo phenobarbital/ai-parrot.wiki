@@ -1,6 +1,6 @@
 # parrot.interagent.compiler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/interagent/compiler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/interagent/compiler.py)
 
 Compile Squawk capabilities into provider-neutral core tool definitions.
 

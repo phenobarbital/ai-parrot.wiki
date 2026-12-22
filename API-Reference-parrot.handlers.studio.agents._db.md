@@ -1,6 +1,6 @@
 # parrot.handlers.studio.agents._db
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/agents/_db.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/agents/_db.py)
 
 Database-mode agent paths (GET / POST / DELETE / PATCH) as a mixin.
 

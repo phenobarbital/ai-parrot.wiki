@@ -1,6 +1,6 @@
 # parrot.memory.compaction.tokens
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/memory/compaction/tokens.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/memory/compaction/tokens.py)
 
 Stage 0.5 token counting for conversation turns (FEAT-525).
 

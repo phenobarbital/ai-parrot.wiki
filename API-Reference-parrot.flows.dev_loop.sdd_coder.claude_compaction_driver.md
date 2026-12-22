@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.claude_compaction_driver
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/claude_compaction_driver.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/claude_compaction_driver.py)
 
 Concrete receipt-reading compaction driver for the main Claude Code loop.
 

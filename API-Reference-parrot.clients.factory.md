@@ -1,6 +1,6 @@
 # parrot.clients.factory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/clients/factory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/clients/factory.py)
 
 LLM client factory: string-spec parsing + provider discovery/catalogue.
 

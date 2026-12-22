@@ -1,6 +1,6 @@
 # parrot.stores.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/stores/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/stores/models.py)
 
 Store data models.
 

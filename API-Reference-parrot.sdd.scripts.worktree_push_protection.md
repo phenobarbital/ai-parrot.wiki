@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.worktree_push_protection
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/sdd/scripts/worktree_push_protection.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/sdd/scripts/worktree_push_protection.py)
 
 Provision or remove sandbox push protection on one SDD linked worktree (host only).
 

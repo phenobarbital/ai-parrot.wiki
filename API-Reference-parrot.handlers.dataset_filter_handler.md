@@ -1,6 +1,6 @@
 # parrot.handlers.dataset_filter_handler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/handlers/dataset_filter_handler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/handlers/dataset_filter_handler.py)
 
 Dataset common-field filter HTTP handler and AgenTalk envelope (FEAT-225 Module 7).
 

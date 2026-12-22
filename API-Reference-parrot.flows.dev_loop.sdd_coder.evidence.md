@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.evidence
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/evidence.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/evidence.py)
 
 Durable execution evidence with atomic publication and confined reads.
 
@@ -30,6 +30,10 @@ against the same durable root (spec R3: "concurrencia de executions").
 one execution's `artifacts/` directory (a validated sha256-hex filename,
 never a symlink), so `artifact_id`/`execution_id` are never caller-
 controlled filesystem paths (spec AC4).
+
+## Attribute `ATTEMPT_UID_PATTERN`
+
+Type: `str`
 
 ## Class `EvidenceConflictError`
 
@@ -95,6 +99,34 @@ Return a bounded UTF-8 page with stable cursor and full snapshot hash.
 | `limit` | `int` | `8192` |  |
 
 Returns: `dict[str, object]`
+
+### Method `ExecutionEvidenceStore.record_attempt_identity`
+
+Persist immutable engine-issued attempt attribution.
+
+`record_attempt_identity(*, attempt_uid: str, feature_id: str, worktree: str, task_id: str, backend: str, model: str, execution_id: str) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `attempt_uid` | `str` |  |  |
+| `feature_id` | `str` |  |  |
+| `worktree` | `str` |  |  |
+| `task_id` | `str` |  |  |
+| `backend` | `str` |  |  |
+| `model` | `str` |  |  |
+| `execution_id` | `str` |  |  |
+
+### Method `ExecutionEvidenceStore.read_attempt_identity`
+
+Load a validated durable attribution record by UID.
+
+`read_attempt_identity(attempt_uid: str) -> dict[str, str] | None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `attempt_uid` | `str` |  |  |
+
+Returns: `dict[str, str] | None`
 
 ## Attribute `MAX_READ_LIMIT`
 

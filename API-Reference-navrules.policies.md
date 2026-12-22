@@ -1,6 +1,6 @@
 # navrules.policies
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/navrules/src/navrules/policies.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/navrules/src/navrules/policies.py)
 
 Evaluation policies and typed results.
 

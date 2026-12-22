@@ -1,6 +1,6 @@
 # parrot.integrations.msteams.hitl_adapter
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/hitl_adapter.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msteams/hitl_adapter.py)
 
 HITL-dedicated Bot Framework adapter for TeamsHumanChannel.
 

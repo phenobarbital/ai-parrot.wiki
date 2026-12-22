@@ -1,6 +1,6 @@
 # parrot.experts.knowledge.sources.episodes
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/experts/knowledge/sources/episodes.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/experts/knowledge/sources/episodes.py)
 
 Per-expert episodic memory in the wiki namespace (FEAT-890 M7).
 

@@ -1,6 +1,6 @@
 # parrot.flows.thales.nodes.planner
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/thales/nodes/planner.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/thales/nodes/planner.py)
 
 PlannerNode — thesis -> ResearchAngles (FEAT-425 Module 3).
 

@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.workday.handlers.job_requisitions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/job_requisitions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/job_requisitions.py)
 
 ## Alias `JobRequisition`
 

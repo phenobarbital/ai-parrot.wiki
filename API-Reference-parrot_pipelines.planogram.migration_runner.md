@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.migration_runner
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/migration_runner.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/migration_runner.py)
 
 Row-level migration runner for ``troc.planograms_configurations`` (FEAT-574, FEAT-612).
 

@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.stages.compare
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/stages/compare.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/stages/compare.py)
 
 Shared deterministic comparison stage for planogram observations.
 

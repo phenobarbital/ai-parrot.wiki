@@ -1,6 +1,6 @@
 # parrot.bots.suggestions.llm
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/bots/suggestions/llm.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/bots/suggestions/llm.py)
 
 LLM follow-up suggestion provider (FEAT-752) — one lightweight invoke() per answer.
 

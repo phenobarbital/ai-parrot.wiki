@@ -1147,6 +1147,12 @@
       "kind": "authored"
     },
     {
+      "id": "wiki/server/agenttalk-standalone-sdk.md",
+      "name": "Server-&-APIs-Standalone-AgentTalk-JavaScript-SDK",
+      "section": "Server & APIs",
+      "kind": "authored"
+    },
+    {
       "id": "wiki/server/agenttalk-streaming.md",
       "name": "Server-&-APIs-AgentTalk-Streaming",
       "section": "Server & APIs",
@@ -1269,6 +1275,12 @@
     {
       "id": "wiki/server/report-builder/inventory/P3-parrot-admin-ui.md",
       "name": "Server-&-APIs-P3-\u2014-parrot-admin-ui-inventory-(canvases-A2UI-infographic-builders)",
+      "section": "Server & APIs",
+      "kind": "authored"
+    },
+    {
+      "id": "wiki/server/standalone-html-auth-sdk.md",
+      "name": "Server-&-APIs-Standalone-HTML-authentication-SDK",
       "section": "Server & APIs",
       "kind": "authored"
     },
@@ -6889,6 +6901,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot.handlers.agenttalk_cors",
+      "name": "API-Reference-parrot.handlers.agenttalk_cors",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot.handlers.artifacts",
       "name": "API-Reference-parrot.handlers.artifacts",
       "section": "api",
@@ -9717,12 +9735,6 @@
     {
       "id": "ref:parrot.interfaces.file.tmp",
       "name": "API-Reference-parrot.interfaces.file.tmp",
-      "section": "api",
-      "kind": "generated"
-    },
-    {
-      "id": "ref:parrot.interfaces.flowtask",
-      "name": "API-Reference-parrot.interfaces.flowtask",
       "section": "api",
       "kind": "generated"
     },
@@ -15289,6 +15301,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot.sdd.scripts.check_secret_leaks",
+      "name": "API-Reference-parrot.sdd.scripts.check_secret_leaks",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot.sdd.scripts.check_spec_consequences",
       "name": "API-Reference-parrot.sdd.scripts.check_spec_consequences",
       "section": "api",
@@ -20529,18 +20547,6 @@
     {
       "id": "ref:parrot_tools.file_reader",
       "name": "API-Reference-parrot_tools.file_reader",
-      "section": "api",
-      "kind": "generated"
-    },
-    {
-      "id": "ref:parrot_tools.flowtask",
-      "name": "API-Reference-parrot_tools.flowtask",
-      "section": "api",
-      "kind": "generated"
-    },
-    {
-      "id": "ref:parrot_tools.flowtask.tool",
-      "name": "API-Reference-parrot_tools.flowtask.tool",
       "section": "api",
       "kind": "generated"
     },

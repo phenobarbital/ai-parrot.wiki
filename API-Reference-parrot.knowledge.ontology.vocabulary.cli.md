@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.vocabulary.cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/vocabulary/cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/ontology/vocabulary/cli.py)
 
 `parrot ontology` — publish, export and snapshot ontology vocabularies (FEAT-824).
 

@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.lint_scope
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/sdd/scripts/lint_scope.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/sdd/scripts/lint_scope.py)
 
 Shared diff-scoped SDD lint command; delegates all writes to the engine pass.
 

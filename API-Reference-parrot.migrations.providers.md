@@ -1,6 +1,6 @@
 # parrot.migrations.providers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/migrations/providers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/migrations/providers.py)
 
 Core distribution migration metadata.
 

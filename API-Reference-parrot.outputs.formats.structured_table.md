@@ -1,6 +1,6 @@
 # parrot.outputs.formats.structured_table
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-visualizations/src/parrot/outputs/formats/structured_table.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-visualizations/src/parrot/outputs/formats/structured_table.py)
 
 FEAT-218: Structured Table Output Mode renderer.
 

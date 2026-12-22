@@ -1,6 +1,6 @@
 # parrot.tools.working_memory.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/working_memory/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/tools/working_memory/models.py)
 
 Enums and Pydantic input models for WorkingMemoryToolkit DSL.
 

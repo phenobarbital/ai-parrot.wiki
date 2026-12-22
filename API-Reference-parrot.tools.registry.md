@@ -1,6 +1,6 @@
 # parrot.tools.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/tools/registry.py)
 
 Toolkit Registry - Registry of supported toolkits for dynamic loading.
 

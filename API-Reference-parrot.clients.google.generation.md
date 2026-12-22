@@ -1,6 +1,6 @@
 # parrot.clients.google.generation
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-client-google/src/parrot/clients/google/generation.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-client-google/src/parrot/clients/google/generation.py)
 
 ## Alias `AIMessage`
 

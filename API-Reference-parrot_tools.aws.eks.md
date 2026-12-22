@@ -1,6 +1,6 @@
 # parrot_tools.aws.eks
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/aws/eks.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/aws/eks.py)
 
 AWS EKS Toolkit for AI-Parrot.
 

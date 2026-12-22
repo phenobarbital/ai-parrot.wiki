@@ -1,6 +1,6 @@
 # parrot.knowledge.manuals.spikes
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/manuals/spikes.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/manuals/spikes.py)
 
 Spike harness for FEAT-601's validation gate (M0 / AC1).
 

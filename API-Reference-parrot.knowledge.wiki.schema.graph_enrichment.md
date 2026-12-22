@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.schema.graph_enrichment
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/schema/graph_enrichment.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/schema/graph_enrichment.py)
 
 Metadata-first category enrichment, relation inference, and communities.
 

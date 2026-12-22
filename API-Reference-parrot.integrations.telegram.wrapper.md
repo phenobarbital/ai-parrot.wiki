@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.wrapper
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/wrapper.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/telegram/wrapper.py)
 
 Telegram Agent Wrapper.
 

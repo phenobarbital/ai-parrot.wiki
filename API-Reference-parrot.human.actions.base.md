@@ -1,6 +1,6 @@
 # parrot.human.actions.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/human/actions/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/human/actions/base.py)
 
 Base class for escalation actions.
 

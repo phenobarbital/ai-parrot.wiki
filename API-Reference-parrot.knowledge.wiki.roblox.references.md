@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.roblox.references
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/roblox/references.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/roblox/references.py)
 
 Bounded static code-to-API candidate resolution (FEAT-532 TASK-2906).
 

@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.models.zai
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/models/zai.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/models/zai.py)
 
 Z.ai (GLM) dispatch profile for the dev-loop flow.
 

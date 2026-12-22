@@ -1,6 +1,6 @@
 # parrot.clients.vllm.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-client-vllm/src/parrot/clients/vllm/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-client-vllm/src/parrot/clients/vllm/client.py)
 
 vLLM client for AI-Parrot.
 

@@ -1,6 +1,6 @@
 # parrot.server.ui.serving
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/server/ui/serving.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/server/ui/serving.py)
 
 Embedded web UI serving.
 
@@ -18,6 +18,10 @@ same ``setup_*_routes(app)`` pattern as
 ``parrot.handlers.credentials.setup_credentials_routes``.
 
 ## Attribute `ASSETS_PREFIX`
+
+## Attribute `AUTH_SDK_ASSET_PATH`
+
+## Attribute `AUTH_SDK_CONFIG_PATH`
 
 ## Alias `AdminCatalogHandler`
 
@@ -48,3 +52,32 @@ Mount the embedded web UI if the compiled ``dist/`` is present.
 | `mount_root` | `bool \| None` | `None` | Also serve the SPA at ``/`` (redirected client-side to the agent list or login). ``None`` (default) reads the ``PARROT_UI_AT_ROOT`` setting (default ``true``). When ``GET /`` is already registered on ``app`` (navigator's default home page), it is served by a middleware scoped to exactly ``/`` instead. |
 
 Returns: `bool` — ``True`` when the SPA routes were registered, ``False`` when ``dist/`` is absent (a single WARNING is logged; the SPA mount is skipped but the JSON API below is registered either way — it is UI-agnostic).
+
+## Function `setup_agenttalk_sdk`
+
+Register the exact public SDK asset if packaged; report whether mounted.
+
+`setup_agenttalk_sdk(app: web.Application) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `app` | `web.Application` |  |  |
+
+Returns: `bool`
+
+## Function `setup_auth_sdk`
+
+Register exact GET/HEAD SDK and public-config routes if packaged; no catch-all.
+
+Independent of ``ENABLE_UI_ADMIN`` and of ``index.html``: only the fixed
+bundle file must exist in :func:`_dist_dir`. The two exact paths are
+registered for auth enforcement exclusion on startup, and no wildcard or
+directory-level exclusion is added.
+
+`setup_auth_sdk(app: web.Application) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `app` | `web.Application` |  | The aiohttp :class:`web.Application` to mount routes on. |
+
+Returns: `bool` — ``True`` when the routes were registered, ``False`` when the bundle is not packaged (nothing is registered).

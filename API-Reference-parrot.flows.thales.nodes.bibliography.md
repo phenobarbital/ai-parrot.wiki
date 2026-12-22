@@ -1,6 +1,6 @@
 # parrot.flows.thales.nodes.bibliography
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/thales/nodes/bibliography.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/thales/nodes/bibliography.py)
 
 BibliographyNode + `format_apa` — deterministic APA-ish formatting (FEAT-425 Module 3).
 

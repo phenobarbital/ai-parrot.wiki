@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.recovery
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/recovery.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/recovery.py)
 
 Private, immutable recovery content for execution-owned deliveries (FEAT-1039).
 
@@ -19,6 +19,10 @@ the root, credential-like names, an inventory that changed while reading) is lis
 incomplete, and the original work is never touched. A symlink is stored as a link entry (its target text only): it is
 never followed, previewed or transferred, so it cannot write outside the candidate. Holds record ownership before work
 starts so an interrupted run stays identifiable; a missing hold or snapshot is never permission to delete.
+
+## Alias `ATTEMPT_UID_PATTERN`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.evidence.ATTEMPT_UID_PATTERN`](API-Reference-parrot.flows.dev_loop.sdd_coder.evidence).
 
 ## Attribute `EXCERPT_CHARS`
 
@@ -316,7 +320,10 @@ Return an attempt to review after a refused transfer: keep the hold, invalidate 
 
 ### Method `RecoveryStore.return_to_review`
 
-Re-hold a released, unspent repair/redispatch handoff and void its receipt so it is reviewed again (FEAT-1055).
+Re-hold a released, unspent handoff and void its receipt so it is reviewed again (FEAT-1055/1074).
+
+Repair/redispatch may return when their route becomes unavailable. Adopt/salvage may return only after the
+engine has verified task-contract drift and reports ``recovery_scope_mismatch``.
 
 `return_to_review(attempt_uid: str, execution_id: str, *, code: str, cause: str) -> Dict[str, Any]`
 
@@ -332,7 +339,7 @@ Returns: `Dict[str, Any]` — The re-held hold record (``state == "held"``, ``re
 Raises:
 
 - `RecoveryReviewError` — ``recovery_scope_mismatch`` (unknown or foreign attempt), ``recovery_conflict`` (not an
-unspent repair/redispatch handoff), ``recovery_stale`` (its snapshot is gone). Nothing changes on a refusal.
+eligible unspent handoff), ``recovery_stale`` (its snapshot is gone). Nothing changes on a refusal.
 
 ### Method `RecoveryStore.unspent_handoff_branches`
 

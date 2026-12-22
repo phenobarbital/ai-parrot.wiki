@@ -1,6 +1,6 @@
 # parrot.experts.grid.compiler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/experts/grid/compiler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/experts/grid/compiler.py)
 
 Scope grid → FlowDefinition compiler (FEAT-890 M5).
 

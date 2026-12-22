@@ -1,6 +1,6 @@
 # parrot.llm_defaults
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/llm_defaults.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/llm_defaults.py)
 
 Per-component LLM defaults (FEAT-796).
 

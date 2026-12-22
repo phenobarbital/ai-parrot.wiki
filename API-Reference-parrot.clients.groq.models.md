@@ -1,6 +1,6 @@
 # parrot.clients.groq.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-client-groq/src/parrot/clients/groq/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-client-groq/src/parrot/clients/groq/models.py)
 
 ## Class `GroqModel`
 

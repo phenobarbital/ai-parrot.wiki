@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.verdict
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/verdict.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/verdict.py)
 
 Validation verdict: the only test payload a coder seat sees (FEAT-709 M5). Stdlib only.
 
@@ -34,7 +34,7 @@ Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.ValidationVerdict`
 
 ## Function `build_verdict`
 
-Build a verdict with status precedence timed_out > failed > unavailable > passed.
+Build a verdict with status precedence timed_out > blocked > failed > unavailable > passed.
 
 Pytest failures classified entirely as baseline-red are allowed to pass.
 Other runner failures are always unknown because no baseline applies.

@@ -1,6 +1,6 @@
 # parrot.tools.compression
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/compression/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/tools/compression/__init__.py)
 
 Tool-result compression pipeline (FEAT-380).
 

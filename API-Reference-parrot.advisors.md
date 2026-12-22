@@ -1,6 +1,6 @@
 # parrot.advisors
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-advisors/src/parrot/advisors/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-advisors/src/parrot/advisors/__init__.py)
 
 Product Advisor - AI-powered product recommendation system.
 

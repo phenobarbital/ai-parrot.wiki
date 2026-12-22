@@ -1,6 +1,6 @@
 # parrot.experts.contributions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/experts/contributions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/experts/contributions.py)
 
 Expert contribution models and JSON I/O (FEAT-890 M8).
 

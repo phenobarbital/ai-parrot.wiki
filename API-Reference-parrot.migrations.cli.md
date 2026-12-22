@@ -1,6 +1,6 @@
 # parrot.migrations.cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/migrations/cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/migrations/cli.py)
 
 Migration commands in the active Python environment.
 

@@ -1,6 +1,6 @@
 # parrot.clients.amazon.nova.audio
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/nova/audio.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/nova/audio.py)
 
 NovaAudio — bidirectional voice streaming mixin for NovaClient (FEAT-315).
 

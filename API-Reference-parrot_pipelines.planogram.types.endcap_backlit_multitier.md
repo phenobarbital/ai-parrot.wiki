@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.types.endcap_backlit_multitier
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/types/endcap_backlit_multitier.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/types/endcap_backlit_multitier.py)
 
 EndcapBacklitMultitier — backlit header + product shelves composed from the shared cycle stages (FEAT-612).
 

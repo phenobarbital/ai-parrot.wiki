@@ -1,6 +1,6 @@
 # parrot.tools.infographic_recipes
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/infographic_recipes/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/tools/infographic_recipes/__init__.py)
 
 ``parrot.tools.infographic_recipes`` — RecipeRunner (FEAT-324, Module 5).
 

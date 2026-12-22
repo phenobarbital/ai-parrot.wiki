@@ -1,6 +1,6 @@
 # parrot.handlers.infographic
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/handlers/infographic.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/infographic.py)
 
 HTTP handler for get_infographic() generation, plus template and theme
 discovery/registration endpoints.

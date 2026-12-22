@@ -1,6 +1,6 @@
 # parrot.integrations.msteams.commands.knowledge_upload
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/msteams/commands/knowledge_upload.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msteams/commands/knowledge_upload.py)
 
 MS Teams commands for chat-driven knowledge upload (FEAT-647).
 

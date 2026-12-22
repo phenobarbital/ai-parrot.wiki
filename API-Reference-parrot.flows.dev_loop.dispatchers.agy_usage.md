@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.dispatchers.agy_usage
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/agy_usage.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/agy_usage.py)
 
 Decode ``agy --output-format stream-json`` usage (FEAT-966 M3).
 

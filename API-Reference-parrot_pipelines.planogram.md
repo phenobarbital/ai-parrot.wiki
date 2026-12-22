@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/__init__.py)
 
 Planogram Compliance Pipeline exports.
 

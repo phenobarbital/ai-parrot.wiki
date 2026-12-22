@@ -1,6 +1,6 @@
 # parrot.semantic.accounting.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-semantic/src/parrot/semantic/accounting/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-semantic/src/parrot/semantic/accounting/models.py)
 
 Accounting contracts (FEAT-713 spec §2). Standard library and pydantic only.
 

@@ -1,6 +1,6 @@
 # parrot.handlers.studio.conversation
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/conversation.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/conversation.py)
 
 Conversation-memory backend of Studio-built bots and the Studio assistant.
 

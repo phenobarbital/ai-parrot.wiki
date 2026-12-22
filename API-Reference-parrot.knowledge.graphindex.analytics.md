@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.analytics
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/graphindex/analytics.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/graphindex/analytics.py)
 
 Analytics + Report stage for GraphIndex.
 

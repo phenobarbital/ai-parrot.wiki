@@ -1,6 +1,6 @@
 # parrot.outputs.formats.text
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/outputs/formats/text.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/outputs/formats/text.py)
 
 Plain-text output renderer (``OutputMode.TEXT``).
 

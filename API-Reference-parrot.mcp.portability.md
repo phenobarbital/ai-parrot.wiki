@@ -1,6 +1,6 @@
 # parrot.mcp.portability
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/mcp/portability.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/mcp/portability.py)
 
 Shared command-form decision for installer emitters.
 

@@ -1,6 +1,6 @@
 # navrules.storages.memory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/navrules/src/navrules/storages/memory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/navrules/src/navrules/storages/memory.py)
 
 MemoryStorage: in-memory definitions (tests, embedded configs).
 

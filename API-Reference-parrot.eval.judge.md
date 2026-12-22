@@ -1,6 +1,6 @@
 # parrot.eval.judge
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/eval/judge/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/eval/judge/__init__.py)
 
 LLM-judge support: rubric models, cache key and cache backends (FEAT-652).
 

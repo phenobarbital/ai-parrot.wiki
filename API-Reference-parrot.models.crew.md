@@ -1,6 +1,6 @@
 # parrot.models.crew
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/models/crew.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/models/crew.py)
 
 Data models for Agent Crew execution results.
 

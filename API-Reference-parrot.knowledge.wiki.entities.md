@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.entities
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/entities.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/entities.py)
 
 Pure entity vocabulary and frontmatter normalization.
 

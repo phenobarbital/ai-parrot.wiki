@@ -1,6 +1,6 @@
 # parrot.handlers.a2ui_transforms
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/handlers/a2ui_transforms.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/a2ui_transforms.py)
 
 Publish catalogued A2UI ``transform.ref`` modules into STATIC_DIR (FEAT-598 M9).
 

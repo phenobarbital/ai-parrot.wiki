@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.layout
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/layout.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/layout.py)
 
 Validated layout profiles and configuration overrides (FEAT-612).
 

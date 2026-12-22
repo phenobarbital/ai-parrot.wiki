@@ -1,6 +1,6 @@
 # parrot.interfaces.duckdb_engine
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/interfaces/duckdb_engine.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/interfaces/duckdb_engine.py)
 
 In-process DuckDB engine over Arrow (FEAT-713 M1).
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.timing
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/timing.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/timing.py)
 
 Opt-in phase timing records for the wiki and ledger planes (FEAT-902).
 

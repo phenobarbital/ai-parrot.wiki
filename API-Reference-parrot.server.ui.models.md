@@ -1,6 +1,6 @@
 # parrot.server.ui.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/server/ui/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/server/ui/models.py)
 
 Codegen-side response models for Admin UI endpoints without a native
 Pydantic response model.

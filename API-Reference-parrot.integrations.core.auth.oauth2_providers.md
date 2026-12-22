@@ -1,6 +1,6 @@
 # parrot.integrations.core.auth.oauth2_providers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/core/auth/oauth2_providers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/core/auth/oauth2_providers.py)
 
 OAuth2 provider registry for integration authentication flows.
 

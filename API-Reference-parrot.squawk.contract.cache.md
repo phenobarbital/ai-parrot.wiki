@@ -1,6 +1,6 @@
 # parrot.squawk.contract.cache
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-squawk/src/parrot/squawk/contract/cache.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-squawk/src/parrot/squawk/contract/cache.py)
 
 Client-side contract cache: answers catalog_* without a round trip; applies handshake deltas.
 

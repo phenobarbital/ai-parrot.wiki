@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.browser_verifiers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/browser_verifiers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/telegram/browser_verifiers.py)
 
 Concrete browser-identity verifiers for Navigator session JWTs (FEAT-854).
 

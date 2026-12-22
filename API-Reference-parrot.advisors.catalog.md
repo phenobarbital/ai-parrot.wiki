@@ -1,6 +1,6 @@
 # parrot.advisors.catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-advisors/src/parrot/advisors/catalog/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-advisors/src/parrot/advisors/catalog/__init__.py)
 
 Product Catalog module - Product storage and search.
 

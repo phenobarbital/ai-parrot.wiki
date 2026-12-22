@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.identification.detector
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/identification/detector.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/identification/detector.py)
 
 LLM detector: fixture ROI, then box proposals inside it, through the vision adapter (detection_source="llm").
 

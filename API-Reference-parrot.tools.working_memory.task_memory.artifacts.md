@@ -1,6 +1,6 @@
 # parrot.tools.working_memory.task_memory.artifacts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/working_memory/task_memory/artifacts.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/tools/working_memory/task_memory/artifacts.py)
 
 In-memory versioned artifact backend (FEAT-538, decision D1).
 

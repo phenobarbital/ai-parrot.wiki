@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.inline.prompt
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/outputs/a2ui/inline/prompt.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/inline/prompt.py)
 
 System-prompt addon for authoring one inline A2UI component (FEAT-755).
 

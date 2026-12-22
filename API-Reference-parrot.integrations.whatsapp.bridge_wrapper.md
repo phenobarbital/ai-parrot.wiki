@@ -1,6 +1,6 @@
 # parrot.integrations.whatsapp.bridge_wrapper
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/whatsapp/bridge_wrapper.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/whatsapp/bridge_wrapper.py)
 
 WhatsApp Bridge Agent Wrapper.
 

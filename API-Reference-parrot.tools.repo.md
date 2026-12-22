@@ -1,6 +1,6 @@
 # parrot.tools.repo
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/repo/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/tools/repo/__init__.py)
 
 Read-only, cwd-confined repository access for any ``AbstractClient``.
 

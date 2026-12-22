@@ -1,6 +1,6 @@
 # parrot.memory.dream.eligibility
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/memory/dream/eligibility.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/memory/dream/eligibility.py)
 
 Eligibility — which episodes may be consolidated into a brain (FEAT-889 M2).
 

@@ -1,6 +1,6 @@
 # parrot.roost.blackboard
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/roost/blackboard.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/roost/blackboard.py)
 
 Roost blackboard — versioned single-writer keys with ACLs and subscriptions (FEAT-747 M6).
 

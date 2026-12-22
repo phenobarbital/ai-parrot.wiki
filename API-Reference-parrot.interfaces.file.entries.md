@@ -1,6 +1,6 @@
 # parrot.interfaces.file.entries
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/interfaces/file/entries.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/interfaces/file/entries.py)
 
 Backend-neutral file-manager models shared by Graph and Google Drive managers (FEAT-608 M5).
 

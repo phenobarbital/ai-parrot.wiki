@@ -1,6 +1,6 @@
 # parrot.handlers.connections
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/handlers/connections.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/connections.py)
 
 Principal-level connections API (FEAT-773 M6): /api/v1/connections*.
 

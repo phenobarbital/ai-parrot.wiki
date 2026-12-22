@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.feature_launcher
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/feature_launcher.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/feature_launcher.py)
 
 Host-side launcher for one prepared SDD feature worktree.
 

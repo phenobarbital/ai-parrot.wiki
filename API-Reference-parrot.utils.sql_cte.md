@@ -1,6 +1,6 @@
 # parrot.utils.sql_cte
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/utils/sql_cte.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/utils/sql_cte.py)
 
 Scope-aware resolution of SQL common table expression references.
 

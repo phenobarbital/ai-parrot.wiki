@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.decisions.spec_audit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/spec_audit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/spec_audit.py)
 
 One wiring for every decision-audit surface: MCP, CLI and gate script (FEAT-784 M9).
 

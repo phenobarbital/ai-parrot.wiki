@@ -1,6 +1,6 @@
 # parrot.human.channels.teams
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/human/channels/teams.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/human/channels/teams.py)
 
 Teams HITL Human Channel for AI-Parrot.
 

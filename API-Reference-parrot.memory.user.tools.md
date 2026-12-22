@@ -1,6 +1,6 @@
 # parrot.memory.user.tools
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/memory/user/tools.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/memory/user/tools.py)
 
 Request-scoped user-memory tools (FEAT-942 M6): confirmation and prospective intentions.
 

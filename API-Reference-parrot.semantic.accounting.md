@@ -1,6 +1,6 @@
 # parrot.semantic.accounting
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-semantic/src/parrot/semantic/accounting/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-semantic/src/parrot/semantic/accounting/__init__.py)
 
 Accounting metrics layer: chart-of-accounts rollups compiled to deterministic queries (FEAT-713).
 

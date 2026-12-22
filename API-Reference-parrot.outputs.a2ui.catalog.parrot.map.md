@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog.parrot.map
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/map.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/map.py)
 
 A2UI ``Map`` catalog component (Module 5, FEAT-470 TASK-2539 — v1.0 lowering).
 

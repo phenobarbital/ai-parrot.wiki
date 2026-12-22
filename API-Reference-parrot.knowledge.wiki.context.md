@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.context
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/context.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/context.py)
 
 Token-efficient context packing for wiki retrieval results.
 

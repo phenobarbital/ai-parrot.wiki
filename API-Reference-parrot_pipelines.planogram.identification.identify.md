@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.identification.identify
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/identification/identify.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/identification/identify.py)
 
 Stage 2 — structured-input / structured-output identification (full image or Set-of-Marks strips).
 

@@ -1,6 +1,6 @@
 # parrot.manager
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/[PosixPath('/home/runner/work/ai-parrot/ai-parrot/packages/ai-parrot-server/src/parrot/manager')])
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/[PosixPath('/home/runner/work/ai-parrot/ai-parrot/packages/ai-parrot-server/src/parrot/manager')])
 
 ## Submodules
 

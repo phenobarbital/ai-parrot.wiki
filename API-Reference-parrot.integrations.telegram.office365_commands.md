@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.office365_commands
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/telegram/office365_commands.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/telegram/office365_commands.py)
 
 Telegram command handlers for Office365 delegated connection.
 

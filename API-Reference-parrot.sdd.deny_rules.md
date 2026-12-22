@@ -1,6 +1,6 @@
 # parrot.sdd.deny_rules
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/sdd/deny_rules.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/sdd/deny_rules.py)
 
 Over-broad ``Read(...)`` deny rules in Claude Code settings.
 

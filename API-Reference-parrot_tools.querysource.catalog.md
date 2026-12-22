@@ -1,6 +1,6 @@
 # parrot_tools.querysource.catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/querysource/catalog.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/querysource/catalog.py)
 
 Slug catalog over public.queries with explicit tenant checks (spec §3 M4).
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.structural.factory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/structural/factory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/structural/factory.py)
 
 Framework-free namespace-aware service factory for the structural plane.
 

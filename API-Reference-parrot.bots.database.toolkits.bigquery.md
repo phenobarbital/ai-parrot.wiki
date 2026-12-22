@@ -1,6 +1,6 @@
 # parrot.bots.database.toolkits.bigquery
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/bots/database/toolkits/bigquery.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/bots/database/toolkits/bigquery.py)
 
 BigQueryToolkit — BigQuery-specific overrides of ``SQLToolkit``.
 

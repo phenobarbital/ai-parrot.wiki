@@ -1,6 +1,6 @@
 # parrot.bots.studio.tools
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/bots/studio/tools/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/bots/studio/tools/__init__.py)
 
 AgentStudio meta-agent tools (FEAT-467 TASK-2521).
 

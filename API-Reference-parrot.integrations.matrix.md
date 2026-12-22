@@ -1,6 +1,6 @@
 # parrot.integrations.matrix
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/matrix/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/matrix/__init__.py)
 
 Matrix protocol integration for AI-Parrot.
 

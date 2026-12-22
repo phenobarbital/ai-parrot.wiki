@@ -1,6 +1,6 @@
 # parrot.mcp.oauth2_state
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/mcp/oauth2_state.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/mcp/oauth2_state.py)
 
 Shared in-process state for MCP OAuth2 callback coordination.
 

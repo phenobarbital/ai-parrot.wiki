@@ -1,6 +1,6 @@
 # parrot.security.command_sanitizer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/security/command_sanitizer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/security/command_sanitizer.py)
 
 Command Sanitizer — Shared Security Engine (FEAT-252).
 

@@ -1,6 +1,6 @@
 # parrot.clients.amazon.nova._voice_protocol
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/nova/_voice_protocol.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/nova/_voice_protocol.py)
 
 Compatibility for Bedrock gateway errors in the optional voice SDK.
 

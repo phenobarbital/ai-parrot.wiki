@@ -1,7 +1,7 @@
 # Technical Reference
 
-Release: `3.1.0`
-Commit: `94465b06fbe4d3a0aa898068662c98af7236767f`
+Release: `3.1.1`
+Commit: `5acf91d3260d539b8416ec16a61ff59ba86e7f29`
 [Informative site](https://phenobarbital.github.io/ai-parrot/docs/)
 
 
@@ -259,11 +259,12 @@ Commit: `94465b06fbe4d3a0aa898068662c98af7236767f`
 
 ## Server & APIs
 
-24 page(s)
+26 page(s)
 
 - [API Endpoints Reference](Server-%26-APIs-API-Endpoints-Reference)
 - [Admin UI (FEAT 468)](Server-%26-APIs-Admin-UI-%28FEAT-468%29)
 - [AgentTalk scoped agent instances](Server-%26-APIs-AgentTalk-scoped-agent-instances)
+- [Standalone AgentTalk JavaScript SDK](Server-%26-APIs-Standalone-AgentTalk-JavaScript-SDK)
 - [AgentTalk Streaming](Server-%26-APIs-AgentTalk-Streaming)
 - [Infographic Render Endpoint — Reference](Server-%26-APIs-Infographic-Render-Endpoint-%E2%80%94-Reference)
 - [EventBus v2 Configuration Reference (`[bus]` / `[bus.alerts]`)](Server-%26-APIs-EventBus-v2-Configuration-Reference-%28%60%5Bbus%5D%60-%60%5Bbus.alerts%5D%60%29)
@@ -285,6 +286,7 @@ Commit: `94465b06fbe4d3a0aa898068662c98af7236767f`
 - [WhatsApp Integration Implementation Summary](Server-%26-APIs-WhatsApp-Integration-Implementation-Summary)
 - [WhatsApp Integration for AI Parrot](Server-%26-APIs-WhatsApp-Integration-for-AI-Parrot)
 - [P3 — parrot admin ui inventory (canvases / A2UI / infographic / builders)](Server-%26-APIs-P3-%E2%80%94-parrot-admin-ui-inventory-%28canvases-A2UI-infographic-builders%29)
+- [Standalone HTML authentication SDK](Server-%26-APIs-Standalone-HTML-authentication-SDK)
 
 
 ## Integrations
@@ -505,7 +507,7 @@ Commit: `94465b06fbe4d3a0aa898068662c98af7236767f`
 
 ## API Reference
 
-3496 page(s)
+3495 page(s)
 
 - [API Reference](API-Reference)
 

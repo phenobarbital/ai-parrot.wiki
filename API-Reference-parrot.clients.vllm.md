@@ -1,6 +1,6 @@
 # parrot.clients.vllm
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-client-vllm/src/parrot/clients/vllm/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-client-vllm/src/parrot/clients/vllm/__init__.py)
 
 ## Alias `vLLMClient`
 

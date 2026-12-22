@@ -1,6 +1,6 @@
 # parrot.handlers.semantic
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/handlers/semantic.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/semantic.py)
 
 Authenticated semantic-layer HTTP views with trusted session identity.
 

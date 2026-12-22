@@ -1,6 +1,6 @@
 # parrot.manager.manager
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/manager/manager.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/manager/manager.py)
 
 Chatbot Manager.
 
@@ -1097,6 +1097,14 @@ Re-exported from [`parrot.auth.session_identity.resolve_user_id`](API-Reference-
 ## Alias `setup_admin_ui`
 
 Re-exported from [`parrot.server.ui.setup_admin_ui`](API-Reference-parrot.server.ui).
+
+## Alias `setup_agenttalk_sdk`
+
+Re-exported from [`parrot.server.ui.serving.setup_agenttalk_sdk`](API-Reference-parrot.server.ui.serving).
+
+## Alias `setup_auth_sdk`
+
+Re-exported from [`parrot.server.ui.serving.setup_auth_sdk`](API-Reference-parrot.server.ui.serving).
 
 ## Alias `setup_credentials_routes`
 

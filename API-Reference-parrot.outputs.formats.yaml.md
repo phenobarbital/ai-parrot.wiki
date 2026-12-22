@@ -1,6 +1,6 @@
 # parrot.outputs.formats.yaml
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/outputs/formats/yaml.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/outputs/formats/yaml.py)
 
 ## Alias `BaseRenderer`
 

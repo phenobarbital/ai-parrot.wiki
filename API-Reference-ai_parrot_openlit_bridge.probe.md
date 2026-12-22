@@ -1,6 +1,6 @@
 # ai_parrot_openlit_bridge.probe
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-openlit-bridge/src/ai_parrot_openlit_bridge/probe.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-openlit-bridge/src/ai_parrot_openlit_bridge/probe.py)
 
 OTLP endpoint validation probe.
 

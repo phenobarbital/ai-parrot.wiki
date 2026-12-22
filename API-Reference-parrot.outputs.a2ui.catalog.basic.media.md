@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog.basic.media
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/basic/media.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/basic/media.py)
 
 A2UI v1.0 Basic Catalog — media/text primitives (TASK-2536).
 

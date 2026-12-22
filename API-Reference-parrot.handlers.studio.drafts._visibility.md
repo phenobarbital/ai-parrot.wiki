@@ -1,6 +1,6 @@
 # parrot.handlers.studio.drafts._visibility
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/drafts/_visibility.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/drafts/_visibility.py)
 
 ``PATCH /drafts/{name}/visibility`` — owner-controlled visibility of a declarative draft (FEAT-605 G4, AC9).
 

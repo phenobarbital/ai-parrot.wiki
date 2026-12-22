@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.inbox.pages
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/inbox/pages.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/inbox/pages.py)
 
 Stable document pages and their asserted graph neighbourhood.
 

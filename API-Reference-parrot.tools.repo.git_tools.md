@@ -1,6 +1,6 @@
 # parrot.tools.repo.git_tools
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/repo/git_tools.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/tools/repo/git_tools.py)
 
 Local git history helpers: ref validation, argv builders, output parsers.
 

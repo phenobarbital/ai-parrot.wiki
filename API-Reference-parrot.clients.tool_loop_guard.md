@@ -1,6 +1,6 @@
 # parrot.clients.tool_loop_guard
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/clients/tool_loop_guard.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/clients/tool_loop_guard.py)
 
 Per-request tool-loop spiral guards shared by every LLM client (FEAT-1013).
 
@@ -61,6 +61,7 @@ Attributes:
 | Attribute | Type | Description |
 | --- | --- | --- |
 | `enabled` | `bool` | Return ``True`` when the config is enabled and the guard was not suspended. |
+| `has_efficiency` | `bool` | Return ``True`` when request-local efficiency state is attached (whatever ``enabled`` says). |
 | `config` | `ToolLoopGuardConfig` | Return the active ``ToolLoopGuardConfig``. |
 
 ### Method `ToolLoopGuard.suspend`
@@ -119,6 +120,84 @@ Return ``True`` when every decision of a non-empty round was refused or exhauste
 | `round_decisions` | `Sequence[ToolGuardDecision]` |  |  |
 
 Returns: `bool`
+
+### Method `ToolLoopGuard.attach_efficiency`
+
+Attach request-local efficiency state; ``max_rounds`` is already the minimum of every ceiling.
+
+`attach_efficiency(policy: ToolEfficiencyPolicy, *, max_rounds: int, coverage: Optional[Callable[[Sequence[Tuple[Any, ToolResult]]], bool]]) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `policy` | `ToolEfficiencyPolicy` |  |  |
+| `max_rounds` | `int` |  |  |
+| `coverage` | `Optional[Callable[[Sequence[Tuple[Any, ToolResult]]], bool]]` |  |  |
+
+### Method `ToolLoopGuard.memo_get`
+
+Return a deep copy of a stored successful read, or ``None`` (no state, disabled, or miss).
+
+`memo_get(key: str) -> Optional[ToolResult]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `key` | `str` |  |  |
+
+Returns: `Optional[ToolResult]`
+
+### Method `ToolLoopGuard.memo_put`
+
+Store a qualifying result; return ``False`` when it is not stored (unsafe, oversized or unserializable).
+
+`memo_put(key: str, result: ToolResult) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `key` | `str` |  |  |
+| `result` | `ToolResult` |  |  |
+
+Returns: `bool`
+
+### Method `ToolLoopGuard.memo_invalidate`
+
+Drop every stored read (a mutation, manifest or scope change happened).
+
+`memo_invalidate() -> None`
+
+### Method `ToolLoopGuard.record_round_result`
+
+Record one dispatch of the current round; a non-ToolResult is recorded as untrusted (``None``).
+
+`record_round_result(tool: Any, result: Any) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `tool` | `Any` |  |  |
+| `result` | `Any` |  |  |
+
+### Method `ToolLoopGuard.close_efficiency_round`
+
+Return ``(complete, pending_required)`` for the round just executed and start a new round.
+
+``expected`` is the number of calls the model requested this round. A call that never reached the
+recording point (refused, blocked, raised or unknown) leaves fewer records than ``expected``: that
+is a partial round and is never complete.
+
+`close_efficiency_round(expected: Optional[int] = None) -> Tuple[bool, bool]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `expected` | `Optional[int]` | `None` |  |
+
+Returns: `Tuple[bool, bool]`
+
+### Method `ToolLoopGuard.final_round_verdict`
+
+Verdict for the request's last round: close pending records, else reuse the last closed verdict.
+
+`final_round_verdict() -> Tuple[bool, bool]`
+
+Returns: `Tuple[bool, bool]`
 
 ### Method `ToolLoopGuard.should_synthesize`
 
@@ -189,6 +268,26 @@ Fields:
 
 Re-exported from [`parrot.tools.abstract.ToolResult`](API-Reference-parrot.tools.abstract).
 
+## Function `active_efficiency_guard`
+
+Return the guard of the current dispatch only when it carries enabled efficiency state.
+
+`active_efficiency_guard() -> Optional[ToolLoopGuard]`
+
+Returns: `Optional[ToolLoopGuard]`
+
+## Function `bind_active_guard`
+
+Expose ``guard`` to ToolManager for one dispatch; return the reset token.
+
+`bind_active_guard(guard: Optional[ToolLoopGuard]) -> Token`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `guard` | `Optional[ToolLoopGuard]` |  |  |
+
+Returns: `Token`
+
 ## Function `canonical_call_signature`
 
 Return a deterministic key for ``(tool_name, args)``; nested key order never changes it.
@@ -221,6 +320,16 @@ least one of ``_COLLECTION_KEYS`` / ``total`` is present, every present collecti
 | `result` | `Any` |  |  |
 
 Returns: `Tuple[bool, bool, str]`
+
+## Function `reset_active_guard`
+
+Restore the previous active guard; tolerate a token from another context.
+
+`reset_active_guard(token: Token) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `token` | `Token` |  |  |
 
 ## Function `take_round_decision`
 

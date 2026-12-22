@@ -1,6 +1,6 @@
 # parrot.knowledge.manuals
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/manuals/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/manuals/__init__.py)
 
 Manuals knowledge plane — equipment procedure graph (FEAT-601).
 

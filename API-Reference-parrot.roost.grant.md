@@ -1,6 +1,6 @@
 # parrot.roost.grant
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/roost/grant.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/roost/grant.py)
 
 Caller-side inter-agent grant (FEAT-747 M4). Configuration, never model-visible.
 

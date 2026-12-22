@@ -1,6 +1,6 @@
 # parrot.bots.flows.plan.delegate.node
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/bots/flows/plan/delegate/node.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/bots/flows/plan/delegate/node.py)
 
 ``DelegateToolNode`` — a runtime-decided tool call inside an ExecutionPlan (FEAT-590).
 

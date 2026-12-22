@@ -1,6 +1,6 @@
 # parrot.memory.user.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/memory/user/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/memory/user/models.py)
 
 Cross-session user knowledge, candidates, commands and durable receipts.
 

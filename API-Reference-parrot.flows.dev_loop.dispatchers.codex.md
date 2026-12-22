@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.dispatchers.codex
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/codex.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/codex.py)
 
 CodexCodeDispatcher — orchestration glue between AgentsFlow and Codex CLI.
 

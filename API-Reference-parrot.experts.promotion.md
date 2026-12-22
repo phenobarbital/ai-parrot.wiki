@@ -1,6 +1,6 @@
 # parrot.experts.promotion
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/experts/promotion.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/experts/promotion.py)
 
 Finding → inferred decision (FEAT-890 M10).
 

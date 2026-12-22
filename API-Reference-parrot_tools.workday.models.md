@@ -1,6 +1,6 @@
 # parrot_tools.workday.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/workday/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/workday/models.py)
 
 Workday Response Models and Structured Output Parser
 

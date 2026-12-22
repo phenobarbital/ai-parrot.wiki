@@ -1,6 +1,6 @@
 # parrot.clients.amazon.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/client.py)
 
 Amazon provider aggregator module (FEAT-523 folder convention, TASK-2845).
 

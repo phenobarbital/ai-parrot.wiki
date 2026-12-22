@@ -1,6 +1,6 @@
 # parrot.memory.agent_memory.factory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/memory/agent_memory/factory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/memory/agent_memory/factory.py)
 
 Construct explicitly enabled memory resources with deterministic ownership.
 

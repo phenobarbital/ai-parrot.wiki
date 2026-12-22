@@ -1,6 +1,6 @@
 # parrot.tools.echo_tools
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/echo_tools.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/tools/echo_tools.py)
 
 Lightweight diagnostic tools for smoke-testing the agent pipeline.
 

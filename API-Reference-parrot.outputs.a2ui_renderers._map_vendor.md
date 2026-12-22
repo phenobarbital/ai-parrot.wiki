@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui_renderers._map_vendor
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-visualizations/src/parrot/outputs/a2ui_renderers/_map_vendor.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-visualizations/src/parrot/outputs/a2ui_renderers/_map_vendor.py)
 
 Name -> locally-vendored-file mapping for folium's default CDN resources
 (FEAT-522, TASK-2785).

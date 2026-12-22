@@ -1,6 +1,6 @@
 # parrot.sdd
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/sdd/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/sdd/__init__.py)
 
 SDD (Spec-Driven Development) flow support shipped inside ai-parrot (FEAT-633).
 

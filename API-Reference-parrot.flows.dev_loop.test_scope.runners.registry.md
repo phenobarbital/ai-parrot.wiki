@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.runners.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/runners/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/runners/registry.py)
 
 Runner registry: built-ins merged with `.parrot/test_runners.toml` (FEAT-709 M1). Stdlib only.
 

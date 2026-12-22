@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.pool
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/pool.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/pool.py)
 
 Execution pool runtime with private state, reservations and suspensions (FEAT-559 M2).
 
@@ -19,6 +19,10 @@ Re-exported from [`parrot.knowledge.wiki.ledger.coder_suspensions.CoderSuspensio
 ## Alias `ComplexityAssessment`
 
 Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.ComplexityAssessment`](API-Reference-parrot.flows.dev_loop.sdd_coder.complexity_models).
+
+## Alias `ComplexityPolicy`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.ComplexityPolicy`](API-Reference-parrot.flows.dev_loop.sdd_coder.complexity_models).
 
 ## Class `ExecutionPool`
 
@@ -39,6 +43,7 @@ with any other pool instance.
 | `suspension_store` | `CoderSuspensionStore` |  | Durable suspension history store. |
 | `initial_exclusions` | `List[ModelKey]` |  | Models already suspended (from durable history) before this execution began; immutable for this execution's lifetime -- only `suspend()` adds further, execution-local exclusions on top of these. |
 | `inherited_records` | `Sequence[SuspensionRecord]` | `()` | The durable `SuspensionRecord`s behind `initial_exclusions` (FEAT-599 / FEAT-559 AC-12). Display and attribution only: a key listed here but absent from `initial_exclusions` is NOT excluded. |
+| `rotation_anchors` | `Sequence[str]` | `()` | Saved cursor labels when reopening this execution. |
 
 Attributes:
 
@@ -51,6 +56,7 @@ Attributes:
 | `generation` | `int` | Current generation counter; increments on every suspension, invalidating cached plans. |
 | `status` | `ExecutionStatus` | Current lifecycle state (``active`` / ``exhausted`` / ``recovery_required`` / ``closed``). |
 | `seats` | `List[RosterSeat]` | A copy of this pool's effective seats (probed, before any exclusion). |
+| `complexity` | `ComplexityPolicy` | A copy of the complexity policy snapshotted for this execution. |
 | `persistence_degraded` | `bool` | True once a durable write (snapshot or suspension) failed and has not been retried successfully. |
 
 ### Method `ExecutionPool.resolve_admission`
@@ -186,11 +192,7 @@ Returns: `SuspensionReceipt`
 
 ### Method `ExecutionPool.assigner`
 
-Return the cached `ChunkAssigner` over currently eligible seats, or `None` when exhausted.
-
-Never constructs a `ChunkAssigner` over an empty seat list (its
-constructor rejects that) -- an exhausted/all-suspended-or-busy pool
-is represented as `None`, not as an empty assigner or a raised error.
+Project the reservation rings onto a snapshot of currently free seats.
 
 `assigner() -> Optional[ChunkAssigner]`
 
@@ -336,6 +338,10 @@ Re-exported from [`parrot.knowledge.wiki.ledger.coder_suspensions.SuspensionRece
 ## Alias `SuspensionRecord`
 
 Re-exported from [`parrot.knowledge.wiki.ledger.coder_suspensions.SuspensionRecord`](API-Reference-parrot.knowledge.wiki.ledger.coder_suspensions).
+
+## Alias `advance_reservation_ring`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.roster.advance_reservation_ring`](API-Reference-parrot.flows.dev_loop.sdd_coder.roster).
 
 ## Function `effective_key`
 

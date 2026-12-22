@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.techwiki_check
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/sdd/scripts/techwiki_check.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/sdd/scripts/techwiki_check.py)
 
 CLI shim for ``parrot sdd techwiki check``.
 

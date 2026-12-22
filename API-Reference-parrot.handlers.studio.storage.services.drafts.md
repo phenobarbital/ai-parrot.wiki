@@ -1,6 +1,6 @@
 # parrot.handlers.studio.storage.services.drafts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/storage/services/drafts.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/storage/services/drafts.py)
 
 StudioDraftService (spec §2.5, §2.5a): declarative drafts and atomic activation.
 

@@ -1,6 +1,6 @@
 # parrot.handlers.models._encrypted_field
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/handlers/models/_encrypted_field.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/models/_encrypted_field.py)
 
 Transparent authenticated encryption for postgres TEXT columns.
 

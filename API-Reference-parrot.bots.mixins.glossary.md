@@ -1,6 +1,6 @@
 # parrot.bots.mixins.glossary
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/bots/mixins/glossary.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/bots/mixins/glossary.py)
 
 GlossaryMixin — inject definitions of internal terms found in the question (FEAT-917).
 

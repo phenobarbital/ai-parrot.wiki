@@ -1,6 +1,6 @@
 # parrot.clients.amazon.bedrock
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/bedrock.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/bedrock.py)
 
 Native AWS Bedrock Converse API client for AI-Parrot (FEAT-302, FEAT-315).
 

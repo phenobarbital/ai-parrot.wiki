@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.roblox.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/roblox/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/roblox/models.py)
 
 Typed data contracts shared by the Roblox mapping and API tracks (FEAT-532).
 

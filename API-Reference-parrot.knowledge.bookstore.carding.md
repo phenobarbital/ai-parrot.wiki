@@ -1,6 +1,6 @@
 # parrot.knowledge.bookstore.carding
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/bookstore/carding.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/bookstore/carding.py)
 
 Card derivation helpers — slugs, ToC digests, and LLM carding.
 

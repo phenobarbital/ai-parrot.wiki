@@ -1,6 +1,6 @@
 # parrot.memory.compaction.policies
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/memory/compaction/policies.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/memory/compaction/policies.py)
 
 Per-tool prune policies for per-turn conversation compaction (FEAT-525).
 

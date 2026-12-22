@@ -1,6 +1,6 @@
 # parrot.integrations.devloop.process
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/devloop/process.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/devloop/process.py)
 
 Headless child supervisor (spec §3 Module 6; design research S7/S8).
 

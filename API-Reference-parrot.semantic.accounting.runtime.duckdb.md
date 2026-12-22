@@ -1,6 +1,6 @@
 # parrot.semantic.accounting.runtime.duckdb
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-semantic/src/parrot/semantic/accounting/runtime/duckdb.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-semantic/src/parrot/semantic/accounting/runtime/duckdb.py)
 
 DuckDB target for accounting queries (FEAT-713 M6).
 

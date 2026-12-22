@@ -1,6 +1,6 @@
 # parrot_tools.contracts.agent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/contracts/agent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/contracts/agent.py)
 
 The ReAct contracts agent for chat and MCP (FEAT-539 M10).
 

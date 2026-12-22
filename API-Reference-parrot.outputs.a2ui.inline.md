@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.inline
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/outputs/a2ui/inline/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/inline/__init__.py)
 
 Inline A2UI component authoring for a single chat turn (FEAT-755).
 

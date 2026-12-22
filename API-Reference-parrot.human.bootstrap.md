@@ -1,6 +1,6 @@
 # parrot.human.bootstrap
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/human/bootstrap.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/human/bootstrap.py)
 
 One-call wiring of a HITL escalation policy: channel, notify config, policy and tools.
 

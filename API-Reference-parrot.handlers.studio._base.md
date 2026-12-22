@@ -1,6 +1,6 @@
 # parrot.handlers.studio._base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/_base/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/_base/__init__.py)
 
 Studio shared base view — session/ownership/PBAC helpers (FEAT-467 TASK-2511).
 

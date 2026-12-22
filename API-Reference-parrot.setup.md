@@ -1,6 +1,6 @@
 # parrot.setup
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/setup/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/setup/__init__.py)
 
 parrot.setup — Interactive first-time setup wizard for AI-Parrot.
 

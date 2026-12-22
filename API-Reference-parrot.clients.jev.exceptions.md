@@ -1,6 +1,6 @@
 # parrot.clients.jev.exceptions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-client-jev/src/parrot/clients/jev/exceptions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-client-jev/src/parrot/clients/jev/exceptions.py)
 
 Exceptions raised by :class:`~parrot.clients.jev.JevClient`.
 

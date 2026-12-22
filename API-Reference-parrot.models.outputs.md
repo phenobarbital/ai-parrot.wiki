@@ -1,6 +1,6 @@
 # parrot.models.outputs
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/models/outputs.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/models/outputs.py)
 
 ## Class `BoundingBox`
 

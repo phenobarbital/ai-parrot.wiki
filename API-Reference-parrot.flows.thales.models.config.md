@@ -1,6 +1,6 @@
 # parrot.flows.thales.models.config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/thales/models/config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/thales/models/config.py)
 
 Run configuration contract for the "Thales" research flow (FEAT-425).
 

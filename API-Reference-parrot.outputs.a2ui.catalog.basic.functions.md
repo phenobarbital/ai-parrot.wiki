@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog.basic.functions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/basic/functions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/basic/functions.py)
 
 A2UI v1.0 Basic Catalog — renderer-side ``FunctionEvaluator`` (TASK-2537).
 

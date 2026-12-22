@@ -1,6 +1,6 @@
 # parrot.registry.routing.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/registry/routing/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/registry/routing/models.py)
 
 Pydantic v2 data models for the FEAT-111 store-level router.
 

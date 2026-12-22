@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.glossary.markdown
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/glossary/markdown.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/glossary/markdown.py)
 
 Markdown term files: one sense per file, YAML frontmatter (FEAT-917).
 

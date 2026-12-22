@@ -1,6 +1,6 @@
 # navrules.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/navrules/src/navrules/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/navrules/src/navrules/registry.py)
 
 Registry of computed-value functions addressable by string path.
 

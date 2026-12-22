@@ -1,6 +1,6 @@
 # parrot.memory.gate
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/memory/gate.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/memory/gate.py)
 
 Deterministic consolidation gate (FEAT-942): decides what may reach a consolidation LLM.
 

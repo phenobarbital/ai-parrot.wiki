@@ -1,6 +1,6 @@
 # parrot.tools.json_tool
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/json_tool.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/tools/json_tool.py)
 
 Serialize JSON data using a tool schema compatible with strict function calling.
 

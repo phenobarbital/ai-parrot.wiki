@@ -1,6 +1,6 @@
 # parrot.setup.providers.openrouter
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/setup/providers/openrouter.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/setup/providers/openrouter.py)
 
 OpenRouter provider wizard for parrot setup.
 

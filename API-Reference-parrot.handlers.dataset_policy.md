@@ -1,6 +1,6 @@
 # parrot.handlers.dataset_policy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/handlers/dataset_policy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/dataset_policy.py)
 
 Dataset PBAC for session DatasetManagers, shared by AgentTalk and the dataset endpoints.
 

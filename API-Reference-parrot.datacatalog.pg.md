@@ -1,6 +1,6 @@
 # parrot.datacatalog.pg
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/datacatalog/pg.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/datacatalog/pg.py)
 
 Postgres catalog store with bound values and per-operation async connections.
 

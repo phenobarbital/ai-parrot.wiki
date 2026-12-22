@@ -1,6 +1,6 @@
 # parrot.autonomous.redis_jobs
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/autonomous/redis_jobs.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/autonomous/redis_jobs.py)
 
 ## Class `RedisJobInjector`
 

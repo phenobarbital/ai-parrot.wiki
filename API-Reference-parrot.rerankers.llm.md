@@ -1,6 +1,6 @@
 # parrot.rerankers.llm
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-embeddings/src/parrot/rerankers/llm.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-embeddings/src/parrot/rerankers/llm.py)
 
 LLM-based debug reranker implementation.
 

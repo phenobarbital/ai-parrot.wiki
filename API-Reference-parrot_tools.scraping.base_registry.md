@@ -1,6 +1,6 @@
 # parrot_tools.scraping.base_registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/scraping/base_registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/scraping/base_registry.py)
 
 BasePlanRegistry — Generic disk-backed plan registry.
 

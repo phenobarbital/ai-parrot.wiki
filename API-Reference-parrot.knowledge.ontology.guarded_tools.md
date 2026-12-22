@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.guarded_tools
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/ontology/guarded_tools.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/ontology/guarded_tools.py)
 
 Request-local, policy-guarded tools for governed ontology agents (FEAT-1007 M4).
 
@@ -22,11 +22,27 @@ Raises PermissionError to deny a call, ValueError for a malformed argument.
 
 ## Attribute `GuardFactory`
 
-Build a named guard from one compatible grant and the policies granting its exact tool.
+Build a named guard (an argument Guard, or a NamedGuard with argument and/or result checks) from one grant.
 
 ## Alias `MergedOntology`
 
 Re-exported from [`parrot.knowledge.ontology.schema.MergedOntology`](API-Reference-parrot.knowledge.ontology.schema).
+
+## Class `NamedGuard`
+
+What a GuardFactory may return when its guard also (or only) checks results.
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `arguments` | `Guard \| None` | `None` |  |
+| `result` | `ResultGuard \| None` | `None` |  |
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `arguments` | `Guard \| None` | `None` |  |
+| `result` | `ResultGuard \| None` | `None` |  |
 
 ## Class `OntologyToolBuilder`
 
@@ -100,6 +116,7 @@ Wrap a local read-only tool; run ontology guards before it; keep its framework g
 | --- | --- | --- | --- |
 | `inner` | `AbstractTool` |  |  |
 | `guards` | `Sequence[Guard]` | `()` |  |
+| `result_guards` | `Sequence[ResultGuard]` | `()` |  |
 | `policy_note` | `str \| None` | `None` |  |
 
 ### Method `PolicyGuardedTool.get_schema`
@@ -113,6 +130,10 @@ Returns: `dict[str, Any]`
 ## Alias `Principal`
 
 Re-exported from [`parrot.knowledge.ontology.principal.Principal`](API-Reference-parrot.knowledge.ontology.principal).
+
+## Attribute `ResultGuard`
+
+Check one call's guarded kwargs and the inner tool's raw result; raise PermissionError to withhold it.
 
 ## Class `SourceUnavailable`
 

@@ -1,6 +1,6 @@
 # parrot.voice.tts.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/voice/tts/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/voice/tts/models.py)
 
 TTS Data Models.
 

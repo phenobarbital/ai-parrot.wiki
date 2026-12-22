@@ -1,6 +1,6 @@
 # parrot.tools.databasequery.sources.mssql
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/databasequery/sources/mssql.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/tools/databasequery/sources/mssql.py)
 
 Microsoft SQL Server database source for DatabaseToolkit.
 

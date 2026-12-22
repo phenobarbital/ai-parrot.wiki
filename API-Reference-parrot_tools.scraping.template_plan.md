@@ -1,6 +1,6 @@
 # parrot_tools.scraping.template_plan
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/scraping/template_plan.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/scraping/template_plan.py)
 
 TemplatePlan & ParamSpec — parameterized scraping plan templates.
 

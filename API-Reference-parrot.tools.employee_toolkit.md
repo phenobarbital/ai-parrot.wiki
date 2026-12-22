@@ -1,6 +1,6 @@
 # parrot.tools.employee_toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/employee_toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/tools/employee_toolkit.py)
 
 Employee directory tools with per-target authorization (FEAT-999).
 

@@ -1,6 +1,6 @@
 # parrot.experts.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/experts/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/experts/registry.py)
 
 ExpertRegistry: discover, seed, build and register domain experts (FEAT-778 M2).
 

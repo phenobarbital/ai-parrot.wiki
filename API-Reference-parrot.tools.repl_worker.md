@@ -1,6 +1,6 @@
 # parrot.tools.repl_worker
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/repl_worker/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/tools/repl_worker/__init__.py)
 
 Persistent-worker sandbox for ``PythonREPLTool`` (FEAT-380 Sandbox Hardening).
 

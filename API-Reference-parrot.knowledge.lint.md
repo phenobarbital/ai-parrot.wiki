@@ -1,6 +1,6 @@
 # parrot.knowledge.lint
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/lint/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/lint/__init__.py)
 
 Shared, backend-agnostic lint engine for the wiki graph (FEAT-625).
 

@@ -1,6 +1,6 @@
 # parrot.flows.dev_flow.complementary_research
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_flow/complementary_research.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_flow/complementary_research.py)
 
 ``ComplementaryResearchCoordinator`` — the shared research seam (FEAT-482 Module 4).
 

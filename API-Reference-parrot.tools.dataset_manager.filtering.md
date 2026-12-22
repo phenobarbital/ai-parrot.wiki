@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.filtering
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/dataset_manager/filtering/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/tools/dataset_manager/filtering/__init__.py)
 
 DatasetManager common-field filtering sub-package (FEAT-225).
 

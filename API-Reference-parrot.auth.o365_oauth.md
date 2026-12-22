@@ -1,6 +1,6 @@
 # parrot.auth.o365_oauth
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/auth/o365_oauth.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/auth/o365_oauth.py)
 
 Office 365 (Microsoft Graph) OAuth 2.0 manager with PKCE.
 

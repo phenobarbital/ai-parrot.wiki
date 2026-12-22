@@ -1,6 +1,6 @@
 # parrot.embeddings.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/embeddings/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/embeddings/registry.py)
 
 EmbeddingRegistry — Process-wide singleton for embedding model caching.
 

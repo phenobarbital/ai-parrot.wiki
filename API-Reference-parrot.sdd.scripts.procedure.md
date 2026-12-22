@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.procedure
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/sdd/scripts/procedure.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/sdd/scripts/procedure.py)
 
 ``parrot sdd procedure`` — build, inspect and check the procedure graph (FEAT-891).
 

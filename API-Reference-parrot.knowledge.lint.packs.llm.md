@@ -1,6 +1,6 @@
 # parrot.knowledge.lint.packs.llm
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/lint/packs/llm.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/lint/packs/llm.py)
 
 LLM contradiction pack — opt-in, pair-capped (FEAT-625).
 

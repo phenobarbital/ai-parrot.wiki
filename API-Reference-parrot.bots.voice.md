@@ -1,6 +1,6 @@
 # parrot.bots.voice
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/bots/voice.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/bots/voice.py)
 
 VoiceBot - Bot implementation with voice interaction capabilities.
 

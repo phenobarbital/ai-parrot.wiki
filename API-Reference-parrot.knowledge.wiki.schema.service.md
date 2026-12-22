@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.schema.service
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/schema/service.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/schema/service.py)
 
 Schema-plane application service backed by :class:`SchemaStore`.
 

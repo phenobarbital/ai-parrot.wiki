@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.builder
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/pageindex/builder.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/builder.py)
 
 PageIndex tree builder — LLM-agnostic port of the page_index pipeline.
 

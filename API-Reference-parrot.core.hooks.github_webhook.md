@@ -1,6 +1,6 @@
 # parrot.core.hooks.github_webhook
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/core/hooks/github_webhook.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/core/hooks/github_webhook.py)
 
 GitHub webhook hook — receives and parses GitHub pull_request events.
 

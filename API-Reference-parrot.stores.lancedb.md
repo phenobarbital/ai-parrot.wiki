@@ -1,6 +1,6 @@
 # parrot.stores.lancedb
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-embeddings/src/parrot/stores/lancedb.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-embeddings/src/parrot/stores/lancedb.py)
 
 LanceDB backend: lifecycle, collection setup and compatibility normalization.
 

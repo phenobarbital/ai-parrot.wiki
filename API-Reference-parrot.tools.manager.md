@@ -1,6 +1,6 @@
 # parrot.tools.manager
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/manager.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/tools/manager.py)
 
 ## Alias `AMBIENT_PERMISSION_CONTEXT`
 

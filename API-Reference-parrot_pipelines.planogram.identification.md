@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.identification
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/identification/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/identification/__init__.py)
 
 Identification stage of the planogram cycle: vision adapter, strategies, fallback detector, verification.
 

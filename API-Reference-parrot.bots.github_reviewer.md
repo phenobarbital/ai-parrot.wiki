@@ -1,6 +1,6 @@
 # parrot.bots.github_reviewer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/bots/github_reviewer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/bots/github_reviewer.py)
 
 GitHub Code Reviewer agent.
 

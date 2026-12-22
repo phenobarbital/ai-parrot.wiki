@@ -1,6 +1,6 @@
 # parrot.integrations.matrix.crew
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/__init__.py)
 
 Matrix multi-agent crew integration package.
 

@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.workday.config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/config.py)
 
 WorkdayConfig — credential + tenant configuration for WorkdayService.
 

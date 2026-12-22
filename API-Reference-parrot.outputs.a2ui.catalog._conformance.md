@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog._conformance
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/_conformance.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/_conformance.py)
 
 Pure conformance validation for the Parrot A2UI catalog (FEAT-950, Module 3).
 

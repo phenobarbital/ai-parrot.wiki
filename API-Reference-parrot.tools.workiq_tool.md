@@ -1,6 +1,6 @@
 # parrot.tools.workiq_tool
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/workiq_tool.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/tools/workiq_tool.py)
 
 Work IQ MCP credential adapter tool for the A2A per-user credential bridge.
 

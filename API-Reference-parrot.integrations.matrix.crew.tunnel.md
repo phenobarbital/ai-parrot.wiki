@@ -1,6 +1,6 @@
 # parrot.integrations.matrix.crew.tunnel
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/tunnel.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/tunnel.py)
 
 Private agent-to-agent tunnels for the Matrix agent swarm (FEAT-463).
 

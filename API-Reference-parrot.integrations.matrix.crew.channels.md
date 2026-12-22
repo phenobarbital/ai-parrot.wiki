@@ -1,6 +1,6 @@
 # parrot.integrations.matrix.crew.channels
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/channels.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/channels.py)
 
 Channel Manager for Matrix agent swarm channels (FEAT-463).
 

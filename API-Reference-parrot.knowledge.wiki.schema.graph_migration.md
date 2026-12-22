@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.schema.graph_migration
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/schema/graph_migration.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/schema/graph_migration.py)
 
 One-shot migration of the legacy schema catalog into graph ownership.
 

@@ -1,6 +1,6 @@
 # parrot.bots.flows.core.checkpoint.store.redis
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/bots/flows/core/checkpoint/store/redis.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/bots/flows/core/checkpoint/store/redis.py)
 
 RedisCheckpointStore — ephemeral tier (FEAT-399, TASK-2049).
 

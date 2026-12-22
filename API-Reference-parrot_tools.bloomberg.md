@@ -1,6 +1,6 @@
 # parrot_tools.bloomberg
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/bloomberg.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/bloomberg.py)
 
 ## Class `BloombergTool`
 

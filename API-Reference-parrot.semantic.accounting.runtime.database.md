@@ -1,6 +1,6 @@
 # parrot.semantic.accounting.runtime.database
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-semantic/src/parrot/semantic/accounting/runtime/database.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-semantic/src/parrot/semantic/accounting/runtime/database.py)
 
 Database target for accounting queries through the shipped semantic Executor (FEAT-713 M6).
 

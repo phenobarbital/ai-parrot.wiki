@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.workday.models.location_hierarchy_assignments
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/models/location_hierarchy_assignments.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/models/location_hierarchy_assignments.py)
 
 Pydantic models for Location Hierarchy Organization Assignments.
 

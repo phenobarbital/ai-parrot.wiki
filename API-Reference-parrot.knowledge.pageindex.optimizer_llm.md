@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.optimizer_llm
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/pageindex/optimizer_llm.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/optimizer_llm.py)
 
 LLM passes of the PageIndex tree optimizer (FEAT-846, Module 2).
 

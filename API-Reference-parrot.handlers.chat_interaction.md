@@ -1,6 +1,6 @@
 # parrot.handlers.chat_interaction
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/handlers/chat_interaction.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/chat_interaction.py)
 
 REST handler for chat interaction persistence.
 

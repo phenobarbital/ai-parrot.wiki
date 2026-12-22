@@ -1,6 +1,6 @@
 # parrot.datacatalog.caller
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/datacatalog/caller.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/datacatalog/caller.py)
 
 Request-local catalog caller and fail-closed clearance.
 

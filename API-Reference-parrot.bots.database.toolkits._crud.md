@@ -1,6 +1,6 @@
 # parrot.bots.database.toolkits._crud
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/bots/database/toolkits/_crud.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/bots/database/toolkits/_crud.py)
 
 Pure-function CRUD helpers for PostgresToolkit (FEAT-106).
 

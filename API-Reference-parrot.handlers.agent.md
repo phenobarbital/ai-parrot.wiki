@@ -1,6 +1,6 @@
 # parrot.handlers.agent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/handlers/agent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/agent.py)
 
 AgentTalk - HTTP Handler for Agent Conversations
 =================================================
@@ -157,6 +157,10 @@ Returns information about the AgentTalk endpoint.
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
 | `agent` |  |  |  |
+
+## Alias `AgentTalkCorsMixin`
+
+Re-exported from [`parrot.handlers.agenttalk_cors.AgentTalkCorsMixin`](API-Reference-parrot.handlers.agenttalk_cors).
 
 ## Alias `AuthRequiredEnvelope`
 

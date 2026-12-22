@@ -1,6 +1,6 @@
 # parrot.skills.parsers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/skills/parsers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/skills/parsers.py)
 
 Skill file parser for .md files with YAML frontmatter.
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.experience.graduation
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/experience/graduation.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/experience/graduation.py)
 
 Host-only graduation with deterministic ledger identity.
 

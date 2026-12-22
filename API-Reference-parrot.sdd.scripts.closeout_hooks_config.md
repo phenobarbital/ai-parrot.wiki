@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.closeout_hooks_config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/sdd/scripts/closeout_hooks_config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/sdd/scripts/closeout_hooks_config.py)
 
 Closeout-hook registry for /sdd-done (FEAT-764): models + `.parrot/sdd_hooks.toml` loader.
 
@@ -116,6 +116,10 @@ Type: `frozenset[str]`
 
 Type: `frozenset[str]`
 
+## Attribute `SECRET_CHECK_NAME`
+
+Type: `str`
+
 ## Function `load_hooks`
 
 Load and validate hooks; return an empty HooksConfig when the file is absent.
@@ -131,3 +135,18 @@ Returns: `HooksConfig`
 Raises:
 
 - `HooksConfigError` — invalid TOML or schema violation (never a silent default).
+
+## Function `with_default_hooks`
+
+Return ``config`` with the secret-leak check first in ``pre_pr``.
+
+The check is a default, not a seeded file: ``.parrot/`` is git-ignored, so a file would be missing from worktrees
+and the check would silently not run. A ``pre_pr`` hook of the same name, enabled or not, replaces it.
+
+`with_default_hooks(config: HooksConfig) -> HooksConfig`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `config` | `HooksConfig` |  | The repository's declared hooks. |
+
+Returns: `HooksConfig` — The hooks to dispatch.

@@ -1,6 +1,6 @@
 # parrot.userstore
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/userstore/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/userstore/__init__.py)
 
 FEAT-878 user stores: backend selection and Redis primitives.
 

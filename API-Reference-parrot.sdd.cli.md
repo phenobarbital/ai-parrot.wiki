@@ -1,6 +1,6 @@
 # parrot.sdd.cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/sdd/cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/sdd/cli.py)
 
 ``parrot sdd`` — install the SDD flow (commands, agents, rules, templates) into a repository,
 and expose its packaged helpers as ``parrot sdd <noun> <verb>`` (C30) inside the venv the launcher resolved.

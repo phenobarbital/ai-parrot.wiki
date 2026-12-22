@@ -1,6 +1,6 @@
 # parrot.self_.components
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/self_/components.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/self_/components.py)
 
 Component install engine for ``parrot self`` (FEAT-633, spec §3 M3).
 

@@ -1,6 +1,6 @@
 # parrot.flows.thales.rendering
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/thales/rendering/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/thales/rendering/__init__.py)
 
 Deterministic deck renderer for the "Thales" research flow (FEAT-425 Module 4).
 

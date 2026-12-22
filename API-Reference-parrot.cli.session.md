@@ -1,6 +1,6 @@
 # parrot.cli.session
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/cli/session.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/cli/session.py)
 
 Turn execution boundary for the ``parrot agent`` presenters (FEAT-573, spec §3 M5).
 

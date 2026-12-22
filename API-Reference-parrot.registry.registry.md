@@ -1,6 +1,6 @@
 # parrot.registry.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/registry/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/registry/registry.py)
 
 Agent Auto-Registration System for AI-Parrot.
 

@@ -1,6 +1,6 @@
 # parrot.server.ui.catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/server/ui/catalog.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/server/ui/catalog.py)
 
 Admin UI catalog endpoint — ``GET /api/v1/admin/catalog``.
 

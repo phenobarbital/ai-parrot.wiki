@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/config.py)
 
 Dev-loop configuration helpers (FEAT-253).
 

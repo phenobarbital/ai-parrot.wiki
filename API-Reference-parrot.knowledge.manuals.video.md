@@ -1,6 +1,6 @@
 # parrot.knowledge.manuals.video
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/manuals/video.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/manuals/video.py)
 
 Video segment alignment: whisper blocks to steps (FEAT-601 M7).
 

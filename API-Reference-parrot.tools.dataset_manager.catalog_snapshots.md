@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.catalog_snapshots
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/dataset_manager/catalog_snapshots.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/tools/dataset_manager/catalog_snapshots.py)
 
 Worker-local public catalog snapshots (FEAT-1034, spec §2).
 
@@ -8,6 +8,10 @@ One :class:`CatalogSnapshotCache` per application worker publishes verified
 public ``query_slug`` frames resolved through an anonymous catalog view and
 staged on a private manager. Publication never touches the live manager and
 never leaves this process.
+
+## Alias `CATALOG_NAME_PATTERN`
+
+Re-exported from [`parrot.tools.dataset_manager.config.CATALOG_NAME_PATTERN`](API-Reference-parrot.tools.dataset_manager.config).
 
 ## Alias `CallerScope`
 
@@ -91,6 +95,7 @@ Fields:
 | `stale_if_error` | `bool` | `True` |  |
 | `max_stale_seconds` | `int` | `3600` |  |
 | `source_revisions` | `dict[str, str]` |  |  |
+| `exclude_entries` | `frozenset[str]` |  | Catalog entry names excluded from shared snapshots; sessions fetch them lazily.  Borrowers must declare the same set as the owner. |
 
 ## Alias `DatasetManager`
 

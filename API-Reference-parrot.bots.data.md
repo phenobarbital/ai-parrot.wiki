@@ -1,6 +1,6 @@
 # parrot.bots.data
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/bots/data.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/bots/data.py)
 
 PandasAgent.
 A specialized agent for data analysis using pandas DataFrames.

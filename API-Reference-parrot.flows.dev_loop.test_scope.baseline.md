@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.baseline
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/baseline.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/baseline.py)
 
 Baseline-aware verdict: classify branch failures against origin/<base_branch> (FEAT-699, spec §3 M5).
 

@@ -1,6 +1,6 @@
 # parrot.autonomous.cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/autonomous/cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/autonomous/cli.py)
 
 CLI commands for AutonomousOrchestrator deployment.
 

@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.snippets.conformance
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/services/snippets/conformance.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/snippets/conformance.py)
 
 Tier conformance + equivalence gate for snippet bundles (FEAT-459 / M15).
 

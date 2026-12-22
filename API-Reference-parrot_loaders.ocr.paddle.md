@@ -1,6 +1,6 @@
 # parrot_loaders.ocr.paddle
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-loaders/src/parrot_loaders/ocr/paddle.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-loaders/src/parrot_loaders/ocr/paddle.py)
 
 PaddleOCR Backend for ImageLoader.
 

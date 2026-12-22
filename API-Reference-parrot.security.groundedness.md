@@ -1,6 +1,6 @@
 # parrot.security.groundedness
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/security/groundedness/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/security/groundedness/__init__.py)
 
 Deterministic groundedness scoring (FEAT-398, detection-only).
 

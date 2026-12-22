@@ -1,6 +1,6 @@
 # parrot.eval.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/eval/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/eval/models.py)
 
 Pydantic v2 data models for the Generic Agent Evaluation Harness.
 

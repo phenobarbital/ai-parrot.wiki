@@ -1,6 +1,6 @@
 # parrot.integrations.matrix.crew.delegation
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/delegation.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/delegation.py)
 
 Hybrid tool delegation for Matrix collaborative crew sessions.
 

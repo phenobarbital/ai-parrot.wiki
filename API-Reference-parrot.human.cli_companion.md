@@ -1,6 +1,6 @@
 # parrot.human.cli_companion
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/human/cli_companion.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/human/cli_companion.py)
 
 CLI Companion for Human-in-the-Loop.
 

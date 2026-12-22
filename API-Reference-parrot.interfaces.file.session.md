@@ -1,6 +1,6 @@
 # parrot.interfaces.file.session
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/interfaces/file/session.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/interfaces/file/session.py)
 
 Per-session, sandboxed file store addressed by opaque handles.
 

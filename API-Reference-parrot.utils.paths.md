@@ -1,6 +1,6 @@
 # parrot.utils.paths
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/utils/paths.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/utils/paths.py)
 
 Filesystem path helpers with path-traversal protection.
 

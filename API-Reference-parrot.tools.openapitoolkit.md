@@ -1,6 +1,6 @@
 # parrot.tools.openapitoolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/openapitoolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/tools/openapitoolkit.py)
 
 OpenAPIToolkit - Dynamic toolkit that exposes OpenAPI services as tools.
 

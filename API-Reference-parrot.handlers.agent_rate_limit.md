@@ -1,6 +1,6 @@
 # parrot.handlers.agent_rate_limit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/handlers/agent_rate_limit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/agent_rate_limit.py)
 
 Shared, opt-in Redis admission for AgentTalk HTTP and chat WebSocket.
 

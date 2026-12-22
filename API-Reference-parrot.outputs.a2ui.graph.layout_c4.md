@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.graph.layout_c4
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/outputs/a2ui/graph/layout_c4.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/graph/layout_c4.py)
 
 Deterministic C4 layout for ``GraphSpec(kind="c4")`` (FEAT-754, spec §3 Module 3).
 

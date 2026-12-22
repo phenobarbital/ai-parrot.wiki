@@ -1,6 +1,6 @@
 # parrot.core.events.lifecycle.subscribers.opentelemetry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/core/events/lifecycle/subscribers/opentelemetry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/core/events/lifecycle/subscribers/opentelemetry.py)
 
 OpenTelemetrySubscriber — maps LifecycleEvents to OTel spans.
 

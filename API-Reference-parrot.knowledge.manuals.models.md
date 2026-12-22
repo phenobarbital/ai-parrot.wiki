@@ -1,6 +1,6 @@
 # parrot.knowledge.manuals.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/manuals/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/manuals/models.py)
 
 Typed manual/procedure models — the data plane of FEAT-601 (spec §2, §3 M2).
 

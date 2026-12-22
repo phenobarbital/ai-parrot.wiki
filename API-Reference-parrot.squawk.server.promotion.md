@@ -1,6 +1,6 @@
 # parrot.squawk.server.promotion
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-squawk/src/parrot/squawk/server/promotion.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-squawk/src/parrot/squawk/server/promotion.py)
 
 Promotion loop: LLM-backed call patterns → drafted deterministic capability → human approval (Q10, D12).
 

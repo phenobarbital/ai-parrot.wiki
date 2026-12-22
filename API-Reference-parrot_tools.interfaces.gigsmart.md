@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.gigsmart
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/interfaces/gigsmart/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/interfaces/gigsmart/__init__.py)
 
 GigSmart interface package — aiohttp-based GraphQL transport with OAuth 2.1.
 

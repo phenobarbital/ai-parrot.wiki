@@ -1,6 +1,6 @@
 # parrot.outputs.formats.structured_base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-visualizations/src/parrot/outputs/formats/structured_base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-visualizations/src/parrot/outputs/formats/structured_base.py)
 
 FEAT-223 Module 1: Shared structured-output base mixin.
 

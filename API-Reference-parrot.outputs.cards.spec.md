@@ -1,6 +1,6 @@
 # parrot.outputs.cards.spec
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/outputs/cards/spec.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/outputs/cards/spec.py)
 
 CardSpec — top-level Adaptive Card specification.
 

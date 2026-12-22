@@ -1,6 +1,6 @@
 # parrot_formdesigner.core.resolution
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/parrot-formdesigner/src/parrot_formdesigner/core/resolution.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/core/resolution.py)
 
 Build-time rule-reference resolution (FEAT-393, Module 3).
 

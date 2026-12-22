@@ -1,6 +1,6 @@
 # parrot.handlers.mcp_helper
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/handlers/mcp_helper.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/mcp_helper.py)
 
 MCP Helper HTTP Handler — discovery, activation, and management of MCP servers.
 

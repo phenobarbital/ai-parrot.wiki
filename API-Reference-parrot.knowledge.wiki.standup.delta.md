@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.standup.delta
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/standup/delta.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/standup/delta.py)
 
 Stable new/absent item IDs against the previous same-period brief.
 

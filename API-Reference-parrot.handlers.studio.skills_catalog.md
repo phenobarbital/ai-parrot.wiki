@@ -1,6 +1,6 @@
 # parrot.handlers.studio.skills_catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-server/src/parrot/handlers/studio/skills_catalog/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/skills_catalog/__init__.py)
 
 Shared skills catalog — org-wide, category-ordered, owner-filterable
 (FEAT-467 TASK-2515).

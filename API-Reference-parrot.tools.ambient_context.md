@@ -1,6 +1,6 @@
 # parrot.tools.ambient_context
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/tools/ambient_context.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/tools/ambient_context.py)
 
 Per-task permission context for the LLM tool loop.
 

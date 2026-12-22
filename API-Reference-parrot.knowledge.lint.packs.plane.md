@@ -1,6 +1,6 @@
 # parrot.knowledge.lint.packs.plane
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/lint/packs/plane.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/lint/packs/plane.py)
 
 Plane rule pack — report-only integrity rules (FEAT-625).
 

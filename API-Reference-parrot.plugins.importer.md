@@ -1,6 +1,6 @@
 # parrot.plugins.importer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/plugins/importer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/plugins/importer.py)
 
 ## Class `PluginImporter`
 

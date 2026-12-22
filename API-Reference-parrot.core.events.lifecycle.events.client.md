@@ -1,6 +1,6 @@
 # parrot.core.events.lifecycle.events.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/core/events/lifecycle/events/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/core/events/lifecycle/events/client.py)
 
 LLM Client lifecycle events.
 

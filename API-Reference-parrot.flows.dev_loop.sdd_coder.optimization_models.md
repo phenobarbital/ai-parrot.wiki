@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.optimization_models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/optimization_models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/optimization_models.py)
 
 Versioned evidence, checkpoint, compaction and background contracts.
 

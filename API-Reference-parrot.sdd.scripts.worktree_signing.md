@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.worktree_signing
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/sdd/scripts/worktree_signing.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/sdd/scripts/worktree_signing.py)
 
 Defer and restore commit signing for one SDD linked worktree (host only).
 

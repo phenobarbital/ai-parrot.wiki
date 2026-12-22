@@ -1,6 +1,6 @@
 # parrot.observability.bootstrap
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/observability/bootstrap.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/observability/bootstrap.py)
 
 ensure_observability_bootstrapped — env-driven, idempotent auto-boot.
 

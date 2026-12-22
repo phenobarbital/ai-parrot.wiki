@@ -1,6 +1,6 @@
 # parrot.core.events.lifecycle.turn_scope
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/core/events/lifecycle/turn_scope.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/core/events/lifecycle/turn_scope.py)
 
 Per-turn correlation for lifecycle events via a ``ContextVar`` (FEAT-573 M3).
 

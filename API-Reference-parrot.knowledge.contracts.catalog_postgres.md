@@ -1,6 +1,6 @@
 # parrot.knowledge.contracts.catalog_postgres
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/contracts/catalog_postgres.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/contracts/catalog_postgres.py)
 
 Postgres implementation of the contract catalog (FEAT-539 M2).
 

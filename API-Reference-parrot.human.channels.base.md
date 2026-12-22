@@ -1,6 +1,6 @@
 # parrot.human.channels.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/human/channels/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/human/channels/base.py)
 
 Abstract base class for human communication channels.
 

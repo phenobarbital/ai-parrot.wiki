@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.protected_paths
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/protected_paths.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/protected_paths.py)
 
 Host-applied agent configuration a delegated coder must never change (issue:5c75ea61aceb).
 

@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.background
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/background.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/background.py)
 
 Authoritative background registrations; never adopt arbitrary process ids.
 
@@ -73,6 +73,17 @@ Persist a launch-bound registration and emit its idempotent handle.
 | `registration` | `BackgroundRegistration` |  |  |
 
 Returns: `str`
+
+### Method `BackgroundRegistry.discard_unspawned`
+
+Forget a still-pending registration of this instance whose selection was rejected.
+
+`discard_unspawned(execution_id: str, handle: str) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `execution_id` | `str` |  |  |
+| `handle` | `str` |  |  |
 
 ### Method `BackgroundRegistry.status`
 
@@ -159,6 +170,28 @@ caller payload hash. Baseline comparison uses the index header's
 | --- | --- | --- | --- |
 | `registry` | `BackgroundRegistry` |  |  |
 | `store` | `ExecutionEvidenceStore` |  |  |
+
+### Method `ValidationSupervisor.resolve_pytest_launcher`
+
+Probe the pytest launchers; the healthy one, or ``None`` plus a diagnostic when none starts.
+
+`resolve_pytest_launcher() -> Tuple[Optional[Tuple[str, ...]], str]`
+
+Returns: `Tuple[Optional[Tuple[str, ...]], str]`
+
+### Method `ValidationSupervisor.declares_pytest`
+
+Return whether any of the tasks' declared validation commands is a pytest command.
+
+`declares_pytest(index_path: Path, worktree: Path, task_ids: Sequence[str]) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `index_path` | `Path` |  |  |
+| `worktree` | `Path` |  |  |
+| `task_ids` | `Sequence[str]` |  |  |
+
+Returns: `bool`
 
 ### Method `ValidationSupervisor.start`
 
@@ -275,6 +308,10 @@ Re-exported from [`parrot.flows.dev_loop.test_scope.contract.contract_from_index
 ## Alias `green_cache`
 
 Re-exported from [`parrot.flows.dev_loop.test_scope.green_cache`](API-Reference-parrot.flows.dev_loop.test_scope).
+
+## Alias `is_pytest_invocation`
+
+Re-exported from [`parrot.flows.dev_loop.test_scope.contract.is_pytest_invocation`](API-Reference-parrot.flows.dev_loop.test_scope.contract).
 
 ## Alias `iter_index_files`
 

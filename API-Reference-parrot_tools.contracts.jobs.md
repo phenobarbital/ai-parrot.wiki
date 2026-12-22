@@ -1,6 +1,6 @@
 # parrot_tools.contracts.jobs
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-tools/src/parrot_tools/contracts/jobs.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/contracts/jobs.py)
 
 Scheduler-free contracts watcher jobs (FEAT-539 M11).
 

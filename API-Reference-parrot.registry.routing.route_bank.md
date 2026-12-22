@@ -1,6 +1,6 @@
 # parrot.registry.routing.route_bank
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/registry/routing/route_bank.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/registry/routing/route_bank.py)
 
 ``routes.yaml`` phrase-bank loading and merging (FEAT-755).
 

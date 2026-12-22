@@ -1,6 +1,6 @@
 # parrot.integrations.utils
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/utils.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/utils.py)
 
 Shared utilities for integration wrappers (Telegram, MS Teams, etc.).
 

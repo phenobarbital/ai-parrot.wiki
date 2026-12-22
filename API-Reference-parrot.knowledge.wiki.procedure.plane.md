@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.procedure.plane
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot/src/parrot/knowledge/wiki/procedure/plane.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/procedure/plane.py)
 
 The procedure plane: a wiki store plus compiled index (FEAT-891).
 

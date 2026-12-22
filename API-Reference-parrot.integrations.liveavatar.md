@@ -1,6 +1,6 @@
 # parrot.integrations.liveavatar
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/__init__.py)
 
 LiveAvatar integration for AI-Parrot (FEAT-242 — Phase A).
 

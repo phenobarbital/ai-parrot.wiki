@@ -1,6 +1,6 @@
 # parrot.clients.gemma4.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.0/packages/ai-parrot-client-gemma4/src/parrot/clients/gemma4/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-client-gemma4/src/parrot/clients/gemma4/models.py)
 
 Gemma4 model catalogue (FEAT-523 folder convention, TASK-2845).
 
