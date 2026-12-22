@@ -1,6 +1,6 @@
 # parrot_tools.hooba
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/hooba/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/hooba/__init__.py)
 
 Hooba (app.hooba.com) automation for AI-Parrot agents — FEAT-602.
 

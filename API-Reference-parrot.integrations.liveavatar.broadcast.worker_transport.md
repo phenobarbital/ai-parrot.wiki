@@ -1,6 +1,6 @@
 # parrot.integrations.liveavatar.broadcast.worker_transport
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/broadcast/worker_transport.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/broadcast/worker_transport.py)
 
 Authenticated worker-to-worker speaker relay (FEAT-537 — Module 4).
 

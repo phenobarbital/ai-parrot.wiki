@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.assemble
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/graphindex/assemble.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/graphindex/assemble.py)
 
 Graph assembly stage for GraphIndex.
 

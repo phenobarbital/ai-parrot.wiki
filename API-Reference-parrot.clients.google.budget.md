@@ -1,6 +1,6 @@
 # parrot.clients.google.budget
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-client-google/src/parrot/clients/google/budget.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-client-google/src/parrot/clients/google/budget.py)
 
 Shared generation budget primitive for the deterministic E2E gate (FEAT-581, M6).
 

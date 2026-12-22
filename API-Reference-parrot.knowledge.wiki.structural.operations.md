@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.structural.operations
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/structural/operations.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/structural/operations.py)
 
 Framework-free structural plane operations (FEAT-540 M3).
 

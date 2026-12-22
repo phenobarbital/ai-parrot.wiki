@@ -1,6 +1,6 @@
 # parrot.integrations.knowledge_upload.targets.bookstore
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/knowledge_upload/targets/bookstore.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-integrations/src/parrot/integrations/knowledge_upload/targets/bookstore.py)
 
 Bookstore ingest target (``/ingest_book``).
 

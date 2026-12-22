@@ -1,6 +1,6 @@
 # parrot.handlers.ui_surfaces_scope
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/ui_surfaces_scope.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/ui_surfaces_scope.py)
 
 Tenant/group scope resolution for the ui_surfaces plane (FEAT-535, Module 2).
 

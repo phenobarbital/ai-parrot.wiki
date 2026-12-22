@@ -1,6 +1,6 @@
 # parrot.roost.peers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/roost/peers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/roost/peers.py)
 
 Governed, read-only peer consultation over Roost (FEAT-1009).
 

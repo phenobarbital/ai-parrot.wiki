@@ -1,6 +1,6 @@
 # parrot.bots.mixins.infographic_authoring
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/bots/mixins/infographic_authoring.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/bots/mixins/infographic_authoring.py)
 
 InfographicAuthoringMixin — tier-1 infographic authoring for agents (FEAT-326).
 

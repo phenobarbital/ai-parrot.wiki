@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.content_store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/content_store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/pageindex/content_store.py)
 
 Per-node markdown content store for PageIndex trees.
 

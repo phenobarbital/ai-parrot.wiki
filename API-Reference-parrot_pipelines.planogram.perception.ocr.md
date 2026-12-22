@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.perception.ocr
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/perception/ocr.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/perception/ocr.py)
 
 Optional local OCR of shape crops (FEAT-574). RapidOCR is imported lazily; without it, text is read by the LLM.
 

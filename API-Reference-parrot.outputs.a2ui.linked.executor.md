@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.linked.executor
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/linked/executor.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/outputs/a2ui/linked/executor.py)
 
 Python reference executor for linked A2UI surfaces (FEAT-598 spec §3 M5).
 

@@ -1,6 +1,6 @@
 # parrot.handlers.models.notification_batches
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/models/notification_batches.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/models/notification_batches.py)
 
 Database model for CommCenter batch/recipient tracking.
 

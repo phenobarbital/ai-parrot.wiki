@@ -1,6 +1,6 @@
 # parrot.integrations.matrix.crew.session
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/session.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-integrations/src/parrot/integrations/matrix/crew/session.py)
 
 Collaborative session orchestrator for Matrix multi-agent investigation.
 

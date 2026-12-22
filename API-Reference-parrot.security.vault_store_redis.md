@@ -1,6 +1,6 @@
 # parrot.security.vault_store_redis
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/security/vault_store_redis.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/security/vault_store_redis.py)
 
 Vault credentials in Redis (FEAT-878).
 

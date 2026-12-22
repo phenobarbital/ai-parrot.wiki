@@ -1,6 +1,6 @@
 # parrot_tools.gittoolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/gittoolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/gittoolkit.py)
 
 Git/GitHub toolkit inspired by :mod:`parrot.tools.jiratoolkit`.
 

@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.sinks
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/sinks/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/parrot-formdesigner/src/parrot_formdesigner/services/sinks/__init__.py)
 
 Submission sink family — destinations a `FormSchema` may declare.
 

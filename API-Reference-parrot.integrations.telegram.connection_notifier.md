@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.connection_notifier
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/telegram/connection_notifier.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-integrations/src/parrot/integrations/telegram/connection_notifier.py)
 
 Generic Telegram ChannelNotifier for connection events (FEAT-776 M7).
 

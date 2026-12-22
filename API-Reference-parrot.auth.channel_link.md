@@ -1,6 +1,6 @@
 # parrot.auth.channel_link
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/auth/channel_link.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/auth/channel_link.py)
 
 Single-use channel-link nonces (FEAT-777 M2, D2).
 

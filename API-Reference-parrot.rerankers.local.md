@@ -1,6 +1,6 @@
 # parrot.rerankers.local
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-embeddings/src/parrot/rerankers/local.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-embeddings/src/parrot/rerankers/local.py)
 
 Local cross-encoder reranker implementation.
 

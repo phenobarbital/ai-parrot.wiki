@@ -1,6 +1,6 @@
 # parrot.tools.egress
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/tools/egress.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/tools/egress.py)
 
 Egress guard for the HTTP sessions tools open themselves (PA-13, defence in depth).
 

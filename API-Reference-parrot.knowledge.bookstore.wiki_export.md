@@ -1,6 +1,6 @@
 # parrot.knowledge.bookstore.wiki_export
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/bookstore/wiki_export.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/bookstore/wiki_export.py)
 
 ``bookstore export-wiki`` — project the book graph into a wikitoolkit plane.
 

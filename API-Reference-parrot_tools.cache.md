@@ -1,6 +1,6 @@
 # parrot_tools.cache
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/cache.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/cache.py)
 
 Redis-based caching for Tool and Toolkit API responses.
 

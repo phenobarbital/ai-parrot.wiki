@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.standup.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/standup/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/standup/models.py)
 
 Validated data passed between brief collection, rendering and persistence.
 

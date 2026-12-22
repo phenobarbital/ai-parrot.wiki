@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.graph.mermaid
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/graph/mermaid.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/outputs/a2ui/graph/mermaid.py)
 
 Pure-Python Mermaid codec for the ``Graph`` vocabulary (FEAT-529 Module 3).
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.okf
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/okf/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/okf/__init__.py)
 
 Shared OKF (Open Knowledge Framework) core package.
 

@@ -1,6 +1,6 @@
 # parrot.human.actions.backends.notify_provider
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/human/actions/backends/notify_provider.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/human/actions/backends/notify_provider.py)
 
 async-notify-backed escalation notification backend.
 

@@ -1,6 +1,6 @@
 # parrot_formdesigner.tools.snippet_authoring
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/tools/snippet_authoring.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/parrot-formdesigner/src/parrot_formdesigner/tools/snippet_authoring.py)
 
 LLM authoring surface for snippet bundles (FEAT-459 / M16).
 

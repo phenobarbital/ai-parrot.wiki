@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.workday.parsers.job_requisition_parsers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/parsers/job_requisition_parsers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/parsers/job_requisition_parsers.py)
 
 Job Requisition parsers for Workday Get_Job_Requisitions operation.
 

@@ -1,6 +1,6 @@
 # parrot.roost.carriers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/roost/carriers/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/roost/carriers/__init__.py)
 
 Roost carriers (FEAT-747). Lazy exports so optional carriers never import their dependencies eagerly.
 

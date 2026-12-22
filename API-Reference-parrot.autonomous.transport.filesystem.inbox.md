@@ -1,6 +1,6 @@
 # parrot.autonomous.transport.filesystem.inbox
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/autonomous/transport/filesystem/inbox.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/autonomous/transport/filesystem/inbox.py)
 
 InboxManager — point-to-point message delivery via filesystem.
 

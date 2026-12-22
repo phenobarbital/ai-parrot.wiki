@@ -1,6 +1,6 @@
 # parrot.stores.kb.user
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/stores/kb/user.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/stores/kb/user.py)
 
 ## Alias `RedisKnowledgeBase`
 

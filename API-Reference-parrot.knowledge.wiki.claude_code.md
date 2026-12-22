@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.claude_code
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/claude_code/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/claude_code/__init__.py)
 
 Claude Code integration for the LLM Wiki (FEAT-260 follow-up).
 

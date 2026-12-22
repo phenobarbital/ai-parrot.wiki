@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.adapters.infographic
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/adapters/infographic.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/outputs/a2ui/adapters/infographic.py)
 
 ``InfographicResponse`` → A2UI v1.0 ``CreateSurface`` adapter (FEAT-470 TASK-2541).
 

@@ -1,6 +1,6 @@
 # parrot.bots.flows.plan.delegate.llamacpp
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/bots/flows/plan/delegate/llamacpp.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/bots/flows/plan/delegate/llamacpp.py)
 
 ``LlamaCppDelegate`` — grammar-constrained tool proposals from ``llama-server`` (FEAT-590).
 

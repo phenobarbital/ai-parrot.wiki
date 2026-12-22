@@ -1,6 +1,6 @@
 # parrot.cli.principal
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/cli/principal.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/cli/principal.py)
 
 Navigator principal for CLI surfaces (FEAT-774 M2): login file + GET /api/v1/connections/me.
 

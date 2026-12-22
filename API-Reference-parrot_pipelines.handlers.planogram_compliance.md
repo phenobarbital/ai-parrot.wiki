@@ -1,6 +1,6 @@
 # parrot_pipelines.handlers.planogram_compliance
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/handlers/planogram_compliance.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-pipelines/src/parrot_pipelines/handlers/planogram_compliance.py)
 
 HTTP handler for planogram compliance analysis with async job support.
 

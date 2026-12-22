@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.stages.perceive
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/stages/perceive.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/stages/perceive.py)
 
 Stage 1: configured perception and the shared geometry tail reused by the fallback (FEAT-612).
 

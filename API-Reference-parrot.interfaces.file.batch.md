@@ -1,6 +1,6 @@
 # parrot.interfaces.file.batch
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/interfaces/file/batch.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/interfaces/file/batch.py)
 
 Batch result models shared by Graph managers and FileManagerToolkit (FEAT-603).
 

@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.mcp_profiles
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/mcp_profiles.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/dev_loop/mcp_profiles.py)
 
 Shared MCP helpers for dev-loop / dev-flow dispatch profiles.
 

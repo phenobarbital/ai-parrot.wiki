@@ -1,6 +1,6 @@
 # parrot.scheduler.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/scheduler/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/scheduler/models.py)
 
 ## Class `CodeJobRecord`
 
@@ -142,6 +142,10 @@ Fields:
 
 asyncdb model for ``navigator.service_scheduler`` (backend='db' rows only).
 
+``owner`` intentionally remains undeclared so this model can still save and
+fetch rows before the optional owner column has been migrated. ``SELECT *``
+compatibility is provided by the post-class initializer wrapper below.
+
 CREATE TABLE IF NOT EXISTS navigator.service_scheduler (
     schedule_id UUID PRIMARY KEY DEFAULT uuid_generate_v4(),
     target_kind VARCHAR NOT NULL,                 -- agent | crew | service
@@ -231,6 +235,8 @@ Build a row from a definition without copying run-state columns.
 Returns: `ServiceSchedule`
 
 ### Class `ServiceSchedule.Meta`
+
+## Attribute `logger`
 
 ## Function `schedule_fingerprint`
 

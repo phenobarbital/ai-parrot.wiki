@@ -1,6 +1,6 @@
 # parrot.storage.backends.postgres
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/storage/backends/postgres.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/storage/backends/postgres.py)
 
 PostgreSQL conversation backend using asyncpg via asyncdb[pg].
 

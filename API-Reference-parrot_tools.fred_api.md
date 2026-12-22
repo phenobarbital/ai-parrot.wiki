@@ -1,6 +1,6 @@
 # parrot_tools.fred_api
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/fred_api.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/fred_api.py)
 
 FredAPITool for interacting with Federal Reserve Economic Data (FRED) API.
 

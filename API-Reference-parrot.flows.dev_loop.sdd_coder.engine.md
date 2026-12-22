@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.engine
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/engine.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/engine.py)
 
 SddCoderEngine — stateless-by-design orchestration kernel (FEAT-549, spec §3 M4).
 

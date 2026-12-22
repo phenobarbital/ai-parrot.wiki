@@ -210,6 +210,7 @@
 - [API Endpoints Reference](Server-%26-APIs-API-Endpoints-Reference)
 - [Admin UI (FEAT 468)](Server-%26-APIs-Admin-UI-%28FEAT-468%29)
 - [AgentTalk scoped agent instances](Server-%26-APIs-AgentTalk-scoped-agent-instances)
+- [Standalone AgentTalk infographic panel](Server-%26-APIs-Standalone-AgentTalk-infographic-panel)
 - [Standalone AgentTalk JavaScript SDK](Server-%26-APIs-Standalone-AgentTalk-JavaScript-SDK)
 - [AgentTalk Streaming](Server-%26-APIs-AgentTalk-Streaming)
 - [Infographic Render Endpoint — Reference](Server-%26-APIs-Infographic-Render-Endpoint-%E2%80%94-Reference)

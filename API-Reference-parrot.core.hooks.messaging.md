@@ -1,6 +1,6 @@
 # parrot.core.hooks.messaging
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/core/hooks/messaging.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/core/hooks/messaging.py)
 
 Messaging platform hooks — Telegram, WhatsApp, MS Teams.
 

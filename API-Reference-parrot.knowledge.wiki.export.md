@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.export
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/export.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/export.py)
 
 OKF v0.1 bundle export for the LLM Wiki (export-only boundary).
 

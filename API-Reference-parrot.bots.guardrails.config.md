@@ -1,6 +1,6 @@
 # parrot.bots.guardrails.config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/bots/guardrails/config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/bots/guardrails/config.py)
 
 Guardrail configuration coercion — legacy-flag mapping + pipeline building.
 

@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.models.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/models/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/dev_loop/models/base.py)
 
 Pydantic v2 contracts for the dev-loop orchestration flow (FEAT-129).
 

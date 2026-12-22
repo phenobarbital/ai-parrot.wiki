@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.doc_taxonomy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/sdd/scripts/doc_taxonomy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/sdd/scripts/doc_taxonomy.py)
 
 List SDD docs by ``projects``/``tags`` frontmatter (FEAT-576).
 

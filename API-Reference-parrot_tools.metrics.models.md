@@ -1,6 +1,6 @@
 # parrot_tools.metrics.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/metrics/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/metrics/models.py)
 
 Result models of MetricsToolkit (spec §3 M5).
 

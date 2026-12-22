@@ -1,6 +1,6 @@
 # parrot.tools.infographic_toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/tools/infographic_toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/tools/infographic_toolkit.py)
 
 InfographicToolkit — Frozen multi-dataset HTML infographic artifacts (FEAT-197).
 
@@ -494,6 +494,14 @@ Re-exported from [`parrot.auth.permission.build_principal_context`](API-Referenc
 ## Alias `build_public_html_url`
 
 Re-exported from [`parrot.storage.artifact_signing.build_public_html_url`](API-Reference-parrot.storage.artifact_signing).
+
+## Alias `current_session_id`
+
+Re-exported from [`parrot.observability.context.current_session_id`](API-Reference-parrot.observability.context).
+
+## Alias `current_user_id`
+
+Re-exported from [`parrot.observability.context.current_user_id`](API-Reference-parrot.observability.context).
 
 ## Alias `get_infographic_html_renderer`
 

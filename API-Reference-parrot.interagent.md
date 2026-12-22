@@ -1,6 +1,6 @@
 # parrot.interagent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/interagent/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/interagent/__init__.py)
 
 Transport-free inter-agent protocol contract shared by Squawk and Roost.
 

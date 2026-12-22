@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.segment_store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/segment_store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/pageindex/segment_store.py)
 
 Immutable document-revision files for PageIndex trees (FEAT-840).
 

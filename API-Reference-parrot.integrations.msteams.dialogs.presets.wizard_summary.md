@@ -1,6 +1,6 @@
 # parrot.integrations.msteams.dialogs.presets.wizard_summary
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msteams/dialogs/presets/wizard_summary.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-integrations/src/parrot/integrations/msteams/dialogs/presets/wizard_summary.py)
 
 Wizard with Summary Dialog - Multi-step form with confirmation.
 

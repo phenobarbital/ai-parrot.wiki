@@ -1,6 +1,6 @@
 # parrot.handlers.crew.definition_codec
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/crew/definition_codec.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/crew/definition_codec.py)
 
 Shared compatibility codec for stored crew definitions.
 

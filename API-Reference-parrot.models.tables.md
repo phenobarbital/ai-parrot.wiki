@@ -1,6 +1,6 @@
 # parrot.models.tables
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/models/tables.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/models/tables.py)
 
 Tabular response models shared by the data and database agents.
 

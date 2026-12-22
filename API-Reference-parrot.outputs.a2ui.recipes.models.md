@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.recipes.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/recipes/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/outputs/a2ui/recipes/models.py)
 
 Recipe data models (Module 1, FEAT-324).
 

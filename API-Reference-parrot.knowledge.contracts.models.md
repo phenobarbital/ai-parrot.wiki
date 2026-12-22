@@ -1,6 +1,6 @@
 # parrot.knowledge.contracts.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/contracts/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/contracts/models.py)
 
 Typed contract models — the normative data plane of FEAT-539.
 

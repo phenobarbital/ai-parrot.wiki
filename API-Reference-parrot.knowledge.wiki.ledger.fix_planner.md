@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.ledger.fix_planner
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/fix_planner.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/fix_planner.py)
 
 Pure fix planner for the SDD work ledger (FEAT-572 Module 1).
 

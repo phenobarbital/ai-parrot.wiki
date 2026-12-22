@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.communities
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/graphindex/communities.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/graphindex/communities.py)
 
 Community detection for GraphIndex (FEAT-191, Leiden added FEAT-401).
 

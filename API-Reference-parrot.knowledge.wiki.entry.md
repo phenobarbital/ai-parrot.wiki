@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.entry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/entry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/entry.py)
 
 Light console-script entry point for ``wikitoolkit`` (FEAT-595, FEAT-917).
 

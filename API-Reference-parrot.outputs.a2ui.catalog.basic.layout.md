@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog.basic.layout
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/basic/layout.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/basic/layout.py)
 
 A2UI v1.0 Basic Catalog — layout primitives (TASK-2536).
 

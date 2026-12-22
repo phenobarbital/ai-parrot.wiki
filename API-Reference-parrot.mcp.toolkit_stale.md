@@ -1,6 +1,6 @@
 # parrot.mcp.toolkit_stale
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/mcp/toolkit_stale.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/mcp/toolkit_stale.py)
 
 Stale `parrot-<name>` MCP toolkit entries across the three hosts' config files (FEAT-795 M6).
 

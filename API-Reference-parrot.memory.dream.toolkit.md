@@ -1,6 +1,6 @@
 # parrot.memory.dream.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/memory/dream/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/memory/dream/toolkit.py)
 
 BrainAdminToolkit — administrator-only inspection of an agent's brain (FEAT-889 M6).
 

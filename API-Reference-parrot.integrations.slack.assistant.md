@@ -1,6 +1,6 @@
 # parrot.integrations.slack.assistant
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/slack/assistant.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-integrations/src/parrot/integrations/slack/assistant.py)
 
 Slack Agents & AI Apps integration for AI-Parrot.
 

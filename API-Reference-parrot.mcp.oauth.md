@@ -1,6 +1,6 @@
 # parrot.mcp.oauth
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/mcp/oauth.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/mcp/oauth.py)
 
 ## Class `InMemoryTokenStore`
 

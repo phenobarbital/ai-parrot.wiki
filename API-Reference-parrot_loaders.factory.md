@@ -1,6 +1,6 @@
 # parrot_loaders.factory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-loaders/src/parrot_loaders/factory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-loaders/src/parrot_loaders/factory.py)
 
 ## Attribute `LOADER_MAPPING`
 

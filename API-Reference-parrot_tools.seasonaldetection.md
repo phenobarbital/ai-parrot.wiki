@@ -1,6 +1,6 @@
 # parrot_tools.seasonaldetection
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/seasonaldetection.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/seasonaldetection.py)
 
 SeasonalDetectionTool for detecting stationarity in time series data using ADF and KPSS tests.
 

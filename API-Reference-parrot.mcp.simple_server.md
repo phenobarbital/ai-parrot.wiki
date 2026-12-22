@@ -1,6 +1,6 @@
 # parrot.mcp.simple_server
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/mcp/simple_server.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/mcp/simple_server.py)
 
 ## Alias `AbstractTool`
 

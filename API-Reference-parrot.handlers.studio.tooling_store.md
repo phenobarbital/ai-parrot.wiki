@@ -1,6 +1,6 @@
 # parrot.handlers.studio.tooling_store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/tooling_store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/studio/tooling_store.py)
 
 Agent-level tooling persistence for Agent Studio (FEAT-593). Single writer.
 

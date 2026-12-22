@@ -1,6 +1,6 @@
 # parrot.clients.amazon.budget
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/budget.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-client-amazon/src/parrot/clients/amazon/budget.py)
 
 Bedrock (and, appended by TASK-3142, Mantle) question-budget adapters (FEAT-550, spec §3 M4/M5).
 

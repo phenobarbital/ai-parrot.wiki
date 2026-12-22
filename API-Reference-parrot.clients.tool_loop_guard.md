@@ -1,6 +1,6 @@
 # parrot.clients.tool_loop_guard
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/clients/tool_loop_guard.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/clients/tool_loop_guard.py)
 
 Per-request tool-loop spiral guards shared by every LLM client (FEAT-1013).
 

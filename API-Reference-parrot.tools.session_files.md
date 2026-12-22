@@ -1,6 +1,6 @@
 # parrot.tools.session_files
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/tools/session_files.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/tools/session_files.py)
 
 Agent-facing view of the per-session file store.
 

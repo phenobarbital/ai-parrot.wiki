@@ -1,6 +1,6 @@
 # parrot.integrations.slack.socket_handler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/slack/socket_handler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-integrations/src/parrot/integrations/slack/socket_handler.py)
 
 Socket Mode handler for Slack integration.
 

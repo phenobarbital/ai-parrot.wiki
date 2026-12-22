@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui_renderers.pdf
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-visualizations/src/parrot/outputs/a2ui_renderers/pdf.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-visualizations/src/parrot/outputs/a2ui_renderers/pdf.py)
 
 PDF renderer (Module 5, satellite) — SPK-1 backend = weasyprint.
 

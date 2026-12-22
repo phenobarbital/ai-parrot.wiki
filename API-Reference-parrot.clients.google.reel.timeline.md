@@ -1,6 +1,6 @@
 # parrot.clients.google.reel.timeline
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-client-google/src/parrot/clients/google/reel/timeline.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-client-google/src/parrot/clients/google/reel/timeline.py)
 
 Pure scene-timeline planning and duration checks (FEAT-564, spec module M6).
 

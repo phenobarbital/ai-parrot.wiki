@@ -1,6 +1,6 @@
 # parrot.cli.devloop.headless
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/cli/devloop/headless.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/cli/devloop/headless.py)
 
 Headless child mode for ``parrot devloop run`` (FEAT-555 Module 1).
 

@@ -1,6 +1,6 @@
 # parrot.integrations.liveavatar.broadcast.redis_registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/broadcast/redis_registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/broadcast/redis_registry.py)
 
 Cross-worker broadcast registry backed by Redis (FEAT-537 — Module 2).
 

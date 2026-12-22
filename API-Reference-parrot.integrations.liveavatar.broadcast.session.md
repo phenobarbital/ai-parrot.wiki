@@ -1,6 +1,6 @@
 # parrot.integrations.liveavatar.broadcast.session
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/broadcast/session.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/broadcast/session.py)
 
 Producer-side media lifecycle for one broadcast (FEAT-537 — Module 3).
 

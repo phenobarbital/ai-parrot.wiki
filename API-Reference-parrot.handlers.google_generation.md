@@ -1,6 +1,6 @@
 # parrot.handlers.google_generation
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/google_generation.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/google_generation.py)
 
 HTTP handler for Google multimodal generation workflows.
 

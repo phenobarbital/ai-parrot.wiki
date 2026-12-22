@@ -1,6 +1,6 @@
 # parrot_tools.security.advisory_engine
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/security/advisory_engine.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/security/advisory_engine.py)
 
 SecurityAdvisoryEngine — day-over-day diff and SOC2 control mapping.
 

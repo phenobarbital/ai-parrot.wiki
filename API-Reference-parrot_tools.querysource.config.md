@@ -1,6 +1,6 @@
 # parrot_tools.querysource.config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/querysource/config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/querysource/config.py)
 
 QuerysourceToolkit configuration model (FEAT-593).
 

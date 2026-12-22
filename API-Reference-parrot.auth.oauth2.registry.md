@@ -1,6 +1,6 @@
 # parrot.auth.oauth2.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/auth/oauth2/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/auth/oauth2/registry.py)
 
 OAuth2 provider registry.
 

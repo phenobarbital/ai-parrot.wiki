@@ -1,6 +1,6 @@
 # parrot.observability.cost.calculator
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/observability/cost/calculator.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/observability/cost/calculator.py)
 
 CostCalculator — stateless USD cost estimation for LLM API calls.
 

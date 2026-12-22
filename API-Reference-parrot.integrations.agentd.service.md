@@ -1,6 +1,6 @@
 # parrot.integrations.agentd.service
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/agentd/service.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-integrations/src/parrot/integrations/agentd/service.py)
 
 AgentDaemon — lifecycle, RPC handlers, sd_notify.
 

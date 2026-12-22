@@ -1,6 +1,6 @@
 # parrot.interagent.contract
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/interagent/contract.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/interagent/contract.py)
 
 Inter-agent capability contract models and deterministic category hashing.
 

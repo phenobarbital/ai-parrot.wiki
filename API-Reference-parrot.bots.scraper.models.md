@@ -1,6 +1,6 @@
 # parrot.bots.scraper.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/bots/scraper/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/bots/scraper/models.py)
 
 ## Class `BrowserConfigSchema`
 

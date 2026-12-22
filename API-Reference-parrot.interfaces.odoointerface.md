@@ -1,6 +1,6 @@
 # parrot.interfaces.odoointerface
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/interfaces/odoointerface.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/interfaces/odoointerface.py)
 
 Odoo ERP interface via JSON-RPC 2.0.
 

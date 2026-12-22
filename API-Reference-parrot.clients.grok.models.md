@@ -1,6 +1,6 @@
 # parrot.clients.grok.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-client-grok/src/parrot/clients/grok/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-client-grok/src/parrot/clients/grok/models.py)
 
 Grok (xAI) model catalogue (FEAT-523 folder convention, TASK-2844).
 

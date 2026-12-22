@@ -1,6 +1,6 @@
 # parrot.sdd.scripts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/sdd/scripts/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/sdd/scripts/__init__.py)
 
 SDD helper scripts, invocable as ``python -m parrot.sdd.scripts.<name>`` (FEAT-633).
 

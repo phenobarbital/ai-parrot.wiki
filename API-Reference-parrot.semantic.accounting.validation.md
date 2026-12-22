@@ -1,6 +1,6 @@
 # parrot.semantic.accounting.validation
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-semantic/src/parrot/semantic/accounting/validation.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-semantic/src/parrot/semantic/accounting/validation.py)
 
 Load-time model validation (FEAT-713 M4): returns EVERY problem.
 

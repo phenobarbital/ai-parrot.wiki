@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.standup.collectors.ledger
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/standup/collectors/ledger.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/standup/collectors/ledger.py)
 
 Collect ledger items without making missing sources fatal.
 

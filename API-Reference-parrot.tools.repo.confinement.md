@@ -1,6 +1,6 @@
 # parrot.tools.repo.confinement
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/tools/repo/confinement.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/tools/repo/confinement.py)
 
 Path confinement and secret deny-list — the security boundary of FEAT-484.
 

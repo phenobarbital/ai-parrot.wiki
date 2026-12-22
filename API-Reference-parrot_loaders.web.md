@@ -1,6 +1,6 @@
 # parrot_loaders.web
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-loaders/src/parrot_loaders/web.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-loaders/src/parrot_loaders/web.py)
 
 ## Attribute `DEFAULT_UA`
 

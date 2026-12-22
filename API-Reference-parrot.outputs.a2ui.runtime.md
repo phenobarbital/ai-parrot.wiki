@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.runtime
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/runtime/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/outputs/a2ui/runtime/__init__.py)
 
 A2UI Agent Functions runtime (FEAT-469) — pure protocol, no agent imports.
 

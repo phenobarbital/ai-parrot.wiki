@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.schema.graph_retrieval
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/schema/graph_retrieval.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/schema/graph_retrieval.py)
 
 Authorized retrieval and bounded join-path discovery for schema graphs.
 

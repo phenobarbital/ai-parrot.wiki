@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog.parrot._interactions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/_interactions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/_interactions.py)
 
 Interaction vocabulary for the Parrot A2UI catalog (FEAT-950, Module 1).
 

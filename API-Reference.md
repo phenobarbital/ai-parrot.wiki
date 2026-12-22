@@ -2173,6 +2173,7 @@ Generated reference for every public module, one page per module, grouped by top
 - [parrot.scheduler.jobs](API-Reference-parrot.scheduler.jobs)
 - [parrot.scheduler.manager](API-Reference-parrot.scheduler.manager)
 - [parrot.scheduler.models](API-Reference-parrot.scheduler.models)
+- [parrot.scheduler.ownership](API-Reference-parrot.scheduler.ownership)
 - [parrot.scheduler.runstate](API-Reference-parrot.scheduler.runstate)
 - [parrot.scheduler.sanitize](API-Reference-parrot.scheduler.sanitize)
 - [parrot.sdd](API-Reference-parrot.sdd)

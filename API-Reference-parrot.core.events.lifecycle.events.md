@@ -1,6 +1,6 @@
 # parrot.core.events.lifecycle.events
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/core/events/lifecycle/events/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/core/events/lifecycle/events/__init__.py)
 
 Re-exports for all concrete lifecycle event classes.
 

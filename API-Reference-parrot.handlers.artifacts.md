@@ -1,6 +1,6 @@
 # parrot.handlers.artifacts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/artifacts.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/artifacts.py)
 
 REST handler for artifact CRUD.
 

@@ -1,6 +1,6 @@
 # parrot.interfaces.jira.errors
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/interfaces/jira/errors.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/interfaces/jira/errors.py)
 
 Error types for the shared Jira read interface (FEAT-454, M1).
 

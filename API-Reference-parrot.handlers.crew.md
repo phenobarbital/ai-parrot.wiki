@@ -1,6 +1,6 @@
 # parrot.handlers.crew
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/crew/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/crew/__init__.py)
 
 ## Alias `CrewExecutionHandler`
 

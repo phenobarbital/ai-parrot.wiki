@@ -1,6 +1,6 @@
 # parrot_tools.security.cve.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/security/cve/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/security/cve/toolkit.py)
 
 CVE lookup, package advisory search and advisory download — OSV + NVD 2.0 + EPSS (FEAT-778 M12).
 

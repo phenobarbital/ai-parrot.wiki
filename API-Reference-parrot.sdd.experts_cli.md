@@ -1,6 +1,6 @@
 # parrot.sdd.experts_cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/sdd/experts_cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/sdd/experts_cli.py)
 
 ``parrot sdd experts`` — advisory expert consultation on SDD documents (FEAT-890 M8).
 

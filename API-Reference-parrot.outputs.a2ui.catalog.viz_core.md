@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog.viz_core
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/viz_core/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/viz_core/__init__.py)
 
 The ``viz-core`` A2UI catalog — identity, instructions, and registrations
 (FEAT-529 Modules 0 and 2).

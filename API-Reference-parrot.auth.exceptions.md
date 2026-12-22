@@ -1,6 +1,6 @@
 # parrot.auth.exceptions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/auth/exceptions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/auth/exceptions.py)
 
 Authentication and authorization exceptions for AI-Parrot.
 

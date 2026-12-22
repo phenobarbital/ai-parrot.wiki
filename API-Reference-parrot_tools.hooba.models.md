@@ -1,6 +1,6 @@
 # parrot_tools.hooba.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/hooba/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/hooba/models.py)
 
 Pydantic models shared by the Hooba toolkit modules (FEAT-602 spec §2).
 

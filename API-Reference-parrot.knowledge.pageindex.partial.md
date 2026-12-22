@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.partial
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/partial.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/pageindex/partial.py)
 
 Canonical PageIndex coordinates and partial retrieval contracts (FEAT-1028, M1).
 

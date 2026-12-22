@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui_renderers._table_format
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-visualizations/src/parrot/outputs/a2ui_renderers/_table_format.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-visualizations/src/parrot/outputs/a2ui_renderers/_table_format.py)
 
 Pure ``DataTable`` cell formatting, shared by both HTML renderers (FEAT-493, TASK-2711).
 

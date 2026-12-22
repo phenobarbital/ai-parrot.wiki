@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.snippets.git_loader
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/snippets/git_loader.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/parrot-formdesigner/src/parrot_formdesigner/services/snippets/git_loader.py)
 
 Git-backed snippet loader (FEAT-459 / M4).
 

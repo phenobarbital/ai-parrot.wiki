@@ -1,6 +1,6 @@
 # parrot.flows.thales.nodes.summary
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/thales/nodes/summary.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/thales/nodes/summary.py)
 
 ExecSummaryNode — synthesis over all decks (FEAT-425 Module 3).
 

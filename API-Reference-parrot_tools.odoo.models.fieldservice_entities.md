@@ -1,6 +1,6 @@
 # parrot_tools.odoo.models.fieldservice_entities
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/odoo/models/fieldservice_entities.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/odoo/models/fieldservice_entities.py)
 
 Normalized OCA field-service entities (FEAT-936).
 

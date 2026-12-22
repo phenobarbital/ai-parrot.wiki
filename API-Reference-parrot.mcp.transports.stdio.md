@@ -1,6 +1,6 @@
 # parrot.mcp.transports.stdio
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/mcp/transports/stdio.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/mcp/transports/stdio.py)
 
 ## Alias `LocalMCPServerBase`
 

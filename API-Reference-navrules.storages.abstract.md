@@ -1,6 +1,6 @@
 # navrules.storages.abstract
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/navrules/src/navrules/storages/abstract.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/navrules/src/navrules/storages/abstract.py)
 
 AbstractStorage: async source of rule definitions.
 

@@ -1,6 +1,6 @@
 # parrot.memory.agent_memory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/memory/agent_memory/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/memory/agent_memory/__init__.py)
 
 Agent persistent-memory contracts; no eager storage or brain imports.
 

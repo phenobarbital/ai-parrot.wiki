@@ -1,6 +1,6 @@
 # parrot.outputs.cards.toggle
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/outputs/cards/toggle.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/outputs/cards/toggle.py)
 
 Toggle group and auto-collapse policy models.
 

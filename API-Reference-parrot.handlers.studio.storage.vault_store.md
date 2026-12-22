@@ -1,6 +1,6 @@
 # parrot.handlers.studio.storage.vault_store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/storage/vault_store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/studio/storage/vault_store.py)
 
 Vault credentials in Postgres (spec §2.10, M12). Same AAD as DocumentDB, so ciphertexts copy verbatim.
 

@@ -1,6 +1,6 @@
 # parrot.e2e
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/e2e/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/e2e/__init__.py)
 
 Deterministic E2E gate and agentic exploration package (FEAT-581).
 

@@ -1,6 +1,6 @@
 # parrot.experts.view
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/experts/view.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/experts/view.py)
 
 Name-based overlay of expert bundle sets with SkillView semantics (FEAT-778 M2).
 

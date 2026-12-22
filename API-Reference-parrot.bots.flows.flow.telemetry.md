@@ -1,6 +1,6 @@
 # parrot.bots.flows.flow.telemetry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/bots/flows/flow/telemetry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/bots/flows/flow/telemetry.py)
 
 FlowLifecycleAdapter — bridge AgentsFlow scheduler events to FEAT-176.
 

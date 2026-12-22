@@ -1,6 +1,6 @@
 # parrot.tools.decorators
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/tools/decorators.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/tools/decorators.py)
 
 ## Function `requires_permission`
 

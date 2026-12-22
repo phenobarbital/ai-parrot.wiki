@@ -1,6 +1,6 @@
 # parrot.observability.recorders.factory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/observability/recorders/factory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/observability/recorders/factory.py)
 
 build_recorders_from_config — map an ObservabilityConfig to recorder backends.
 

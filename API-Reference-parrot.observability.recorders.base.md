@@ -1,6 +1,6 @@
 # parrot.observability.recorders.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/observability/recorders/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/observability/recorders/base.py)
 
 AbstractLogger — the pluggable usage-recording interface.
 

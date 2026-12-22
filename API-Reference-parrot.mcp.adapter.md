@@ -1,6 +1,6 @@
 # parrot.mcp.adapter
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/mcp/adapter.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/mcp/adapter.py)
 
 ## Alias `AbstractTool`
 

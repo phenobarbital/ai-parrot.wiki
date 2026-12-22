@@ -1,6 +1,6 @@
 # parrot.datacatalog.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/datacatalog/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/datacatalog/models.py)
 
 Catalog shapes, validation, and the code-only trusted sentinel.
 

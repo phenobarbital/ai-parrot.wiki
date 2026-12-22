@@ -1,6 +1,6 @@
 # parrot.datacatalog.store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/datacatalog/store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/datacatalog/store.py)
 
 Async catalog persistence contracts and an isolated in-memory implementation.
 

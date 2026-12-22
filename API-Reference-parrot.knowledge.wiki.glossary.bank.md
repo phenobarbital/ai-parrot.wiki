@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.glossary.bank
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/glossary/bank.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/glossary/bank.py)
 
 Compiled alias-bank file helpers (FEAT-917). Standard library only: runs in the prompt hook.
 

@@ -1,6 +1,6 @@
 # parrot.outputs.cards.renderer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/outputs/cards/renderer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/outputs/cards/renderer.py)
 
 CardSpec → Adaptive Card 1.5 JSON renderer.
 

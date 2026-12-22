@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.glossary.service
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/glossary/service.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/glossary/service.py)
 
 GlossaryService — the only writer of a glossary plane (FEAT-917).
 

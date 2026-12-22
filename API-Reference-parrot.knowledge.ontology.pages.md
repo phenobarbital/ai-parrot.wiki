@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.pages
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/ontology/pages.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/ontology/pages.py)
 
 Hydrate graph documents from wiki, procedure and schema plane pages (FEAT-1008, spec Module 4).
 

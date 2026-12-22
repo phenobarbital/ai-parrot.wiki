@@ -1,6 +1,6 @@
 # parrot.memory.hydration
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/memory/hydration.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/memory/hydration.py)
 
 Hydration protocol: source interface, typed outcomes and sequence allocation (FEAT-886 M13).
 

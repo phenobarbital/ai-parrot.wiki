@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.models.google_compat
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/models/google_compat.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/dev_loop/models/google_compat.py)
 
 Dispatch profile for the `google-compat` seat (FEAT-549, spec §3 M3). Template: models/nova.py:93.
 

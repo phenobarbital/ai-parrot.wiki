@@ -1,6 +1,6 @@
 # parrot.knowledge.okf.uri
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/okf/uri.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/okf/uri.py)
 
 Knowledge URI scheme — unified cross-index addressing (FEAT-239).
 

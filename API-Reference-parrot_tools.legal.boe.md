@@ -1,6 +1,6 @@
 # parrot_tools.legal.boe
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/legal/boe/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/legal/boe/__init__.py)
 
 BOE (Boletin Oficial del Estado) integration for the Legal Norms Graph.
 

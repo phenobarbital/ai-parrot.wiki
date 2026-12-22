@@ -1,6 +1,6 @@
 # parrot.integrations.msagentsdk.cards
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/msagentsdk/cards.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-integrations/src/parrot/integrations/msagentsdk/cards.py)
 
 Deterministic Adaptive Card renderer for the Semantic UI Model (FEAT-303).
 

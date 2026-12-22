@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.mixin
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/ontology/mixin.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/ontology/mixin.py)
 
 OntologyRAGMixin — agent mixin for ontological graph RAG.
 

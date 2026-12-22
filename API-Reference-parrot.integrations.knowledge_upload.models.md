@@ -1,6 +1,6 @@
 # parrot.integrations.knowledge_upload.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/knowledge_upload/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-integrations/src/parrot/integrations/knowledge_upload/models.py)
 
 Data models for chat-driven knowledge uploads (FEAT-647).
 

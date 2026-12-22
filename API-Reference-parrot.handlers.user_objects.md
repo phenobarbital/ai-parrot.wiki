@@ -1,6 +1,6 @@
 # parrot.handlers.user_objects
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/user_objects.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/user_objects.py)
 
 UserObjectsHandler - Session-Scoped User Object Management
 ===========================================================

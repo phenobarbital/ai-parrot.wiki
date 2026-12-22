@@ -1,6 +1,6 @@
 # parrot.handlers.crew.redis_persistence
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/crew/redis_persistence.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/crew/redis_persistence.py)
 
 Redis Persistence for AgentsCrew Definitions.
 

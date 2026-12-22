@@ -1,6 +1,6 @@
 # parrot.stores.postgres
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-embeddings/src/parrot/stores/postgres.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-embeddings/src/parrot/stores/postgres.py)
 
 ## Alias `AbstractStore`
 

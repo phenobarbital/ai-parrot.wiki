@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog.parrot.guide
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/guide.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/guide.py)
 
 Agent guide for the Parrot A2UI catalog (FEAT-950, Module 4).
 

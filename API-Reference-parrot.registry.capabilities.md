@@ -1,6 +1,6 @@
 # parrot.registry.capabilities
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/registry/capabilities/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/registry/capabilities/__init__.py)
 
 Capability Registry package for Intent Router (FEAT-070).
 

@@ -1,6 +1,6 @@
 # parrot.integrations.agentd.mcp_server
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/agentd/mcp_server.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-integrations/src/parrot/integrations/agentd/mcp_server.py)
 
 MCP stdio proxy — expose an agentd daemon to external LLMs.
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.decisions.factory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/factory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/factory.py)
 
 Framework-free namespace-aware service factory for the decision plane.
 

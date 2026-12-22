@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.backend
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/backend.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/backend.py)
 
 LLM backend (provider + model) resolution for planogram pipelines (FEAT-574).
 

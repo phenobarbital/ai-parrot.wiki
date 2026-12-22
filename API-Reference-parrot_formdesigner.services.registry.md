@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/parrot-formdesigner/src/parrot_formdesigner/services/registry.py)
 
 Form Registry for the forms abstraction layer.
 

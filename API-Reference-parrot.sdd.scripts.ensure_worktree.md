@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.ensure_worktree
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/sdd/scripts/ensure_worktree.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/sdd/scripts/ensure_worktree.py)
 
 Idempotent feature/hotfix worktree provisioning for SDD commands (FEAT-552).
 

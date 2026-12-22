@@ -1,6 +1,6 @@
 # parrot.models.detections
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/models/detections.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/models/detections.py)
 
 ## Class `AdvertisementEndcap`
 

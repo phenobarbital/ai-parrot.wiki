@@ -1,6 +1,6 @@
 # parrot.observability.recorders.subscriber
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/observability/recorders/subscriber.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/observability/recorders/subscriber.py)
 
 UsageRecordingSubscriber — turns LLM-call events into UsageRecords + fan-out.
 

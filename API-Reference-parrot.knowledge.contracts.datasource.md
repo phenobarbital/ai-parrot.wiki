@@ -1,6 +1,6 @@
 # parrot.knowledge.contracts.datasource
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/contracts/datasource.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/contracts/datasource.py)
 
 Catalog-backed ontology datasource for contract cards (FEAT-539 M5).
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.obsidian_sync
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/obsidian_sync.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/obsidian_sync.py)
 
 Obsidian sync — mirror LLM Wiki planes into an Obsidian vault (one-way).
 

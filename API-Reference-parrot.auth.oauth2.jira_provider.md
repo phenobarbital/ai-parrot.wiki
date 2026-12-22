@@ -1,6 +1,6 @@
 # parrot.auth.oauth2.jira_provider
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/auth/oauth2/jira_provider.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/auth/oauth2/jira_provider.py)
 
 Jira OAuth2 provider for the AI-Parrot integrations registry.
 

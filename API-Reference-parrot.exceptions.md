@@ -1,6 +1,6 @@
 # parrot.exceptions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/exceptions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/exceptions.py)
 
 Parrot exception hierarchy.
 

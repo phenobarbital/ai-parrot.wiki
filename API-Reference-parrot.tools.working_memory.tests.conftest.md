@@ -1,6 +1,6 @@
 # parrot.tools.working_memory.tests.conftest
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/tools/working_memory/tests/conftest.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/tools/working_memory/tests/conftest.py)
 
 Shared fixtures for WorkingMemoryToolkit tests.
 

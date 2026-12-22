@@ -1,6 +1,6 @@
 # parrot.clients.openai.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-client-openai/src/parrot/clients/openai/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-client-openai/src/parrot/clients/openai/client.py)
 
 ## Alias `AIMessage`
 

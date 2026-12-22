@@ -1,6 +1,6 @@
 # parrot.flows.thales.definition
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/thales/definition.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/thales/definition.py)
 
 Flow assembly for the "Thales" research flow (FEAT-425 Module 5).
 

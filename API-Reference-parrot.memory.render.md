@@ -1,6 +1,6 @@
 # parrot.memory.render
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/memory/render.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/memory/render.py)
 
 Provider-neutral rendering of a :class:`ConversationHistory` (FEAT-524).
 

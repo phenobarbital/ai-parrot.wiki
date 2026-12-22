@@ -1,6 +1,6 @@
 # parrot.registry.routing.llm_helper
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/registry/routing/llm_helper.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/registry/routing/llm_helper.py)
 
 Shared LLM-route helper utilities (FEAT-111 Module 3).
 

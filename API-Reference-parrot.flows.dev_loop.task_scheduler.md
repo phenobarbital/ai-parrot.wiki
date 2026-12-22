@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.task_scheduler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/task_scheduler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/dev_loop/task_scheduler.py)
 
 Deterministic task scheduler for the dev-agent pool (FEAT-323).
 

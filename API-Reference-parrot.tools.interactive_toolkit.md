@@ -1,6 +1,6 @@
 # parrot.tools.interactive_toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/tools/interactive_toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/tools/interactive_toolkit.py)
 
 InteractiveToolkit — free-form, self-contained interactive HTML artifacts.
 
@@ -205,6 +205,14 @@ Re-exported from [`parrot.tools.interactive.catalog_registry.build_head`](API-Re
 ## Alias `build_public_html_url`
 
 Re-exported from [`parrot.storage.artifact_signing.build_public_html_url`](API-Reference-parrot.storage.artifact_signing).
+
+## Alias `current_session_id`
+
+Re-exported from [`parrot.observability.context.current_session_id`](API-Reference-parrot.observability.context).
+
+## Alias `current_user_id`
+
+Re-exported from [`parrot.observability.context.current_user_id`](API-Reference-parrot.observability.context).
 
 ## Alias `get_interactive_catalog`
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.utils
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/utils.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/pageindex/utils.py)
 
 Pure utility functions for PageIndex — no LLM dependency.
 

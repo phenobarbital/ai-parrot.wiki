@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.llm_adapter
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/llm_adapter.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/pageindex/llm_adapter.py)
 
 LLM adapter for PageIndex — wraps any AbstractClient for LLM-agnostic calls.
 

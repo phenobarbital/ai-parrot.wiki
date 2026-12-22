@@ -1,6 +1,6 @@
 # parrot_tools.browsing.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/browsing/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/browsing/toolkit.py)
 
 WebBrowsingToolkit — catalogued, deterministic web navigation for agents.
 

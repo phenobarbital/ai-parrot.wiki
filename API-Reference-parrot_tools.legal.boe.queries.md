@@ -1,6 +1,6 @@
 # parrot_tools.legal.boe.queries
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/legal/boe/queries.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/legal/boe/queries.py)
 
 Typed wrappers around the declarative traversal patterns (``article_in_force``,
 ``search_articles``).

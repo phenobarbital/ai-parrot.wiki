@@ -1,6 +1,6 @@
 # parrot.cli.login
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/cli/login.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/cli/login.py)
 
 `parrot login` / `logout` and the 0600 login file (FEAT-774 M1). Never logs token material.
 

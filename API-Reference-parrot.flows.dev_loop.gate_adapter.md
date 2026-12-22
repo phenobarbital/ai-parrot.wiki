@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.gate_adapter
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/gate_adapter.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/dev_loop/gate_adapter.py)
 
 Bridge dev-loop ApprovalGate ⇄ generic GateRecord (FEAT-890 M3).
 

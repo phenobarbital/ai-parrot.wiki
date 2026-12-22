@@ -1,6 +1,6 @@
 # parrot.tools.repl_worker.output_area
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/tools/repl_worker/output_area.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/tools/repl_worker/output_area.py)
 
 Private, per-worker report directories under ``static_dir/reports/repl_sessions`` (FEAT-1066).
 

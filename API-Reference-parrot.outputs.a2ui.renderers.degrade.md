@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.renderers.degrade
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/renderers/degrade.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/outputs/a2ui/renderers/degrade.py)
 
 Renderer degradation helper (Module 7, core side, FEAT-470 TASK-2543).
 

@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.procedure_probes
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/sdd/scripts/procedure_probes.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/sdd/scripts/procedure_probes.py)
 
 Probe registry and scope resolution for the procedure graph (FEAT-891). No main().
 

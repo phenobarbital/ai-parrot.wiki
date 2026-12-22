@@ -1,6 +1,6 @@
 # parrot.roost.carriers.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/roost/carriers/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/roost/carriers/base.py)
 
 Carrier contract (FEAT-747 M7). The protocol is identical on every carrier; only payload passing differs.
 

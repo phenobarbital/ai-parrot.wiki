@@ -1,6 +1,6 @@
 # parrot.memory.episodic.backends.faiss
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/memory/episodic/backends/faiss.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/memory/episodic/backends/faiss.py)
 
 FAISS backend for episodic memory storage (local development).
 

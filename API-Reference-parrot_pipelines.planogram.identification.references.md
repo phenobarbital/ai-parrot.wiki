@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.identification.references
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/identification/references.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/identification/references.py)
 
 Per-run reference-image bank and expectation-free selection (FEAT-612, spec §2 Stage 2 / Module 3).
 

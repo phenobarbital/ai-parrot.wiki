@@ -1,6 +1,6 @@
 # parrot.flows.thales.nodes.document
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/thales/nodes/document.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/thales/nodes/document.py)
 
 FinalDocumentNode — slides + bibliography -> persisted final document (FEAT-425 Module 3).
 

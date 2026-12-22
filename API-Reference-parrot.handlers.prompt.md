@@ -1,6 +1,6 @@
 # parrot.handlers.prompt
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/prompt.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/prompt.py)
 
 HTTP handler for runtime system-prompt fine-tuning — ``/api/v1/agents/prompt``.
 

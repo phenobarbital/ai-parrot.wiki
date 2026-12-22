@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.roblox
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/roblox/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/roblox/__init__.py)
 
 Roblox platform integration for wikitoolkit (FEAT-532).
 

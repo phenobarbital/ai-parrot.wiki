@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.mcp_commands
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/telegram/mcp_commands.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-integrations/src/parrot/integrations/telegram/mcp_commands.py)
 
 Telegram commands for per-user HTTP MCP server management.
 

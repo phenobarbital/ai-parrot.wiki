@@ -12,11 +12,11 @@
     }
   ],
   "adrs": 10,
-  "authored": 358,
+  "authored": 359,
   "collisions": [],
-  "commit": "5acf91d3260d539b8416ec16a61ff59ba86e7f29",
+  "commit": "d2501a5822d98fc831f900dc084fdfb1ce3ca483",
   "dangling": [],
-  "generated": 3494,
-  "release": "3.1.1",
+  "generated": 3495,
+  "release": "3.1.2",
   "unlinked": []
 }

@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.schema.producers.ddl
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/schema/producers/ddl.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/schema/producers/ddl.py)
 
 DDL producer — fold .sql files into TableRecords with sqlglot, no database needed (FEAT-600 M3).
 

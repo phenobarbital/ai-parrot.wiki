@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.claude_code.bookstore
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/claude_code/bookstore.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/claude_code/bookstore.py)
 
 Managed Bookstore MCP and skill installation for Claude Code.
 

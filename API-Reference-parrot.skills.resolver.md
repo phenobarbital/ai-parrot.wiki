@@ -1,6 +1,6 @@
 # parrot.skills.resolver
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/skills/resolver.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/skills/resolver.py)
 
 One request-local decision for explicit triggers and optional routing.
 

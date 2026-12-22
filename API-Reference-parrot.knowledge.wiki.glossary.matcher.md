@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.glossary.matcher
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/glossary/matcher.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/glossary/matcher.py)
 
 Deterministic glossary matching: exact longest-match plus a typo-tolerant lane (FEAT-917).
 

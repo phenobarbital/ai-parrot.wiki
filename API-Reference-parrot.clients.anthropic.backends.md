@@ -1,6 +1,6 @@
 # parrot.clients.anthropic.backends
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-client-anthropic/src/parrot/clients/anthropic/backends.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-client-anthropic/src/parrot/clients/anthropic/backends.py)
 
 Composable backend strategy objects for AnthropicClient (FEAT-232).
 

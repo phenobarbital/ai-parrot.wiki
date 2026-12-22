@@ -1,6 +1,6 @@
 # parrot_formdesigner.ui.handlers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/ui/handlers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/parrot-formdesigner/src/parrot_formdesigner/ui/handlers.py)
 
 HTML page handlers for parrot-formdesigner.
 

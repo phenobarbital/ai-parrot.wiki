@@ -1,6 +1,6 @@
 # parrot.bots.mixins.metric_routing
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/bots/mixins/metric_routing.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/bots/mixins/metric_routing.py)
 
 Metric default-shape slot of the output-mode chain (FEAT-756 M8).
 

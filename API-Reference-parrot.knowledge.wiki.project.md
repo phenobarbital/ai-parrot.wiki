@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.project
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/project.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/project.py)
 
 Per-repository wiki configuration for the ``wikitoolkit`` CLI.
 

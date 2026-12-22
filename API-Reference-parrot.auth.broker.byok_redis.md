@@ -1,6 +1,6 @@
 # parrot.auth.broker.byok_redis
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/auth/broker/byok_redis.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/auth/broker/byok_redis.py)
 
 BYOK LLM keys in Redis (FEAT-878). Same AAD as DocumentDB/Postgres.
 

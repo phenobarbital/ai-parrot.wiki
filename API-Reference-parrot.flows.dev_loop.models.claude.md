@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.models.claude
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/models/claude.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/dev_loop/models/claude.py)
 
 Claude Code dispatch/review profiles for the dev-loop flow (FEAT-129/270).
 

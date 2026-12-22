@@ -1,6 +1,6 @@
 # parrot.services.delivery
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/services/delivery.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/services/delivery.py)
 
 Delivery routing for task results.
 

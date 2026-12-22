@@ -1,6 +1,6 @@
 # parrot.models.voice
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/models/voice.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/models/voice.py)
 
 Voice configuration models for VoiceBot (unified, FEAT-416).
 

@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.nodes.base
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/nodes/base.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/dev_loop/nodes/base.py)
 
 DevLoopNode — shared base for the dev-loop flow nodes.
 

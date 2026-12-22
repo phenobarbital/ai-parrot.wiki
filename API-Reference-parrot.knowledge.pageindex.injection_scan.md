@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.injection_scan
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/pageindex/injection_scan.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/pageindex/injection_scan.py)
 
 Import-time prompt-injection scoring of PageIndex segments (FEAT-840).
 

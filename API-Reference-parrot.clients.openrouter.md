@@ -1,6 +1,6 @@
 # parrot.clients.openrouter
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-client-openrouter/src/parrot/clients/openrouter/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-client-openrouter/src/parrot/clients/openrouter/__init__.py)
 
 ## Alias `OpenRouterClient`
 

@@ -1,6 +1,6 @@
 # parrot.services.identity_credential_sink
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/services/identity_credential_sink.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/services/identity_credential_sink.py)
 
 Transactional CredentialStore adapter for navigator-auth's Identity Vault.
 

@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.workday_sync
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/workday_sync.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/parrot-formdesigner/src/parrot_formdesigner/services/workday_sync.py)
 
 WorkdayIdentitySyncAdapter — stub de sincronización de identidades con Workday.
 

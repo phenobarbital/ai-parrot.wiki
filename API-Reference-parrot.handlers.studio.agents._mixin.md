@@ -1,6 +1,6 @@
 # parrot.handlers.studio.agents._mixin
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/agents/_mixin.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/studio/agents/_mixin.py)
 
 Shared helpers of the agent-lifecycle views (``_StudioAgentsMixin``).
 

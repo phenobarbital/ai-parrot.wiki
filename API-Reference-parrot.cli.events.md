@@ -1,6 +1,6 @@
 # parrot.cli.events
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/cli/events.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/cli/events.py)
 
 Presentation-neutral turn lifecycle events for the Parrot agent CLI (FEAT-573 M4).
 

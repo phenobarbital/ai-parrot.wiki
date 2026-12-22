@@ -1,6 +1,6 @@
 # parrot.integrations.slack.devloop
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/slack/devloop/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-integrations/src/parrot/integrations/slack/devloop/__init__.py)
 
 Slack adapter for the dev-loop integration (FEAT-555): `/devloop`, confirm/gate cards, run threads.
 

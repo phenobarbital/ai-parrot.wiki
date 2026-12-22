@@ -1,6 +1,6 @@
 # parrot.observability.turn
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/observability/turn.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/observability/turn.py)
 
 Per-turn performance summary (FEAT-1037).
 

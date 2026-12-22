@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.arango_sources
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/arango_sources.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/arango_sources.py)
 
 ArangoDB source-manifest backend (FEAT-540 M7).
 

@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.check_spec_ladder
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/sdd/scripts/check_spec_ladder.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/sdd/scripts/check_spec_ladder.py)
 
 ``check_spec_ladder.py`` — deterministic check of a spec's Necessity Ladder (FEAT-909).
 

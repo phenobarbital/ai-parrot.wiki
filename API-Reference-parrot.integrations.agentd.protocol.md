@@ -1,6 +1,6 @@
 # parrot.integrations.agentd.protocol
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/agentd/protocol.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-integrations/src/parrot/integrations/agentd/protocol.py)
 
 JSON-RPC 2.0 / NDJSON wire protocol for the Agent CLI Daemon (agentd).
 

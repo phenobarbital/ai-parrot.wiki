@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.graph.mermaid_source
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/graph/mermaid_source.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/outputs/a2ui/graph/mermaid_source.py)
 
 Pure Mermaid-source utilities for the ``MermaidDiagram`` component (FEAT-753, Module 1).
 

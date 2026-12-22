@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/outputs/a2ui/models.py)
 
 A2UI v1.0 wire message models.
 

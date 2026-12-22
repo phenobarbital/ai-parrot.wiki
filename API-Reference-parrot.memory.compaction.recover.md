@@ -1,6 +1,6 @@
 # parrot.memory.compaction.recover
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/memory/compaction/recover.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/memory/compaction/recover.py)
 
 ``read_omitted_content`` recovery tool for per-turn conversation compaction (FEAT-525).
 

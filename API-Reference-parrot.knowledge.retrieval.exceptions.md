@@ -1,6 +1,6 @@
 # parrot.knowledge.retrieval.exceptions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/retrieval/exceptions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/retrieval/exceptions.py)
 
 Exceptions for the GraphIndex Retrieval Layer (FEAT-435).
 

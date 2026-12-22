@@ -1,6 +1,6 @@
 # parrot.auth
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/auth/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/auth/__init__.py)
 
 Authentication and authorization module for AI-Parrot.
 

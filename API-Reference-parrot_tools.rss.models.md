@@ -1,6 +1,6 @@
 # parrot_tools.rss.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/rss/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/rss/models.py)
 
 Pydantic models and internal data structures for the RSS Feed Reader Toolkit.
 

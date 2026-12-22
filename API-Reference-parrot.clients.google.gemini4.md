@@ -1,6 +1,6 @@
 # parrot.clients.google.gemini4
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-client-google/src/parrot/clients/google/gemini4.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-client-google/src/parrot/clients/google/gemini4.py)
 
 Gemini 4 native asynchronous Interactions client.
 

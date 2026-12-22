@@ -1,6 +1,6 @@
 # parrot.knowledge.retrieval.digest
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/retrieval/digest.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/retrieval/digest.py)
 
 Derived digest computation over served bytes (spec §3.5.1, OQ-7, TASK-2273).
 

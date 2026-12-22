@@ -1,6 +1,6 @@
 # parrot.userstore.testing
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/userstore/testing.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/userstore/testing.py)
 
 Test support for FEAT-878 Redis-backed tests.
 

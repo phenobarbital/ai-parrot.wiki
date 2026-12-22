@@ -1,6 +1,6 @@
 # parrot.handlers.studio.storage.services.agents
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/storage/services/agents.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/studio/storage/services/agents.py)
 
 StudioAgentService (spec §2.5). Validates data; never decides access.
 

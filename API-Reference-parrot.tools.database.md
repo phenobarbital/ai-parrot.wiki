@@ -1,6 +1,6 @@
 # parrot.tools.database
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/tools/database.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/tools/database.py)
 
 Deprecated alias — use ``parrot.tools.databasequery`` instead.
 

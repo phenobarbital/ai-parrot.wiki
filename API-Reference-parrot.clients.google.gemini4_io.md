@@ -1,6 +1,6 @@
 # parrot.clients.google.gemini4_io
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-client-google/src/parrot/clients/google/gemini4_io.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-client-google/src/parrot/clients/google/gemini4_io.py)
 
 Typed Gemini 4 Interactions wire conversion helpers.
 

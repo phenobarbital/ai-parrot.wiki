@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.vocabulary.pg_schema
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/ontology/vocabulary/pg_schema.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/ontology/vocabulary/pg_schema.py)
 
 PostgreSQL schema of the ontology vocabulary store (FEAT-824).
 

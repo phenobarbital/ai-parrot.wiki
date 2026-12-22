@@ -1,6 +1,6 @@
 # parrot.manager.studio_runtime
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/manager/studio_runtime.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/manager/studio_runtime.py)
 
 Studio agent runtime (spec §2.6/§2.7/§2.7a). Instances live only in StudioRuntimeCache.
 

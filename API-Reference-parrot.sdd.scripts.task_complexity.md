@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.task_complexity
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/sdd/scripts/task_complexity.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/sdd/scripts/task_complexity.py)
 
 Report how many pending tasks of a per-spec index would route to a strong seat, and why (FEAT-1040).
 

@@ -1,6 +1,6 @@
 # parrot.auth.dataplane_guard
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/auth/dataplane_guard.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/auth/dataplane_guard.py)
 
 DataPlanePolicyGuard for FEAT-228 Data-Plane Authorization.
 

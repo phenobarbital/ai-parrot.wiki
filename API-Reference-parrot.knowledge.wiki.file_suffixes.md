@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.file_suffixes
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/file_suffixes.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/file_suffixes.py)
 
 File-suffix sets shared by the repo scanner and the Claude Code hook.
 

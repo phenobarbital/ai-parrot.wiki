@@ -1,6 +1,6 @@
 # parrot.bots.prompts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/bots/prompts/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/bots/prompts/__init__.py)
 
 Collection of useful prompts for Chatbots.
 

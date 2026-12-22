@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.runners.cargo
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/runners/cargo.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/runners/cargo.py)
 
 Cargo runner adapter: stable libtest text output (FEAT-709 M4). Stdlib only.
 

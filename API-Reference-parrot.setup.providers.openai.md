@@ -1,6 +1,6 @@
 # parrot.setup.providers.openai
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/setup/providers/openai.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/setup/providers/openai.py)
 
 OpenAI provider wizard for parrot setup.
 

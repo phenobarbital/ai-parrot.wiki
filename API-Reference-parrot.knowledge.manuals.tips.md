@@ -1,6 +1,6 @@
 # parrot.knowledge.manuals.tips
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/manuals/tips.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/manuals/tips.py)
 
 Technician tips: add, retire and re-link across manual revisions (FEAT-601 M9).
 

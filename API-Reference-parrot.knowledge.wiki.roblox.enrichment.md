@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.roblox.enrichment
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/roblox/enrichment.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/roblox/enrichment.py)
 
 Source-owned Roblox body enrichment and dependency digest (FEAT-532 TASK-2907).
 

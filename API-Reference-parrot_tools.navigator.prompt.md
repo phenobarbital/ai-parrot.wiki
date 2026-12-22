@@ -1,6 +1,6 @@
 # parrot_tools.navigator.prompt
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/navigator/prompt.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/navigator/prompt.py)
 
 Navigator context provider using PageIndex (vectorless, LLM-driven RAG).
 

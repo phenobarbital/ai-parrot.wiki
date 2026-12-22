@@ -1,7 +1,7 @@
 # Technical Reference
 
-Release: `3.1.1`
-Commit: `5acf91d3260d539b8416ec16a61ff59ba86e7f29`
+Release: `3.1.2`
+Commit: `d2501a5822d98fc831f900dc084fdfb1ce3ca483`
 [Informative site](https://phenobarbital.github.io/ai-parrot/docs/)
 
 
@@ -259,11 +259,12 @@ Commit: `5acf91d3260d539b8416ec16a61ff59ba86e7f29`
 
 ## Server & APIs
 
-26 page(s)
+27 page(s)
 
 - [API Endpoints Reference](Server-%26-APIs-API-Endpoints-Reference)
 - [Admin UI (FEAT 468)](Server-%26-APIs-Admin-UI-%28FEAT-468%29)
 - [AgentTalk scoped agent instances](Server-%26-APIs-AgentTalk-scoped-agent-instances)
+- [Standalone AgentTalk infographic panel](Server-%26-APIs-Standalone-AgentTalk-infographic-panel)
 - [Standalone AgentTalk JavaScript SDK](Server-%26-APIs-Standalone-AgentTalk-JavaScript-SDK)
 - [AgentTalk Streaming](Server-%26-APIs-AgentTalk-Streaming)
 - [Infographic Render Endpoint — Reference](Server-%26-APIs-Infographic-Render-Endpoint-%E2%80%94-Reference)
@@ -507,7 +508,7 @@ Commit: `5acf91d3260d539b8416ec16a61ff59ba86e7f29`
 
 ## API Reference
 
-3495 page(s)
+3496 page(s)
 
 - [API Reference](API-Reference)
 

@@ -1,6 +1,6 @@
 # parrot.bots.ontology
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/bots/ontology.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/bots/ontology.py)
 
 Ontology-governed agent: business tools granted per turn by the ontology (FEAT-1007 M7).
 

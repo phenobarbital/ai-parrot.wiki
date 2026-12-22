@@ -1,6 +1,6 @@
 # parrot_tools.querysource._qs
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/querysource/_qs.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/querysource/_qs.py)
 
 Lazy, patchable access to the optional ``querysource`` dependency (spec §3 M1).
 

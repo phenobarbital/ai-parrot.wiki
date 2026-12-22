@@ -1,6 +1,6 @@
 # parrot_tools.scraping.session_manager
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/scraping/session_manager.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/scraping/session_manager.py)
 
 SessionManager — BrowserContext lifecycle per session label.
 

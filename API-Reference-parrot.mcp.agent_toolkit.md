@@ -1,6 +1,6 @@
 # parrot.mcp.agent_toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/mcp/agent_toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/mcp/agent_toolkit.py)
 
 Serve a registered agent's own async methods as a local stdio MCP toolkit (FEAT-877).
 

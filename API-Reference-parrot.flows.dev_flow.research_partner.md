@@ -1,6 +1,6 @@
 # parrot.flows.dev_flow.research_partner
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_flow/research_partner.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/dev_flow/research_partner.py)
 
 Complementary (collaborative) research partner contracts (FEAT-482).
 

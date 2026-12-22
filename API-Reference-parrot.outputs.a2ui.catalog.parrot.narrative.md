@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog.parrot.narrative
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/narrative.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/narrative.py)
 
 A2UI ``Narrative`` catalog component (FEAT-985 D16; gated by ``dashboard-parity``).
 

@@ -1,6 +1,6 @@
 # parrot.tools.discovery
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/tools/discovery.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/tools/discovery.py)
 
 Multi-source tool discovery for ToolManager.
 

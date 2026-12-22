@@ -1,6 +1,6 @@
 # parrot.clients.google.openai_compat
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-client-google/src/parrot/clients/google/openai_compat.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-client-google/src/parrot/clients/google/openai_compat.py)
 
 Gemini via Google's OpenAI-compatible endpoint (FEAT-549, spec §3 M3).
 

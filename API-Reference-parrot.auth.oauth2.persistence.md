@@ -1,6 +1,6 @@
 # parrot.auth.oauth2.persistence
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/auth/oauth2/persistence.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/auth/oauth2/persistence.py)
 
 DocumentDB persistence layer for OAuth2 integrations.
 

@@ -1,6 +1,6 @@
 # parrot.auth.rls_registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/auth/rls_registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/auth/rls_registry.py)
 
 Row-Level Security (RLS) Registry for FEAT-228 Data-Plane Authorization.
 

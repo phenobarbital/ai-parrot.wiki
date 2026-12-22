@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui_renderers.interactive_html
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-visualizations/src/parrot/outputs/a2ui_renderers/interactive_html.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-visualizations/src/parrot/outputs/a2ui_renderers/interactive_html.py)
 
 Interactive-HTML renderer (Module 7, satellite, FEAT-324 spec G7).
 

@@ -1,6 +1,6 @@
 # parrot_tools.computer.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/computer/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/computer/models.py)
 
 Data models for the Computer-Use Agent feature (FEAT-227).
 

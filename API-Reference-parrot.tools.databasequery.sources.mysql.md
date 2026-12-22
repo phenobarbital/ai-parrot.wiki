@@ -1,6 +1,6 @@
 # parrot.tools.databasequery.sources.mysql
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/tools/databasequery/sources/mysql.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/tools/databasequery/sources/mysql.py)
 
 MySQL database source for DatabaseToolkit.
 

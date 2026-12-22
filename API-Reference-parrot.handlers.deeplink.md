@@ -1,6 +1,6 @@
 # parrot.handlers.deeplink
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/deeplink.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/deeplink.py)
 
 A2UI deep-link web resume route (FEAT-273 Module 8, web channel; FEAT-469
 TASK-2574 routes the resume through ``A2UIRuntime.dispatch``).

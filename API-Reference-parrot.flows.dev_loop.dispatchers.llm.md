@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.dispatchers.llm
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/llm.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/llm.py)
 
 LLMCodeDispatcher — local coding-agent loop for OpenAI-compatible clients.
 

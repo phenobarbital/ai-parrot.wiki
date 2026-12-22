@@ -1,6 +1,6 @@
 # parrot.auth.jira_oauth
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/auth/jira_oauth.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/auth/jira_oauth.py)
 
 Jira OAuth 2.0 provider backed by the standard OAuth engine.
 

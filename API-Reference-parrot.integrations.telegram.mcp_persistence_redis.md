@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.mcp_persistence_redis
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/telegram/mcp_persistence_redis.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-integrations/src/parrot/integrations/telegram/mcp_persistence_redis.py)
 
 Telegram /add_mcp configs in Redis (FEAT-878): ``TELEGRAM_MCP_STORE=redis`` (the default).
 

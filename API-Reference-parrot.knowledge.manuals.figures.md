@@ -1,6 +1,6 @@
 # parrot.knowledge.manuals.figures
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/manuals/figures.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/manuals/figures.py)
 
 Figure extraction, deterministic pairing, vision captioning and storage (FEAT-601 M6).
 

@@ -1,6 +1,6 @@
 # parrot_tools._exports
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/_exports.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/_exports.py)
 
 Shared plumbing of the export tools (PA-11): write ONLY through the tenant-partitioned artifact store.
 

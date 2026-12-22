@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.lint
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/lint.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/lint.py)
 
 Engine-owned per-task lint pass for coder branches.
 

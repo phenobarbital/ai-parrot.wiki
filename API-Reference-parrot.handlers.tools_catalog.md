@@ -1,6 +1,6 @@
 # parrot.handlers.tools_catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/tools_catalog.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/tools_catalog.py)
 
 Handler for the tool catalog endpoint (FEAT-149 TASK-1039).
 

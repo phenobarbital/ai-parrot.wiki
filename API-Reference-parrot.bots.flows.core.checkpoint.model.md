@@ -1,6 +1,6 @@
 # parrot.bots.flows.core.checkpoint.model
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/bots/flows/core/checkpoint/model.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/bots/flows/core/checkpoint/model.py)
 
 Checkpoint data models for AgentsFlow state checkpointing (FEAT-399).
 

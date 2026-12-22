@@ -1,6 +1,6 @@
 # parrot.semantic.catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-semantic/src/parrot/semantic/catalog.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-semantic/src/parrot/semantic/catalog.py)
 
 Role-filtered catalog, member-right checks and saved-query expansion (spec §3 Module 7).
 

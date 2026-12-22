@@ -1,6 +1,6 @@
 # parrot.jobs.redis_store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/jobs/redis_store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/jobs/redis_store.py)
 
 Redis-backed persistence layer for Job objects.
 

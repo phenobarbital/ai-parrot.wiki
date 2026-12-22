@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.check_secret_leaks
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/sdd/scripts/check_secret_leaks.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/sdd/scripts/check_secret_leaks.py)
 
 Block /sdd-done when a commit to be pushed contains a credential from the operator's ``env/``.
 

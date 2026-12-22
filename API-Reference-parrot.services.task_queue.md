@@ -1,6 +1,6 @@
 # parrot.services.task_queue
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/services/task_queue.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/services/task_queue.py)
 
 Priority task queue with optional Redis persistence.
 

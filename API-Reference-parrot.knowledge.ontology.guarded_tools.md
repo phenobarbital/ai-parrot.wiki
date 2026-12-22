@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.guarded_tools
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/ontology/guarded_tools.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/ontology/guarded_tools.py)
 
 Request-local, policy-guarded tools for governed ontology agents (FEAT-1007 M4).
 

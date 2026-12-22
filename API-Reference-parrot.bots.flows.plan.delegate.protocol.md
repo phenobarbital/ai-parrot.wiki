@@ -1,6 +1,6 @@
 # parrot.bots.flows.plan.delegate.protocol
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/bots/flows/plan/delegate/protocol.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/bots/flows/plan/delegate/protocol.py)
 
 Tool-call delegate contract (FEAT-590): a tool-calling-only local model.
 

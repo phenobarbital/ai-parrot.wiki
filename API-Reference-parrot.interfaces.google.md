@@ -1,6 +1,6 @@
 # parrot.interfaces.google
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/interfaces/google.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/interfaces/google.py)
 
 Google Services Client for AI-Parrot.
 

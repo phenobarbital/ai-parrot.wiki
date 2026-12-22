@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.artifacts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/outputs/a2ui/artifacts.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/outputs/a2ui/artifacts.py)
 
 Rendered-artifact and deep-link models (Module 6); structured artifacts[] helper (FEAT-473).
 

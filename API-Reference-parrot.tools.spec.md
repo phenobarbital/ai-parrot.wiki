@@ -1,6 +1,6 @@
 # parrot.tools.spec
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/tools/spec.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/tools/spec.py)
 
 Agent tooling specs (FEAT-593): the one shape for toolkit / MCP configuration.
 

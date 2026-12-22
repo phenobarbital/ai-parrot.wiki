@@ -1,6 +1,6 @@
 # parrot.manager.manager
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/manager/manager.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/manager/manager.py)
 
 Chatbot Manager.
 
@@ -557,6 +557,19 @@ Register BotManager routes on `app`.
 | `studio_routes` | `bool` | `True` | When ``False`` the default ``/api/v1/astudio`` mount is skipped (a host mounts Studio itself, e.g. under a tenant prefix, via ``setup_studio_routes``). |
 
 Returns: `web.Application` — The configured `app`.
+
+### Method `BotManager.schedule_oauth2_startup`
+
+Schedule OAuth2 binding after the startup hooks registered so far.
+
+Hosts that configure navigator-auth after BotManager should call this
+again after AuthHandler.setup(), while the startup signal is mutable.
+
+`schedule_oauth2_startup(app: web.Application) -> None`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `app` | `web.Application` |  |  |
 
 ### Method `BotManager.setup_registry_only`
 

@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.stages.identify
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/stages/identify.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/stages/identify.py)
 
 Shared stage 2: OCR, configured identification, and neutral rule evidence.
 

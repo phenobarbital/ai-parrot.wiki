@@ -1,6 +1,6 @@
 # parrot.handlers.studio.meta_agent
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/meta_agent.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/studio/meta_agent.py)
 
 Studio assistant — conversational surface for the AgentStudio meta-agent
 (FEAT-467 TASK-2521).

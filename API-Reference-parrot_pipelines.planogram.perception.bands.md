@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.perception.bands
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/perception/bands.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/perception/bands.py)
 
 Fixture-relative vertical bands: several observed zone fragments, one configured zone.
 

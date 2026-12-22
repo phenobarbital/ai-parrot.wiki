@@ -1,6 +1,6 @@
 # parrot.memory.skills.file_registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/memory/skills/file_registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/memory/skills/file_registry.py)
 
 Deprecated: use parrot.skills.file_registry instead.
 

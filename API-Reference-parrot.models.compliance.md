@@ -1,6 +1,6 @@
 # parrot.models.compliance
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/models/compliance.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/models/compliance.py)
 
 ## Class `BrandComplianceResult`
 

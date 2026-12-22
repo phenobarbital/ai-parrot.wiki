@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.workday.handlers.worker_job_changes
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/worker_job_changes.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/worker_job_changes.py)
 
 Worker job-changes handler (FEAT-706): as-of snapshots diffed per job event.
 

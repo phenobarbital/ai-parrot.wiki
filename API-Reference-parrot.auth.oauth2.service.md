@@ -1,6 +1,6 @@
 # parrot.auth.oauth2.service
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/auth/oauth2/service.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/auth/oauth2/service.py)
 
 IntegrationsService — orchestration layer for the OAuth2 integration flows.
 

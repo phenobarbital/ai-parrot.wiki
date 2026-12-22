@@ -1,6 +1,6 @@
 # parrot.handlers.studio.testing
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/studio/testing/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/studio/testing/__init__.py)
 
 Studio testing surface — test/ask, deterministic tool execute, tool
 assignment (FEAT-467 TASK-2517).

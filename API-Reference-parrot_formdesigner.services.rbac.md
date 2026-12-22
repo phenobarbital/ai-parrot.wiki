@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.rbac
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/parrot-formdesigner/src/parrot_formdesigner/services/rbac.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/parrot-formdesigner/src/parrot_formdesigner/services/rbac.py)
 
 RBACService — policies ABAC/PBAC (nav-auth format) + RBACContext.
 

@@ -1,6 +1,6 @@
 # parrot_tools.security.cve
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/security/cve/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/security/cve/__init__.py)
 
 CVE lookup / search / download toolkit (FEAT-778).
 

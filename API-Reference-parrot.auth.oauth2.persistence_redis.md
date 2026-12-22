@@ -1,6 +1,6 @@
 # parrot.auth.oauth2.persistence_redis
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/auth/oauth2/persistence_redis.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/auth/oauth2/persistence_redis.py)
 
 OAuth2 ``users_integrations`` persistence in Redis (FEAT-878).
 

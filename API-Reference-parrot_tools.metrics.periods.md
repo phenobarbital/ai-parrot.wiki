@@ -1,6 +1,6 @@
 # parrot_tools.metrics.periods
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/metrics/periods.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/metrics/periods.py)
 
 Period presets → concrete date windows (spec §7 'Period resolution', binding).
 

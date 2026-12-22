@@ -1,6 +1,6 @@
 # parrot_loaders.mobiloader
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-loaders/src/parrot_loaders/mobiloader.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-loaders/src/parrot_loaders/mobiloader.py)
 
 MOBI/KF8 adapter for the shared structured ebook loader.
 

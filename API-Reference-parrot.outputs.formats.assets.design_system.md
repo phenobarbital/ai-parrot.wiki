@@ -1,6 +1,6 @@
 # parrot.outputs.formats.assets.design_system
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-visualizations/src/parrot/outputs/formats/assets/design_system/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-visualizations/src/parrot/outputs/formats/assets/design_system/__init__.py)
 
 Backend HTML design system — token composer (FEAT-493).
 

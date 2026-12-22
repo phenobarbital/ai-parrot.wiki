@@ -1,6 +1,6 @@
 # parrot.security.groundedness.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/security/groundedness/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/security/groundedness/models.py)
 
 Data models for the deterministic groundedness scoring pipeline.
 

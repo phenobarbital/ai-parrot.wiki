@@ -1,6 +1,6 @@
 # parrot.knowledge.retrieval.symbols
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/retrieval/symbols.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/retrieval/symbols.py)
 
 `DerivedSymbolIndex` — in-process qualname index over L0 nodes (OQ-7).
 

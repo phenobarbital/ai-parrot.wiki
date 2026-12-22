@@ -1,6 +1,6 @@
 # parrot_tools.cloudsploit.parser
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/cloudsploit/parser.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/cloudsploit/parser.py)
 
 Parses CloudSploit JSON output into typed ScanResult objects.
 

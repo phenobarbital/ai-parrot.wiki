@@ -1,6 +1,6 @@
 # parrot_loaders.extractors.factory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-loaders/src/parrot_loaders/extractors/factory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-loaders/src/parrot_loaders/extractors/factory.py)
 
 Factory for resolving source names to ExtractDataSource implementations.
 

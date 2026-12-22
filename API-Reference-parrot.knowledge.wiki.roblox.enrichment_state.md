@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.roblox.enrichment_state
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/roblox/enrichment_state.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/roblox/enrichment_state.py)
 
 Atomic per-plane local enrichment digest state (FEAT-532 TASK-2909).
 

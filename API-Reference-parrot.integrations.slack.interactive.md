@@ -1,6 +1,6 @@
 # parrot.integrations.slack.interactive
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/slack/interactive.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-integrations/src/parrot/integrations/slack/interactive.py)
 
 Interactive Block Kit handler for Slack integration.
 

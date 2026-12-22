@@ -1,6 +1,6 @@
 # parrot.mcp.agent_mount
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/mcp/agent_mount.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/mcp/agent_mount.py)
 
 `AgentMCPMount` — per-agent Streamable HTTP endpoints (FEAT-477, Module 2).
 

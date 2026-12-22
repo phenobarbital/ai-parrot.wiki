@@ -1,6 +1,6 @@
 # parrot.cli.modes
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/cli/modes.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/cli/modes.py)
 
 UI mode resolution and per-user CLI state paths for ``parrot agent`` (FEAT-573 M2).
 

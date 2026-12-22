@@ -1,6 +1,6 @@
 # parrot_tools.aws.ec2
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/aws/ec2.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/aws/ec2.py)
 
 AWS EC2 Toolkit for AI-Parrot.
 

@@ -1,6 +1,6 @@
 # parrot.outputs.cards.attachment
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/outputs/cards/attachment.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/outputs/cards/attachment.py)
 
 Bot Framework attachment envelope helpers.
 

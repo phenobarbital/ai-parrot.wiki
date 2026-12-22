@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.sources.scoped_copy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/scoped_copy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/tools/dataset_manager/sources/scoped_copy.py)
 
 Request-scoped copies of :class:`DataSource` instances.
 

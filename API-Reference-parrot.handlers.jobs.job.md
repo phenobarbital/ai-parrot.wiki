@@ -1,6 +1,6 @@
 # parrot.handlers.jobs.job
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/handlers/jobs/job.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/jobs/job.py)
 
 Compatibility exports for the core job primitives.
 

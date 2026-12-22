@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.extractors.skill
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/graphindex/extractors/skill.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/graphindex/extractors/skill.py)
 
 SKILL.md extractor for GraphIndex.
 

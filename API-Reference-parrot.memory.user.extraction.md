@@ -1,6 +1,6 @@
 # parrot.memory.user.extraction
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/memory/user/extraction.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/memory/user/extraction.py)
 
 Extract bounded user claims without selecting scope or persisting them.
 

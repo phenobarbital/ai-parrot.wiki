@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.crew.mention
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-integrations/src/parrot/integrations/telegram/crew/mention.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-integrations/src/parrot/integrations/telegram/crew/mention.py)
 
 MentionBuilder — utilities for constructing @mention strings.
 

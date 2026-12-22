@@ -1,6 +1,6 @@
 # parrot.auth.session_identity
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/auth/session_identity.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/auth/session_identity.py)
 
 Backend-independent resolution of the authenticated user's id.
 

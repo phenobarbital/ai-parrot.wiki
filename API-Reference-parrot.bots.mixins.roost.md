@@ -1,6 +1,6 @@
 # parrot.bots.mixins.roost
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/bots/mixins/roost.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/bots/mixins/roost.py)
 
 Opt-in Roost peer hosting for core bots (FEAT-1009).
 

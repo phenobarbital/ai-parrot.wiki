@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.jobs
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/jobs.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/jobs.py)
 
 In-memory job registry for the sdd_coder MCP server (spec §3 M4; AC-12, AC-21).
 

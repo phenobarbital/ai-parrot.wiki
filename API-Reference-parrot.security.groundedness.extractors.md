@@ -1,6 +1,6 @@
 # parrot.security.groundedness.extractors
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/security/groundedness/extractors.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/security/groundedness/extractors.py)
 
 Deterministic hard-data atom extraction for groundedness scoring.
 

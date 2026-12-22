@@ -1,6 +1,6 @@
 # parrot.services.identity_mapping
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-server/src/parrot/services/identity_mapping.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/services/identity_mapping.py)
 
 IdentityMappingService — CRUD for navigator-auth ``user_identities``.
 

@@ -1,6 +1,6 @@
 # parrot_tools.research.open_data
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/research/open_data.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/research/open_data.py)
 
 OpenDataToolkit — direct access to free, no-auth open-data REST APIs
 (FEAT-426 Module 2: World Bank Open Data, EU Open Data Portal, OECD SDMX).

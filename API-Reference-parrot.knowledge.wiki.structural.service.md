@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.structural.service
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/knowledge/wiki/structural/service.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/structural/service.py)
 
 ``StructuralService`` — symbol lookup, code outline, blast radius.
 

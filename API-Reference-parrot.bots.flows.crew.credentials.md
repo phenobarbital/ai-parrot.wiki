@@ -1,6 +1,6 @@
 # parrot.bots.flows.crew.credentials
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/bots/flows/crew/credentials.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/bots/flows/crew/credentials.py)
 
 Default Google credential for handler-built AgentCrews.
 

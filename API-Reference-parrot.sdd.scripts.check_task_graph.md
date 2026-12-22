@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.check_task_graph
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/sdd/scripts/check_task_graph.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/sdd/scripts/check_task_graph.py)
 
 ``check_task_graph.py`` — deterministic lint for a per-spec task graph.
 

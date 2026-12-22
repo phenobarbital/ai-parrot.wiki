@@ -1,6 +1,6 @@
 # parrot.bots.flows.authoring.contracts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot/src/parrot/bots/flows/authoring/contracts.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/bots/flows/authoring/contracts.py)
 
 Request/result contracts for the workflow-authoring subsystem.
 

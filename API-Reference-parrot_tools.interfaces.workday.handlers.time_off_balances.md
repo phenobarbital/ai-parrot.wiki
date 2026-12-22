@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.workday.handlers.time_off_balances
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/time_off_balances.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/time_off_balances.py)
 
 ## Alias `TimeOffBalance`
 

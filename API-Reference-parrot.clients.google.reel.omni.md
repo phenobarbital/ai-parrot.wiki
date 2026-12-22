@@ -1,6 +1,6 @@
 # parrot.clients.google.reel.omni
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.1/packages/ai-parrot-client-google/src/parrot/clients/google/reel/omni.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-client-google/src/parrot/clients/google/reel/omni.py)
 
 Omni async Interactions clip adapter (FEAT-564, spec module M4).
 
