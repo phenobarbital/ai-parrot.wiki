@@ -1,6 +1,6 @@
 # parrot.knowledge.contracts.carding
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/contracts/carding.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/contracts/carding.py)
 
 Bounded, evidenced contract carding (FEAT-539 M3).
 

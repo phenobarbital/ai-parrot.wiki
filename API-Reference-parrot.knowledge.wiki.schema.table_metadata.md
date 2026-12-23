@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.schema.table_metadata
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/schema/table_metadata.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/schema/table_metadata.py)
 
 Framework-free table-metadata model shared by the schema plane and ``parrot.bots.database``.
 

@@ -1,6 +1,6 @@
 # parrot.mcp.principal_guard
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/mcp/principal_guard.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/mcp/principal_guard.py)
 
 Principal resolution + tenant binding + `_pctx_var` publication.
 

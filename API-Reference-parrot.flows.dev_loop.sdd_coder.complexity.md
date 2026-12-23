@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.complexity
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/complexity.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/complexity.py)
 
 Deterministic complexity evaluation for SDD tasks (spec §2-§4).
 
@@ -91,3 +91,7 @@ Returns: `ComplexityContract` — The parsed ComplexityContract.
 Raises:
 
 - `ComplexityContractError` — If a present Complexity Contract section is malformed.
+
+## Alias `validate_path_placeholder`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.validate_path_placeholder`](API-Reference-parrot.flows.dev_loop.sdd_coder.fidelity).

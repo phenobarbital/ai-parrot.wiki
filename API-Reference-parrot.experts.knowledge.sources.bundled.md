@@ -1,6 +1,6 @@
 # parrot.experts.knowledge.sources.bundled
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/experts/knowledge/sources/bundled.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/experts/knowledge/sources/bundled.py)
 
 Tier-1 knowledge: files shipped with the bundle (FEAT-778 M5).
 

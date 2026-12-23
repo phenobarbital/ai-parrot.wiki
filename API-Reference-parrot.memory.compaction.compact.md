@@ -1,6 +1,6 @@
 # parrot.memory.compaction.compact
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/memory/compaction/compact.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/memory/compaction/compact.py)
 
 ``compact_history`` — the pure three-tier retention pre-pass (FEAT-525).
 

@@ -1,6 +1,6 @@
 # parrot_tools.calculator.operations
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/calculator/operations/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-tools/src/parrot_tools/calculator/operations/__init__.py)
 
 Calculator operations module.
 

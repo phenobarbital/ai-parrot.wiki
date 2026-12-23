@@ -1,6 +1,6 @@
 # parrot.experts.knowledge.sources.bookstore
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/experts/knowledge/sources/bookstore.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/experts/knowledge/sources/bookstore.py)
 
 Bookstore retrieval handle for an expert (FEAT-778 M5).
 

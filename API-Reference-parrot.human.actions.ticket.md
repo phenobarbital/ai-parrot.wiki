@@ -1,6 +1,6 @@
 # parrot.human.actions.ticket
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/human/actions/ticket.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/human/actions/ticket.py)
 
 Escalation action that opens a ticket in an external system.
 

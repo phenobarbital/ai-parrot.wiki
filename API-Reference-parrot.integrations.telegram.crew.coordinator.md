@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.crew.coordinator
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-integrations/src/parrot/integrations/telegram/crew/coordinator.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-integrations/src/parrot/integrations/telegram/crew/coordinator.py)
 
 CoordinatorBot — manages the pinned registry message in a crew supergroup.
 

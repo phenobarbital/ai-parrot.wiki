@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.llm_walk
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/pageindex/llm_walk.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/pageindex/llm_walk.py)
 
 Bounded LLM-guided descent over a PageIndex tree.
 

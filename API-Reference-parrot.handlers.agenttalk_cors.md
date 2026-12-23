@@ -1,6 +1,6 @@
 # parrot.handlers.agenttalk_cors
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/agenttalk_cors.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/handlers/agenttalk_cors.py)
 
 Optional cross-origin allowlist for the AgentTalk chat views.
 

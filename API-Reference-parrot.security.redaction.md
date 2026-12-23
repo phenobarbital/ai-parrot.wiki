@@ -1,6 +1,6 @@
 # parrot.security.redaction
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/security/redaction.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/security/redaction.py)
 
 Utilities for redacting secrets before data leaves trusted process memory.
 
@@ -38,6 +38,8 @@ The operation is idempotent: ``scrub(scrub(x)) == scrub(x)``.
 | `tool_name` | `Optional[str]` | `None` | Override the instance-level ``tool_name`` for this call. |
 
 Returns: `Any` — Sanitised copy.  Non-string/collection scalars are returned as-is.
+
+## Attribute `PROVIDER_TOKEN_RE`
 
 ## Attribute `REDACTION_MARKER`
 

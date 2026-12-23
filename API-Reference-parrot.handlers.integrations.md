@@ -1,6 +1,6 @@
 # parrot.handlers.integrations
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/integrations.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/handlers/integrations.py)
 
 HTTP handler for the OAuth2 integrations endpoints.
 

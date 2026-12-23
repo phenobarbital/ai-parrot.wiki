@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.dangerous_actions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/sdd/scripts/dangerous_actions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/sdd/scripts/dangerous_actions.py)
 
 Portable PreToolUse guard that blocks destructive actions and names the safe alternative (FEAT-633 C32).
 

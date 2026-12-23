@@ -1,6 +1,6 @@
 # parrot_tools.navigator.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/navigator/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-tools/src/parrot_tools/navigator/toolkit.py)
 
 NavigatorToolkit for AI-Parrot - Manage Navigator Programs, Modules, Dashboards & Widgets.
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.contracts.temporal
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/contracts/temporal.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/contracts/temporal.py)
 
 Recoverable GraphIndex temporal publication (FEAT-539 M6).
 

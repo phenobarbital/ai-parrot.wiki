@@ -1,6 +1,6 @@
 # parrot_formdesigner.tools.services.registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/parrot-formdesigner/src/parrot_formdesigner/tools/services/registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/parrot-formdesigner/src/parrot_formdesigner/tools/services/registry.py)
 
 Form-service registry — name → AbstractFormService subclass.
 

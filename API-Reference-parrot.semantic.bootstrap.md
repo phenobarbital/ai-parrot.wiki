@@ -1,6 +1,6 @@
 # parrot.semantic.bootstrap
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-semantic/src/parrot/semantic/bootstrap.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-semantic/src/parrot/semantic/bootstrap.py)
 
 Trusted stdio-only semantic toolkit bootstrap; never an HTTP identity fallback.
 

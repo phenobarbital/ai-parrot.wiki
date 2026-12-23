@@ -1,6 +1,6 @@
 # parrot.bots.mixins.narrative
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/bots/mixins/narrative.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/bots/mixins/narrative.py)
 
 ``NarrativeMixin`` — a reusable ``Narrator`` implementation over skills (FEAT-420).
 

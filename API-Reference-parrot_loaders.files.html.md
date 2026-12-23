@@ -1,6 +1,6 @@
 # parrot_loaders.files.html
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-loaders/src/parrot_loaders/files/html.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-loaders/src/parrot_loaders/files/html.py)
 
 ## Class `HTMLFile`
 

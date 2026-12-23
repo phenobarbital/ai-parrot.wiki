@@ -1,7 +1,7 @@
 # Technical Reference
 
-Release: `3.1.2`
-Commit: `d2501a5822d98fc831f900dc084fdfb1ce3ca483`
+Release: `3.1.3`
+Commit: `d7c4dcc3c2bc8e04dcfbb8154a69563621643c2c`
 [Informative site](https://phenobarbital.github.io/ai-parrot/docs/)
 
 
@@ -508,7 +508,7 @@ Commit: `d2501a5822d98fc831f900dc084fdfb1ce3ca483`
 
 ## API Reference
 
-3496 page(s)
+3499 page(s)
 
 - [API Reference](API-Reference)
 

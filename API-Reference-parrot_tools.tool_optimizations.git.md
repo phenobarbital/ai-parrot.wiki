@@ -1,6 +1,6 @@
 # parrot_tools.tool_optimizations.git
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/tool_optimizations/git.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-tools/src/parrot_tools/tool_optimizations/git.py)
 
 Deterministic local Git operations for Claude Code / Codex (FEAT-543).
 

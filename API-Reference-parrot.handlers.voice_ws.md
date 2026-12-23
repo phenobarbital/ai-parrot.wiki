@@ -1,6 +1,6 @@
 # parrot.handlers.voice_ws
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/voice_ws.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/handlers/voice_ws.py)
 
 Authenticated, agent-scoped voice WebSockets (FEAT-941).
 

@@ -1,6 +1,6 @@
 # parrot.voice.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-integrations/src/parrot/voice/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-integrations/src/parrot/voice/models.py)
 
 Voice Module Data Models
 

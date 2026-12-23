@@ -1,6 +1,6 @@
 # parrot.semantic.policy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-semantic/src/parrot/semantic/policy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-semantic/src/parrot/semantic/policy.py)
 
 Model policy side-file: grants, masks, RLS, and saved queries.
 

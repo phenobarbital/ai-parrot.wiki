@@ -1,6 +1,6 @@
 # parrot_loaders.extractors.api_source
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-loaders/src/parrot_loaders/extractors/api_source.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-loaders/src/parrot_loaders/extractors/api_source.py)
 
 REST API data source for structured record extraction.
 

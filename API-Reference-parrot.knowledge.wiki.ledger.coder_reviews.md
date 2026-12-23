@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.ledger.coder_reviews
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/coder_reviews.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/coder_reviews.py)
 
 Reviewed-delivery measurements for evaluating coder feedback.
 
@@ -11,6 +11,10 @@ Re-exported from [`parrot.memory.dynamics.models.CheckedPattern`](API-Reference-
 ## Alias `CoderFeedbackReceipt`
 
 Re-exported from [`parrot.knowledge.wiki.ledger.coder_feedback.CoderFeedbackReceipt`](API-Reference-parrot.knowledge.wiki.ledger.coder_feedback).
+
+## Alias `CoderFeedbackStore`
+
+Re-exported from [`parrot.knowledge.wiki.ledger.coder_feedback.CoderFeedbackStore`](API-Reference-parrot.knowledge.wiki.ledger.coder_feedback).
 
 ## Class `CoderReview`
 
@@ -72,6 +76,8 @@ Fields:
 | Field | Type | Default | Description |
 | --- | --- | --- | --- |
 | `rows` | `list[CoderReviewMetrics]` |  |  |
+| `utility_candidates` | `list[UtilityCandidateMetrics]` |  |  |
+| `utility_calls` | `list[UtilityCallMetrics]` |  |  |
 | `limitation` | `str` | `'Only recorded completed reviews are counted. without_feedback is an observed baseline, not inferred historical data. Cohorts can differ in task difficulty; these rates do not establish causality.'` |  |
 
 ## Class `CoderReviewStore`
@@ -115,6 +121,52 @@ Re-exported from [`parrot.knowledge.wiki.ledger.events.LedgerEvent`](API-Referen
 ## Alias `LedgerLog`
 
 Re-exported from [`parrot.knowledge.wiki.ledger.log.LedgerLog`](API-Reference-parrot.knowledge.wiki.ledger.log).
+
+## Alias `UtilityCall`
+
+Re-exported from [`parrot.knowledge.wiki.ledger.coder_feedback.UtilityCall`](API-Reference-parrot.knowledge.wiki.ledger.coder_feedback).
+
+## Alias `UtilityCallError`
+
+Re-exported from [`parrot.knowledge.wiki.ledger.coder_feedback.UtilityCallError`](API-Reference-parrot.knowledge.wiki.ledger.coder_feedback).
+
+## Class `UtilityCallMetrics`
+
+Terminal utility calls of one operation, model, outcome and reason, with usage coverage.
+
+Token sums include only calls that reported a count; the ``*_missing`` fields count the calls that did
+not, so unknown usage is never read as a measured zero.
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `operation` | `str` |  |  |
+| `model` | `str \| None` |  |  |
+| `outcome` | `str` |  |  |
+| `reason` | `str \| None` |  |  |
+| `count` | `int` |  |  |
+| `input_tokens_known` | `int` |  |  |
+| `input_tokens_missing` | `int` |  |  |
+| `output_tokens_known` | `int` |  |  |
+| `output_tokens_missing` | `int` |  |  |
+
+## Alias `UtilityCandidate`
+
+Re-exported from [`parrot.knowledge.wiki.ledger.coder_feedback.UtilityCandidate`](API-Reference-parrot.knowledge.wiki.ledger.coder_feedback).
+
+## Class `UtilityCandidateMetrics`
+
+Frequency and feature coverage for one recorded utility action.
+
+Fields:
+
+| Field | Type | Default | Description |
+| --- | --- | --- | --- |
+| `action` | `str` |  |  |
+| `self_count` | `int` |  |  |
+| `fallback_count` | `int` |  |  |
+| `distinct_feature_count` | `int` |  |  |
 
 ## Alias `append_durably`
 

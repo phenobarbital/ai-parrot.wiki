@@ -1,6 +1,6 @@
 # parrot.outputs
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/outputs/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/outputs/__init__.py)
 
 Output formatters for AI-Parrot using Rich (terminal) and Panel (HTML) with Jupyter support.
 - Interactive widgets and controls

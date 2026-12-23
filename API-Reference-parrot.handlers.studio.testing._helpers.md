@@ -1,6 +1,6 @@
 # parrot.handlers.studio.testing._helpers
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/studio/testing/_helpers.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/handlers/studio/testing/_helpers.py)
 
 Registry-class resolution and tool instantiation helpers of the Studio testing surface.
 

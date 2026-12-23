@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.complexity_collectors
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/complexity_collectors.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/complexity_collectors.py)
 
 Collectors for deterministic complexity evidence (spec §2-§4).
 
@@ -56,6 +56,10 @@ Collect complexity evidence for a task using bounded subprocess collectors.
 | `policy` | `ComplexityPolicy` |  | Complexity policy governing collection limits. |
 
 Returns: `ComplexityEvidence` — Complete evidence snapshot with all six metric families.
+
+## Alias `has_path_placeholder`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.has_path_placeholder`](API-Reference-parrot.flows.dev_loop.sdd_coder.fidelity).
 
 ## Attribute `logger`
 

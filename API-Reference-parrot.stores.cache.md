@@ -1,6 +1,6 @@
 # parrot.stores.cache
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/stores/cache.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/stores/cache.py)
 
 ## Alias `REDIS_HISTORY_URL`
 

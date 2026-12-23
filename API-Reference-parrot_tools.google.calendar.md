@@ -1,6 +1,6 @@
 # parrot_tools.google.calendar
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/google/calendar.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-tools/src/parrot_tools/google/calendar.py)
 
 GoogleCalendarToolkit — Google Calendar v3 event tools (FEAT-453, Module 7).
 

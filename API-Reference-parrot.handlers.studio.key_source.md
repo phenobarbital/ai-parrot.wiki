@@ -1,6 +1,6 @@
 # parrot.handlers.studio.key_source
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/studio/key_source.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/handlers/studio/key_source.py)
 
 Which key serves an LLM call: the server's own or the caller's stored personal (BYOK) one (PA-2).
 

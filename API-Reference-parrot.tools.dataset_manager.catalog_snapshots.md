@@ -1,6 +1,6 @@
 # parrot.tools.dataset_manager.catalog_snapshots
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/tools/dataset_manager/catalog_snapshots.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/tools/dataset_manager/catalog_snapshots.py)
 
 Worker-local public catalog snapshots (FEAT-1034, spec §2).
 

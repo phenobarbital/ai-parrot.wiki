@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.catalog.parrot.photogallery
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/photogallery.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/outputs/a2ui/catalog/parrot/photogallery.py)
 
 A2UI ``PhotoGallery`` catalog component (FEAT-981).
 

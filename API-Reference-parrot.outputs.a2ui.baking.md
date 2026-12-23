@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.baking
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/outputs/a2ui/baking.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/outputs/a2ui/baking.py)
 
 A2UI v1.0 baking pass (Module 4/6).
 

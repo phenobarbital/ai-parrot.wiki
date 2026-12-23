@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.seed
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/ontology/seed.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/ontology/seed.py)
 
 Validated, idempotent graph seeding for governed ontologies (FEAT-1007 M10).
 

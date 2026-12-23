@@ -1,6 +1,6 @@
 # parrot.setup.providers.google
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/setup/providers/google.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/setup/providers/google.py)
 
 Google (Gemini) provider wizard for parrot setup.
 

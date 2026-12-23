@@ -1,6 +1,6 @@
 # parrot.flows.thales.factories
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/thales/factories.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/flows/thales/factories.py)
 
 Research agent & node factories for the "Thales" research flow (FEAT-425).
 

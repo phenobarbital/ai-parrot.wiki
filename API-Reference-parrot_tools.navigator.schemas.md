@@ -1,6 +1,6 @@
 # parrot_tools.navigator.schemas
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/navigator/schemas.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-tools/src/parrot_tools/navigator/schemas.py)
 
 Pydantic input schemas for NavigatorToolkit methods.
 

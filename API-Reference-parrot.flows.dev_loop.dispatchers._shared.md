@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.dispatchers._shared
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/_shared.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/_shared.py)
 
 Shared exceptions, protocol, and session-host dual-publish shim for the
 dev-loop code-agent dispatchers (FEAT-129/322).

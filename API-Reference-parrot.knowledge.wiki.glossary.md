@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.glossary
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/glossary/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/glossary/__init__.py)
 
 parrot.knowledge.wiki.glossary — glossary of internal terms (FEAT-917).
 

@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.native_claude_sandbox
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/sdd/scripts/native_claude_sandbox.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/sdd/scripts/native_claude_sandbox.py)
 
 Compile the strict Claude Code native sandbox policy for SDD sessions (FEAT-768).
 

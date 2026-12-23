@@ -1,6 +1,6 @@
 # parrot.tools.working_memory.tests.test_answer_memory_bridge
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/tools/working_memory/tests/test_answer_memory_bridge.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/tools/working_memory/tests/test_answer_memory_bridge.py)
 
 Tests for the AnswerMemory bridge in WorkingMemoryToolkit.
 

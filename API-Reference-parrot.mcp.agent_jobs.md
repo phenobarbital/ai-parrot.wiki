@@ -1,6 +1,6 @@
 # parrot.mcp.agent_jobs
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/mcp/agent_jobs.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/mcp/agent_jobs.py)
 
 Job handles for long-running agent methods (FEAT-477, Module 4, G7).
 

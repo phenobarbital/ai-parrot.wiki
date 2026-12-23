@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.coder_fallback_gate
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/sdd/scripts/coder_fallback_gate.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/sdd/scripts/coder_fallback_gate.py)
 
 Coder fallback gate: PreToolUse gate and PostToolUse engine mark for ``sdd-worker`` sessions.
 

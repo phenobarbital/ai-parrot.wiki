@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.google.cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/google/cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/google/cli.py)
 
 ``parrot google`` — install WikiToolkit as Google Antigravity / Gemini CLI infrastructure.
 

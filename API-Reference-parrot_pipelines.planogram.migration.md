@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.migration
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/migration.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/migration.py)
 
 Offline configuration migration for the perceive → identify → compare cycle (FEAT-574).
 

@@ -1,6 +1,6 @@
 # parrot_tools.s3.report_reader
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/s3/report_reader.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-tools/src/parrot_tools/s3/report_reader.py)
 
 S3ReportReaderToolkit — LLM-facing agnostic S3 report reader.
 

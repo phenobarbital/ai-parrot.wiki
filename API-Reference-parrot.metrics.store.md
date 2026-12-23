@@ -1,6 +1,6 @@
 # parrot.metrics.store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/metrics/store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/metrics/store.py)
 
 MetricStore protocol and the in-memory backend (FEAT-756 M2).
 

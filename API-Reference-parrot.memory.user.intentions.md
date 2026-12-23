@@ -1,6 +1,6 @@
 # parrot.memory.user.intentions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/memory/user/intentions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/memory/user/intentions.py)
 
 Open, time-triggered user intentions (FEAT-942 M3); lifecycle lives in code, not in the model.
 

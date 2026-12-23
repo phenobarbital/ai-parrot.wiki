@@ -1,6 +1,6 @@
 # parrot.integrations.knowledge_upload.policy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-integrations/src/parrot/integrations/knowledge_upload/policy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-integrations/src/parrot/integrations/knowledge_upload/policy.py)
 
 Authorization policy: username OR group allow-list, deny by default.
 

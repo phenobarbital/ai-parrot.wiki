@@ -1,6 +1,6 @@
 # parrot.a2a.orchestrator
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/a2a/orchestrator.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/a2a/orchestrator.py)
 
 A2A Hybrid Orchestrator - Combines rule-based routing with LLM-driven orchestration.
 

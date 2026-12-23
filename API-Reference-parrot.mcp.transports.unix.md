@@ -1,6 +1,6 @@
 # parrot.mcp.transports.unix
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/mcp/transports/unix.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/mcp/transports/unix.py)
 
 ## Alias `MCPClientConfig`
 

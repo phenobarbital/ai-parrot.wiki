@@ -1,6 +1,6 @@
 # parrot_tools.a2ui_authoring
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/a2ui_authoring/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-tools/src/parrot_tools/a2ui_authoring/__init__.py)
 
 Read-only A2UI authoring toolkit backed by the packaged skill and live catalog.
 

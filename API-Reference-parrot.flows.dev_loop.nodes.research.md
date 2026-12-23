@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.nodes.research
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/dev_loop/nodes/research.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/nodes/research.py)
 
 ResearchNode — bug triage, Jira ticket, sdd-research dispatch.
 

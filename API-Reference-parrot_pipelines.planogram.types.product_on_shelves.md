@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.types.product_on_shelves
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/types/product_on_shelves.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/types/product_on_shelves.py)
 
 ProductOnShelves — shelved-product planogram type composed from the shared cycle stages (FEAT-574, FEAT-612).
 

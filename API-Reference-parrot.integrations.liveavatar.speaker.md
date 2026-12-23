@@ -1,6 +1,6 @@
 # parrot.integrations.liveavatar.speaker
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/speaker.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/speaker.py)
 
 Per-turn avatar speaker (FEAT-242 Phase A — chat→avatar wiring).
 

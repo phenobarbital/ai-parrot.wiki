@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.thumbnail
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/parrot-formdesigner/src/parrot_formdesigner/services/thumbnail.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/parrot-formdesigner/src/parrot_formdesigner/services/thumbnail.py)
 
 Server-side thumbnail generation for image uploads (FEAT-460).
 

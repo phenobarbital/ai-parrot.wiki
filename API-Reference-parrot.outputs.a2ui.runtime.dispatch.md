@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui.runtime.dispatch
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/outputs/a2ui/runtime/dispatch.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/outputs/a2ui/runtime/dispatch.py)
 
 ``A2UIRuntime`` — the A2UI Agent Functions dispatch core (spec §3 Module 2).
 

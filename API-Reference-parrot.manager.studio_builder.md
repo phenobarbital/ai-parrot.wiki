@@ -1,6 +1,6 @@
 # parrot.manager.studio_builder
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/manager/studio_builder.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/manager/studio_builder.py)
 
 Build a Studio agent instance from one storage snapshot (spec §2.7). Never registers anything.
 

@@ -1,6 +1,6 @@
 # parrot.roost.directory
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/roost/directory.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/roost/directory.py)
 
 Roost capability-directory models (FEAT-747 M3). Imported by parrot.registry — keep it dependency-light.
 

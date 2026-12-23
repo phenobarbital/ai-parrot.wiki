@@ -1,6 +1,6 @@
 # parrot.clients.gemma4.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-client-gemma4/src/parrot/clients/gemma4/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-client-gemma4/src/parrot/clients/gemma4/client.py)
 
 Gemma4Client for ai-parrot framework.
 

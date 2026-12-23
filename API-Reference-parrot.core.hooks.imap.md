@@ -1,6 +1,6 @@
 # parrot.core.hooks.imap
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/core/hooks/imap.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/core/hooks/imap.py)
 
 IMAP watchdog hook — async email monitoring with optional tagged filtering.
 

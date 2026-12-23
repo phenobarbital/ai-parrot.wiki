@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.layout
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/pageindex/layout.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/pageindex/layout.py)
 
 PDF layout analysis for PageIndex structure (FEAT-845): body/heading sizes, running lines, bookmarks.
 

@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.worktree_status
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/sdd/scripts/worktree_status.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/sdd/scripts/worktree_status.py)
 
 Discover SDD worktrees and report their task state and health.
 

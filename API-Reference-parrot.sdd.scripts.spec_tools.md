@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.spec_tools
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/sdd/scripts/spec_tools.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/sdd/scripts/spec_tools.py)
 
 Helpers behind /sdd-spec's design-research and intake sub-flows (FEAT-633 Q1 residual).
 

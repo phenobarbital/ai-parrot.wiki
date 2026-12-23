@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.usage_operations
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/usage_operations.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/usage_operations.py)
 
 usage_report — per-spec token/cost report over SpecUsageRecorder rows (FEAT-783 M8).
 

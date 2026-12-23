@@ -1,6 +1,6 @@
 # parrot.cli.devloop.console
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/cli/devloop/console.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/cli/devloop/console.py)
 
 Console engine — session, slash commands, gates for ``parrot devloop``.
 

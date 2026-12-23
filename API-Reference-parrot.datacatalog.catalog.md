@@ -1,6 +1,6 @@
 # parrot.datacatalog.catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/datacatalog/catalog.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/datacatalog/catalog.py)
 
 Resolve catalog rows into immutable per-caller capabilities.
 

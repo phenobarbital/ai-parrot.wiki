@@ -1,6 +1,6 @@
 # parrot.handlers.infographic_recipes
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/infographic_recipes.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/handlers/infographic_recipes.py)
 
 REST handler + scheduler callback for FEAT-324 infographic recipes (Module 8).
 

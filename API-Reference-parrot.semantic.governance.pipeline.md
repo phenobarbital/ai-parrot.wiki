@@ -1,6 +1,6 @@
 # parrot.semantic.governance.pipeline
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-semantic/src/parrot/semantic/governance/pipeline.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-semantic/src/parrot/semantic/governance/pipeline.py)
 
 Fixed-order request-local governance with exact provenance.
 

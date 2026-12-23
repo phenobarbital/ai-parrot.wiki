@@ -1,6 +1,6 @@
 # parrot.handlers.studio.storage.services._common
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/studio/storage/services/_common.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/handlers/studio/storage/services/_common.py)
 
 Shared foundation of the Studio services (spec §2.5/§2.5b): limits, allowlists, validators, gate, container.
 

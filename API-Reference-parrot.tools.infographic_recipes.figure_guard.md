@@ -1,6 +1,6 @@
 # parrot.tools.infographic_recipes.figure_guard
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/tools/infographic_recipes/figure_guard.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/tools/infographic_recipes/figure_guard.py)
 
 Narrative figure guard — numeric derivability check (FEAT-420 Module 4).
 

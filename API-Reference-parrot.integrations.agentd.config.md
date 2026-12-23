@@ -1,6 +1,6 @@
 # parrot.integrations.agentd.config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-integrations/src/parrot/integrations/agentd/config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-integrations/src/parrot/integrations/agentd/config.py)
 
 Agent Service configuration — YAML config + agent target resolution.
 

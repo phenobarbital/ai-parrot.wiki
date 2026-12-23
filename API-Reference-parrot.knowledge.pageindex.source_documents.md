@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.source_documents
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/pageindex/source_documents.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/pageindex/source_documents.py)
 
 Build ``source_documents`` entries for PageIndex retrieval tools.
 

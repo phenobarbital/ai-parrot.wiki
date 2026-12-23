@@ -1,6 +1,6 @@
 # parrot_tools.legal.librarian.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/legal/librarian/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-tools/src/parrot_tools/legal/librarian/models.py)
 
 Librarian answer-layer contracts (FEAT-449 §2 Data Models, R1-R5, R12).
 

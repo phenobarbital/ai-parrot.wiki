@@ -1,6 +1,6 @@
 # parrot.embeddings.multimodal.uform
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/embeddings/multimodal/uform.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/embeddings/multimodal/uform.py)
 
 UForm Embedding Provider.
 

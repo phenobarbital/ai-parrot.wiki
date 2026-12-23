@@ -1,6 +1,6 @@
 # parrot.tools.databasequery.sources.duckdb
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/tools/databasequery/sources/duckdb.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/tools/databasequery/sources/duckdb.py)
 
 DuckDB database source for DatabaseToolkit.
 

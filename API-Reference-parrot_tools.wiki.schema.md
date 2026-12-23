@@ -1,6 +1,6 @@
 # parrot_tools.wiki.schema
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/wiki/schema.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-tools/src/parrot_tools/wiki/schema.py)
 
 Schema plane tools and toolkit (moved from parrot.knowledge.wiki.schema — FEAT-540 M3).
 

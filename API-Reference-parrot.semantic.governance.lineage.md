@@ -1,6 +1,6 @@
 # parrot.semantic.governance.lineage
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-semantic/src/parrot/semantic/governance/lineage.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-semantic/src/parrot/semantic/governance/lineage.py)
 
 Column-usage lineage: projection rights are distinct from usage rights.
 

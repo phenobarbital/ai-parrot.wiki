@@ -1,6 +1,6 @@
 # parrot_tools.wiki.procedure
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/wiki/procedure.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-tools/src/parrot_tools/wiki/procedure.py)
 
 Procedure plane tool (FEAT-891): the framework wrapper of ``wiki_procedure_next``.
 

@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.dispatchers.nova
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/nova.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/nova.py)
 
 NovaCodeDispatcher — local coding-agent loop bound to bedrock-mantle.
 

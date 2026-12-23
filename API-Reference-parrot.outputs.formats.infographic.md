@@ -1,6 +1,6 @@
 # parrot.outputs.formats.infographic
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-visualizations/src/parrot/outputs/formats/infographic.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-visualizations/src/parrot/outputs/formats/infographic.py)
 
 Infographic Renderer for AI-Parrot.
 

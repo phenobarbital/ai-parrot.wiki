@@ -1,6 +1,6 @@
 # parrot.knowledge.retrieval.single_flight
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/retrieval/single_flight.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/retrieval/single_flight.py)
 
 Single-flight regeneration lock, keyed on `(page_id, section_kind)`.
 

@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.migrate_index
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/sdd/scripts/migrate_index.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/sdd/scripts/migrate_index.py)
 
 One-shot migration: monolithic ``sdd/tasks/.index.json`` → per-spec index files.
 

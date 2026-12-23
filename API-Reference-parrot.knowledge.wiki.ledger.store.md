@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.ledger.store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/store.py)
 
 LedgerStore — SQLiteWikiStore specialization for the SDD work ledger.
 

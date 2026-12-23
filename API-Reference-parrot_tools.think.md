@@ -1,6 +1,6 @@
 # parrot_tools.think
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/think.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-tools/src/parrot_tools/think.py)
 
 ThinkTool - A metacognitive tool for explicit agent reasoning.
 

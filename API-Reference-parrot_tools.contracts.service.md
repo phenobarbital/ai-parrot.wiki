@@ -1,6 +1,6 @@
 # parrot_tools.contracts.service
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/contracts/service.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-tools/src/parrot_tools/contracts/service.py)
 
 The shared contracts answer service (FEAT-539 M10).
 

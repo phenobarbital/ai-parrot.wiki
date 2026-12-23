@@ -1,6 +1,6 @@
 # parrot.handlers.csp
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/csp.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/handlers/csp.py)
 
 Content-Security-Policy header builder for infographic HTML serving (FEAT-197).
 

@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.identification.verify
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/identification/verify.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/identification/verify.py)
 
 Closed-set, evidence-gated verification of unresolved identifications.
 

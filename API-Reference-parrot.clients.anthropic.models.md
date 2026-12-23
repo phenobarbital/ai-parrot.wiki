@@ -1,6 +1,6 @@
 # parrot.clients.anthropic.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-client-anthropic/src/parrot/clients/anthropic/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-client-anthropic/src/parrot/clients/anthropic/models.py)
 
 ## Class `ClaudeModel`
 

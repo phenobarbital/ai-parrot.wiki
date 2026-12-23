@@ -1,6 +1,6 @@
 # parrot.clients.anthropic.claude_agent_bridge
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-client-anthropic/src/parrot/clients/anthropic/claude_agent_bridge.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-client-anthropic/src/parrot/clients/anthropic/claude_agent_bridge.py)
 
 Bridges a live `ToolManager` into an in-process Claude Agent SDK MCP server
 (FEAT-434 — Claude Agent Tool Bridge, spec §3 Module 1).

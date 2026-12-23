@@ -1,6 +1,6 @@
 # parrot.memory.dream.scheduler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/memory/dream/scheduler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/memory/dream/scheduler.py)
 
 DreamScheduler — one lease-guarded loop per agent over every tenant scope (FEAT-889 M4).
 

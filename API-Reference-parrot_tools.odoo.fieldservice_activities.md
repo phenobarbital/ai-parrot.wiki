@@ -1,6 +1,6 @@
 # parrot_tools.odoo.fieldservice_activities
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/odoo/fieldservice_activities.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-tools/src/parrot_tools/odoo/fieldservice_activities.py)
 
 OCA field-service activities (FEAT-1044): probe, snapshot, refusal rules and approval text.
 

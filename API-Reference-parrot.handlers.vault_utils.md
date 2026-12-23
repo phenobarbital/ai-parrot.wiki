@@ -1,6 +1,6 @@
 # parrot.handlers.vault_utils
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/handlers/vault_utils.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/handlers/vault_utils.py)
 
 Backward-compatible redirect — vault_utils relocated to parrot.security in FEAT-203.
 

@@ -1,6 +1,6 @@
 # parrot.handlers.avatar
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/avatar.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/handlers/avatar.py)
 
 Avatar session endpoint — start/stop/viewers for an avatar session (FEAT-242, FEAT-249).
 

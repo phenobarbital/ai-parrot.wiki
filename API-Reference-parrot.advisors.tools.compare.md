@@ -1,6 +1,6 @@
 # parrot.advisors.tools.compare
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-advisors/src/parrot/advisors/tools/compare.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-advisors/src/parrot/advisors/tools/compare.py)
 
 CompareProductsTool - Generates side-by-side product comparisons.
 

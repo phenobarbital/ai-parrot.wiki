@@ -1,6 +1,6 @@
 # parrot.handlers.studio.storage.secrets_copy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/studio/storage/secrets_copy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/handlers/studio/storage/secrets_copy.py)
 
 One-shot DocumentDB → Postgres copy of Studio secrets (spec §2.10). Ciphertexts copied verbatim.
 

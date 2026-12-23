@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.roster
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/roster.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/roster.py)
 
 Roster probe + distinct-seat chunk assigner (spec §3 M2; G2, G6, G8).
 
@@ -14,9 +14,11 @@ Distinct-seat chunking with a rotating start index (spec G2).
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `seats` | `List[RosterSeat]` |  |  |
-| `start` | `int` | `0` |  |
-| `reservation_rings` | `Optional[List[List[RosterSeat]]]` | `None` |  |
+| `seats` | `List[RosterSeat]` |  | Free seats tasks may be placed on. |
+| `start` | `int` | `0` | Rotation position of the first chunk (pool-less, all-one path). |
+| `reservation_rings` | `Optional[List[List[RosterSeat]]]` | `None` | A pool's rings; `assign` projects on a copy. |
+| `reservation_used` | `Optional[Mapping[str, int]]` | `None` | The pool's consumed weighted turns, projected on a copy. |
+| `live_labels` | `Optional[Set[str]]` | `None` | Healthy ring seats, busy ones included; ``None`` means every ring seat. |
 
 Attributes:
 
@@ -24,6 +26,21 @@ Attributes:
 | --- | --- | --- |
 | `start` | `int` | Rotation position of the next chunk, so a rebuilt assigner can carry it on. |
 | `seat_labels` | `Set[str]` | Labels of the seats this assigner can place a task on. |
+
+### Method `ChunkAssigner.placeable_labels`
+
+Free seats of *allowed* a task may be placed on, honouring zero weight.
+
+While a healthy allowed seat of positive weight exists, busy or not, only
+positive seats qualify, so the result is empty when all of them are busy.
+
+`placeable_labels(allowed: Optional[Set[str]]) -> Set[str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `allowed` | `Optional[Set[str]]` |  | The task's eligible labels; ``None`` means unrestricted. |
+
+Returns: `Set[str]` — The labels that can take the task now.
 
 ### Method `ChunkAssigner.assign`
 
@@ -82,6 +99,9 @@ performing a real retry (code review finding, FEAT-549).
 "Probe fallbacks, retry_seat and native preparation apply the same model
 restriction" -- a failed strong-model attempt cannot retry through a
 weak seat).
+
+Zero-weight seats are candidates only when no positive one is. A weighted
+assigner picks by remaining quota and counts the retry as a turn.
 
 `retry_seat(failed_label: str, exclude: Set[str], *, eligible_labels: Optional[Set[str]] = None) -> Optional[RosterSeat]`
 
@@ -157,14 +177,21 @@ Re-exported from [`parrot.flows.dev_loop.task_scheduler.TaskRef`](API-Reference-
 
 ## Function `advance_reservation_ring`
 
-Start the selected seat's group at its successor in roster order.
+Record one turn of *label* in its ring.
 
-`advance_reservation_ring(rings: List[List[RosterSeat]], label: str) -> None`
+A weighted seat stays at the head until its quota is spent; otherwise the ring
+starts at the seat's successor. A cycle ends once the positive live seats took as
+many turns as their weights add up to; turns beyond a quota are carried into the
+next cycle and unused quota is dropped.
+
+`advance_reservation_ring(rings: List[List[RosterSeat]], label: str, used: Optional[Dict[str, int]] = None, live: Optional[Set[str]] = None) -> None`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
-| `rings` | `List[List[RosterSeat]]` |  |  |
-| `label` | `str` |  |  |
+| `rings` | `List[List[RosterSeat]]` |  | Reservation rings, rotated in place. |
+| `label` | `str` |  | The selected seat. |
+| `used` | `Optional[Dict[str, int]]` | `None` | label -> consumed turns, updated in place; ``None`` rotates only. |
+| `live` | `Optional[Set[str]]` | `None` | Labels that can still be selected; ``None`` means every seat. |
 
 ## Function `available_seats`
 
@@ -287,6 +314,21 @@ Returns: `bool` — True when the seat is a strong seat.
 ## Alias `partition_wave`
 
 Re-exported from [`parrot.flows.dev_loop.task_scheduler.partition_wave`](API-Reference-parrot.flows.dev_loop.task_scheduler).
+
+## Function `reservation_order`
+
+Selection order of one ring: seats with quota left, then spent ones, then zero-weight seats.
+
+Ring order is kept inside each group. An all-one ring is returned as it is.
+
+`reservation_order(ring: List[RosterSeat], used: Mapping[str, int]) -> List[RosterSeat]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `ring` | `List[RosterSeat]` |  | One reservation ring, head first. |
+| `used` | `Mapping[str, int]` |  | label -> turns consumed in the current weighted cycle. |
+
+Returns: `List[RosterSeat]` — The seats in the order a selector must try them.
 
 ## Function `routing_band`
 

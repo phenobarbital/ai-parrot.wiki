@@ -1,6 +1,6 @@
 # navrules.storages
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/navrules/src/navrules/storages/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/navrules/src/navrules/storages/__init__.py)
 
 Storage backends for rule/ruleset definitions.
 

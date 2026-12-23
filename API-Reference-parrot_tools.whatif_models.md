@@ -1,6 +1,6 @@
 # parrot_tools.whatif_models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/whatif_models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-tools/src/parrot_tools/whatif_models.py)
 
 Validated JSON-only WhatIf contracts; no import from whatif.
 

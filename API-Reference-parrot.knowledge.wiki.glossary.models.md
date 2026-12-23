@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.glossary.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/glossary/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/glossary/models.py)
 
 Glossary data models, the term-id rule and the term <-> page mapping (FEAT-917).
 

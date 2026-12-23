@@ -1,6 +1,6 @@
 # parrot.experts.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/experts/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/experts/models.py)
 
 Domain-expert data models, manifest invariants and errors (FEAT-778, spec §2/M1).
 

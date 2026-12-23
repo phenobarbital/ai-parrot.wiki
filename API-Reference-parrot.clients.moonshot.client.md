@@ -1,6 +1,6 @@
 # parrot.clients.moonshot.client
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-client-moonshot/src/parrot/clients/moonshot/client.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-client-moonshot/src/parrot/clients/moonshot/client.py)
 
 Moonshot (Kimi) client for AI-Parrot.
 

@@ -1,6 +1,6 @@
 # parrot.semantic.governance.masking
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-semantic/src/parrot/semantic/governance/masking.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-semantic/src/parrot/semantic/governance/masking.py)
 
 Rewrite projected masked columns per MaskRule.strategy (null / md5-hash / partial).
 

@@ -1,6 +1,6 @@
 # parrot.cli.console
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/cli/console.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/cli/console.py)
 
 Shared Rich console and the modal ``LiveRegion`` discipline for the Parrot CLI (FEAT-573 M1).
 

@@ -1,6 +1,6 @@
 # parrot.memory.episodic.embedding
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/memory/episodic/embedding.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/memory/episodic/embedding.py)
 
 Embedding provider for episodic memory.
 

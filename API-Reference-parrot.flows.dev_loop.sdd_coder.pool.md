@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.pool
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/pool.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/pool.py)
 
 Execution pool runtime with private state, reservations and suspensions (FEAT-559 M2).
 
@@ -44,6 +44,7 @@ with any other pool instance.
 | `initial_exclusions` | `List[ModelKey]` |  | Models already suspended (from durable history) before this execution began; immutable for this execution's lifetime -- only `suspend()` adds further, execution-local exclusions on top of these. |
 | `inherited_records` | `Sequence[SuspensionRecord]` | `()` | The durable `SuspensionRecord`s behind `initial_exclusions` (FEAT-599 / FEAT-559 AC-12). Display and attribution only: a key listed here but absent from `initial_exclusions` is NOT excluded. |
 | `rotation_anchors` | `Sequence[str]` | `()` | Saved cursor labels when reopening this execution. |
+| `rotation_phase` | `Optional[Mapping[str, int]]` | `None` | Saved consumed weighted turns; ``None`` for a label-only snapshot. |
 
 Attributes:
 
@@ -274,7 +275,12 @@ released only by the orchestrator's `merge()`, which may be sequenced
 after this job's `coder_wait`, so waiting inside the job could park it
 until the wait timeout.
 
-`select_free_seat(*, kind: SeatKind, tried_seats: Set[str], eligible_labels: Optional[Set[str]] = None, wait: bool = False) -> Optional[RosterSeat]`
+A zero-weight seat is returned only when no healthy, eligible, untried seat
+of positive weight exists. This is decided before busy seats are left out,
+so busy positive seats are waited for (or yield ``None``), never replaced
+by a zero-weight one.
+
+`select_free_seat(*, kind: SeatKind, tried_seats: Set[str], eligible_labels: Optional[Set[str]] = None, wait: bool = False, busy_labels: AbstractSet[str] = frozenset(), any_kind_positive: bool = False) -> Optional[RosterSeat]`
 
 | Parameter | Type | Default | Description |
 | --- | --- | --- | --- |
@@ -282,6 +288,8 @@ until the wait timeout.
 | `tried_seats` | `Set[str]` |  | Labels already attempted for this task. |
 | `eligible_labels` | `Optional[Set[str]]` | `None` | Optional restriction to the task's eligible label set. |
 | `wait` | `bool` | `False` | Whether to wait for a busy-but-healthy candidate. |
+| `busy_labels` | `AbstractSet[str]` | `frozenset()` | Seats to treat as busy although not reserved in this pool. |
+| `any_kind_positive` | `bool` | `False` | Count positive seats of every kind before allowing a zero-weight one (placement of planned work, not a retry). |
 
 Returns: `Optional[RosterSeat]` — A free, healthy `RosterSeat`, or ``None`` when the pool is closed / recovering, exhausted for this request, or (``wait=False``) only busy candidates remain.
 
@@ -379,6 +387,10 @@ Re-exported from [`parrot.flows.dev_loop.sdd_coder.roster.is_strong_seat`](API-R
 ## Alias `render_suspension_history`
 
 Re-exported from [`parrot.knowledge.wiki.ledger.coder_suspensions.render_suspension_history`](API-Reference-parrot.knowledge.wiki.ledger.coder_suspensions).
+
+## Alias `reservation_order`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.roster.reservation_order`](API-Reference-parrot.flows.dev_loop.sdd_coder.roster).
 
 ## Function `roster_fingerprint`
 

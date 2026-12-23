@@ -1,6 +1,6 @@
 # navrules.context
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/navrules/src/navrules/context.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/navrules/src/navrules/context.py)
 
 Evaluation context: the subject (user/employee) side of a rule evaluation.
 

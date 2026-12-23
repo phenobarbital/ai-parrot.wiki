@@ -1,6 +1,6 @@
 # parrot.experts.lease_store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/experts/lease_store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/experts/lease_store.py)
 
 Lease-capable SQLite checkpoint store for local expert runs (FEAT-890).
 

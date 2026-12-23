@@ -1,6 +1,6 @@
 # parrot.tools.working_memory.task_memory.recall
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/tools/working_memory/task_memory/recall.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/tools/working_memory/task_memory/recall.py)
 
 Deterministic bounded recall selection (FEAT-538, decision D5).
 

@@ -1,6 +1,6 @@
 # parrot_tools.odoo.fieldservice
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/odoo/fieldservice.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-tools/src/parrot_tools/odoo/fieldservice.py)
 
 OCA Field Service toolkit (FEAT-936): route reads and gated workflow writes over OdooToolkit.
 

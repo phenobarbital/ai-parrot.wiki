@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.vocabulary.contracts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/ontology/vocabulary/contracts.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/ontology/vocabulary/contracts.py)
 
 Data models and read/write contracts of the ontology vocabulary store (FEAT-824).
 

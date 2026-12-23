@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.perception.slots
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/perception/slots.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/perception/slots.py)
 
 Slot geometry with pluggable anchoring rules (FEAT-574). Pure and picklable.
 

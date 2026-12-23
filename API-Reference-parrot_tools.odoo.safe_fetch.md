@@ -1,6 +1,6 @@
 # parrot_tools.odoo.safe_fetch
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/odoo/safe_fetch.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-tools/src/parrot_tools/odoo/safe_fetch.py)
 
 Fetch a caller-supplied URL without reaching private networks (SSRF guard).
 

@@ -1,6 +1,6 @@
 # parrot.autonomous.evb
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/autonomous/evb.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/autonomous/evb.py)
 
 Backward-compatible re-export of EventBus from the canonical location.
 

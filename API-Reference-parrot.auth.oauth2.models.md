@@ -1,6 +1,6 @@
 # parrot.auth.oauth2.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/auth/oauth2/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/auth/oauth2/models.py)
 
 Pydantic wire models for the OAuth2 integration layer.
 

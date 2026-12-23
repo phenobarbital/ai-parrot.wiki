@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.fidelity
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/fidelity.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/fidelity.py)
 
 File-fidelity gate for coder branches (spec G7/AC-7, design research S5).
 
@@ -18,6 +18,10 @@ Fields:
 | `unexpected` | `List[str]` |  |  |
 | `sdd_touched` | `List[str]` |  |  |
 | `host_protected` | `List[str]` |  |  |
+
+## Attribute `PATH_PLACEHOLDER_TOKEN`
+
+Type: `str`
 
 ## Attribute `PROTECTED_SDD_PREFIXES`
 
@@ -60,13 +64,17 @@ Returns: `List[str]`
 
 ## Function `check_fidelity`
 
-ok ⇔ changed ⊆ expected, and no changed `sdd/` path is undeclared or protected, and no agent configuration.
+ok ⇔ changed matches expected (exact-first, 1-to-1 per `<NNN>`), and no protected sdd/ or agent config.
 
 A path under `sdd/` that the task itself declares (e.g. `sdd/WORKFLOW.md`,
 `sdd/templates/*.md`) is a normal deliverable (FEAT-597 AC4). Paths under
 `PROTECTED_SDD_PREFIXES` are orchestrator-owned state and fail even when
 declared (AC5). The same holds for host-applied agent configuration under
 `.claude/` (`is_protected_agent_config`): declaring it never lets a coder change it.
+
+`<NNN>` placeholders match ASCII digit sequences only (e.g., `migrations/<NNN>_name.sql`
+matches `migrations/201_name.sql`). Exact declarations match first and never consume
+placeholder slots. Each placeholder matches at most one changed file (1-to-1).
 
 `check_fidelity(expected: List[str], changed: List[str]) -> FidelityReport`
 
@@ -76,6 +84,18 @@ declared (AC5). The same holds for host-applied agent configuration under
 | `changed` | `List[str]` |  |  |
 
 Returns: `FidelityReport`
+
+## Function `has_path_placeholder`
+
+Return True when ``path`` contains the literal ``<NNN>`` token.
+
+`has_path_placeholder(path: str) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `path` | `str` |  |  |
+
+Returns: `bool`
 
 ## Function `import_gate_diagnostic`
 
@@ -90,6 +110,19 @@ Any real ban (or a ruff failure) keeps ``BannedImport:``, so the gate stays fail
 | `violations` | `List[str]` |  |  |
 
 Returns: `str`
+
+## Function `is_declared_path`
+
+Return True when concrete ``path`` matches any entry in ``declared``.
+
+`is_declared_path(path: str, declared: Sequence[str]) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `path` | `str` |  |  |
+| `declared` | `Sequence[str]` |  |  |
+
+Returns: `bool`
 
 ## Alias `is_protected_agent_config`
 
@@ -107,6 +140,32 @@ True when `path` lives under a `PROTECTED_SDD_PREFIXES` prefix (task files, per-
 
 Returns: `bool`
 
+## Function `match_declared_paths`
+
+Match unique ``candidates`` against ``expected`` (exact wins; 1-to-1 per placeholder).
+
+`match_declared_paths(expected: Sequence[str], candidates: Sequence[str]) -> Dict[str, str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `expected` | `Sequence[str]` |  |  |
+| `candidates` | `Sequence[str]` |  |  |
+
+Returns: `Dict[str, str]`
+
+## Function `matches_declared_path`
+
+Return True when concrete ``candidate`` matches ``declared``.
+
+`matches_declared_path(declared: str, candidate: str) -> bool`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `declared` | `str` |  |  |
+| `candidate` | `str` |  |  |
+
+Returns: `bool`
+
 ## Function `parse_task_files`
 
 Paths listed under '## Files to Create / Modify' — first backticked token of each table row or bullet.
@@ -119,6 +178,30 @@ Paths listed under '## Files to Create / Modify' — first backticked token of e
 
 Returns: `List[str]`
 
+## Function `partition_declared_paths`
+
+Split ``declared`` into ``(exact_paths, placeholder_paths)`` preserving order.
+
+`partition_declared_paths(declared: Sequence[str]) -> Tuple[List[str], List[str]]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `declared` | `Sequence[str]` |  |  |
+
+Returns: `Tuple[List[str], List[str]]`
+
 ## Alias `run_bounded`
 
 Re-exported from [`parrot.flows.dev_loop.procs.run_bounded`](API-Reference-parrot.flows.dev_loop.procs).
+
+## Function `validate_path_placeholder`
+
+Validate ``<NNN>`` placement: allowed at most once, in the file name only.
+
+`validate_path_placeholder(path: str) -> Optional[str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `path` | `str` |  |  |
+
+Returns: `Optional[str]` — ``None`` when valid (including paths without ``<NNN>``), else an error message.

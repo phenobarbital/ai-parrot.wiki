@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.ledger.integration
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/integration.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/integration.py)
 
 Canonical integration of sealed ledger batches into origin/dev (FEAT-758 Module 2).
 
@@ -147,6 +147,10 @@ Returns: `bool`
 
 Re-exported from [`parrot.knowledge.wiki.ledger.events.canonical_json_dumps`](API-Reference-parrot.knowledge.wiki.ledger.events).
 
+## Alias `dispatch`
+
+Re-exported from [`parrot.sdd.jira_auto.dispatch`](API-Reference-parrot.sdd.jira_auto).
+
 ## Function `drop_redundant_closes`
 
 Set aside ``issue.closed`` and ``issue.unclaimed`` events whose issue is already terminal.
@@ -173,6 +177,10 @@ before: it is not a conflict and the reducer ignores it too.
 
 Returns: `MergePlan` — A new plan holding only the events to append, with the set-aside ids.
 
+## Alias `enrich_issue_listing`
+
+Re-exported from [`parrot.knowledge.wiki.ledger.listing.enrich_issue_listing`](API-Reference-parrot.knowledge.wiki.ledger.listing).
+
 ## Function `find_transition_conflicts`
 
 Replay ``remote`` then check each ``new`` issue event against its preceding state.
@@ -185,6 +193,10 @@ Replay ``remote`` then check each ``new`` issue event against its preceding stat
 | `new` | `Sequence[LedgerEvent]` |  |  |
 
 Returns: `list[LedgerDeliveryConflict]`
+
+## Alias `load_sdd_config`
+
+Re-exported from [`parrot.sdd.config.load_sdd_config`](API-Reference-parrot.sdd.config).
 
 ## Attribute `logger`
 

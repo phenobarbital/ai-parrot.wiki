@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.schema.producers.live
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/schema/producers/live.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/schema/producers/live.py)
 
 Live producer — table records from SQLToolkit dialect hooks (FEAT-600 M2).
 

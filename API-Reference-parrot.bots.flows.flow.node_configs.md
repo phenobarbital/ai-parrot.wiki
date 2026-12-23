@@ -1,6 +1,6 @@
 # parrot.bots.flows.flow.node_configs
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/bots/flows/flow/node_configs.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/bots/flows/flow/node_configs.py)
 
 JSON-safe ``NodeDefinition.config`` models for the built-in node types.
 

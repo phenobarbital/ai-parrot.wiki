@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.telemetry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/telemetry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/telemetry.py)
 
 Durable per-attempt token telemetry for sdd-coder (FEAT-554).
 
@@ -238,3 +238,24 @@ trusted to avoid it (spec §10 R7).
 | `worktree_base_path` | `str` |  |  |
 
 Returns: `Path`
+
+## Function `resolve_main_checkout`
+
+Return the main checkout root, also when the caller sits inside a linked worktree.
+
+Git is asked from *worktree_base_path* first, NOT only from the process cwd: importing
+navconfig does `os.chdir(BASE_DIR)`, so an MCP server launched from another repo's venv
+(querysource served by ai-parrot's `parrot`) has its cwd moved to the venv's project and
+would resolve that repo's files under the wrong checkout -- where FEAT ids collide.
+
+`resolve_main_checkout(worktree_base_path: str) -> Path`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `worktree_base_path` | `str` |  |  |
+
+Returns: `Path`
+
+Raises:
+
+- `ValueError` — neither anchor is inside a git checkout.

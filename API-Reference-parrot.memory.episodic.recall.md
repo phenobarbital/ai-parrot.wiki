@@ -1,6 +1,6 @@
 # parrot.memory.episodic.recall
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/memory/episodic/recall.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/memory/episodic/recall.py)
 
 Pluggable recall strategy protocol and implementations for episodic memory.
 

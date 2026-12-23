@@ -1,6 +1,6 @@
 # parrot.flows.thales.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/thales/models/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/flows/thales/models/__init__.py)
 
 Pydantic v2 contracts for the "Thales" research flow (FEAT-425).
 

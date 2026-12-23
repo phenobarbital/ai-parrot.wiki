@@ -1,6 +1,6 @@
 # parrot_tools.openweather
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/openweather.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-tools/src/parrot_tools/openweather.py)
 
 OpenWeather Tool migrated to use AbstractTool framework with aiohttp.
 

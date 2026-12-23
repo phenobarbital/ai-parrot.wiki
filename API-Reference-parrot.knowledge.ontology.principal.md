@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.principal
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/ontology/principal.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/ontology/principal.py)
 
 Authenticated caller for governed ontology agents (FEAT-1007 M2).
 

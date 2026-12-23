@@ -1,6 +1,6 @@
 # parrot.knowledge.bookstore.catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/bookstore/catalog.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/bookstore/catalog.py)
 
 SQLite + FTS5 catalog store for Bookstore cards.
 

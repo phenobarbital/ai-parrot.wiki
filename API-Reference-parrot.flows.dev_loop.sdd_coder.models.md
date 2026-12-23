@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/models.py)
 
 Pydantic payloads of the sdd_coder kernel (spec §2 "Data Models"). No logic, no I/O.
 
@@ -105,6 +105,17 @@ Attributes:
 | `worktree` | `str` |  |
 | `execution_id` | `str` |  |
 | `keep_conflicted` | `bool` |  |
+
+## Class `CoderCondenseValidationArgs`
+
+Request condensation for a registered validation handle.
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `action_id` | `str` |  |
+| `bg_handle` | `str` |  |
 
 ## Class `CoderDeliveryReportArgs`
 
@@ -272,6 +283,18 @@ Attributes:
 | `artifact_id` | `str` |  |
 | `offset` | `int` |  |
 | `limit` | `int` |  |
+
+## Class `CoderRecordCandidateArgs`
+
+Record a scoped local worker action.
+
+Attributes:
+
+| Attribute | Type | Description |
+| --- | --- | --- |
+| `action_id` | `str` |  |
+| `action` | `str` |  |
+| `origin` | `Literal['self', 'fallback']` |  |
 
 ## Class `CoderRecordFeedbackArgs`
 
@@ -478,6 +501,7 @@ Fields:
 | `worktree_path` | `str` |  |  |
 | `roster_fingerprint` | `str` |  |  |
 | `rotation_anchors` | `List[str]` |  | Seat preceding the next turn in each nonempty reservation ring. |
+| `rotation_phase` | `Optional[Dict[str, int]]` | `None` | label -> turns consumed in its ring's current weighted cycle; ``None`` in label-only snapshots. |
 | `admitted_attempts` | `Dict[str, str]` |  | attempt_uid -> task_id. |
 | `native_reservations` | `Dict[str, str]` |  | task_id -> reservation id. |
 | `outstanding_job_ids` | `List[str]` |  |  |
@@ -685,6 +709,7 @@ Fields:
 | `suspension_source` | `str` | `''` | FEAT-599 (FEAT-559 AC-12): `SuspensionRecord.source` of the incident that suspended this seat. |
 | `source_task_id` | `str` | `''` | FEAT-599: task id (or probe uid) whose attempt caused the suspension; empty when unattributed. |
 | `source_execution_id` | `str` | `''` | FEAT-599: execution that recorded the suspension. |
+| `weight` | `int` | `1` | The seat's effective scheduling weight (`RosterSeat.weight`). |
 
 ## Class `RecoveryBlob`
 
@@ -821,6 +846,13 @@ One seat of the model roster (config-driven, spec G8).
 `backend` is required for `kind == "mcp"` and must be omitted for
 `kind == "native"` (the Haiku seat, a native Claude Code sub-agent).
 
+`weight` is the seat's relative share of admitted attempts inside its
+reservation ring (strong or standard): with weights 3 and 1 and both seats
+healthy and free, the first takes three attempts for each one of the second.
+A `weight` of 0 makes the seat a last resort, used only when no healthy
+eligible seat of positive weight remains. A busy positive seat does remain:
+the work waits or is deferred instead of spilling onto a zero-weight seat.
+
 Fields:
 
 | Field | Type | Default | Description |
@@ -831,6 +863,7 @@ Fields:
 | `model` | `str` | `''` |  |
 | `fallback_model` | `str` | `''` |  |
 | `effort` | `Optional[SeatEffort]` | `None` |  |
+| `weight` | `int` |  |  |
 
 ## Class `RunnerConfig`
 
@@ -892,6 +925,7 @@ Fields:
 | `probe_observed_at` | `str` | `''` |  |
 | `probe_duration_s` | `float` | `0.0` |  |
 | `probe_exception_class` | `str` | `''` |  |
+| `weight` | `int` | `1` | The seat's effective scheduling weight (`RosterSeat.weight`). |
 
 ## Alias `SeatUsageSummary`
 

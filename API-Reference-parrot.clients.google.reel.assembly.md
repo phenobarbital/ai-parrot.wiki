@@ -1,6 +1,6 @@
 # parrot.clients.google.reel.assembly
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-client-google/src/parrot/clients/google/reel/assembly.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-client-google/src/parrot/clients/google/reel/assembly.py)
 
 Managed-process media assembly (FEAT-564, spec module M6).
 

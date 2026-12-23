@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.optimizer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/pageindex/optimizer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/pageindex/optimizer.py)
 
 Deterministic PageIndex tree optimizer (FEAT-846, Module 1).
 

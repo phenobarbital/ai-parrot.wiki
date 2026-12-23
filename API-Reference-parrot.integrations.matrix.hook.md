@@ -1,6 +1,6 @@
 # parrot.integrations.matrix.hook
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-integrations/src/parrot/integrations/matrix/hook.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-integrations/src/parrot/integrations/matrix/hook.py)
 
 Matrix protocol hook for AutonomousOrchestrator.
 

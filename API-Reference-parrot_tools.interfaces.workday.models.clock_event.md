@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.workday.models.clock_event
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/models/clock_event.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/models/clock_event.py)
 
 Clock-event Pydantic models for Workday Time Tracking write operations.
 

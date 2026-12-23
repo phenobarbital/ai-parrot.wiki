@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.hybrid_search
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/pageindex/hybrid_search.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/pageindex/hybrid_search.py)
 
 Hybrid search over a PageIndex tree.
 

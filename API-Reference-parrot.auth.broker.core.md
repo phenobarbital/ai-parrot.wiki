@@ -1,6 +1,6 @@
 # parrot.auth.broker.core
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/auth/broker/core.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/auth/broker/core.py)
 
 The surface-agnostic :class:`CredentialBroker` (FEAT-264).
 

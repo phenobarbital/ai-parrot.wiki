@@ -1,6 +1,6 @@
 # parrot.handlers.stores.handler
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/stores/handler.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/handlers/stores/handler.py)
 
 Vector Store Handler — REST API for vector store lifecycle management.
 

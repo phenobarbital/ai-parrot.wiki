@@ -1,6 +1,6 @@
 # parrot.handlers.studio.skills_catalog._visibility
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/studio/skills_catalog/_visibility.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/handlers/studio/skills_catalog/_visibility.py)
 
 ``PATCH /skills/{id}/visibility`` — owner-controlled visibility of a catalogue skill (FEAT-605 G4, AC9).
 

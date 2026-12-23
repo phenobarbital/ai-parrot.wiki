@@ -1,6 +1,6 @@
 # parrot_tools.serpapi
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/serpapi.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-tools/src/parrot_tools/serpapi.py)
 
 SerpApi Search Tool implementation for the ai-parrot framework.
 

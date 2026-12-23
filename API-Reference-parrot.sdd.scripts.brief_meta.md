@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.brief_meta
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/sdd/scripts/brief_meta.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/sdd/scripts/brief_meta.py)
 
 Brief frontmatter model and worktree/index planning for ``/sdd-brief`` (FEAT-698).
 

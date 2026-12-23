@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.standup.collectors.jira
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/standup/collectors/jira.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/standup/collectors/jira.py)
 
 Collect jira items without making missing sources fatal.
 

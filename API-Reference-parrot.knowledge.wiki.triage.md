@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.triage
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/triage.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/triage.py)
 
 Ingest triage cascade + novelty scorer for supervised wiki ingestion (FEAT-402).
 

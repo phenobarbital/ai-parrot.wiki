@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.workday.handlers.job_posting_sites
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/job_posting_sites.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/job_posting_sites.py)
 
 ## Alias `JobPostingSite`
 

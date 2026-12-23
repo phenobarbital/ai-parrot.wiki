@@ -1,6 +1,6 @@
 # parrot.knowledge.bookstore
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/bookstore/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/bookstore/__init__.py)
 
 Bookstore — a personal indexed library of books over PageIndex.
 

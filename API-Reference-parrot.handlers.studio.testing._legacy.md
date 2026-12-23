@@ -1,6 +1,6 @@
 # parrot.handlers.studio.testing._legacy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/studio/testing/_legacy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/handlers/studio/testing/_legacy.py)
 
 Filesystem-mode (legacy) test paths — the verbatim ``_legacy_*`` bodies, as a mixin.
 

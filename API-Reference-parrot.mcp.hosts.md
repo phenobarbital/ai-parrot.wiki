@@ -1,6 +1,6 @@
 # parrot.mcp.hosts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/mcp/hosts.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/mcp/hosts.py)
 
 One adapter contract over three asymmetric MCP hosts (FEAT-570, spec §3 M1).
 

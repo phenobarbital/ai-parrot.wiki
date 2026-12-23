@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.ledger.sdd_ingest
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/sdd_ingest.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/sdd_ingest.py)
 
 SDD Graph Ingestion — parse SDD specs and task indexes into the ledger graph.
 

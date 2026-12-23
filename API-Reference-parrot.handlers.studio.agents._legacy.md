@@ -1,6 +1,6 @@
 # parrot.handlers.studio.agents._legacy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/studio/agents/_legacy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/handlers/studio/agents/_legacy.py)
 
 Filesystem-mode (legacy) agent paths — the verbatim ``_legacy_*`` bodies, as a mixin.
 

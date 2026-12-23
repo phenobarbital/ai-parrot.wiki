@@ -1,6 +1,6 @@
 # parrot.handlers.studio.catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/studio/catalog.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/handlers/studio/catalog.py)
 
 Studio reference catalogs (FEAT-467 TASK-2519).
 

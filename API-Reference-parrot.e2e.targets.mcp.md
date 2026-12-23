@@ -1,6 +1,6 @@
 # parrot.e2e.targets.mcp
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/e2e/targets/mcp.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/e2e/targets/mcp.py)
 
 `mcp-toolkit` (HTTP) and `mcp-stdio` target adapters (FEAT-581, M4).
 

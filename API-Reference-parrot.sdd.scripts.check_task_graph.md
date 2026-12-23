@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.check_task_graph
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/sdd/scripts/check_task_graph.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/sdd/scripts/check_task_graph.py)
 
 ``check_task_graph.py`` — deterministic lint for a per-spec task graph.
 
@@ -39,8 +39,15 @@ Errors (exit 1):
     ``real_llm`` directory (FEAT-699).
   * ``host-protected-target`` — a task declares host-applied agent configuration
     as a write target. Reference host edits in the implementation blueprint.
+  * ``invalid-path-placeholder`` — a declared path uses ``<NNN>`` in a directory
+    component or more than once in the file name (FEAT-1085).
+  * ``validation-path-placeholder`` / ``test-contract-placeholder`` — a validation
+    command or ``test_contract`` operand contains the literal ``<NNN>`` (FEAT-1085).
 
 Warnings (exit 0):
+  * ``parallel-placeholder-collision`` — two independent, non-exclusive tasks
+    declare ``<NNN>`` files in the same directory, so both could take the same
+    number (FEAT-1085).
   * ``unjustified-edge`` — B depends on A, but they share no file, B's task
     file never references a file A declares (by path or dotted module), and
     B's ``parallelism_notes`` do not name A.
@@ -125,6 +132,14 @@ Human-readable rendering of a report.
 
 Returns: `str`
 
+## Alias `has_path_placeholder`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.has_path_placeholder`](API-Reference-parrot.flows.dev_loop.sdd_coder.fidelity).
+
+## Alias `is_declared_path`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.is_declared_path`](API-Reference-parrot.flows.dev_loop.sdd_coder.fidelity).
+
 ## Alias `is_protected_agent_config`
 
 Re-exported from [`parrot.flows.dev_loop.protected_paths.is_protected_agent_config`](API-Reference-parrot.flows.dev_loop.protected_paths).
@@ -168,3 +183,7 @@ Map each path under '## Files to Create / Modify' to whether its row says CREATE
 | `task_md` | `str` |  | The task markdown. |
 
 Returns: `dict[str, bool]` — ``{path: is_create}`` in declaration order.
+
+## Alias `validate_path_placeholder`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.validate_path_placeholder`](API-Reference-parrot.flows.dev_loop.sdd_coder.fidelity).

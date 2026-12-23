@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.vocabulary.closure
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/ontology/vocabulary/closure.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/ontology/vocabulary/closure.py)
 
 Hierarchy closure, cycle detection and owl:inverseOf materialisation (FEAT-824).
 

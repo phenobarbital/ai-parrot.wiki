@@ -1,6 +1,6 @@
 # parrot.sdd.scripts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/sdd/scripts/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/sdd/scripts/__init__.py)
 
 SDD helper scripts, invocable as ``python -m parrot.sdd.scripts.<name>`` (FEAT-633).
 
@@ -37,6 +37,7 @@ Intentionally import-free.
 - [`parrot.sdd.scripts.hook_context`](API-Reference-parrot.sdd.scripts.hook_context)
 - [`parrot.sdd.scripts.id_ledger`](API-Reference-parrot.sdd.scripts.id_ledger)
 - [`parrot.sdd.scripts.install_hooks`](API-Reference-parrot.sdd.scripts.install_hooks)
+- [`parrot.sdd.scripts.jira_auto`](API-Reference-parrot.sdd.scripts.jira_auto)
 - [`parrot.sdd.scripts.lint_scope`](API-Reference-parrot.sdd.scripts.lint_scope)
 - [`parrot.sdd.scripts.migrate_index`](API-Reference-parrot.sdd.scripts.migrate_index)
 - [`parrot.sdd.scripts.native_claude_sandbox`](API-Reference-parrot.sdd.scripts.native_claude_sandbox)

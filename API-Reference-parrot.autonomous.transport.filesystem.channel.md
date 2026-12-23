@@ -1,6 +1,6 @@
 # parrot.autonomous.transport.filesystem.channel
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/autonomous/transport/filesystem/channel.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/autonomous/transport/filesystem/channel.py)
 
 ChannelManager — broadcast channels via JSONL files.
 

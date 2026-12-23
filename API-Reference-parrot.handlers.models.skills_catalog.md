@@ -1,6 +1,6 @@
 # parrot.handlers.models.skills_catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/models/skills_catalog.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/handlers/models/skills_catalog.py)
 
 ``SkillCatalogEntry`` asyncdb model — durable record + SQL query plane
 for the shared skills catalog (FEAT-467 TASK-2515).

@@ -1,6 +1,6 @@
 # parrot.integrations.slack.commands
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-integrations/src/parrot/integrations/slack/commands/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-integrations/src/parrot/integrations/slack/commands/__init__.py)
 
 Slack command routing infrastructure (FEAT-225).
 

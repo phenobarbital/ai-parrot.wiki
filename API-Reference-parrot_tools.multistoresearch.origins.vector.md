@@ -1,6 +1,6 @@
 # parrot_tools.multistoresearch.origins.vector
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/multistoresearch/origins/vector.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-tools/src/parrot_tools/multistoresearch/origins/vector.py)
 
 ``VectorStoreOrigin`` — duck-typed vector-store adapter (FEAT-379).
 

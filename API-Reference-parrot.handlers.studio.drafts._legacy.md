@@ -1,6 +1,6 @@
 # parrot.handlers.studio.drafts._legacy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/studio/drafts/_legacy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/handlers/studio/drafts/_legacy.py)
 
 Filesystem-mode (legacy) draft paths — the verbatim ``_legacy_*`` bodies, as mixins.
 

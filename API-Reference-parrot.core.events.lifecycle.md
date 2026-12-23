@@ -1,6 +1,6 @@
 # parrot.core.events.lifecycle
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/core/events/lifecycle/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/core/events/lifecycle/__init__.py)
 
 Lifecycle Events System — typed, frozen, observability-first events.
 

@@ -1,6 +1,6 @@
 # parrot.handlers.studio.agents._visibility
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/studio/agents/_visibility.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/handlers/studio/agents/_visibility.py)
 
 ``PATCH /agents/{name}/visibility`` — owner-controlled visibility of a Studio agent (FEAT-605 G4, AC9).
 

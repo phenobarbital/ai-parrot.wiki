@@ -1,6 +1,6 @@
 # parrot.handlers.studio.agents
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/studio/agents/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/handlers/studio/agents/__init__.py)
 
 Studio agent lifecycle endpoints (FEAT-467 TASK-2512).
 

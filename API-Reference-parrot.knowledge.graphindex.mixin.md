@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.mixin
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/graphindex/mixin.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/graphindex/mixin.py)
 
 GraphMemoryMixin — persistent knowledge-graph memory for bots.
 

@@ -1,6 +1,6 @@
 # parrot.interfaces.jira
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/interfaces/jira/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/interfaces/jira/__init__.py)
 
 Shared Jira read interface (FEAT-454).
 

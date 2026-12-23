@@ -1,6 +1,6 @@
 # parrot.tools.execution_plan.catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/tools/execution_plan/catalog.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/tools/execution_plan/catalog.py)
 
 Tool catalog + allowlist validation layering (spec §3 Module 5).
 

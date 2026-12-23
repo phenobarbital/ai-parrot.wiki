@@ -1,6 +1,6 @@
 # parrot.models.token_budget
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/models/token_budget.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/models/token_budget.py)
 
 Immutable records for cumulative question token budgets (FEAT-550, spec §2).
 

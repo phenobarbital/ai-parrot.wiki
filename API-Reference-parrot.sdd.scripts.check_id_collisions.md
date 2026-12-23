@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.check_id_collisions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/sdd/scripts/check_id_collisions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/sdd/scripts/check_id_collisions.py)
 
 ``check_id_collisions.py`` — defense-in-depth SDD ID collision scanner.
 

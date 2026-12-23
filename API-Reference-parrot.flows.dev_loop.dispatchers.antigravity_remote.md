@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.dispatchers.antigravity_remote
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/antigravity_remote.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/antigravity_remote.py)
 
 Remote-sandbox manifest and fail-closed diff validation for the Antigravity seat (FEAT-966 M5).
 
@@ -111,6 +111,18 @@ Additions, modifications (by sha256) and deletions under PROJECT_ROOT. Scratch e
 | `remote` | `RemoteManifest` |  | Manifest of the remote tree after the agent ran. |
 
 Returns: `RemoteDiff` — The sorted project-root changes.
+
+## Alias `has_path_placeholder`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.has_path_placeholder`](API-Reference-parrot.flows.dev_loop.sdd_coder.fidelity).
+
+## Alias `match_declared_paths`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.match_declared_paths`](API-Reference-parrot.flows.dev_loop.sdd_coder.fidelity).
+
+## Alias `validate_path_placeholder`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.validate_path_placeholder`](API-Reference-parrot.flows.dev_loop.sdd_coder.fidelity).
 
 ## Function `validate_remote_diff`
 

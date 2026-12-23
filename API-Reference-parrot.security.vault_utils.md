@@ -1,6 +1,6 @@
 # parrot.security.vault_utils
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/security/vault_utils.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/security/vault_utils.py)
 
 Vault CRUD helpers — shared encrypted-credential storage for handlers.
 

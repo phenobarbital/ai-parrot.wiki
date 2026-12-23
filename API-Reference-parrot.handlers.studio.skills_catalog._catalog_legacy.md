@@ -1,6 +1,6 @@
 # parrot.handlers.studio.skills_catalog._catalog_legacy
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/studio/skills_catalog/_catalog_legacy.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/handlers/studio/skills_catalog/_catalog_legacy.py)
 
 Filesystem-mode (legacy) bodies of ``StudioSkillsCatalogHandler`` — the verbatim ``_legacy_*`` code, as a mixin.
 

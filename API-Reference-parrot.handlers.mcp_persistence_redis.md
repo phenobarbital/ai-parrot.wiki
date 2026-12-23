@@ -1,6 +1,6 @@
 # parrot.handlers.mcp_persistence_redis
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/mcp_persistence_redis.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/handlers/mcp_persistence_redis.py)
 
 Per-user MCP server configs in Redis (FEAT-878): ``MCP_CONFIGS_STORE=redis`` (the default).
 

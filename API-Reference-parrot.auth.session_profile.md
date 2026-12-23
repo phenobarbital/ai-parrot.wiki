@@ -1,6 +1,6 @@
 # parrot.auth.session_profile
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/auth/session_profile.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/auth/session_profile.py)
 
 Trusted request-scoped profiles and escaped userdata rendering (FEAT-999).
 

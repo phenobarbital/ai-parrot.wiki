@@ -1,6 +1,6 @@
 # parrot_tools.scraping.extraction_registry
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/scraping/extraction_registry.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-tools/src/parrot_tools/scraping/extraction_registry.py)
 
 ExtractionPlanRegistry — Disk-backed registry for ExtractionPlans.
 

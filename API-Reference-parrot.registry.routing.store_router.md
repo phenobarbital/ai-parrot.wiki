@@ -1,6 +1,6 @@
 # parrot.registry.routing.store_router
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/registry/routing/store_router.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/registry/routing/store_router.py)
 
 StoreRouter core orchestrator (FEAT-111 Module 7).
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.procedure.index
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/procedure/index.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/procedure/index.py)
 
 Compiled procedure index: one JSON file, published atomically (FEAT-891).
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.retrieval.pin
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/retrieval/pin.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/retrieval/pin.py)
 
 `WorkspacePin` — the cross-repo unit of coherence (spec §3.4, TASK-2274).
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.standup.collectors
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/standup/collectors/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/standup/collectors/__init__.py)
 
 Shared context only; concrete source collectors are imported at execution.
 

@@ -14,9 +14,9 @@
   "adrs": 10,
   "authored": 359,
   "collisions": [],
-  "commit": "d2501a5822d98fc831f900dc084fdfb1ce3ca483",
+  "commit": "d7c4dcc3c2bc8e04dcfbb8154a69563621643c2c",
   "dangling": [],
-  "generated": 3495,
-  "release": "3.1.2",
+  "generated": 3498,
+  "release": "3.1.3",
   "unlinked": []
 }

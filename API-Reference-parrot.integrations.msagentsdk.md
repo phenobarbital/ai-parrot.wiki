@@ -1,6 +1,6 @@
 # parrot.integrations.msagentsdk
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-integrations/src/parrot/integrations/msagentsdk/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-integrations/src/parrot/integrations/msagentsdk/__init__.py)
 
 Microsoft 365 Agents SDK integration for AI-Parrot.
 

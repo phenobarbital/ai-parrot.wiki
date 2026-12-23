@@ -1,6 +1,6 @@
 # parrot.storage.security_reports.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/storage/security_reports/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/storage/security_reports/models.py)
 
 Pydantic v2 data models for the cross-session security report catalog.
 

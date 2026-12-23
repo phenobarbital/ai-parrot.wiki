@@ -6493,6 +6493,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot.flows.dev_loop.sdd_coder.utility_baseline",
+      "name": "API-Reference-parrot.flows.dev_loop.sdd_coder.utility_baseline",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot.flows.dev_loop.sdd_coder.views",
       "name": "API-Reference-parrot.flows.dev_loop.sdd_coder.views",
       "section": "api",
@@ -15265,6 +15271,12 @@
       "kind": "generated"
     },
     {
+      "id": "ref:parrot.sdd.jira_auto",
+      "name": "API-Reference-parrot.sdd.jira_auto",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
       "id": "ref:parrot.sdd.launch_cli",
       "name": "API-Reference-parrot.sdd.launch_cli",
       "section": "api",
@@ -15441,6 +15453,12 @@
     {
       "id": "ref:parrot.sdd.scripts.install_hooks",
       "name": "API-Reference-parrot.sdd.scripts.install_hooks",
+      "section": "api",
+      "kind": "generated"
+    },
+    {
+      "id": "ref:parrot.sdd.scripts.jira_auto",
+      "name": "API-Reference-parrot.sdd.scripts.jira_auto",
       "section": "api",
       "kind": "generated"
     },

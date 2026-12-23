@@ -1,6 +1,6 @@
 # parrot.handlers.agent_speak
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/agent_speak.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/handlers/agent_speak.py)
 
 Text-to-speech narration for agents (FEAT-941): ``POST /api/v1/agents/speak/{agent_id}``.
 

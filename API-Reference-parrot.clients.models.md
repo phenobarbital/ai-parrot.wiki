@@ -1,6 +1,6 @@
 # parrot.clients.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/clients/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/clients/models.py)
 
 ## Alias `AbstractClient`
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.google.bookstore
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/google/bookstore.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/google/bookstore.py)
 
 Managed Bookstore PageIndex MCP and skill installation for Google Antigravity.
 

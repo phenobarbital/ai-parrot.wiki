@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.vector_walk
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/pageindex/vector_walk.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/pageindex/vector_walk.py)
 
 Embedding-guided beam walk over a PageIndex tree (Phase B of FEAT-237).
 

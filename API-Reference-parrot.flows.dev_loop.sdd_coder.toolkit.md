@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.toolkit
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/toolkit.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/toolkit.py)
 
 `parrot mcp-local sdd-coder` — MCP surface of the sdd_coder kernel (FEAT-549, spec §3 M5).
 
@@ -19,6 +19,10 @@ Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderBgWaitArgs`](API-
 ## Alias `CoderCleanupArgs`
 
 Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderCleanupArgs`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
+
+## Alias `CoderCondenseValidationArgs`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderCondenseValidationArgs`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `CoderDeliveryReportArgs`
 
@@ -67,6 +71,10 @@ Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderPrepareNativeArgs
 ## Alias `CoderReadArtifactArgs`
 
 Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderReadArtifactArgs`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
+
+## Alias `CoderRecordCandidateArgs`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.CoderRecordCandidateArgs`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
 
 ## Alias `CoderRecordFeedbackArgs`
 
@@ -240,6 +248,49 @@ commits; only undeclared leftovers are refused, as `fidelity_violation`.
 | `worktree` | `str` |  |  |
 | `task_id` | `str` |  |  |
 | `execution_id` | `str` |  |  |
+
+Returns: `CoderResult`
+
+### Method `SddCoderToolkit.coder_record_candidate`
+
+Record one worker-performed non-code action as a utility candidate.
+
+Supply a worker-generated execution UUID and one worker-generated action UUID per action. ``action`` is a
+short lowercase slug naming the action, and ``origin`` must be ``self`` for local work or ``fallback`` when
+local work replaced a utility operation. The engine preserves durable receipts and scoped errors.
+
+`coder_record_candidate(feature: str, worktree: str, execution_id: str, action_id: str, action: str, origin: Literal['self', 'fallback']) -> CoderResult`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `feature` | `str` |  |  |
+| `worktree` | `str` |  |  |
+| `execution_id` | `str` |  |  |
+| `action_id` | `str` |  |  |
+| `action` | `str` |  |  |
+| `origin` | `Literal['self', 'fallback']` |  |  |
+
+Returns: `CoderResult`
+
+### Method `SddCoderToolkit.coder_condense_validation`
+
+Condense one owned validation log for easier reading without changing its authority.
+
+Supply only worker-generated execution and action UUIDs plus the opaque handle returned by
+``coder_run_validation``. The engine resolves the registered log and controls the prompt, model, tools,
+paths and log text. Checked text is only an aid for reading the authoritative validation evidence.
+Scoped skips return ``status=ok`` with ``outcome=fallback``; invalid ownership or persistence failures
+retain the existing error envelope.
+
+`coder_condense_validation(feature: str, worktree: str, execution_id: str, action_id: str, bg_handle: str) -> CoderResult`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `feature` | `str` |  |  |
+| `worktree` | `str` |  |  |
+| `execution_id` | `str` |  |  |
+| `action_id` | `str` |  |  |
+| `bg_handle` | `str` |  |  |
 
 Returns: `CoderResult`
 

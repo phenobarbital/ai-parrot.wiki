@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.background
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/background.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/background.py)
 
 Authoritative background registrations; never adopt arbitrary process ids.
 
@@ -119,6 +119,14 @@ Re-exported from [`parrot.flows.dev_loop.sdd_coder.evidence.ExecutionEvidenceSto
 ## Alias `Invocation`
 
 Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.Invocation`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
+
+## Alias `MAX_READ_LIMIT`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.evidence.MAX_READ_LIMIT`](API-Reference-parrot.flows.dev_loop.sdd_coder.evidence).
+
+## Attribute `MAX_VERDICT_ARTIFACT_BYTES`
+
+Type: `int`
 
 ## Alias `RunReport`
 
@@ -288,6 +296,14 @@ Returns: `bool`
 ## Alias `ValidationVerdict`
 
 Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.ValidationVerdict`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
+
+## Class `VerdictArtifactReadError`
+
+Raised when a persisted validation verdict artifact cannot be read or exceeds the ceiling.
+
+Distinct from red tests: the engine wrote the artifact itself after the validation run
+settled, so a read, snapshot, decoding, or ceiling failure is an internal engine error
+rather than a coder failure.
 
 ## Alias `baseline`
 

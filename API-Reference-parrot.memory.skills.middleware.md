@@ -1,6 +1,6 @@
 # parrot.memory.skills.middleware
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/memory/skills/middleware.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/memory/skills/middleware.py)
 
 Deprecated: use parrot.skills.middleware instead.
 

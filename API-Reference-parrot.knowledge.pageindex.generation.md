@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.generation
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/pageindex/generation.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/pageindex/generation.py)
 
 Generation publication primitives for PageIndex trees (FEAT-831).
 

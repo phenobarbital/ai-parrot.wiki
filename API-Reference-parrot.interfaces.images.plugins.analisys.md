@@ -1,6 +1,6 @@
 # parrot.interfaces.images.plugins.analisys
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/interfaces/images/plugins/analisys.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/interfaces/images/plugins/analisys.py)
 
 ## Class `AnalysisPlugin`
 

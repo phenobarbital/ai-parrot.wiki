@@ -1,6 +1,6 @@
 # parrot.handlers.studio.validation
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/studio/validation.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/handlers/studio/validation.py)
 
 Static validator for Studio draft agents (FEAT-467 TASK-2513).
 

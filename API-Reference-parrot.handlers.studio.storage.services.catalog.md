@@ -1,6 +1,6 @@
 # parrot.handlers.studio.storage.services.catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/studio/storage/services/catalog.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/handlers/studio/storage/services/catalog.py)
 
 StudioSkillCatalogService (spec §2.5): partitioned catalogue + derived per-pod search index location.
 

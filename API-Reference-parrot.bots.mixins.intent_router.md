@@ -1,6 +1,6 @@
 # parrot.bots.mixins.intent_router
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/bots/mixins/intent_router.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/bots/mixins/intent_router.py)
 
 IntentRouterMixin — pre-RAG query routing for AI-Parrot bots.
 

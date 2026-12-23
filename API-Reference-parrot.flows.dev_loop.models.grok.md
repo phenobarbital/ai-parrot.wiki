@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.models.grok
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/dev_loop/models/grok.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/models/grok.py)
 
 Grok dispatch profile for the dev-loop flow.
 

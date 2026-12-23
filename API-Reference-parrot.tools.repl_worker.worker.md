@@ -1,6 +1,6 @@
 # parrot.tools.repl_worker.worker
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/tools/repl_worker/worker.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/tools/repl_worker/worker.py)
 
 REPL worker process entrypoint (FEAT-380 Sandbox Hardening — Module 2).
 

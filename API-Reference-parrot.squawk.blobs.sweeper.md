@@ -1,6 +1,6 @@
 # parrot.squawk.blobs.sweeper
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-squawk/src/parrot/squawk/blobs/sweeper.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-squawk/src/parrot/squawk/blobs/sweeper.py)
 
 Periodic TTL garbage collection for any Squawk blob store.
 

@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.hook_context
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/sdd/scripts/hook_context.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/sdd/scripts/hook_context.py)
 
 Write the /sdd-done closeout hook context JSON (FEAT-1043; replaces the inline python3 heredoc).
 

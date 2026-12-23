@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.retriever
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/pageindex/retriever.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/pageindex/retriever.py)
 
 PageIndex tree-search retriever for RAG.
 

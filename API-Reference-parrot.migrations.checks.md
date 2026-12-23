@@ -1,6 +1,6 @@
 # parrot.migrations.checks
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/migrations/checks.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/migrations/checks.py)
 
 SELECT-only migration inspection, shared by status, doctor and startup.
 

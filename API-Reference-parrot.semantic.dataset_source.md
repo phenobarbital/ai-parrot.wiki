@@ -1,6 +1,6 @@
 # parrot.semantic.dataset_source
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-semantic/src/parrot/semantic/dataset_source.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-semantic/src/parrot/semantic/dataset_source.py)
 
 DatasetManager source backed by one governed semantic model (FEAT-880, FEAT-1049).
 

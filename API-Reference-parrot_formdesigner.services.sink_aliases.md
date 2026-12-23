@@ -1,6 +1,6 @@
 # parrot_formdesigner.services.sink_aliases
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/parrot-formdesigner/src/parrot_formdesigner/services/sink_aliases.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/parrot-formdesigner/src/parrot_formdesigner/services/sink_aliases.py)
 
 Tenant-scoped connection-alias allowlist for submission sinks.
 

@@ -1,6 +1,6 @@
 # parrot.outputs.formats.mixins.emaps
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-visualizations/src/parrot/outputs/formats/mixins/emaps.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-visualizations/src/parrot/outputs/formats/mixins/emaps.py)
 
 ECharts Geo Extension for AI-Parrot
 Adds geographic visualization capabilities to EChartsRenderer

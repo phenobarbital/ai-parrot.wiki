@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.factories
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/dev_loop/factories.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/factories.py)
 
 Node factories that bind live dependencies into the declarative dev-loop.
 

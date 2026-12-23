@@ -1,6 +1,6 @@
 # parrot.integrations.liveavatar.speakable
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/speakable.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/speakable.py)
 
 Speakable-text flattener and sentence segmenter (FEAT-242 Phase A — Module 4).
 

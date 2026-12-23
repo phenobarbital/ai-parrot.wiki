@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.decisions.parser
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/parser.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/decisions/parser.py)
 
 Bounded ADR Markdown subset parser (FEAT-578 Module 3).
 

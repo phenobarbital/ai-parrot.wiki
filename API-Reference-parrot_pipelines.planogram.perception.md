@@ -1,6 +1,6 @@
 # parrot_pipelines.planogram.perception
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/perception/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-pipelines/src/parrot_pipelines/planogram/perception/__init__.py)
 
 Deterministic perception building blocks of the planogram cycle (FEAT-574).
 

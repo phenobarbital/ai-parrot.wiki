@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.ledger.events
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/events.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/ledger/events.py)
 
 ## Class `InsightRecordedPayload`
 
@@ -76,6 +76,7 @@ Fields:
 | `severity` | `IssueSeverity` | `'minor'` |  |
 | `discovered_from` | `str` |  | Source task/spec/review, e.g. task:TASK-3200, review:TASK-3200 |
 | `about` | `list[str]` |  | Target code symbols/files, e.g. sym:pkg/mod.py#Func |
+| `jira_auto_eligible` | `bool \| None` | `None` |  |
 
 ## Attribute `IssueSeverity`
 

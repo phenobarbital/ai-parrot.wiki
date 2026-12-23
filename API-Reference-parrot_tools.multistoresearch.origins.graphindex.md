@@ -1,6 +1,6 @@
 # parrot_tools.multistoresearch.origins.graphindex
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/multistoresearch/origins/graphindex.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-tools/src/parrot_tools/multistoresearch/origins/graphindex.py)
 
 ``GraphIndexOrigin`` — 4-phase graph retrieval adapter (FEAT-379).
 

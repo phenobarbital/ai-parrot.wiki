@@ -1,6 +1,6 @@
 # parrot.knowledge.manuals.catalog
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/manuals/catalog.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/manuals/catalog.py)
 
 Authoritative, tenant-bound manual catalog protocol (FEAT-601 M4).
 

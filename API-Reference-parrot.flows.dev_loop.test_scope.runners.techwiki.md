@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.test_scope.runners.techwiki
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/runners/techwiki.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/test_scope/runners/techwiki.py)
 
 Runner for spec-scoped ``parrot sdd techwiki check`` commands. Stdlib only.
 

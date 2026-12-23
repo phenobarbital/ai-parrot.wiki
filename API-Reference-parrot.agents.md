@@ -1,6 +1,6 @@
 # parrot.agents
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/agents/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/agents/__init__.py)
 
 Parrot Agents - Core and Plugin Agents
 

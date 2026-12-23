@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.vocabulary.snapshot
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/ontology/vocabulary/snapshot.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/ontology/vocabulary/snapshot.py)
 
 Read-only SQLite snapshots of one ontology version (FEAT-824).
 

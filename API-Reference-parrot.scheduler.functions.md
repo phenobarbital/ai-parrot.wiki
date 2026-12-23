@@ -1,6 +1,6 @@
 # parrot.scheduler.functions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/scheduler/functions/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/scheduler/functions/__init__.py)
 
 ## Alias `AIMessage`
 

@@ -1,6 +1,6 @@
 # navrules.conditions
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/navrules/src/navrules/conditions.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/navrules/src/navrules/conditions.py)
 
 Declarative condition DSL: parsing and pure-Python matching.
 

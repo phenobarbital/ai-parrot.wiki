@@ -1,6 +1,6 @@
 # parrot.interfaces.obsidian.rest
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/interfaces/obsidian/rest.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/interfaces/obsidian/rest.py)
 
 Obsidian *Local REST API* community-plugin backend (aiohttp).
 

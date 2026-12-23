@@ -1,6 +1,6 @@
 # parrot.eval.evaluators.text
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/eval/evaluators/text.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/eval/evaluators/text.py)
 
 Deterministic reference-based text metrics (FEAT-652, Module 2).
 

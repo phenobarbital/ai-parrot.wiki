@@ -1,6 +1,6 @@
 # parrot.bots.flows.core.checkpoint.serializer
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/bots/flows/core/checkpoint/serializer.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/bots/flows/core/checkpoint/serializer.py)
 
 FlowStateSerializer — type registry + ormsgpack (FEAT-399, TASK-2047).
 

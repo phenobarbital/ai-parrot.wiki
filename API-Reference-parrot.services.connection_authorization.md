@@ -1,6 +1,6 @@
 # parrot.services.connection_authorization
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/services/connection_authorization.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/services/connection_authorization.py)
 
 navigator-auth PDP adapter for request-independent connection operations (FEAT-777 M2, AC-14).
 

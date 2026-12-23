@@ -1,6 +1,6 @@
 # parrot.advisors.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-advisors/src/parrot/advisors/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-advisors/src/parrot/advisors/models.py)
 
 ## Class `FeatureType`
 

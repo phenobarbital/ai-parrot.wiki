@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.recovery
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/recovery.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/recovery.py)
 
 Private, immutable recovery content for execution-owned deliveries (FEAT-1039).
 
@@ -501,3 +501,11 @@ Returns: `Dict[str, Any]`
 ## Alias `git_env`
 
 Re-exported from [`parrot.flows.dev_loop.procs.git_env`](API-Reference-parrot.flows.dev_loop.procs).
+
+## Alias `is_declared_path`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.is_declared_path`](API-Reference-parrot.flows.dev_loop.sdd_coder.fidelity).
+
+## Alias `partition_declared_paths`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.partition_declared_paths`](API-Reference-parrot.flows.dev_loop.sdd_coder.fidelity).

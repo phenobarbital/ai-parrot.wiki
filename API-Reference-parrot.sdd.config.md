@@ -1,6 +1,6 @@
 # parrot.sdd.config
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/sdd/config.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/sdd/config.py)
 
 Per-repository SDD configuration (`sdd/config.json`) — FEAT-633 rev 0.2, amendment C6.
 
@@ -21,6 +21,10 @@ Fields:
 | `project` | `str` |  |  |
 | `epic_issue_type` | `str` | `'Epic'` |  |
 | `task_issue_type` | `str` | `'Task'` |  |
+| `feature_issue_type` | `str` | `'Feature'` |  |
+| `enhancement_issue_type` | `str` | `'Enhancement'` |  |
+| `hotfix_issue_type` | `str` | `'Hotfix'` |  |
+| `bug_issue_type` | `str` | `'Bug'` |  |
 | `parent_field` | `str` | `'parent'` |  |
 | `done_statuses` | `list[str]` |  |  |
 | `superseded_statuses` | `list[str] \| None` | `None` |  |

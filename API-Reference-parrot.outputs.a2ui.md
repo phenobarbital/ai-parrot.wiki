@@ -1,6 +1,6 @@
 # parrot.outputs.a2ui
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/outputs/a2ui/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/outputs/a2ui/__init__.py)
 
 ``parrot.outputs.a2ui`` — A2UI v1.0 rendering core (FEAT-470 / FEAT-273).
 

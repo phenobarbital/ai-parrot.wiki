@@ -1,6 +1,6 @@
 # parrot.integrations.liveavatar.room_manager
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/room_manager.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-integrations/src/parrot/integrations/liveavatar/room_manager.py)
 
 LiveKit room manager — BYO Cloud tokens (FEAT-242 Phase A — Module 3).
 

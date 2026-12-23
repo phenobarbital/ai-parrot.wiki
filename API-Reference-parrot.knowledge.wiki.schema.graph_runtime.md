@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.schema.graph_runtime
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/schema/graph_runtime.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/schema/graph_runtime.py)
 
 Authorized retrieval, SQL validation, and graph query execution.
 

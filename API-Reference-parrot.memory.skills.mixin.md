@@ -1,6 +1,6 @@
 # parrot.memory.skills.mixin
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/memory/skills/mixin.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/memory/skills/mixin.py)
 
 Deprecated: use parrot.skills.mixin instead.
 

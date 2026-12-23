@@ -1,6 +1,6 @@
 # parrot.handlers.studio.storage.services.assets
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/studio/storage/services/assets.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/handlers/studio/storage/services/assets.py)
 
 StudioAssetService (spec §2.5): text assets in Postgres with per-file caps and a per-agent quota.
 

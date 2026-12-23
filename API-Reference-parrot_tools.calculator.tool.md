@@ -1,6 +1,6 @@
 # parrot_tools.calculator.tool
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/calculator/tool.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-tools/src/parrot_tools/calculator/tool.py)
 
 ## Class `CalculatorArgs`
 

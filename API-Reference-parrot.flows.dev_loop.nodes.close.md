@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.nodes.close
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/dev_loop/nodes/close.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/nodes/close.py)
 
 DevLoopCloseNode — terminal node that records a run's final state.
 

@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.worktree_sync
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/sdd/scripts/worktree_sync.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/sdd/scripts/worktree_sync.py)
 
 Safely integrate base commits into a registered SDD linked worktree.
 

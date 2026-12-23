@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.roblox.render
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/roblox/render.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/roblox/render.py)
 
 Pure, deterministic Roblox API class/enum page rendering (FEAT-532 TASK-2901).
 

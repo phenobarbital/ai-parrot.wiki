@@ -1,6 +1,6 @@
 # parrot.integrations.msagentsdk.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-integrations/src/parrot/integrations/msagentsdk/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-integrations/src/parrot/integrations/msagentsdk/models.py)
 
 Data models for Microsoft 365 Agents SDK bot configuration.
 

@@ -1,6 +1,6 @@
 # parrot.integrations.slack.knowledge_upload
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-integrations/src/parrot/integrations/slack/knowledge_upload.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-integrations/src/parrot/integrations/slack/knowledge_upload.py)
 
 Slack adapter for chat-driven knowledge upload (FEAT-647, spec §3 Module 10).
 

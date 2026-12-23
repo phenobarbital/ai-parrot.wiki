@@ -1,6 +1,6 @@
 # parrot.bots.jira_messages
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/bots/jira_messages.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/bots/jira_messages.py)
 
 Localized operational messages for JiraSpecialist (FEAT-638).
 

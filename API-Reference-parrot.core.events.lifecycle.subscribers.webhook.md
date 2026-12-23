@@ -1,6 +1,6 @@
 # parrot.core.events.lifecycle.subscribers.webhook
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/core/events/lifecycle/subscribers/webhook.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/core/events/lifecycle/subscribers/webhook.py)
 
 FEAT-971 — the exported WebhookSubscriber never sends invoke conversation content.
 

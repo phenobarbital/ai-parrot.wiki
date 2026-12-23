@@ -1,6 +1,6 @@
 # parrot_tools.rss
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/rss/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-tools/src/parrot_tools/rss/__init__.py)
 
 RSS Feed Reader Toolkit — archive RSS articles to disk, feed the LLM only
 metadata + file paths, and retrieve archived content on demand.

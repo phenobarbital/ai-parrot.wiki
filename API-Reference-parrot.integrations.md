@@ -1,6 +1,6 @@
 # parrot.integrations
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/[PosixPath('/home/runner/work/ai-parrot/ai-parrot/packages/ai-parrot-integrations/src/parrot/integrations')])
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/[PosixPath('/home/runner/work/ai-parrot/ai-parrot/packages/ai-parrot-integrations/src/parrot/integrations')])
 
 ## Submodules
 

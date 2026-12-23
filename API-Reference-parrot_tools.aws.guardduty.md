@@ -1,6 +1,6 @@
 # parrot_tools.aws.guardduty
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/aws/guardduty.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-tools/src/parrot_tools/aws/guardduty.py)
 
 AWS GuardDuty Toolkit for AI-Parrot.
 

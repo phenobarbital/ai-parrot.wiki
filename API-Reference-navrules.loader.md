@@ -1,6 +1,6 @@
 # navrules.loader
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/navrules/src/navrules/loader.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/navrules/src/navrules/loader.py)
 
 RuleLoader: turn JSON-friendly specs into rule instances.
 

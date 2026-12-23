@@ -1,6 +1,6 @@
 # parrot.knowledge.graphindex.crossing
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/graphindex/crossing.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/graphindex/crossing.py)
 
 Exhaustive entity crossing: request, result, cursor and the text that backends index (FEAT-1022).
 

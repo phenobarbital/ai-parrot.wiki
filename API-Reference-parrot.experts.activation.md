@@ -1,6 +1,6 @@
 # parrot.experts.activation
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/experts/activation.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/experts/activation.py)
 
 Attribution scope for an expert activation (FEAT-778 M3, G8).
 

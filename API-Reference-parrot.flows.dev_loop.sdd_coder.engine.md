@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.sdd_coder.engine
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/engine.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/sdd_coder/engine.py)
 
 SddCoderEngine — stateless-by-design orchestration kernel (FEAT-549, spec §3 M4).
 
@@ -212,6 +212,10 @@ Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity.ComplexityContract
 
 Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_models.ComplexityPolicy`](API-Reference-parrot.flows.dev_loop.sdd_coder.complexity_models).
 
+## Alias `CostCalculator`
+
+Re-exported from [`parrot.observability.cost.calculator.CostCalculator`](API-Reference-parrot.observability.cost.calculator).
+
 ## Alias `DEFAULT_LLM_TURNS_PER_FILE`
 
 Re-exported from [`parrot.flows.dev_loop.agent_builder.DEFAULT_LLM_TURNS_PER_FILE`](API-Reference-parrot.flows.dev_loop.agent_builder).
@@ -280,6 +284,10 @@ Type: `float`
 
 Re-exported from [`parrot.flows.dev_loop.sdd_coder.jobs.JobTable`](API-Reference-parrot.flows.dev_loop.sdd_coder.jobs).
 
+## Alias `LLMFactory`
+
+Re-exported from [`parrot.clients.factory.LLMFactory`](API-Reference-parrot.clients.factory).
+
 ## Attribute `MERGE_LOCK_TIMEOUT_S`
 
 Type: `float`
@@ -304,9 +312,17 @@ Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.OrphanBranch`](API-Ref
 
 Re-exported from [`parrot.flows.dev_loop.sdd_coder.telemetry.OutcomeRow`](API-Reference-parrot.flows.dev_loop.sdd_coder.telemetry).
 
+## Alias `PROVIDER_TOKEN_RE`
+
+Re-exported from [`parrot.security.redaction.PROVIDER_TOKEN_RE`](API-Reference-parrot.security.redaction).
+
 ## Alias `PlannedTask`
 
 Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.PlannedTask`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
+
+## Alias `PromptInjectionDetector`
+
+Re-exported from [`parrot.security.prompt_injection.PromptInjectionDetector`](API-Reference-parrot.security.prompt_injection).
 
 ## Alias `RecoveryCaptureError`
 
@@ -347,6 +363,10 @@ Re-exported from [`parrot.flows.dev_loop.sdd_coder.roster.RosterProbe`](API-Refe
 ## Alias `RosterSeat`
 
 Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.RosterSeat`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
+
+## Alias `RunnerSummary`
+
+Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.RunnerSummary`](API-Reference-parrot.flows.dev_loop.test_scope.datatypes).
 
 ## Alias `SPEC_USAGE_SUBDIR`
 
@@ -716,6 +736,59 @@ FEAT-1050: refused with ``feedback_ineligible`` when the attempt's recovery hold
 
 Returns: `CoderFeedbackReceipt`
 
+### Method `SddCoderEngine.record_candidate`
+
+Record one non-code utility candidate for the execution that owns this feature/worktree.
+
+The stored feature is the one the execution is bound to, never the caller's spelling of it. An identical
+retry returns the first receipt without a new ledger event, including after an engine restart once the
+execution has been resumed.
+
+`record_candidate(feature: str, worktree: str, execution_id: str, action_id: str, action: str, origin: str) -> CoderFeedbackReceipt`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `feature` | `str` |  | Feature selector, resolved against the worktree's per-spec indexes. |
+| `worktree` | `str` |  | The feature worktree that the execution owns. |
+| `execution_id` | `str` |  | The owning execution. |
+| `action_id` | `str` |  | Worker-generated UUID identifying this action. |
+| `action` | `str` |  | Lowercase action name; never a description. |
+| `origin` | `str` |  | ``self`` or ``fallback``. |
+
+Returns: `CoderFeedbackReceipt` — The durable receipt of the first recording.
+
+Raises:
+
+- `CoderFailure with codes` — 
+- execution_not_found / execution_scope_mismatch: foreign or unknown execution
+- evidence_invalid: an argument fails the candidate schema
+- observation_conflict: action_id already recorded with different content
+- evidence_persistence_failed: the ledger could not be opened, read or appended
+
+### Method `SddCoderEngine.condense_validation`
+
+Run at most one checked validation-log condensation for a scoped action.
+
+The caller supplies only scope identifiers and a registered validation handle. The engine owns the
+log read, prompt, exact cheap identity, budget, deadline, output checks and terminal receipt.
+
+`condense_validation(feature: str, worktree: str, execution_id: str, action_id: str, bg_handle: str) -> Dict[str, str]`
+
+| Parameter | Type | Default | Description |
+| --- | --- | --- | --- |
+| `feature` | `str` |  | Feature selector resolved against the worktree's per-spec indexes. |
+| `worktree` | `str` |  | Feature worktree owned by ``execution_id``. |
+| `execution_id` | `str` |  | Execution UUID that must own the feature and handle. |
+| `action_id` | `str` |  | Worker-generated UUID serialized across replay. |
+| `bg_handle` | `str` |  | Finished ``coder_run_validation`` handle owned by the execution. |
+
+Returns: `Dict[str, str]` — ``{"outcome": "ok", "text": ...}`` or a scoped ``{"outcome": "fallback", "reason": ...}`` result.
+
+Raises:
+
+- `CoderFailure` — Invalid scope/schema/handle or failed durable persistence.
+- `asyncio.CancelledError` — Cancellation after best-effort terminal finalization and guaranteed seat release.
+
 ### Method `SddCoderEngine.record_review`
 
 Measure a reviewed delivery and validate its review-fix commits.
@@ -944,6 +1017,10 @@ Re-exported from [`parrot.flows.dev_loop.task_scheduler.TaskScheduler`](API-Refe
 
 Re-exported from [`parrot.flows.dev_loop.models.TaskScopedBrief`](API-Reference-parrot.flows.dev_loop.models).
 
+## Alias `ThreatLevel`
+
+Re-exported from [`parrot.security.prompt_injection.ThreatLevel`](API-Reference-parrot.security.prompt_injection).
+
 ## Alias `UsageAttribution`
 
 Re-exported from [`parrot.observability.attribution.UsageAttribution`](API-Reference-parrot.observability.attribution).
@@ -951,6 +1028,38 @@ Re-exported from [`parrot.observability.attribution.UsageAttribution`](API-Refer
 ## Alias `UsageRecordingSubscriber`
 
 Re-exported from [`parrot.observability.recorders.subscriber.UsageRecordingSubscriber`](API-Reference-parrot.observability.recorders.subscriber).
+
+## Alias `UtilityBaseline`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.utility_baseline.UtilityBaseline`](API-Reference-parrot.flows.dev_loop.sdd_coder.utility_baseline).
+
+## Alias `UtilityCall`
+
+Re-exported from [`parrot.knowledge.wiki.ledger.coder_feedback.UtilityCall`](API-Reference-parrot.knowledge.wiki.ledger.coder_feedback).
+
+## Alias `UtilityCallError`
+
+Re-exported from [`parrot.knowledge.wiki.ledger.coder_feedback.UtilityCallError`](API-Reference-parrot.knowledge.wiki.ledger.coder_feedback).
+
+## Alias `UtilityCallStart`
+
+Re-exported from [`parrot.knowledge.wiki.ledger.coder_feedback.UtilityCallStart`](API-Reference-parrot.knowledge.wiki.ledger.coder_feedback).
+
+## Alias `UtilityCandidate`
+
+Re-exported from [`parrot.knowledge.wiki.ledger.coder_feedback.UtilityCandidate`](API-Reference-parrot.knowledge.wiki.ledger.coder_feedback).
+
+## Alias `UtilityCandidateError`
+
+Re-exported from [`parrot.knowledge.wiki.ledger.coder_feedback.UtilityCandidateError`](API-Reference-parrot.knowledge.wiki.ledger.coder_feedback).
+
+## Alias `UtilityReservation`
+
+Re-exported from [`parrot.knowledge.wiki.ledger.coder_feedback.UtilityReservation`](API-Reference-parrot.knowledge.wiki.ledger.coder_feedback).
+
+## Alias `UtilityUsageRow`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.utility_baseline.UtilityUsageRow`](API-Reference-parrot.flows.dev_loop.sdd_coder.utility_baseline).
 
 ## Alias `VERDICT_SCHEMA`
 
@@ -967,6 +1076,10 @@ Re-exported from [`parrot.flows.dev_loop.test_scope.datatypes.ValidationVerdict`
 ## Alias `ValidationVerdictModel`
 
 Re-exported from [`parrot.flows.dev_loop.sdd_coder.models.ValidationVerdictModel`](API-Reference-parrot.flows.dev_loop.sdd_coder.models).
+
+## Alias `VerdictArtifactReadError`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.background.VerdictArtifactReadError`](API-Reference-parrot.flows.dev_loop.sdd_coder.background).
 
 ## Alias `WorkflowEvent`
 
@@ -1040,6 +1153,10 @@ Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.import_gate_diagnost
 
 Re-exported from [`parrot.flows.dev_loop.sdd_coder.roster.is_cheap_seat`](API-Reference-parrot.flows.dev_loop.sdd_coder.roster).
 
+## Alias `is_declared_path`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.is_declared_path`](API-Reference-parrot.flows.dev_loop.sdd_coder.fidelity).
+
 ## Alias `is_protected_agent_config`
 
 Re-exported from [`parrot.flows.dev_loop.protected_paths.is_protected_agent_config`](API-Reference-parrot.flows.dev_loop.protected_paths).
@@ -1060,9 +1177,17 @@ Re-exported from [`parrot.flows.dev_loop.task_scheduler.iter_index_files`](API-R
 
 Re-exported from [`parrot.flows.dev_loop.test_scope.runners.registry.load_registry`](API-Reference-parrot.flows.dev_loop.test_scope.runners.registry).
 
+## Alias `match_declared_paths`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.match_declared_paths`](API-Reference-parrot.flows.dev_loop.sdd_coder.fidelity).
+
 ## Alias `parse_task_files`
 
 Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.parse_task_files`](API-Reference-parrot.flows.dev_loop.sdd_coder.fidelity).
+
+## Alias `partition_declared_paths`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.partition_declared_paths`](API-Reference-parrot.flows.dev_loop.sdd_coder.fidelity).
 
 ## Alias `read_attempt_usage`
 
@@ -1071,6 +1196,10 @@ Re-exported from [`parrot.flows.dev_loop.sdd_coder.telemetry.read_attempt_usage`
 ## Alias `read_spec_usage`
 
 Re-exported from [`parrot.observability.recorders.spec_usage.read_spec_usage`](API-Reference-parrot.observability.recorders.spec_usage).
+
+## Alias `redact_text`
+
+Re-exported from [`parrot.security.redaction.redact_text`](API-Reference-parrot.security.redaction).
 
 ## Alias `render_for_prompt`
 
@@ -1087,6 +1216,10 @@ Re-exported from [`parrot.flows.dev_loop.sdd_coder.effort.resolve_native_effort`
 ## Alias `resolve_seat_effort_with_source`
 
 Re-exported from [`parrot.flows.dev_loop.sdd_coder.effort.resolve_seat_effort_with_source`](API-Reference-parrot.flows.dev_loop.sdd_coder.effort).
+
+## Alias `resolve_utility_baseline_dir`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.utility_baseline.resolve_utility_baseline_dir`](API-Reference-parrot.flows.dev_loop.sdd_coder.utility_baseline).
 
 ## Alias `roster_fingerprint`
 
@@ -1115,6 +1248,10 @@ Re-exported from [`parrot.observability.context.usage_attribution`](API-Referenc
 ## Alias `validate_complexity_snapshot`
 
 Re-exported from [`parrot.flows.dev_loop.sdd_coder.complexity_collectors.validate_complexity_snapshot`](API-Reference-parrot.flows.dev_loop.sdd_coder.complexity_collectors).
+
+## Alias `validate_path_placeholder`
+
+Re-exported from [`parrot.flows.dev_loop.sdd_coder.fidelity.validate_path_placeholder`](API-Reference-parrot.flows.dev_loop.sdd_coder.fidelity).
 
 ## Alias `verdict_to_json`
 

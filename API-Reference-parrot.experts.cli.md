@@ -1,6 +1,6 @@
 # parrot.experts.cli
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/experts/cli.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/experts/cli.py)
 
 `parrot experts` CLI (FEAT-890).
 

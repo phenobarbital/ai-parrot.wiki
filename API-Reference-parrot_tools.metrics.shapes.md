@@ -1,6 +1,6 @@
 # parrot_tools.metrics.shapes
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/metrics/shapes.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-tools/src/parrot_tools/metrics/shapes.py)
 
 KPI figures and A2UI envelopes for metric results (spec §3 M7, §7 KPICard mapping / Linked periods).
 

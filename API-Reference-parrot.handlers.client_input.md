@@ -1,6 +1,6 @@
 # parrot.handlers.client_input
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/handlers/client_input.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/handlers/client_input.py)
 
 Sanitizers for client-supplied bot call arguments.
 

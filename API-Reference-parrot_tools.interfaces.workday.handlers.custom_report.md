@@ -1,6 +1,6 @@
 # parrot_tools.interfaces.workday.handlers.custom_report
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/custom_report.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-tools/src/parrot_tools/interfaces/workday/handlers/custom_report.py)
 
 Generic type handler for Workday RaaS (Reports as a Service) custom reports.
 

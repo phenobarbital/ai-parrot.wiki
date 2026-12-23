@@ -1,6 +1,6 @@
 # parrot.knowledge.pageindex.agentic
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/pageindex/agentic.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/pageindex/agentic.py)
 
 PageIndex stage-2 agentic retrieval (FEAT-843): bounded read loop with validated citations.
 

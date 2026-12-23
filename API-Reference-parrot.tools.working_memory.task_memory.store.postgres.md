@@ -1,6 +1,6 @@
 # parrot.tools.working_memory.task_memory.store.postgres
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/tools/working_memory/task_memory/store/postgres.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/tools/working_memory/task_memory/store/postgres.py)
 
 PostgreSQL backing for durable task memory (FEAT-538, Delivery B).
 

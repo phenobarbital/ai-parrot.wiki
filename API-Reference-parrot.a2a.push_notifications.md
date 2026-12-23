@@ -1,6 +1,6 @@
 # parrot.a2a.push_notifications
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/a2a/push_notifications.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/a2a/push_notifications.py)
 
 Push notification configuration store for the A2A v1.0 server (FEAT-272).
 

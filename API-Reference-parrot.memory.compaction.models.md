@@ -1,6 +1,6 @@
 # parrot.memory.compaction.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/memory/compaction/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/memory/compaction/models.py)
 
 Data models for per-turn conversation compaction (FEAT-525).
 

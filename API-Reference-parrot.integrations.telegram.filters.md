@@ -1,6 +1,6 @@
 # parrot.integrations.telegram.filters
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-integrations/src/parrot/integrations/telegram/filters.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-integrations/src/parrot/integrations/telegram/filters.py)
 
 Custom aiogram filters for Telegram bot message handling.
 

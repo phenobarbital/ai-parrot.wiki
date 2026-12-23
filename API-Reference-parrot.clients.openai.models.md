@@ -1,6 +1,6 @@
 # parrot.clients.openai.models
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-client-openai/src/parrot/clients/openai/models.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-client-openai/src/parrot/clients/openai/models.py)
 
 OpenAI model catalog and deprecation registry.
 

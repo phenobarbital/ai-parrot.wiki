@@ -1,6 +1,6 @@
 # parrot.tools.repo.graph_search
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/tools/repo/graph_search.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/tools/repo/graph_search.py)
 
 Worktree-aware resolution and opening of the wiki retrieval plane.
 

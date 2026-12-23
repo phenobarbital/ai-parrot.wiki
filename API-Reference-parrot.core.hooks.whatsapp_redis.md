@@ -1,6 +1,6 @@
 # parrot.core.hooks.whatsapp_redis
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/core/hooks/whatsapp_redis.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/core/hooks/whatsapp_redis.py)
 
 WhatsApp Redis Bridge Hook.
 

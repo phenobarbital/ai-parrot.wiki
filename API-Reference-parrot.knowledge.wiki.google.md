@@ -1,6 +1,6 @@
 # parrot.knowledge.wiki.google
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/wiki/google/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/wiki/google/__init__.py)
 
 Google Antigravity / Gemini CLI WikiToolkit and Bookstore infrastructure integration.
 

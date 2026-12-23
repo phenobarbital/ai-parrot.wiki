@@ -1,6 +1,6 @@
 # parrot.flows.dev_loop.dispatchers.google_antigravity
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/google_antigravity.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/flows/dev_loop/dispatchers/google_antigravity.py)
 
 Google Antigravity managed-agent dispatcher (FEAT-966 M6).
 

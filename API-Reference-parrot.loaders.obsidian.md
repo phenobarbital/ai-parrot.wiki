@@ -1,6 +1,6 @@
 # parrot.loaders.obsidian
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/loaders/obsidian/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/loaders/obsidian/__init__.py)
 
 Obsidian vault ingestion into PageIndex / GraphIndex (FEAT-392).
 

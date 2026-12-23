@@ -1,6 +1,6 @@
 # parrot.manager.scoped
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot-server/src/parrot/manager/scoped.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot-server/src/parrot/manager/scoped.py)
 
 Scoped AgentTalk bot instances (FEAT-969): synchronous lease bookkeeping.
 

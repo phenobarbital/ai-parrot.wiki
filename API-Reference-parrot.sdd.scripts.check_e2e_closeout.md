@@ -1,6 +1,6 @@
 # parrot.sdd.scripts.check_e2e_closeout
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/sdd/scripts/check_e2e_closeout.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/sdd/scripts/check_e2e_closeout.py)
 
 Code-enforced E2E evidence gate for the SDD closeout surfaces (FEAT-703).
 

@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.vocabulary.publisher
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/ontology/vocabulary/publisher.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/ontology/vocabulary/publisher.py)
 
 Serialised, append-only publication of ontology versions to PostgreSQL (FEAT-824).
 

@@ -1,6 +1,6 @@
 # parrot.experts
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/experts/__init__.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/experts/__init__.py)
 
 Domain experts: declarative bundles, knowledge resolver and governance (FEAT-778).
 

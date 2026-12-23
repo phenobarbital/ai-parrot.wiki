@@ -1,6 +1,6 @@
 # parrot.knowledge.ontology.vocabulary._rows
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/knowledge/ontology/vocabulary/_rows.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/knowledge/ontology/vocabulary/_rows.py)
 
 Shared PostgreSQL readers for one visible ontology version (FEAT-824).
 

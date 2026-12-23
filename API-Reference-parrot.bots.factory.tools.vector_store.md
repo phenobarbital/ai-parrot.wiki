@@ -1,6 +1,6 @@
 # parrot.bots.factory.tools.vector_store
 
-[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.2/packages/ai-parrot/src/parrot/bots/factory/tools/vector_store.py)
+[View source](https://github.com/phenobarbital/ai-parrot/blob/3.1.3/packages/ai-parrot/src/parrot/bots/factory/tools/vector_store.py)
 
 Provision a PgVector table for a RAG agent.
 
